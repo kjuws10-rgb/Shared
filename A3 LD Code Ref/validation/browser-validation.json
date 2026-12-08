@@ -1,6 +1,6 @@
 {
   "schemaVersion": "a3-independent-browser-qa/1",
-  "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+  "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
   "outputPath": "<private-run>\\staging\\A3Ref",
   "offline": true,
   "passed": true,
@@ -44,14 +44,14 @@
     {
       "name": "korean_keyword_search",
       "passed": true,
-      "actualCount": 376,
-      "expectedCount": 376
+      "actualCount": 61,
+      "expectedCount": 61
     },
     {
       "name": "python_source_search",
       "passed": true,
-      "actualCount": 24,
-      "expectedCount": 24
+      "actualCount": 18,
+      "expectedCount": 18
     },
     {
       "name": "python_html_are_source_text",
@@ -61,20 +61,20 @@
     {
       "name": "multiple_word_search",
       "passed": true,
-      "actualCount": 932,
-      "expectedCount": 932
+      "actualCount": 98,
+      "expectedCount": 98
     },
     {
       "name": "case_lowercase_search",
       "passed": true,
-      "actualCount": 963,
-      "expectedCount": 963
+      "actualCount": 129,
+      "expectedCount": 129
     },
     {
       "name": "case_uppercase_search",
       "passed": true,
-      "actualCount": 963,
-      "expectedCount": 963
+      "actualCount": 129,
+      "expectedCount": 129
     },
     {
       "name": "case_insensitive_identical_rows",
@@ -87,16 +87,8 @@
       "expectedCount": 0
     },
     {
-      "name": "kind_filter_code",
-      "passed": true,
-      "actualCount": 1769,
-      "expectedCount": 1769
-    },
-    {
-      "name": "kind_filter_data_schema",
-      "passed": true,
-      "actualCount": 1852,
-      "expectedCount": 1852
+      "name": "kind_filter_matches_current_inventory",
+      "passed": true
     },
     {
       "name": "kind_filter_binary_reference",
@@ -107,8 +99,14 @@
     {
       "name": "kind_filter_build_or_reference",
       "passed": true,
-      "actualCount": 170,
-      "expectedCount": 170
+      "actualCount": 49,
+      "expectedCount": 49
+    },
+    {
+      "name": "kind_filter_code",
+      "passed": true,
+      "actualCount": 739,
+      "expectedCount": 739
     },
     {
       "name": "combined_query_and_kind_filter",
@@ -119,8 +117,8 @@
     {
       "name": "reset_restores_all_rows",
       "passed": true,
-      "actualCount": 3863,
-      "expectedCount": 3863
+      "actualCount": 860,
+      "expectedCount": 860
     },
     {
       "name": "all_file_navigation_targets",
@@ -270,7 +268,7 @@
     {
       "name": "all_svg_files_render_offline",
       "passed": true,
-      "svgFiles": 3904,
+      "svgFiles": 903,
       "brokenSvg": 0
     },
     {
@@ -284,8 +282,8 @@
     {
       "name": "mobile_320_search",
       "passed": true,
-      "actualCount": 938,
-      "expectedCount": 938
+      "actualCount": 104,
+      "expectedCount": 104
     },
     {
       "name": "mobile_768_homepage_no_horizontal_overflow",
@@ -298,8 +296,8 @@
     {
       "name": "mobile_768_search",
       "passed": true,
-      "actualCount": 938,
-      "expectedCount": 938
+      "actualCount": 104,
+      "expectedCount": 104
     },
     {
       "name": "no_browser_javascript_errors",
@@ -319,13 +317,5 @@
     "tool-audit.mobile320.png",
     "tool-audit.mobile768.png"
   ],
-  "scope": "Static generated documentation in headless Chromium; no equipment source or device script execution.",
-  "visualReview": {
-    "performed": true,
-    "reviewer": "root",
-    "screenshotsReviewed": 3,
-    "desktopAndMobileTextLegible": true,
-    "observedHorizontalOverflow": false,
-    "scope": "Viewport captures of actual offline documentation at desktop/320/768 widths; focused search position preserved"
-  }
+  "scope": "Static generated documentation in headless Chromium; no equipment source or device script execution."
 }

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
-| 원본 SHA256 | 1ed2d4e75aff571327da9adc26627362304999b597201fd3d93de4d4f818fa93 |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 SHA256 | cff22f9b7ad427dacbcc1dbcab57d0c66020abbf43c91740975b2d0a423e28e8 |
 | 파일 분류 | code |
-| 원본 크기/행 | 39,764 bytes / 1,018 physical lines |
+| 원본 크기/행 | 40,375 bytes / 1,028 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -23,10 +23,10 @@
 | --- | --- | --- | --- |
 | CPicoMotor | ClassDeclaration | 6–60 | CPicoMotor |
 | EN_PICO_MOTOR_COMMAND | EnumDeclaration | 62–79 | EN_PICO_MOTOR_COMMAND |
-| EN_PICO_MOTOR_ERROR | EnumDeclaration | 81–100 | EN_PICO_MOTOR_ERROR |
-| ST_PICO_MOTOR_STATUS | RecordDeclaration | 102–124 | ST_PICO_MOTOR_STATUS |
-| CPicoMotorCommandSession | ClassDeclaration | 126–406 | CPicoMotorCommandSession |
-| CPicoMotorService | ClassDeclaration | 408–1017 | CPicoMotorService |
+| EN_PICO_MOTOR_ERROR | EnumDeclaration | 81–101 | EN_PICO_MOTOR_ERROR |
+| ST_PICO_MOTOR_STATUS | RecordDeclaration | 103–125 | ST_PICO_MOTOR_STATUS |
+| CPicoMotorCommandSession | ClassDeclaration | 127–407 | CPicoMotorCommandSession |
+| CPicoMotorService | ClassDeclaration | 409–1027 | CPicoMotorService |
 
 ## 멤버 빠른 목록
 
@@ -73,95 +73,96 @@
 | ScanInProgress | EnumMemberDeclaration | L96–96 | Drilling.Common.Interface.EN_PICO_MOTOR_ERROR.ScanInProgress |
 | Timeout | EnumMemberDeclaration | L97–97 | Drilling.Common.Interface.EN_PICO_MOTOR_ERROR.Timeout |
 | InvalidResponse | EnumMemberDeclaration | L98–98 | Drilling.Common.Interface.EN_PICO_MOTOR_ERROR.InvalidResponse |
-| NotSupported | EnumMemberDeclaration | L99–99 | Drilling.Common.Interface.EN_PICO_MOTOR_ERROR.NotSupported |
-| Empty | PropertyDeclaration | L123–123 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.ST_PICO_MOTOR_STATUS.Empty |
-| get_Empty | GetAccessorDeclaration | L123–123 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.ST_PICO_MOTOR_STATUS.Empty.get |
-| _syncRoot | FieldDeclaration | L128–128 | object Drilling.Common.Interface.CPicoMotorCommandSession._syncRoot |
-| _cmdLib | FieldDeclaration | L129–129 | CmdLib8742? Drilling.Common.Interface.CPicoMotorCommandSession._cmdLib |
-| _deviceKey | FieldDeclaration | L130–130 | string Drilling.Common.Interface.CPicoMotorCommandSession._deviceKey |
-| IsConnected | PropertyDeclaration | L131–137 | bool Drilling.Common.Interface.CPicoMotorCommandSession.IsConnected |
-| get_IsConnected | GetAccessorDeclaration | L133–136 | bool Drilling.Common.Interface.CPicoMotorCommandSession.IsConnected.get |
-| DeviceKey | PropertyDeclaration | L139–145 | string Drilling.Common.Interface.CPicoMotorCommandSession.DeviceKey |
-| get_DeviceKey | GetAccessorDeclaration | L141–144 | string Drilling.Common.Interface.CPicoMotorCommandSession.DeviceKey.get |
-| Connect | MethodDeclaration | L147–174 | bool Drilling.Common.Interface.CPicoMotorCommandSession.Connect(int) |
-| Disconnect | MethodDeclaration | L176–195 | void Drilling.Common.Interface.CPicoMotorCommandSession.Disconnect() |
-| GetIdentification | MethodDeclaration | L197–206 | string Drilling.Common.Interface.CPicoMotorCommandSession.GetIdentification() |
-| MatchesCmdlib8742 | LocalFunctionStatement | L200–203 | bool MatchesCmdlib8742(CmdLib8742) |
-| GetPositionStep | MethodDeclaration | L208–218 | int Drilling.Common.Interface.CPicoMotorCommandSession.GetPositionStep(int) |
-| MatchesCmdlib8742 | LocalFunctionStatement | L211–214 | bool MatchesCmdlib8742(CmdLib8742) |
-| GetVelocityStep | MethodDeclaration | L220–230 | int Drilling.Common.Interface.CPicoMotorCommandSession.GetVelocityStep(int) |
-| MatchesCmdlib8742 | LocalFunctionStatement | L223–226 | bool MatchesCmdlib8742(CmdLib8742) |
-| GetAccelerationStep | MethodDeclaration | L232–242 | int Drilling.Common.Interface.CPicoMotorCommandSession.GetAccelerationStep(int) |
-| MatchesCmdlib8742 | LocalFunctionStatement | L235–238 | bool MatchesCmdlib8742(CmdLib8742) |
-| GetMotionDone | MethodDeclaration | L244–254 | bool Drilling.Common.Interface.CPicoMotorCommandSession.GetMotionDone(int) |
-| MatchesCmdlib8742 | LocalFunctionStatement | L247–250 | bool MatchesCmdlib8742(CmdLib8742) |
-| GetErrorCode | MethodDeclaration | L256–266 | int Drilling.Common.Interface.CPicoMotorCommandSession.GetErrorCode() |
-| MatchesCmdlib8742 | LocalFunctionStatement | L259–262 | bool MatchesCmdlib8742(CmdLib8742) |
-| GetHomePositionStep | MethodDeclaration | L268–278 | long Drilling.Common.Interface.CPicoMotorCommandSession.GetHomePositionStep(int) |
-| MatchesCmdlib8742 | LocalFunctionStatement | L271–274 | bool MatchesCmdlib8742(CmdLib8742) |
-| SetVelocity | MethodDeclaration | L280–288 | void Drilling.Common.Interface.CPicoMotorCommandSession.SetVelocity(int, int) |
-| MatchesCmdlib8742 | LocalFunctionStatement | L282–285 | bool MatchesCmdlib8742(CmdLib8742) |
-| SetAcceleration | MethodDeclaration | L290–298 | void Drilling.Common.Interface.CPicoMotorCommandSession.SetAcceleration(int, int) |
-| MatchesCmdlib8742 | LocalFunctionStatement | L292–295 | bool MatchesCmdlib8742(CmdLib8742) |
-| StopMotion | MethodDeclaration | L300–308 | void Drilling.Common.Interface.CPicoMotorCommandSession.StopMotion(int) |
-| MatchesCmdlib8742 | LocalFunctionStatement | L302–305 | bool MatchesCmdlib8742(CmdLib8742) |
-| AbortMotion | MethodDeclaration | L310–318 | void Drilling.Common.Interface.CPicoMotorCommandSession.AbortMotion() |
-| MatchesCmdlib8742 | LocalFunctionStatement | L312–315 | bool MatchesCmdlib8742(CmdLib8742) |
-| MoveHome | MethodDeclaration | L320–324 | void Drilling.Common.Interface.CPicoMotorCommandSession.MoveHome(int) |
-| JogNegative | MethodDeclaration | L326–334 | void Drilling.Common.Interface.CPicoMotorCommandSession.JogNegative(int) |
-| MatchesCmdlib8742 | LocalFunctionStatement | L328–331 | bool MatchesCmdlib8742(CmdLib8742) |
-| JogPositive | MethodDeclaration | L336–344 | void Drilling.Common.Interface.CPicoMotorCommandSession.JogPositive(int) |
-| MatchesCmdlib8742 | LocalFunctionStatement | L338–341 | bool MatchesCmdlib8742(CmdLib8742) |
-| RelativeMove | MethodDeclaration | L346–354 | void Drilling.Common.Interface.CPicoMotorCommandSession.RelativeMove(int, long) |
-| MatchesCmdlib8742 | LocalFunctionStatement | L348–351 | bool MatchesCmdlib8742(CmdLib8742) |
-| AbsoluteMove | MethodDeclaration | L356–364 | void Drilling.Common.Interface.CPicoMotorCommandSession.AbsoluteMove(int, long) |
-| MatchesCmdlib8742 | LocalFunctionStatement | L358–361 | bool MatchesCmdlib8742(CmdLib8742) |
-| Dispose | MethodDeclaration | L366–369 | void Drilling.Common.Interface.CPicoMotorCommandSession.Dispose() |
-| Execute | MethodDeclaration | L371–382 | bool Drilling.Common.Interface.CPicoMotorCommandSession.Execute(System.Func<CmdLib8742, bool>) |
-| ExecuteOrThrow | MethodDeclaration | L384–390 | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) |
-| ClampMotorNo | MethodDeclaration | L392–395 | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) |
-| ToInt32Step | MethodDeclaration | L397–405 | int Drilling.Common.Interface.CPicoMotorCommandSession.ToInt32Step(long) |
-| _syncRoot | FieldDeclaration | L410–410 | object Drilling.Common.Interface.CPicoMotorService._syncRoot |
-| _sessions | FieldDeclaration | L411–411 | System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CPicoMotorCommandSession> Drilling.Common.Interface.CPicoMotorService._sessions |
-| _statuses | FieldDeclaration | L412–412 | System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS> Drilling.Common.Interface.CPicoMotorService._statuses |
-| _allMoveTokens | FieldDeclaration | L413–413 | System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource> Drilling.Common.Interface.CPicoMotorService._allMoveTokens |
-| _motionTokens | FieldDeclaration | L414–414 | System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource> Drilling.Common.Interface.CPicoMotorService._motionTokens |
-| SimulationIntervalMs | FieldDeclaration | L415–415 | int Drilling.Common.Interface.CPicoMotorService.SimulationIntervalMs |
-| GetStatus | MethodDeclaration | L416–422 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) |
-| Refresh | MethodDeclaration | L424–465 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS> Drilling.Common.Interface.CPicoMotorService.Refresh(int, bool, System.Threading.CancellationToken) |
-| SelectStatus | LocalFunctionStatement | L435–462 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS SelectStatus() |
-| Execute | MethodDeclaration | L467–527 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT> Drilling.Common.Interface.CPicoMotorService.Execute(int, bool, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double, System.Threading.CancellationToken) |
-| ExecuteLiveCallback | LocalFunctionStatement | L470–473 | void ExecuteLiveCallback() |
-| ExecuteAllMove | MethodDeclaration | L529–625 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT> Drilling.Common.Interface.CPicoMotorService.ExecuteAllMove(int, bool, System.Collections.Generic.IReadOnlyCollection<int>, double, int, System.Threading.CancellationToken) |
-| ShouldIncludeItem | LocalFunctionStatement | L531–534 | bool ShouldIncludeItem(int) |
-| SelectValue | LocalFunctionStatement | L536–539 | int SelectValue(int) |
-| GeneratedMoveCallback | LocalFunctionStatement | L585–592 | void GeneratedMoveCallback() |
-| CancelAllMove | MethodDeclaration | L627–634 | void Drilling.Common.Interface.CPicoMotorService.CancelAllMove(int) |
-| CancelMotion | MethodDeclaration | L636–645 | void Drilling.Common.Interface.CPicoMotorService.CancelMotion(int) |
-| IsMoveCommand | MethodDeclaration | L647–650 | bool Drilling.Common.Interface.CPicoMotorService.IsMoveCommand(Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND) |
-| ValidateSimulationMove | MethodDeclaration | L652–675 | bool Drilling.Common.Interface.CPicoMotorService.ValidateSimulationMove(int, out Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT) |
-| SimulateAllMotorMoveByDelta | MethodDeclaration | L677–721 | System.Threading.Tasks.Task Drilling.Common.Interface.CPicoMotorService.SimulateAllMotorMoveByDelta(int, System.Collections.Generic.IReadOnlyList<int>, double, System.Threading.CancellationToken) |
-| SelectMotorNo | LocalFunctionStatement | L680–683 | int SelectMotorNo(int) |
-| SelectValue | LocalFunctionStatement | L685–688 | double SelectValue(int) |
-| WaitAllMotorsDone | MethodDeclaration | L723–747 | System.Threading.Tasks.Task Drilling.Common.Interface.CPicoMotorService.WaitAllMotorsDone(Drilling.Common.Interface.CPicoMotorCommandSession, System.Collections.Generic.IReadOnlyList<int>, System.Threading.CancellationToken) |
-| Matches | LocalFunctionStatement | L726–729 | bool Matches() |
-| GetSimulationStepDistance | MethodDeclaration | L749–752 | double Drilling.Common.Interface.CPicoMotorService.GetSimulationStepDistance(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) |
-| Disconnect | MethodDeclaration | L754–766 | void Drilling.Common.Interface.CPicoMotorService.Disconnect(int) |
-| DisconnectAll | MethodDeclaration | L768–783 | void Drilling.Common.Interface.CPicoMotorService.DisconnectAll() |
-| Dispose | MethodDeclaration | L785–788 | void Drilling.Common.Interface.CPicoMotorService.Dispose() |
-| ExecuteLive | MethodDeclaration | L790–860 | void Drilling.Common.Interface.CPicoMotorService.ExecuteLive(int, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double) |
-| ExecuteSimulation | MethodDeclaration | L862–899 | void Drilling.Common.Interface.CPicoMotorService.ExecuteSimulation(int, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double) |
-| ExecuteSimulationPositionMove | MethodDeclaration | L901–960 | System.Threading.Tasks.Task Drilling.Common.Interface.CPicoMotorService.ExecuteSimulationPositionMove(int, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double, System.Threading.CancellationToken) |
-| GetSession | MethodDeclaration | L962–976 | Drilling.Common.Interface.CPicoMotorCommandSession Drilling.Common.Interface.CPicoMotorService.GetSession(int, bool) |
-| SetStatus | MethodDeclaration | L978–982 | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) |
-| GetPosition | MethodDeclaration | L984–993 | double Drilling.Common.Interface.CPicoMotorService.GetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int) |
-| SetPosition | MethodDeclaration | L995–1016 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) |
+| Offline | EnumMemberDeclaration | L99–99 | Drilling.Common.Interface.EN_PICO_MOTOR_ERROR.Offline |
+| NotSupported | EnumMemberDeclaration | L100–100 | Drilling.Common.Interface.EN_PICO_MOTOR_ERROR.NotSupported |
+| Empty | PropertyDeclaration | L124–124 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.ST_PICO_MOTOR_STATUS.Empty |
+| get_Empty | GetAccessorDeclaration | L124–124 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.ST_PICO_MOTOR_STATUS.Empty.get |
+| _syncRoot | FieldDeclaration | L129–129 | object Drilling.Common.Interface.CPicoMotorCommandSession._syncRoot |
+| _cmdLib | FieldDeclaration | L130–130 | CmdLib8742? Drilling.Common.Interface.CPicoMotorCommandSession._cmdLib |
+| _deviceKey | FieldDeclaration | L131–131 | string Drilling.Common.Interface.CPicoMotorCommandSession._deviceKey |
+| IsConnected | PropertyDeclaration | L132–138 | bool Drilling.Common.Interface.CPicoMotorCommandSession.IsConnected |
+| get_IsConnected | GetAccessorDeclaration | L134–137 | bool Drilling.Common.Interface.CPicoMotorCommandSession.IsConnected.get |
+| DeviceKey | PropertyDeclaration | L140–146 | string Drilling.Common.Interface.CPicoMotorCommandSession.DeviceKey |
+| get_DeviceKey | GetAccessorDeclaration | L142–145 | string Drilling.Common.Interface.CPicoMotorCommandSession.DeviceKey.get |
+| Connect | MethodDeclaration | L148–175 | bool Drilling.Common.Interface.CPicoMotorCommandSession.Connect(int) |
+| Disconnect | MethodDeclaration | L177–196 | void Drilling.Common.Interface.CPicoMotorCommandSession.Disconnect() |
+| GetIdentification | MethodDeclaration | L198–207 | string Drilling.Common.Interface.CPicoMotorCommandSession.GetIdentification() |
+| MatchesCmdlib8742 | LocalFunctionStatement | L201–204 | bool MatchesCmdlib8742(CmdLib8742) |
+| GetPositionStep | MethodDeclaration | L209–219 | int Drilling.Common.Interface.CPicoMotorCommandSession.GetPositionStep(int) |
+| MatchesCmdlib8742 | LocalFunctionStatement | L212–215 | bool MatchesCmdlib8742(CmdLib8742) |
+| GetVelocityStep | MethodDeclaration | L221–231 | int Drilling.Common.Interface.CPicoMotorCommandSession.GetVelocityStep(int) |
+| MatchesCmdlib8742 | LocalFunctionStatement | L224–227 | bool MatchesCmdlib8742(CmdLib8742) |
+| GetAccelerationStep | MethodDeclaration | L233–243 | int Drilling.Common.Interface.CPicoMotorCommandSession.GetAccelerationStep(int) |
+| MatchesCmdlib8742 | LocalFunctionStatement | L236–239 | bool MatchesCmdlib8742(CmdLib8742) |
+| GetMotionDone | MethodDeclaration | L245–255 | bool Drilling.Common.Interface.CPicoMotorCommandSession.GetMotionDone(int) |
+| MatchesCmdlib8742 | LocalFunctionStatement | L248–251 | bool MatchesCmdlib8742(CmdLib8742) |
+| GetErrorCode | MethodDeclaration | L257–267 | int Drilling.Common.Interface.CPicoMotorCommandSession.GetErrorCode() |
+| MatchesCmdlib8742 | LocalFunctionStatement | L260–263 | bool MatchesCmdlib8742(CmdLib8742) |
+| GetHomePositionStep | MethodDeclaration | L269–279 | long Drilling.Common.Interface.CPicoMotorCommandSession.GetHomePositionStep(int) |
+| MatchesCmdlib8742 | LocalFunctionStatement | L272–275 | bool MatchesCmdlib8742(CmdLib8742) |
+| SetVelocity | MethodDeclaration | L281–289 | void Drilling.Common.Interface.CPicoMotorCommandSession.SetVelocity(int, int) |
+| MatchesCmdlib8742 | LocalFunctionStatement | L283–286 | bool MatchesCmdlib8742(CmdLib8742) |
+| SetAcceleration | MethodDeclaration | L291–299 | void Drilling.Common.Interface.CPicoMotorCommandSession.SetAcceleration(int, int) |
+| MatchesCmdlib8742 | LocalFunctionStatement | L293–296 | bool MatchesCmdlib8742(CmdLib8742) |
+| StopMotion | MethodDeclaration | L301–309 | void Drilling.Common.Interface.CPicoMotorCommandSession.StopMotion(int) |
+| MatchesCmdlib8742 | LocalFunctionStatement | L303–306 | bool MatchesCmdlib8742(CmdLib8742) |
+| AbortMotion | MethodDeclaration | L311–319 | void Drilling.Common.Interface.CPicoMotorCommandSession.AbortMotion() |
+| MatchesCmdlib8742 | LocalFunctionStatement | L313–316 | bool MatchesCmdlib8742(CmdLib8742) |
+| MoveHome | MethodDeclaration | L321–325 | void Drilling.Common.Interface.CPicoMotorCommandSession.MoveHome(int) |
+| JogNegative | MethodDeclaration | L327–335 | void Drilling.Common.Interface.CPicoMotorCommandSession.JogNegative(int) |
+| MatchesCmdlib8742 | LocalFunctionStatement | L329–332 | bool MatchesCmdlib8742(CmdLib8742) |
+| JogPositive | MethodDeclaration | L337–345 | void Drilling.Common.Interface.CPicoMotorCommandSession.JogPositive(int) |
+| MatchesCmdlib8742 | LocalFunctionStatement | L339–342 | bool MatchesCmdlib8742(CmdLib8742) |
+| RelativeMove | MethodDeclaration | L347–355 | void Drilling.Common.Interface.CPicoMotorCommandSession.RelativeMove(int, long) |
+| MatchesCmdlib8742 | LocalFunctionStatement | L349–352 | bool MatchesCmdlib8742(CmdLib8742) |
+| AbsoluteMove | MethodDeclaration | L357–365 | void Drilling.Common.Interface.CPicoMotorCommandSession.AbsoluteMove(int, long) |
+| MatchesCmdlib8742 | LocalFunctionStatement | L359–362 | bool MatchesCmdlib8742(CmdLib8742) |
+| Dispose | MethodDeclaration | L367–370 | void Drilling.Common.Interface.CPicoMotorCommandSession.Dispose() |
+| Execute | MethodDeclaration | L372–383 | bool Drilling.Common.Interface.CPicoMotorCommandSession.Execute(System.Func<CmdLib8742, bool>) |
+| ExecuteOrThrow | MethodDeclaration | L385–391 | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) |
+| ClampMotorNo | MethodDeclaration | L393–396 | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) |
+| ToInt32Step | MethodDeclaration | L398–406 | int Drilling.Common.Interface.CPicoMotorCommandSession.ToInt32Step(long) |
+| _syncRoot | FieldDeclaration | L411–411 | object Drilling.Common.Interface.CPicoMotorService._syncRoot |
+| _sessions | FieldDeclaration | L412–412 | System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CPicoMotorCommandSession> Drilling.Common.Interface.CPicoMotorService._sessions |
+| _statuses | FieldDeclaration | L413–413 | System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS> Drilling.Common.Interface.CPicoMotorService._statuses |
+| _allMoveTokens | FieldDeclaration | L414–414 | System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource> Drilling.Common.Interface.CPicoMotorService._allMoveTokens |
+| _motionTokens | FieldDeclaration | L415–415 | System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource> Drilling.Common.Interface.CPicoMotorService._motionTokens |
+| SimulationIntervalMs | FieldDeclaration | L416–416 | int Drilling.Common.Interface.CPicoMotorService.SimulationIntervalMs |
+| GetStatus | MethodDeclaration | L417–423 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) |
+| Refresh | MethodDeclaration | L425–471 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS> Drilling.Common.Interface.CPicoMotorService.Refresh(int, bool, System.Threading.CancellationToken) |
+| SelectStatus | LocalFunctionStatement | L437–468 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS SelectStatus() |
+| Execute | MethodDeclaration | L473–540 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT> Drilling.Common.Interface.CPicoMotorService.Execute(int, bool, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double, System.Threading.CancellationToken) |
+| ExecuteLiveCallback | LocalFunctionStatement | L476–479 | void ExecuteLiveCallback() |
+| ExecuteAllMove | MethodDeclaration | L542–638 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT> Drilling.Common.Interface.CPicoMotorService.ExecuteAllMove(int, bool, System.Collections.Generic.IReadOnlyCollection<int>, double, int, System.Threading.CancellationToken) |
+| ShouldIncludeItem | LocalFunctionStatement | L544–547 | bool ShouldIncludeItem(int) |
+| SelectValue | LocalFunctionStatement | L549–552 | int SelectValue(int) |
+| GeneratedMoveCallback | LocalFunctionStatement | L598–605 | void GeneratedMoveCallback() |
+| CancelAllMove | MethodDeclaration | L640–647 | void Drilling.Common.Interface.CPicoMotorService.CancelAllMove(int) |
+| CancelMotion | MethodDeclaration | L649–658 | void Drilling.Common.Interface.CPicoMotorService.CancelMotion(int) |
+| IsMoveCommand | MethodDeclaration | L660–663 | bool Drilling.Common.Interface.CPicoMotorService.IsMoveCommand(Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND) |
+| ValidateSimulationMove | MethodDeclaration | L665–688 | bool Drilling.Common.Interface.CPicoMotorService.ValidateSimulationMove(int, out Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT) |
+| SimulateAllMotorMoveByDelta | MethodDeclaration | L690–734 | System.Threading.Tasks.Task Drilling.Common.Interface.CPicoMotorService.SimulateAllMotorMoveByDelta(int, System.Collections.Generic.IReadOnlyList<int>, double, System.Threading.CancellationToken) |
+| SelectMotorNo | LocalFunctionStatement | L693–696 | int SelectMotorNo(int) |
+| SelectValue | LocalFunctionStatement | L698–701 | double SelectValue(int) |
+| WaitAllMotorsDone | MethodDeclaration | L736–760 | System.Threading.Tasks.Task Drilling.Common.Interface.CPicoMotorService.WaitAllMotorsDone(Drilling.Common.Interface.CPicoMotorCommandSession, System.Collections.Generic.IReadOnlyList<int>, System.Threading.CancellationToken) |
+| Matches | LocalFunctionStatement | L739–742 | bool Matches() |
+| GetSimulationStepDistance | MethodDeclaration | L762–765 | double Drilling.Common.Interface.CPicoMotorService.GetSimulationStepDistance(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) |
+| Disconnect | MethodDeclaration | L767–779 | void Drilling.Common.Interface.CPicoMotorService.Disconnect(int) |
+| DisconnectAll | MethodDeclaration | L781–796 | void Drilling.Common.Interface.CPicoMotorService.DisconnectAll() |
+| Dispose | MethodDeclaration | L798–801 | void Drilling.Common.Interface.CPicoMotorService.Dispose() |
+| ExecuteLive | MethodDeclaration | L803–870 | void Drilling.Common.Interface.CPicoMotorService.ExecuteLive(int, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double) |
+| ExecuteSimulation | MethodDeclaration | L872–909 | void Drilling.Common.Interface.CPicoMotorService.ExecuteSimulation(int, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double) |
+| ExecuteSimulationPositionMove | MethodDeclaration | L911–970 | System.Threading.Tasks.Task Drilling.Common.Interface.CPicoMotorService.ExecuteSimulationPositionMove(int, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double, System.Threading.CancellationToken) |
+| GetSession | MethodDeclaration | L972–986 | Drilling.Common.Interface.CPicoMotorCommandSession Drilling.Common.Interface.CPicoMotorService.GetSession(int, bool) |
+| SetStatus | MethodDeclaration | L988–992 | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) |
+| GetPosition | MethodDeclaration | L994–1003 | double Drilling.Common.Interface.CPicoMotorService.GetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int) |
+| SetPosition | MethodDeclaration | L1005–1026 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) |
 
 ## 멤버별 상세 계약·호출·처리 해설
 
 ### FieldDeclaration `StepPerMillimeter` · L8–8
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L8-L8)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L8-L8)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -182,7 +183,7 @@
 
 ### MethodDeclaration `BuildAxisCommand` · L9–18
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:9–18](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L9-L18)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:9–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L9-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -235,7 +236,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildAxisCommand` · L20–24
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:20–24](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L20-L24)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:20–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L20-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -273,7 +274,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildGlobalCommand` · L26–29
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:26–29](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L26-L29)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:26–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L26-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -302,7 +303,7 @@ flowchart TD
 
 ### MethodDeclaration `MillimeterToStep` · L31–34
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31–34](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L31-L34)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L31-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -321,13 +322,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:479–479](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L479-L479) | CPicoMotor.MillimeterToStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:584–584](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L584-L584) | CPicoMotor.MillimeterToStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:815–815](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L815-L815) | CPicoMotor.MillimeterToStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:818–818](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L818-L818) | CPicoMotor.MillimeterToStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:837–837](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L837-L837) | CPicoMotor.MillimeterToStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:840–840](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L840-L840) | CPicoMotor.MillimeterToStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:843–843](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L843-L843) | CPicoMotor.MillimeterToStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:485–485](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L485-L485) | CPicoMotor.MillimeterToStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:597–597](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L597-L597) | CPicoMotor.MillimeterToStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:828–828](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L828-L828) | CPicoMotor.MillimeterToStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:831–831](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L831-L831) | CPicoMotor.MillimeterToStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:850–850](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L850-L850) | CPicoMotor.MillimeterToStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:853–853](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L853-L853) | CPicoMotor.MillimeterToStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:856–856](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L856-L856) | CPicoMotor.MillimeterToStep | False |
 
 호출하는 대상과 해석 범위:
 
@@ -348,7 +349,7 @@ flowchart TD
 
 ### MethodDeclaration `StepToMillimeter` · L36–39
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36–39](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L36-L39)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L36-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -367,15 +368,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:447–447](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L447-L447) | CPicoMotor.StepToMillimeter | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L448-L448) | CPicoMotor.StepToMillimeter | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:449–449](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L449-L449) | CPicoMotor.StepToMillimeter | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:450–450](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L450-L450) | CPicoMotor.StepToMillimeter | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:452–452](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L452-L452) | CPicoMotor.StepToMillimeter | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L453-L453) | CPicoMotor.StepToMillimeter | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:884–884](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L884-L884) | CPicoMotor.StepToMillimeter | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:916–916](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L916-L916) | CPicoMotor.StepToMillimeter | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6594–6594](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6594-L6594) | CPicoMotor.StepToMillimeter | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L453-L453) | CPicoMotor.StepToMillimeter | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:454–454](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L454-L454) | CPicoMotor.StepToMillimeter | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L455-L455) | CPicoMotor.StepToMillimeter | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L456-L456) | CPicoMotor.StepToMillimeter | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:458–458](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L458-L458) | CPicoMotor.StepToMillimeter | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L459-L459) | CPicoMotor.StepToMillimeter | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:894–894](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L894-L894) | CPicoMotor.StepToMillimeter | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:926–926](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L926-L926) | CPicoMotor.StepToMillimeter | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6604–6604](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6604-L6604) | CPicoMotor.StepToMillimeter | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -387,7 +388,7 @@ flowchart TD
 
 ### MethodDeclaration `TryParseLong` · L41–44
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:41–44](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L41-L44)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:41–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L41-L44)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -424,7 +425,7 @@ flowchart TD
 
 ### MethodDeclaration `TryParseInt` · L46–49
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:46–49](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L46-L49)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:46–49](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L46-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -461,7 +462,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeResponse` · L51–54
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:51–54](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L51-L54)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:51–54](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L51-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -480,10 +481,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L43-L43) | NormalizeResponse | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L48-L48) | NormalizeResponse | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:265–265](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L265-L265) | CPicoMotor.NormalizeResponse | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L277-L277) | CPicoMotor.NormalizeResponse | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L43-L43) | NormalizeResponse | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L48-L48) | NormalizeResponse | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:266–266](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L266-L266) | CPicoMotor.NormalizeResponse | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L278-L278) | CPicoMotor.NormalizeResponse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -506,7 +507,7 @@ flowchart TD
 
 ### MethodDeclaration `ToError` · L56–59
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:56–59](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L56-L59)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:56–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L56-L59)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -525,7 +526,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L457-L457) | CPicoMotor.ToError | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:463–463](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L463-L463) | CPicoMotor.ToError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -545,7 +546,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Connect` · L64–64
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L64-L64)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L64-L64)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -560,7 +561,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Disconnect` · L65–65
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L65-L65)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L65-L65)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -575,7 +576,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `SelectMotor` · L66–66
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L66-L66)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L66-L66)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -590,7 +591,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `SetVelocity` · L67–67
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L67-L67)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L67-L67)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -605,7 +606,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `SetAcceleration` · L68–68
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L68-L68)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L68-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -620,7 +621,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `StopMotion` · L69–69
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L69-L69)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L69-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -635,7 +636,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Home` · L70–70
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L70-L70)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L70-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -650,7 +651,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `JogNegative` · L71–71
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L71-L71)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L71-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -665,7 +666,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `JogPositive` · L72–72
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L72-L72)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L72-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -680,7 +681,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `MoveRelativeNegative` · L73–73
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L73-L73)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L73-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -695,7 +696,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `MoveRelativePositive` · L74–74
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L74-L74)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L74-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -710,7 +711,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `MoveAbsolute` · L75–75
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L75-L75)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -725,7 +726,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `AllMotorStart` · L76–76
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L76-L76)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -740,7 +741,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `AllMotorStop` · L77–77
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L77-L77)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -755,7 +756,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Refresh` · L78–78
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L78-L78)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -770,7 +771,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Ok` · L83–83
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L83-L83)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L83-L83)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -785,7 +786,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Error` · L84–84
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L84-L84)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L84-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -800,7 +801,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `OverTemp` · L85–85
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L85-L85)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L85-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -815,7 +816,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `CommandNotExist` · L86–86
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L86-L86)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L86-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -830,7 +831,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `ParameterOutOfRange` · L87–87
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L87-L87)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -845,7 +846,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `AxisNoOutOfRange` · L88–88
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L88-L88)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L88-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -860,7 +861,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `EepromWriteFail` · L89–89
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L89-L89)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L89-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -875,7 +876,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `EepromReadFail` · L90–90
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L90-L90)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L90-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -890,7 +891,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `AxisNoMissing` · L91–91
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L91-L91)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -905,7 +906,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `CommandParameterMissing` · L92–92
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L92-L92)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -920,7 +921,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Rs485ExtFault` · L93–93
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L93-L93)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -935,7 +936,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Rs485CrcFault` · L94–94
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L94-L94)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -950,7 +951,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `ControllerNoOutOfRange` · L95–95
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L95-L95)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L95-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -965,7 +966,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `ScanInProgress` · L96–96
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L96-L96)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L96-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -980,7 +981,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Timeout` · L97–97
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L97-L97)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L97-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -995,7 +996,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `InvalidResponse` · L98–98
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L98-L98)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L98-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1008,9 +1009,24 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `NotSupported` · L99–99
+### EnumMemberDeclaration `Offline` · L99–99
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L99-L99)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L99-L99)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | Drilling.Common.Interface.EN_PICO_MOTOR_ERROR.Offline |
+| 접근/수식자 | Public /  |
+| 반환/값 타입 | Drilling.Common.Interface.EN_PICO_MOTOR_ERROR |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:2575:EnumDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### EnumMemberDeclaration `NotSupported` · L100–100
+
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L100-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1023,16 +1039,16 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Empty` · L123–123
+### PropertyDeclaration `Empty` · L124–124
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L123-L123)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L124-L124)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.ST_PICO_MOTOR_STATUS.Empty |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3120:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3143:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1040,41 +1056,41 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 123 | new | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS.ST_PICO_MOTOR_STATUS(bool, string, int, double, double, double, double, long, double, double, string, int, int, int, double, bool, Drilling.Common.Interface.EN_PICO_MOTOR_ERROR, System.DateTimeOffset?) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:102 |
+| 124 | new | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS.ST_PICO_MOTOR_STATUS(bool, string, int, double, double, double, double, long, double, double, string, int, int, int, double, bool, Drilling.Common.Interface.EN_PICO_MOTOR_ERROR, System.DateTimeOffset?) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:103 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 123 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(false, "8742", 1, 0.0, 0.0, 0.0, 0.0, 0, 0.0, 0.0, "IDLE", 0, 0, 0, 0.0, true, EN_PICO_MOTOR_ERROR.Ok, null) |
+| 124 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(false, "8742", 1, 0.0, 0.0, 0.0, 0.0, 0, 0.0, 0.0, "IDLE", 0, 0, 0, 0.0, true, EN_PICO_MOTOR_ERROR.Ok, null) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Empty` · L123–123
+### GetAccessorDeclaration `get_Empty` · L124–124
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L123-L123)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L124-L124)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.ST_PICO_MOTOR_STATUS.Empty.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3120:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3143:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_syncRoot` · L128–128
+### FieldDeclaration `_syncRoot` · L129–129
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L128-L128)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L129-L129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.Common.Interface.CPicoMotorCommandSession._syncRoot |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | object |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1082,42 +1098,42 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 128 | new | resolved | object.Object() |
+| 129 | new | resolved | object.Object() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 128 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new() |
-| 128 | variable-initializer | 변수의 초기값을 지정합니다: _syncRoot = new() |
+| 129 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new() |
+| 129 | variable-initializer | 변수의 초기값을 지정합니다: _syncRoot = new() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_cmdLib` · L129–129
+### FieldDeclaration `_cmdLib` · L130–130
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L129-L129)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L130-L130)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | CmdLib8742? Drilling.Common.Interface.CPicoMotorCommandSession._cmdLib |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | CmdLib8742? |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_deviceKey` · L130–130
+### FieldDeclaration `_deviceKey` · L131–131
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L130-L130)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L131-L131)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CPicoMotorCommandSession._deviceKey |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1125,35 +1141,35 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 130 | variable-initializer | 변수의 초기값을 지정합니다: _deviceKey = string.Empty |
+| 131 | variable-initializer | 변수의 초기값을 지정합니다: _deviceKey = string.Empty |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsConnected` · L131–137
+### PropertyDeclaration `IsConnected` · L132–138
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:131–137](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L131-L137)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:132–138](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L132-L138)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CPicoMotorCommandSession.IsConnected |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsConnected` · L133–136
+### GetAccessorDeclaration `get_IsConnected` · L134–137
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:133–136](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L133-L136)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:134–137](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L134-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CPicoMotorCommandSession.IsConnected.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1161,42 +1177,42 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 135 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 136 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 135 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(_deviceKey) |
-| 135 | return | 호출자에게 값 또는 제어를 반환합니다: return _cmdLib is not null && !string.IsNullOrWhiteSpace(_deviceKey); |
+| 136 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(_deviceKey) |
+| 136 | return | 호출자에게 값 또는 제어를 반환합니다: return _cmdLib is not null && !string.IsNullOrWhiteSpace(_deviceKey); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `DeviceKey` · L139–145
+### PropertyDeclaration `DeviceKey` · L140–146
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:139–145](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L139-L145)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:140–146](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L140-L146)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CPicoMotorCommandSession.DeviceKey |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_DeviceKey` · L141–144
+### GetAccessorDeclaration `get_DeviceKey` · L142–145
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:141–144](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L141-L144)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:142–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L142-L145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CPicoMotorCommandSession.DeviceKey.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1204,20 +1220,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 143 | return | 호출자에게 값 또는 제어를 반환합니다: return _deviceKey; |
+| 144 | return | 호출자에게 값 또는 제어를 반환합니다: return _deviceKey; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Connect` · L147–174
+### MethodDeclaration `Connect` · L148–175
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:147–174](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L147-L174)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:148–175](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L148-L175)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CPicoMotorCommandSession.Connect(int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -1229,160 +1245,160 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:795–795](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L795-L795) | session.Connect | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:808–808](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L808-L808) | session.Connect | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 157 | new CmdLib8742 | unresolved | None |
-| 158 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 160 | cmdLib.Shutdown | unresolved | None |
-| 164 | cmdLib.Open | unresolved | None |
-| 166 | cmdLib.Shutdown | unresolved | None |
+| 158 | new CmdLib8742 | unresolved | None |
+| 159 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 161 | cmdLib.Shutdown | unresolved | None |
+| 165 | cmdLib.Open | unresolved | None |
+| 167 | cmdLib.Shutdown | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 149 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
-| 151 | if | 조건에 따라 분기합니다: if (IsConnected) |
-| 153 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
-| 156 | local-declaration | 지역 변수를 선언합니다: var deviceKey = string.Empty; |
-| 156 | variable-initializer | 변수의 초기값을 지정합니다: deviceKey = string.Empty |
-| 157 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CmdLib8742(false, discoveryDelayMs, ref deviceKey) |
-| 157 | local-declaration | 지역 변수를 선언합니다: var cmdLib = new CmdLib8742(false, discoveryDelayMs, ref deviceKey); |
-| 157 | variable-initializer | 변수의 초기값을 지정합니다: cmdLib = new CmdLib8742(false, discoveryDelayMs, ref deviceKey) |
-| 158 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(deviceKey) |
-| 158 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(deviceKey)) |
-| 160 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cmdLib.Shutdown() |
-| 161 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 164 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cmdLib.Open(deviceKey) |
-| 164 | if | 조건에 따라 분기합니다: if (!cmdLib.Open(deviceKey)) |
-| 166 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cmdLib.Shutdown() |
-| 167 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 170 | assignment | 값을 대상에 대입합니다: _cmdLib = cmdLib |
-| 171 | assignment | 값을 대상에 대입합니다: _deviceKey = deviceKey |
-| 172 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 150 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
+| 152 | if | 조건에 따라 분기합니다: if (IsConnected) |
+| 154 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 157 | local-declaration | 지역 변수를 선언합니다: var deviceKey = string.Empty; |
+| 157 | variable-initializer | 변수의 초기값을 지정합니다: deviceKey = string.Empty |
+| 158 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CmdLib8742(false, discoveryDelayMs, ref deviceKey) |
+| 158 | local-declaration | 지역 변수를 선언합니다: var cmdLib = new CmdLib8742(false, discoveryDelayMs, ref deviceKey); |
+| 158 | variable-initializer | 변수의 초기값을 지정합니다: cmdLib = new CmdLib8742(false, discoveryDelayMs, ref deviceKey) |
+| 159 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(deviceKey) |
+| 159 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(deviceKey)) |
+| 161 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cmdLib.Shutdown() |
+| 162 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 165 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cmdLib.Open(deviceKey) |
+| 165 | if | 조건에 따라 분기합니다: if (!cmdLib.Open(deviceKey)) |
+| 167 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cmdLib.Shutdown() |
+| 168 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 171 | assignment | 값을 대상에 대입합니다: _cmdLib = cmdLib |
+| 172 | assignment | 값을 대상에 대입합니다: _deviceKey = deviceKey |
+| 173 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Connect"]
- N0["L149 lock"]
+ N0["L150 lock"]
  M -->|포함| N0
- N1["L151 if"]
+ N1["L152 if"]
  N0 -->|포함| N1
- N2["L158 if"]
+ N2["L159 if"]
  N0 -->|포함| N2
- N3["L164 if"]
+ N3["L165 if"]
  N0 -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Disconnect` · L176–195
+### MethodDeclaration `Disconnect` · L177–196
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:176–195](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L176-L195)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:177–196](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L177-L196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorCommandSession.Disconnect() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:368–368](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L368-L368) | Disconnect | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:804–804](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L804-L804) | session.Disconnect | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L369-L369) | Disconnect | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:817–817](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L817-L817) | session.Disconnect | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 186 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 188 | _cmdLib.Close | unresolved | None |
-| 191 | _cmdLib.Shutdown | unresolved | None |
+| 187 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 189 | _cmdLib.Close | unresolved | None |
+| 192 | _cmdLib.Shutdown | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 178 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
-| 180 | if | 조건에 따라 분기합니다: if (_cmdLib is null) |
-| 182 | assignment | 값을 대상에 대입합니다: _deviceKey = string.Empty |
-| 183 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 186 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(_deviceKey) |
-| 186 | if | 조건에 따라 분기합니다: if (!string.IsNullOrWhiteSpace(_deviceKey)) |
-| 188 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _cmdLib.Close(_deviceKey) |
-| 191 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _cmdLib.Shutdown() |
-| 192 | assignment | 값을 대상에 대입합니다: _cmdLib = null |
-| 193 | assignment | 값을 대상에 대입합니다: _deviceKey = string.Empty |
+| 179 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
+| 181 | if | 조건에 따라 분기합니다: if (_cmdLib is null) |
+| 183 | assignment | 값을 대상에 대입합니다: _deviceKey = string.Empty |
+| 184 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 187 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(_deviceKey) |
+| 187 | if | 조건에 따라 분기합니다: if (!string.IsNullOrWhiteSpace(_deviceKey)) |
+| 189 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _cmdLib.Close(_deviceKey) |
+| 192 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _cmdLib.Shutdown() |
+| 193 | assignment | 값을 대상에 대입합니다: _cmdLib = null |
+| 194 | assignment | 값을 대상에 대입합니다: _deviceKey = string.Empty |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Disconnect"]
- N0["L178 lock"]
+ N0["L179 lock"]
  M -->|포함| N0
- N1["L180 if"]
+ N1["L181 if"]
  N0 -->|포함| N1
- N2["L186 if"]
+ N2["L187 if"]
  N0 -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetIdentification` · L197–206
+### MethodDeclaration `GetIdentification` · L198–207
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:197–206](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L197-L206)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:198–207](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L198-L207)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CPicoMotorCommandSession.GetIdentification() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:441–441](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L441-L441) | session.GetIdentification | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:447–447](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L447-L447) | session.GetIdentification | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 205 | Execute | resolved | bool Drilling.Common.Interface.CPicoMotorCommandSession.Execute(System.Func<CmdLib8742, bool>) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:371 |
+| 206 | Execute | resolved | bool Drilling.Common.Interface.CPicoMotorCommandSession.Execute(System.Func<CmdLib8742, bool>) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:372 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 199 | local-declaration | 지역 변수를 선언합니다: var id = string.Empty; |
-| 199 | variable-initializer | 변수의 초기값을 지정합니다: id = string.Empty |
-| 205 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Execute(MatchesCmdlib8742) |
-| 205 | conditional-expression | 조건에 따라 결과식을 선택합니다: Execute(MatchesCmdlib8742) ? id : string.Empty |
-| 205 | return | 호출자에게 값 또는 제어를 반환합니다: return Execute(MatchesCmdlib8742) ? id : string.Empty; |
+| 200 | local-declaration | 지역 변수를 선언합니다: var id = string.Empty; |
+| 200 | variable-initializer | 변수의 초기값을 지정합니다: id = string.Empty |
+| 206 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Execute(MatchesCmdlib8742) |
+| 206 | conditional-expression | 조건에 따라 결과식을 선택합니다: Execute(MatchesCmdlib8742) ? id : string.Empty |
+| 206 | return | 호출자에게 값 또는 제어를 반환합니다: return Execute(MatchesCmdlib8742) ? id : string.Empty; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesCmdlib8742` · L200–203
+### LocalFunctionStatement `MatchesCmdlib8742` · L201–204
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:200–203](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L200-L203)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:201–204](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L201-L204)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesCmdlib8742(CmdLib8742) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -1396,27 +1412,27 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 202 | command.GetIdentification | unresolved | None |
+| 203 | command.GetIdentification | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 202 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.GetIdentification(_deviceKey, ref id) |
-| 202 | return | 호출자에게 값 또는 제어를 반환합니다: return command.GetIdentification(_deviceKey, ref id); |
+| 203 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.GetIdentification(_deviceKey, ref id) |
+| 203 | return | 호출자에게 값 또는 제어를 반환합니다: return command.GetIdentification(_deviceKey, ref id); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetPositionStep` · L208–218
+### MethodDeclaration `GetPositionStep` · L209–219
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:208–218](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L208-L218)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:209–219](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L209-L219)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CPicoMotorCommandSession.GetPositionStep(int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -1428,38 +1444,38 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:447–447](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L447-L447) | session.GetPositionStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L448-L448) | session.GetPositionStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:449–449](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L449-L449) | session.GetPositionStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:450–450](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L450-L450) | session.GetPositionStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L453-L453) | session.GetPositionStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:454–454](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L454-L454) | session.GetPositionStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L455-L455) | session.GetPositionStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L456-L456) | session.GetPositionStep | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 216 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:384 |
+| 217 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:385 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 210 | local-declaration | 지역 변수를 선언합니다: var position = 0; |
-| 210 | variable-initializer | 변수의 초기값을 지정합니다: position = 0 |
-| 216 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "GetPosition") |
-| 217 | return | 호출자에게 값 또는 제어를 반환합니다: return position; |
+| 211 | local-declaration | 지역 변수를 선언합니다: var position = 0; |
+| 211 | variable-initializer | 변수의 초기값을 지정합니다: position = 0 |
+| 217 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "GetPosition") |
+| 218 | return | 호출자에게 값 또는 제어를 반환합니다: return position; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesCmdlib8742` · L211–214
+### LocalFunctionStatement `MatchesCmdlib8742` · L212–215
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:211–214](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L211-L214)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:212–215](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L212-L215)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesCmdlib8742(CmdLib8742) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -1473,29 +1489,29 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 213 | command.GetPosition | unresolved | None |
-| 213 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:392 |
+| 214 | command.GetPosition | unresolved | None |
+| 214 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:393 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 213 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.GetPosition(_deviceKey, ClampMotorNo(motorNo), ref position) |
-| 213 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
-| 213 | return | 호출자에게 값 또는 제어를 반환합니다: return command.GetPosition(_deviceKey, ClampMotorNo(motorNo), ref position); |
+| 214 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.GetPosition(_deviceKey, ClampMotorNo(motorNo), ref position) |
+| 214 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
+| 214 | return | 호출자에게 값 또는 제어를 반환합니다: return command.GetPosition(_deviceKey, ClampMotorNo(motorNo), ref position); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetVelocityStep` · L220–230
+### MethodDeclaration `GetVelocityStep` · L221–231
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:220–230](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L220-L230)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:221–231](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L221-L231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CPicoMotorCommandSession.GetVelocityStep(int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -1507,35 +1523,35 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:452–452](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L452-L452) | session.GetVelocityStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:458–458](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L458-L458) | session.GetVelocityStep | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 228 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:384 |
+| 229 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:385 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 222 | local-declaration | 지역 변수를 선언합니다: var velocity = 0; |
-| 222 | variable-initializer | 변수의 초기값을 지정합니다: velocity = 0 |
-| 228 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "GetVelocity") |
-| 229 | return | 호출자에게 값 또는 제어를 반환합니다: return velocity; |
+| 223 | local-declaration | 지역 변수를 선언합니다: var velocity = 0; |
+| 223 | variable-initializer | 변수의 초기값을 지정합니다: velocity = 0 |
+| 229 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "GetVelocity") |
+| 230 | return | 호출자에게 값 또는 제어를 반환합니다: return velocity; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesCmdlib8742` · L223–226
+### LocalFunctionStatement `MatchesCmdlib8742` · L224–227
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:223–226](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L223-L226)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:224–227](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L224-L227)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesCmdlib8742(CmdLib8742) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -1549,29 +1565,29 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 225 | command.GetVelocity | unresolved | None |
-| 225 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:392 |
+| 226 | command.GetVelocity | unresolved | None |
+| 226 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:393 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 225 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.GetVelocity(_deviceKey, ClampMotorNo(motorNo), ref velocity) |
-| 225 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
-| 225 | return | 호출자에게 값 또는 제어를 반환합니다: return command.GetVelocity(_deviceKey, ClampMotorNo(motorNo), ref velocity); |
+| 226 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.GetVelocity(_deviceKey, ClampMotorNo(motorNo), ref velocity) |
+| 226 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
+| 226 | return | 호출자에게 값 또는 제어를 반환합니다: return command.GetVelocity(_deviceKey, ClampMotorNo(motorNo), ref velocity); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetAccelerationStep` · L232–242
+### MethodDeclaration `GetAccelerationStep` · L233–243
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:232–242](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L232-L242)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:233–243](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L233-L243)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CPicoMotorCommandSession.GetAccelerationStep(int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -1583,35 +1599,35 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L453-L453) | session.GetAccelerationStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L459-L459) | session.GetAccelerationStep | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 240 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:384 |
+| 241 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:385 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 234 | local-declaration | 지역 변수를 선언합니다: var acceleration = 0; |
-| 234 | variable-initializer | 변수의 초기값을 지정합니다: acceleration = 0 |
-| 240 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "GetAcceleration") |
-| 241 | return | 호출자에게 값 또는 제어를 반환합니다: return acceleration; |
+| 235 | local-declaration | 지역 변수를 선언합니다: var acceleration = 0; |
+| 235 | variable-initializer | 변수의 초기값을 지정합니다: acceleration = 0 |
+| 241 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "GetAcceleration") |
+| 242 | return | 호출자에게 값 또는 제어를 반환합니다: return acceleration; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesCmdlib8742` · L235–238
+### LocalFunctionStatement `MatchesCmdlib8742` · L236–239
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:235–238](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L235-L238)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:236–239](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L236-L239)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesCmdlib8742(CmdLib8742) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -1625,29 +1641,29 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 237 | command.GetAcceleration | unresolved | None |
-| 237 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:392 |
+| 238 | command.GetAcceleration | unresolved | None |
+| 238 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:393 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 237 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.GetAcceleration(_deviceKey, ClampMotorNo(motorNo), ref acceleration) |
-| 237 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
-| 237 | return | 호출자에게 값 또는 제어를 반환합니다: return command.GetAcceleration(_deviceKey, ClampMotorNo(motorNo), ref acceleration); |
+| 238 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.GetAcceleration(_deviceKey, ClampMotorNo(motorNo), ref acceleration) |
+| 238 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
+| 238 | return | 호출자에게 값 또는 제어를 반환합니다: return command.GetAcceleration(_deviceKey, ClampMotorNo(motorNo), ref acceleration); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetMotionDone` · L244–254
+### MethodDeclaration `GetMotionDone` · L245–255
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:244–254](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L244-L254)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:245–255](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L245-L255)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CPicoMotorCommandSession.GetMotionDone(int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -1659,35 +1675,35 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:454–454](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L454-L454) | session.GetMotionDone | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L460-L460) | session.GetMotionDone | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 252 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:384 |
+| 253 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:385 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 246 | local-declaration | 지역 변수를 선언합니다: var isDone = false; |
-| 246 | variable-initializer | 변수의 초기값을 지정합니다: isDone = false |
-| 252 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "GetMotionDone") |
-| 253 | return | 호출자에게 값 또는 제어를 반환합니다: return isDone; |
+| 247 | local-declaration | 지역 변수를 선언합니다: var isDone = false; |
+| 247 | variable-initializer | 변수의 초기값을 지정합니다: isDone = false |
+| 253 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "GetMotionDone") |
+| 254 | return | 호출자에게 값 또는 제어를 반환합니다: return isDone; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesCmdlib8742` · L247–250
+### LocalFunctionStatement `MatchesCmdlib8742` · L248–251
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:247–250](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L247-L250)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:248–251](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L248-L251)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesCmdlib8742(CmdLib8742) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -1701,68 +1717,68 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 249 | command.GetMotionDone | unresolved | None |
-| 249 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:392 |
+| 250 | command.GetMotionDone | unresolved | None |
+| 250 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:393 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 249 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.GetMotionDone(_deviceKey, ClampMotorNo(motorNo), ref isDone) |
-| 249 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
-| 249 | return | 호출자에게 값 또는 제어를 반환합니다: return command.GetMotionDone(_deviceKey, ClampMotorNo(motorNo), ref isDone); |
+| 250 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.GetMotionDone(_deviceKey, ClampMotorNo(motorNo), ref isDone) |
+| 250 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
+| 250 | return | 호출자에게 값 또는 제어를 반환합니다: return command.GetMotionDone(_deviceKey, ClampMotorNo(motorNo), ref isDone); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetErrorCode` · L256–266
+### MethodDeclaration `GetErrorCode` · L257–267
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:256–266](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L256-L266)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:257–267](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L257-L267)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CPicoMotorCommandSession.GetErrorCode() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:442–442](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L442-L442) | session.GetErrorCode | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L448-L448) | session.GetErrorCode | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 264 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:384 |
-| 265 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
-| 265 | CPicoMotor.NormalizeResponse | resolved | string Drilling.Common.Interface.CPicoMotor.NormalizeResponse(string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:51 |
+| 265 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:385 |
+| 266 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
+| 266 | CPicoMotor.NormalizeResponse | resolved | string Drilling.Common.Interface.CPicoMotor.NormalizeResponse(string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:51 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 258 | local-declaration | 지역 변수를 선언합니다: var error = string.Empty; |
-| 258 | variable-initializer | 변수의 초기값을 지정합니다: error = string.Empty |
-| 264 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "GetErrorNum") |
-| 265 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(CPicoMotor.NormalizeResponse(error), NumberStyles.Integer, CultureInfo.InvariantCulture, out var errorCode) |
-| 265 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.NormalizeResponse(error) |
-| 265 | conditional-expression | 조건에 따라 결과식을 선택합니다: int.TryParse(CPicoMotor.NormalizeResponse(error), NumberStyles.Integer, CultureInfo.InvariantCulture, out var errorCode) ? errorCode : (int)EN_PICO_MOTOR_ERROR.InvalidResponse |
-| 265 | return | 호출자에게 값 또는 제어를 반환합니다: return int.TryParse(CPicoMotor.NormalizeResponse(error), NumberStyles.Integer, CultureInfo.InvariantCulture, out var errorCode) ? errorCode : (int)EN_PICO_MOTOR_ERROR.InvalidResponse; |
+| 259 | local-declaration | 지역 변수를 선언합니다: var error = string.Empty; |
+| 259 | variable-initializer | 변수의 초기값을 지정합니다: error = string.Empty |
+| 265 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "GetErrorNum") |
+| 266 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(CPicoMotor.NormalizeResponse(error), NumberStyles.Integer, CultureInfo.InvariantCulture, out var errorCode) |
+| 266 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.NormalizeResponse(error) |
+| 266 | conditional-expression | 조건에 따라 결과식을 선택합니다: int.TryParse(CPicoMotor.NormalizeResponse(error), NumberStyles.Integer, CultureInfo.InvariantCulture, out var errorCode) ? errorCode : (int)EN_PICO_MOTOR_ERROR.InvalidResponse |
+| 266 | return | 호출자에게 값 또는 제어를 반환합니다: return int.TryParse(CPicoMotor.NormalizeResponse(error), NumberStyles.Integer, CultureInfo.InvariantCulture, out var errorCode) ? errorCode : (int)EN_PICO_MOTOR_ERROR.InvalidResponse; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesCmdlib8742` · L259–262
+### LocalFunctionStatement `MatchesCmdlib8742` · L260–263
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:259–262](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L259-L262)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:260–263](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L260-L263)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesCmdlib8742(CmdLib8742) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -1776,27 +1792,27 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 261 | command.GetErrorNum | unresolved | None |
+| 262 | command.GetErrorNum | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 261 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.GetErrorNum(_deviceKey, ref error) |
-| 261 | return | 호출자에게 값 또는 제어를 반환합니다: return command.GetErrorNum(_deviceKey, ref error); |
+| 262 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.GetErrorNum(_deviceKey, ref error) |
+| 262 | return | 호출자에게 값 또는 제어를 반환합니다: return command.GetErrorNum(_deviceKey, ref error); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetHomePositionStep` · L268–278
+### MethodDeclaration `GetHomePositionStep` · L269–279
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:268–278](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L268-L278)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:269–279](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L269-L279)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | long Drilling.Common.Interface.CPicoMotorCommandSession.GetHomePositionStep(int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | long |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -1808,41 +1824,41 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:322–322](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L322-L322) | GetHomePositionStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:451–451](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L451-L451) | session.GetHomePositionStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:323–323](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L323-L323) | GetHomePositionStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L457-L457) | session.GetHomePositionStep | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 276 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:384 |
-| 277 | long.TryParse | resolved | bool long.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out long) |
-| 277 | CPicoMotor.NormalizeResponse | resolved | string Drilling.Common.Interface.CPicoMotor.NormalizeResponse(string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:51 |
+| 277 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:385 |
+| 278 | long.TryParse | resolved | bool long.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out long) |
+| 278 | CPicoMotor.NormalizeResponse | resolved | string Drilling.Common.Interface.CPicoMotor.NormalizeResponse(string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:51 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 270 | local-declaration | 지역 변수를 선언합니다: var home = string.Empty; |
-| 270 | variable-initializer | 변수의 초기값을 지정합니다: home = string.Empty |
-| 276 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "GetHomePosition") |
-| 277 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: long.TryParse(CPicoMotor.NormalizeResponse(home), NumberStyles.Integer, CultureInfo.InvariantCulture, out var homeStep) |
-| 277 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.NormalizeResponse(home) |
-| 277 | conditional-expression | 조건에 따라 결과식을 선택합니다: long.TryParse(CPicoMotor.NormalizeResponse(home), NumberStyles.Integer, CultureInfo.InvariantCulture, out var homeStep) ? homeStep : 0L |
-| 277 | return | 호출자에게 값 또는 제어를 반환합니다: return long.TryParse(CPicoMotor.NormalizeResponse(home), NumberStyles.Integer, CultureInfo.InvariantCulture, out var homeStep) ? homeStep : 0L; |
+| 271 | local-declaration | 지역 변수를 선언합니다: var home = string.Empty; |
+| 271 | variable-initializer | 변수의 초기값을 지정합니다: home = string.Empty |
+| 277 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "GetHomePosition") |
+| 278 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: long.TryParse(CPicoMotor.NormalizeResponse(home), NumberStyles.Integer, CultureInfo.InvariantCulture, out var homeStep) |
+| 278 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.NormalizeResponse(home) |
+| 278 | conditional-expression | 조건에 따라 결과식을 선택합니다: long.TryParse(CPicoMotor.NormalizeResponse(home), NumberStyles.Integer, CultureInfo.InvariantCulture, out var homeStep) ? homeStep : 0L |
+| 278 | return | 호출자에게 값 또는 제어를 반환합니다: return long.TryParse(CPicoMotor.NormalizeResponse(home), NumberStyles.Integer, CultureInfo.InvariantCulture, out var homeStep) ? homeStep : 0L; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesCmdlib8742` · L271–274
+### LocalFunctionStatement `MatchesCmdlib8742` · L272–275
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:271–274](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L271-L274)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:272–275](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L272-L275)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesCmdlib8742(CmdLib8742) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -1856,29 +1872,29 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 273 | command.Query | unresolved | None |
-| 273 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:392 |
+| 274 | command.Query | unresolved | None |
+| 274 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:393 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 273 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.Query(_deviceKey, $"{ClampMotorNo(motorNo)}DH?", ref home) |
-| 273 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
-| 273 | return | 호출자에게 값 또는 제어를 반환합니다: return command.Query(_deviceKey, $"{ClampMotorNo(motorNo)}DH?", ref home); |
+| 274 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.Query(_deviceKey, $"{ClampMotorNo(motorNo)}DH?", ref home) |
+| 274 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
+| 274 | return | 호출자에게 값 또는 제어를 반환합니다: return command.Query(_deviceKey, $"{ClampMotorNo(motorNo)}DH?", ref home); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SetVelocity` · L280–288
+### MethodDeclaration `SetVelocity` · L281–289
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:280–288](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L280-L288)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:281–289](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L281-L289)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorCommandSession.SetVelocity(int, int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -1891,32 +1907,32 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:815–815](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L815-L815) | live.SetVelocity | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:828–828](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L828-L828) | live.SetVelocity | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 287 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:384 |
+| 288 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:385 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 287 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "SetVelocity") |
+| 288 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "SetVelocity") |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesCmdlib8742` · L282–285
+### LocalFunctionStatement `MatchesCmdlib8742` · L283–286
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:282–285](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L282-L285)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:283–286](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L283-L286)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesCmdlib8742(CmdLib8742) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -1930,29 +1946,29 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 284 | command.SetVelocity | unresolved | None |
-| 284 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:392 |
+| 285 | command.SetVelocity | unresolved | None |
+| 285 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:393 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 284 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.SetVelocity(_deviceKey, ClampMotorNo(motorNo), velocityStep) |
-| 284 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
-| 284 | return | 호출자에게 값 또는 제어를 반환합니다: return command.SetVelocity(_deviceKey, ClampMotorNo(motorNo), velocityStep); |
+| 285 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.SetVelocity(_deviceKey, ClampMotorNo(motorNo), velocityStep) |
+| 285 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
+| 285 | return | 호출자에게 값 또는 제어를 반환합니다: return command.SetVelocity(_deviceKey, ClampMotorNo(motorNo), velocityStep); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SetAcceleration` · L290–298
+### MethodDeclaration `SetAcceleration` · L291–299
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:290–298](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L290-L298)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:291–299](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L291-L299)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorCommandSession.SetAcceleration(int, int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -1965,32 +1981,32 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:818–818](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L818-L818) | live.SetAcceleration | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:831–831](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L831-L831) | live.SetAcceleration | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 297 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:384 |
+| 298 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:385 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 297 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "SetAcceleration") |
+| 298 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "SetAcceleration") |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesCmdlib8742` · L292–295
+### LocalFunctionStatement `MatchesCmdlib8742` · L293–296
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:292–295](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L292-L295)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:293–296](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L293-L296)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesCmdlib8742(CmdLib8742) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -2004,29 +2020,29 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 294 | command.SetAcceleration | unresolved | None |
-| 294 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:392 |
+| 295 | command.SetAcceleration | unresolved | None |
+| 295 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:393 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 294 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.SetAcceleration(_deviceKey, ClampMotorNo(motorNo), accelerationStep) |
-| 294 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
-| 294 | return | 호출자에게 값 또는 제어를 반환합니다: return command.SetAcceleration(_deviceKey, ClampMotorNo(motorNo), accelerationStep); |
+| 295 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.SetAcceleration(_deviceKey, ClampMotorNo(motorNo), accelerationStep) |
+| 295 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
+| 295 | return | 호출자에게 값 또는 제어를 반환합니다: return command.SetAcceleration(_deviceKey, ClampMotorNo(motorNo), accelerationStep); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `StopMotion` · L300–308
+### MethodDeclaration `StopMotion` · L301–309
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:300–308](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L300-L308)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:301–309](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L301-L309)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorCommandSession.StopMotion(int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -2038,32 +2054,32 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:821–821](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L821-L821) | live.StopMotion | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:834–834](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L834-L834) | live.StopMotion | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 307 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:384 |
+| 308 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:385 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 307 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "StopMotion") |
+| 308 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "StopMotion") |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesCmdlib8742` · L302–305
+### LocalFunctionStatement `MatchesCmdlib8742` · L303–306
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:302–305](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L302-L305)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:303–306](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L303-L306)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesCmdlib8742(CmdLib8742) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -2077,60 +2093,60 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 304 | command.StopMotion | unresolved | None |
-| 304 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:392 |
+| 305 | command.StopMotion | unresolved | None |
+| 305 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:393 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 304 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.StopMotion(_deviceKey, ClampMotorNo(motorNo)) |
-| 304 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
-| 304 | return | 호출자에게 값 또는 제어를 반환합니다: return command.StopMotion(_deviceKey, ClampMotorNo(motorNo)); |
+| 305 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.StopMotion(_deviceKey, ClampMotorNo(motorNo)) |
+| 305 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
+| 305 | return | 호출자에게 값 또는 제어를 반환합니다: return command.StopMotion(_deviceKey, ClampMotorNo(motorNo)); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `AbortMotion` · L310–318
+### MethodDeclaration `AbortMotion` · L311–319
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:310–318](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L310-L318)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:311–319](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L311-L319)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorCommandSession.AbortMotion() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:824–824](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L824-L824) | live.AbortMotion | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:837–837](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L837-L837) | live.AbortMotion | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 317 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:384 |
+| 318 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:385 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 317 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "AbortMotion") |
+| 318 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "AbortMotion") |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesCmdlib8742` · L312–315
+### LocalFunctionStatement `MatchesCmdlib8742` · L313–316
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:312–315](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L312-L315)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:313–316](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L313-L316)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesCmdlib8742(CmdLib8742) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -2144,27 +2160,27 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 314 | command.AbortMotion | unresolved | None |
+| 315 | command.AbortMotion | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 314 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.AbortMotion(_deviceKey) |
-| 314 | return | 호출자에게 값 또는 제어를 반환합니다: return command.AbortMotion(_deviceKey); |
+| 315 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.AbortMotion(_deviceKey) |
+| 315 | return | 호출자에게 값 또는 제어를 반환합니다: return command.AbortMotion(_deviceKey); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `MoveHome` · L320–324
+### MethodDeclaration `MoveHome` · L321–325
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:320–324](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L320-L324)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:321–325](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L321-L325)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorCommandSession.MoveHome(int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -2176,36 +2192,36 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:828–828](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L828-L828) | live.MoveHome | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:841–841](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L841-L841) | live.MoveHome | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 322 | GetHomePositionStep | resolved | long Drilling.Common.Interface.CPicoMotorCommandSession.GetHomePositionStep(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:268 |
-| 323 | AbsoluteMove | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.AbsoluteMove(int, long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:356 |
+| 323 | GetHomePositionStep | resolved | long Drilling.Common.Interface.CPicoMotorCommandSession.GetHomePositionStep(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:269 |
+| 324 | AbsoluteMove | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.AbsoluteMove(int, long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:357 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 322 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetHomePositionStep(motorNo) |
-| 322 | local-declaration | 지역 변수를 선언합니다: var homeStep = GetHomePositionStep(motorNo); |
-| 322 | variable-initializer | 변수의 초기값을 지정합니다: homeStep = GetHomePositionStep(motorNo) |
-| 323 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AbsoluteMove(motorNo, homeStep) |
+| 323 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetHomePositionStep(motorNo) |
+| 323 | local-declaration | 지역 변수를 선언합니다: var homeStep = GetHomePositionStep(motorNo); |
+| 323 | variable-initializer | 변수의 초기값을 지정합니다: homeStep = GetHomePositionStep(motorNo) |
+| 324 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AbsoluteMove(motorNo, homeStep) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `JogNegative` · L326–334
+### MethodDeclaration `JogNegative` · L327–335
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:326–334](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L326-L334)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:327–335](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L327-L335)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorCommandSession.JogNegative(int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -2217,32 +2233,32 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:831–831](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L831-L831) | live.JogNegative | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:844–844](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L844-L844) | live.JogNegative | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 333 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:384 |
+| 334 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:385 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 333 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "JogNegative") |
+| 334 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "JogNegative") |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesCmdlib8742` · L328–331
+### LocalFunctionStatement `MatchesCmdlib8742` · L329–332
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:328–331](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L328-L331)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:329–332](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L329-L332)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesCmdlib8742(CmdLib8742) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -2256,29 +2272,29 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 330 | command.JogNegative | unresolved | None |
-| 330 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:392 |
+| 331 | command.JogNegative | unresolved | None |
+| 331 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:393 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 330 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.JogNegative(_deviceKey, ClampMotorNo(motorNo)) |
-| 330 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
-| 330 | return | 호출자에게 값 또는 제어를 반환합니다: return command.JogNegative(_deviceKey, ClampMotorNo(motorNo)); |
+| 331 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.JogNegative(_deviceKey, ClampMotorNo(motorNo)) |
+| 331 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
+| 331 | return | 호출자에게 값 또는 제어를 반환합니다: return command.JogNegative(_deviceKey, ClampMotorNo(motorNo)); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `JogPositive` · L336–344
+### MethodDeclaration `JogPositive` · L337–345
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:336–344](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L336-L344)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:337–345](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L337-L345)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorCommandSession.JogPositive(int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -2290,32 +2306,32 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:834–834](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L834-L834) | live.JogPositive | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:847–847](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L847-L847) | live.JogPositive | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 343 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:384 |
+| 344 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:385 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 343 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "JogPositive") |
+| 344 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "JogPositive") |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesCmdlib8742` · L338–341
+### LocalFunctionStatement `MatchesCmdlib8742` · L339–342
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:338–341](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L338-L341)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:339–342](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L339-L342)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesCmdlib8742(CmdLib8742) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -2329,29 +2345,29 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 340 | command.JogPositive | unresolved | None |
-| 340 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:392 |
+| 341 | command.JogPositive | unresolved | None |
+| 341 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:393 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 340 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.JogPositive(_deviceKey, ClampMotorNo(motorNo)) |
-| 340 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
-| 340 | return | 호출자에게 값 또는 제어를 반환합니다: return command.JogPositive(_deviceKey, ClampMotorNo(motorNo)); |
+| 341 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.JogPositive(_deviceKey, ClampMotorNo(motorNo)) |
+| 341 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
+| 341 | return | 호출자에게 값 또는 제어를 반환합니다: return command.JogPositive(_deviceKey, ClampMotorNo(motorNo)); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `RelativeMove` · L346–354
+### MethodDeclaration `RelativeMove` · L347–355
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:346–354](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L346-L354)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:347–355](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L347-L355)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorCommandSession.RelativeMove(int, long) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -2364,34 +2380,34 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:590–590](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L590-L590) | session.RelativeMove | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:837–837](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L837-L837) | live.RelativeMove | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:840–840](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L840-L840) | live.RelativeMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:603–603](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L603-L603) | session.RelativeMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:850–850](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L850-L850) | live.RelativeMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:853–853](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L853-L853) | live.RelativeMove | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 353 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:384 |
+| 354 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:385 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 353 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "RelativeMove") |
+| 354 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "RelativeMove") |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesCmdlib8742` · L348–351
+### LocalFunctionStatement `MatchesCmdlib8742` · L349–352
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:348–351](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L348-L351)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:349–352](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L349-L352)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesCmdlib8742(CmdLib8742) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -2405,31 +2421,31 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 350 | command.RelativeMove | unresolved | None |
-| 350 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:392 |
-| 350 | ToInt32Step | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ToInt32Step(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:397 |
+| 351 | command.RelativeMove | unresolved | None |
+| 351 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:393 |
+| 351 | ToInt32Step | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ToInt32Step(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:398 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 350 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.RelativeMove(_deviceKey, ClampMotorNo(motorNo), ToInt32Step(step)) |
-| 350 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
-| 350 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToInt32Step(step) |
-| 350 | return | 호출자에게 값 또는 제어를 반환합니다: return command.RelativeMove(_deviceKey, ClampMotorNo(motorNo), ToInt32Step(step)); |
+| 351 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.RelativeMove(_deviceKey, ClampMotorNo(motorNo), ToInt32Step(step)) |
+| 351 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
+| 351 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToInt32Step(step) |
+| 351 | return | 호출자에게 값 또는 제어를 반환합니다: return command.RelativeMove(_deviceKey, ClampMotorNo(motorNo), ToInt32Step(step)); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `AbsoluteMove` · L356–364
+### MethodDeclaration `AbsoluteMove` · L357–365
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:356–364](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L356-L364)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:357–365](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L357-L365)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorCommandSession.AbsoluteMove(int, long) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -2442,33 +2458,33 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:323–323](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L323-L323) | AbsoluteMove | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:843–843](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L843-L843) | live.AbsoluteMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:324–324](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L324-L324) | AbsoluteMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:856–856](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L856-L856) | live.AbsoluteMove | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 363 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:384 |
+| 364 | ExecuteOrThrow | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:385 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 363 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "AbsoluteMove") |
+| 364 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteOrThrow(MatchesCmdlib8742, "AbsoluteMove") |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `MatchesCmdlib8742` · L358–361
+### LocalFunctionStatement `MatchesCmdlib8742` · L359–362
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:358–361](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L358-L361)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:359–362](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L359-L362)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesCmdlib8742(CmdLib8742) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -2482,63 +2498,63 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 360 | command.AbsoluteMove | unresolved | None |
-| 360 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:392 |
-| 360 | ToInt32Step | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ToInt32Step(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:397 |
+| 361 | command.AbsoluteMove | unresolved | None |
+| 361 | ClampMotorNo | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:393 |
+| 361 | ToInt32Step | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.ToInt32Step(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:398 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 360 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.AbsoluteMove(_deviceKey, ClampMotorNo(motorNo), ToInt32Step(step)) |
-| 360 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
-| 360 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToInt32Step(step) |
-| 360 | return | 호출자에게 값 또는 제어를 반환합니다: return command.AbsoluteMove(_deviceKey, ClampMotorNo(motorNo), ToInt32Step(step)); |
+| 361 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.AbsoluteMove(_deviceKey, ClampMotorNo(motorNo), ToInt32Step(step)) |
+| 361 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ClampMotorNo(motorNo) |
+| 361 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToInt32Step(step) |
+| 361 | return | 호출자에게 값 또는 제어를 반환합니다: return command.AbsoluteMove(_deviceKey, ClampMotorNo(motorNo), ToInt32Step(step)); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Dispose` · L366–369
+### MethodDeclaration `Dispose` · L367–370
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:366–369](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L366-L369)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:367–370](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L367-L370)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorCommandSession.Dispose() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:763–763](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L763-L763) | session.Dispose | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:777–777](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L777-L777) | session.Dispose | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:776–776](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L776-L776) | session.Dispose | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:790–790](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L790-L790) | session.Dispose | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 368 | Disconnect | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.Disconnect() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:176 |
+| 369 | Disconnect | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.Disconnect() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:177 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 368 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Disconnect() |
+| 369 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Disconnect() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Execute` · L371–382
+### MethodDeclaration `Execute` · L372–383
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:371–382](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L371-L382)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:372–383](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L372-L383)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CPicoMotorCommandSession.Execute(System.Func<CmdLib8742, bool>) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -2550,50 +2566,50 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L205-L205) | Execute | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L386-L386) | Execute | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L206-L206) | Execute | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L387-L387) | Execute | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 375 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 380 | action | candidate | OverloadResolutionFailure |
+| 376 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 381 | action | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 373 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
-| 375 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(_deviceKey) |
-| 375 | if | 조건에 따라 분기합니다: if (_cmdLib is null &#124;&#124; string.IsNullOrWhiteSpace(_deviceKey)) |
-| 377 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 380 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: action(_cmdLib) |
-| 380 | return | 호출자에게 값 또는 제어를 반환합니다: return action(_cmdLib); |
+| 374 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
+| 376 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(_deviceKey) |
+| 376 | if | 조건에 따라 분기합니다: if (_cmdLib is null &#124;&#124; string.IsNullOrWhiteSpace(_deviceKey)) |
+| 378 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 381 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: action(_cmdLib) |
+| 381 | return | 호출자에게 값 또는 제어를 반환합니다: return action(_cmdLib); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Execute"]
- N0["L373 lock"]
+ N0["L374 lock"]
  M -->|포함| N0
- N1["L375 if"]
+ N1["L376 if"]
  N0 -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteOrThrow` · L384–390
+### MethodDeclaration `ExecuteOrThrow` · L385–391
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:384–390](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L384-L390)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:385–391](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L385-L391)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorCommandSession.ExecuteOrThrow(System.Func<CmdLib8742, bool>, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -2606,58 +2622,58 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L216-L216) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:228–228](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L228-L228) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L240-L240) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L252-L252) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:264–264](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L264-L264) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:276–276](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L276-L276) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:287–287](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L287-L287) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:297–297](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L297-L297) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:307–307](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L307-L307) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:317–317](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L317-L317) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L333-L333) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:343–343](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L343-L343) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:353–353](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L353-L353) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:363–363](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L363-L363) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L217-L217) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L229-L229) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L241-L241) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:253–253](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L253-L253) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:265–265](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L265-L265) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L277-L277) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L288-L288) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L298-L298) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:308–308](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L308-L308) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L318-L318) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L334-L334) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L344-L344) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:354–354](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L354-L354) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L364-L364) | ExecuteOrThrow | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 386 | Execute | resolved | bool Drilling.Common.Interface.CPicoMotorCommandSession.Execute(System.Func<CmdLib8742, bool>) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:371 |
-| 388 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 387 | Execute | resolved | bool Drilling.Common.Interface.CPicoMotorCommandSession.Execute(System.Func<CmdLib8742, bool>) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:372 |
+| 389 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 386 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Execute(action) |
-| 386 | if | 조건에 따라 분기합니다: if (!Execute(action)) |
-| 388 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"PicoMotor CmdLib command failed. Command={commandName}") |
-| 388 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"PicoMotor CmdLib command failed. Command={commandName}"); |
+| 387 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Execute(action) |
+| 387 | if | 조건에 따라 분기합니다: if (!Execute(action)) |
+| 389 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"PicoMotor CmdLib command failed. Command={commandName}") |
+| 389 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"PicoMotor CmdLib command failed. Command={commandName}"); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteOrThrow"]
- N0["L386 if"]
+ N0["L387 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ClampMotorNo` · L392–395
+### MethodDeclaration `ClampMotorNo` · L393–396
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:392–395](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L392-L395)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:393–396](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L393-L396)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CPicoMotorCommandSession.ClampMotorNo(int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -2669,44 +2685,44 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:213–213](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L213-L213) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L225-L225) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L237-L237) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L249-L249) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L273-L273) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:284–284](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L284-L284) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L294-L294) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L304-L304) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L330-L330) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:340–340](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L340-L340) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:350–350](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L350-L350) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:360–360](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L360-L360) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L214-L214) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L226-L226) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L238-L238) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L250-L250) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L274-L274) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L285-L285) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L295-L295) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L305-L305) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L331-L331) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:341–341](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L341-L341) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L351-L351) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L361-L361) | ClampMotorNo | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 394 | Math.Clamp | resolved | int System.Math.Clamp(int, int, int) |
+| 395 | Math.Clamp | resolved | int System.Math.Clamp(int, int, int) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 394 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(motorNo, 1, 4) |
-| 394 | return | 호출자에게 값 또는 제어를 반환합니다: return Math.Clamp(motorNo, 1, 4); |
+| 395 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(motorNo, 1, 4) |
+| 395 | return | 호출자에게 값 또는 제어를 반환합니다: return Math.Clamp(motorNo, 1, 4); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ToInt32Step` · L397–405
+### MethodDeclaration `ToInt32Step` · L398–406
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:397–405](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L397-L405)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:398–406](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L398-L406)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CPicoMotorCommandSession.ToInt32Step(long) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:3994:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:4017:ClassDeclaration |
 
 입력 계약:
 
@@ -2718,37 +2734,37 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:350–350](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L350-L350) | ToInt32Step | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:360–360](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L360-L360) | ToInt32Step | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L351-L351) | ToInt32Step | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L361-L361) | ToInt32Step | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 399 | return | 호출자에게 값 또는 제어를 반환합니다: return step switch { > int.MaxValue => int.MaxValue, < int.MinValue => int.MinValue, _ => (int)step }; |
-| 399 | switch-expression | 값별 결과식을 선택합니다: step switch { > int.MaxValue => int.MaxValue, < int.MinValue => int.MinValue, _ => (int)step } |
+| 400 | return | 호출자에게 값 또는 제어를 반환합니다: return step switch { > int.MaxValue => int.MaxValue, < int.MinValue => int.MinValue, _ => (int)step }; |
+| 400 | switch-expression | 값별 결과식을 선택합니다: step switch { > int.MaxValue => int.MaxValue, < int.MinValue => int.MinValue, _ => (int)step } |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ToInt32Step"]
- N0["L399 switch-expression"]
+ N0["L400 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_syncRoot` · L410–410
+### FieldDeclaration `_syncRoot` · L411–411
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:410–410](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L410-L410)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:411–411](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L411-L411)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.Common.Interface.CPicoMotorService._syncRoot |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | object |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2756,27 +2772,27 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 410 | new | resolved | object.Object() |
+| 411 | new | resolved | object.Object() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 410 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new() |
-| 410 | variable-initializer | 변수의 초기값을 지정합니다: _syncRoot = new() |
+| 411 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new() |
+| 411 | variable-initializer | 변수의 초기값을 지정합니다: _syncRoot = new() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_sessions` · L411–411
+### FieldDeclaration `_sessions` · L412–412
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:411–411](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L411-L411)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:412–412](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L412-L412)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CPicoMotorCommandSession> Drilling.Common.Interface.CPicoMotorService._sessions |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CPicoMotorCommandSession> |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2784,20 +2800,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 411 | variable-initializer | 변수의 초기값을 지정합니다: _sessions = [] |
+| 412 | variable-initializer | 변수의 초기값을 지정합니다: _sessions = [] |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_statuses` · L412–412
+### FieldDeclaration `_statuses` · L413–413
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:412–412](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L412-L412)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:413–413](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L413-L413)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS> Drilling.Common.Interface.CPicoMotorService._statuses |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS> |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2805,20 +2821,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 412 | variable-initializer | 변수의 초기값을 지정합니다: _statuses = [] |
+| 413 | variable-initializer | 변수의 초기값을 지정합니다: _statuses = [] |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_allMoveTokens` · L413–413
+### FieldDeclaration `_allMoveTokens` · L414–414
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:413–413](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L413-L413)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:414–414](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L414-L414)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource> Drilling.Common.Interface.CPicoMotorService._allMoveTokens |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource> |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2826,20 +2842,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 413 | variable-initializer | 변수의 초기값을 지정합니다: _allMoveTokens = [] |
+| 414 | variable-initializer | 변수의 초기값을 지정합니다: _allMoveTokens = [] |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_motionTokens` · L414–414
+### FieldDeclaration `_motionTokens` · L415–415
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:414–414](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L414-L414)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:415–415](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L415-L415)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource> Drilling.Common.Interface.CPicoMotorService._motionTokens |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource> |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2847,20 +2863,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 414 | variable-initializer | 변수의 초기값을 지정합니다: _motionTokens = [] |
+| 415 | variable-initializer | 변수의 초기값을 지정합니다: _motionTokens = [] |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `SimulationIntervalMs` · L415–415
+### FieldDeclaration `SimulationIntervalMs` · L416–416
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:415–415](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L415-L415)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416–416](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L416-L416)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CPicoMotorService.SimulationIntervalMs |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2868,20 +2884,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 415 | variable-initializer | 변수의 초기값을 지정합니다: SimulationIntervalMs = 100 |
+| 416 | variable-initializer | 변수의 초기값을 지정합니다: SimulationIntervalMs = 100 |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetStatus` · L416–422
+### MethodDeclaration `GetStatus` · L417–423
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416–422](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L416-L422)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417–423](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L417-L423)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -2893,61 +2909,61 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1527–1527](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/CInterfaceManager.cs#L1527-L1527) | _picoMotorService.GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:428–428](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L428-L428) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:439–439](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L439-L439) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:524–524](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L524-L524) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:552–552](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L552-L552) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:599–599](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L599-L599) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:606–606](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L606-L606) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:611–611](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L611-L611) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:654–654](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L654-L654) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:679–679](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L679-L679) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:694–694](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L694-L694) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:797–797](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L797-L797) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:805–805](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L805-L805) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:850–850](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L850-L850) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:864–864](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L864-L864) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:912–912](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L912-L912) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:930–930](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L930-L930) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:947–947](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L947-L947) | GetStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1589–1589](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L1589-L1589) | _picoMotorService.GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L430-L430) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:443–443](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L443-L443) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:537–537](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L537-L537) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:565–565](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L565-L565) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:612–612](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L612-L612) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:619–619](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L619-L619) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L624-L624) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:667–667](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L667-L667) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:692–692](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L692-L692) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:707–707](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L707-L707) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:810–810](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L810-L810) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:818–818](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L818-L818) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:860–860](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L860-L860) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:874–874](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L874-L874) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:922–922](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L922-L922) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:940–940](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L940-L940) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:957–957](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L957-L957) | GetStatus | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 420 | _statuses.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS>.TryGetValue(int, out Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) |
+| 421 | _statuses.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS>.TryGetValue(int, out Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 418 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
-| 420 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statuses.TryGetValue(number, out var status) |
-| 420 | conditional-expression | 조건에 따라 결과식을 선택합니다: _statuses.TryGetValue(number, out var status) ? status : ST_PICO_MOTOR_STATUS.Empty |
-| 420 | return | 호출자에게 값 또는 제어를 반환합니다: return _statuses.TryGetValue(number, out var status) ? status : ST_PICO_MOTOR_STATUS.Empty; |
+| 419 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
+| 421 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statuses.TryGetValue(number, out var status) |
+| 421 | conditional-expression | 조건에 따라 결과식을 선택합니다: _statuses.TryGetValue(number, out var status) ? status : ST_PICO_MOTOR_STATUS.Empty |
+| 421 | return | 호출자에게 값 또는 제어를 반환합니다: return _statuses.TryGetValue(number, out var status) ? status : ST_PICO_MOTOR_STATUS.Empty; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["GetStatus"]
- N0["L418 lock"]
+ N0["L419 lock"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Refresh` · L424–465
+### MethodDeclaration `Refresh` · L425–471
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:424–465](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L424-L465)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:425–471](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L425-L471)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS> Drilling.Common.Interface.CPicoMotorService.Refresh(int, bool, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, async |
 | 반환/값 타입 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS> |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -2961,51 +2977,53 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1523–1523](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/CInterfaceManager.cs#L1523-L1523) | _picoMotorService.Refresh | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:596–596](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L596-L596) | Refresh | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:846–846](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L846-L846) | Refresh | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1585–1585](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L1585-L1585) | _picoMotorService.Refresh | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:523–523](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L523-L523) | Refresh | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:609–609](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L609-L609) | Refresh | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 428 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416 |
-| 464 | Task.Run | resolved | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS> System.Threading.Tasks.Task.Run<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS>(System.Func<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS>, System.Threading.CancellationToken) |
+| 427 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 430 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
+| 470 | Task.Run | resolved | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS> System.Threading.Tasks.Task.Run<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS>(System.Func<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS>, System.Threading.CancellationToken) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 426 | if | 조건에 따라 분기합니다: if (simulation) |
-| 428 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
-| 428 | return | 호출자에게 값 또는 제어를 반환합니다: return GetStatus(number)with { CommOk = true, UpdatedAt = DateTimeOffset.Now }; |
-| 430 | assignment | 값을 대상에 대입합니다: CommOk = true |
-| 431 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
-| 464 | await | 비동기 완료를 기다립니다: await Task.Run(SelectStatus, cancellationToken) |
-| 464 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(SelectStatus, cancellationToken) |
-| 464 | return | 호출자에게 값 또는 제어를 반환합니다: return await Task.Run(SelectStatus, cancellationToken); |
+| 427 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
+| 428 | if | 조건에 따라 분기합니다: if (simulation) |
+| 430 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
+| 430 | return | 호출자에게 값 또는 제어를 반환합니다: return GetStatus(number)with { CommOk = true, UpdatedAt = DateTimeOffset.Now }; |
+| 432 | assignment | 값을 대상에 대입합니다: CommOk = true |
+| 433 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
+| 470 | await | 비동기 완료를 기다립니다: await Task.Run(SelectStatus, cancellationToken) |
+| 470 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(SelectStatus, cancellationToken) |
+| 470 | return | 호출자에게 값 또는 제어를 반환합니다: return await Task.Run(SelectStatus, cancellationToken); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Refresh"]
- N0["L426 if"]
+ N0["L428 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectStatus` · L435–462
+### LocalFunctionStatement `SelectStatus` · L437–468
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:435–462](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L435-L462)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:437–468](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L437-L468)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS SelectStatus() |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -3013,99 +3031,116 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 437 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 438 | GetSession | resolved | Drilling.Common.Interface.CPicoMotorCommandSession Drilling.Common.Interface.CPicoMotorService.GetSession(int, bool) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:962 |
-| 439 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416 |
-| 440 | Math.Clamp | resolved | int System.Math.Clamp(int, int, int) |
-| 441 | session.GetIdentification | resolved | string Drilling.Common.Interface.CPicoMotorCommandSession.GetIdentification() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:197 |
-| 442 | session.GetErrorCode | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.GetErrorCode() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:256 |
-| 446 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 447 | CPicoMotor.StepToMillimeter | resolved | double Drilling.Common.Interface.CPicoMotor.StepToMillimeter(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36 |
-| 447 | session.GetPositionStep | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.GetPositionStep(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:208 |
-| 448 | CPicoMotor.StepToMillimeter | resolved | double Drilling.Common.Interface.CPicoMotor.StepToMillimeter(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36 |
-| 448 | session.GetPositionStep | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.GetPositionStep(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:208 |
-| 449 | CPicoMotor.StepToMillimeter | resolved | double Drilling.Common.Interface.CPicoMotor.StepToMillimeter(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36 |
-| 449 | session.GetPositionStep | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.GetPositionStep(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:208 |
-| 450 | CPicoMotor.StepToMillimeter | resolved | double Drilling.Common.Interface.CPicoMotor.StepToMillimeter(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36 |
-| 450 | session.GetPositionStep | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.GetPositionStep(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:208 |
-| 451 | session.GetHomePositionStep | resolved | long Drilling.Common.Interface.CPicoMotorCommandSession.GetHomePositionStep(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:268 |
-| 452 | CPicoMotor.StepToMillimeter | resolved | double Drilling.Common.Interface.CPicoMotor.StepToMillimeter(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36 |
-| 452 | session.GetVelocityStep | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.GetVelocityStep(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:220 |
+| 439 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 442 | _sessions.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CPicoMotorCommandSession>.TryGetValue(int, out Drilling.Common.Interface.CPicoMotorCommandSession) |
+| 443 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
+| 446 | Math.Clamp | resolved | int System.Math.Clamp(int, int, int) |
+| 447 | session.GetIdentification | resolved | string Drilling.Common.Interface.CPicoMotorCommandSession.GetIdentification() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:198 |
+| 448 | session.GetErrorCode | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.GetErrorCode() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:257 |
+| 452 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 | 453 | CPicoMotor.StepToMillimeter | resolved | double Drilling.Common.Interface.CPicoMotor.StepToMillimeter(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36 |
-| 453 | session.GetAccelerationStep | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.GetAccelerationStep(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:232 |
-| 454 | session.GetMotionDone | resolved | bool Drilling.Common.Interface.CPicoMotorCommandSession.GetMotionDone(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:244 |
-| 457 | CPicoMotor.ToError | resolved | Drilling.Common.Interface.EN_PICO_MOTOR_ERROR Drilling.Common.Interface.CPicoMotor.ToError(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:56 |
-| 460 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:978 |
+| 453 | session.GetPositionStep | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.GetPositionStep(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:209 |
+| 454 | CPicoMotor.StepToMillimeter | resolved | double Drilling.Common.Interface.CPicoMotor.StepToMillimeter(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36 |
+| 454 | session.GetPositionStep | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.GetPositionStep(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:209 |
+| 455 | CPicoMotor.StepToMillimeter | resolved | double Drilling.Common.Interface.CPicoMotor.StepToMillimeter(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36 |
+| 455 | session.GetPositionStep | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.GetPositionStep(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:209 |
+| 456 | CPicoMotor.StepToMillimeter | resolved | double Drilling.Common.Interface.CPicoMotor.StepToMillimeter(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36 |
+| 456 | session.GetPositionStep | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.GetPositionStep(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:209 |
+| 457 | session.GetHomePositionStep | resolved | long Drilling.Common.Interface.CPicoMotorCommandSession.GetHomePositionStep(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:269 |
+| 458 | CPicoMotor.StepToMillimeter | resolved | double Drilling.Common.Interface.CPicoMotor.StepToMillimeter(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36 |
+| 458 | session.GetVelocityStep | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.GetVelocityStep(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:221 |
+| 459 | CPicoMotor.StepToMillimeter | resolved | double Drilling.Common.Interface.CPicoMotor.StepToMillimeter(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36 |
+| 459 | session.GetAccelerationStep | resolved | int Drilling.Common.Interface.CPicoMotorCommandSession.GetAccelerationStep(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:233 |
+| 460 | session.GetMotionDone | resolved | bool Drilling.Common.Interface.CPicoMotorCommandSession.GetMotionDone(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:245 |
+| 463 | CPicoMotor.ToError | resolved | Drilling.Common.Interface.EN_PICO_MOTOR_ERROR Drilling.Common.Interface.CPicoMotor.ToError(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:56 |
+| 466 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 437 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
-| 438 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSession(number, requireConnected: true) |
-| 438 | local-declaration | 지역 변수를 선언합니다: var session = GetSession(number, requireConnected: true); |
-| 438 | variable-initializer | 변수의 초기값을 지정합니다: session = GetSession(number, requireConnected: true) |
-| 439 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
-| 439 | local-declaration | 지역 변수를 선언합니다: var before = GetStatus(number); |
-| 439 | variable-initializer | 변수의 초기값을 지정합니다: before = GetStatus(number) |
-| 440 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(before.SelectedMotorNo, 1, 4) |
-| 440 | local-declaration | 지역 변수를 선언합니다: var motorNo = Math.Clamp(before.SelectedMotorNo, 1, 4); |
-| 440 | variable-initializer | 변수의 초기값을 지정합니다: motorNo = Math.Clamp(before.SelectedMotorNo, 1, 4) |
-| 441 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetIdentification() |
-| 441 | local-declaration | 지역 변수를 선언합니다: var identification = session.GetIdentification(); |
-| 441 | variable-initializer | 변수의 초기값을 지정합니다: identification = session.GetIdentification() |
-| 442 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetErrorCode() |
-| 442 | local-declaration | 지역 변수를 선언합니다: var errorCode = session.GetErrorCode(); |
-| 442 | variable-initializer | 변수의 초기값을 지정합니다: errorCode = session.GetErrorCode() |
-| 443 | local-declaration | 지역 변수를 선언합니다: var status = before with { IsConnected = true, Controller = string.IsNullOrWhiteSpace(identification) ? "8742" : identification, Motor1Position = CPicoMotor.StepToMillimeter(session.GetPositionStep(1)), Motor2Position = CPicoMotor |
-| 443 | variable-initializer | 변수의 초기값을 지정합니다: status = before with { IsConnected = true, Controller = string.IsNullOrWhiteSpace(identification) ? "8742" : identification, Motor1Position = CPicoMotor.StepToMillimeter(session.GetPositionStep(1)), Motor2Position = CPicoMotor.Ste |
-| 445 | assignment | 값을 대상에 대입합니다: IsConnected = true |
-| 446 | assignment | 값을 대상에 대입합니다: Controller = string.IsNullOrWhiteSpace(identification) ? "8742" : identification |
-| 446 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(identification) |
-| 446 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(identification) ? "8742" : identification |
-| 447 | assignment | 값을 대상에 대입합니다: Motor1Position = CPicoMotor.StepToMillimeter(session.GetPositionStep(1)) |
-| 447 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.StepToMillimeter(session.GetPositionStep(1)) |
-| 447 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetPositionStep(1) |
-| 448 | assignment | 값을 대상에 대입합니다: Motor2Position = CPicoMotor.StepToMillimeter(session.GetPositionStep(2)) |
-| 448 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.StepToMillimeter(session.GetPositionStep(2)) |
-| 448 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetPositionStep(2) |
-| 449 | assignment | 값을 대상에 대입합니다: Motor3Position = CPicoMotor.StepToMillimeter(session.GetPositionStep(3)) |
-| 449 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.StepToMillimeter(session.GetPositionStep(3)) |
-| 449 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetPositionStep(3) |
-| 450 | assignment | 값을 대상에 대입합니다: Motor4Position = CPicoMotor.StepToMillimeter(session.GetPositionStep(4)) |
-| 450 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.StepToMillimeter(session.GetPositionStep(4)) |
-| 450 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetPositionStep(4) |
-| 451 | assignment | 값을 대상에 대입합니다: HomePosition = session.GetHomePositionStep(motorNo) |
-| 451 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetHomePositionStep(motorNo) |
-| 452 | assignment | 값을 대상에 대입합니다: CurrentVelocity = CPicoMotor.StepToMillimeter(session.GetVelocityStep(motorNo)) |
-| 452 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.StepToMillimeter(session.GetVelocityStep(motorNo)) |
-| 452 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetVelocityStep(motorNo) |
-| 453 | assignment | 값을 대상에 대입합니다: CurrentAcceleration = CPicoMotor.StepToMillimeter(session.GetAccelerationStep(motorNo)) |
-| 453 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.StepToMillimeter(session.GetAccelerationStep(motorNo)) |
-| 453 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetAccelerationStep(motorNo) |
-| 454 | assignment | 값을 대상에 대입합니다: MotionState = session.GetMotionDone(motorNo) ? "IDLE" : "MOVING" |
-| 454 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetMotionDone(motorNo) |
-| 454 | conditional-expression | 조건에 따라 결과식을 선택합니다: session.GetMotionDone(motorNo) ? "IDLE" : "MOVING" |
-| 455 | assignment | 값을 대상에 대입합니다: ErrorCode = errorCode |
-| 456 | assignment | 값을 대상에 대입합니다: CommOk = true |
-| 457 | assignment | 값을 대상에 대입합니다: LastError = CPicoMotor.ToError(errorCode) |
-| 457 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.ToError(errorCode) |
-| 458 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
-| 460 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, status) |
-| 461 | return | 호출자에게 값 또는 제어를 반환합니다: return status; |
+| 439 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
+| 440 | local-declaration | 지역 변수를 선언합니다: CPicoMotorCommandSession? session; |
+| 441 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
+| 442 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _sessions.TryGetValue(number, out session) |
+| 443 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
+| 443 | local-declaration | 지역 변수를 선언합니다: var before = GetStatus(number); |
+| 443 | variable-initializer | 변수의 초기값을 지정합니다: before = GetStatus(number) |
+| 444 | if | 조건에 따라 분기합니다: if (session is not { IsConnected: true }) |
+| 445 | assignment | 값을 대상에 대입합니다: IsConnected = false |
+| 445 | assignment | 값을 대상에 대입합니다: CommOk = false |
+| 445 | assignment | 값을 대상에 대입합니다: MotionState = "OFFLINE" |
+| 445 | assignment | 값을 대상에 대입합니다: LastError = EN_PICO_MOTOR_ERROR.Offline |
+| 445 | return | 호출자에게 값 또는 제어를 반환합니다: return before with { IsConnected = false, CommOk = false, MotionState = "OFFLINE", LastError = EN_PICO_MOTOR_ERROR.Offline }; |
+| 446 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(before.SelectedMotorNo, 1, 4) |
+| 446 | local-declaration | 지역 변수를 선언합니다: var motorNo = Math.Clamp(before.SelectedMotorNo, 1, 4); |
+| 446 | variable-initializer | 변수의 초기값을 지정합니다: motorNo = Math.Clamp(before.SelectedMotorNo, 1, 4) |
+| 447 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetIdentification() |
+| 447 | local-declaration | 지역 변수를 선언합니다: var identification = session.GetIdentification(); |
+| 447 | variable-initializer | 변수의 초기값을 지정합니다: identification = session.GetIdentification() |
+| 448 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetErrorCode() |
+| 448 | local-declaration | 지역 변수를 선언합니다: var errorCode = session.GetErrorCode(); |
+| 448 | variable-initializer | 변수의 초기값을 지정합니다: errorCode = session.GetErrorCode() |
+| 449 | local-declaration | 지역 변수를 선언합니다: var status = before with { IsConnected = true, Controller = string.IsNullOrWhiteSpace(identification) ? "8742" : identification, Motor1Position = CPicoMotor.StepToMillimeter(session.GetPositionStep(1)), Motor2Position = CPicoMotor |
+| 449 | variable-initializer | 변수의 초기값을 지정합니다: status = before with { IsConnected = true, Controller = string.IsNullOrWhiteSpace(identification) ? "8742" : identification, Motor1Position = CPicoMotor.StepToMillimeter(session.GetPositionStep(1)), Motor2Position = CPicoMotor.Ste |
+| 451 | assignment | 값을 대상에 대입합니다: IsConnected = true |
+| 452 | assignment | 값을 대상에 대입합니다: Controller = string.IsNullOrWhiteSpace(identification) ? "8742" : identification |
+| 452 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(identification) |
+| 452 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(identification) ? "8742" : identification |
+| 453 | assignment | 값을 대상에 대입합니다: Motor1Position = CPicoMotor.StepToMillimeter(session.GetPositionStep(1)) |
+| 453 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.StepToMillimeter(session.GetPositionStep(1)) |
+| 453 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetPositionStep(1) |
+| 454 | assignment | 값을 대상에 대입합니다: Motor2Position = CPicoMotor.StepToMillimeter(session.GetPositionStep(2)) |
+| 454 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.StepToMillimeter(session.GetPositionStep(2)) |
+| 454 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetPositionStep(2) |
+| 455 | assignment | 값을 대상에 대입합니다: Motor3Position = CPicoMotor.StepToMillimeter(session.GetPositionStep(3)) |
+| 455 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.StepToMillimeter(session.GetPositionStep(3)) |
+| 455 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetPositionStep(3) |
+| 456 | assignment | 값을 대상에 대입합니다: Motor4Position = CPicoMotor.StepToMillimeter(session.GetPositionStep(4)) |
+| 456 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.StepToMillimeter(session.GetPositionStep(4)) |
+| 456 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetPositionStep(4) |
+| 457 | assignment | 값을 대상에 대입합니다: HomePosition = session.GetHomePositionStep(motorNo) |
+| 457 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetHomePositionStep(motorNo) |
+| 458 | assignment | 값을 대상에 대입합니다: CurrentVelocity = CPicoMotor.StepToMillimeter(session.GetVelocityStep(motorNo)) |
+| 458 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.StepToMillimeter(session.GetVelocityStep(motorNo)) |
+| 458 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetVelocityStep(motorNo) |
+| 459 | assignment | 값을 대상에 대입합니다: CurrentAcceleration = CPicoMotor.StepToMillimeter(session.GetAccelerationStep(motorNo)) |
+| 459 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.StepToMillimeter(session.GetAccelerationStep(motorNo)) |
+| 459 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetAccelerationStep(motorNo) |
+| 460 | assignment | 값을 대상에 대입합니다: MotionState = session.GetMotionDone(motorNo) ? "IDLE" : "MOVING" |
+| 460 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.GetMotionDone(motorNo) |
+| 460 | conditional-expression | 조건에 따라 결과식을 선택합니다: session.GetMotionDone(motorNo) ? "IDLE" : "MOVING" |
+| 461 | assignment | 값을 대상에 대입합니다: ErrorCode = errorCode |
+| 462 | assignment | 값을 대상에 대입합니다: CommOk = true |
+| 463 | assignment | 값을 대상에 대입합니다: LastError = CPicoMotor.ToError(errorCode) |
+| 463 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.ToError(errorCode) |
+| 464 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
+| 466 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, status) |
+| 467 | return | 호출자에게 값 또는 제어를 반환합니다: return status; |
+
+제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
+
+```mermaid
+flowchart TD
+ M["SelectStatus"]
+ N0["L441 lock"]
+ M -->|포함| N0
+ N1["L444 if"]
+ M -->|포함| N1
+```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Execute` · L467–527
+### MethodDeclaration `Execute` · L473–540
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:467–527](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L467-L527)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:473–540](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L473-L540)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT> Drilling.Common.Interface.CPicoMotorService.Execute(int, bool, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, async |
 | 반환/값 타입 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT> |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -3122,121 +3157,142 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1575–1575](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/CInterfaceManager.cs#L1575-L1575) | _picoMotorService.Execute | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1637–1637](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L1637-L1637) | _picoMotorService.Execute | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 469 | Math.Clamp | resolved | int System.Math.Clamp(int, int, int) |
-| 479 | CPicoMotor.MillimeterToStep | resolved | long Drilling.Common.Interface.CPicoMotor.MillimeterToStep(double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31 |
-| 482 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:2964 |
-| 488 | CancelAllMove | resolved | void Drilling.Common.Interface.CPicoMotorService.CancelAllMove(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:627 |
-| 489 | CancelMotion | resolved | void Drilling.Common.Interface.CPicoMotorService.CancelMotion(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:636 |
-| 493 | CancelMotion | resolved | void Drilling.Common.Interface.CPicoMotorService.CancelMotion(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:636 |
-| 498 | IsMoveCommand | resolved | bool Drilling.Common.Interface.CPicoMotorService.IsMoveCommand(Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:647 |
-| 498 | ValidateSimulationMove | resolved | bool Drilling.Common.Interface.CPicoMotorService.ValidateSimulationMove(int, out Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:652 |
-| 505 | ExecuteSimulationPositionMove | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CPicoMotorService.ExecuteSimulationPositionMove(int, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double, System.Threading.CancellationToken) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:901 |
-| 509 | ExecuteSimulation | resolved | void Drilling.Common.Interface.CPicoMotorService.ExecuteSimulation(int, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:862 |
-| 512 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:2964 |
-| 515 | Task.Run | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Run(System.Action, System.Threading.CancellationToken) |
-| 516 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:2964 |
-| 520 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:2964 |
-| 524 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:978 |
-| 524 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416 |
-| 525 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:2964 |
+| 475 | Math.Clamp | resolved | int System.Math.Clamp(int, int, int) |
+| 485 | CPicoMotor.MillimeterToStep | resolved | long Drilling.Common.Interface.CPicoMotor.MillimeterToStep(double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31 |
+| 488 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 494 | CancelAllMove | resolved | void Drilling.Common.Interface.CPicoMotorService.CancelAllMove(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:640 |
+| 495 | CancelMotion | resolved | void Drilling.Common.Interface.CPicoMotorService.CancelMotion(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:649 |
+| 499 | CancelMotion | resolved | void Drilling.Common.Interface.CPicoMotorService.CancelMotion(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:649 |
+| 504 | IsMoveCommand | resolved | bool Drilling.Common.Interface.CPicoMotorService.IsMoveCommand(Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:660 |
+| 504 | ValidateSimulationMove | resolved | bool Drilling.Common.Interface.CPicoMotorService.ValidateSimulationMove(int, out Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:665 |
+| 511 | ExecuteSimulationPositionMove | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CPicoMotorService.ExecuteSimulationPositionMove(int, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double, System.Threading.CancellationToken) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:911 |
+| 515 | ExecuteSimulation | resolved | void Drilling.Common.Interface.CPicoMotorService.ExecuteSimulation(int, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:872 |
+| 518 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 523 | Refresh | resolved | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS> Drilling.Common.Interface.CPicoMotorService.Refresh(int, bool, System.Threading.CancellationToken) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:425 |
+| 525 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 525 | status.LastError.ToString().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 525 | status.LastError.ToString | resolved · 동적 구현 선택 가능 | string System.Enum.ToString() |
+| 528 | Task.Run | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Run(System.Action, System.Threading.CancellationToken) |
+| 529 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 533 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 537 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988 |
+| 537 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
+| 538 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 469 | assignment | 값을 대상에 대입합니다: motorNo = Math.Clamp(motorNo, 1, 4) |
-| 469 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(motorNo, 1, 4) |
-| 475 | try | 예외 처리 범위입니다: try |
-| 477 | if | 조건에 따라 분기합니다: if (command is EN_PICO_MOTOR_COMMAND.SetVelocity or EN_PICO_MOTOR_COMMAND.SetAcceleration) |
-| 479 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.MillimeterToStep(parameter) |
-| 479 | local-declaration | 지역 변수를 선언합니다: var stepValue = CPicoMotor.MillimeterToStep(parameter); |
-| 479 | variable-initializer | 변수의 초기값을 지정합니다: stepValue = CPicoMotor.MillimeterToStep(parameter) |
-| 480 | if | 조건에 따라 분기합니다: if (parameter < 0.0 &#124;&#124; stepValue > int.MaxValue) |
-| 482 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, $"PICO_MOTOR {command} value is out of range.") |
-| 482 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(false, $"PICO_MOTOR {command} value is out of range."); |
-| 486 | if | 조건에 따라 분기합니다: if (command == EN_PICO_MOTOR_COMMAND.AllMotorStop) |
-| 488 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelAllMove(number) |
-| 489 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelMotion(number) |
-| 491 | else | 앞 조건이 거짓인 경로입니다: else |
-| 491 | if | 조건에 따라 분기합니다: if (command == EN_PICO_MOTOR_COMMAND.StopMotion) |
-| 493 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelMotion(number) |
-| 496 | if | 조건에 따라 분기합니다: if (simulation) |
-| 498 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsMoveCommand(command) |
-| 498 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateSimulationMove(number, out var validationError) |
-| 498 | if | 조건에 따라 분기합니다: if (IsMoveCommand(command) && !ValidateSimulationMove(number, out var validationError)) |
-| 500 | return | 호출자에게 값 또는 제어를 반환합니다: return validationError; |
-| 503 | if | 조건에 따라 분기합니다: if (command is EN_PICO_MOTOR_COMMAND.Home or EN_PICO_MOTOR_COMMAND.MoveRelativeNegative or EN_PICO_MOTOR_COMMAND.MoveRelativePositive or EN_PICO_MOTOR_COMMAND.MoveAbsolute) |
-| 505 | await | 비동기 완료를 기다립니다: await ExecuteSimulationPositionMove(number, command, motorNo, parameter, cancellationToken) |
-| 505 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteSimulationPositionMove(number, command, motorNo, parameter, cancellationToken) |
-| 507 | else | 앞 조건이 거짓인 경로입니다: else |
-| 509 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteSimulation(number, command, motorNo, parameter) |
-| 512 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(true, $"SIM:PICO_MOTOR:{command}:MOTOR={motorNo}:VALUE={parameter:0.###}") |
-| 512 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(true, $"SIM:PICO_MOTOR:{command}:MOTOR={motorNo}:VALUE={parameter:0.###}"); |
-| 515 | await | 비동기 완료를 기다립니다: await Task.Run(ExecuteLiveCallback, cancellationToken) |
-| 515 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(ExecuteLiveCallback, cancellationToken) |
-| 516 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(true, $"PICO_MOTOR {command} OK. MOTOR={motorNo}") |
-| 516 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(true, $"PICO_MOTOR {command} OK. MOTOR={motorNo}"); |
-| 518 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) |
-| 520 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR command canceled.") |
-| 520 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR command canceled."); |
-| 522 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
-| 524 | assignment | 값을 대상에 대입합니다: CommOk = false |
-| 524 | assignment | 값을 대상에 대입합니다: LastError = EN_PICO_MOTOR_ERROR.Error |
-| 524 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
-| 524 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, GetStatus(number)with { CommOk = false, LastError = EN_PICO_MOTOR_ERROR.Error, UpdatedAt = DateTimeOffset.Now }) |
-| 524 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
-| 525 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, $"PICO_MOTOR {command} failed: {ex.Message}") |
-| 525 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(false, $"PICO_MOTOR {command} failed: {ex.Message}"); |
+| 475 | assignment | 값을 대상에 대입합니다: motorNo = Math.Clamp(motorNo, 1, 4) |
+| 475 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(motorNo, 1, 4) |
+| 481 | try | 예외 처리 범위입니다: try |
+| 483 | if | 조건에 따라 분기합니다: if (command is EN_PICO_MOTOR_COMMAND.SetVelocity or EN_PICO_MOTOR_COMMAND.SetAcceleration) |
+| 485 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.MillimeterToStep(parameter) |
+| 485 | local-declaration | 지역 변수를 선언합니다: var stepValue = CPicoMotor.MillimeterToStep(parameter); |
+| 485 | variable-initializer | 변수의 초기값을 지정합니다: stepValue = CPicoMotor.MillimeterToStep(parameter) |
+| 486 | if | 조건에 따라 분기합니다: if (parameter < 0.0 &#124;&#124; stepValue > int.MaxValue) |
+| 488 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, $"PICO_MOTOR {command} value is out of range.") |
+| 488 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(false, $"PICO_MOTOR {command} value is out of range."); |
+| 492 | if | 조건에 따라 분기합니다: if (command == EN_PICO_MOTOR_COMMAND.AllMotorStop) |
+| 494 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelAllMove(number) |
+| 495 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelMotion(number) |
+| 497 | else | 앞 조건이 거짓인 경로입니다: else |
+| 497 | if | 조건에 따라 분기합니다: if (command == EN_PICO_MOTOR_COMMAND.StopMotion) |
+| 499 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelMotion(number) |
+| 502 | if | 조건에 따라 분기합니다: if (simulation) |
+| 504 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsMoveCommand(command) |
+| 504 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateSimulationMove(number, out var validationError) |
+| 504 | if | 조건에 따라 분기합니다: if (IsMoveCommand(command) && !ValidateSimulationMove(number, out var validationError)) |
+| 506 | return | 호출자에게 값 또는 제어를 반환합니다: return validationError; |
+| 509 | if | 조건에 따라 분기합니다: if (command is EN_PICO_MOTOR_COMMAND.Home or EN_PICO_MOTOR_COMMAND.MoveRelativeNegative or EN_PICO_MOTOR_COMMAND.MoveRelativePositive or EN_PICO_MOTOR_COMMAND.MoveAbsolute) |
+| 511 | await | 비동기 완료를 기다립니다: await ExecuteSimulationPositionMove(number, command, motorNo, parameter, cancellationToken) |
+| 511 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteSimulationPositionMove(number, command, motorNo, parameter, cancellationToken) |
+| 513 | else | 앞 조건이 거짓인 경로입니다: else |
+| 515 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteSimulation(number, command, motorNo, parameter) |
+| 518 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(true, $"SIM:PICO_MOTOR:{command}:MOTOR={motorNo}:VALUE={parameter:0.###}") |
+| 518 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(true, $"SIM:PICO_MOTOR:{command}:MOTOR={motorNo}:VALUE={parameter:0.###}"); |
+| 521 | if | 조건에 따라 분기합니다: if (command == EN_PICO_MOTOR_COMMAND.Refresh) |
+| 523 | await | 비동기 완료를 기다립니다: await Refresh(number, false, cancellationToken) |
+| 523 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh(number, false, cancellationToken) |
+| 523 | local-declaration | 지역 변수를 선언합니다: var status = await Refresh(number, false, cancellationToken); |
+| 523 | variable-initializer | 변수의 초기값을 지정합니다: status = await Refresh(number, false, cancellationToken) |
+| 524 | if | 조건에 따라 분기합니다: if (!status.CommOk) |
+| 525 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, $"PICO_MOTOR {command}: {status.LastError.ToString().ToUpperInvariant()}") |
+| 525 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: status.LastError.ToString().ToUpperInvariant() |
+| 525 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: status.LastError.ToString() |
+| 525 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(false, $"PICO_MOTOR {command}: {status.LastError.ToString().ToUpperInvariant()}"); |
+| 527 | else | 앞 조건이 거짓인 경로입니다: else |
+| 528 | await | 비동기 완료를 기다립니다: await Task.Run(ExecuteLiveCallback, cancellationToken) |
+| 528 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(ExecuteLiveCallback, cancellationToken) |
+| 529 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(true, $"PICO_MOTOR {command} OK. MOTOR={motorNo}") |
+| 529 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(true, $"PICO_MOTOR {command} OK. MOTOR={motorNo}"); |
+| 531 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) |
+| 533 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR command canceled.") |
+| 533 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR command canceled."); |
+| 535 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
+| 537 | assignment | 값을 대상에 대입합니다: CommOk = false |
+| 537 | assignment | 값을 대상에 대입합니다: LastError = EN_PICO_MOTOR_ERROR.Error |
+| 537 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
+| 537 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, GetStatus(number)with { CommOk = false, LastError = EN_PICO_MOTOR_ERROR.Error, UpdatedAt = DateTimeOffset.Now }) |
+| 537 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
+| 538 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, $"PICO_MOTOR {command} failed: {ex.Message}") |
+| 538 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(false, $"PICO_MOTOR {command} failed: {ex.Message}"); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Execute"]
- N0["L475 try"]
+ N0["L481 try"]
  M -->|포함| N0
- N1["L477 if"]
+ N1["L483 if"]
  N0 -->|포함| N1
- N2["L480 if"]
+ N2["L486 if"]
  N1 -->|포함| N2
- N3["L486 if"]
+ N3["L492 if"]
  N0 -->|포함| N3
- N4["L491 else"]
+ N4["L497 else"]
  N3 -->|포함| N4
- N5["L491 if"]
+ N5["L497 if"]
  N3 -->|포함| N5
- N6["L496 if"]
+ N6["L502 if"]
  N0 -->|포함| N6
- N7["L498 if"]
+ N7["L504 if"]
  N6 -->|포함| N7
- N8["L503 if"]
+ N8["L509 if"]
  N6 -->|포함| N8
- N9["L507 else"]
+ N9["L513 else"]
  N8 -->|포함| N9
- N10["L518 catch"]
+ N10["L521 if"]
  N0 -->|포함| N10
- N11["L522 catch"]
- N0 -->|포함| N11
+ N11["L524 if"]
+ N10 -->|포함| N11
+ N12["L527 else"]
+ N10 -->|포함| N12
+ N13["L531 catch"]
+ N0 -->|포함| N13
+ N14["L535 catch"]
+ N0 -->|포함| N14
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ExecuteLiveCallback` · L470–473
+### LocalFunctionStatement `ExecuteLiveCallback` · L476–479
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:470–473](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L470-L473)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:476–479](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L476-L479)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void ExecuteLiveCallback() |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -3244,26 +3300,26 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 472 | ExecuteLive | resolved | void Drilling.Common.Interface.CPicoMotorService.ExecuteLive(int, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:790 |
+| 478 | ExecuteLive | resolved | void Drilling.Common.Interface.CPicoMotorService.ExecuteLive(int, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:803 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 472 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteLive(number, command, motorNo, parameter) |
+| 478 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteLive(number, command, motorNo, parameter) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteAllMove` · L529–625
+### MethodDeclaration `ExecuteAllMove` · L542–638
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:529–625](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L529-L625)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:542–638](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L542-L638)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT> Drilling.Common.Interface.CPicoMotorService.ExecuteAllMove(int, bool, System.Collections.Generic.IReadOnlyCollection<int>, double, int, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, async |
 | 반환/값 타입 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT> |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -3280,193 +3336,193 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1618–1618](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/CInterfaceManager.cs#L1618-L1618) | _picoMotorService.ExecuteAllMove | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1680–1680](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L1680-L1680) | _picoMotorService.ExecuteAllMove | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 541 | motorNos.Where(ShouldIncludeItem).Distinct().OrderBy(SelectValue).ToArray | resolved | int[] System.Collections.Generic.IEnumerable<int>.ToArray<int>() |
-| 541 | motorNos.Where(ShouldIncludeItem).Distinct().OrderBy | resolved | System.Linq.IOrderedEnumerable<int> System.Collections.Generic.IEnumerable<int>.OrderBy<int, int>(System.Func<int, int>) |
-| 541 | motorNos.Where(ShouldIncludeItem).Distinct | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Distinct<int>() |
-| 541 | motorNos.Where | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Where<int>(System.Func<int, bool>) |
-| 544 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:2964 |
-| 549 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:2964 |
-| 552 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416 |
-| 555 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:2964 |
-| 558 | ValidateSimulationMove | resolved | bool Drilling.Common.Interface.CPicoMotorService.ValidateSimulationMove(int, out Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:652 |
-| 563 | CancelAllMove | resolved | void Drilling.Common.Interface.CPicoMotorService.CancelAllMove(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:627 |
-| 564 | CancellationTokenSource.CreateLinkedTokenSource | resolved | System.Threading.CancellationTokenSource System.Threading.CancellationTokenSource.CreateLinkedTokenSource(System.Threading.CancellationToken) |
-| 570 | Math.Clamp | resolved | int System.Math.Clamp(int, int, int) |
-| 571 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:978 |
-| 576 | linked.Token.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 579 | SimulateAllMotorMoveByDelta | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CPicoMotorService.SimulateAllMotorMoveByDelta(int, System.Collections.Generic.IReadOnlyList<int>, double, System.Threading.CancellationToken) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:677 |
-| 583 | GetSession | resolved | Drilling.Common.Interface.CPicoMotorCommandSession Drilling.Common.Interface.CPicoMotorService.GetSession(int, bool) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:962 |
-| 584 | CPicoMotor.MillimeterToStep | resolved | long Drilling.Common.Interface.CPicoMotor.MillimeterToStep(double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31 |
-| 594 | Task.Run | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Run(System.Action, System.Threading.CancellationToken) |
-| 595 | WaitAllMotorsDone | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CPicoMotorService.WaitAllMotorsDone(Drilling.Common.Interface.CPicoMotorCommandSession, System.Collections.Generic.IReadOnlyList<int>, System.Threading.CancellationToken) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:723 |
-| 596 | Refresh | resolved | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS> Drilling.Common.Interface.CPicoMotorService.Refresh(int, bool, System.Threading.CancellationToken) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:424 |
-| 599 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:978 |
-| 599 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416 |
-| 602 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:2964 |
-| 606 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:978 |
-| 606 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416 |
-| 607 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:2964 |
-| 611 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:978 |
-| 611 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416 |
-| 612 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:2964 |
-| 618 | _allMoveTokens.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.TryGetValue(int, out System.Threading.CancellationTokenSource) |
-| 618 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
-| 620 | _allMoveTokens.Remove | resolved | bool System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.Remove(int) |
-| 621 | token.Dispose | resolved | void System.Threading.CancellationTokenSource.Dispose() |
+| 554 | motorNos.Where(ShouldIncludeItem).Distinct().OrderBy(SelectValue).ToArray | resolved | int[] System.Collections.Generic.IEnumerable<int>.ToArray<int>() |
+| 554 | motorNos.Where(ShouldIncludeItem).Distinct().OrderBy | resolved | System.Linq.IOrderedEnumerable<int> System.Collections.Generic.IEnumerable<int>.OrderBy<int, int>(System.Func<int, int>) |
+| 554 | motorNos.Where(ShouldIncludeItem).Distinct | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Distinct<int>() |
+| 554 | motorNos.Where | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Where<int>(System.Func<int, bool>) |
+| 557 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 562 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 565 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
+| 568 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 571 | ValidateSimulationMove | resolved | bool Drilling.Common.Interface.CPicoMotorService.ValidateSimulationMove(int, out Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:665 |
+| 576 | CancelAllMove | resolved | void Drilling.Common.Interface.CPicoMotorService.CancelAllMove(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:640 |
+| 577 | CancellationTokenSource.CreateLinkedTokenSource | resolved | System.Threading.CancellationTokenSource System.Threading.CancellationTokenSource.CreateLinkedTokenSource(System.Threading.CancellationToken) |
+| 583 | Math.Clamp | resolved | int System.Math.Clamp(int, int, int) |
+| 584 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988 |
+| 589 | linked.Token.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 592 | SimulateAllMotorMoveByDelta | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CPicoMotorService.SimulateAllMotorMoveByDelta(int, System.Collections.Generic.IReadOnlyList<int>, double, System.Threading.CancellationToken) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:690 |
+| 596 | GetSession | resolved | Drilling.Common.Interface.CPicoMotorCommandSession Drilling.Common.Interface.CPicoMotorService.GetSession(int, bool) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:972 |
+| 597 | CPicoMotor.MillimeterToStep | resolved | long Drilling.Common.Interface.CPicoMotor.MillimeterToStep(double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31 |
+| 607 | Task.Run | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Run(System.Action, System.Threading.CancellationToken) |
+| 608 | WaitAllMotorsDone | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CPicoMotorService.WaitAllMotorsDone(Drilling.Common.Interface.CPicoMotorCommandSession, System.Collections.Generic.IReadOnlyList<int>, System.Threading.CancellationToken) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:736 |
+| 609 | Refresh | resolved | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS> Drilling.Common.Interface.CPicoMotorService.Refresh(int, bool, System.Threading.CancellationToken) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:425 |
+| 612 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988 |
+| 612 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
+| 615 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 619 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988 |
+| 619 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
+| 620 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 624 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988 |
+| 624 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
+| 625 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 631 | _allMoveTokens.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.TryGetValue(int, out System.Threading.CancellationTokenSource) |
+| 631 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
+| 633 | _allMoveTokens.Remove | resolved | bool System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.Remove(int) |
+| 634 | token.Dispose | resolved | void System.Threading.CancellationTokenSource.Dispose() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 541 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: motorNos.Where(ShouldIncludeItem).Distinct().OrderBy(SelectValue).ToArray() |
-| 541 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: motorNos.Where(ShouldIncludeItem).Distinct().OrderBy(SelectValue) |
-| 541 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: motorNos.Where(ShouldIncludeItem).Distinct() |
-| 541 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: motorNos.Where(ShouldIncludeItem) |
-| 541 | local-declaration | 지역 변수를 선언합니다: var motors = motorNos.Where(ShouldIncludeItem).Distinct().OrderBy(SelectValue).ToArray(); |
-| 541 | variable-initializer | 변수의 초기값을 지정합니다: motors = motorNos.Where(ShouldIncludeItem).Distinct().OrderBy(SelectValue).ToArray() |
-| 542 | if | 조건에 따라 분기합니다: if (motors.Length == 0) |
-| 544 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR all move requires at least one selected motor.") |
-| 544 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR all move requires at least one selected motor."); |
-| 547 | if | 조건에 따라 분기합니다: if (count <= 0) |
-| 549 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR all move count must be greater than zero.") |
-| 549 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR all move count must be greater than zero."); |
-| 552 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
-| 552 | local-declaration | 지역 변수를 선언합니다: var before = GetStatus(number); |
-| 552 | variable-initializer | 변수의 초기값을 지정합니다: before = GetStatus(number) |
-| 553 | if | 조건에 따라 분기합니다: if (!before.IsConnected) |
-| 555 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR is disconnected. Connect first.") |
-| 555 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR is disconnected. Connect first."); |
-| 558 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateSimulationMove(number, out var validationError) |
-| 558 | if | 조건에 따라 분기합니다: if (simulation && !ValidateSimulationMove(number, out var validationError)) |
-| 560 | return | 호출자에게 값 또는 제어를 반환합니다: return validationError; |
-| 563 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelAllMove(number) |
-| 564 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancellationTokenSource.CreateLinkedTokenSource(cancellationToken) |
-| 564 | local-declaration | 지역 변수를 선언합니다: var linked = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken); |
-| 564 | variable-initializer | 변수의 초기값을 지정합니다: linked = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken) |
-| 565 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
-| 567 | assignment | 값을 대상에 대입합니다: _allMoveTokens[number] = linked |
-| 570 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(before.SelectedMotorNo, 1, 4) |
-| 570 | local-declaration | 지역 변수를 선언합니다: var selectedMotorNo = Math.Clamp(before.SelectedMotorNo, 1, 4); |
-| 570 | variable-initializer | 변수의 초기값을 지정합니다: selectedMotorNo = Math.Clamp(before.SelectedMotorNo, 1, 4) |
-| 571 | assignment | 값을 대상에 대입합니다: SelectedMotorNo = selectedMotorNo |
-| 571 | assignment | 값을 대상에 대입합니다: MotionState = "ALL MOVE" |
-| 571 | assignment | 값을 대상에 대입합니다: AllMoveCurrentCount = 0 |
-| 571 | assignment | 값을 대상에 대입합니다: AllMoveSetCount = count |
-| 571 | assignment | 값을 대상에 대입합니다: AllMovePosition = positionMm |
-| 571 | assignment | 값을 대상에 대입합니다: CommOk = true |
-| 571 | assignment | 값을 대상에 대입합니다: LastError = EN_PICO_MOTOR_ERROR.Ok |
-| 571 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
-| 571 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, before with { SelectedMotorNo = selectedMotorNo, MotionState = "ALL MOVE", AllMoveCurrentCount = 0, AllMoveSetCount = count, AllMovePosition = positionMm, CommOk = true, LastError = EN_PICO_MOTOR_ERROR.… |
-| 572 | try | 예외 처리 범위입니다: try |
-| 574 | variable-initializer | 변수의 초기값을 지정합니다: current = 1 |
-| 574 | for | 초기화·조건·증감이 있는 반복입니다: for (var current = 1; current <= count; current++) |
-| 576 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: linked.Token.ThrowIfCancellationRequested() |
-| 577 | if | 조건에 따라 분기합니다: if (simulation) |
-| 579 | await | 비동기 완료를 기다립니다: await SimulateAllMotorMoveByDelta(number, motors, positionMm, linked.Token) |
-| 579 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SimulateAllMotorMoveByDelta(number, motors, positionMm, linked.Token) |
-| 581 | else | 앞 조건이 거짓인 경로입니다: else |
-| 583 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSession(number, requireConnected: true) |
-| 583 | local-declaration | 지역 변수를 선언합니다: var session = GetSession(number, requireConnected: true); |
-| 583 | variable-initializer | 변수의 초기값을 지정합니다: session = GetSession(number, requireConnected: true) |
-| 584 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.MillimeterToStep(positionMm) |
-| 584 | local-declaration | 지역 변수를 선언합니다: var moveStep = CPicoMotor.MillimeterToStep(positionMm); |
-| 584 | variable-initializer | 변수의 초기값을 지정합니다: moveStep = CPicoMotor.MillimeterToStep(positionMm) |
-| 594 | await | 비동기 완료를 기다립니다: await Task.Run(GeneratedMoveCallback, linked.Token) |
-| 594 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(GeneratedMoveCallback, linked.Token) |
-| 595 | await | 비동기 완료를 기다립니다: await WaitAllMotorsDone(session, motors, linked.Token) |
-| 595 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitAllMotorsDone(session, motors, linked.Token) |
-| 596 | await | 비동기 완료를 기다립니다: await Refresh(number, false, linked.Token) |
-| 596 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh(number, false, linked.Token) |
-| 599 | assignment | 값을 대상에 대입합니다: SelectedMotorNo = selectedMotorNo |
-| 599 | assignment | 값을 대상에 대입합니다: MotionState = current == count ? "IDLE" : "ALL MOVE" |
-| 599 | assignment | 값을 대상에 대입합니다: AllMoveCurrentCount = current |
-| 599 | assignment | 값을 대상에 대입합니다: AllMoveSetCount = count |
-| 599 | assignment | 값을 대상에 대입합니다: AllMovePosition = positionMm |
-| 599 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
-| 599 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, GetStatus(number)with { SelectedMotorNo = selectedMotorNo, MotionState = current == count ? "IDLE" : "ALL MOVE", AllMoveCurrentCount = current, AllMoveSetCount = count, AllMovePosition = positionMm, Upd… |
-| 599 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
-| 599 | conditional-expression | 조건에 따라 결과식을 선택합니다: current == count ? "IDLE" : "ALL MOVE" |
-| 602 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(true, "PICO_MOTOR all move completed.") |
-| 602 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(true, "PICO_MOTOR all move completed."); |
-| 604 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) |
-| 606 | assignment | 값을 대상에 대입합니다: SelectedMotorNo = selectedMotorNo |
-| 606 | assignment | 값을 대상에 대입합니다: MotionState = "IDLE" |
-| 606 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
-| 606 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, GetStatus(number)with { SelectedMotorNo = selectedMotorNo, MotionState = "IDLE", UpdatedAt = DateTimeOffset.Now }) |
-| 606 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
-| 607 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(true, "PICO_MOTOR all move stopped.") |
-| 607 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(true, "PICO_MOTOR all move stopped."); |
-| 609 | catch | 지정 예외를 처리합니다: catch (TimeoutException ex) |
-| 611 | assignment | 값을 대상에 대입합니다: SelectedMotorNo = selectedMotorNo |
-| 611 | assignment | 값을 대상에 대입합니다: MotionState = "IDLE" |
-| 611 | assignment | 값을 대상에 대입합니다: CommOk = false |
-| 611 | assignment | 값을 대상에 대입합니다: LastError = EN_PICO_MOTOR_ERROR.Timeout |
-| 611 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
-| 611 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, GetStatus(number)with { SelectedMotorNo = selectedMotorNo, MotionState = "IDLE", CommOk = false, LastError = EN_PICO_MOTOR_ERROR.Timeout, UpdatedAt = DateTimeOffset.Now }) |
-| 611 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
-| 612 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, ex.Message) |
-| 612 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(false, ex.Message); |
-| 614 | finally | 종료 정리 구간입니다: finally |
-| 616 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
-| 618 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _allMoveTokens.TryGetValue(number, out var token) |
-| 618 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(token, linked) |
-| 618 | if | 조건에 따라 분기합니다: if (_allMoveTokens.TryGetValue(number, out var token) && ReferenceEquals(token, linked)) |
-| 620 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _allMoveTokens.Remove(number) |
-| 621 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: token.Dispose() |
+| 554 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: motorNos.Where(ShouldIncludeItem).Distinct().OrderBy(SelectValue).ToArray() |
+| 554 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: motorNos.Where(ShouldIncludeItem).Distinct().OrderBy(SelectValue) |
+| 554 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: motorNos.Where(ShouldIncludeItem).Distinct() |
+| 554 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: motorNos.Where(ShouldIncludeItem) |
+| 554 | local-declaration | 지역 변수를 선언합니다: var motors = motorNos.Where(ShouldIncludeItem).Distinct().OrderBy(SelectValue).ToArray(); |
+| 554 | variable-initializer | 변수의 초기값을 지정합니다: motors = motorNos.Where(ShouldIncludeItem).Distinct().OrderBy(SelectValue).ToArray() |
+| 555 | if | 조건에 따라 분기합니다: if (motors.Length == 0) |
+| 557 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR all move requires at least one selected motor.") |
+| 557 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR all move requires at least one selected motor."); |
+| 560 | if | 조건에 따라 분기합니다: if (count <= 0) |
+| 562 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR all move count must be greater than zero.") |
+| 562 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR all move count must be greater than zero."); |
+| 565 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
+| 565 | local-declaration | 지역 변수를 선언합니다: var before = GetStatus(number); |
+| 565 | variable-initializer | 변수의 초기값을 지정합니다: before = GetStatus(number) |
+| 566 | if | 조건에 따라 분기합니다: if (!before.IsConnected) |
+| 568 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR is disconnected. Connect first.") |
+| 568 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR is disconnected. Connect first."); |
+| 571 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateSimulationMove(number, out var validationError) |
+| 571 | if | 조건에 따라 분기합니다: if (simulation && !ValidateSimulationMove(number, out var validationError)) |
+| 573 | return | 호출자에게 값 또는 제어를 반환합니다: return validationError; |
+| 576 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelAllMove(number) |
+| 577 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancellationTokenSource.CreateLinkedTokenSource(cancellationToken) |
+| 577 | local-declaration | 지역 변수를 선언합니다: var linked = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken); |
+| 577 | variable-initializer | 변수의 초기값을 지정합니다: linked = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken) |
+| 578 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
+| 580 | assignment | 값을 대상에 대입합니다: _allMoveTokens[number] = linked |
+| 583 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(before.SelectedMotorNo, 1, 4) |
+| 583 | local-declaration | 지역 변수를 선언합니다: var selectedMotorNo = Math.Clamp(before.SelectedMotorNo, 1, 4); |
+| 583 | variable-initializer | 변수의 초기값을 지정합니다: selectedMotorNo = Math.Clamp(before.SelectedMotorNo, 1, 4) |
+| 584 | assignment | 값을 대상에 대입합니다: SelectedMotorNo = selectedMotorNo |
+| 584 | assignment | 값을 대상에 대입합니다: MotionState = "ALL MOVE" |
+| 584 | assignment | 값을 대상에 대입합니다: AllMoveCurrentCount = 0 |
+| 584 | assignment | 값을 대상에 대입합니다: AllMoveSetCount = count |
+| 584 | assignment | 값을 대상에 대입합니다: AllMovePosition = positionMm |
+| 584 | assignment | 값을 대상에 대입합니다: CommOk = true |
+| 584 | assignment | 값을 대상에 대입합니다: LastError = EN_PICO_MOTOR_ERROR.Ok |
+| 584 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
+| 584 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, before with { SelectedMotorNo = selectedMotorNo, MotionState = "ALL MOVE", AllMoveCurrentCount = 0, AllMoveSetCount = count, AllMovePosition = positionMm, CommOk = true, LastError = EN_PICO_MOTOR_ERROR.… |
+| 585 | try | 예외 처리 범위입니다: try |
+| 587 | variable-initializer | 변수의 초기값을 지정합니다: current = 1 |
+| 587 | for | 초기화·조건·증감이 있는 반복입니다: for (var current = 1; current <= count; current++) |
+| 589 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: linked.Token.ThrowIfCancellationRequested() |
+| 590 | if | 조건에 따라 분기합니다: if (simulation) |
+| 592 | await | 비동기 완료를 기다립니다: await SimulateAllMotorMoveByDelta(number, motors, positionMm, linked.Token) |
+| 592 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SimulateAllMotorMoveByDelta(number, motors, positionMm, linked.Token) |
+| 594 | else | 앞 조건이 거짓인 경로입니다: else |
+| 596 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSession(number, requireConnected: true) |
+| 596 | local-declaration | 지역 변수를 선언합니다: var session = GetSession(number, requireConnected: true); |
+| 596 | variable-initializer | 변수의 초기값을 지정합니다: session = GetSession(number, requireConnected: true) |
+| 597 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.MillimeterToStep(positionMm) |
+| 597 | local-declaration | 지역 변수를 선언합니다: var moveStep = CPicoMotor.MillimeterToStep(positionMm); |
+| 597 | variable-initializer | 변수의 초기값을 지정합니다: moveStep = CPicoMotor.MillimeterToStep(positionMm) |
+| 607 | await | 비동기 완료를 기다립니다: await Task.Run(GeneratedMoveCallback, linked.Token) |
+| 607 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(GeneratedMoveCallback, linked.Token) |
+| 608 | await | 비동기 완료를 기다립니다: await WaitAllMotorsDone(session, motors, linked.Token) |
+| 608 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitAllMotorsDone(session, motors, linked.Token) |
+| 609 | await | 비동기 완료를 기다립니다: await Refresh(number, false, linked.Token) |
+| 609 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh(number, false, linked.Token) |
+| 612 | assignment | 값을 대상에 대입합니다: SelectedMotorNo = selectedMotorNo |
+| 612 | assignment | 값을 대상에 대입합니다: MotionState = current == count ? "IDLE" : "ALL MOVE" |
+| 612 | assignment | 값을 대상에 대입합니다: AllMoveCurrentCount = current |
+| 612 | assignment | 값을 대상에 대입합니다: AllMoveSetCount = count |
+| 612 | assignment | 값을 대상에 대입합니다: AllMovePosition = positionMm |
+| 612 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
+| 612 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, GetStatus(number)with { SelectedMotorNo = selectedMotorNo, MotionState = current == count ? "IDLE" : "ALL MOVE", AllMoveCurrentCount = current, AllMoveSetCount = count, AllMovePosition = positionMm, Upd… |
+| 612 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
+| 612 | conditional-expression | 조건에 따라 결과식을 선택합니다: current == count ? "IDLE" : "ALL MOVE" |
+| 615 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(true, "PICO_MOTOR all move completed.") |
+| 615 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(true, "PICO_MOTOR all move completed."); |
+| 617 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) |
+| 619 | assignment | 값을 대상에 대입합니다: SelectedMotorNo = selectedMotorNo |
+| 619 | assignment | 값을 대상에 대입합니다: MotionState = "IDLE" |
+| 619 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
+| 619 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, GetStatus(number)with { SelectedMotorNo = selectedMotorNo, MotionState = "IDLE", UpdatedAt = DateTimeOffset.Now }) |
+| 619 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
+| 620 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(true, "PICO_MOTOR all move stopped.") |
+| 620 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(true, "PICO_MOTOR all move stopped."); |
+| 622 | catch | 지정 예외를 처리합니다: catch (TimeoutException ex) |
+| 624 | assignment | 값을 대상에 대입합니다: SelectedMotorNo = selectedMotorNo |
+| 624 | assignment | 값을 대상에 대입합니다: MotionState = "IDLE" |
+| 624 | assignment | 값을 대상에 대입합니다: CommOk = false |
+| 624 | assignment | 값을 대상에 대입합니다: LastError = EN_PICO_MOTOR_ERROR.Timeout |
+| 624 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
+| 624 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, GetStatus(number)with { SelectedMotorNo = selectedMotorNo, MotionState = "IDLE", CommOk = false, LastError = EN_PICO_MOTOR_ERROR.Timeout, UpdatedAt = DateTimeOffset.Now }) |
+| 624 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
+| 625 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, ex.Message) |
+| 625 | return | 호출자에게 값 또는 제어를 반환합니다: return new ST_DEVICE_COMMAND_RESULT(false, ex.Message); |
+| 627 | finally | 종료 정리 구간입니다: finally |
+| 629 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
+| 631 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _allMoveTokens.TryGetValue(number, out var token) |
+| 631 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(token, linked) |
+| 631 | if | 조건에 따라 분기합니다: if (_allMoveTokens.TryGetValue(number, out var token) && ReferenceEquals(token, linked)) |
+| 633 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _allMoveTokens.Remove(number) |
+| 634 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: token.Dispose() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteAllMove"]
- N0["L542 if"]
+ N0["L555 if"]
  M -->|포함| N0
- N1["L547 if"]
+ N1["L560 if"]
  M -->|포함| N1
- N2["L553 if"]
+ N2["L566 if"]
  M -->|포함| N2
- N3["L558 if"]
+ N3["L571 if"]
  M -->|포함| N3
- N4["L565 lock"]
+ N4["L578 lock"]
  M -->|포함| N4
- N5["L572 try"]
+ N5["L585 try"]
  M -->|포함| N5
- N6["L574 for"]
+ N6["L587 for"]
  N5 -->|포함| N6
- N7["L577 if"]
+ N7["L590 if"]
  N6 -->|포함| N7
- N8["L581 else"]
+ N8["L594 else"]
  N7 -->|포함| N8
- N9["L604 catch"]
+ N9["L617 catch"]
  N5 -->|포함| N9
- N10["L609 catch"]
+ N10["L622 catch"]
  N5 -->|포함| N10
- N11["L614 finally"]
+ N11["L627 finally"]
  N5 -->|포함| N11
- N12["L616 lock"]
+ N12["L629 lock"]
  N11 -->|포함| N12
- N13["L618 if"]
+ N13["L631 if"]
  N12 -->|포함| N13
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ShouldIncludeItem` · L531–534
+### LocalFunctionStatement `ShouldIncludeItem` · L544–547
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:531–534](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L531-L534)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:544–547](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L544-L547)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool ShouldIncludeItem(int) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -3480,20 +3536,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 533 | return | 호출자에게 값 또는 제어를 반환합니다: return value is >= 1 and <= 4; |
+| 546 | return | 호출자에게 값 또는 제어를 반환합니다: return value is >= 1 and <= 4; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectValue` · L536–539
+### LocalFunctionStatement `SelectValue` · L549–552
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:536–539](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L536-L539)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:549–552](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L549-L552)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int SelectValue(int) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -3507,20 +3563,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 538 | return | 호출자에게 값 또는 제어를 반환합니다: return value; |
+| 551 | return | 호출자에게 값 또는 제어를 반환합니다: return value; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `GeneratedMoveCallback` · L585–592
+### LocalFunctionStatement `GeneratedMoveCallback` · L598–605
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:585–592](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L585-L592)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:598–605](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L598-L605)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void GeneratedMoveCallback() |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -3528,38 +3584,38 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 589 | linked.Token.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 590 | session.RelativeMove | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.RelativeMove(int, long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:346 |
+| 602 | linked.Token.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 603 | session.RelativeMove | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.RelativeMove(int, long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:347 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 587 | foreach | 컬렉션 요소를 순회합니다: foreach (var motorNo in motors) |
-| 589 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: linked.Token.ThrowIfCancellationRequested() |
-| 590 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.RelativeMove(motorNo, moveStep) |
+| 600 | foreach | 컬렉션 요소를 순회합니다: foreach (var motorNo in motors) |
+| 602 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: linked.Token.ThrowIfCancellationRequested() |
+| 603 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.RelativeMove(motorNo, moveStep) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["GeneratedMoveCallback"]
- N0["L587 foreach"]
+ N0["L600 foreach"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CancelAllMove` · L627–634
+### MethodDeclaration `CancelAllMove` · L640–647
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:627–634](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L627-L634)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:640–647](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L640-L647)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorService.CancelAllMove(int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -3571,49 +3627,49 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:488–488](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L488-L488) | CancelAllMove | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:563–563](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L563-L563) | CancelAllMove | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:825–825](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L825-L825) | CancelAllMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L494-L494) | CancelAllMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:576–576](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L576-L576) | CancelAllMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:838–838](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L838-L838) | CancelAllMove | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 631 | _allMoveTokens.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.TryGetValue(int, out System.Threading.CancellationTokenSource) |
-| 632 | token.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
+| 644 | _allMoveTokens.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.TryGetValue(int, out System.Threading.CancellationTokenSource) |
+| 645 | token.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 629 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
-| 631 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _allMoveTokens.TryGetValue(number, out var token) |
-| 631 | if | 조건에 따라 분기합니다: if (_allMoveTokens.TryGetValue(number, out var token)) |
-| 632 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: token.Cancel() |
+| 642 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
+| 644 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _allMoveTokens.TryGetValue(number, out var token) |
+| 644 | if | 조건에 따라 분기합니다: if (_allMoveTokens.TryGetValue(number, out var token)) |
+| 645 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: token.Cancel() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["CancelAllMove"]
- N0["L629 lock"]
+ N0["L642 lock"]
  M -->|포함| N0
- N1["L631 if"]
+ N1["L644 if"]
  N0 -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CancelMotion` · L636–645
+### MethodDeclaration `CancelMotion` · L649–658
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:636–645](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L636-L645)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:649–658](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L649-L658)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorService.CancelMotion(int) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -3625,49 +3681,49 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:489–489](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L489-L489) | CancelMotion | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:493–493](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L493-L493) | CancelMotion | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:903–903](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L903-L903) | CancelMotion | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L495-L495) | CancelMotion | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L499-L499) | CancelMotion | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:913–913](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L913-L913) | CancelMotion | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 640 | _motionTokens.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.TryGetValue(int, out System.Threading.CancellationTokenSource) |
-| 642 | token.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
+| 653 | _motionTokens.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.TryGetValue(int, out System.Threading.CancellationTokenSource) |
+| 655 | token.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 638 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
-| 640 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _motionTokens.TryGetValue(number, out var token) |
-| 640 | if | 조건에 따라 분기합니다: if (_motionTokens.TryGetValue(number, out var token)) |
-| 642 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: token.Cancel() |
+| 651 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
+| 653 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _motionTokens.TryGetValue(number, out var token) |
+| 653 | if | 조건에 따라 분기합니다: if (_motionTokens.TryGetValue(number, out var token)) |
+| 655 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: token.Cancel() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["CancelMotion"]
- N0["L638 lock"]
+ N0["L651 lock"]
  M -->|포함| N0
- N1["L640 if"]
+ N1["L653 if"]
  N0 -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `IsMoveCommand` · L647–650
+### MethodDeclaration `IsMoveCommand` · L660–663
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:647–650](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L647-L650)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:660–663](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L660-L663)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CPicoMotorService.IsMoveCommand(Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -3679,26 +3735,26 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:498–498](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L498-L498) | IsMoveCommand | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:504–504](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L504-L504) | IsMoveCommand | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 649 | return | 호출자에게 값 또는 제어를 반환합니다: return command is EN_PICO_MOTOR_COMMAND.Home or EN_PICO_MOTOR_COMMAND.JogNegative or EN_PICO_MOTOR_COMMAND.JogPositive or EN_PICO_MOTOR_COMMAND.MoveRelativeNegative or EN_PICO_MOTOR_COMMAND.MoveRelativePositive or EN_PICO_MOTOR_CO |
+| 662 | return | 호출자에게 값 또는 제어를 반환합니다: return command is EN_PICO_MOTOR_COMMAND.Home or EN_PICO_MOTOR_COMMAND.JogNegative or EN_PICO_MOTOR_COMMAND.JogPositive or EN_PICO_MOTOR_COMMAND.MoveRelativeNegative or EN_PICO_MOTOR_COMMAND.MoveRelativePositive or EN_PICO_MOTOR_CO |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ValidateSimulationMove` · L652–675
+### MethodDeclaration `ValidateSimulationMove` · L665–688
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:652–675](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L652-L675)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:665–688](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L665-L688)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CPicoMotorService.ValidateSimulationMove(int, out Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -3711,67 +3767,67 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:498–498](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L498-L498) | ValidateSimulationMove | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:558–558](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L558-L558) | ValidateSimulationMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:504–504](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L504-L504) | ValidateSimulationMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:571–571](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L571-L571) | ValidateSimulationMove | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 654 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416 |
-| 657 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:2964 |
-| 663 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:2964 |
-| 669 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:2964 |
-| 673 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:2964 |
+| 667 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
+| 670 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 676 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 682 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 686 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 654 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
-| 654 | local-declaration | 지역 변수를 선언합니다: var status = GetStatus(number); |
-| 654 | variable-initializer | 변수의 초기값을 지정합니다: status = GetStatus(number) |
-| 655 | if | 조건에 따라 분기합니다: if (!status.IsConnected) |
-| 657 | assignment | 값을 대상에 대입합니다: error = new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR is disconnected. Connect first.") |
-| 657 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR is disconnected. Connect first.") |
-| 658 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 661 | if | 조건에 따라 분기합니다: if (status.CurrentVelocity <= 0.0) |
-| 663 | assignment | 값을 대상에 대입합니다: error = new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR velocity must be greater than 0 before move.") |
-| 663 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR velocity must be greater than 0 before move.") |
-| 664 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 667 | if | 조건에 따라 분기합니다: if (status.CurrentAcceleration <= 0.0) |
-| 669 | assignment | 값을 대상에 대입합니다: error = new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR acceleration must be greater than 0 before move.") |
-| 669 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR acceleration must be greater than 0 before move.") |
-| 670 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 673 | assignment | 값을 대상에 대입합니다: error = new ST_DEVICE_COMMAND_RESULT(true, string.Empty) |
-| 673 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(true, string.Empty) |
-| 674 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 667 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
+| 667 | local-declaration | 지역 변수를 선언합니다: var status = GetStatus(number); |
+| 667 | variable-initializer | 변수의 초기값을 지정합니다: status = GetStatus(number) |
+| 668 | if | 조건에 따라 분기합니다: if (!status.IsConnected) |
+| 670 | assignment | 값을 대상에 대입합니다: error = new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR is disconnected. Connect first.") |
+| 670 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR is disconnected. Connect first.") |
+| 671 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 674 | if | 조건에 따라 분기합니다: if (status.CurrentVelocity <= 0.0) |
+| 676 | assignment | 값을 대상에 대입합니다: error = new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR velocity must be greater than 0 before move.") |
+| 676 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR velocity must be greater than 0 before move.") |
+| 677 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 680 | if | 조건에 따라 분기합니다: if (status.CurrentAcceleration <= 0.0) |
+| 682 | assignment | 값을 대상에 대입합니다: error = new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR acceleration must be greater than 0 before move.") |
+| 682 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(false, "PICO_MOTOR acceleration must be greater than 0 before move.") |
+| 683 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 686 | assignment | 값을 대상에 대입합니다: error = new ST_DEVICE_COMMAND_RESULT(true, string.Empty) |
+| 686 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_DEVICE_COMMAND_RESULT(true, string.Empty) |
+| 687 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ValidateSimulationMove"]
- N0["L655 if"]
+ N0["L668 if"]
  M -->|포함| N0
- N1["L661 if"]
+ N1["L674 if"]
  M -->|포함| N1
- N2["L667 if"]
+ N2["L680 if"]
  M -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SimulateAllMotorMoveByDelta` · L677–721
+### MethodDeclaration `SimulateAllMotorMoveByDelta` · L690–734
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:677–721](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L677-L721)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:690–734](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L690-L734)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.Common.Interface.CPicoMotorService.SimulateAllMotorMoveByDelta(int, System.Collections.Generic.IReadOnlyList<int>, double, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private, async |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -3786,103 +3842,103 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:579–579](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L579-L579) | SimulateAllMotorMoveByDelta | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:592–592](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L592-L592) | SimulateAllMotorMoveByDelta | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 679 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416 |
-| 690 | motorNos.ToDictionary | resolved | System.Collections.Generic.Dictionary<int, double> System.Collections.Generic.IEnumerable<int>.ToDictionary<int, int, double>(System.Func<int, int>, System.Func<int, double>) |
-| 693 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 694 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416 |
-| 697 | GetSimulationStepDistance | resolved | double Drilling.Common.Interface.CPicoMotorService.GetSimulationStepDistance(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:749 |
-| 700 | GetPosition | resolved | double Drilling.Common.Interface.CPicoMotorService.GetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:984 |
-| 702 | Math.Abs | resolved | double System.Math.Abs(double) |
-| 704 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:995 |
-| 709 | Math.Abs | resolved | double System.Math.Abs(double) |
-| 709 | Math.Sign | resolved | int System.Math.Sign(double) |
-| 710 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:995 |
-| 713 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:978 |
-| 719 | Task.Delay | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Delay(int, System.Threading.CancellationToken) |
+| 692 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
+| 703 | motorNos.ToDictionary | resolved | System.Collections.Generic.Dictionary<int, double> System.Collections.Generic.IEnumerable<int>.ToDictionary<int, int, double>(System.Func<int, int>, System.Func<int, double>) |
+| 706 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 707 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
+| 710 | GetSimulationStepDistance | resolved | double Drilling.Common.Interface.CPicoMotorService.GetSimulationStepDistance(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:762 |
+| 713 | GetPosition | resolved | double Drilling.Common.Interface.CPicoMotorService.GetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:994 |
+| 715 | Math.Abs | resolved | double System.Math.Abs(double) |
+| 717 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:1005 |
+| 722 | Math.Abs | resolved | double System.Math.Abs(double) |
+| 722 | Math.Sign | resolved | int System.Math.Sign(double) |
+| 723 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:1005 |
+| 726 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988 |
+| 732 | Task.Delay | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Delay(int, System.Threading.CancellationToken) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 679 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
-| 679 | local-declaration | 지역 변수를 선언합니다: var start = GetStatus(number); |
-| 679 | variable-initializer | 변수의 초기값을 지정합니다: start = GetStatus(number) |
-| 690 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: motorNos.ToDictionary(SelectMotorNo, SelectValue) |
-| 690 | local-declaration | 지역 변수를 선언합니다: var targets = motorNos.ToDictionary(SelectMotorNo, SelectValue); |
-| 690 | variable-initializer | 변수의 초기값을 지정합니다: targets = motorNos.ToDictionary(SelectMotorNo, SelectValue) |
-| 691 | while | 조건을 먼저 확인하며 반복합니다: while (true) |
-| 693 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
-| 694 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
-| 694 | local-declaration | 지역 변수를 선언합니다: var status = GetStatus(number); |
-| 694 | variable-initializer | 변수의 초기값을 지정합니다: status = GetStatus(number) |
-| 695 | local-declaration | 지역 변수를 선언합니다: var next = status; |
-| 695 | variable-initializer | 변수의 초기값을 지정합니다: next = status |
-| 696 | local-declaration | 지역 변수를 선언합니다: var completed = true; |
-| 696 | variable-initializer | 변수의 초기값을 지정합니다: completed = true |
-| 697 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSimulationStepDistance(status) |
-| 697 | local-declaration | 지역 변수를 선언합니다: var stepDistance = GetSimulationStepDistance(status); |
-| 697 | variable-initializer | 변수의 초기값을 지정합니다: stepDistance = GetSimulationStepDistance(status) |
-| 698 | foreach | 컬렉션 요소를 순회합니다: foreach (var motorNo in motorNos) |
-| 700 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetPosition(next, motorNo) |
-| 700 | local-declaration | 지역 변수를 선언합니다: var current = GetPosition(next, motorNo); |
-| 700 | variable-initializer | 변수의 초기값을 지정합니다: current = GetPosition(next, motorNo) |
-| 701 | local-declaration | 지역 변수를 선언합니다: var distance = targets[motorNo] - current; |
-| 701 | variable-initializer | 변수의 초기값을 지정합니다: distance = targets[motorNo] - current |
-| 702 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(distance) |
-| 702 | if | 조건에 따라 분기합니다: if (Math.Abs(distance) <= 0.000001) |
-| 704 | assignment | 값을 대상에 대입합니다: next = SetPosition(next, motorNo, targets[motorNo]) |
-| 704 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(next, motorNo, targets[motorNo]) |
-| 705 | continue | 다음 반복으로 진행합니다: continue; |
-| 708 | assignment | 값을 대상에 대입합니다: completed = false |
-| 709 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(distance) |
-| 709 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Sign(distance) |
-| 709 | conditional-expression | 조건에 따라 결과식을 선택합니다: Math.Abs(distance) <= stepDistance ? targets[motorNo] : current + (Math.Sign(distance) * stepDistance) |
-| 709 | local-declaration | 지역 변수를 선언합니다: var position = Math.Abs(distance) <= stepDistance ? targets[motorNo] : current + (Math.Sign(distance) * stepDistance); |
-| 709 | variable-initializer | 변수의 초기값을 지정합니다: position = Math.Abs(distance) <= stepDistance ? targets[motorNo] : current + (Math.Sign(distance) * stepDistance) |
-| 710 | assignment | 값을 대상에 대입합니다: next = SetPosition(next, motorNo, position) |
-| 710 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(next, motorNo, position) |
-| 713 | assignment | 값을 대상에 대입합니다: MotionState = completed ? "IDLE" : "ALL MOVE" |
-| 713 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
-| 713 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, next with { MotionState = completed ? "IDLE" : "ALL MOVE", UpdatedAt = DateTimeOffset.Now }) |
-| 713 | conditional-expression | 조건에 따라 결과식을 선택합니다: completed ? "IDLE" : "ALL MOVE" |
-| 714 | if | 조건에 따라 분기합니다: if (completed) |
-| 716 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 719 | await | 비동기 완료를 기다립니다: await Task.Delay(SimulationIntervalMs, cancellationToken) |
-| 719 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(SimulationIntervalMs, cancellationToken) |
+| 692 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
+| 692 | local-declaration | 지역 변수를 선언합니다: var start = GetStatus(number); |
+| 692 | variable-initializer | 변수의 초기값을 지정합니다: start = GetStatus(number) |
+| 703 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: motorNos.ToDictionary(SelectMotorNo, SelectValue) |
+| 703 | local-declaration | 지역 변수를 선언합니다: var targets = motorNos.ToDictionary(SelectMotorNo, SelectValue); |
+| 703 | variable-initializer | 변수의 초기값을 지정합니다: targets = motorNos.ToDictionary(SelectMotorNo, SelectValue) |
+| 704 | while | 조건을 먼저 확인하며 반복합니다: while (true) |
+| 706 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
+| 707 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
+| 707 | local-declaration | 지역 변수를 선언합니다: var status = GetStatus(number); |
+| 707 | variable-initializer | 변수의 초기값을 지정합니다: status = GetStatus(number) |
+| 708 | local-declaration | 지역 변수를 선언합니다: var next = status; |
+| 708 | variable-initializer | 변수의 초기값을 지정합니다: next = status |
+| 709 | local-declaration | 지역 변수를 선언합니다: var completed = true; |
+| 709 | variable-initializer | 변수의 초기값을 지정합니다: completed = true |
+| 710 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSimulationStepDistance(status) |
+| 710 | local-declaration | 지역 변수를 선언합니다: var stepDistance = GetSimulationStepDistance(status); |
+| 710 | variable-initializer | 변수의 초기값을 지정합니다: stepDistance = GetSimulationStepDistance(status) |
+| 711 | foreach | 컬렉션 요소를 순회합니다: foreach (var motorNo in motorNos) |
+| 713 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetPosition(next, motorNo) |
+| 713 | local-declaration | 지역 변수를 선언합니다: var current = GetPosition(next, motorNo); |
+| 713 | variable-initializer | 변수의 초기값을 지정합니다: current = GetPosition(next, motorNo) |
+| 714 | local-declaration | 지역 변수를 선언합니다: var distance = targets[motorNo] - current; |
+| 714 | variable-initializer | 변수의 초기값을 지정합니다: distance = targets[motorNo] - current |
+| 715 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(distance) |
+| 715 | if | 조건에 따라 분기합니다: if (Math.Abs(distance) <= 0.000001) |
+| 717 | assignment | 값을 대상에 대입합니다: next = SetPosition(next, motorNo, targets[motorNo]) |
+| 717 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(next, motorNo, targets[motorNo]) |
+| 718 | continue | 다음 반복으로 진행합니다: continue; |
+| 721 | assignment | 값을 대상에 대입합니다: completed = false |
+| 722 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(distance) |
+| 722 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Sign(distance) |
+| 722 | conditional-expression | 조건에 따라 결과식을 선택합니다: Math.Abs(distance) <= stepDistance ? targets[motorNo] : current + (Math.Sign(distance) * stepDistance) |
+| 722 | local-declaration | 지역 변수를 선언합니다: var position = Math.Abs(distance) <= stepDistance ? targets[motorNo] : current + (Math.Sign(distance) * stepDistance); |
+| 722 | variable-initializer | 변수의 초기값을 지정합니다: position = Math.Abs(distance) <= stepDistance ? targets[motorNo] : current + (Math.Sign(distance) * stepDistance) |
+| 723 | assignment | 값을 대상에 대입합니다: next = SetPosition(next, motorNo, position) |
+| 723 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(next, motorNo, position) |
+| 726 | assignment | 값을 대상에 대입합니다: MotionState = completed ? "IDLE" : "ALL MOVE" |
+| 726 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
+| 726 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, next with { MotionState = completed ? "IDLE" : "ALL MOVE", UpdatedAt = DateTimeOffset.Now }) |
+| 726 | conditional-expression | 조건에 따라 결과식을 선택합니다: completed ? "IDLE" : "ALL MOVE" |
+| 727 | if | 조건에 따라 분기합니다: if (completed) |
+| 729 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 732 | await | 비동기 완료를 기다립니다: await Task.Delay(SimulationIntervalMs, cancellationToken) |
+| 732 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(SimulationIntervalMs, cancellationToken) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["SimulateAllMotorMoveByDelta"]
- N0["L691 while"]
+ N0["L704 while"]
  M -->|포함| N0
- N1["L698 foreach"]
+ N1["L711 foreach"]
  N0 -->|포함| N1
- N2["L702 if"]
+ N2["L715 if"]
  N1 -->|포함| N2
- N3["L714 if"]
+ N3["L727 if"]
  N0 -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectMotorNo` · L680–683
+### LocalFunctionStatement `SelectMotorNo` · L693–696
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:680–683](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L680-L683)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:693–696](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L693-L696)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int SelectMotorNo(int) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -3896,20 +3952,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 682 | return | 호출자에게 값 또는 제어를 반환합니다: return motorNo; |
+| 695 | return | 호출자에게 값 또는 제어를 반환합니다: return motorNo; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectValue` · L685–688
+### LocalFunctionStatement `SelectValue` · L698–701
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:685–688](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L685-L688)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:698–701](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L698-L701)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double SelectValue(int) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | double |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -3923,27 +3979,27 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 687 | GetPosition | resolved | double Drilling.Common.Interface.CPicoMotorService.GetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:984 |
+| 700 | GetPosition | resolved | double Drilling.Common.Interface.CPicoMotorService.GetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:994 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 687 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetPosition(start, motorNo) |
-| 687 | return | 호출자에게 값 또는 제어를 반환합니다: return GetPosition(start, motorNo) + deltaPosition; |
+| 700 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetPosition(start, motorNo) |
+| 700 | return | 호출자에게 값 또는 제어를 반환합니다: return GetPosition(start, motorNo) + deltaPosition; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `WaitAllMotorsDone` · L723–747
+### MethodDeclaration `WaitAllMotorsDone` · L736–760
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:723–747](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L723-L747)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:736–760](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L736-L760)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.Common.Interface.CPicoMotorService.WaitAllMotorsDone(Drilling.Common.Interface.CPicoMotorCommandSession, System.Collections.Generic.IReadOnlyList<int>, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private, static, async |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -3957,64 +4013,64 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:595–595](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L595-L595) | WaitAllMotorsDone | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L608-L608) | WaitAllMotorsDone | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 725 | DateTimeOffset.UtcNow.AddSeconds | resolved | System.DateTimeOffset System.DateTimeOffset.AddSeconds(double) |
-| 733 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 734 | Task.Run | resolved | System.Threading.Tasks.Task<bool> System.Threading.Tasks.Task.Run<bool>(System.Func<bool>, System.Threading.CancellationToken) |
-| 742 | new TimeoutException | resolved | System.TimeoutException.TimeoutException(string?) |
-| 745 | Task.Delay | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Delay(int, System.Threading.CancellationToken) |
+| 738 | DateTimeOffset.UtcNow.AddSeconds | resolved | System.DateTimeOffset System.DateTimeOffset.AddSeconds(double) |
+| 746 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 747 | Task.Run | resolved | System.Threading.Tasks.Task<bool> System.Threading.Tasks.Task.Run<bool>(System.Func<bool>, System.Threading.CancellationToken) |
+| 755 | new TimeoutException | resolved | System.TimeoutException.TimeoutException(string?) |
+| 758 | Task.Delay | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Delay(int, System.Threading.CancellationToken) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 725 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.UtcNow.AddSeconds(120) |
-| 725 | local-declaration | 지역 변수를 선언합니다: var timeoutAt = DateTimeOffset.UtcNow.AddSeconds(120); |
-| 725 | variable-initializer | 변수의 초기값을 지정합니다: timeoutAt = DateTimeOffset.UtcNow.AddSeconds(120) |
-| 731 | while | 조건을 먼저 확인하며 반복합니다: while (true) |
-| 733 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
-| 734 | await | 비동기 완료를 기다립니다: await Task.Run(Matches, cancellationToken) |
-| 734 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(Matches, cancellationToken) |
-| 734 | local-declaration | 지역 변수를 선언합니다: var completed = await Task.Run(Matches, cancellationToken); |
-| 734 | variable-initializer | 변수의 초기값을 지정합니다: completed = await Task.Run(Matches, cancellationToken) |
-| 735 | if | 조건에 따라 분기합니다: if (completed) |
-| 737 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 740 | if | 조건에 따라 분기합니다: if (DateTimeOffset.UtcNow >= timeoutAt) |
-| 742 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException("PICO_MOTOR all move completion timeout.") |
-| 742 | throw | 예외를 발생/전달합니다: throw new TimeoutException("PICO_MOTOR all move completion timeout."); |
-| 745 | await | 비동기 완료를 기다립니다: await Task.Delay(50, cancellationToken) |
-| 745 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(50, cancellationToken) |
+| 738 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.UtcNow.AddSeconds(120) |
+| 738 | local-declaration | 지역 변수를 선언합니다: var timeoutAt = DateTimeOffset.UtcNow.AddSeconds(120); |
+| 738 | variable-initializer | 변수의 초기값을 지정합니다: timeoutAt = DateTimeOffset.UtcNow.AddSeconds(120) |
+| 744 | while | 조건을 먼저 확인하며 반복합니다: while (true) |
+| 746 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
+| 747 | await | 비동기 완료를 기다립니다: await Task.Run(Matches, cancellationToken) |
+| 747 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(Matches, cancellationToken) |
+| 747 | local-declaration | 지역 변수를 선언합니다: var completed = await Task.Run(Matches, cancellationToken); |
+| 747 | variable-initializer | 변수의 초기값을 지정합니다: completed = await Task.Run(Matches, cancellationToken) |
+| 748 | if | 조건에 따라 분기합니다: if (completed) |
+| 750 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 753 | if | 조건에 따라 분기합니다: if (DateTimeOffset.UtcNow >= timeoutAt) |
+| 755 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException("PICO_MOTOR all move completion timeout.") |
+| 755 | throw | 예외를 발생/전달합니다: throw new TimeoutException("PICO_MOTOR all move completion timeout."); |
+| 758 | await | 비동기 완료를 기다립니다: await Task.Delay(50, cancellationToken) |
+| 758 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(50, cancellationToken) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["WaitAllMotorsDone"]
- N0["L731 while"]
+ N0["L744 while"]
  M -->|포함| N0
- N1["L735 if"]
+ N1["L748 if"]
  N0 -->|포함| N1
- N2["L740 if"]
+ N2["L753 if"]
  N0 -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `Matches` · L726–729
+### LocalFunctionStatement `Matches` · L739–742
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:726–729](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L726-L729)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:739–742](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L739-L742)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Matches() |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -4022,27 +4078,27 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 728 | motorNos.All | resolved | bool System.Collections.Generic.IEnumerable<int>.All<int>(System.Func<int, bool>) |
+| 741 | motorNos.All | resolved | bool System.Collections.Generic.IEnumerable<int>.All<int>(System.Func<int, bool>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 728 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: motorNos.All(session.GetMotionDone) |
-| 728 | return | 호출자에게 값 또는 제어를 반환합니다: return motorNos.All(session.GetMotionDone); |
+| 741 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: motorNos.All(session.GetMotionDone) |
+| 741 | return | 호출자에게 값 또는 제어를 반환합니다: return motorNos.All(session.GetMotionDone); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetSimulationStepDistance` · L749–752
+### MethodDeclaration `GetSimulationStepDistance` · L762–765
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:749–752](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L749-L752)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:762–765](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L762-L765)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Interface.CPicoMotorService.GetSimulationStepDistance(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | double |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -4054,36 +4110,36 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:697–697](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L697-L697) | GetSimulationStepDistance | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:888–888](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L888-L888) | GetSimulationStepDistance | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:889–889](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L889-L889) | GetSimulationStepDistance | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:939–939](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L939-L939) | GetSimulationStepDistance | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:710–710](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L710-L710) | GetSimulationStepDistance | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:898–898](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L898-L898) | GetSimulationStepDistance | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:899–899](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L899-L899) | GetSimulationStepDistance | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:949–949](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L949-L949) | GetSimulationStepDistance | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 751 | Math.Max | resolved | double System.Math.Max(double, double) |
+| 764 | Math.Max | resolved | double System.Math.Max(double, double) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 751 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0.000001, status.CurrentVelocity * SimulationIntervalMs / 1000.0) |
-| 751 | return | 호출자에게 값 또는 제어를 반환합니다: return Math.Max(0.000001, status.CurrentVelocity * SimulationIntervalMs / 1000.0); |
+| 764 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0.000001, status.CurrentVelocity * SimulationIntervalMs / 1000.0) |
+| 764 | return | 호출자에게 값 또는 제어를 반환합니다: return Math.Max(0.000001, status.CurrentVelocity * SimulationIntervalMs / 1000.0); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Disconnect` · L754–766
+### MethodDeclaration `Disconnect` · L767–779
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:754–766](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L754-L766)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:767–779](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L767-L779)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorService.Disconnect(int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -4095,127 +4151,127 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2098–2098](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/CInterfaceManager.cs#L2098-L2098) | _picoMotorService.Disconnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2150–2150](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L2150-L2150) | _picoMotorService.Disconnect | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 758 | _allMoveTokens.Remove | resolved | bool System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.Remove(int, out System.Threading.CancellationTokenSource) |
-| 759 | allMove.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
-| 760 | _motionTokens.Remove | resolved | bool System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.Remove(int, out System.Threading.CancellationTokenSource) |
-| 761 | motion.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
-| 762 | _sessions.Remove | resolved | bool System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CPicoMotorCommandSession>.Remove(int, out Drilling.Common.Interface.CPicoMotorCommandSession) |
-| 763 | session.Dispose | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.Dispose() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:366 |
-| 764 | _statuses.Remove | resolved | bool System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS>.Remove(int) |
+| 771 | _allMoveTokens.Remove | resolved | bool System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.Remove(int, out System.Threading.CancellationTokenSource) |
+| 772 | allMove.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
+| 773 | _motionTokens.Remove | resolved | bool System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.Remove(int, out System.Threading.CancellationTokenSource) |
+| 774 | motion.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
+| 775 | _sessions.Remove | resolved | bool System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CPicoMotorCommandSession>.Remove(int, out Drilling.Common.Interface.CPicoMotorCommandSession) |
+| 776 | session.Dispose | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.Dispose() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:367 |
+| 777 | _statuses.Remove | resolved | bool System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS>.Remove(int) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 756 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
-| 758 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _allMoveTokens.Remove(number, out var allMove) |
-| 758 | if | 조건에 따라 분기합니다: if (_allMoveTokens.Remove(number, out var allMove)) |
-| 759 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: allMove.Cancel() |
-| 760 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _motionTokens.Remove(number, out var motion) |
-| 760 | if | 조건에 따라 분기합니다: if (_motionTokens.Remove(number, out var motion)) |
-| 761 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: motion.Cancel() |
-| 762 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _sessions.Remove(number, out var session) |
-| 762 | if | 조건에 따라 분기합니다: if (_sessions.Remove(number, out var session)) |
-| 763 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Dispose() |
-| 764 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statuses.Remove(number) |
+| 769 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
+| 771 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _allMoveTokens.Remove(number, out var allMove) |
+| 771 | if | 조건에 따라 분기합니다: if (_allMoveTokens.Remove(number, out var allMove)) |
+| 772 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: allMove.Cancel() |
+| 773 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _motionTokens.Remove(number, out var motion) |
+| 773 | if | 조건에 따라 분기합니다: if (_motionTokens.Remove(number, out var motion)) |
+| 774 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: motion.Cancel() |
+| 775 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _sessions.Remove(number, out var session) |
+| 775 | if | 조건에 따라 분기합니다: if (_sessions.Remove(number, out var session)) |
+| 776 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Dispose() |
+| 777 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statuses.Remove(number) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Disconnect"]
- N0["L756 lock"]
+ N0["L769 lock"]
  M -->|포함| N0
- N1["L758 if"]
+ N1["L771 if"]
  N0 -->|포함| N1
- N2["L760 if"]
+ N2["L773 if"]
  N0 -->|포함| N2
- N3["L762 if"]
+ N3["L775 if"]
  N0 -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `DisconnectAll` · L768–783
+### MethodDeclaration `DisconnectAll` · L781–796
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:768–783](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L768-L783)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:781–796](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L781-L796)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorService.DisconnectAll() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/CInterfaceManager.cs#L193-L193) | _picoMotorService.DisconnectAll | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/CInterfaceManager.cs#L258-L258) | _picoMotorService.DisconnectAll | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:787–787](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L787-L787) | DisconnectAll | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L195-L195) | _picoMotorService.DisconnectAll | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L260-L260) | _picoMotorService.DisconnectAll | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:800–800](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L800-L800) | DisconnectAll | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 773 | token.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
-| 775 | token.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
-| 777 | session.Dispose | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.Dispose() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:366 |
-| 778 | _allMoveTokens.Clear | resolved | void System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.Clear() |
-| 779 | _motionTokens.Clear | resolved | void System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.Clear() |
-| 780 | _sessions.Clear | resolved | void System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CPicoMotorCommandSession>.Clear() |
-| 781 | _statuses.Clear | resolved | void System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS>.Clear() |
+| 786 | token.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
+| 788 | token.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
+| 790 | session.Dispose | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.Dispose() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:367 |
+| 791 | _allMoveTokens.Clear | resolved | void System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.Clear() |
+| 792 | _motionTokens.Clear | resolved | void System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.Clear() |
+| 793 | _sessions.Clear | resolved | void System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CPicoMotorCommandSession>.Clear() |
+| 794 | _statuses.Clear | resolved | void System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS>.Clear() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 770 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
-| 772 | foreach | 컬렉션 요소를 순회합니다: foreach (var token in _allMoveTokens.Values) |
-| 773 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: token.Cancel() |
-| 774 | foreach | 컬렉션 요소를 순회합니다: foreach (var token in _motionTokens.Values) |
-| 775 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: token.Cancel() |
-| 776 | foreach | 컬렉션 요소를 순회합니다: foreach (var session in _sessions.Values) |
-| 777 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Dispose() |
-| 778 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _allMoveTokens.Clear() |
-| 779 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _motionTokens.Clear() |
-| 780 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _sessions.Clear() |
-| 781 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statuses.Clear() |
+| 783 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
+| 785 | foreach | 컬렉션 요소를 순회합니다: foreach (var token in _allMoveTokens.Values) |
+| 786 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: token.Cancel() |
+| 787 | foreach | 컬렉션 요소를 순회합니다: foreach (var token in _motionTokens.Values) |
+| 788 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: token.Cancel() |
+| 789 | foreach | 컬렉션 요소를 순회합니다: foreach (var session in _sessions.Values) |
+| 790 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Dispose() |
+| 791 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _allMoveTokens.Clear() |
+| 792 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _motionTokens.Clear() |
+| 793 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _sessions.Clear() |
+| 794 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statuses.Clear() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["DisconnectAll"]
- N0["L770 lock"]
+ N0["L783 lock"]
  M -->|포함| N0
- N1["L772 foreach"]
+ N1["L785 foreach"]
  N0 -->|포함| N1
- N2["L774 foreach"]
+ N2["L787 foreach"]
  N0 -->|포함| N2
- N3["L776 foreach"]
+ N3["L789 foreach"]
  N0 -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Dispose` · L785–788
+### MethodDeclaration `Dispose` · L798–801
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:785–788](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L785-L788)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:798–801](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L798-L801)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorService.Dispose() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -4223,26 +4279,26 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 787 | DisconnectAll | resolved | void Drilling.Common.Interface.CPicoMotorService.DisconnectAll() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:768 |
+| 800 | DisconnectAll | resolved | void Drilling.Common.Interface.CPicoMotorService.DisconnectAll() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:781 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 787 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: DisconnectAll() |
+| 800 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: DisconnectAll() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteLive` · L790–860
+### MethodDeclaration `ExecuteLive` · L803–870
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:790–860](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L790-L860)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:803–870](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L803-L870)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorService.ExecuteLive(int, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -4257,165 +4313,157 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:472–472](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L472-L472) | ExecuteLive | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:478–478](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L478-L478) | ExecuteLive | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 794 | GetSession | resolved | Drilling.Common.Interface.CPicoMotorCommandSession Drilling.Common.Interface.CPicoMotorService.GetSession(int, bool) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:962 |
-| 795 | session.Connect | resolved | bool Drilling.Common.Interface.CPicoMotorCommandSession.Connect(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:147 |
-| 796 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 797 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:978 |
-| 797 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416 |
-| 803 | _sessions.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CPicoMotorCommandSession>.TryGetValue(int, out Drilling.Common.Interface.CPicoMotorCommandSession) |
-| 804 | session.Disconnect | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.Disconnect() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:176 |
-| 805 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:978 |
-| 805 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416 |
-| 809 | GetSession | resolved | Drilling.Common.Interface.CPicoMotorCommandSession Drilling.Common.Interface.CPicoMotorService.GetSession(int, bool) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:962 |
-| 815 | live.SetVelocity | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.SetVelocity(int, int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:280 |
-| 815 | CPicoMotor.MillimeterToStep | resolved | long Drilling.Common.Interface.CPicoMotor.MillimeterToStep(double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31 |
-| 818 | live.SetAcceleration | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.SetAcceleration(int, int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:290 |
-| 818 | CPicoMotor.MillimeterToStep | resolved | long Drilling.Common.Interface.CPicoMotor.MillimeterToStep(double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31 |
-| 821 | live.StopMotion | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.StopMotion(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:300 |
-| 824 | live.AbortMotion | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.AbortMotion() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:310 |
-| 825 | CancelAllMove | resolved | void Drilling.Common.Interface.CPicoMotorService.CancelAllMove(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:627 |
-| 828 | live.MoveHome | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.MoveHome(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:320 |
-| 831 | live.JogNegative | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.JogNegative(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:326 |
-| 834 | live.JogPositive | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.JogPositive(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:336 |
-| 837 | live.RelativeMove | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.RelativeMove(int, long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:346 |
-| 837 | CPicoMotor.MillimeterToStep | resolved | long Drilling.Common.Interface.CPicoMotor.MillimeterToStep(double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31 |
-| 840 | live.RelativeMove | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.RelativeMove(int, long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:346 |
-| 840 | CPicoMotor.MillimeterToStep | resolved | long Drilling.Common.Interface.CPicoMotor.MillimeterToStep(double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31 |
-| 843 | live.AbsoluteMove | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.AbsoluteMove(int, long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:356 |
-| 843 | CPicoMotor.MillimeterToStep | resolved | long Drilling.Common.Interface.CPicoMotor.MillimeterToStep(double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31 |
-| 846 | Refresh(number, false).GetAwaiter().GetResult | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS System.Runtime.CompilerServices.TaskAwaiter<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS>.GetResult() |
-| 846 | Refresh(number, false).GetAwaiter | resolved | System.Runtime.CompilerServices.TaskAwaiter<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS> System.Threading.Tasks.Task<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS>.GetAwaiter() |
-| 846 | Refresh | resolved | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS> Drilling.Common.Interface.CPicoMotorService.Refresh(int, bool, System.Threading.CancellationToken) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:424 |
-| 850 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416 |
-| 851 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:978 |
+| 807 | GetSession | resolved | Drilling.Common.Interface.CPicoMotorCommandSession Drilling.Common.Interface.CPicoMotorService.GetSession(int, bool) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:972 |
+| 808 | session.Connect | resolved | bool Drilling.Common.Interface.CPicoMotorCommandSession.Connect(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:148 |
+| 809 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 810 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988 |
+| 810 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
+| 816 | _sessions.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CPicoMotorCommandSession>.TryGetValue(int, out Drilling.Common.Interface.CPicoMotorCommandSession) |
+| 817 | session.Disconnect | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.Disconnect() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:177 |
+| 818 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988 |
+| 818 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
+| 822 | GetSession | resolved | Drilling.Common.Interface.CPicoMotorCommandSession Drilling.Common.Interface.CPicoMotorService.GetSession(int, bool) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:972 |
+| 828 | live.SetVelocity | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.SetVelocity(int, int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:281 |
+| 828 | CPicoMotor.MillimeterToStep | resolved | long Drilling.Common.Interface.CPicoMotor.MillimeterToStep(double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31 |
+| 831 | live.SetAcceleration | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.SetAcceleration(int, int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:291 |
+| 831 | CPicoMotor.MillimeterToStep | resolved | long Drilling.Common.Interface.CPicoMotor.MillimeterToStep(double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31 |
+| 834 | live.StopMotion | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.StopMotion(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:301 |
+| 837 | live.AbortMotion | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.AbortMotion() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:311 |
+| 838 | CancelAllMove | resolved | void Drilling.Common.Interface.CPicoMotorService.CancelAllMove(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:640 |
+| 841 | live.MoveHome | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.MoveHome(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:321 |
+| 844 | live.JogNegative | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.JogNegative(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:327 |
+| 847 | live.JogPositive | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.JogPositive(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:337 |
+| 850 | live.RelativeMove | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.RelativeMove(int, long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:347 |
+| 850 | CPicoMotor.MillimeterToStep | resolved | long Drilling.Common.Interface.CPicoMotor.MillimeterToStep(double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31 |
+| 853 | live.RelativeMove | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.RelativeMove(int, long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:347 |
+| 853 | CPicoMotor.MillimeterToStep | resolved | long Drilling.Common.Interface.CPicoMotor.MillimeterToStep(double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31 |
+| 856 | live.AbsoluteMove | resolved | void Drilling.Common.Interface.CPicoMotorCommandSession.AbsoluteMove(int, long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:357 |
+| 856 | CPicoMotor.MillimeterToStep | resolved | long Drilling.Common.Interface.CPicoMotor.MillimeterToStep(double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31 |
+| 860 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
+| 861 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 792 | if | 조건에 따라 분기합니다: if (command == EN_PICO_MOTOR_COMMAND.Connect) |
-| 794 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSession(number, requireConnected: false) |
-| 794 | local-declaration | 지역 변수를 선언합니다: var session = GetSession(number, requireConnected: false); |
-| 794 | variable-initializer | 변수의 초기값을 지정합니다: session = GetSession(number, requireConnected: false) |
-| 795 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Connect() |
-| 795 | if | 조건에 따라 분기합니다: if (!session.Connect()) |
-| 796 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("CmdLib device discovery/open failed.") |
-| 796 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("CmdLib device discovery/open failed."); |
-| 797 | assignment | 값을 대상에 대입합니다: IsConnected = true |
-| 797 | assignment | 값을 대상에 대입합니다: CommOk = true |
-| 797 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
-| 797 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, GetStatus(number)with { IsConnected = true, CommOk = true, UpdatedAt = DateTimeOffset.Now }) |
-| 797 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
-| 798 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 801 | if | 조건에 따라 분기합니다: if (command == EN_PICO_MOTOR_COMMAND.Disconnect) |
-| 803 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _sessions.TryGetValue(number, out var session) |
-| 803 | if | 조건에 따라 분기합니다: if (_sessions.TryGetValue(number, out var session)) |
-| 804 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Disconnect() |
-| 805 | assignment | 값을 대상에 대입합니다: IsConnected = false |
-| 805 | assignment | 값을 대상에 대입합니다: MotionState = "IDLE" |
-| 805 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
-| 805 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, GetStatus(number)with { IsConnected = false, MotionState = "IDLE", UpdatedAt = DateTimeOffset.Now }) |
-| 805 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
-| 806 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 809 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSession(number, requireConnected: true) |
-| 809 | local-declaration | 지역 변수를 선언합니다: var live = GetSession(number, requireConnected: true); |
-| 809 | variable-initializer | 변수의 초기값을 지정합니다: live = GetSession(number, requireConnected: true) |
-| 810 | switch | 값에 따라 분기합니다: switch (command) |
-| 812 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.SelectMotor: |
-| 813 | break | 해당 반복/분기 구간을 종료합니다: break; |
-| 814 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.SetVelocity: |
-| 815 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.SetVelocity(motorNo, checked((int)CPicoMotor.MillimeterToStep(parameter))) |
-| 815 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.MillimeterToStep(parameter) |
-| 816 | break | 해당 반복/분기 구간을 종료합니다: break; |
-| 817 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.SetAcceleration: |
-| 818 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.SetAcceleration(motorNo, checked((int)CPicoMotor.MillimeterToStep(parameter))) |
-| 818 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.MillimeterToStep(parameter) |
-| 819 | break | 해당 반복/분기 구간을 종료합니다: break; |
-| 820 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.StopMotion: |
-| 821 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.StopMotion(motorNo) |
-| 822 | break | 해당 반복/분기 구간을 종료합니다: break; |
-| 823 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.AllMotorStop: |
-| 824 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.AbortMotion() |
-| 825 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelAllMove(number) |
+| 805 | if | 조건에 따라 분기합니다: if (command == EN_PICO_MOTOR_COMMAND.Connect) |
+| 807 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSession(number, requireConnected: false) |
+| 807 | local-declaration | 지역 변수를 선언합니다: var session = GetSession(number, requireConnected: false); |
+| 807 | variable-initializer | 변수의 초기값을 지정합니다: session = GetSession(number, requireConnected: false) |
+| 808 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Connect() |
+| 808 | if | 조건에 따라 분기합니다: if (!session.Connect()) |
+| 809 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("CmdLib device discovery/open failed.") |
+| 809 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("CmdLib device discovery/open failed."); |
+| 810 | assignment | 값을 대상에 대입합니다: IsConnected = true |
+| 810 | assignment | 값을 대상에 대입합니다: CommOk = true |
+| 810 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
+| 810 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, GetStatus(number)with { IsConnected = true, CommOk = true, UpdatedAt = DateTimeOffset.Now }) |
+| 810 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
+| 811 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 814 | if | 조건에 따라 분기합니다: if (command == EN_PICO_MOTOR_COMMAND.Disconnect) |
+| 816 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _sessions.TryGetValue(number, out var session) |
+| 816 | if | 조건에 따라 분기합니다: if (_sessions.TryGetValue(number, out var session)) |
+| 817 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Disconnect() |
+| 818 | assignment | 값을 대상에 대입합니다: IsConnected = false |
+| 818 | assignment | 값을 대상에 대입합니다: MotionState = "IDLE" |
+| 818 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
+| 818 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, GetStatus(number)with { IsConnected = false, MotionState = "IDLE", UpdatedAt = DateTimeOffset.Now }) |
+| 818 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
+| 819 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 822 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSession(number, requireConnected: true) |
+| 822 | local-declaration | 지역 변수를 선언합니다: var live = GetSession(number, requireConnected: true); |
+| 822 | variable-initializer | 변수의 초기값을 지정합니다: live = GetSession(number, requireConnected: true) |
+| 823 | switch | 값에 따라 분기합니다: switch (command) |
+| 825 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.SelectMotor: |
 | 826 | break | 해당 반복/분기 구간을 종료합니다: break; |
-| 827 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.Home: |
-| 828 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.MoveHome(motorNo) |
+| 827 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.SetVelocity: |
+| 828 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.SetVelocity(motorNo, checked((int)CPicoMotor.MillimeterToStep(parameter))) |
+| 828 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.MillimeterToStep(parameter) |
 | 829 | break | 해당 반복/분기 구간을 종료합니다: break; |
-| 830 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.JogNegative: |
-| 831 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.JogNegative(motorNo) |
+| 830 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.SetAcceleration: |
+| 831 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.SetAcceleration(motorNo, checked((int)CPicoMotor.MillimeterToStep(parameter))) |
+| 831 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.MillimeterToStep(parameter) |
 | 832 | break | 해당 반복/분기 구간을 종료합니다: break; |
-| 833 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.JogPositive: |
-| 834 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.JogPositive(motorNo) |
+| 833 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.StopMotion: |
+| 834 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.StopMotion(motorNo) |
 | 835 | break | 해당 반복/분기 구간을 종료합니다: break; |
-| 836 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.MoveRelativeNegative: |
-| 837 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.RelativeMove(motorNo, -CPicoMotor.MillimeterToStep(parameter)) |
-| 837 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.MillimeterToStep(parameter) |
-| 838 | break | 해당 반복/분기 구간을 종료합니다: break; |
-| 839 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.MoveRelativePositive: |
-| 840 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.RelativeMove(motorNo, CPicoMotor.MillimeterToStep(parameter)) |
-| 840 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.MillimeterToStep(parameter) |
-| 841 | break | 해당 반복/분기 구간을 종료합니다: break; |
-| 842 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.MoveAbsolute: |
-| 843 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.AbsoluteMove(motorNo, CPicoMotor.MillimeterToStep(parameter)) |
-| 843 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.MillimeterToStep(parameter) |
-| 844 | break | 해당 반복/분기 구간을 종료합니다: break; |
-| 845 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.Refresh: |
-| 846 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh(number, false).GetAwaiter().GetResult() |
-| 846 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh(number, false).GetAwaiter() |
-| 846 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh(number, false) |
-| 847 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 850 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
-| 850 | local-declaration | 지역 변수를 선언합니다: var status = GetStatus(number); |
-| 850 | variable-initializer | 변수의 초기값을 지정합니다: status = GetStatus(number) |
-| 851 | assignment | 값을 대상에 대입합니다: SelectedMotorNo = motorNo |
-| 851 | assignment | 값을 대상에 대입합니다: CurrentVelocity = command == EN_PICO_MOTOR_COMMAND.SetVelocity ? parameter : status.CurrentVelocity |
-| 851 | assignment | 값을 대상에 대입합니다: CurrentAcceleration = command == EN_PICO_MOTOR_COMMAND.SetAcceleration ? parameter : status.CurrentAcceleration |
-| 851 | conditional-expression | 조건에 따라 결과식을 선택합니다: command == EN_PICO_MOTOR_COMMAND.SetVelocity ? parameter : status.CurrentVelocity |
-| 851 | conditional-expression | 조건에 따라 결과식을 선택합니다: command == EN_PICO_MOTOR_COMMAND.SetAcceleration ? parameter : status.CurrentAcceleration |
-| 851 | assignment | 값을 대상에 대입합니다: MotionState = command switch { EN_PICO_MOTOR_COMMAND.StopMotion or EN_PICO_MOTOR_COMMAND.AllMotorStop => "IDLE", EN_PICO_MOTOR_COMMAND.Home => "HOME", EN_PICO_MOTOR_COMMAND.JogNegative or EN_PICO_MOTOR_COMMAND.JogPositive => "JOG" |
-| 851 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, status with { SelectedMotorNo = motorNo, CurrentVelocity = command == EN_PICO_MOTOR_COMMAND.SetVelocity ? parameter : status.CurrentVelocity, CurrentAcceleration = command == EN_PICO_MOTOR_COMMAND.SetAc… |
-| 851 | switch-expression | 값별 결과식을 선택합니다: command switch { EN_PICO_MOTOR_COMMAND.StopMotion or EN_PICO_MOTOR_COMMAND.AllMotorStop => "IDLE", EN_PICO_MOTOR_COMMAND.Home => "HOME", EN_PICO_MOTOR_COMMAND.JogNegative or EN_PICO_MOTOR_COMMAND.JogPositive => "JOG", EN_PICO_MOTO |
-| 859 | assignment | 값을 대상에 대입합니다: CommOk = true |
-| 859 | assignment | 값을 대상에 대입합니다: LastError = EN_PICO_MOTOR_ERROR.Ok |
-| 859 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
+| 836 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.AllMotorStop: |
+| 837 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.AbortMotion() |
+| 838 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelAllMove(number) |
+| 839 | break | 해당 반복/분기 구간을 종료합니다: break; |
+| 840 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.Home: |
+| 841 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.MoveHome(motorNo) |
+| 842 | break | 해당 반복/분기 구간을 종료합니다: break; |
+| 843 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.JogNegative: |
+| 844 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.JogNegative(motorNo) |
+| 845 | break | 해당 반복/분기 구간을 종료합니다: break; |
+| 846 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.JogPositive: |
+| 847 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.JogPositive(motorNo) |
+| 848 | break | 해당 반복/분기 구간을 종료합니다: break; |
+| 849 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.MoveRelativeNegative: |
+| 850 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.RelativeMove(motorNo, -CPicoMotor.MillimeterToStep(parameter)) |
+| 850 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.MillimeterToStep(parameter) |
+| 851 | break | 해당 반복/분기 구간을 종료합니다: break; |
+| 852 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.MoveRelativePositive: |
+| 853 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.RelativeMove(motorNo, CPicoMotor.MillimeterToStep(parameter)) |
+| 853 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.MillimeterToStep(parameter) |
+| 854 | break | 해당 반복/분기 구간을 종료합니다: break; |
+| 855 | case | 분기값/패턴의 구간입니다: case EN_PICO_MOTOR_COMMAND.MoveAbsolute: |
+| 856 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: live.AbsoluteMove(motorNo, CPicoMotor.MillimeterToStep(parameter)) |
+| 856 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.MillimeterToStep(parameter) |
+| 857 | break | 해당 반복/분기 구간을 종료합니다: break; |
+| 860 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
+| 860 | local-declaration | 지역 변수를 선언합니다: var status = GetStatus(number); |
+| 860 | variable-initializer | 변수의 초기값을 지정합니다: status = GetStatus(number) |
+| 861 | assignment | 값을 대상에 대입합니다: SelectedMotorNo = motorNo |
+| 861 | assignment | 값을 대상에 대입합니다: CurrentVelocity = command == EN_PICO_MOTOR_COMMAND.SetVelocity ? parameter : status.CurrentVelocity |
+| 861 | assignment | 값을 대상에 대입합니다: CurrentAcceleration = command == EN_PICO_MOTOR_COMMAND.SetAcceleration ? parameter : status.CurrentAcceleration |
+| 861 | conditional-expression | 조건에 따라 결과식을 선택합니다: command == EN_PICO_MOTOR_COMMAND.SetVelocity ? parameter : status.CurrentVelocity |
+| 861 | conditional-expression | 조건에 따라 결과식을 선택합니다: command == EN_PICO_MOTOR_COMMAND.SetAcceleration ? parameter : status.CurrentAcceleration |
+| 861 | assignment | 값을 대상에 대입합니다: MotionState = command switch { EN_PICO_MOTOR_COMMAND.StopMotion or EN_PICO_MOTOR_COMMAND.AllMotorStop => "IDLE", EN_PICO_MOTOR_COMMAND.Home => "HOME", EN_PICO_MOTOR_COMMAND.JogNegative or EN_PICO_MOTOR_COMMAND.JogPositive => "JOG" |
+| 861 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, status with { SelectedMotorNo = motorNo, CurrentVelocity = command == EN_PICO_MOTOR_COMMAND.SetVelocity ? parameter : status.CurrentVelocity, CurrentAcceleration = command == EN_PICO_MOTOR_COMMAND.SetAc… |
+| 861 | switch-expression | 값별 결과식을 선택합니다: command switch { EN_PICO_MOTOR_COMMAND.StopMotion or EN_PICO_MOTOR_COMMAND.AllMotorStop => "IDLE", EN_PICO_MOTOR_COMMAND.Home => "HOME", EN_PICO_MOTOR_COMMAND.JogNegative or EN_PICO_MOTOR_COMMAND.JogPositive => "JOG", EN_PICO_MOTO |
+| 869 | assignment | 값을 대상에 대입합니다: CommOk = true |
+| 869 | assignment | 값을 대상에 대입합니다: LastError = EN_PICO_MOTOR_ERROR.Ok |
+| 869 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteLive"]
- N0["L792 if"]
+ N0["L805 if"]
  M -->|포함| N0
- N1["L795 if"]
+ N1["L808 if"]
  N0 -->|포함| N1
- N2["L801 if"]
+ N2["L814 if"]
  M -->|포함| N2
- N3["L803 if"]
+ N3["L816 if"]
  N2 -->|포함| N3
- N4["L810 switch"]
+ N4["L823 switch"]
  M -->|포함| N4
- N5["L851 switch-expression"]
+ N5["L861 switch-expression"]
  M -->|포함| N5
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteSimulation` · L862–899
+### MethodDeclaration `ExecuteSimulation` · L872–909
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:862–899](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L862-L899)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:872–909](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L872-L909)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorService.ExecuteSimulation(int, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -4430,83 +4478,83 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:509–509](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L509-L509) | ExecuteSimulation | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:515–515](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L515-L515) | ExecuteSimulation | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 864 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416 |
-| 865 | GetPosition | resolved | double Drilling.Common.Interface.CPicoMotorService.GetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:984 |
-| 884 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:995 |
-| 884 | CPicoMotor.StepToMillimeter | resolved | double Drilling.Common.Interface.CPicoMotor.StepToMillimeter(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36 |
-| 885 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:995 |
-| 886 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:995 |
-| 887 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:995 |
-| 888 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:995 |
-| 888 | GetSimulationStepDistance | resolved | double Drilling.Common.Interface.CPicoMotorService.GetSimulationStepDistance(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:749 |
-| 889 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:995 |
-| 889 | GetSimulationStepDistance | resolved | double Drilling.Common.Interface.CPicoMotorService.GetSimulationStepDistance(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:749 |
-| 898 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:978 |
+| 874 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
+| 875 | GetPosition | resolved | double Drilling.Common.Interface.CPicoMotorService.GetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:994 |
+| 894 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:1005 |
+| 894 | CPicoMotor.StepToMillimeter | resolved | double Drilling.Common.Interface.CPicoMotor.StepToMillimeter(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36 |
+| 895 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:1005 |
+| 896 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:1005 |
+| 897 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:1005 |
+| 898 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:1005 |
+| 898 | GetSimulationStepDistance | resolved | double Drilling.Common.Interface.CPicoMotorService.GetSimulationStepDistance(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:762 |
+| 899 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:1005 |
+| 899 | GetSimulationStepDistance | resolved | double Drilling.Common.Interface.CPicoMotorService.GetSimulationStepDistance(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:762 |
+| 908 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 864 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
-| 864 | local-declaration | 지역 변수를 선언합니다: var status = GetStatus(number); |
-| 864 | variable-initializer | 변수의 초기값을 지정합니다: status = GetStatus(number) |
-| 865 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetPosition(status, motorNo) |
-| 865 | local-declaration | 지역 변수를 선언합니다: var position = GetPosition(status, motorNo); |
-| 865 | variable-initializer | 변수의 초기값을 지정합니다: position = GetPosition(status, motorNo) |
-| 866 | assignment | 값을 대상에 대입합니다: status = command switch { EN_PICO_MOTOR_COMMAND.Connect => status with { IsConnected = true }, EN_PICO_MOTOR_COMMAND.Disconnect => status with { IsConnected = false }, EN_PICO_MOTOR_COMMAND.SetVelocity => status with { CurrentVelo |
-| 866 | switch-expression | 값별 결과식을 선택합니다: command switch { EN_PICO_MOTOR_COMMAND.Connect => status with { IsConnected = true }, EN_PICO_MOTOR_COMMAND.Disconnect => status with { IsConnected = false }, EN_PICO_MOTOR_COMMAND.SetVelocity => status with { CurrentVelocity = pa |
-| 870 | assignment | 값을 대상에 대입합니다: IsConnected = true |
-| 874 | assignment | 값을 대상에 대입합니다: IsConnected = false |
-| 878 | assignment | 값을 대상에 대입합니다: CurrentVelocity = parameter |
-| 882 | assignment | 값을 대상에 대입합니다: CurrentAcceleration = parameter |
-| 884 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(status, motorNo, CPicoMotor.StepToMillimeter(status.HomePosition)) |
-| 884 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.StepToMillimeter(status.HomePosition) |
-| 885 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(status, motorNo, position - parameter) |
-| 886 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(status, motorNo, position + parameter) |
-| 887 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(status, motorNo, parameter) |
-| 888 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(status, motorNo, position - GetSimulationStepDistance(status)) |
-| 888 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSimulationStepDistance(status) |
-| 889 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(status, motorNo, position + GetSimulationStepDistance(status)) |
-| 889 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSimulationStepDistance(status) |
-| 892 | local-declaration | 지역 변수를 선언합니다: var motionState = command switch { EN_PICO_MOTOR_COMMAND.JogNegative or EN_PICO_MOTOR_COMMAND.JogPositive => "JOG", EN_PICO_MOTOR_COMMAND.StopMotion or EN_PICO_MOTOR_COMMAND.AllMotorStop or EN_PICO_MOTOR_COMMAND.Disconnect => "IDL |
-| 892 | switch-expression | 값별 결과식을 선택합니다: command switch { EN_PICO_MOTOR_COMMAND.JogNegative or EN_PICO_MOTOR_COMMAND.JogPositive => "JOG", EN_PICO_MOTOR_COMMAND.StopMotion or EN_PICO_MOTOR_COMMAND.AllMotorStop or EN_PICO_MOTOR_COMMAND.Disconnect => "IDLE", _ => status.Mo |
-| 892 | variable-initializer | 변수의 초기값을 지정합니다: motionState = command switch { EN_PICO_MOTOR_COMMAND.JogNegative or EN_PICO_MOTOR_COMMAND.JogPositive => "JOG", EN_PICO_MOTOR_COMMAND.StopMotion or EN_PICO_MOTOR_COMMAND.AllMotorStop or EN_PICO_MOTOR_COMMAND.Disconnect => "IDLE",  |
-| 898 | assignment | 값을 대상에 대입합니다: SelectedMotorNo = motorNo |
-| 898 | assignment | 값을 대상에 대입합니다: MotionState = motionState |
-| 898 | assignment | 값을 대상에 대입합니다: CommOk = true |
-| 898 | assignment | 값을 대상에 대입합니다: LastError = EN_PICO_MOTOR_ERROR.Ok |
-| 898 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
-| 898 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, status with { SelectedMotorNo = motorNo, MotionState = motionState, CommOk = true, LastError = EN_PICO_MOTOR_ERROR.Ok, UpdatedAt = DateTimeOffset.Now }) |
+| 874 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
+| 874 | local-declaration | 지역 변수를 선언합니다: var status = GetStatus(number); |
+| 874 | variable-initializer | 변수의 초기값을 지정합니다: status = GetStatus(number) |
+| 875 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetPosition(status, motorNo) |
+| 875 | local-declaration | 지역 변수를 선언합니다: var position = GetPosition(status, motorNo); |
+| 875 | variable-initializer | 변수의 초기값을 지정합니다: position = GetPosition(status, motorNo) |
+| 876 | assignment | 값을 대상에 대입합니다: status = command switch { EN_PICO_MOTOR_COMMAND.Connect => status with { IsConnected = true }, EN_PICO_MOTOR_COMMAND.Disconnect => status with { IsConnected = false }, EN_PICO_MOTOR_COMMAND.SetVelocity => status with { CurrentVelo |
+| 876 | switch-expression | 값별 결과식을 선택합니다: command switch { EN_PICO_MOTOR_COMMAND.Connect => status with { IsConnected = true }, EN_PICO_MOTOR_COMMAND.Disconnect => status with { IsConnected = false }, EN_PICO_MOTOR_COMMAND.SetVelocity => status with { CurrentVelocity = pa |
+| 880 | assignment | 값을 대상에 대입합니다: IsConnected = true |
+| 884 | assignment | 값을 대상에 대입합니다: IsConnected = false |
+| 888 | assignment | 값을 대상에 대입합니다: CurrentVelocity = parameter |
+| 892 | assignment | 값을 대상에 대입합니다: CurrentAcceleration = parameter |
+| 894 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(status, motorNo, CPicoMotor.StepToMillimeter(status.HomePosition)) |
+| 894 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.StepToMillimeter(status.HomePosition) |
+| 895 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(status, motorNo, position - parameter) |
+| 896 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(status, motorNo, position + parameter) |
+| 897 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(status, motorNo, parameter) |
+| 898 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(status, motorNo, position - GetSimulationStepDistance(status)) |
+| 898 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSimulationStepDistance(status) |
+| 899 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(status, motorNo, position + GetSimulationStepDistance(status)) |
+| 899 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSimulationStepDistance(status) |
+| 902 | local-declaration | 지역 변수를 선언합니다: var motionState = command switch { EN_PICO_MOTOR_COMMAND.JogNegative or EN_PICO_MOTOR_COMMAND.JogPositive => "JOG", EN_PICO_MOTOR_COMMAND.StopMotion or EN_PICO_MOTOR_COMMAND.AllMotorStop or EN_PICO_MOTOR_COMMAND.Disconnect => "IDL |
+| 902 | switch-expression | 값별 결과식을 선택합니다: command switch { EN_PICO_MOTOR_COMMAND.JogNegative or EN_PICO_MOTOR_COMMAND.JogPositive => "JOG", EN_PICO_MOTOR_COMMAND.StopMotion or EN_PICO_MOTOR_COMMAND.AllMotorStop or EN_PICO_MOTOR_COMMAND.Disconnect => "IDLE", _ => status.Mo |
+| 902 | variable-initializer | 변수의 초기값을 지정합니다: motionState = command switch { EN_PICO_MOTOR_COMMAND.JogNegative or EN_PICO_MOTOR_COMMAND.JogPositive => "JOG", EN_PICO_MOTOR_COMMAND.StopMotion or EN_PICO_MOTOR_COMMAND.AllMotorStop or EN_PICO_MOTOR_COMMAND.Disconnect => "IDLE",  |
+| 908 | assignment | 값을 대상에 대입합니다: SelectedMotorNo = motorNo |
+| 908 | assignment | 값을 대상에 대입합니다: MotionState = motionState |
+| 908 | assignment | 값을 대상에 대입합니다: CommOk = true |
+| 908 | assignment | 값을 대상에 대입합니다: LastError = EN_PICO_MOTOR_ERROR.Ok |
+| 908 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
+| 908 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, status with { SelectedMotorNo = motorNo, MotionState = motionState, CommOk = true, LastError = EN_PICO_MOTOR_ERROR.Ok, UpdatedAt = DateTimeOffset.Now }) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteSimulation"]
- N0["L866 switch-expression"]
+ N0["L876 switch-expression"]
  M -->|포함| N0
- N1["L892 switch-expression"]
+ N1["L902 switch-expression"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteSimulationPositionMove` · L901–960
+### MethodDeclaration `ExecuteSimulationPositionMove` · L911–970
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:901–960](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L901-L960)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:911–970](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L911-L970)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.Common.Interface.CPicoMotorService.ExecuteSimulationPositionMove(int, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private, async |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -4522,149 +4570,149 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:505–505](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L505-L505) | ExecuteSimulationPositionMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:511–511](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L511-L511) | ExecuteSimulationPositionMove | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 903 | CancelMotion | resolved | void Drilling.Common.Interface.CPicoMotorService.CancelMotion(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:636 |
-| 904 | CancellationTokenSource.CreateLinkedTokenSource | resolved | System.Threading.CancellationTokenSource System.Threading.CancellationTokenSource.CreateLinkedTokenSource(System.Threading.CancellationToken) |
-| 912 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416 |
-| 913 | GetPosition | resolved | double Drilling.Common.Interface.CPicoMotorService.GetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:984 |
-| 916 | CPicoMotor.StepToMillimeter | resolved | double Drilling.Common.Interface.CPicoMotor.StepToMillimeter(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36 |
-| 917 | Math.Abs | resolved | double System.Math.Abs(double) |
-| 918 | Math.Abs | resolved | double System.Math.Abs(double) |
-| 929 | linked.Token.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 930 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416 |
-| 931 | GetPosition | resolved | double Drilling.Common.Interface.CPicoMotorService.GetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:984 |
-| 933 | Math.Abs | resolved | double System.Math.Abs(double) |
-| 935 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:978 |
-| 935 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:995 |
-| 939 | GetSimulationStepDistance | resolved | double Drilling.Common.Interface.CPicoMotorService.GetSimulationStepDistance(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:749 |
-| 940 | Math.Abs | resolved | double System.Math.Abs(double) |
-| 940 | Math.Sign | resolved | int System.Math.Sign(double) |
-| 941 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:978 |
-| 941 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:995 |
-| 942 | Task.Delay | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Delay(int, System.Threading.CancellationToken) |
-| 947 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:978 |
-| 947 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416 |
-| 953 | _motionTokens.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.TryGetValue(int, out System.Threading.CancellationTokenSource) |
-| 953 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
-| 955 | _motionTokens.Remove | resolved | bool System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.Remove(int) |
-| 956 | token.Dispose | resolved | void System.Threading.CancellationTokenSource.Dispose() |
+| 913 | CancelMotion | resolved | void Drilling.Common.Interface.CPicoMotorService.CancelMotion(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:649 |
+| 914 | CancellationTokenSource.CreateLinkedTokenSource | resolved | System.Threading.CancellationTokenSource System.Threading.CancellationTokenSource.CreateLinkedTokenSource(System.Threading.CancellationToken) |
+| 922 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
+| 923 | GetPosition | resolved | double Drilling.Common.Interface.CPicoMotorService.GetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:994 |
+| 926 | CPicoMotor.StepToMillimeter | resolved | double Drilling.Common.Interface.CPicoMotor.StepToMillimeter(long) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36 |
+| 927 | Math.Abs | resolved | double System.Math.Abs(double) |
+| 928 | Math.Abs | resolved | double System.Math.Abs(double) |
+| 939 | linked.Token.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 940 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
+| 941 | GetPosition | resolved | double Drilling.Common.Interface.CPicoMotorService.GetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:994 |
+| 943 | Math.Abs | resolved | double System.Math.Abs(double) |
+| 945 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988 |
+| 945 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:1005 |
+| 949 | GetSimulationStepDistance | resolved | double Drilling.Common.Interface.CPicoMotorService.GetSimulationStepDistance(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:762 |
+| 950 | Math.Abs | resolved | double System.Math.Abs(double) |
+| 950 | Math.Sign | resolved | int System.Math.Sign(double) |
+| 951 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988 |
+| 951 | SetPosition | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:1005 |
+| 952 | Task.Delay | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Delay(int, System.Threading.CancellationToken) |
+| 957 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988 |
+| 957 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
+| 963 | _motionTokens.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.TryGetValue(int, out System.Threading.CancellationTokenSource) |
+| 963 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
+| 965 | _motionTokens.Remove | resolved | bool System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.Remove(int) |
+| 966 | token.Dispose | resolved | void System.Threading.CancellationTokenSource.Dispose() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 903 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelMotion(number) |
-| 904 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancellationTokenSource.CreateLinkedTokenSource(cancellationToken) |
-| 904 | local-declaration | 지역 변수를 선언합니다: var linked = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken); |
-| 904 | variable-initializer | 변수의 초기값을 지정합니다: linked = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken) |
-| 905 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
-| 907 | assignment | 값을 대상에 대입합니다: _motionTokens[number] = linked |
-| 910 | try | 예외 처리 범위입니다: try |
-| 912 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
-| 912 | local-declaration | 지역 변수를 선언합니다: var status = GetStatus(number); |
-| 912 | variable-initializer | 변수의 초기값을 지정합니다: status = GetStatus(number) |
-| 913 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetPosition(status, motorNo) |
-| 913 | local-declaration | 지역 변수를 선언합니다: var start = GetPosition(status, motorNo); |
-| 913 | variable-initializer | 변수의 초기값을 지정합니다: start = GetPosition(status, motorNo) |
-| 914 | local-declaration | 지역 변수를 선언합니다: var target = command switch { EN_PICO_MOTOR_COMMAND.Home => CPicoMotor.StepToMillimeter(status.HomePosition), EN_PICO_MOTOR_COMMAND.MoveRelativeNegative => start - Math.Abs(parameter), EN_PICO_MOTOR_COMMAND.MoveRelativePositive => |
-| 914 | switch-expression | 값별 결과식을 선택합니다: command switch { EN_PICO_MOTOR_COMMAND.Home => CPicoMotor.StepToMillimeter(status.HomePosition), EN_PICO_MOTOR_COMMAND.MoveRelativeNegative => start - Math.Abs(parameter), EN_PICO_MOTOR_COMMAND.MoveRelativePositive => start + Math |
-| 914 | variable-initializer | 변수의 초기값을 지정합니다: target = command switch { EN_PICO_MOTOR_COMMAND.Home => CPicoMotor.StepToMillimeter(status.HomePosition), EN_PICO_MOTOR_COMMAND.MoveRelativeNegative => start - Math.Abs(parameter), EN_PICO_MOTOR_COMMAND.MoveRelativePositive => sta |
-| 916 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.StepToMillimeter(status.HomePosition) |
-| 917 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(parameter) |
-| 918 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(parameter) |
-| 921 | local-declaration | 지역 변수를 선언합니다: var motionState = command switch { EN_PICO_MOTOR_COMMAND.Home => "HOME", EN_PICO_MOTOR_COMMAND.MoveAbsolute => "ABS MOVE", _ => "REL MOVE" }; |
-| 921 | switch-expression | 값별 결과식을 선택합니다: command switch { EN_PICO_MOTOR_COMMAND.Home => "HOME", EN_PICO_MOTOR_COMMAND.MoveAbsolute => "ABS MOVE", _ => "REL MOVE" } |
-| 921 | variable-initializer | 변수의 초기값을 지정합니다: motionState = command switch { EN_PICO_MOTOR_COMMAND.Home => "HOME", EN_PICO_MOTOR_COMMAND.MoveAbsolute => "ABS MOVE", _ => "REL MOVE" } |
-| 927 | while | 조건을 먼저 확인하며 반복합니다: while (true) |
-| 929 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: linked.Token.ThrowIfCancellationRequested() |
-| 930 | assignment | 값을 대상에 대입합니다: status = GetStatus(number) |
-| 930 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
-| 931 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetPosition(status, motorNo) |
-| 931 | local-declaration | 지역 변수를 선언합니다: var current = GetPosition(status, motorNo); |
-| 931 | variable-initializer | 변수의 초기값을 지정합니다: current = GetPosition(status, motorNo) |
-| 932 | local-declaration | 지역 변수를 선언합니다: var distance = target - current; |
-| 932 | variable-initializer | 변수의 초기값을 지정합니다: distance = target - current |
-| 933 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(distance) |
-| 933 | if | 조건에 따라 분기합니다: if (Math.Abs(distance) <= 0.000001) |
-| 935 | assignment | 값을 대상에 대입합니다: SelectedMotorNo = motorNo |
-| 935 | assignment | 값을 대상에 대입합니다: MotionState = "IDLE" |
-| 935 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
-| 935 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, SetPosition(status, motorNo, target)with { SelectedMotorNo = motorNo, MotionState = "IDLE", UpdatedAt = DateTimeOffset.Now }) |
-| 935 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(status, motorNo, target) |
-| 936 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 939 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSimulationStepDistance(status) |
-| 939 | local-declaration | 지역 변수를 선언합니다: var stepDistance = GetSimulationStepDistance(status); |
-| 939 | variable-initializer | 변수의 초기값을 지정합니다: stepDistance = GetSimulationStepDistance(status) |
-| 940 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(distance) |
-| 940 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Sign(distance) |
-| 940 | conditional-expression | 조건에 따라 결과식을 선택합니다: Math.Abs(distance) <= stepDistance ? target : current + (Math.Sign(distance) * stepDistance) |
-| 940 | local-declaration | 지역 변수를 선언합니다: var position = Math.Abs(distance) <= stepDistance ? target : current + (Math.Sign(distance) * stepDistance); |
-| 940 | variable-initializer | 변수의 초기값을 지정합니다: position = Math.Abs(distance) <= stepDistance ? target : current + (Math.Sign(distance) * stepDistance) |
-| 941 | assignment | 값을 대상에 대입합니다: SelectedMotorNo = motorNo |
-| 941 | assignment | 값을 대상에 대입합니다: MotionState = motionState |
-| 941 | assignment | 값을 대상에 대입합니다: CommOk = true |
-| 941 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
-| 941 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, SetPosition(status, motorNo, position)with { SelectedMotorNo = motorNo, MotionState = motionState, CommOk = true, UpdatedAt = DateTimeOffset.Now }) |
-| 941 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(status, motorNo, position) |
-| 942 | await | 비동기 완료를 기다립니다: await Task.Delay(SimulationIntervalMs, linked.Token) |
-| 942 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(SimulationIntervalMs, linked.Token) |
-| 945 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested) |
-| 947 | assignment | 값을 대상에 대입합니다: MotionState = "IDLE" |
-| 947 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
-| 947 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, GetStatus(number)with { MotionState = "IDLE", UpdatedAt = DateTimeOffset.Now }) |
-| 947 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
-| 949 | finally | 종료 정리 구간입니다: finally |
-| 951 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
-| 953 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _motionTokens.TryGetValue(number, out var token) |
-| 953 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(token, linked) |
-| 953 | if | 조건에 따라 분기합니다: if (_motionTokens.TryGetValue(number, out var token) && ReferenceEquals(token, linked)) |
-| 955 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _motionTokens.Remove(number) |
-| 956 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: token.Dispose() |
+| 913 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelMotion(number) |
+| 914 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancellationTokenSource.CreateLinkedTokenSource(cancellationToken) |
+| 914 | local-declaration | 지역 변수를 선언합니다: var linked = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken); |
+| 914 | variable-initializer | 변수의 초기값을 지정합니다: linked = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken) |
+| 915 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
+| 917 | assignment | 값을 대상에 대입합니다: _motionTokens[number] = linked |
+| 920 | try | 예외 처리 범위입니다: try |
+| 922 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
+| 922 | local-declaration | 지역 변수를 선언합니다: var status = GetStatus(number); |
+| 922 | variable-initializer | 변수의 초기값을 지정합니다: status = GetStatus(number) |
+| 923 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetPosition(status, motorNo) |
+| 923 | local-declaration | 지역 변수를 선언합니다: var start = GetPosition(status, motorNo); |
+| 923 | variable-initializer | 변수의 초기값을 지정합니다: start = GetPosition(status, motorNo) |
+| 924 | local-declaration | 지역 변수를 선언합니다: var target = command switch { EN_PICO_MOTOR_COMMAND.Home => CPicoMotor.StepToMillimeter(status.HomePosition), EN_PICO_MOTOR_COMMAND.MoveRelativeNegative => start - Math.Abs(parameter), EN_PICO_MOTOR_COMMAND.MoveRelativePositive => |
+| 924 | switch-expression | 값별 결과식을 선택합니다: command switch { EN_PICO_MOTOR_COMMAND.Home => CPicoMotor.StepToMillimeter(status.HomePosition), EN_PICO_MOTOR_COMMAND.MoveRelativeNegative => start - Math.Abs(parameter), EN_PICO_MOTOR_COMMAND.MoveRelativePositive => start + Math |
+| 924 | variable-initializer | 변수의 초기값을 지정합니다: target = command switch { EN_PICO_MOTOR_COMMAND.Home => CPicoMotor.StepToMillimeter(status.HomePosition), EN_PICO_MOTOR_COMMAND.MoveRelativeNegative => start - Math.Abs(parameter), EN_PICO_MOTOR_COMMAND.MoveRelativePositive => sta |
+| 926 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CPicoMotor.StepToMillimeter(status.HomePosition) |
+| 927 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(parameter) |
+| 928 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(parameter) |
+| 931 | local-declaration | 지역 변수를 선언합니다: var motionState = command switch { EN_PICO_MOTOR_COMMAND.Home => "HOME", EN_PICO_MOTOR_COMMAND.MoveAbsolute => "ABS MOVE", _ => "REL MOVE" }; |
+| 931 | switch-expression | 값별 결과식을 선택합니다: command switch { EN_PICO_MOTOR_COMMAND.Home => "HOME", EN_PICO_MOTOR_COMMAND.MoveAbsolute => "ABS MOVE", _ => "REL MOVE" } |
+| 931 | variable-initializer | 변수의 초기값을 지정합니다: motionState = command switch { EN_PICO_MOTOR_COMMAND.Home => "HOME", EN_PICO_MOTOR_COMMAND.MoveAbsolute => "ABS MOVE", _ => "REL MOVE" } |
+| 937 | while | 조건을 먼저 확인하며 반복합니다: while (true) |
+| 939 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: linked.Token.ThrowIfCancellationRequested() |
+| 940 | assignment | 값을 대상에 대입합니다: status = GetStatus(number) |
+| 940 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
+| 941 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetPosition(status, motorNo) |
+| 941 | local-declaration | 지역 변수를 선언합니다: var current = GetPosition(status, motorNo); |
+| 941 | variable-initializer | 변수의 초기값을 지정합니다: current = GetPosition(status, motorNo) |
+| 942 | local-declaration | 지역 변수를 선언합니다: var distance = target - current; |
+| 942 | variable-initializer | 변수의 초기값을 지정합니다: distance = target - current |
+| 943 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(distance) |
+| 943 | if | 조건에 따라 분기합니다: if (Math.Abs(distance) <= 0.000001) |
+| 945 | assignment | 값을 대상에 대입합니다: SelectedMotorNo = motorNo |
+| 945 | assignment | 값을 대상에 대입합니다: MotionState = "IDLE" |
+| 945 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
+| 945 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, SetPosition(status, motorNo, target)with { SelectedMotorNo = motorNo, MotionState = "IDLE", UpdatedAt = DateTimeOffset.Now }) |
+| 945 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(status, motorNo, target) |
+| 946 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 949 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSimulationStepDistance(status) |
+| 949 | local-declaration | 지역 변수를 선언합니다: var stepDistance = GetSimulationStepDistance(status); |
+| 949 | variable-initializer | 변수의 초기값을 지정합니다: stepDistance = GetSimulationStepDistance(status) |
+| 950 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(distance) |
+| 950 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Sign(distance) |
+| 950 | conditional-expression | 조건에 따라 결과식을 선택합니다: Math.Abs(distance) <= stepDistance ? target : current + (Math.Sign(distance) * stepDistance) |
+| 950 | local-declaration | 지역 변수를 선언합니다: var position = Math.Abs(distance) <= stepDistance ? target : current + (Math.Sign(distance) * stepDistance); |
+| 950 | variable-initializer | 변수의 초기값을 지정합니다: position = Math.Abs(distance) <= stepDistance ? target : current + (Math.Sign(distance) * stepDistance) |
+| 951 | assignment | 값을 대상에 대입합니다: SelectedMotorNo = motorNo |
+| 951 | assignment | 값을 대상에 대입합니다: MotionState = motionState |
+| 951 | assignment | 값을 대상에 대입합니다: CommOk = true |
+| 951 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
+| 951 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, SetPosition(status, motorNo, position)with { SelectedMotorNo = motorNo, MotionState = motionState, CommOk = true, UpdatedAt = DateTimeOffset.Now }) |
+| 951 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPosition(status, motorNo, position) |
+| 952 | await | 비동기 완료를 기다립니다: await Task.Delay(SimulationIntervalMs, linked.Token) |
+| 952 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(SimulationIntervalMs, linked.Token) |
+| 955 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested) |
+| 957 | assignment | 값을 대상에 대입합니다: MotionState = "IDLE" |
+| 957 | assignment | 값을 대상에 대입합니다: UpdatedAt = DateTimeOffset.Now |
+| 957 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetStatus(number, GetStatus(number)with { MotionState = "IDLE", UpdatedAt = DateTimeOffset.Now }) |
+| 957 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetStatus(number) |
+| 959 | finally | 종료 정리 구간입니다: finally |
+| 961 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
+| 963 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _motionTokens.TryGetValue(number, out var token) |
+| 963 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(token, linked) |
+| 963 | if | 조건에 따라 분기합니다: if (_motionTokens.TryGetValue(number, out var token) && ReferenceEquals(token, linked)) |
+| 965 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _motionTokens.Remove(number) |
+| 966 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: token.Dispose() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteSimulationPositionMove"]
- N0["L905 lock"]
+ N0["L915 lock"]
  M -->|포함| N0
- N1["L910 try"]
+ N1["L920 try"]
  M -->|포함| N1
- N2["L914 switch-expression"]
+ N2["L924 switch-expression"]
  N1 -->|포함| N2
- N3["L921 switch-expression"]
+ N3["L931 switch-expression"]
  N1 -->|포함| N3
- N4["L927 while"]
+ N4["L937 while"]
  N1 -->|포함| N4
- N5["L933 if"]
+ N5["L943 if"]
  N4 -->|포함| N5
- N6["L945 catch"]
+ N6["L955 catch"]
  N1 -->|포함| N6
- N7["L949 finally"]
+ N7["L959 finally"]
  N1 -->|포함| N7
- N8["L951 lock"]
+ N8["L961 lock"]
  N7 -->|포함| N8
- N9["L953 if"]
+ N9["L963 if"]
  N8 -->|포함| N9
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetSession` · L962–976
+### MethodDeclaration `GetSession` · L972–986
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:962–976](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L962-L976)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:972–986](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L972-L986)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CPicoMotorCommandSession Drilling.Common.Interface.CPicoMotorService.GetSession(int, bool) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.Common.Interface.CPicoMotorCommandSession |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -4677,59 +4725,58 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:438–438](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L438-L438) | GetSession | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:583–583](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L583-L583) | GetSession | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:794–794](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L794-L794) | GetSession | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:809–809](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L809-L809) | GetSession | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:596–596](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L596-L596) | GetSession | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:807–807](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L807-L807) | GetSession | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:822–822](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L822-L822) | GetSession | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 966 | _sessions.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CPicoMotorCommandSession>.TryGetValue(int, out Drilling.Common.Interface.CPicoMotorCommandSession) |
-| 968 | new CPicoMotorCommandSession | resolved | Drilling.Common.Interface.CPicoMotorCommandSession.CPicoMotorCommandSession() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:126 |
-| 973 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 976 | _sessions.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CPicoMotorCommandSession>.TryGetValue(int, out Drilling.Common.Interface.CPicoMotorCommandSession) |
+| 978 | new CPicoMotorCommandSession | resolved | Drilling.Common.Interface.CPicoMotorCommandSession.CPicoMotorCommandSession() · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:127 |
+| 983 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 964 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
-| 966 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _sessions.TryGetValue(number, out var session) |
-| 966 | if | 조건에 따라 분기합니다: if (!_sessions.TryGetValue(number, out var session)) |
-| 968 | assignment | 값을 대상에 대입합니다: session = new CPicoMotorCommandSession() |
-| 968 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CPicoMotorCommandSession() |
-| 969 | assignment | 값을 대상에 대입합니다: _sessions[number] = session |
-| 972 | if | 조건에 따라 분기합니다: if (requireConnected && !session.IsConnected) |
-| 973 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("PicoMotor is not connected.") |
-| 973 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("PicoMotor is not connected."); |
-| 974 | return | 호출자에게 값 또는 제어를 반환합니다: return session; |
+| 974 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
+| 976 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _sessions.TryGetValue(number, out var session) |
+| 976 | if | 조건에 따라 분기합니다: if (!_sessions.TryGetValue(number, out var session)) |
+| 978 | assignment | 값을 대상에 대입합니다: session = new CPicoMotorCommandSession() |
+| 978 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CPicoMotorCommandSession() |
+| 979 | assignment | 값을 대상에 대입합니다: _sessions[number] = session |
+| 982 | if | 조건에 따라 분기합니다: if (requireConnected && !session.IsConnected) |
+| 983 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("PicoMotor is not connected.") |
+| 983 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("PicoMotor is not connected."); |
+| 984 | return | 호출자에게 값 또는 제어를 반환합니다: return session; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["GetSession"]
- N0["L964 lock"]
+ N0["L974 lock"]
  M -->|포함| N0
- N1["L966 if"]
+ N1["L976 if"]
  N0 -->|포함| N1
- N2["L972 if"]
+ N2["L982 if"]
  N0 -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SetStatus` · L978–982
+### MethodDeclaration `SetStatus` · L988–992
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:978–982](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L978-L982)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988–992](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L988-L992)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -4742,49 +4789,49 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L460-L460) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:524–524](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L524-L524) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:571–571](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L571-L571) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:599–599](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L599-L599) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:606–606](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L606-L606) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:611–611](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L611-L611) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:713–713](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L713-L713) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:797–797](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L797-L797) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:805–805](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L805-L805) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:851–859](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L851-L859) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:898–898](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L898-L898) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:935–935](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L935-L935) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:941–941](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L941-L941) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:947–947](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L947-L947) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:466–466](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L466-L466) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:537–537](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L537-L537) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:584–584](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L584-L584) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:612–612](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L612-L612) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:619–619](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L619-L619) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L624-L624) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:726–726](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L726-L726) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:810–810](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L810-L810) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:818–818](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L818-L818) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:861–869](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L861-L869) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:908–908](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L908-L908) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:945–945](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L945-L945) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:951–951](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L951-L951) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:957–957](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L957-L957) | SetStatus | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 980 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
-| 981 | assignment | 값을 대상에 대입합니다: _statuses[number] = status |
+| 990 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_syncRoot) |
+| 991 | assignment | 값을 대상에 대입합니다: _statuses[number] = status |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["SetStatus"]
- N0["L980 lock"]
+ N0["L990 lock"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetPosition` · L984–993
+### MethodDeclaration `GetPosition` · L994–1003
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:984–993](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L984-L993)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:994–1003](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L994-L1003)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Interface.CPicoMotorService.GetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | double |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -4797,40 +4844,40 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:687–687](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L687-L687) | GetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:700–700](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L700-L700) | GetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:865–865](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L865-L865) | GetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:913–913](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L913-L913) | GetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:931–931](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L931-L931) | GetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:700–700](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L700-L700) | GetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:713–713](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L713-L713) | GetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:875–875](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L875-L875) | GetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:923–923](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L923-L923) | GetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:941–941](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L941-L941) | GetPosition | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 986 | return | 호출자에게 값 또는 제어를 반환합니다: return motorNo switch { 1 => status.Motor1Position, 2 => status.Motor2Position, 3 => status.Motor3Position, _ => status.Motor4Position }; |
-| 986 | switch-expression | 값별 결과식을 선택합니다: motorNo switch { 1 => status.Motor1Position, 2 => status.Motor2Position, 3 => status.Motor3Position, _ => status.Motor4Position } |
+| 996 | return | 호출자에게 값 또는 제어를 반환합니다: return motorNo switch { 1 => status.Motor1Position, 2 => status.Motor2Position, 3 => status.Motor3Position, _ => status.Motor4Position }; |
+| 996 | switch-expression | 값별 결과식을 선택합니다: motorNo switch { 1 => status.Motor1Position, 2 => status.Motor2Position, 3 => status.Motor3Position, _ => status.Motor4Position } |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["GetPosition"]
- N0["L986 switch-expression"]
+ N0["L996 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SetPosition` · L995–1016
+### MethodDeclaration `SetPosition` · L1005–1026
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:995–1016](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L995-L1016)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:1005–1026](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L1005-L1026)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.SetPosition(Drilling.Common.Interface.ST_PICO_MOTOR_STATUS, int, double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS |
-| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12592:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:12615:ClassDeclaration |
 
 입력 계약:
 
@@ -4844,34 +4891,34 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:704–704](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L704-L704) | SetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:710–710](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L710-L710) | SetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:884–884](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L884-L884) | SetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:885–885](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L885-L885) | SetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:886–886](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L886-L886) | SetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:887–887](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L887-L887) | SetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:888–888](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L888-L888) | SetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:889–889](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L889-L889) | SetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:935–935](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L935-L935) | SetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:941–941](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L941-L941) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:717–717](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L717-L717) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:723–723](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L723-L723) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:894–894](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L894-L894) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:895–895](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L895-L895) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:896–896](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L896-L896) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:897–897](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L897-L897) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:898–898](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L898-L898) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:899–899](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L899-L899) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:945–945](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L945-L945) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:951–951](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L951-L951) | SetPosition | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 997 | return | 호출자에게 값 또는 제어를 반환합니다: return motorNo switch { 1 => status with { Motor1Position = value }, 2 => status with { Motor2Position = value }, 3 => status with { Motor3Position = value }, _ => status with { Motor4Position = value } }; |
-| 997 | switch-expression | 값별 결과식을 선택합니다: motorNo switch { 1 => status with { Motor1Position = value }, 2 => status with { Motor2Position = value }, 3 => status with { Motor3Position = value }, _ => status with { Motor4Position = value } } |
-| 1001 | assignment | 값을 대상에 대입합니다: Motor1Position = value |
-| 1005 | assignment | 값을 대상에 대입합니다: Motor2Position = value |
-| 1009 | assignment | 값을 대상에 대입합니다: Motor3Position = value |
-| 1013 | assignment | 값을 대상에 대입합니다: Motor4Position = value |
+| 1007 | return | 호출자에게 값 또는 제어를 반환합니다: return motorNo switch { 1 => status with { Motor1Position = value }, 2 => status with { Motor2Position = value }, 3 => status with { Motor3Position = value }, _ => status with { Motor4Position = value } }; |
+| 1007 | switch-expression | 값별 결과식을 선택합니다: motorNo switch { 1 => status with { Motor1Position = value }, 2 => status with { Motor2Position = value }, 3 => status with { Motor3Position = value }, _ => status with { Motor4Position = value } } |
+| 1011 | assignment | 값을 대상에 대입합니다: Motor1Position = value |
+| 1015 | assignment | 값을 대상에 대입합니다: Motor2Position = value |
+| 1019 | assignment | 값을 대상에 대입합니다: Motor3Position = value |
+| 1023 | assignment | 값을 대상에 대입합니다: Motor4Position = value |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["SetPosition"]
- N0["L997 switch-expression"]
+ N0["L1007 switch-expression"]
  M -->|포함| N0
 ```
 

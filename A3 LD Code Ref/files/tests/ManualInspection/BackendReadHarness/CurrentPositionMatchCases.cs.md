@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | f6ff367836b226b15d1022df7e3eabc575c44d6070b69577c9db60a2c49df927 |
 | 파일 분류 | code |
 | 원본 크기/행 | 2,762 bytes / 43 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/CurrentPositionMatchCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/CurrentPositionMatchCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -35,7 +35,7 @@
 
 ### MethodDeclaration `RunCurrentPositionMatchChecks` · L8–42
 
-[tests/ManualInspection/BackendReadHarness/CurrentPositionMatchCases.cs:8–42](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/CurrentPositionMatchCases.cs#L8-L42)
+[tests/ManualInspection/BackendReadHarness/CurrentPositionMatchCases.cs:8–42](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/CurrentPositionMatchCases.cs#L8-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -170,7 +170,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Target` · L10–10
 
-[tests/ManualInspection/BackendReadHarness/CurrentPositionMatchCases.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/CurrentPositionMatchCases.cs#L10-L10)
+[tests/ManualInspection/BackendReadHarness/CurrentPositionMatchCases.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/CurrentPositionMatchCases.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -193,7 +193,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 10 | new | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT.ST_REVIEW_PLAN_POINT(int, string, int, int, int, int, int, bool, double, double, double, double, double, double, Drilling.Common.Review.EN_REVIEW_POINT_STATE, string) · Drilling.Common/Review/CReviewManager.cs:4038 |
+| 10 | new | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT.ST_REVIEW_PLAN_POINT(int, string, int, int, int, int, int, bool, double, double, double, double, double, double, Drilling.Common.Review.EN_REVIEW_POINT_STATE, string) · Drilling.Common/Review/CReviewManager.cs:4041 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -205,7 +205,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Match` · L11–12
 
-[tests/ManualInspection/BackendReadHarness/CurrentPositionMatchCases.cs:11–12](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/CurrentPositionMatchCases.cs#L11-L12)
+[tests/ManualInspection/BackendReadHarness/CurrentPositionMatchCases.cs:11–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/CurrentPositionMatchCases.cs#L11-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

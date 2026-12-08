@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | fa53fda84986c158ddaeb19d6d6362d8a060fb5bfeee798fe3d6d298c3f120e4 |
 | 파일 분류 | code |
 | 원본 크기/행 | 15,327 bytes / 320 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -113,7 +113,7 @@
 
 ### EnumMemberDeclaration `String` · L4–4
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:4–4](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L4-L4)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:4–4](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L4-L4)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -128,7 +128,7 @@
 
 ### EnumMemberDeclaration `Int` · L5–5
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:5–5](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L5-L5)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:5–5](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L5-L5)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -143,7 +143,7 @@
 
 ### EnumMemberDeclaration `Double` · L6–6
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:6–6](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L6-L6)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:6–6](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L6-L6)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -158,7 +158,7 @@
 
 ### EnumMemberDeclaration `Bool` · L7–7
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7–7](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L7-L7)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7–7](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L7-L7)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -173,7 +173,7 @@
 
 ### EnumMemberDeclaration `Option` · L43–43
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L43-L43)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L43-L43)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -188,7 +188,7 @@
 
 ### EnumMemberDeclaration `Interface` · L44–44
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L44-L44)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L44-L44)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -203,7 +203,7 @@
 
 ### EnumMemberDeclaration `Io` · L45–45
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L45-L45)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L45-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -218,7 +218,7 @@
 
 ### EnumMemberDeclaration `Motor` · L46–46
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L46-L46)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L46-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -233,7 +233,7 @@
 
 ### EnumMemberDeclaration `Alarm` · L47–47
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L47-L47)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L47-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -248,7 +248,7 @@
 
 ### MethodDeclaration `ToMatrixName` · L71–78
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:71–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L71-L78)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:71–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L71-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -295,7 +295,7 @@
 
 ### MethodDeclaration `ToColumnLetters` · L80–92
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:80–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L80-L92)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:80–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L80-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -345,7 +345,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsDesignCoordinate` · L98–98
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L98-L98)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L98-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -360,7 +360,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsDesignCoordinate` · L98–98
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L98-L98)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L98-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -375,7 +375,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_IsDesignCoordinate` · L98–98
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L98-L98)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L98-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -396,7 +396,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsMeasurementOffsetInitialized` · L99–99
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L99-L99)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L99-L99)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -411,7 +411,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsMeasurementOffsetInitialized` · L99–99
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L99-L99)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L99-L99)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -426,7 +426,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_IsMeasurementOffsetInitialized` · L99–99
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L99-L99)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L99-L99)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -447,7 +447,7 @@ flowchart TD
 
 ### PropertyDeclaration `MeasurementInitializedAt` · L100–100
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L100-L100)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L100-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -462,7 +462,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_MeasurementInitializedAt` · L100–100
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L100-L100)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L100-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -477,7 +477,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_MeasurementInitializedAt` · L100–100
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L100-L100)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L100-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -498,7 +498,7 @@ flowchart TD
 
 ### PropertyDeclaration `ContentSha256` · L105–105
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L105-L105)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L105-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -513,7 +513,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ContentSha256` · L105–105
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L105-L105)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L105-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -528,7 +528,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ContentSha256` · L105–105
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L105-L105)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L105-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -549,7 +549,7 @@ flowchart TD
 
 ### PropertyDeclaration `HasMeasurementStateMetadata` · L106–106
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L106-L106)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L106-L106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -564,7 +564,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_HasMeasurementStateMetadata` · L106–106
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L106-L106)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L106-L106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -579,7 +579,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_HasMeasurementStateMetadata` · L106–106
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L106-L106)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L106-L106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -600,7 +600,7 @@ flowchart TD
 
 ### MethodDeclaration `Empty` · L107–110
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:107–110](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L107-L110)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:107–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L107-L110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -634,7 +634,7 @@ flowchart TD
 
 ### PropertyDeclaration `ExistingApplication` · L132–132
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L132-L132)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L132-L132)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -649,7 +649,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ExistingApplication` · L132–132
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L132-L132)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L132-L132)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -664,7 +664,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNewIfUnchanged` · L137–141
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:137–141](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L137-L141)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:137–141](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L137-L141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -703,7 +703,7 @@ flowchart TD
 
 ### PropertyDeclaration `RootPath` · L143–143
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L143-L143)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L143-L143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -718,7 +718,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RootPath` · L143–143
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L143-L143)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L143-L143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -733,7 +733,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadLatest` · L145–145
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L145-L145)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L145-L145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -755,7 +755,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNew` · L146–146
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L146-L146)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L146-L146)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -778,7 +778,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNewIfLatestUnchanged` · L147–148
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:147–148](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L147-L148)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:147–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L147-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -815,7 +815,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNewFromSourceIfUnchanged` · L149–150
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:149–150](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L149-L150)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:149–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L149-L150)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -854,7 +854,7 @@ flowchart TD
 
 ### MethodDeclaration `FindSourceApplication` · L151–154
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:151–154](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L151-L154)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:151–154](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L151-L154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -877,7 +877,7 @@ flowchart TD
 
 ### MethodDeclaration `FindCommittedSourceApplication` · L155–157
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:155–157](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L155-L157)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:155–157](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L155-L157)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -912,7 +912,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNewFromSource` · L158–163
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:158–163](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L158-L163)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:158–163](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L158-L163)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -937,7 +937,7 @@ flowchart TD
 
 ### MethodDeclaration `RollbackLatest` · L164–167
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:164–167](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L164-L167)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:164–167](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L164-L167)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -960,7 +960,7 @@ flowchart TD
 
 ### FieldDeclaration `AlgorithmName` · L174–174
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L174-L174)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L174-L174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -981,7 +981,7 @@ flowchart TD
 
 ### FieldDeclaration `_normalizedY` · L175–175
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L175-L175)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L175-L175)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -996,7 +996,7 @@ flowchart TD
 
 ### FieldDeclaration `_weights` · L176–176
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L176-L176)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L176-L176)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1011,7 +1011,7 @@ flowchart TD
 
 ### PropertyDeclaration `Rows` · L177–177
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:177–177](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L177-L177)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:177–177](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L177-L177)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1026,7 +1026,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Rows` · L177–177
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:177–177](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L177-L177)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:177–177](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L177-L177)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1041,7 +1041,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L179–214
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:179–214](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L179-L214)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:179–214](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L179-L214)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1196,7 +1196,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Find` · L182–182
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:182–182](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L182-L182)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:182–182](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L182-L182)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1233,7 +1233,7 @@ flowchart TD
 
 ### MethodDeclaration `Contains` · L216–224
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:216–224](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L216-L224)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:216–224](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L216-L224)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1288,7 +1288,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateMeasurements` · L226–233
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:226–233](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L226-L233)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:226–233](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L226-L233)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1327,7 +1327,7 @@ flowchart TD
 
 ### MethodDeclaration `Evaluate` · L235–255
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:235–255](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L235-L255)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:235–255](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L235-L255)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1410,7 +1410,7 @@ flowchart TD
 
 ### MethodDeclaration `FindInterval` · L257–263
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:257–263](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L257-L263)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:257–263](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L257-L263)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1459,7 +1459,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateRow` · L265–269
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:265–269](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L265-L269)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:265–269](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L265-L269)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1511,7 +1511,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadCorrection` · L271–271
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L271-L271)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L271-L271)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1552,7 +1552,7 @@ flowchart TD
 
 ### MethodDeclaration `EvaluateRow` · L272–272
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L272-L272)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L272-L272)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1590,7 +1590,7 @@ flowchart TD
 
 ### MethodDeclaration `Blend` · L273–273
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L273-L273)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L273-L273)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1627,7 +1627,7 @@ flowchart TD
 
 ### MethodDeclaration `Finite` · L274–274
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L274-L274)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L274-L274)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1666,7 +1666,7 @@ flowchart TD
 
 ### PropertyDeclaration `Y` · L280–280
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:280–280](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L280-L280)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:280–280](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L280-L280)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1681,7 +1681,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Normal` · L289–289
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L289-L289)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L289-L289)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1696,7 +1696,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `XFlip` · L290–290
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:290–290](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L290-L290)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:290–290](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L290-L290)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1711,7 +1711,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `YFlip` · L291–291
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:291–291](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L291-L291)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:291–291](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L291-L291)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1726,7 +1726,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `XyFlip` · L292–292
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:292–292](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L292-L292)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:292–292](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L292-L292)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1741,7 +1741,7 @@ flowchart TD
 
 ### MethodDeclaration `VisionErrorToStageOffset` · L297–318
 
-[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:297–318](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L297-L318)
+[tests/ManualInspection/BridgeWriterHarness/Contracts.cs:297–318](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L297-L318)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

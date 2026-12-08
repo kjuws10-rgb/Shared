@@ -1,0 +1,217 @@
+{
+  "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+  "rootManualAuditSha256": "38e8443c484a20b23fb24a8b88c7caacd87ac6e78f53a76e6e082b7c54ebf7d9",
+  "allParentFrozenHashesMatch": true,
+  "files": [
+    {
+      "path": "architecture/01-startup-and-composition.md",
+      "sha256": "dd221aa02ce28e953df6298ea2bfa47cbd3f42642b6712cf5ed2f8714ec4e27c",
+      "bytes": 26775
+    },
+    {
+      "path": "architecture/02-recipe-settings-and-csv.md",
+      "sha256": "27cc11d4fc2e386281dfb74b173269e21457778c5e2ac879c198bb74ea22e6e7",
+      "bytes": 39656
+    },
+    {
+      "path": "architecture/03-coordinate-script-and-mof.md",
+      "sha256": "e4cf0866b6c97d071a798f7c6a6b4f53002ed19a98013941f8a03b5e59c9225d",
+      "bytes": 44088
+    },
+    {
+      "path": "architecture/04-product-and-station-lifecycle.md",
+      "sha256": "f8e1c5cae31483640e337098700c6d98d27efdbc2226bf9284d419913f14ca0a",
+      "bytes": 40786
+    },
+    {
+      "path": "architecture/05-device-interfaces-and-drivers.md",
+      "sha256": "1b3637567380c717748c2a7f14f293df85c62559d012ffc42dc8d48541f687db",
+      "bytes": 23810
+    },
+    {
+      "path": "architecture/06-threading-snapshots-and-logs.md",
+      "sha256": "31e2f1262db0f211e264109774fa9aee21610fafaeb5d60c2642520edb1b752f",
+      "bytes": 42641
+    },
+    {
+      "path": "architecture/07-change-impact-and-offline-reference.md",
+      "sha256": "f8df5e3511452aaa65655fb9327638c918e931e6808bef254dd77b420dd62538",
+      "bytes": 28671
+    },
+    {
+      "path": "architecture/08-alarm-cause-analysis.md",
+      "sha256": "3b4071f79ab106e3dcd9c7c585f16154fad9fa13c954ab070c6e774fc205e766",
+      "bytes": 19908
+    },
+    {
+      "path": "architecture/09_Log_PM_큐와_이력추적.md",
+      "sha256": "27812c62831ea05850461eef88a2ba0886f6c920a42d3af5744146e3a71f4518",
+      "bytes": 64581
+    },
+    {
+      "path": "architecture/10-stage-glass-data-and-product-fields.md",
+      "sha256": "54d7c0749fe2d450a5adfef2214700a92fc07fb29bb7294c8748c6259fd91363",
+      "bytes": 19678
+    },
+    {
+      "path": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "sha256": "e40f83be9ffd0f08a4b058cc20f49f78fa0f0d45e9ec9fa053e07d29c1278082",
+      "bytes": 33500
+    },
+    {
+      "path": "architecture/diagram-spec.json",
+      "sha256": "f01d55019e7f4e24d52828ef7ad14bb1e7975d112b7d7f0fc73f662bce1af093",
+      "bytes": 31590
+    },
+    {
+      "path": "architecture/diagrams/01-startup.svg",
+      "sha256": "d7f422e5072074e4a42484caffee0046d7685ba02185c81e164f8b7daa0a6392",
+      "bytes": 4348
+    },
+    {
+      "path": "architecture/diagrams/02-recipe.svg",
+      "sha256": "e962244310e6341c4e7865d080eb9dec015018e94c84fd9416fce7e1a2158133",
+      "bytes": 4426
+    },
+    {
+      "path": "architecture/diagrams/03-coordinate.svg",
+      "sha256": "80113fdc2a5866bf6e1b303bfc2d1c005f63831ef78c59b2283e5a4f8b19a865",
+      "bytes": 4435
+    },
+    {
+      "path": "architecture/diagrams/04-product.svg",
+      "sha256": "5077219830795a6cb77f7ea668cde2cd8e8e6563a5f4eafc4ba7ccb4f316fca4",
+      "bytes": 6025
+    },
+    {
+      "path": "architecture/diagrams/05-device.svg",
+      "sha256": "638b801c4659b317c7542eac09f46e976d163f0ce1b4bf8be4a62eedecfaf000",
+      "bytes": 4273
+    },
+    {
+      "path": "architecture/diagrams/06-thread.svg",
+      "sha256": "d23121f31222b451d32d2b4e3770d799eac9ea89f2a4745c096a5162380e4a6f",
+      "bytes": 4430
+    },
+    {
+      "path": "architecture/diagrams/07-change.svg",
+      "sha256": "3f62fe26ef8a96f1e4f69b665e08cfe8eec9bc560d7d5cfae2431e9173ae271d",
+      "bytes": 4436
+    },
+    {
+      "path": "architecture/diagrams/08-alarm.svg",
+      "sha256": "60b38e05b864041f5c0c17934386e419a213dd08b89aff9825b634698c7c2884",
+      "bytes": 4333
+    },
+    {
+      "path": "architecture/diagrams/09-log.svg",
+      "sha256": "011913f5fcda540bc59f0256d02185158f4432875870e77089a66a9eac98b71e",
+      "bytes": 4817
+    },
+    {
+      "path": "architecture/diagrams/10-stage-glass.svg",
+      "sha256": "4db3185f02b2f4b519b71ee96f2b264c009a5a4a6cc89e863207bb7d73435f31",
+      "bytes": 6363
+    },
+    {
+      "path": "architecture/diagrams/11-manual-inspection.svg",
+      "sha256": "d867cca3ecb6f85670064930cd81ef7b2fbdcfe5288165e8bb2fb2bafe109cb0",
+      "bytes": 4423
+    },
+    {
+      "path": "architecture/README.md",
+      "sha256": "56556f326c9ec085d26726fc3fd1e40f9a4a0ded8a0431adf7dd1b19bf95de14",
+      "bytes": 7517
+    },
+    {
+      "path": "review/01_Review_계획과_좌표계.md",
+      "sha256": "cc2b04bdca977e0fe4720a55e666de8588f152ea37dff8cbd2197b420c56abad",
+      "bytes": 37806
+    },
+    {
+      "path": "review/02_Masking_Sampling_IOF.md",
+      "sha256": "5d182df83697a7c2597b6a3baa1fa7dde98b628abd38393840d31f7ed4e61784",
+      "bytes": 22293
+    },
+    {
+      "path": "review/03_Vision_패킷과_단위.md",
+      "sha256": "8e5f06757d5efeda48d9c83d6f94897d66ac1810ce417cb4cf253a73e4965992",
+      "bytes": 27007
+    },
+    {
+      "path": "review/04_ReviewOffset_적용과_롤백.md",
+      "sha256": "d10b0b4fd9b58fc2bc6ec2534dba824c3d39a67484157340d910f4424e1a4ac2",
+      "bytes": 57572
+    },
+    {
+      "path": "review/05_결과_Revision_Product_연결.md",
+      "sha256": "2dd1a5ca038f86a9ba409a772c36e5ffe42665c04c9f602f3731bfd435dbc8f1",
+      "bytes": 57216
+    },
+    {
+      "path": "review/06_DefaultOffset_ZeroOrder_FirstBeam.md",
+      "sha256": "2422196475c60ceccdcb33ac2ff1464a13fbc6683e9f9cbcaccbae62fce1c977",
+      "bytes": 28592
+    },
+    {
+      "path": "review/07_Align_Distortion_윈도우_복구.md",
+      "sha256": "1612b6f24cf3522f49fb684e7a166ee484a5b2c5c8abb3ed29c52d434e8fb788",
+      "bytes": 26390
+    },
+    {
+      "path": "review/08_ManualInspection_최종보정_연결.md",
+      "sha256": "d9a78562d013b6bf91b87524516696282b0b10da1947ad3ed692b0a4b521e7c8",
+      "bytes": 38249
+    },
+    {
+      "path": "review/diagram-spec.json",
+      "sha256": "1a3be7a49136b1d803a57bd328a886186a3d67ed0378be4083f2b11e3edb1fcf",
+      "bytes": 29600
+    },
+    {
+      "path": "review/diagrams/review-01.svg",
+      "sha256": "9a5c53590d03f075db725545e4472d51fd5cdbbefa029a7b00bcbae70fe96520",
+      "bytes": 5466
+    },
+    {
+      "path": "review/diagrams/review-02.svg",
+      "sha256": "7ac8b0f89a6a91a50820c4af1ad7cb03355551d180efa790c69120cff5fc1ad7",
+      "bytes": 5820
+    },
+    {
+      "path": "review/diagrams/review-03.svg",
+      "sha256": "bf045a8ff05c7cb655d32d2eac8b8ff715500d99acceb8ec926416ae64337e8f",
+      "bytes": 5597
+    },
+    {
+      "path": "review/diagrams/review-04.svg",
+      "sha256": "1f1f7dc76a38255d6b42479f7921e16ef1108726e3fd660119f80f7708486614",
+      "bytes": 5528
+    },
+    {
+      "path": "review/diagrams/review-05.svg",
+      "sha256": "0683fcf873284a6542a218ee3ce5a3d9ef024d771ffda5a52c3f2566cedb61e5",
+      "bytes": 5442
+    },
+    {
+      "path": "review/diagrams/review-06.svg",
+      "sha256": "7084eb991ede32fc17122f157142229fbe555725541a61a9c89422cc7b1322e5",
+      "bytes": 5704
+    },
+    {
+      "path": "review/diagrams/review-07.svg",
+      "sha256": "663d7638fb5e1a729922ce59f4bd32c91ab622eb2af99a945953df2f86749c9d",
+      "bytes": 5671
+    },
+    {
+      "path": "review/diagrams/review-08.svg",
+      "sha256": "44c7f97855795e3131c0d521a72626585b2aebd6105810a5d59c2b92faa08dc8",
+      "bytes": 5531
+    },
+    {
+      "path": "review/diagrams/review-09.svg",
+      "sha256": "7bb2291eb22701d3a090338f083badc32cf2b5eee87ea9b70e186b5768230135",
+      "bytes": 3846
+    }
+  ]
+}

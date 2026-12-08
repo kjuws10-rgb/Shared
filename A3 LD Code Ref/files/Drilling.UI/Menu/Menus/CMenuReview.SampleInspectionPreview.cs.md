@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
-| 원본 SHA256 | 4eeeb249ab62dc853c16c2cf1a53fe9a43f5312dafe6c8e1762ae5fcc455b97a |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 SHA256 | 6ec563944cc364acacfb482f10f008c0e4464fa4a72568582166367070f35c06 |
 | 파일 분류 | code |
-| 원본 크기/행 | 17,579 bytes / 359 physical lines |
+| 원본 크기/행 | 17,812 bytes / 362 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -21,7 +21,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 타입 | 구분 | 원본 범위 | 선언/상속 |
 | --- | --- | --- | --- |
-| CMenuReview | ClassDeclaration | 7–359 | CMenuReview |
+| CMenuReview | ClassDeclaration | 7–362 | CMenuReview |
 
 ## 멤버 빠른 목록
 
@@ -42,15 +42,15 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | GetOrBuildSampleReviewViewerGlass | MethodDeclaration | L198–257 | Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview) |
 | BuildSampleReviewViewerShotRows | MethodDeclaration | L259–291 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW> Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewerShotRows(Drilling.Common.Review.ST_REVIEW_PLAN, int, System.Collections.Generic.IReadOnlySet<string>, Drilling.UI.Views.CSampleInspectionShot?) |
 | BuildSampleRoughInspectionPreview | MethodDeclaration | L293–324 | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleRoughInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN) |
-| BuildSampleFineInspectionPreview | MethodDeclaration | L326–348 | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleFineInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN) |
-| IsSampleReviewTarget | MethodDeclaration | L350–351 | bool Drilling.UI.Menu.Menus.CMenuReview.IsSampleReviewTarget(Drilling.Common.Review.ST_REVIEW_PLAN_POINT) |
-| ToSampleTarget | MethodDeclaration | L353–357 | Drilling.UI.Views.CSampleInspectionTarget Drilling.UI.Menu.Menus.CMenuReview.ToSampleTarget(Drilling.Common.Review.ST_REVIEW_PLAN_POINT) |
+| BuildSampleFineInspectionPreview | MethodDeclaration | L326–351 | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleFineInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN) |
+| IsSampleReviewTarget | MethodDeclaration | L353–354 | bool Drilling.UI.Menu.Menus.CMenuReview.IsSampleReviewTarget(Drilling.Common.Review.ST_REVIEW_PLAN_POINT) |
+| ToSampleTarget | MethodDeclaration | L356–360 | Drilling.UI.Views.CSampleInspectionTarget Drilling.UI.Menu.Menus.CMenuReview.ToSampleTarget(Drilling.Common.Review.ST_REVIEW_PLAN_POINT) |
 
 ## 멤버별 상세 계약·호출·처리 해설
 
 ### FieldDeclaration `_sampleInspectionPreviewPreparationGate` · L9–9
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L9-L9)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -78,7 +78,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_sampleInspectionPreviewCache` · L10–11
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:10–11](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L10-L11)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:10–11](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L10-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -106,7 +106,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_sampleReviewViewerGlassCache` · L12–13
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:12–13](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L12-L13)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:12–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L12-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -134,7 +134,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_sampleReviewViewerShotCommand` · L14–14
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L14-L14)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -162,7 +162,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ReviewViewerCamera` · L16–16
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L16-L16)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -177,7 +177,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `PrepareSampleInspectionPreviewAsync` · L18–51
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:18–51](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L18-L51)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:18–51](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L18-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -196,7 +196,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:626–626](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L626-L626) | Review.PrepareSampleInspectionPreviewAsync | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:626–626](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L626-L626) | Review.PrepareSampleInspectionPreviewAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -271,7 +271,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildSampleInspectionPreview` · L53–67
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:53–67](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L53-L67)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:53–67](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L53-L67)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -290,15 +290,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L31-L31) | BuildSampleInspectionPreview | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L89-L89) | BuildSampleInspectionPreview | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L31-L31) | BuildSampleInspectionPreview | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L89-L89) | BuildSampleInspectionPreview | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 55 | ArgumentNullException.ThrowIfNull | resolved | void System.ArgumentNullException.ThrowIfNull(object?, string?) |
-| 58 | CSampleInspectionPreview.Empty | resolved | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.CSampleInspectionPreview.Empty(string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:78 |
+| 58 | CSampleInspectionPreview.Empty | resolved | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.CSampleInspectionPreview.Empty(string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:79 |
 | 61 | CreateSampleInspectionPreviewCacheKey | resolved | string Drilling.UI.Menu.Menus.CMenuReview.CreateSampleInspectionPreviewCacheKey(Drilling.UI.Views.CSampleInspectionPreviewRequest) · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:184 |
 | 62 | _sampleInspectionPreviewCache.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<string, Drilling.UI.Views.CSampleInspectionPreview>.TryGetValue(string, out Drilling.UI.Views.CSampleInspectionPreview) |
 | 63 | BuildSampleInspectionPreview | resolved | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN) · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:69 |
@@ -343,7 +343,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildSampleInspectionPreview` · L69–76
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:69–76](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L69-L76)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:69–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L69-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -363,8 +363,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L237-L237) | BuildSampleInspectionPreview | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L63-L63) | BuildSampleInspectionPreview | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L237-L237) | BuildSampleInspectionPreview | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L63-L63) | BuildSampleInspectionPreview | False |
 
 호출하는 대상과 해석 범위:
 
@@ -401,7 +401,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildSampleReviewViewer` · L78–139
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:78–139](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L78-L139)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:78–139](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L78-L139)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -424,14 +424,14 @@ flowchart TD
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 82 | ArgumentNullException.ThrowIfNull | resolved | void System.ArgumentNullException.ThrowIfNull(object?, string?) |
-| 84 | CSampleReviewViewerSnapshot.Empty | resolved | Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Views.CSampleReviewViewerSnapshot.Empty(string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:93 |
+| 84 | CSampleReviewViewerSnapshot.Empty | resolved | Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Views.CSampleReviewViewerSnapshot.Empty(string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:94 |
 | 89 | BuildSampleInspectionPreview | resolved | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest) · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:53 |
 | 90 | inspectionPreview.Targets .Select(target => target.ShotKey) .ToHashSet | resolved | System.Collections.Generic.HashSet<string> System.Collections.Generic.IEnumerable<string>.ToHashSet<string>(System.Collections.Generic.IEqualityComparer<string>?) |
 | 90 | inspectionPreview.Targets .Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleInspectionTarget>.Select<Drilling.UI.Views.CSampleInspectionTarget, string>(System.Func<Drilling.UI.Views.CSampleInspectionTarget, string>) |
 | 93 | inspectionPreview.Targets .Select(target => target.CellNo) .Where(cellNo => cellNo > 0) .ToHashSet | resolved | System.Collections.Generic.HashSet<int> System.Collections.Generic.IEnumerable<int>.ToHashSet<int>() |
 | 93 | inspectionPreview.Targets .Select(target => target.CellNo) .Where | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Where<int>(System.Func<int, bool>) |
 | 93 | inspectionPreview.Targets .Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleInspectionTarget>.Select<Drilling.UI.Views.CSampleInspectionTarget, int>(System.Func<Drilling.UI.Views.CSampleInspectionTarget, int>) |
-| 97 | plan.GetCellPoints | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.ST_REVIEW_PLAN.GetCellPoints(int) · Drilling.Common/Review/CReviewManager.cs:4146 |
+| 97 | plan.GetCellPoints | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.ST_REVIEW_PLAN.GetCellPoints(int) · Drilling.Common/Review/CReviewManager.cs:4149 |
 | 99 | inspectionPreview.Targets.FirstOrDefault | resolved | Drilling.UI.Views.CSampleInspectionTarget? System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleInspectionTarget>.FirstOrDefault<Drilling.UI.Views.CSampleInspectionTarget>() |
 | 100 | plan.Points.FirstOrDefault | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.FirstOrDefault<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, bool>) |
 | 102 | GetOrBuildSampleReviewViewerGlass | resolved | Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview) · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:198 |
@@ -447,11 +447,11 @@ flowchart TD
 | 115 | plan.GetCellPoints(normalizedCellNo) .Select(point => point.HeadNo) .Where(headNo => headNo > 0) .Distinct | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Distinct<int>() |
 | 115 | plan.GetCellPoints(normalizedCellNo) .Select(point => point.HeadNo) .Where | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Where<int>(System.Func<int, bool>) |
 | 115 | plan.GetCellPoints(normalizedCellNo) .Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Select<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, int>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, int>) |
-| 115 | plan.GetCellPoints | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.ST_REVIEW_PLAN.GetCellPoints(int) · Drilling.Common/Review/CReviewManager.cs:4146 |
+| 115 | plan.GetCellPoints | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.ST_REVIEW_PLAN.GetCellPoints(int) · Drilling.Common/Review/CReviewManager.cs:4149 |
 | 122 | string.Join | resolved | string string.Join(string?, params string?[]) |
-| 127 | plan.FindPoint | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.ST_REVIEW_PLAN.FindPoint(int, int) · Drilling.Common/Review/CReviewManager.cs:4174 |
+| 127 | plan.FindPoint | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.ST_REVIEW_PLAN.FindPoint(int, int) · Drilling.Common/Review/CReviewManager.cs:4177 |
 | 128 | ToMatrixShotName | resolved | string Drilling.UI.Menu.Menus.CMenuReview.ToMatrixShotName(Drilling.Common.Review.ST_REVIEW_PLAN_POINT) · Drilling.UI/Menu/Menus/CMenuReview.cs:2475 |
-| 130 | new | resolved | Drilling.UI.Views.CSampleReviewViewerSnapshot.CSampleReviewViewerSnapshot(ImageSource?, ImageSource?, System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CSampleCellPreviewLabel>, string, int, string, object, int) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:81 |
+| 130 | new | resolved | Drilling.UI.Views.CSampleReviewViewerSnapshot.CSampleReviewViewerSnapshot(ImageSource?, ImageSource?, System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CSampleCellPreviewLabel>, string, int, string, object, int) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:82 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -546,7 +546,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshSampleReviewViewerCamera` · L141–142
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:141–142](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L141-L142)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:141–142](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L141-L142)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -580,7 +580,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildSampleSelectionInspectionPreview` · L144–182
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:144–182](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L144-L182)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:144–182](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L144-L182)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -600,7 +600,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L74-L74) | BuildSampleSelectionInspectionPreview | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L74-L74) | BuildSampleSelectionInspectionPreview | False |
 
 호출하는 대상과 해석 범위:
 
@@ -615,7 +615,7 @@ flowchart TD
 | 157 | selectedKeys .Select(key => TryParseShotKey(key, out var cellNo, out var shotNo) ? plan.FindPoint(cellNo, shotNo) : null) .OfType<ST_REVIEW_PLAN_POINT> | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.IEnumerable.OfType<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>() |
 | 157 | selectedKeys .Select | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT?> System.Collections.Generic.IEnumerable<string>.Select<string, Drilling.Common.Review.ST_REVIEW_PLAN_POINT?>(System.Func<string, Drilling.Common.Review.ST_REVIEW_PLAN_POINT?>) |
 | 158 | TryParseShotKey | resolved | bool Drilling.UI.Menu.Menus.CMenuReview.TryParseShotKey(string, out int, out int) · Drilling.UI/Menu/Menus/CMenuReview.cs:2051 |
-| 158 | plan.FindPoint | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.ST_REVIEW_PLAN.FindPoint(int, int) · Drilling.Common/Review/CReviewManager.cs:4174 |
+| 158 | plan.FindPoint | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.ST_REVIEW_PLAN.FindPoint(int, int) · Drilling.Common/Review/CReviewManager.cs:4177 |
 | 162 | inspectionPoints .Select(ToSampleTarget) .DistinctBy(target => target.ShotKey, StringComparer.OrdinalIgnoreCase) .ToArray | resolved | Drilling.UI.Views.CSampleInspectionTarget[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleInspectionTarget>.ToArray<Drilling.UI.Views.CSampleInspectionTarget>() |
 | 162 | inspectionPoints .Select(ToSampleTarget) .DistinctBy | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleInspectionTarget> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleInspectionTarget>.DistinctBy<Drilling.UI.Views.CSampleInspectionTarget, string>(System.Func<Drilling.UI.Views.CSampleInspectionTarget, string>, System.Collections.Generic.IEqualityComparer<string>?) |
 | 162 | inspectionPoints .Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleInspectionTarget> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Select<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, Drilling.UI.Views.CSampleInspectionTarget>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, Drilling.UI.Views.CSampleInspectionTarget>) |
@@ -686,7 +686,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateSampleInspectionPreviewCacheKey` · L184–196
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:184–196](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L184-L196)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:184–196](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L184-L196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -705,8 +705,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L61-L61) | CreateSampleInspectionPreviewCacheKey | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L202-L202) | CreateSampleInspectionPreviewCacheKey | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L61-L61) | CreateSampleInspectionPreviewCacheKey | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L202-L202) | CreateSampleInspectionPreviewCacheKey | False |
 
 호출하는 대상과 해석 범위:
 
@@ -742,7 +742,7 @@ flowchart TD
 
 ### MethodDeclaration `GetOrBuildSampleReviewViewerGlass` · L198–257
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:198–257](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L198-L257)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:198–257](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L198-L257)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -762,7 +762,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L102-L102) | GetOrBuildSampleReviewViewerGlass | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L102-L102) | GetOrBuildSampleReviewViewerGlass | False |
 
 호출하는 대상과 해석 범위:
 
@@ -881,7 +881,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildSampleReviewViewerShotRows` · L259–291
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:259–291](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L259-L291)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:259–291](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L259-L291)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -903,13 +903,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L114-L114) | BuildSampleReviewViewerShotRows | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L114-L114) | BuildSampleReviewViewerShotRows | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 265 | plan.GetCellPoints | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.ST_REVIEW_PLAN.GetCellPoints(int) · Drilling.Common/Review/CReviewManager.cs:4146 |
+| 265 | plan.GetCellPoints | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.ST_REVIEW_PLAN.GetCellPoints(int) · Drilling.Common/Review/CReviewManager.cs:4149 |
 | 267 | Math.Max | resolved | int System.Math.Max(int, int) |
 | 269 | Enumerable.Range(0, rowCount).Select(rowIndex => { var start = rowIndex * columnCount; var count = Math.Min(columnCount, points.Count - start); var shots = points.Skip(start).Take(count).Select(point => { var active = activeShot is { } shot && shot.CellNo == point.CellNo && shot.ShotNo == point.ShotNo; return new ST_REVIEW_RUN_SHOT_ROW( point.ShotK… | resolved | Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW>.ToArray<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW>() |
 | 269 | Enumerable.Range(0, rowCount).Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW> System.Collections.Generic.IEnumerable<int>.Select<int, Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW>(System.Func<int, Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW>) |
@@ -987,7 +987,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildSampleRoughInspectionPreview` · L293–324
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:293–324](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L293-L324)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:293–324](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L293-L324)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1007,7 +1007,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L72-L72) | BuildSampleRoughInspectionPreview | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L72-L72) | BuildSampleRoughInspectionPreview | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1023,7 +1023,7 @@ flowchart TD
 | 298 | plan.Points .Where(point => IsSampleReviewTarget(point) && headSet.Contains(point.HeadNo)) .OrderBy(point => point.PointNo) .ThenBy | resolved | System.Linq.IOrderedEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Linq.IOrderedEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.ThenBy<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, int>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, int>) |
 | 298 | plan.Points .Where(point => IsSampleReviewTarget(point) && headSet.Contains(point.HeadNo)) .OrderBy | resolved | System.Linq.IOrderedEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.OrderBy<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, int>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, int>) |
 | 298 | plan.Points .Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Where<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, bool>) |
-| 299 | IsSampleReviewTarget | resolved | bool Drilling.UI.Menu.Menus.CMenuReview.IsSampleReviewTarget(Drilling.Common.Review.ST_REVIEW_PLAN_POINT) · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:350 |
+| 299 | IsSampleReviewTarget | resolved | bool Drilling.UI.Menu.Menus.CMenuReview.IsSampleReviewTarget(Drilling.Common.Review.ST_REVIEW_PLAN_POINT) · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:353 |
 | 299 | headSet.Contains | resolved | bool System.Collections.Generic.HashSet<int>.Contains(int) |
 | 304 | request.RoughRepresentativeShotKeys .Select(key => candidates.FirstOrDefault(point => point.ShotKey.Equals(key, StringComparison.OrdinalIgnoreCase))) .OfType<ST_REVIEW_PLAN_POINT>() .GroupBy(point => (point.HeadNo, CellNo: request.UseHeadCellScope ? point.CellNo : 0)) .ToDictionary | resolved | System.Collections.Generic.Dictionary<(int HeadNo, int CellNo), Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.Generic.IEnumerable<System.Linq.IGrouping<(int HeadNo, int CellNo), Drilling.Common.Review.ST_REVIEW_PLAN_POINT>>.ToDictionary<System.Linq.IGrouping<(int HeadNo, int CellNo), Drilling.Common.Review.ST_REVIEW_PLAN_POINT>, (int HeadNo, int CellNo), Drilling.Common.Review.ST_REVIEW_PLAN_POINT>(System.Func<System.Linq.IGrouping<(int HeadNo, int CellNo), Drilling.Common.Review.ST_REVIEW_PLAN_POINT>, (int HeadNo, int CellNo)>, System.Func<System.Linq.IGrouping<(int HeadNo, int CellNo), Drilling.Common.Review.ST_REVIEW_PLAN_POINT>, Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) |
 | 304 | request.RoughRepresentativeShotKeys .Select(key => candidates.FirstOrDefault(point => point.ShotKey.Equals(key, StringComparison.OrdinalIgnoreCase))) .OfType<ST_REVIEW_PLAN_POINT>() .GroupBy | resolved | System.Collections.Generic.IEnumerable<System.Linq.IGrouping<(int HeadNo, int CellNo), Drilling.Common.Review.ST_REVIEW_PLAN_POINT>> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.GroupBy<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, (int HeadNo, int CellNo)>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, (int HeadNo, int CellNo)>) |
@@ -1109,9 +1109,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `BuildSampleFineInspectionPreview` · L326–348
+### MethodDeclaration `BuildSampleFineInspectionPreview` · L326–351
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:326–348](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L326-L348)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:326–351](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L326-L351)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1131,29 +1131,30 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L73-L73) | BuildSampleFineInspectionPreview | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L73-L73) | BuildSampleFineInspectionPreview | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 330 | CReviewRulePlanBuilder.Build(plan, new( EN_REVIEW_CORRECTION_RULE.Fine, EN_REVIEW_CORRECTION_SCOPE.HeadCell, request.BeamNo, "", EN_REVIEW_REFERENCE_LINE.First, lineCount)).ShotKeys.ToHashSet | resolved | System.Collections.Generic.HashSet<string> System.Collections.Generic.IEnumerable<string>.ToHashSet<string>(System.Collections.Generic.IEqualityComparer<string>?) |
 | 330 | CReviewRulePlanBuilder.Build | resolved | Drilling.Common.Review.ST_REVIEW_RULE_PLAN Drilling.Common.Review.CReviewRulePlanBuilder.Build(Drilling.Common.Review.ST_REVIEW_PLAN, Drilling.Common.Review.ST_REVIEW_RULE_CONFIGURATION) · Drilling.Common/Review/CReviewRulePlanBuilder.cs:5 |
-| 330 | new | resolved | Drilling.Common.Review.ST_REVIEW_RULE_CONFIGURATION.ST_REVIEW_RULE_CONFIGURATION(Drilling.Common.Review.EN_REVIEW_CORRECTION_RULE, Drilling.Common.Review.EN_REVIEW_CORRECTION_SCOPE, int, string, Drilling.Common.Review.EN_REVIEW_REFERENCE_LINE, int) · Drilling.Common/Review/CReviewRulePlanBuilder.cs:524 |
-| 337 | plan.Points.Where(point => selection.Contains(point.ShotKey)).ToArray | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT[] System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.ToArray<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>() |
-| 337 | plan.Points.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Where<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, bool>) |
-| 337 | selection.Contains | resolved | bool System.Collections.Generic.HashSet<string>.Contains(string) |
-| 338 | displayPoints.Where(IsSampleReviewTarget).Select(ToSampleTarget).ToArray | resolved | Drilling.UI.Views.CSampleInspectionTarget[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleInspectionTarget>.ToArray<Drilling.UI.Views.CSampleInspectionTarget>() |
-| 338 | displayPoints.Where(IsSampleReviewTarget).Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleInspectionTarget> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Select<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, Drilling.UI.Views.CSampleInspectionTarget>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, Drilling.UI.Views.CSampleInspectionTarget>) |
-| 338 | displayPoints.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Where<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, bool>) |
-| 339 | displayPoints.Select(ToSampleTarget).ToArray | resolved | Drilling.UI.Views.CSampleInspectionTarget[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleInspectionTarget>.ToArray<Drilling.UI.Views.CSampleInspectionTarget>() |
-| 339 | displayPoints.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleInspectionTarget> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Select<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, Drilling.UI.Views.CSampleInspectionTarget>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, Drilling.UI.Views.CSampleInspectionTarget>) |
-| 340 | request.InspectionMethod.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 341 | displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))).Distinct().Count | resolved | int System.Collections.Generic.IEnumerable<(int CellNo, double Y)>.Count<(int CellNo, double Y)>() |
-| 341 | displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))).Distinct | resolved | System.Collections.Generic.IEnumerable<(int CellNo, double Y)> System.Collections.Generic.IEnumerable<(int CellNo, double Y)>.Distinct<(int CellNo, double Y)>() |
-| 341 | displayPoints.Select | resolved | System.Collections.Generic.IEnumerable<(int CellNo, double Y)> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Select<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, (int CellNo, double Y)>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, (int CellNo, double Y)>) |
-| 341 | Math.Round | resolved | double System.Math.Round(double, int) |
-| 342 | new | resolved | Drilling.UI.Views.CSampleInspectionPreview.CSampleInspectionPreview(ImageSource?, ImageSource?, System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CSampleCellPreviewLabel>, string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:69 |
+| 330 | new | resolved | Drilling.Common.Review.ST_REVIEW_RULE_CONFIGURATION.ST_REVIEW_RULE_CONFIGURATION(Drilling.Common.Review.EN_REVIEW_CORRECTION_RULE, Drilling.Common.Review.EN_REVIEW_CORRECTION_SCOPE, int, string, Drilling.Common.Review.EN_REVIEW_REFERENCE_LINE, int) · Drilling.Common/Review/CReviewRulePlanBuilder.cs:546 |
+| 338 | CSampleInspectionPreview.Empty | resolved | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.CSampleInspectionPreview.Empty(string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:79 |
+| 339 | selection.ShotKeys.ToHashSet | resolved | System.Collections.Generic.HashSet<string> System.Collections.Generic.IEnumerable<string>.ToHashSet<string>(System.Collections.Generic.IEqualityComparer<string>?) |
+| 340 | plan.Points.Where(point => selectedKeys.Contains(point.ShotKey)).ToArray | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT[] System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.ToArray<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>() |
+| 340 | plan.Points.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Where<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, bool>) |
+| 340 | selectedKeys.Contains | resolved | bool System.Collections.Generic.HashSet<string>.Contains(string) |
+| 341 | displayPoints.Where(IsSampleReviewTarget).Select(ToSampleTarget).ToArray | resolved | Drilling.UI.Views.CSampleInspectionTarget[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleInspectionTarget>.ToArray<Drilling.UI.Views.CSampleInspectionTarget>() |
+| 341 | displayPoints.Where(IsSampleReviewTarget).Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleInspectionTarget> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Select<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, Drilling.UI.Views.CSampleInspectionTarget>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, Drilling.UI.Views.CSampleInspectionTarget>) |
+| 341 | displayPoints.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Where<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, bool>) |
+| 342 | displayPoints.Select(ToSampleTarget).ToArray | resolved | Drilling.UI.Views.CSampleInspectionTarget[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleInspectionTarget>.ToArray<Drilling.UI.Views.CSampleInspectionTarget>() |
+| 342 | displayPoints.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleInspectionTarget> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Select<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, Drilling.UI.Views.CSampleInspectionTarget>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, Drilling.UI.Views.CSampleInspectionTarget>) |
+| 343 | request.InspectionMethod.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 344 | displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))).Distinct().Count | resolved | int System.Collections.Generic.IEnumerable<(int CellNo, double Y)>.Count<(int CellNo, double Y)>() |
+| 344 | displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))).Distinct | resolved | System.Collections.Generic.IEnumerable<(int CellNo, double Y)> System.Collections.Generic.IEnumerable<(int CellNo, double Y)>.Distinct<(int CellNo, double Y)>() |
+| 344 | displayPoints.Select | resolved | System.Collections.Generic.IEnumerable<(int CellNo, double Y)> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Select<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, (int CellNo, double Y)>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, (int CellNo, double Y)>) |
+| 344 | Math.Round | resolved | double System.Math.Round(double, int) |
+| 345 | new | resolved | Drilling.UI.Views.CSampleInspectionPreview.CSampleInspectionPreview(ImageSource?, ImageSource?, System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CSampleCellPreviewLabel>, string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:69 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1162,45 +1163,60 @@ flowchart TD
 | 329 | conditional-expression | 조건에 따라 결과식을 선택합니다: request.FineLineCount is 1 or 3 or 5 or 7 ? request.FineLineCount : 1 |
 | 329 | local-declaration | 지역 변수를 선언합니다: var lineCount = request.FineLineCount is 1 or 3 or 5 or 7 ? request.FineLineCount : 1; |
 | 329 | variable-initializer | 변수의 초기값을 지정합니다: lineCount = request.FineLineCount is 1 or 3 or 5 or 7 ? request.FineLineCount : 1 |
-| 330 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewRulePlanBuilder.Build(plan, new( EN_REVIEW_CORRECTION_RULE.Fine, EN_REVIEW_CORRECTION_SCOPE.HeadCell, request.BeamNo, "", EN_REVIEW_REFERENCE_LINE.First, lineCount)).ShotKeys.ToHashSet(StringComparer.OrdinalIgnore… |
 | 330 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewRulePlanBuilder.Build(plan, new( EN_REVIEW_CORRECTION_RULE.Fine, EN_REVIEW_CORRECTION_SCOPE.HeadCell, request.BeamNo, "", EN_REVIEW_REFERENCE_LINE.First, lineCount)) |
 | 330 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new( EN_REVIEW_CORRECTION_RULE.Fine, EN_REVIEW_CORRECTION_SCOPE.HeadCell, request.BeamNo, "", EN_REVIEW_REFERENCE_LINE.First, lineCount) |
-| 330 | local-declaration | 지역 변수를 선언합니다: var selection = CReviewRulePlanBuilder.Build(plan, new( EN_REVIEW_CORRECTION_RULE.Fine, EN_REVIEW_CORRECTION_SCOPE.HeadCell, request.BeamNo, "", EN_REVIEW_REFERENCE_LINE.First, lineCount)).ShotKeys.ToHashSet(StringComparer.Ordinal |
-| 330 | variable-initializer | 변수의 초기값을 지정합니다: selection = CReviewRulePlanBuilder.Build(plan, new( EN_REVIEW_CORRECTION_RULE.Fine, EN_REVIEW_CORRECTION_SCOPE.HeadCell, request.BeamNo, "", EN_REVIEW_REFERENCE_LINE.First, lineCount)).ShotKeys.ToHashSet(StringComparer.OrdinalIgno |
-| 337 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points.Where(point => selection.Contains(point.ShotKey)).ToArray() |
-| 337 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points.Where(point => selection.Contains(point.ShotKey)) |
-| 337 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: selection.Contains(point.ShotKey) |
-| 337 | local-declaration | 지역 변수를 선언합니다: var displayPoints = plan.Points.Where(point => selection.Contains(point.ShotKey)).ToArray(); |
-| 337 | variable-initializer | 변수의 초기값을 지정합니다: displayPoints = plan.Points.Where(point => selection.Contains(point.ShotKey)).ToArray() |
-| 338 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Where(IsSampleReviewTarget).Select(ToSampleTarget).ToArray() |
-| 338 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Where(IsSampleReviewTarget).Select(ToSampleTarget) |
-| 338 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Where(IsSampleReviewTarget) |
-| 338 | local-declaration | 지역 변수를 선언합니다: var targets = displayPoints.Where(IsSampleReviewTarget).Select(ToSampleTarget).ToArray(); |
-| 338 | variable-initializer | 변수의 초기값을 지정합니다: targets = displayPoints.Where(IsSampleReviewTarget).Select(ToSampleTarget).ToArray() |
-| 339 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Select(ToSampleTarget).ToArray() |
-| 339 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Select(ToSampleTarget) |
-| 339 | local-declaration | 지역 변수를 선언합니다: var displayShots = displayPoints.Select(ToSampleTarget).ToArray(); |
-| 339 | variable-initializer | 변수의 초기값을 지정합니다: displayShots = displayPoints.Select(ToSampleTarget).ToArray() |
-| 340 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: request.InspectionMethod.Equals("FLYING", StringComparison.OrdinalIgnoreCase) |
-| 340 | conditional-expression | 조건에 따라 결과식을 선택합니다: request.InspectionMethod.Equals("FLYING", StringComparison.OrdinalIgnoreCase) ? "FLYING" : "P2P" |
-| 340 | local-declaration | 지역 변수를 선언합니다: var method = request.InspectionMethod.Equals("FLYING", StringComparison.OrdinalIgnoreCase) ? "FLYING" : "P2P"; |
-| 340 | variable-initializer | 변수의 초기값을 지정합니다: method = request.InspectionMethod.Equals("FLYING", StringComparison.OrdinalIgnoreCase) ? "FLYING" : "P2P" |
-| 341 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))).Distinct().Count() |
-| 341 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))).Distinct() |
-| 341 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))) |
-| 341 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Round(point.DesignY, 6) |
-| 341 | local-declaration | 지역 변수를 선언합니다: var inspectionLines = displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))).Distinct().Count(); |
-| 341 | variable-initializer | 변수의 초기값을 지정합니다: inspectionLines = displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))).Distinct().Count() |
-| 342 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(null, null, [], $"FINE · {lineCount} LINE · {method} · Beam {request.BeamNo} · 검사 Line {inspectionLines:N0}개") { Targets = targets, DisplayShots = displayShots } |
-| 342 | return | 호출자에게 값 또는 제어를 반환합니다: return new(null, null, [], $"FINE · {lineCount} LINE · {method} · Beam {request.BeamNo} · 검사 Line {inspectionLines:N0}개") { Targets = targets, DisplayShots = displayShots }; |
-| 345 | assignment | 값을 대상에 대입합니다: Targets = targets |
-| 346 | assignment | 값을 대상에 대입합니다: DisplayShots = displayShots |
+| 330 | local-declaration | 지역 변수를 선언합니다: var selection = CReviewRulePlanBuilder.Build(plan, new( EN_REVIEW_CORRECTION_RULE.Fine, EN_REVIEW_CORRECTION_SCOPE.HeadCell, request.BeamNo, "", EN_REVIEW_REFERENCE_LINE.First, lineCount)); |
+| 330 | variable-initializer | 변수의 초기값을 지정합니다: selection = CReviewRulePlanBuilder.Build(plan, new( EN_REVIEW_CORRECTION_RULE.Fine, EN_REVIEW_CORRECTION_SCOPE.HeadCell, request.BeamNo, "", EN_REVIEW_REFERENCE_LINE.First, lineCount)) |
+| 337 | if | 조건에 따라 분기합니다: if (selection.ValidationMessage.Length > 0) |
+| 338 | assignment | 값을 대상에 대입합니다: ValidationMessage = selection.ValidationMessage |
+| 338 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CSampleInspectionPreview.Empty(selection.ValidationMessage) |
+| 338 | return | 호출자에게 값 또는 제어를 반환합니다: return CSampleInspectionPreview.Empty(selection.ValidationMessage) with { ValidationMessage = selection.ValidationMessage }; |
+| 339 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: selection.ShotKeys.ToHashSet(StringComparer.OrdinalIgnoreCase) |
+| 339 | local-declaration | 지역 변수를 선언합니다: var selectedKeys = selection.ShotKeys.ToHashSet(StringComparer.OrdinalIgnoreCase); |
+| 339 | variable-initializer | 변수의 초기값을 지정합니다: selectedKeys = selection.ShotKeys.ToHashSet(StringComparer.OrdinalIgnoreCase) |
+| 340 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points.Where(point => selectedKeys.Contains(point.ShotKey)).ToArray() |
+| 340 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points.Where(point => selectedKeys.Contains(point.ShotKey)) |
+| 340 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: selectedKeys.Contains(point.ShotKey) |
+| 340 | local-declaration | 지역 변수를 선언합니다: var displayPoints = plan.Points.Where(point => selectedKeys.Contains(point.ShotKey)).ToArray(); |
+| 340 | variable-initializer | 변수의 초기값을 지정합니다: displayPoints = plan.Points.Where(point => selectedKeys.Contains(point.ShotKey)).ToArray() |
+| 341 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Where(IsSampleReviewTarget).Select(ToSampleTarget).ToArray() |
+| 341 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Where(IsSampleReviewTarget).Select(ToSampleTarget) |
+| 341 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Where(IsSampleReviewTarget) |
+| 341 | local-declaration | 지역 변수를 선언합니다: var targets = displayPoints.Where(IsSampleReviewTarget).Select(ToSampleTarget).ToArray(); |
+| 341 | variable-initializer | 변수의 초기값을 지정합니다: targets = displayPoints.Where(IsSampleReviewTarget).Select(ToSampleTarget).ToArray() |
+| 342 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Select(ToSampleTarget).ToArray() |
+| 342 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Select(ToSampleTarget) |
+| 342 | local-declaration | 지역 변수를 선언합니다: var displayShots = displayPoints.Select(ToSampleTarget).ToArray(); |
+| 342 | variable-initializer | 변수의 초기값을 지정합니다: displayShots = displayPoints.Select(ToSampleTarget).ToArray() |
+| 343 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: request.InspectionMethod.Equals("FLYING", StringComparison.OrdinalIgnoreCase) |
+| 343 | conditional-expression | 조건에 따라 결과식을 선택합니다: request.InspectionMethod.Equals("FLYING", StringComparison.OrdinalIgnoreCase) ? "FLYING" : "P2P" |
+| 343 | local-declaration | 지역 변수를 선언합니다: var method = request.InspectionMethod.Equals("FLYING", StringComparison.OrdinalIgnoreCase) ? "FLYING" : "P2P"; |
+| 343 | variable-initializer | 변수의 초기값을 지정합니다: method = request.InspectionMethod.Equals("FLYING", StringComparison.OrdinalIgnoreCase) ? "FLYING" : "P2P" |
+| 344 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))).Distinct().Count() |
+| 344 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))).Distinct() |
+| 344 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))) |
+| 344 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Round(point.DesignY, 6) |
+| 344 | local-declaration | 지역 변수를 선언합니다: var inspectionLines = displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))).Distinct().Count(); |
+| 344 | variable-initializer | 변수의 초기값을 지정합니다: inspectionLines = displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))).Distinct().Count() |
+| 345 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(null, null, [], $"FINE · {lineCount} LINE · {method} · Beam {request.BeamNo} · 검사 Line {inspectionLines:N0}개") { Targets = targets, DisplayShots = displayShots } |
+| 345 | return | 호출자에게 값 또는 제어를 반환합니다: return new(null, null, [], $"FINE · {lineCount} LINE · {method} · Beam {request.BeamNo} · 검사 Line {inspectionLines:N0}개") { Targets = targets, DisplayShots = displayShots }; |
+| 348 | assignment | 값을 대상에 대입합니다: Targets = targets |
+| 349 | assignment | 값을 대상에 대입합니다: DisplayShots = displayShots |
+
+제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
+
+```mermaid
+flowchart TD
+ M["BuildSampleFineInspectionPreview"]
+ N0["L337 if"]
+ M -->|포함| N0
+```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `IsSampleReviewTarget` · L350–351
+### MethodDeclaration `IsSampleReviewTarget` · L353–354
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:350–351](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L350-L351)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:353–354](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L353-L354)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1219,27 +1235,27 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:299–299](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L299-L299) | IsSampleReviewTarget | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs#L45-L45) | IsSampleReviewTarget | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L223-L223) | IsSampleReviewTarget | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:299–299](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L299-L299) | IsSampleReviewTarget | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs#L45-L45) | IsSampleReviewTarget | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L223-L223) | IsSampleReviewTarget | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 351 | IsReviewPointExcluded | resolved | bool Drilling.UI.Menu.Menus.CMenuReview.IsReviewPointExcluded(Drilling.Common.Review.ST_REVIEW_PLAN_POINT) · Drilling.UI/Menu/Menus/CMenuReview.cs:5493 |
+| 354 | IsReviewPointExcluded | resolved | bool Drilling.UI.Menu.Menus.CMenuReview.IsReviewPointExcluded(Drilling.Common.Review.ST_REVIEW_PLAN_POINT) · Drilling.UI/Menu/Menus/CMenuReview.cs:5493 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 351 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsReviewPointExcluded(point) |
+| 354 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsReviewPointExcluded(point) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ToSampleTarget` · L353–357
+### MethodDeclaration `ToSampleTarget` · L356–360
 
-[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:353–357](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L353-L357)
+[Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:356–360](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L356-L360)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1260,15 +1276,15 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 353 | new | resolved | Drilling.UI.Views.CSampleInspectionTarget.CSampleInspectionTarget(string, int, int, string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:51 |
-| 357 | CReviewShotNameFormatter.ToMatrixName | candidate | OverloadResolutionFailure |
+| 356 | new | resolved | Drilling.UI.Views.CSampleInspectionTarget.CSampleInspectionTarget(string, int, int, string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:51 |
+| 360 | CReviewShotNameFormatter.ToMatrixName | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 353 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new( point.ShotKey, point.HeadNo, point.CellNo, CReviewShotNameFormatter.ToMatrixName(point.ShotNo, point.PixelCountX)) |
-| 357 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShotNameFormatter.ToMatrixName(point.ShotNo, point.PixelCountX) |
+| 356 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new( point.ShotKey, point.HeadNo, point.CellNo, CReviewShotNameFormatter.ToMatrixName(point.ShotNo, point.PixelCountX)) |
+| 360 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShotNameFormatter.ToMatrixName(point.ShotNo, point.PixelCountX) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 

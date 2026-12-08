@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | ce01bdbb9b227c24c4c676405dd9f5cff7dc209b9e68f39cb0b0fb58bc3c3110 |
 | 파일 분류 | code |
 | 원본 크기/행 | 9,922 bytes / 94 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -52,7 +52,7 @@
 
 ### MethodDeclaration `RunCellCsvWorkflowChecks` · L7–75
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:7–75](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L7-L75)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:7–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L7-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -381,7 +381,7 @@ flowchart TD
 
 ### LocalFunctionStatement `TwoCells` · L9–12
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:9–12](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L9-L12)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:9–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L9-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -418,7 +418,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsSimulation` · L79–79
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L79-L79)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -433,7 +433,7 @@ flowchart TD
 
 ### PropertyDeclaration `StateDirectory` · L79–79
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L79-L79)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -448,7 +448,7 @@ flowchart TD
 
 ### FieldDeclaration `CsvExports` · L79–79
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L79-L79)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -463,7 +463,7 @@ flowchart TD
 
 ### FieldDeclaration `FailExport` · L79–79
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L79-L79)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -478,7 +478,7 @@ flowchart TD
 
 ### FieldDeclaration `ExportPath` · L79–79
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L79-L79)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -493,7 +493,7 @@ flowchart TD
 
 ### FieldDeclaration `ImportPath` · L79–79
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L79-L79)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -508,7 +508,7 @@ flowchart TD
 
 ### PropertyDeclaration `ImportedOffsetDescription` · L80–80
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L80-L80)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -523,7 +523,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadAsync` · L81–81
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L81-L81)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -558,7 +558,7 @@ flowchart TD
 
 ### MethodDeclaration `EnsureCurrentAsync` · L82–82
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L82-L82)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -592,7 +592,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadSavedOffsetSnapshotAsync` · L83–84
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:83–84](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L83-L84)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:83–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L83-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -629,7 +629,7 @@ flowchart TD
 
 ### MethodDeclaration `ExportCurrentOffsetCsvAsync` · L85–86
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:85–86](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L85-L86)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:85–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L85-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -686,7 +686,7 @@ flowchart TD
 
 ### MethodDeclaration `ImportOffsetBundleAsync` · L87–88
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:87–88](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L87-L88)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:87–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L87-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -723,7 +723,7 @@ flowchart TD
 
 ### MethodDeclaration `GuardOperation` · L89–89
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L89-L89)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L89-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -750,7 +750,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L89–89
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L89-L89)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L89-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -777,7 +777,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecutePointAsync` · L90–90
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L90-L90)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L90-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -814,7 +814,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFlyingAsync` · L91–91
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L91-L91)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -851,7 +851,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveAsync` · L92–92
 
-[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L92-L92)
+[tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

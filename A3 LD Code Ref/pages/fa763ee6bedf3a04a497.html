@@ -1,37 +1,74 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs">Git 원본</a></p><h1>Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs</h1>
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs">Git 원본</a></p><h1>Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs</h1>
 <table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
-<tr><td>원본 Commit</td><td>1ae1e0ec14397888be6f3d084c575f7c210c34af</td></tr>
-<tr><td>원본 SHA256</td><td>90d71f0330d9b6f5e82369b742df3cc3082440b576ce9f72767afea2b94dc1c1</td></tr>
+<tr><td>원본 Commit</td><td>c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9</td></tr>
+<tr><td>원본 SHA256</td><td>ec4e9d5bd7ad1129c23e2f1c83b1351ff81095c321d6224d40eb3e362c10792c</td></tr>
 <tr><td>파일 분류</td><td>code</td></tr>
-<tr><td>원본 크기/행</td><td>4,359 bytes / 86 physical lines</td></tr>
+<tr><td>원본 크기/행</td><td>4,557 bytes / 91 physical lines</td></tr>
 <tr><td>인코딩</td><td>utf-8-sig</td></tr>
 <tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
-<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs">고정 Commit 원본</a></td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs">고정 Commit 원본</a></td></tr>
 </tbody></table>
 <h2>파일의 역할과 읽는 순서</h2>
 <p>리뷰 계획·측정·결과 해석 계층입니다. 물리 이동 좌표와 Vision 식별 패킷, 측정 저장의 역할을 별도로 확인합니다.</p>
 <p><img alt="파일 관계도" src="../diagrams/files/fa763ee6bedf3a04a497.svg"></p>
 <h2>네임스페이스·타입·상속</h2>
 <table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
-<tr><td>ST_FINE_INTERPOLATION_POINT</td><td>RecordStructDeclaration</td><td>4–5</td><td>ST_FINE_INTERPOLATION_POINT</td></tr>
-<tr><td>ST_FINE_INTERPOLATION_RESULT</td><td>RecordStructDeclaration</td><td>8–8</td><td>ST_FINE_INTERPOLATION_RESULT</td></tr>
-<tr><td>CFineOffsetInterpolator</td><td>ClassDeclaration</td><td>14–86</td><td>CFineOffsetInterpolator</td></tr>
+<tr><td>ST_FINE_INTERPOLATION_POINT</td><td>RecordStructDeclaration</td><td>4–8</td><td>ST_FINE_INTERPOLATION_POINT</td></tr>
+<tr><td>ST_FINE_INTERPOLATION_RESULT</td><td>RecordStructDeclaration</td><td>11–11</td><td>ST_FINE_INTERPOLATION_RESULT</td></tr>
+<tr><td>CFineOffsetInterpolator</td><td>ClassDeclaration</td><td>17–91</td><td>CFineOffsetInterpolator</td></tr>
 </tbody></table>
 <h2>멤버 빠른 목록</h2>
 <table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
-<tr><td>Calculate</td><td>MethodDeclaration</td><td>L16–55</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT&lt;T&gt;&gt; Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Calculate&lt;T&gt;(System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;)</td></tr>
-<tr><td>ColumnKey</td><td>MethodDeclaration</td><td>L57–58</td><td>(int Cell, double X) Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.ColumnKey&lt;T&gt;(Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;)</td></tr>
-<tr><td>Interpolate</td><td>MethodDeclaration</td><td>L60–85</td><td>double Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Interpolate&lt;T&gt;(Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[], double[], double)</td></tr>
+<tr><td>MatrixColumn</td><td>PropertyDeclaration</td><td>L7–7</td><td>int? Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;.MatrixColumn</td></tr>
+<tr><td>get_MatrixColumn</td><td>GetAccessorDeclaration</td><td>L7–7</td><td>int? Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;.MatrixColumn.get</td></tr>
+<tr><td>set_MatrixColumn</td><td>InitAccessorDeclaration</td><td>L7–7</td><td>void Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;.MatrixColumn.init</td></tr>
+<tr><td>Calculate</td><td>MethodDeclaration</td><td>L19–58</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT&lt;T&gt;&gt; Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Calculate&lt;T&gt;(System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;)</td></tr>
+<tr><td>ColumnKey</td><td>MethodDeclaration</td><td>L60–61</td><td>(int Cell, int? MatrixColumn, double X) Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.ColumnKey&lt;T&gt;(Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;)</td></tr>
+<tr><td>Interpolate</td><td>MethodDeclaration</td><td>L63–90</td><td>double Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Interpolate&lt;T&gt;(Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[], double[], double)</td></tr>
 </tbody></table>
 <h2>멤버별 상세 계약·호출·처리 해설</h2>
-<h3 id="L16">MethodDeclaration <code>Calculate</code> · L16–55</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L16-L55">Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:16–55</a></p>
+<h3 id="L7">PropertyDeclaration <code>MatrixColumn</code> · L7–7</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L7-L7">Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:7–7</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>int? Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;.MatrixColumn</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>int?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:131:RecordStructDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L7">GetAccessorDeclaration <code>get_MatrixColumn</code> · L7–7</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L7-L7">Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:7–7</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>int? Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;.MatrixColumn.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>int?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:131:RecordStructDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L7">InitAccessorDeclaration <code>set_MatrixColumn</code> · L7–7</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L7-L7">Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:7–7</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;.MatrixColumn.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:131:RecordStructDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>int?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L19">MethodDeclaration <code>Calculate</code> · L19–58</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L19-L58">Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:19–58</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT&lt;T&gt;&gt; Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Calculate&lt;T&gt;(System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
 <tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT&lt;T&gt;&gt;</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:578:ClassDeclaration</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:628:ClassDeclaration</td></tr>
 </tbody></table>
 <p>입력 계약:</p>
 <table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
@@ -40,139 +77,139 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3651-L3651">Drilling.Common/Review/CReviewManager.cs:3651–3651</a></td><td>CFineOffsetInterpolator.Calculate</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs#L575-L575">Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:575–575</a></td><td>CFineOffsetInterpolator.Calculate</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L3651-L3651">Drilling.Common/Review/CReviewManager.cs:3651–3651</a></td><td>CFineOffsetInterpolator.Calculate</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs#L575-L575">Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:575–575</a></td><td>CFineOffsetInterpolator.Calculate</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>20</td><td>ArgumentNullException.ThrowIfNull</td><td>resolved</td><td>void System.ArgumentNullException.ThrowIfNull(object?, string?)</td></tr>
-<tr><td>21</td><td>ArgumentNullException.ThrowIfNull</td><td>resolved</td><td>void System.ArgumentNullException.ThrowIfNull(object?, string?)</td></tr>
-<tr><td>23</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
-<tr><td>24</td><td>measurements.Concat(targets).Any</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.Any&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, bool&gt;)</td></tr>
-<tr><td>24</td><td>measurements.Concat</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.Concat&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;(System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;)</td></tr>
-<tr><td>24</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
-<tr><td>24</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
-<tr><td>25</td><td>measurements.Any</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.Any&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, bool&gt;)</td></tr>
-<tr><td>25</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
-<tr><td>25</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>23</td><td>ArgumentNullException.ThrowIfNull</td><td>resolved</td><td>void System.ArgumentNullException.ThrowIfNull(object?, string?)</td></tr>
+<tr><td>24</td><td>ArgumentNullException.ThrowIfNull</td><td>resolved</td><td>void System.ArgumentNullException.ThrowIfNull(object?, string?)</td></tr>
 <tr><td>26</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
-<tr><td>28</td><td>measurements .GroupBy(ColumnKey) .ToDictionary</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;(int Cell, double X), Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[]&gt; System.Collections.Generic.IEnumerable&lt;System.Linq.IGrouping&lt;(int Cell, double X), Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;&gt;.ToDictionary&lt;System.Linq.IGrouping&lt;(int Cell, double X), Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;, (int Cell, double X), Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[]&gt;(System.Func&lt;System.Linq.IGrouping&lt;(int Cell, double X), Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;, (int Cell, double X)&gt;, System.Func&lt;System.Linq.IGrouping&lt;(int Cell, double X), Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;, Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[]&gt;)</td></tr>
-<tr><td>28</td><td>measurements .GroupBy</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;System.Linq.IGrouping&lt;(int Cell, double X), Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.GroupBy&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, (int Cell, double X)&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, (int Cell, double X)&gt;)</td></tr>
-<tr><td>30</td><td>group.OrderBy(point =&gt; point.DesignY).ToArray</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[] System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.ToArray&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;()</td></tr>
-<tr><td>30</td><td>group.OrderBy</td><td>resolved</td><td>System.Linq.IOrderedEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.OrderBy&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, double&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, double&gt;)</td></tr>
-<tr><td>31</td><td>new List&lt;ST_FINE_INTERPOLATION_RESULT&lt;T&gt;&gt;</td><td>resolved</td><td>System.Collections.Generic.List&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT&lt;T&gt;&gt;.List()</td></tr>
-<tr><td>32</td><td>targets.GroupBy</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;System.Linq.IGrouping&lt;(int Cell, double X), Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.GroupBy&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, (int Cell, double X)&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, (int Cell, double X)&gt;)</td></tr>
-<tr><td>35</td><td>columns.TryGetValue</td><td>resolved</td><td>bool System.Collections.Generic.Dictionary&lt;(int Cell, double X), Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[]&gt;.TryGetValue((int Cell, double X), out Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[])</td></tr>
-<tr><td>37</td><td>anchors.Select(point =&gt; Math.Round(point.DesignY, 6)).Distinct().Count</td><td>resolved</td><td>int System.Collections.Generic.IEnumerable&lt;double&gt;.Count&lt;double&gt;()</td></tr>
-<tr><td>37</td><td>anchors.Select(point =&gt; Math.Round(point.DesignY, 6)).Distinct</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;double&gt; System.Collections.Generic.IEnumerable&lt;double&gt;.Distinct&lt;double&gt;()</td></tr>
-<tr><td>37</td><td>anchors.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;double&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.Select&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, double&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, double&gt;)</td></tr>
-<tr><td>37</td><td>Math.Round</td><td>resolved</td><td>double System.Math.Round(double, int)</td></tr>
-<tr><td>38</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
-<tr><td>40</td><td>anchors.Select(point =&gt; point.ErrorX).ToArray</td><td>resolved</td><td>double[] System.Collections.Generic.IEnumerable&lt;double&gt;.ToArray&lt;double&gt;()</td></tr>
+<tr><td>27</td><td>measurements.Concat(targets).Any</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.Any&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, bool&gt;)</td></tr>
+<tr><td>27</td><td>measurements.Concat</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.Concat&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;(System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;)</td></tr>
+<tr><td>27</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>27</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>28</td><td>measurements.Any</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.Any&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, bool&gt;)</td></tr>
+<tr><td>28</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>28</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>29</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>31</td><td>measurements .GroupBy(ColumnKey) .ToDictionary</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;(int Cell, int? MatrixColumn, double X), Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[]&gt; System.Collections.Generic.IEnumerable&lt;System.Linq.IGrouping&lt;(int Cell, int? MatrixColumn, double X), Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;&gt;.ToDictionary&lt;System.Linq.IGrouping&lt;(int Cell, int? MatrixColumn, double X), Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;, (int Cell, int? MatrixColumn, double X), Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[]&gt;(System.Func&lt;System.Linq.IGrouping&lt;(int Cell, int? MatrixColumn, double X), Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;, (int Cell, int? MatrixColumn, double X)&gt;, System.Func&lt;System.Linq.IGrouping&lt;(int Cell, int? MatrixColumn, double X), Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;, Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[]&gt;)</td></tr>
+<tr><td>31</td><td>measurements .GroupBy</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;System.Linq.IGrouping&lt;(int Cell, int? MatrixColumn, double X), Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.GroupBy&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, (int Cell, int? MatrixColumn, double X)&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, (int Cell, int? MatrixColumn, double X)&gt;)</td></tr>
+<tr><td>33</td><td>group.OrderBy(point =&gt; point.DesignY).ToArray</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[] System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.ToArray&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;()</td></tr>
+<tr><td>33</td><td>group.OrderBy</td><td>resolved</td><td>System.Linq.IOrderedEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.OrderBy&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, double&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, double&gt;)</td></tr>
+<tr><td>34</td><td>new List&lt;ST_FINE_INTERPOLATION_RESULT&lt;T&gt;&gt;</td><td>resolved</td><td>System.Collections.Generic.List&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT&lt;T&gt;&gt;.List()</td></tr>
+<tr><td>35</td><td>targets.GroupBy</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;System.Linq.IGrouping&lt;(int Cell, int? MatrixColumn, double X), Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.GroupBy&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, (int Cell, int? MatrixColumn, double X)&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, (int Cell, int? MatrixColumn, double X)&gt;)</td></tr>
+<tr><td>38</td><td>columns.TryGetValue</td><td>resolved</td><td>bool System.Collections.Generic.Dictionary&lt;(int Cell, int? MatrixColumn, double X), Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[]&gt;.TryGetValue((int Cell, int? MatrixColumn, double X), out Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[])</td></tr>
+<tr><td>40</td><td>anchors.Select(point =&gt; Math.Round(point.DesignY, 6)).Distinct().Count</td><td>resolved</td><td>int System.Collections.Generic.IEnumerable&lt;double&gt;.Count&lt;double&gt;()</td></tr>
+<tr><td>40</td><td>anchors.Select(point =&gt; Math.Round(point.DesignY, 6)).Distinct</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;double&gt; System.Collections.Generic.IEnumerable&lt;double&gt;.Distinct&lt;double&gt;()</td></tr>
 <tr><td>40</td><td>anchors.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;double&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.Select&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, double&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, double&gt;)</td></tr>
-<tr><td>41</td><td>anchors.Select(point =&gt; point.ErrorY).ToArray</td><td>resolved</td><td>double[] System.Collections.Generic.IEnumerable&lt;double&gt;.ToArray&lt;double&gt;()</td></tr>
-<tr><td>41</td><td>anchors.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;double&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.Select&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, double&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, double&gt;)</td></tr>
-<tr><td>44</td><td>Interpolate</td><td>resolved</td><td>double Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Interpolate&lt;T&gt;(Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[], double[], double) · Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:60</td></tr>
-<tr><td>45</td><td>Interpolate</td><td>resolved</td><td>double Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Interpolate&lt;T&gt;(Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[], double[], double) · Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:60</td></tr>
-<tr><td>46</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
-<tr><td>46</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
-<tr><td>47</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
-<tr><td>48</td><td>result.Add</td><td>resolved</td><td>void System.Collections.Generic.List&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT&lt;T&gt;&gt;.Add(Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT&lt;T&gt;)</td></tr>
-<tr><td>48</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT&lt;T&gt;.ST_FINE_INTERPOLATION_RESULT(T, double, double) · Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:8</td></tr>
-<tr><td>53</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>40</td><td>Math.Round</td><td>resolved</td><td>double System.Math.Round(double, int)</td></tr>
+<tr><td>41</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>43</td><td>anchors.Select(point =&gt; point.ErrorX).ToArray</td><td>resolved</td><td>double[] System.Collections.Generic.IEnumerable&lt;double&gt;.ToArray&lt;double&gt;()</td></tr>
+<tr><td>43</td><td>anchors.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;double&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.Select&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, double&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, double&gt;)</td></tr>
+<tr><td>44</td><td>anchors.Select(point =&gt; point.ErrorY).ToArray</td><td>resolved</td><td>double[] System.Collections.Generic.IEnumerable&lt;double&gt;.ToArray&lt;double&gt;()</td></tr>
+<tr><td>44</td><td>anchors.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;double&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;&gt;.Select&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, double&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;, double&gt;)</td></tr>
+<tr><td>47</td><td>Interpolate</td><td>resolved</td><td>double Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Interpolate&lt;T&gt;(Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[], double[], double) · Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:63</td></tr>
+<tr><td>48</td><td>Interpolate</td><td>resolved</td><td>double Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Interpolate&lt;T&gt;(Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[], double[], double) · Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:63</td></tr>
+<tr><td>49</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>49</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>50</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>51</td><td>result.Add</td><td>resolved</td><td>void System.Collections.Generic.List&lt;Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT&lt;T&gt;&gt;.Add(Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT&lt;T&gt;)</td></tr>
+<tr><td>51</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT&lt;T&gt;.ST_FINE_INTERPOLATION_RESULT(T, double, double) · Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:11</td></tr>
+<tr><td>56</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(targets)</td></tr>
-<tr><td>21</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(measurements)</td></tr>
-<tr><td>22</td><td>if</td><td>조건에 따라 분기합니다: if (measurements.Count == 0)</td></tr>
-<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;검사 결과가 없습니다.&quot;)</td></tr>
-<tr><td>23</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;검사 결과가 없습니다.&quot;);</td></tr>
-<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: measurements.Concat(targets).Any(point =&gt; !double.IsFinite(point.DesignX) || !double.IsFinite(point.DesignY))</td></tr>
-<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: measurements.Concat(targets)</td></tr>
-<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.DesignX)</td></tr>
-<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.DesignY)</td></tr>
-<tr><td>24</td><td>if</td><td>조건에 따라 분기합니다: if (measurements.Concat(targets).Any(point =&gt; !double.IsFinite(point.DesignX) || !double.IsFinite(point.DesignY)) || measurements.Any(point =&gt; !double.IsFinite(point.ErrorX) || !double.IsFinite(point.ErrorY)))</td></tr>
-<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: measurements.Any(point =&gt; !double.IsFinite(point.ErrorX) || !double.IsFinite(point.ErrorY))</td></tr>
-<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.ErrorX)</td></tr>
-<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.ErrorY)</td></tr>
-<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;Shot 좌표 또는 검사 결과가 올바르지 않습니다.&quot;)</td></tr>
-<tr><td>26</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;Shot 좌표 또는 검사 결과가 올바르지 않습니다.&quot;);</td></tr>
-<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: measurements .GroupBy(ColumnKey)</td></tr>
-<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: measurements .GroupBy(ColumnKey) .ToDictionary(group =&gt; group.Key, group =&gt; group.OrderBy(point =&gt; point.DesignY).ToArray())</td></tr>
-<tr><td>28</td><td>local-declaration</td><td>지역 변수를 선언합니다: var columns = measurements .GroupBy(ColumnKey) .ToDictionary(group =&gt; group.Key, group =&gt; group.OrderBy(point =&gt; point.DesignY).ToArray());</td></tr>
-<tr><td>28</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: columns = measurements .GroupBy(ColumnKey) .ToDictionary(group =&gt; group.Key, group =&gt; group.OrderBy(point =&gt; point.DesignY).ToArray())</td></tr>
-<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: group.OrderBy(point =&gt; point.DesignY).ToArray()</td></tr>
-<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: group.OrderBy(point =&gt; point.DesignY)</td></tr>
-<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new List&lt;ST_FINE_INTERPOLATION_RESULT&lt;T&gt;&gt;()</td></tr>
-<tr><td>31</td><td>local-declaration</td><td>지역 변수를 선언합니다: var result = new List&lt;ST_FINE_INTERPOLATION_RESULT&lt;T&gt;&gt;();</td></tr>
-<tr><td>31</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: result = new List&lt;ST_FINE_INTERPOLATION_RESULT&lt;T&gt;&gt;()</td></tr>
-<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: targets.GroupBy(ColumnKey)</td></tr>
-<tr><td>32</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var column in targets.GroupBy(ColumnKey))</td></tr>
-<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: columns.TryGetValue(column.Key, out var anchors)</td></tr>
-<tr><td>35</td><td>if</td><td>조건에 따라 분기합니다: if (!columns.TryGetValue(column.Key, out var anchors))</td></tr>
-<tr><td>36</td><td>continue</td><td>다음 반복으로 진행합니다: continue;</td></tr>
-<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point =&gt; Math.Round(point.DesignY, 6)).Distinct().Count()</td></tr>
-<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point =&gt; Math.Round(point.DesignY, 6)).Distinct()</td></tr>
-<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point =&gt; Math.Round(point.DesignY, 6))</td></tr>
-<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Round(point.DesignY, 6)</td></tr>
-<tr><td>37</td><td>if</td><td>조건에 따라 분기합니다: if (anchors.Select(point =&gt; Math.Round(point.DesignY, 6)).Distinct().Count() != anchors.Length)</td></tr>
-<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($&quot;Cell{column.Key.Cell:00}의 같은 열/Y에 중복 검사 결과가 있습니다.&quot;)</td></tr>
-<tr><td>38</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException($&quot;Cell{column.Key.Cell:00}의 같은 열/Y에 중복 검사 결과가 있습니다.&quot;);</td></tr>
-<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point =&gt; point.ErrorX).ToArray()</td></tr>
-<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point =&gt; point.ErrorX)</td></tr>
-<tr><td>40</td><td>local-declaration</td><td>지역 변수를 선언합니다: var xs = anchors.Select(point =&gt; point.ErrorX).ToArray();</td></tr>
-<tr><td>40</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: xs = anchors.Select(point =&gt; point.ErrorX).ToArray()</td></tr>
-<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point =&gt; point.ErrorY).ToArray()</td></tr>
-<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point =&gt; point.ErrorY)</td></tr>
-<tr><td>41</td><td>local-declaration</td><td>지역 변수를 선언합니다: var ys = anchors.Select(point =&gt; point.ErrorY).ToArray();</td></tr>
-<tr><td>41</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: ys = anchors.Select(point =&gt; point.ErrorY).ToArray()</td></tr>
-<tr><td>42</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var target in column)</td></tr>
-<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Interpolate(anchors, xs, target.DesignY)</td></tr>
-<tr><td>44</td><td>local-declaration</td><td>지역 변수를 선언합니다: var x = Interpolate(anchors, xs, target.DesignY);</td></tr>
-<tr><td>44</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: x = Interpolate(anchors, xs, target.DesignY)</td></tr>
-<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Interpolate(anchors, ys, target.DesignY)</td></tr>
-<tr><td>45</td><td>local-declaration</td><td>지역 변수를 선언합니다: var y = Interpolate(anchors, ys, target.DesignY);</td></tr>
-<tr><td>45</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: y = Interpolate(anchors, ys, target.DesignY)</td></tr>
-<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(x)</td></tr>
-<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(y)</td></tr>
-<tr><td>46</td><td>if</td><td>조건에 따라 분기합니다: if (!double.IsFinite(x) || !double.IsFinite(y))</td></tr>
-<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;FINE 보간 결과가 올바르지 않습니다.&quot;)</td></tr>
-<tr><td>47</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;FINE 보간 결과가 올바르지 않습니다.&quot;);</td></tr>
-<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: result.Add(new(target.Value, x, y))</td></tr>
-<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(target.Value, x, y)</td></tr>
-<tr><td>52</td><td>if</td><td>조건에 따라 분기합니다: if (result.Count == 0)</td></tr>
-<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;적용할 Shot이 없습니다.&quot;)</td></tr>
-<tr><td>53</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;적용할 Shot이 없습니다.&quot;);</td></tr>
-<tr><td>54</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return result;</td></tr>
+<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(targets)</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(measurements)</td></tr>
+<tr><td>25</td><td>if</td><td>조건에 따라 분기합니다: if (measurements.Count == 0)</td></tr>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;검사 결과가 없습니다.&quot;)</td></tr>
+<tr><td>26</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;검사 결과가 없습니다.&quot;);</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: measurements.Concat(targets).Any(point =&gt; !double.IsFinite(point.DesignX) || !double.IsFinite(point.DesignY))</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: measurements.Concat(targets)</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.DesignX)</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.DesignY)</td></tr>
+<tr><td>27</td><td>if</td><td>조건에 따라 분기합니다: if (measurements.Concat(targets).Any(point =&gt; !double.IsFinite(point.DesignX) || !double.IsFinite(point.DesignY)) || measurements.Any(point =&gt; !double.IsFinite(point.ErrorX) || !double.IsFinite(point.ErrorY)))</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: measurements.Any(point =&gt; !double.IsFinite(point.ErrorX) || !double.IsFinite(point.ErrorY))</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.ErrorX)</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.ErrorY)</td></tr>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;Shot 좌표 또는 검사 결과가 올바르지 않습니다.&quot;)</td></tr>
+<tr><td>29</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;Shot 좌표 또는 검사 결과가 올바르지 않습니다.&quot;);</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: measurements .GroupBy(ColumnKey)</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: measurements .GroupBy(ColumnKey) .ToDictionary(group =&gt; group.Key, group =&gt; group.OrderBy(point =&gt; point.DesignY).ToArray())</td></tr>
+<tr><td>31</td><td>local-declaration</td><td>지역 변수를 선언합니다: var columns = measurements .GroupBy(ColumnKey) .ToDictionary(group =&gt; group.Key, group =&gt; group.OrderBy(point =&gt; point.DesignY).ToArray());</td></tr>
+<tr><td>31</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: columns = measurements .GroupBy(ColumnKey) .ToDictionary(group =&gt; group.Key, group =&gt; group.OrderBy(point =&gt; point.DesignY).ToArray())</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: group.OrderBy(point =&gt; point.DesignY).ToArray()</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: group.OrderBy(point =&gt; point.DesignY)</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new List&lt;ST_FINE_INTERPOLATION_RESULT&lt;T&gt;&gt;()</td></tr>
+<tr><td>34</td><td>local-declaration</td><td>지역 변수를 선언합니다: var result = new List&lt;ST_FINE_INTERPOLATION_RESULT&lt;T&gt;&gt;();</td></tr>
+<tr><td>34</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: result = new List&lt;ST_FINE_INTERPOLATION_RESULT&lt;T&gt;&gt;()</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: targets.GroupBy(ColumnKey)</td></tr>
+<tr><td>35</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var column in targets.GroupBy(ColumnKey))</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: columns.TryGetValue(column.Key, out var anchors)</td></tr>
+<tr><td>38</td><td>if</td><td>조건에 따라 분기합니다: if (!columns.TryGetValue(column.Key, out var anchors))</td></tr>
+<tr><td>39</td><td>continue</td><td>다음 반복으로 진행합니다: continue;</td></tr>
+<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point =&gt; Math.Round(point.DesignY, 6)).Distinct().Count()</td></tr>
+<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point =&gt; Math.Round(point.DesignY, 6)).Distinct()</td></tr>
+<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point =&gt; Math.Round(point.DesignY, 6))</td></tr>
+<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Round(point.DesignY, 6)</td></tr>
+<tr><td>40</td><td>if</td><td>조건에 따라 분기합니다: if (anchors.Select(point =&gt; Math.Round(point.DesignY, 6)).Distinct().Count() != anchors.Length)</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($&quot;Cell{column.Key.Cell:00}의 같은 열/Y에 중복 검사 결과가 있습니다.&quot;)</td></tr>
+<tr><td>41</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException($&quot;Cell{column.Key.Cell:00}의 같은 열/Y에 중복 검사 결과가 있습니다.&quot;);</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point =&gt; point.ErrorX).ToArray()</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point =&gt; point.ErrorX)</td></tr>
+<tr><td>43</td><td>local-declaration</td><td>지역 변수를 선언합니다: var xs = anchors.Select(point =&gt; point.ErrorX).ToArray();</td></tr>
+<tr><td>43</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: xs = anchors.Select(point =&gt; point.ErrorX).ToArray()</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point =&gt; point.ErrorY).ToArray()</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point =&gt; point.ErrorY)</td></tr>
+<tr><td>44</td><td>local-declaration</td><td>지역 변수를 선언합니다: var ys = anchors.Select(point =&gt; point.ErrorY).ToArray();</td></tr>
+<tr><td>44</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: ys = anchors.Select(point =&gt; point.ErrorY).ToArray()</td></tr>
+<tr><td>45</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var target in column)</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Interpolate(anchors, xs, target.DesignY)</td></tr>
+<tr><td>47</td><td>local-declaration</td><td>지역 변수를 선언합니다: var x = Interpolate(anchors, xs, target.DesignY);</td></tr>
+<tr><td>47</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: x = Interpolate(anchors, xs, target.DesignY)</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Interpolate(anchors, ys, target.DesignY)</td></tr>
+<tr><td>48</td><td>local-declaration</td><td>지역 변수를 선언합니다: var y = Interpolate(anchors, ys, target.DesignY);</td></tr>
+<tr><td>48</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: y = Interpolate(anchors, ys, target.DesignY)</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(x)</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(y)</td></tr>
+<tr><td>49</td><td>if</td><td>조건에 따라 분기합니다: if (!double.IsFinite(x) || !double.IsFinite(y))</td></tr>
+<tr><td>50</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;FINE 보간 결과가 올바르지 않습니다.&quot;)</td></tr>
+<tr><td>50</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;FINE 보간 결과가 올바르지 않습니다.&quot;);</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: result.Add(new(target.Value, x, y))</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(target.Value, x, y)</td></tr>
+<tr><td>55</td><td>if</td><td>조건에 따라 분기합니다: if (result.Count == 0)</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;적용할 Shot이 없습니다.&quot;)</td></tr>
+<tr><td>56</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;적용할 Shot이 없습니다.&quot;);</td></tr>
+<tr><td>57</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return result;</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;Calculate&quot;]
- N0[&quot;L22 if&quot;]
+ N0[&quot;L25 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L24 if&quot;]
+ N1[&quot;L27 if&quot;]
  M --&gt;|포함| N1
- N2[&quot;L32 foreach&quot;]
+ N2[&quot;L35 foreach&quot;]
  M --&gt;|포함| N2
- N3[&quot;L35 if&quot;]
+ N3[&quot;L38 if&quot;]
  N2 --&gt;|포함| N3
- N4[&quot;L37 if&quot;]
+ N4[&quot;L40 if&quot;]
  N2 --&gt;|포함| N4
- N5[&quot;L42 foreach&quot;]
+ N5[&quot;L45 foreach&quot;]
  N2 --&gt;|포함| N5
- N6[&quot;L46 if&quot;]
+ N6[&quot;L49 if&quot;]
  N5 --&gt;|포함| N6
- N7[&quot;L52 if&quot;]
+ N7[&quot;L55 if&quot;]
  M --&gt;|포함| N7</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L57">MethodDeclaration <code>ColumnKey</code> · L57–58</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L57-L58">Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:57–58</a></p>
+<h3 id="L60">MethodDeclaration <code>ColumnKey</code> · L60–61</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L60-L61">Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:60–61</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
-<tr><td>서명</td><td>(int Cell, double X) Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.ColumnKey&lt;T&gt;(Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;)</td></tr>
+<tr><td>서명</td><td>(int Cell, int? MatrixColumn, double X) Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.ColumnKey&lt;T&gt;(Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
-<tr><td>반환/값 타입</td><td>(int Cell, double X)</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:578:ClassDeclaration</td></tr>
+<tr><td>반환/값 타입</td><td>(int Cell, int? MatrixColumn, double X)</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:628:ClassDeclaration</td></tr>
 </tbody></table>
 <p>입력 계약:</p>
 <table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
@@ -181,20 +218,21 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>58</td><td>Math.Round</td><td>resolved</td><td>double System.Math.Round(double, int)</td></tr>
+<tr><td>61</td><td>Math.Round</td><td>resolved</td><td>double System.Math.Round(double, int)</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Round(point.DesignX, 6)</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Round(point.DesignX, 6)</td></tr>
+<tr><td>61</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: point.MatrixColumn.HasValue ? 0 : Math.Round(point.DesignX, 6)</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L60">MethodDeclaration <code>Interpolate</code> · L60–85</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L60-L85">Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:60–85</a></p>
+<h3 id="L63">MethodDeclaration <code>Interpolate</code> · L63–90</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L63-L90">Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:63–90</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Interpolate&lt;T&gt;(Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT&lt;T&gt;[], double[], double)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
 <tr><td>반환/값 타입</td><td>double</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:578:ClassDeclaration</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:628:ClassDeclaration</td></tr>
 </tbody></table>
 <p>입력 계약:</p>
 <table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
@@ -204,57 +242,61 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L44-L44">Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:44–44</a></td><td>Interpolate</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L45-L45">Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:45–45</a></td><td>Interpolate</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L47-L47">Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:47–47</a></td><td>Interpolate</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L48-L48">Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:48–48</a></td><td>Interpolate</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>71</td><td>Math.Abs</td><td>resolved</td><td>double System.Math.Abs(double)</td></tr>
+<tr><td>76</td><td>Math.Abs</td><td>resolved</td><td>double System.Math.Abs(double)</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>62</td><td>if</td><td>조건에 따라 분기합니다: if (anchors.Length == 1)</td></tr>
-<tr><td>63</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return values[0];</td></tr>
-<tr><td>64</td><td>local-declaration</td><td>지역 변수를 선언합니다: var origin = anchors[0].DesignY;</td></tr>
-<tr><td>64</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: origin = anchors[0].DesignY</td></tr>
-<tr><td>65</td><td>local-declaration</td><td>지역 변수를 선언합니다: var range = anchors[^1].DesignY - origin;</td></tr>
-<tr><td>65</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: range = anchors[^1].DesignY - origin</td></tr>
-<tr><td>66</td><td>local-declaration</td><td>지역 변수를 선언합니다: var at = (y - origin) / range;</td></tr>
-<tr><td>66</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: at = (y - origin) / range</td></tr>
-<tr><td>67</td><td>local-declaration</td><td>지역 변수를 선언합니다: var sum = 0.0;</td></tr>
-<tr><td>67</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: sum = 0.0</td></tr>
-<tr><td>69</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: i = 0</td></tr>
-<tr><td>69</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var i = 0; i &lt; anchors.Length; i++)</td></tr>
-<tr><td>71</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(y - anchors[i].DesignY)</td></tr>
-<tr><td>71</td><td>if</td><td>조건에 따라 분기합니다: if (Math.Abs(y - anchors[i].DesignY) &lt; 1e-9)</td></tr>
-<tr><td>72</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return values[i];</td></tr>
-<tr><td>73</td><td>local-declaration</td><td>지역 변수를 선언합니다: var node = (anchors[i].DesignY - origin) / range;</td></tr>
-<tr><td>73</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: node = (anchors[i].DesignY - origin) / range</td></tr>
-<tr><td>74</td><td>local-declaration</td><td>지역 변수를 선언합니다: var basis = 1.0;</td></tr>
-<tr><td>74</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: basis = 1.0</td></tr>
-<tr><td>75</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: j = 0</td></tr>
-<tr><td>75</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var j = 0; j &lt; anchors.Length; j++)</td></tr>
-<tr><td>77</td><td>if</td><td>조건에 따라 분기합니다: if (i == j)</td></tr>
-<tr><td>78</td><td>continue</td><td>다음 반복으로 진행합니다: continue;</td></tr>
-<tr><td>79</td><td>local-declaration</td><td>지역 변수를 선언합니다: var other = (anchors[j].DesignY - origin) / range;</td></tr>
-<tr><td>79</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: other = (anchors[j].DesignY - origin) / range</td></tr>
-<tr><td>80</td><td>assignment</td><td>값을 대상에 대입합니다: basis *= (at - other) / (node - other)</td></tr>
-<tr><td>82</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: sum += basis * values[i]</td></tr>
-<tr><td>84</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return sum;</td></tr>
+<tr><td>65</td><td>if</td><td>조건에 따라 분기합니다: if (y &lt;= anchors[0].DesignY)</td></tr>
+<tr><td>66</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return values[0];</td></tr>
+<tr><td>67</td><td>if</td><td>조건에 따라 분기합니다: if (y &gt;= anchors[^1].DesignY)</td></tr>
+<tr><td>68</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return values[^1];</td></tr>
+<tr><td>69</td><td>local-declaration</td><td>지역 변수를 선언합니다: var origin = anchors[0].DesignY;</td></tr>
+<tr><td>69</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: origin = anchors[0].DesignY</td></tr>
+<tr><td>70</td><td>local-declaration</td><td>지역 변수를 선언합니다: var range = anchors[^1].DesignY - origin;</td></tr>
+<tr><td>70</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: range = anchors[^1].DesignY - origin</td></tr>
+<tr><td>71</td><td>local-declaration</td><td>지역 변수를 선언합니다: var at = (y - origin) / range;</td></tr>
+<tr><td>71</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: at = (y - origin) / range</td></tr>
+<tr><td>72</td><td>local-declaration</td><td>지역 변수를 선언합니다: var sum = 0.0;</td></tr>
+<tr><td>72</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: sum = 0.0</td></tr>
+<tr><td>74</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: i = 0</td></tr>
+<tr><td>74</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var i = 0; i &lt; anchors.Length; i++)</td></tr>
+<tr><td>76</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(y - anchors[i].DesignY)</td></tr>
+<tr><td>76</td><td>if</td><td>조건에 따라 분기합니다: if (Math.Abs(y - anchors[i].DesignY) &lt; 1e-9)</td></tr>
+<tr><td>77</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return values[i];</td></tr>
+<tr><td>78</td><td>local-declaration</td><td>지역 변수를 선언합니다: var node = (anchors[i].DesignY - origin) / range;</td></tr>
+<tr><td>78</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: node = (anchors[i].DesignY - origin) / range</td></tr>
+<tr><td>79</td><td>local-declaration</td><td>지역 변수를 선언합니다: var basis = 1.0;</td></tr>
+<tr><td>79</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: basis = 1.0</td></tr>
+<tr><td>80</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: j = 0</td></tr>
+<tr><td>80</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var j = 0; j &lt; anchors.Length; j++)</td></tr>
+<tr><td>82</td><td>if</td><td>조건에 따라 분기합니다: if (i == j)</td></tr>
+<tr><td>83</td><td>continue</td><td>다음 반복으로 진행합니다: continue;</td></tr>
+<tr><td>84</td><td>local-declaration</td><td>지역 변수를 선언합니다: var other = (anchors[j].DesignY - origin) / range;</td></tr>
+<tr><td>84</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: other = (anchors[j].DesignY - origin) / range</td></tr>
+<tr><td>85</td><td>assignment</td><td>값을 대상에 대입합니다: basis *= (at - other) / (node - other)</td></tr>
+<tr><td>87</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: sum += basis * values[i]</td></tr>
+<tr><td>89</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return sum;</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;Interpolate&quot;]
- N0[&quot;L62 if&quot;]
+ N0[&quot;L65 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L69 for&quot;]
+ N1[&quot;L67 if&quot;]
  M --&gt;|포함| N1
- N2[&quot;L71 if&quot;]
- N1 --&gt;|포함| N2
- N3[&quot;L75 for&quot;]
- N1 --&gt;|포함| N3
- N4[&quot;L77 if&quot;]
- N3 --&gt;|포함| N4</code></pre>
+ N2[&quot;L74 for&quot;]
+ M --&gt;|포함| N2
+ N3[&quot;L76 if&quot;]
+ N2 --&gt;|포함| N3
+ N4[&quot;L80 for&quot;]
+ N2 --&gt;|포함| N4
+ N5[&quot;L82 if&quot;]
+ N4 --&gt;|포함| N5</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h2>구문·바인딩 한계</h2>
 <p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>

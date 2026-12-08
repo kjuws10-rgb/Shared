@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
-| 원본 SHA256 | 7ef646605449286dd93766c04e67bd9b6fdc799736d1cc57fac602fa8a91094f |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 SHA256 | 385a1329ff6eacacc96ed81527d73b4cd25c20eff0c454b6611ce5f6320b9c44 |
 | 파일 분류 | code |
-| 원본 크기/행 | 6,231 bytes / 130 physical lines |
+| 원본 크기/행 | 6,284 bytes / 131 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -34,9 +34,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | CSampleReviewResultFrame | RecordDeclaration | 32–49 | CSampleReviewResultFrame |
 | CSampleInspectionTarget | RecordDeclaration | 51–55 | CSampleInspectionTarget |
 | CSampleInspectionPreviewRequest | RecordDeclaration | 57–67 | CSampleInspectionPreviewRequest |
-| CSampleInspectionPreview | RecordDeclaration | 69–79 | CSampleInspectionPreview |
-| CSampleReviewViewerSnapshot | RecordDeclaration | 81–95 | CSampleReviewViewerSnapshot |
-| ISampleInspectionPreviewProvider | InterfaceDeclaration | 97–130 | ISampleInspectionPreviewProvider |
+| CSampleInspectionPreview | RecordDeclaration | 69–80 | CSampleInspectionPreview |
+| CSampleReviewViewerSnapshot | RecordDeclaration | 82–96 | CSampleReviewViewerSnapshot |
+| ISampleInspectionPreviewProvider | InterfaceDeclaration | 98–131 | ISampleInspectionPreviewProvider |
 
 ## 멤버 빠른 목록
 
@@ -89,44 +89,47 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | SelectableShots | PropertyDeclaration | L77–77 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CSampleInspectionTarget> Drilling.UI.Views.CSampleInspectionPreview.SelectableShots |
 | get_SelectableShots | GetAccessorDeclaration | L77–77 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CSampleInspectionTarget> Drilling.UI.Views.CSampleInspectionPreview.SelectableShots.get |
 | set_SelectableShots | InitAccessorDeclaration | L77–77 | void Drilling.UI.Views.CSampleInspectionPreview.SelectableShots.init |
-| Empty | MethodDeclaration | L78–78 | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.CSampleInspectionPreview.Empty(string) |
-| HasShotRows | PropertyDeclaration | L91–91 | bool Drilling.UI.Views.CSampleReviewViewerSnapshot.HasShotRows |
-| Empty | MethodDeclaration | L93–94 | Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Views.CSampleReviewViewerSnapshot.Empty(string) |
-| ReviewViewerCamera | PropertyDeclaration | L99–99 | object Drilling.UI.Views.ISampleInspectionPreviewProvider.ReviewViewerCamera |
-| get_ReviewViewerCamera | GetAccessorDeclaration | L99–99 | object Drilling.UI.Views.ISampleInspectionPreviewProvider.ReviewViewerCamera.get |
-| PrepareSampleInspectionPreviewAsync | MethodDeclaration | L100–100 | System.Threading.Tasks.Task Drilling.UI.Views.ISampleInspectionPreviewProvider.PrepareSampleInspectionPreviewAsync(System.Threading.CancellationToken) |
-| BuildSampleInspectionPreview | MethodDeclaration | L101–101 | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest) |
-| BuildSampleReviewViewer | MethodDeclaration | L102–104 | Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int) |
-| RefreshSampleReviewViewerCamera | MethodDeclaration | L105–105 | void Drilling.UI.Views.ISampleInspectionPreviewProvider.RefreshSampleReviewViewerCamera(double, double) |
-| IsSampleReviewActive | PropertyDeclaration | L106–106 | bool Drilling.UI.Views.ISampleInspectionPreviewProvider.IsSampleReviewActive |
-| get_IsSampleReviewActive | GetAccessorDeclaration | L106–106 | bool Drilling.UI.Views.ISampleInspectionPreviewProvider.IsSampleReviewActive.get |
-| CanStopSampleReview | PropertyDeclaration | L107–107 | bool Drilling.UI.Views.ISampleInspectionPreviewProvider.CanStopSampleReview |
-| get_CanStopSampleReview | GetAccessorDeclaration | L107–107 | bool Drilling.UI.Views.ISampleInspectionPreviewProvider.CanStopSampleReview.get |
-| SampleResultMotion | PropertyDeclaration | L108–108 | Drilling.UI.Views.CSampleResultMotionProgress? Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleResultMotion |
-| get_SampleResultMotion | GetAccessorDeclaration | L108–108 | Drilling.UI.Views.CSampleResultMotionProgress? Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleResultMotion.get |
-| SampleReviewResults | PropertyDeclaration | L109–109 | Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleReviewResults |
-| get_SampleReviewResults | GetAccessorDeclaration | L109–109 | Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleReviewResults.get |
-| SampleReviewResultsChanged | EventFieldDeclaration | L110–110 | System.EventHandler? Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleReviewResultsChanged |
-| SampleResultDirectory | PropertyDeclaration | L111–111 | string Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleResultDirectory |
-| get_SampleResultDirectory | GetAccessorDeclaration | L111–111 | string Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleResultDirectory.get |
-| StartSampleReviewAsync | MethodDeclaration | L112–112 | System.Threading.Tasks.Task<string?> Drilling.UI.Views.ISampleInspectionPreviewProvider.StartSampleReviewAsync(Drilling.UI.Views.CSampleInspectionPreviewRequest, string, string) |
-| StopSampleReview | MethodDeclaration | L113–113 | void Drilling.UI.Views.ISampleInspectionPreviewProvider.StopSampleReview() |
-| OpenSampleResultAsync | MethodDeclaration | L114–114 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.OpenSampleResultAsync(string?, string, string) |
-| CalculateSampleOffsetPreviewAsync | MethodDeclaration | L115–116 | System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset>> Drilling.UI.Views.ISampleInspectionPreviewProvider.CalculateSampleOffsetPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.ENSampleOffsetMethod, System.Threading.CancellationToken) |
-| BuildSampleOffsetApplyPreviewAsync | MethodDeclaration | L117–118 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleOffsetApplyPreview> Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleOffsetApplyPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset>, Drilling.UI.Views.ENSampleOffsetApplyMode) |
-| SaveSampleOffsetApplyPreviewAsync | MethodDeclaration | L119–119 | System.Threading.Tasks.Task<string?> Drilling.UI.Views.ISampleInspectionPreviewProvider.SaveSampleOffsetApplyPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleOffsetApplyPreview) |
-| RunSampleOffsetHistoryActionAsync | MethodDeclaration | L120–120 | System.Threading.Tasks.Task<bool> Drilling.UI.Views.ISampleInspectionPreviewProvider.RunSampleOffsetHistoryActionAsync(bool) |
-| EditSampleResultAsync | MethodDeclaration | L121–122 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.EditSampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IReadOnlyCollection<Drilling.UI.Views.CSampleReviewPointId>, double, double) |
-| SetSampleResultJudgeAsync | MethodDeclaration | L123–124 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.SetSampleResultJudgeAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IReadOnlyCollection<Drilling.UI.Views.CSampleReviewPointId>, string) |
-| CopySampleResultAsync | MethodDeclaration | L125–126 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.CopySampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleReviewPointId, System.Collections.Generic.IReadOnlyCollection<Drilling.UI.Views.CSampleReviewPointId>, Drilling.UI.Views.ENSampleResultCopyAxes) |
-| MoveSampleResultShotAsync | MethodDeclaration | L127–127 | System.Threading.Tasks.Task Drilling.UI.Views.ISampleInspectionPreviewProvider.MoveSampleResultShotAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleReviewPointId) |
-| ReinspectSampleResultAsync | MethodDeclaration | L128–129 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Views.ISampleInspectionPreviewProvider.ReinspectSampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IReadOnlyCollection<Drilling.UI.Views.CSampleReviewPointId>) |
+| ValidationMessage | PropertyDeclaration | L78–78 | string? Drilling.UI.Views.CSampleInspectionPreview.ValidationMessage |
+| get_ValidationMessage | GetAccessorDeclaration | L78–78 | string? Drilling.UI.Views.CSampleInspectionPreview.ValidationMessage.get |
+| set_ValidationMessage | InitAccessorDeclaration | L78–78 | void Drilling.UI.Views.CSampleInspectionPreview.ValidationMessage.init |
+| Empty | MethodDeclaration | L79–79 | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.CSampleInspectionPreview.Empty(string) |
+| HasShotRows | PropertyDeclaration | L92–92 | bool Drilling.UI.Views.CSampleReviewViewerSnapshot.HasShotRows |
+| Empty | MethodDeclaration | L94–95 | Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Views.CSampleReviewViewerSnapshot.Empty(string) |
+| ReviewViewerCamera | PropertyDeclaration | L100–100 | object Drilling.UI.Views.ISampleInspectionPreviewProvider.ReviewViewerCamera |
+| get_ReviewViewerCamera | GetAccessorDeclaration | L100–100 | object Drilling.UI.Views.ISampleInspectionPreviewProvider.ReviewViewerCamera.get |
+| PrepareSampleInspectionPreviewAsync | MethodDeclaration | L101–101 | System.Threading.Tasks.Task Drilling.UI.Views.ISampleInspectionPreviewProvider.PrepareSampleInspectionPreviewAsync(System.Threading.CancellationToken) |
+| BuildSampleInspectionPreview | MethodDeclaration | L102–102 | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest) |
+| BuildSampleReviewViewer | MethodDeclaration | L103–105 | Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int) |
+| RefreshSampleReviewViewerCamera | MethodDeclaration | L106–106 | void Drilling.UI.Views.ISampleInspectionPreviewProvider.RefreshSampleReviewViewerCamera(double, double) |
+| IsSampleReviewActive | PropertyDeclaration | L107–107 | bool Drilling.UI.Views.ISampleInspectionPreviewProvider.IsSampleReviewActive |
+| get_IsSampleReviewActive | GetAccessorDeclaration | L107–107 | bool Drilling.UI.Views.ISampleInspectionPreviewProvider.IsSampleReviewActive.get |
+| CanStopSampleReview | PropertyDeclaration | L108–108 | bool Drilling.UI.Views.ISampleInspectionPreviewProvider.CanStopSampleReview |
+| get_CanStopSampleReview | GetAccessorDeclaration | L108–108 | bool Drilling.UI.Views.ISampleInspectionPreviewProvider.CanStopSampleReview.get |
+| SampleResultMotion | PropertyDeclaration | L109–109 | Drilling.UI.Views.CSampleResultMotionProgress? Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleResultMotion |
+| get_SampleResultMotion | GetAccessorDeclaration | L109–109 | Drilling.UI.Views.CSampleResultMotionProgress? Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleResultMotion.get |
+| SampleReviewResults | PropertyDeclaration | L110–110 | Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleReviewResults |
+| get_SampleReviewResults | GetAccessorDeclaration | L110–110 | Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleReviewResults.get |
+| SampleReviewResultsChanged | EventFieldDeclaration | L111–111 | System.EventHandler? Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleReviewResultsChanged |
+| SampleResultDirectory | PropertyDeclaration | L112–112 | string Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleResultDirectory |
+| get_SampleResultDirectory | GetAccessorDeclaration | L112–112 | string Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleResultDirectory.get |
+| StartSampleReviewAsync | MethodDeclaration | L113–113 | System.Threading.Tasks.Task<string?> Drilling.UI.Views.ISampleInspectionPreviewProvider.StartSampleReviewAsync(Drilling.UI.Views.CSampleInspectionPreviewRequest, string, string) |
+| StopSampleReview | MethodDeclaration | L114–114 | void Drilling.UI.Views.ISampleInspectionPreviewProvider.StopSampleReview() |
+| OpenSampleResultAsync | MethodDeclaration | L115–115 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.OpenSampleResultAsync(string?, string, string) |
+| CalculateSampleOffsetPreviewAsync | MethodDeclaration | L116–117 | System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset>> Drilling.UI.Views.ISampleInspectionPreviewProvider.CalculateSampleOffsetPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.ENSampleOffsetMethod, System.Threading.CancellationToken) |
+| BuildSampleOffsetApplyPreviewAsync | MethodDeclaration | L118–119 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleOffsetApplyPreview> Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleOffsetApplyPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset>, Drilling.UI.Views.ENSampleOffsetApplyMode) |
+| SaveSampleOffsetApplyPreviewAsync | MethodDeclaration | L120–120 | System.Threading.Tasks.Task<string?> Drilling.UI.Views.ISampleInspectionPreviewProvider.SaveSampleOffsetApplyPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleOffsetApplyPreview) |
+| RunSampleOffsetHistoryActionAsync | MethodDeclaration | L121–121 | System.Threading.Tasks.Task<bool> Drilling.UI.Views.ISampleInspectionPreviewProvider.RunSampleOffsetHistoryActionAsync(bool) |
+| EditSampleResultAsync | MethodDeclaration | L122–123 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.EditSampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IReadOnlyCollection<Drilling.UI.Views.CSampleReviewPointId>, double, double) |
+| SetSampleResultJudgeAsync | MethodDeclaration | L124–125 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.SetSampleResultJudgeAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IReadOnlyCollection<Drilling.UI.Views.CSampleReviewPointId>, string) |
+| CopySampleResultAsync | MethodDeclaration | L126–127 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.CopySampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleReviewPointId, System.Collections.Generic.IReadOnlyCollection<Drilling.UI.Views.CSampleReviewPointId>, Drilling.UI.Views.ENSampleResultCopyAxes) |
+| MoveSampleResultShotAsync | MethodDeclaration | L128–128 | System.Threading.Tasks.Task Drilling.UI.Views.ISampleInspectionPreviewProvider.MoveSampleResultShotAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleReviewPointId) |
+| ReinspectSampleResultAsync | MethodDeclaration | L129–130 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Views.ISampleInspectionPreviewProvider.ReinspectSampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IReadOnlyCollection<Drilling.UI.Views.CSampleReviewPointId>) |
 
 ## 멤버별 상세 계약·호출·처리 해설
 
 ### PropertyDeclaration `Height` · L12–12
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L12-L12)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -141,7 +144,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `IsSelected` · L13–13
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L13-L13)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -156,7 +159,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_IsSelected` · L13–13
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L13-L13)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -171,7 +174,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_IsSelected` · L13–13
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L13-L13)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -192,7 +195,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `HasSelectedShots` · L14–14
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L14-L14)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -207,7 +210,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_HasSelectedShots` · L14–14
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L14-L14)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -222,7 +225,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_HasSelectedShots` · L14–14
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L14-L14)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -243,7 +246,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `BeamNo` · L24–24
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L24-L24)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -258,7 +261,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_BeamNo` · L24–24
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L24-L24)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -273,7 +276,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_BeamNo` · L24–24
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L24-L24)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -294,7 +297,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `X` · L26–26
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L26-L26)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -309,7 +312,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Y` · L26–26
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L26-L26)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -324,7 +327,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `XY` · L26–26
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L26-L26)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -339,7 +342,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Direct` · L27–27
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L27-L27)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -354,7 +357,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Rough` · L27–27
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L27-L27)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -369,7 +372,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Fine` · L27–27
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L27-L27)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -384,7 +387,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Replace` · L28–28
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L28-L28)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -399,7 +402,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Accumulate` · L28–28
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L28-L28)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -414,7 +417,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `FilePath` · L36–36
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L36-L36)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L36-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -429,7 +432,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_FilePath` · L36–36
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L36-L36)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L36-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -444,7 +447,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_FilePath` · L36–36
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L36-L36)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L36-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -465,7 +468,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `InspectionSummary` · L37–37
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L37-L37)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L37-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -480,7 +483,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_InspectionSummary` · L37–37
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L37-L37)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L37-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -495,7 +498,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_InspectionSummary` · L37–37
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L37-L37)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L37-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -516,7 +519,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `FileOffsetMethod` · L38–38
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L38-L38)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -531,7 +534,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_FileOffsetMethod` · L38–38
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L38-L38)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -546,7 +549,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_FileOffsetMethod` · L38–38
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L38-L38)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -567,7 +570,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `RoughScope` · L39–39
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L39-L39)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -582,7 +585,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_RoughScope` · L39–39
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L39-L39)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -597,7 +600,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_RoughScope` · L39–39
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L39-L39)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -618,7 +621,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ResultStatus` · L40–40
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L40-L40)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L40-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -633,7 +636,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_ResultStatus` · L40–40
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L40-L40)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L40-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -648,7 +651,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_ResultStatus` · L40–40
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L40-L40)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L40-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -669,7 +672,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `NativeOffsetMethod` · L41–46
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:41–46](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L41-L46)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:41–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L41-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -699,7 +702,7 @@ flowchart TD
 
 ### MethodDeclaration `GetShotBeam` · L47–48
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:47–48](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L47-L48)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:47–48](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L47-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -718,13 +721,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L101-L101) | loaded.GetShotBeam | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L123-L123) | loaded.GetShotBeam | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L149-L149) | loaded.GetShotBeam | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L216-L216) | loaded.GetShotBeam | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L218-L218) | frame.GetShotBeam | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1375–1375](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1375-L1375) | frame!.GetShotBeam | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1381–1381](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1381-L1381) | frame.GetShotBeam | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L101-L101) | loaded.GetShotBeam | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L123-L123) | loaded.GetShotBeam | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L149-L149) | loaded.GetShotBeam | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L216-L216) | loaded.GetShotBeam | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L218-L218) | frame.GetShotBeam | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1377–1377](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1377-L1377) | frame!.GetShotBeam | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1383–1383](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1383-L1383) | frame.GetShotBeam | False |
 
 호출하는 대상과 해석 범위:
 
@@ -743,7 +746,7 @@ flowchart TD
 
 ### PropertyDeclaration `RoughRepresentativeShotKeys` · L66–66
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L66-L66)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L66-L66)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -758,7 +761,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RoughRepresentativeShotKeys` · L66–66
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L66-L66)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L66-L66)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -773,7 +776,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_RoughRepresentativeShotKeys` · L66–66
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L66-L66)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L66-L66)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -794,7 +797,7 @@ flowchart TD
 
 ### PropertyDeclaration `Targets` · L75–75
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L75-L75)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -809,7 +812,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Targets` · L75–75
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L75-L75)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -824,7 +827,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_Targets` · L75–75
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L75-L75)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -845,7 +848,7 @@ flowchart TD
 
 ### PropertyDeclaration `DisplayShots` · L76–76
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L76-L76)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -860,7 +863,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DisplayShots` · L76–76
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L76-L76)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -875,7 +878,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_DisplayShots` · L76–76
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L76-L76)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -896,7 +899,7 @@ flowchart TD
 
 ### PropertyDeclaration `SelectableShots` · L77–77
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L77-L77)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -911,7 +914,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SelectableShots` · L77–77
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L77-L77)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -926,7 +929,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_SelectableShots` · L77–77
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L77-L77)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -945,9 +948,60 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Empty` · L78–78
+### PropertyDeclaration `ValidationMessage` · L78–78
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L78-L78)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L78-L78)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | string? Drilling.UI.Views.CSampleInspectionPreview.ValidationMessage |
+| 접근/수식자 | Public / public |
+| 반환/값 타입 | string? |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:2693:RecordDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### GetAccessorDeclaration `get_ValidationMessage` · L78–78
+
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L78-L78)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | string? Drilling.UI.Views.CSampleInspectionPreview.ValidationMessage.get |
+| 접근/수식자 | Public / get |
+| 반환/값 타입 | string? |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:2693:RecordDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### InitAccessorDeclaration `set_ValidationMessage` · L78–78
+
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L78-L78)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | void Drilling.UI.Views.CSampleInspectionPreview.ValidationMessage.init |
+| 접근/수식자 | Public / init |
+| 반환/값 타입 | void |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:2693:RecordDeclaration |
+
+입력 계약:
+
+| 이름 | 타입 | 전달 | 선택/기본값 |
+| --- | --- | --- | --- |
+| value | string? | None | False /  |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### MethodDeclaration `Empty` · L79–79
+
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -966,51 +1020,52 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L58-L58) | CSampleInspectionPreview.Empty | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L88-L88) | CSampleInspectionPreview.Empty | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L260-L260) | CSampleInspectionPreview.Empty | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:905–905](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L905-L905) | CSampleInspectionPreview.Empty | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:940–940](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L940-L940) | CSampleInspectionPreview.Empty | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L58-L58) | CSampleInspectionPreview.Empty | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L338-L338) | CSampleInspectionPreview.Empty | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L88-L88) | CSampleInspectionPreview.Empty | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L260-L260) | CSampleInspectionPreview.Empty | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:905–905](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L905-L905) | CSampleInspectionPreview.Empty | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:940–940](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L940-L940) | CSampleInspectionPreview.Empty | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 78 | new | resolved | Drilling.UI.Views.CSampleInspectionPreview.CSampleInspectionPreview(ImageSource?, ImageSource?, System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CSampleCellPreviewLabel>, string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:69 |
+| 79 | new | resolved | Drilling.UI.Views.CSampleInspectionPreview.CSampleInspectionPreview(ImageSource?, ImageSource?, System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CSampleCellPreviewLabel>, string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:69 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 78 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(null, null, [], summary) |
+| 79 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(null, null, [], summary) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `HasShotRows` · L91–91
+### PropertyDeclaration `HasShotRows` · L92–92
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L91-L91)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Views.CSampleReviewViewerSnapshot.HasShotRows |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3235:RecordDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3288:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Empty` · L93–94
+### MethodDeclaration `Empty` · L94–95
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:93–94](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L93-L94)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:94–95](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L94-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Views.CSampleReviewViewerSnapshot.Empty(string) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.UI.Views.CSampleReviewViewerSnapshot |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3235:RecordDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3288:RecordDeclaration |
 
 입력 계약:
 
@@ -1022,64 +1077,64 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L84-L84) | CSampleReviewViewerSnapshot.Empty | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L84-L84) | CSampleReviewViewerSnapshot.Empty | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 94 | new | resolved | Drilling.UI.Views.CSampleReviewViewerSnapshot.CSampleReviewViewerSnapshot(ImageSource?, ImageSource?, System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CSampleCellPreviewLabel>, string, int, string, object, int) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:81 |
-| 94 | Array.Empty<object> | resolved | object[] System.Array.Empty<object>() |
+| 95 | new | resolved | Drilling.UI.Views.CSampleReviewViewerSnapshot.CSampleReviewViewerSnapshot(ImageSource?, ImageSource?, System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CSampleCellPreviewLabel>, string, int, string, object, int) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:82 |
+| 95 | Array.Empty<object> | resolved | object[] System.Array.Empty<object>() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 94 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(null, null, [], summary, 0, "SHOT VIEW", Array.Empty<object>(), 0) |
-| 94 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Array.Empty<object>() |
+| 95 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(null, null, [], summary, 0, "SHOT VIEW", Array.Empty<object>(), 0) |
+| 95 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Array.Empty<object>() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ReviewViewerCamera` · L99–99
+### PropertyDeclaration `ReviewViewerCamera` · L100–100
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L99-L99)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L100-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.UI.Views.ISampleInspectionPreviewProvider.ReviewViewerCamera |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | object |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ReviewViewerCamera` · L99–99
+### GetAccessorDeclaration `get_ReviewViewerCamera` · L100–100
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L99-L99)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L100-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.UI.Views.ISampleInspectionPreviewProvider.ReviewViewerCamera.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | object |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `PrepareSampleInspectionPreviewAsync` · L100–100
+### MethodDeclaration `PrepareSampleInspectionPreviewAsync` · L101–101
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L100-L100)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L101-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.UI.Views.ISampleInspectionPreviewProvider.PrepareSampleInspectionPreviewAsync(System.Threading.CancellationToken) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 입력 계약:
 
@@ -1091,21 +1146,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L183-L183) | provider.PrepareSampleInspectionPreviewAsync | True |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1082–1082](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1082-L1082) | provider.PrepareSampleInspectionPreviewAsync | True |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L183-L183) | provider.PrepareSampleInspectionPreviewAsync | True |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1082–1082](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1082-L1082) | provider.PrepareSampleInspectionPreviewAsync | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `BuildSampleInspectionPreview` · L101–101
+### MethodDeclaration `BuildSampleInspectionPreview` · L102–102
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L101-L101)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L102-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.UI.Views.CSampleInspectionPreview |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 입력 계약:
 
@@ -1117,20 +1172,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:936–936](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L936-L936) | provider.BuildSampleInspectionPreview | True |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:936–936](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L936-L936) | provider.BuildSampleInspectionPreview | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `BuildSampleReviewViewer` · L102–104
+### MethodDeclaration `BuildSampleReviewViewer` · L103–105
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:102–104](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L102-L104)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:103–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L103-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.UI.Views.CSampleReviewViewerSnapshot |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 입력 계약:
 
@@ -1143,20 +1198,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L79-L79) | _provider.BuildSampleReviewViewer | True |
+| [Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L79-L79) | _provider.BuildSampleReviewViewer | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `RefreshSampleReviewViewerCamera` · L105–105
+### MethodDeclaration `RefreshSampleReviewViewerCamera` · L106–106
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L105-L105)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L106-L106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.ISampleInspectionPreviewProvider.RefreshSampleReviewViewerCamera(double, double) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 입력 계약:
 
@@ -1169,181 +1224,181 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsSampleReviewActive` · L106–106
+### PropertyDeclaration `IsSampleReviewActive` · L107–107
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L106-L106)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L107-L107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Views.ISampleInspectionPreviewProvider.IsSampleReviewActive |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsSampleReviewActive` · L106–106
+### GetAccessorDeclaration `get_IsSampleReviewActive` · L107–107
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L106-L106)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L107-L107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Views.ISampleInspectionPreviewProvider.IsSampleReviewActive.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `CanStopSampleReview` · L107–107
+### PropertyDeclaration `CanStopSampleReview` · L108–108
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L107-L107)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L108-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Views.ISampleInspectionPreviewProvider.CanStopSampleReview |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_CanStopSampleReview` · L107–107
+### GetAccessorDeclaration `get_CanStopSampleReview` · L108–108
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L107-L107)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L108-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Views.ISampleInspectionPreviewProvider.CanStopSampleReview.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `SampleResultMotion` · L108–108
+### PropertyDeclaration `SampleResultMotion` · L109–109
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L108-L108)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L109-L109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Views.CSampleResultMotionProgress? Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleResultMotion |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.UI.Views.CSampleResultMotionProgress? |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_SampleResultMotion` · L108–108
+### GetAccessorDeclaration `get_SampleResultMotion` · L109–109
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L108-L108)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L109-L109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Views.CSampleResultMotionProgress? Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleResultMotion.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Views.CSampleResultMotionProgress? |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `SampleReviewResults` · L109–109
+### PropertyDeclaration `SampleReviewResults` · L110–110
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L109-L109)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L110-L110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleReviewResults |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.UI.Views.CSampleReviewResultFrame? |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_SampleReviewResults` · L109–109
+### GetAccessorDeclaration `get_SampleReviewResults` · L110–110
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L109-L109)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L110-L110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleReviewResults.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Views.CSampleReviewResultFrame? |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EventFieldDeclaration `SampleReviewResultsChanged` · L110–110
+### EventFieldDeclaration `SampleReviewResultsChanged` · L111–111
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L110-L110)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L111-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.EventHandler? Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleReviewResultsChanged |
 | 접근/수식자 | Public / event |
 | 반환/값 타입 | System.EventHandler? |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `SampleResultDirectory` · L111–111
+### PropertyDeclaration `SampleResultDirectory` · L112–112
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L111-L111)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L112-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleResultDirectory |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_SampleResultDirectory` · L111–111
+### GetAccessorDeclaration `get_SampleResultDirectory` · L112–112
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L111-L111)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L112-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleResultDirectory.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `StartSampleReviewAsync` · L112–112
+### MethodDeclaration `StartSampleReviewAsync` · L113–113
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L112-L112)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L113-L113)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<string?> Drilling.UI.Views.ISampleInspectionPreviewProvider.StartSampleReviewAsync(Drilling.UI.Views.CSampleInspectionPreviewRequest, string, string) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | System.Threading.Tasks.Task<string?> |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 입력 계약:
 
@@ -1357,39 +1412,39 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:987–987](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L987-L987) | provider.StartSampleReviewAsync | True |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:987–987](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L987-L987) | provider.StartSampleReviewAsync | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `StopSampleReview` · L113–113
+### MethodDeclaration `StopSampleReview` · L114–114
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L113-L113)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L114-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.ISampleInspectionPreviewProvider.StopSampleReview() |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1004–1004](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1004-L1004) | provider.StopSampleReview | True |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1004–1004](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1004-L1004) | provider.StopSampleReview | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `OpenSampleResultAsync` · L114–114
+### MethodDeclaration `OpenSampleResultAsync` · L115–115
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L114-L114)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L115-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.OpenSampleResultAsync(string?, string, string) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 입력 계약:
 
@@ -1403,20 +1458,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1028–1028](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1028-L1028) | provider.OpenSampleResultAsync | True |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1028–1028](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1028-L1028) | provider.OpenSampleResultAsync | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CalculateSampleOffsetPreviewAsync` · L115–116
+### MethodDeclaration `CalculateSampleOffsetPreviewAsync` · L116–117
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:115–116](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L115-L116)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:116–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L116-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset>> Drilling.UI.Views.ISampleInspectionPreviewProvider.CalculateSampleOffsetPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.ENSampleOffsetMethod, System.Threading.CancellationToken) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset>> |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 입력 계약:
 
@@ -1430,20 +1485,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L67-L67) | provider.CalculateSampleOffsetPreviewAsync | True |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L67-L67) | provider.CalculateSampleOffsetPreviewAsync | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `BuildSampleOffsetApplyPreviewAsync` · L117–118
+### MethodDeclaration `BuildSampleOffsetApplyPreviewAsync` · L118–119
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:117–118](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L117-L118)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:118–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L118-L119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleOffsetApplyPreview> Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleOffsetApplyPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset>, Drilling.UI.Views.ENSampleOffsetApplyMode) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleOffsetApplyPreview> |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 입력 계약:
 
@@ -1457,20 +1512,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L129-L129) | provider.BuildSampleOffsetApplyPreviewAsync | True |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L129-L129) | provider.BuildSampleOffsetApplyPreviewAsync | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SaveSampleOffsetApplyPreviewAsync` · L119–119
+### MethodDeclaration `SaveSampleOffsetApplyPreviewAsync` · L120–120
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L119-L119)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L120-L120)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<string?> Drilling.UI.Views.ISampleInspectionPreviewProvider.SaveSampleOffsetApplyPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleOffsetApplyPreview) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | System.Threading.Tasks.Task<string?> |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 입력 계약:
 
@@ -1483,20 +1538,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L164-L164) | provider.SaveSampleOffsetApplyPreviewAsync | True |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L164-L164) | provider.SaveSampleOffsetApplyPreviewAsync | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `RunSampleOffsetHistoryActionAsync` · L120–120
+### MethodDeclaration `RunSampleOffsetHistoryActionAsync` · L121–121
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L120-L120)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L121-L121)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<bool> Drilling.UI.Views.ISampleInspectionPreviewProvider.RunSampleOffsetHistoryActionAsync(bool) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | System.Threading.Tasks.Task<bool> |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 입력 계약:
 
@@ -1508,20 +1563,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L191-L191) | provider.RunSampleOffsetHistoryActionAsync | True |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L191-L191) | provider.RunSampleOffsetHistoryActionAsync | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `EditSampleResultAsync` · L121–122
+### MethodDeclaration `EditSampleResultAsync` · L122–123
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:121–122](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L121-L122)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:122–123](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L122-L123)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.EditSampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IReadOnlyCollection<Drilling.UI.Views.CSampleReviewPointId>, double, double) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 입력 계약:
 
@@ -1536,20 +1591,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L118-L118) | provider.EditSampleResultAsync | True |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L118-L118) | provider.EditSampleResultAsync | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SetSampleResultJudgeAsync` · L123–124
+### MethodDeclaration `SetSampleResultJudgeAsync` · L124–125
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:123–124](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L123-L124)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:124–125](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L124-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.SetSampleResultJudgeAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IReadOnlyCollection<Drilling.UI.Views.CSampleReviewPointId>, string) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 입력 계약:
 
@@ -1563,20 +1618,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L96-L96) | provider.SetSampleResultJudgeAsync | True |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L96-L96) | provider.SetSampleResultJudgeAsync | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CopySampleResultAsync` · L125–126
+### MethodDeclaration `CopySampleResultAsync` · L126–127
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:125–126](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L125-L126)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:126–127](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L126-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.CopySampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleReviewPointId, System.Collections.Generic.IReadOnlyCollection<Drilling.UI.Views.CSampleReviewPointId>, Drilling.UI.Views.ENSampleResultCopyAxes) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 입력 계약:
 
@@ -1591,20 +1646,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L82-L82) | provider.CopySampleResultAsync | True |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L82-L82) | provider.CopySampleResultAsync | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `MoveSampleResultShotAsync` · L127–127
+### MethodDeclaration `MoveSampleResultShotAsync` · L128–128
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L127-L127)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L128-L128)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.UI.Views.ISampleInspectionPreviewProvider.MoveSampleResultShotAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleReviewPointId) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 입력 계약:
 
@@ -1617,20 +1672,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L37-L37) | provider.MoveSampleResultShotAsync | True |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L37-L37) | provider.MoveSampleResultShotAsync | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReinspectSampleResultAsync` · L128–129
+### MethodDeclaration `ReinspectSampleResultAsync` · L129–130
 
-[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:128–129](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L128-L129)
+[Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:129–130](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L129-L130)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Views.ISampleInspectionPreviewProvider.ReinspectSampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IReadOnlyCollection<Drilling.UI.Views.CSampleReviewPointId>) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> |
-| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3735:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:3788:InterfaceDeclaration |
 
 입력 계약:
 
@@ -1643,7 +1698,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L41-L41) | provider.ReinspectSampleResultAsync | True |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L41-L41) | provider.ReinspectSampleResultAsync | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 

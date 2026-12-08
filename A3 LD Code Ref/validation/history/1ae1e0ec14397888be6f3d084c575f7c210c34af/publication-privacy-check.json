@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+  "scannedSourceFiles": 719,
+  "highConfidenceFindings": [],
+  "privateWorkspacePathOccurrencesInDocsJson": [],
+  "patternScope": [
+    "github_token",
+    "private_key",
+    "aws_access_key",
+    "secret_config_value"
+  ],
+  "valuesPrinted": false,
+  "operationalData": "CSV/bak and Data JSON schema-only; full output validation and independent current Recipe header checks separate",
+  "scope": "Bounded credential-pattern/source-metadata check; not exhaustive secret certification"
+}

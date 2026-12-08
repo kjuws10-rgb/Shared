@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs
-Commit: 1ae1e0ec14397888be6f3d084c575f7c210c34af
+Commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Review.ManualInspection;
@@ -11,159 +11,169 @@ L000003 | /// <summary>Fine 보간에 필요한 좌표와 이미 변환된 보�
 // 해설 L4: 타입의 구조/상속 선언입니다: public readonly record struct ST_FINE_INTERPOLATION_POINT<T>(
 L000004 | public readonly record struct ST_FINE_INTERPOLATION_POINT<T>( ⟦EOL⟧
 // 해설 L5: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000005 |     T Value, int CellNo, double DesignX, double DesignY, double ErrorX, double ErrorY); ⟦EOL⟧
-L000006 |  ⟦EOL⟧
-// 해설 L7: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000007 | /// <summary>Fine 보간 결과입니다. 입력 편차와 같은 단위를 사용합니다.</summary> ⟦EOL⟧
-// 해설 L8: 타입의 구조/상속 선언입니다: public readonly record struct ST_FINE_INTERPOLATION_RESULT<T>(T Value, double X, double Y);
-L000008 | public readonly record struct ST_FINE_INTERPOLATION_RESULT<T>(T Value, double X, double Y); ⟦EOL⟧
+L000005 |     T Value, int CellNo, double DesignX, double DesignY, double ErrorX, double ErrorY) ⟦EOL⟧
+// 해설 L6: 구문 블록 경계입니다.
+L000006 | { ⟦EOL⟧
+// 해설 L7: 선언·서명/매개변수·접근 조건입니다 · int? Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT<T>.MatrixColumn
+L000007 |     public int? MatrixColumn { get; init; } ⟦EOL⟧
+// 해설 L8: 구문 블록 경계입니다.
+L000008 | } ⟦EOL⟧
 L000009 |  ⟦EOL⟧
 // 해설 L10: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000010 | /// <summary> ⟦EOL⟧
-// 해설 L11: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000011 | /// 같은 Cell/X열의 측정점을 Y방향으로 Lagrange 보간합니다. ⟦EOL⟧
-// 해설 L12: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000012 | /// 장비 좌표 변환은 호출 전에 끝내며, Fine 자동 보정과 수동 결과 재계산이 같은 수학을 공유합니다. ⟦EOL⟧
+L000010 | /// <summary>Fine 보간 결과입니다. 입력 편차와 같은 단위를 사용합니다.</summary> ⟦EOL⟧
+// 해설 L11: 타입의 구조/상속 선언입니다: public readonly record struct ST_FINE_INTERPOLATION_RESULT<T>(T Value, double X, double Y);
+L000011 | public readonly record struct ST_FINE_INTERPOLATION_RESULT<T>(T Value, double X, double Y); ⟦EOL⟧
+L000012 |  ⟦EOL⟧
 // 해설 L13: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000013 | /// </summary> ⟦EOL⟧
-// 해설 L14: 타입의 구조/상속 선언입니다: public static class CFineOffsetInterpolator
-L000014 | public static class CFineOffsetInterpolator ⟦EOL⟧
-// 해설 L15: 구문 블록 경계입니다.
-L000015 | { ⟦EOL⟧
-// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT<T>> Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Calculate<T>(System.Collections.
-L000016 |     public static IReadOnlyList<ST_FINE_INTERPOLATION_RESULT<T>> Calculate<T>( ⟦EOL⟧
-// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT<T>> Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Calculate<T>(System.Collections.
-L000017 |         IReadOnlyList<ST_FINE_INTERPOLATION_POINT<T>> targets, ⟦EOL⟧
-// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT<T>> Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Calculate<T>(System.Collections.
-L000018 |         IReadOnlyList<ST_FINE_INTERPOLATION_POINT<T>> measurements) ⟦EOL⟧
-// 해설 L19: 구문 블록 경계입니다 · 소속 Calculate.
-L000019 |     { ⟦EOL⟧
-// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(targets)
-L000020 |         ArgumentNullException.ThrowIfNull(targets); ⟦EOL⟧
-// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(measurements)
-L000021 |         ArgumentNullException.ThrowIfNull(measurements); ⟦EOL⟧
-// 해설 L22: 조건에 따라 분기합니다: if (measurements.Count == 0)
-L000022 |         if (measurements.Count == 0) ⟦EOL⟧
-// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("검사 결과가 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("검사 결과가 없습니다.");
-L000023 |             throw new InvalidOperationException("검사 결과가 없습니다."); ⟦EOL⟧
-// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: measurements.Concat(targets).Any(point => !double.IsFinite(point.DesignX) || !double.IsFinite(point.DesignY)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: measurements.Concat(targets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.DesignX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.DesignY) / 조건에 따라 분기합니다: if (measurements.Concat(targets).Any(point => !double.IsFinite(point.DesignX) || !double.IsFinite(point.DesignY)) || measurements.Any(point => !double.IsFinite(point.ErrorX) || !double.IsFinite(point.ErrorY)))
-L000024 |         if (measurements.Concat(targets).Any(point => !double.IsFinite(point.DesignX) || !double.IsFinite(point.DesignY)) ⟦EOL⟧
-// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: measurements.Any(point => !double.IsFinite(point.ErrorX) || !double.IsFinite(point.ErrorY)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.ErrorX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.ErrorY)
-L000025 |             || measurements.Any(point => !double.IsFinite(point.ErrorX) || !double.IsFinite(point.ErrorY))) ⟦EOL⟧
-// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Shot 좌표 또는 검사 결과가 올바르지 않습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("Shot 좌표 또는 검사 결과가 올바르지 않습니다.");
-L000026 |             throw new InvalidOperationException("Shot 좌표 또는 검사 결과가 올바르지 않습니다."); ⟦EOL⟧
-L000027 |  ⟦EOL⟧
-// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: measurements .GroupBy(ColumnKey) .ToDictionary(group => group.Key, group => group.OrderBy(point => point.DesignY).ToArray()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: measurements .GroupBy(ColumnKey) / 지역 변수를 선언합니다: var columns = measurements .GroupBy(ColumnKey) .ToDictionary(group => group.Key, group => group.OrderBy(point => point.DesignY).ToArray()); / 변수의 초기값을 지정합니다: columns = measurements .GroupBy(ColumnKey) .ToDictionary(group => group.Key, group => group.OrderBy(point => point.DesignY).ToArray())
-L000028 |         var columns = measurements ⟦EOL⟧
-// 해설 L29: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT<T>> Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Calculate<T>(System.Collections.
-L000029 |             .GroupBy(ColumnKey) ⟦EOL⟧
-// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: group.OrderBy(point => point.DesignY).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: group.OrderBy(point => point.DesignY)
-L000030 |             .ToDictionary(group => group.Key, group => group.OrderBy(point => point.DesignY).ToArray()); ⟦EOL⟧
-// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<ST_FINE_INTERPOLATION_RESULT<T>>() / 지역 변수를 선언합니다: var result = new List<ST_FINE_INTERPOLATION_RESULT<T>>(); / 변수의 초기값을 지정합니다: result = new List<ST_FINE_INTERPOLATION_RESULT<T>>()
-L000031 |         var result = new List<ST_FINE_INTERPOLATION_RESULT<T>>(); ⟦EOL⟧
-// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.GroupBy(ColumnKey) / 컬렉션 요소를 순회합니다: foreach (var column in targets.GroupBy(ColumnKey))
-L000032 |         foreach (var column in targets.GroupBy(ColumnKey)) ⟦EOL⟧
-// 해설 L33: 구문 블록 경계입니다 · 소속 Calculate.
-L000033 |         { ⟦EOL⟧
-// 해설 L34: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000034 |             // Masking/CHESS로 측정 기준점이 없는 열은 기존 보정값을 유지한다. ⟦EOL⟧
-// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: columns.TryGetValue(column.Key, out var anchors) / 조건에 따라 분기합니다: if (!columns.TryGetValue(column.Key, out var anchors))
-L000035 |             if (!columns.TryGetValue(column.Key, out var anchors)) ⟦EOL⟧
-// 해설 L36: 다음 반복으로 진행합니다: continue;
-L000036 |                 continue; ⟦EOL⟧
-// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point => Math.Round(point.DesignY, 6)).Distinct().Count() / 함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point => Math.Round(point.DesignY, 6)).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point => Math.Round(point.DesignY, 6)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Round(point.DesignY, 6) / 조건에 따라 분기합니다: if (anchors.Select(point => Math.Round(point.DesignY, 6)).Distinct().Count() != anchors.Length)
-L000037 |             if (anchors.Select(point => Math.Round(point.DesignY, 6)).Distinct().Count() != anchors.Length) ⟦EOL⟧
-// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Cell{column.Key.Cell:00}의 같은 열/Y에 중복 검사 결과가 있습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"Cell{column.Key.Cell:00}의 같은 열/Y에 중복 검사 결과가 있습니다.");
-L000038 |                 throw new InvalidOperationException($"Cell{column.Key.Cell:00}의 같은 열/Y에 중복 검사 결과가 있습니다."); ⟦EOL⟧
-L000039 |  ⟦EOL⟧
-// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point => point.ErrorX).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point => point.ErrorX) / 지역 변수를 선언합니다: var xs = anchors.Select(point => point.ErrorX).ToArray(); / 변수의 초기값을 지정합니다: xs = anchors.Select(point => point.ErrorX).ToArray()
-L000040 |             var xs = anchors.Select(point => point.ErrorX).ToArray(); ⟦EOL⟧
-// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point => point.ErrorY).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point => point.ErrorY) / 지역 변수를 선언합니다: var ys = anchors.Select(point => point.ErrorY).ToArray(); / 변수의 초기값을 지정합니다: ys = anchors.Select(point => point.ErrorY).ToArray()
-L000041 |             var ys = anchors.Select(point => point.ErrorY).ToArray(); ⟦EOL⟧
-// 해설 L42: 컬렉션 요소를 순회합니다: foreach (var target in column)
-L000042 |             foreach (var target in column) ⟦EOL⟧
-// 해설 L43: 구문 블록 경계입니다 · 소속 Calculate.
-L000043 |             { ⟦EOL⟧
-// 해설 L44: 함수·델리게이트 또는 객체 생성자를 호출합니다: Interpolate(anchors, xs, target.DesignY) / 지역 변수를 선언합니다: var x = Interpolate(anchors, xs, target.DesignY); / 변수의 초기값을 지정합니다: x = Interpolate(anchors, xs, target.DesignY)
-L000044 |                 var x = Interpolate(anchors, xs, target.DesignY); ⟦EOL⟧
-// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: Interpolate(anchors, ys, target.DesignY) / 지역 변수를 선언합니다: var y = Interpolate(anchors, ys, target.DesignY); / 변수의 초기값을 지정합니다: y = Interpolate(anchors, ys, target.DesignY)
-L000045 |                 var y = Interpolate(anchors, ys, target.DesignY); ⟦EOL⟧
-// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(x) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(y) / 조건에 따라 분기합니다: if (!double.IsFinite(x) || !double.IsFinite(y))
-L000046 |                 if (!double.IsFinite(x) || !double.IsFinite(y)) ⟦EOL⟧
-// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("FINE 보간 결과가 올바르지 않습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("FINE 보간 결과가 올바르지 않습니다.");
-L000047 |                     throw new InvalidOperationException("FINE 보간 결과가 올바르지 않습니다."); ⟦EOL⟧
-// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: result.Add(new(target.Value, x, y)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(target.Value, x, y)
-L000048 |                 result.Add(new(target.Value, x, y)); ⟦EOL⟧
-// 해설 L49: 구문 블록 경계입니다 · 소속 Calculate.
-L000049 |             } ⟦EOL⟧
-// 해설 L50: 구문 블록 경계입니다 · 소속 Calculate.
-L000050 |         } ⟦EOL⟧
-L000051 |  ⟦EOL⟧
-// 해설 L52: 조건에 따라 분기합니다: if (result.Count == 0)
-L000052 |         if (result.Count == 0) ⟦EOL⟧
-// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("적용할 Shot이 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("적용할 Shot이 없습니다.");
-L000053 |             throw new InvalidOperationException("적용할 Shot이 없습니다."); ⟦EOL⟧
-// 해설 L54: 호출자에게 값 또는 제어를 반환합니다: return result;
-L000054 |         return result; ⟦EOL⟧
-// 해설 L55: 구문 블록 경계입니다 · 소속 Calculate.
-L000055 |     } ⟦EOL⟧
-L000056 |  ⟦EOL⟧
-// 해설 L57: 선언·서명/매개변수·접근 조건입니다 · (int Cell, double X) Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.ColumnKey<T>(Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT<T>)
-L000057 |     private static (int Cell, double X) ColumnKey<T>(ST_FINE_INTERPOLATION_POINT<T> point) ⟦EOL⟧
-// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Round(point.DesignX, 6)
-L000058 |         => (point.CellNo, Math.Round(point.DesignX, 6)); ⟦EOL⟧
+L000013 | /// <summary> ⟦EOL⟧
+// 해설 L14: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000014 | /// 같은 Cell/X열의 측정점을 Y방향으로 Lagrange 보간합니다. ⟦EOL⟧
+// 해설 L15: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000015 | /// 장비 좌표 변환은 호출 전에 끝내며, Fine 자동 보정과 수동 결과 재계산이 같은 수학을 공유합니다. ⟦EOL⟧
+// 해설 L16: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000016 | /// </summary> ⟦EOL⟧
+// 해설 L17: 타입의 구조/상속 선언입니다: public static class CFineOffsetInterpolator
+L000017 | public static class CFineOffsetInterpolator ⟦EOL⟧
+// 해설 L18: 구문 블록 경계입니다.
+L000018 | { ⟦EOL⟧
+// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT<T>> Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Calculate<T>(System.Collections.
+L000019 |     public static IReadOnlyList<ST_FINE_INTERPOLATION_RESULT<T>> Calculate<T>( ⟦EOL⟧
+// 해설 L20: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT<T>> Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Calculate<T>(System.Collections.
+L000020 |         IReadOnlyList<ST_FINE_INTERPOLATION_POINT<T>> targets, ⟦EOL⟧
+// 해설 L21: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT<T>> Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Calculate<T>(System.Collections.
+L000021 |         IReadOnlyList<ST_FINE_INTERPOLATION_POINT<T>> measurements) ⟦EOL⟧
+// 해설 L22: 구문 블록 경계입니다 · 소속 Calculate.
+L000022 |     { ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(targets)
+L000023 |         ArgumentNullException.ThrowIfNull(targets); ⟦EOL⟧
+// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(measurements)
+L000024 |         ArgumentNullException.ThrowIfNull(measurements); ⟦EOL⟧
+// 해설 L25: 조건에 따라 분기합니다: if (measurements.Count == 0)
+L000025 |         if (measurements.Count == 0) ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("검사 결과가 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("검사 결과가 없습니다.");
+L000026 |             throw new InvalidOperationException("검사 결과가 없습니다."); ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: measurements.Concat(targets).Any(point => !double.IsFinite(point.DesignX) || !double.IsFinite(point.DesignY)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: measurements.Concat(targets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.DesignX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.DesignY) / 조건에 따라 분기합니다: if (measurements.Concat(targets).Any(point => !double.IsFinite(point.DesignX) || !double.IsFinite(point.DesignY)) || measurements.Any(point => !double.IsFinite(point.ErrorX) || !double.IsFinite(point.ErrorY)))
+L000027 |         if (measurements.Concat(targets).Any(point => !double.IsFinite(point.DesignX) || !double.IsFinite(point.DesignY)) ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: measurements.Any(point => !double.IsFinite(point.ErrorX) || !double.IsFinite(point.ErrorY)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.ErrorX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.ErrorY)
+L000028 |             || measurements.Any(point => !double.IsFinite(point.ErrorX) || !double.IsFinite(point.ErrorY))) ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Shot 좌표 또는 검사 결과가 올바르지 않습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("Shot 좌표 또는 검사 결과가 올바르지 않습니다.");
+L000029 |             throw new InvalidOperationException("Shot 좌표 또는 검사 결과가 올바르지 않습니다."); ⟦EOL⟧
+L000030 |  ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: measurements .GroupBy(ColumnKey) .ToDictionary(group => group.Key, group => group.OrderBy(point => point.DesignY).ToArray()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: measurements .GroupBy(ColumnKey) / 지역 변수를 선언합니다: var columns = measurements .GroupBy(ColumnKey) .ToDictionary(group => group.Key, group => group.OrderBy(point => point.DesignY).ToArray()); / 변수의 초기값을 지정합니다: columns = measurements .GroupBy(ColumnKey) .ToDictionary(group => group.Key, group => group.OrderBy(point => point.DesignY).ToArray())
+L000031 |         var columns = measurements ⟦EOL⟧
+// 해설 L32: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_RESULT<T>> Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Calculate<T>(System.Collections.
+L000032 |             .GroupBy(ColumnKey) ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: group.OrderBy(point => point.DesignY).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: group.OrderBy(point => point.DesignY)
+L000033 |             .ToDictionary(group => group.Key, group => group.OrderBy(point => point.DesignY).ToArray()); ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<ST_FINE_INTERPOLATION_RESULT<T>>() / 지역 변수를 선언합니다: var result = new List<ST_FINE_INTERPOLATION_RESULT<T>>(); / 변수의 초기값을 지정합니다: result = new List<ST_FINE_INTERPOLATION_RESULT<T>>()
+L000034 |         var result = new List<ST_FINE_INTERPOLATION_RESULT<T>>(); ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.GroupBy(ColumnKey) / 컬렉션 요소를 순회합니다: foreach (var column in targets.GroupBy(ColumnKey))
+L000035 |         foreach (var column in targets.GroupBy(ColumnKey)) ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다 · 소속 Calculate.
+L000036 |         { ⟦EOL⟧
+// 해설 L37: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000037 |             // Masking/CHESS로 측정 기준점이 없는 열은 기존 보정값을 유지한다. ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: columns.TryGetValue(column.Key, out var anchors) / 조건에 따라 분기합니다: if (!columns.TryGetValue(column.Key, out var anchors))
+L000038 |             if (!columns.TryGetValue(column.Key, out var anchors)) ⟦EOL⟧
+// 해설 L39: 다음 반복으로 진행합니다: continue;
+L000039 |                 continue; ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point => Math.Round(point.DesignY, 6)).Distinct().Count() / 함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point => Math.Round(point.DesignY, 6)).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point => Math.Round(point.DesignY, 6)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Round(point.DesignY, 6) / 조건에 따라 분기합니다: if (anchors.Select(point => Math.Round(point.DesignY, 6)).Distinct().Count() != anchors.Length)
+L000040 |             if (anchors.Select(point => Math.Round(point.DesignY, 6)).Distinct().Count() != anchors.Length) ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Cell{column.Key.Cell:00}의 같은 열/Y에 중복 검사 결과가 있습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"Cell{column.Key.Cell:00}의 같은 열/Y에 중복 검사 결과가 있습니다.");
+L000041 |                 throw new InvalidOperationException($"Cell{column.Key.Cell:00}의 같은 열/Y에 중복 검사 결과가 있습니다."); ⟦EOL⟧
+L000042 |  ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point => point.ErrorX).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point => point.ErrorX) / 지역 변수를 선언합니다: var xs = anchors.Select(point => point.ErrorX).ToArray(); / 변수의 초기값을 지정합니다: xs = anchors.Select(point => point.ErrorX).ToArray()
+L000043 |             var xs = anchors.Select(point => point.ErrorX).ToArray(); ⟦EOL⟧
+// 해설 L44: 함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point => point.ErrorY).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: anchors.Select(point => point.ErrorY) / 지역 변수를 선언합니다: var ys = anchors.Select(point => point.ErrorY).ToArray(); / 변수의 초기값을 지정합니다: ys = anchors.Select(point => point.ErrorY).ToArray()
+L000044 |             var ys = anchors.Select(point => point.ErrorY).ToArray(); ⟦EOL⟧
+// 해설 L45: 컬렉션 요소를 순회합니다: foreach (var target in column)
+L000045 |             foreach (var target in column) ⟦EOL⟧
+// 해설 L46: 구문 블록 경계입니다 · 소속 Calculate.
+L000046 |             { ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: Interpolate(anchors, xs, target.DesignY) / 지역 변수를 선언합니다: var x = Interpolate(anchors, xs, target.DesignY); / 변수의 초기값을 지정합니다: x = Interpolate(anchors, xs, target.DesignY)
+L000047 |                 var x = Interpolate(anchors, xs, target.DesignY); ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: Interpolate(anchors, ys, target.DesignY) / 지역 변수를 선언합니다: var y = Interpolate(anchors, ys, target.DesignY); / 변수의 초기값을 지정합니다: y = Interpolate(anchors, ys, target.DesignY)
+L000048 |                 var y = Interpolate(anchors, ys, target.DesignY); ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(x) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(y) / 조건에 따라 분기합니다: if (!double.IsFinite(x) || !double.IsFinite(y))
+L000049 |                 if (!double.IsFinite(x) || !double.IsFinite(y)) ⟦EOL⟧
+// 해설 L50: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("FINE 보간 결과가 올바르지 않습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("FINE 보간 결과가 올바르지 않습니다.");
+L000050 |                     throw new InvalidOperationException("FINE 보간 결과가 올바르지 않습니다."); ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: result.Add(new(target.Value, x, y)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(target.Value, x, y)
+L000051 |                 result.Add(new(target.Value, x, y)); ⟦EOL⟧
+// 해설 L52: 구문 블록 경계입니다 · 소속 Calculate.
+L000052 |             } ⟦EOL⟧
+// 해설 L53: 구문 블록 경계입니다 · 소속 Calculate.
+L000053 |         } ⟦EOL⟧
+L000054 |  ⟦EOL⟧
+// 해설 L55: 조건에 따라 분기합니다: if (result.Count == 0)
+L000055 |         if (result.Count == 0) ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("적용할 Shot이 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("적용할 Shot이 없습니다.");
+L000056 |             throw new InvalidOperationException("적용할 Shot이 없습니다."); ⟦EOL⟧
+// 해설 L57: 호출자에게 값 또는 제어를 반환합니다: return result;
+L000057 |         return result; ⟦EOL⟧
+// 해설 L58: 구문 블록 경계입니다 · 소속 Calculate.
+L000058 |     } ⟦EOL⟧
 L000059 |  ⟦EOL⟧
-// 해설 L60: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Interpolate<T>(Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT<T>[], double[], double)
-L000060 |     private static double Interpolate<T>(ST_FINE_INTERPOLATION_POINT<T>[] anchors, double[] values, double y) ⟦EOL⟧
-// 해설 L61: 구문 블록 경계입니다 · 소속 Interpolate.
-L000061 |     { ⟦EOL⟧
-// 해설 L62: 조건에 따라 분기합니다: if (anchors.Length == 1)
-L000062 |         if (anchors.Length == 1) ⟦EOL⟧
-// 해설 L63: 호출자에게 값 또는 제어를 반환합니다: return values[0];
-L000063 |             return values[0]; ⟦EOL⟧
-// 해설 L64: 지역 변수를 선언합니다: var origin = anchors[0].DesignY; / 변수의 초기값을 지정합니다: origin = anchors[0].DesignY
-L000064 |         var origin = anchors[0].DesignY; ⟦EOL⟧
-// 해설 L65: 지역 변수를 선언합니다: var range = anchors[^1].DesignY - origin; / 변수의 초기값을 지정합니다: range = anchors[^1].DesignY - origin
-L000065 |         var range = anchors[^1].DesignY - origin; ⟦EOL⟧
-// 해설 L66: 지역 변수를 선언합니다: var at = (y - origin) / range; / 변수의 초기값을 지정합니다: at = (y - origin) / range
-L000066 |         var at = (y - origin) / range; ⟦EOL⟧
-// 해설 L67: 지역 변수를 선언합니다: var sum = 0.0; / 변수의 초기값을 지정합니다: sum = 0.0
-L000067 |         var sum = 0.0; ⟦EOL⟧
-// 해설 L68: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000068 |         // Fine은 최대 7개 기준점이다. Y를 정규화하고 저장 직전까지 정밀도를 유지한다. ⟦EOL⟧
-// 해설 L69: 초기화·조건·증감이 있는 반복입니다: for (var i = 0; i < anchors.Length; i++) / 변수의 초기값을 지정합니다: i = 0
-L000069 |         for (var i = 0; i < anchors.Length; i++) ⟦EOL⟧
-// 해설 L70: 구문 블록 경계입니다 · 소속 Interpolate.
-L000070 |         { ⟦EOL⟧
-// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(y - anchors[i].DesignY) / 조건에 따라 분기합니다: if (Math.Abs(y - anchors[i].DesignY) < 1e-9)
-L000071 |             if (Math.Abs(y - anchors[i].DesignY) < 1e-9) ⟦EOL⟧
-// 해설 L72: 호출자에게 값 또는 제어를 반환합니다: return values[i];
-L000072 |                 return values[i]; ⟦EOL⟧
-// 해설 L73: 지역 변수를 선언합니다: var node = (anchors[i].DesignY - origin) / range; / 변수의 초기값을 지정합니다: node = (anchors[i].DesignY - origin) / range
-L000073 |             var node = (anchors[i].DesignY - origin) / range; ⟦EOL⟧
-// 해설 L74: 지역 변수를 선언합니다: var basis = 1.0; / 변수의 초기값을 지정합니다: basis = 1.0
-L000074 |             var basis = 1.0; ⟦EOL⟧
-// 해설 L75: 초기화·조건·증감이 있는 반복입니다: for (var j = 0; j < anchors.Length; j++) / 변수의 초기값을 지정합니다: j = 0
-L000075 |             for (var j = 0; j < anchors.Length; j++) ⟦EOL⟧
-// 해설 L76: 구문 블록 경계입니다 · 소속 Interpolate.
-L000076 |             { ⟦EOL⟧
-// 해설 L77: 조건에 따라 분기합니다: if (i == j)
-L000077 |                 if (i == j) ⟦EOL⟧
-// 해설 L78: 다음 반복으로 진행합니다: continue;
-L000078 |                     continue; ⟦EOL⟧
-// 해설 L79: 지역 변수를 선언합니다: var other = (anchors[j].DesignY - origin) / range; / 변수의 초기값을 지정합니다: other = (anchors[j].DesignY - origin) / range
-L000079 |                 var other = (anchors[j].DesignY - origin) / range; ⟦EOL⟧
-// 해설 L80: 값을 대상에 대입합니다: basis *= (at - other) / (node - other)
-L000080 |                 basis *= (at - other) / (node - other); ⟦EOL⟧
+// 해설 L60: 선언·서명/매개변수·접근 조건입니다 · (int Cell, int? MatrixColumn, double X) Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.ColumnKey<T>(Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT<T>)
+L000060 |     private static (int Cell, int? MatrixColumn, double X) ColumnKey<T>(ST_FINE_INTERPOLATION_POINT<T> point) ⟦EOL⟧
+// 해설 L61: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Round(point.DesignX, 6) / 조건에 따라 결과식을 선택합니다: point.MatrixColumn.HasValue ? 0 : Math.Round(point.DesignX, 6)
+L000061 |         => (point.CellNo, point.MatrixColumn, point.MatrixColumn.HasValue ? 0 : Math.Round(point.DesignX, 6)); ⟦EOL⟧
+L000062 |  ⟦EOL⟧
+// 해설 L63: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Review.ManualInspection.CFineOffsetInterpolator.Interpolate<T>(Drilling.Common.Review.ManualInspection.ST_FINE_INTERPOLATION_POINT<T>[], double[], double)
+L000063 |     private static double Interpolate<T>(ST_FINE_INTERPOLATION_POINT<T>[] anchors, double[] values, double y) ⟦EOL⟧
+// 해설 L64: 구문 블록 경계입니다 · 소속 Interpolate.
+L000064 |     { ⟦EOL⟧
+// 해설 L65: 조건에 따라 분기합니다: if (y <= anchors[0].DesignY)
+L000065 |         if (y <= anchors[0].DesignY) ⟦EOL⟧
+// 해설 L66: 호출자에게 값 또는 제어를 반환합니다: return values[0];
+L000066 |             return values[0]; ⟦EOL⟧
+// 해설 L67: 조건에 따라 분기합니다: if (y >= anchors[^1].DesignY)
+L000067 |         if (y >= anchors[^1].DesignY) ⟦EOL⟧
+// 해설 L68: 호출자에게 값 또는 제어를 반환합니다: return values[^1];
+L000068 |             return values[^1]; ⟦EOL⟧
+// 해설 L69: 지역 변수를 선언합니다: var origin = anchors[0].DesignY; / 변수의 초기값을 지정합니다: origin = anchors[0].DesignY
+L000069 |         var origin = anchors[0].DesignY; ⟦EOL⟧
+// 해설 L70: 지역 변수를 선언합니다: var range = anchors[^1].DesignY - origin; / 변수의 초기값을 지정합니다: range = anchors[^1].DesignY - origin
+L000070 |         var range = anchors[^1].DesignY - origin; ⟦EOL⟧
+// 해설 L71: 지역 변수를 선언합니다: var at = (y - origin) / range; / 변수의 초기값을 지정합니다: at = (y - origin) / range
+L000071 |         var at = (y - origin) / range; ⟦EOL⟧
+// 해설 L72: 지역 변수를 선언합니다: var sum = 0.0; / 변수의 초기값을 지정합니다: sum = 0.0
+L000072 |         var sum = 0.0; ⟦EOL⟧
+// 해설 L73: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000073 |         // Fine은 최대 7개 기준점이다. Y를 정규화하고 저장 직전까지 정밀도를 유지한다. ⟦EOL⟧
+// 해설 L74: 초기화·조건·증감이 있는 반복입니다: for (var i = 0; i < anchors.Length; i++) / 변수의 초기값을 지정합니다: i = 0
+L000074 |         for (var i = 0; i < anchors.Length; i++) ⟦EOL⟧
+// 해설 L75: 구문 블록 경계입니다 · 소속 Interpolate.
+L000075 |         { ⟦EOL⟧
+// 해설 L76: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(y - anchors[i].DesignY) / 조건에 따라 분기합니다: if (Math.Abs(y - anchors[i].DesignY) < 1e-9)
+L000076 |             if (Math.Abs(y - anchors[i].DesignY) < 1e-9) ⟦EOL⟧
+// 해설 L77: 호출자에게 값 또는 제어를 반환합니다: return values[i];
+L000077 |                 return values[i]; ⟦EOL⟧
+// 해설 L78: 지역 변수를 선언합니다: var node = (anchors[i].DesignY - origin) / range; / 변수의 초기값을 지정합니다: node = (anchors[i].DesignY - origin) / range
+L000078 |             var node = (anchors[i].DesignY - origin) / range; ⟦EOL⟧
+// 해설 L79: 지역 변수를 선언합니다: var basis = 1.0; / 변수의 초기값을 지정합니다: basis = 1.0
+L000079 |             var basis = 1.0; ⟦EOL⟧
+// 해설 L80: 초기화·조건·증감이 있는 반복입니다: for (var j = 0; j < anchors.Length; j++) / 변수의 초기값을 지정합니다: j = 0
+L000080 |             for (var j = 0; j < anchors.Length; j++) ⟦EOL⟧
 // 해설 L81: 구문 블록 경계입니다 · 소속 Interpolate.
-L000081 |             } ⟦EOL⟧
-// 해설 L82: 복합 대입 또는 이벤트 구독/해지 표현입니다: sum += basis * values[i]
-L000082 |             sum += basis * values[i]; ⟦EOL⟧
-// 해설 L83: 구문 블록 경계입니다 · 소속 Interpolate.
-L000083 |         } ⟦EOL⟧
-// 해설 L84: 호출자에게 값 또는 제어를 반환합니다: return sum;
-L000084 |         return sum; ⟦EOL⟧
-// 해설 L85: 구문 블록 경계입니다 · 소속 Interpolate.
-L000085 |     } ⟦EOL⟧
-// 해설 L86: 구문 블록 경계입니다.
-L000086 | } ⟦EOL⟧
+L000081 |             { ⟦EOL⟧
+// 해설 L82: 조건에 따라 분기합니다: if (i == j)
+L000082 |                 if (i == j) ⟦EOL⟧
+// 해설 L83: 다음 반복으로 진행합니다: continue;
+L000083 |                     continue; ⟦EOL⟧
+// 해설 L84: 지역 변수를 선언합니다: var other = (anchors[j].DesignY - origin) / range; / 변수의 초기값을 지정합니다: other = (anchors[j].DesignY - origin) / range
+L000084 |                 var other = (anchors[j].DesignY - origin) / range; ⟦EOL⟧
+// 해설 L85: 값을 대상에 대입합니다: basis *= (at - other) / (node - other)
+L000085 |                 basis *= (at - other) / (node - other); ⟦EOL⟧
+// 해설 L86: 구문 블록 경계입니다 · 소속 Interpolate.
+L000086 |             } ⟦EOL⟧
+// 해설 L87: 복합 대입 또는 이벤트 구독/해지 표현입니다: sum += basis * values[i]
+L000087 |             sum += basis * values[i]; ⟦EOL⟧
+// 해설 L88: 구문 블록 경계입니다 · 소속 Interpolate.
+L000088 |         } ⟦EOL⟧
+// 해설 L89: 호출자에게 값 또는 제어를 반환합니다: return sum;
+L000089 |         return sum; ⟦EOL⟧
+// 해설 L90: 구문 블록 경계입니다 · 소속 Interpolate.
+L000090 |     } ⟦EOL⟧
+// 해설 L91: 구문 블록 경계입니다.
+L000091 | } ⟦EOL⟧

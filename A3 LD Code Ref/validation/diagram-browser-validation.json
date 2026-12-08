@@ -11,6 +11,10 @@
       "passed": true
     },
     {
+      "name": "review-fine-math-offline.png_rendered",
+      "passed": true
+    },
+    {
       "name": "integrated-flow-offline.png_rendered",
       "passed": true
     },
@@ -27,29 +31,25 @@
     {
       "name": "manual-inspection-offline.png",
       "sourceFile": "<private-run>\\staging\\A3Ref\\manual\\architecture\\diagrams\\11-manual-inspection.svg",
-      "sourceSha256": "d867cca3ecb6f85670064930cd81ef7b2fbdcfe5288165e8bb2fb2bafe109cb0"
+      "sourceSha256": "06b1708ab7b58cd4afa91995bbf38fc78a8331e86e013c1865dae1c2ce0ca008"
     },
     {
       "name": "review-offset-offline.png",
       "sourceFile": "<private-run>\\staging\\A3Ref\\manual\\review\\diagrams\\review-08.svg",
-      "sourceSha256": "3fe321aa07523a23acd186a55c208defda68acb8a45145a1fb3ab95bfcac2c55"
+      "sourceSha256": "5661b20510fa5c144409106891de57c4836b02eb0a28fe898197e06643eef64e"
+    },
+    {
+      "name": "review-fine-math-offline.png",
+      "sourceFile": "<private-run>\\staging\\A3Ref\\manual\\review\\diagrams\\review-10.svg",
+      "sourceSha256": "ab14ef070084847b57b806d3e5e0fdee9d4f515a5657eb34328adf1e707e9b71"
     },
     {
       "name": "integrated-flow-offline.png",
       "sourceFile": "<private-run>\\report\\diagrams\\integrated.svg",
-      "sourceSha256": "152b18de0ba92ea645bbda9bbc82b9c3c540f05a0bf21b9046c893b856641c65"
+      "sourceSha256": "a00fafa1ce939b09747d9f5194748058931e7b2d9334797f48e78dfec91b7abd"
     }
   ],
   "externalRequests": [],
   "javascriptErrors": [],
-  "scope": "Three actual frozen SVGs rendered through temporary offline HTML in headless Chromium. Equipment application/scripts/SDK not executed.",
-  "visualReview": {
-    "performed": true,
-    "reviewer": "root",
-    "imagesReviewed": 3,
-    "textLegible": true,
-    "observedClipping": false,
-    "flowBranchesMatchIndependentSourceReview": true,
-    "scope": "Actual three rendered PNGs inspected; documentation drawings only, not equipment UI execution"
-  }
+  "scope": "Four actual frozen SVGs rendered through temporary offline HTML in headless Chromium. Equipment application/scripts/SDK not executed."
 }

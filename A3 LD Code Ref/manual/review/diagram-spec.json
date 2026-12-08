@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_commit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+  "source_commit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
   "diagrams": [
     {
       "id": "review-01",
@@ -130,7 +130,7 @@
     },
     {
       "id": "review-02",
-      "title": "Masking·Sampling·ONE LINE: 점 선택과 경로의 경계",
+      "title": "Fine mask-free 행 선택·부족 거부·ZeroLine 예외",
       "nodes": [
         {
           "id": "design",
@@ -152,7 +152,7 @@
         },
         {
           "id": "fine",
-          "label": "FINE 기하학 row Sampling\\n그 뒤 Use로 제외점 제거",
+          "label": "FINE mask-free 행 선택\n부족하면 검증 실패",
           "x": 650,
           "y": 115,
           "kind": "step",
@@ -248,8 +248,8 @@
         }
       ],
       "notes": [
-        "Fine의 마스킹된 행 자동 대체와 이동 선분 우회는 이번 변경에 추가되지 않았습니다.",
-        "점/순서/실제 촬영 Count와 요청 LINE_COUNT를 함께 확인합니다."
+        "MASKING이 한 점이라도 있는 행은 제외·CHESS 일부 제외는 유효점이 남으면 가능.",
+        "선택 줄 수·실제 촬영점 수·ZeroLine 예외·실제 이동 경로는 따로 확인합니다."
       ],
       "chapter": "02_Masking_Sampling_IOF.md",
       "source_commit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
@@ -257,7 +257,8 @@
       "canvas": {
         "width": 1260,
         "height": 640
-      }
+      },
+      "description": "일반 Fine은 MASKING 없는 유효행을 요청 수만큼 선택하며 부족하면 준비를 거부합니다. ZeroLine 후속은 별도 분기이고 점 선택은 물리 경로 우회가 아닙니다."
     },
     {
       "id": "review-03",
@@ -1136,6 +1137,133 @@
         "width": 1260,
         "height": 740
       }
+    },
+    {
+      "id": "review-10",
+      "title": "Fine 보간: 논리열·global Y·끝값·최종 F의 경계",
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "OK 측정 편차\nmm / DESIGN µm 구분",
+          "x": 50,
+          "y": 115,
+          "kind": "step",
+          "width": 250,
+          "height": 100
+        },
+        {
+          "id": "n2",
+          "label": "MatrixColumn 주입\nManager: Cell + 논리열",
+          "x": 350,
+          "y": 115,
+          "kind": "step",
+          "width": 250,
+          "height": 100
+        },
+        {
+          "id": "n3",
+          "label": "global DesignY 정렬\nround6 중복Y는 거부",
+          "x": 650,
+          "y": 115,
+          "kind": "step",
+          "width": 250,
+          "height": 100
+        },
+        {
+          "id": "n4",
+          "label": "내부: 전체 Lagrange\n3점은 일반적으로2차",
+          "x": 950,
+          "y": 115,
+          "kind": "step",
+          "width": 250,
+          "height": 100
+        },
+        {
+          "id": "n5",
+          "label": "밖: 첫/마지막값 고정\n미측정 열은 새 값 없음",
+          "x": 950,
+          "y": 325,
+          "kind": "step",
+          "width": 250,
+          "height": 100
+        },
+        {
+          "id": "n6",
+          "label": "별도 Workspace 입력\nMatrixColumn 없음·X fallback",
+          "x": 650,
+          "y": 325,
+          "kind": "step",
+          "width": 250,
+          "height": 100
+        },
+        {
+          "id": "n7",
+          "label": "Sample 저장 mode\n갱신 F=Δ / 누적 F=B+Δ",
+          "x": 350,
+          "y": 325,
+          "kind": "step",
+          "width": 250,
+          "height": 100
+        },
+        {
+          "id": "n8",
+          "label": "실제 기준 B·조건부 저장\n표시·계산과 적용은 별도",
+          "x": 50,
+          "y": 325,
+          "kind": "step",
+          "width": 250,
+          "height": 100
+        }
+      ],
+      "edges": [
+        {
+          "from": "n1",
+          "to": "n2",
+          "label": ""
+        },
+        {
+          "from": "n2",
+          "to": "n3",
+          "label": ""
+        },
+        {
+          "from": "n3",
+          "to": "n4",
+          "label": ""
+        },
+        {
+          "from": "n4",
+          "to": "n5",
+          "label": ""
+        },
+        {
+          "from": "n5",
+          "to": "n6",
+          "label": ""
+        },
+        {
+          "from": "n6",
+          "to": "n7",
+          "label": ""
+        },
+        {
+          "from": "n7",
+          "to": "n8",
+          "label": ""
+        }
+      ],
+      "notes": [
+        "현재 원문 순수수치20/20: 제한을 기대한90° globalY중복 거부도 포함·실기 합격 의미 아님.",
+        "별도 Workspace의 X fallback·내부 overshoot·Sample 저장 가드와 Field 잔건을 구분합니다."
+      ],
+      "chapter": "01_Review_계획과_좌표계.md",
+      "source_commit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+      "evidence_level": "static_source_only",
+      "canvas": {
+        "width": 1260,
+        "height": 640
+      },
+      "description": "CReviewManager는 논리열을 주입하고 별도 Workspace는 X fallback을 사용합니다. 내부 Lagrange와 범위 밖 끝값 고정을 최종 F 저장과 구분합니다."
     }
   ]
 }

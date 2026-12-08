@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | b2bc317ae39709f9ed8d8f1367555569d6f5ac1ee1d7b37efda89449353f25c4 |
 | 파일 분류 | code |
 | 원본 크기/행 | 80,165 bytes / 1,431 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -103,7 +103,7 @@
 
 ### FieldDeclaration `BeamInspectionBaseHeaders` · L12–12
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L12-L12)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -133,7 +133,7 @@
 
 ### FieldDeclaration `BeamInspectionHeaders` · L13–13
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L13-L13)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -163,7 +163,7 @@
 
 ### FieldDeclaration `Headers` · L14–52
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:14–52](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L14-L52)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:14–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L14-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -184,7 +184,7 @@
 
 ### FieldDeclaration `_reviewRoot` · L53–53
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L53-L53)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L53-L53)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -214,7 +214,7 @@
 
 ### FieldDeclaration `_lastSavedPath` · L54–54
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L54-L54)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L54-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -229,7 +229,7 @@
 
 ### PropertyDeclaration `RootPath` · L57–57
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L57-L57)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L57-L57)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -244,7 +244,7 @@
 
 ### PropertyDeclaration `SearchRootPaths` · L58–58
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L58-L58)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L58-L58)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -259,7 +259,7 @@
 
 ### PropertyDeclaration `LastSavedPath` · L59–59
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L59-L59)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L59-L59)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -274,7 +274,7 @@
 
 ### MethodDeclaration `Load` · L61–111
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:61–111](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L61-L111)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:61–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L61-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -294,13 +294,13 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L83-L83) | result.Load | True |
-| [tests/ManualInspection/BackendReadHarness/Program.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/Program.cs#L140-L140) | actualFile.Load | True |
-| [tests/ManualInspection/BackendReadHarness/Program.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/Program.cs#L153-L153) | actual.Load | True |
-| [tests/ManualInspection/BackendReadHarness/Program.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/Program.cs#L164-L164) | actual.Load | True |
-| [tests/ManualInspection/BackendReadHarness/Program.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/Program.cs#L237-L237) | file.Load | True |
-| [tests/ManualInspection/BackendReadHarness/Program.cs:314–314](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/Program.cs#L314-L314) | file.Load | True |
-| [tests/ManualInspection/BackendReadHarness/Program.cs:320–320](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/Program.cs#L320-L320) | file.Load | True |
+| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L83-L83) | result.Load | True |
+| [tests/ManualInspection/BackendReadHarness/Program.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L140-L140) | actualFile.Load | True |
+| [tests/ManualInspection/BackendReadHarness/Program.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L153-L153) | actual.Load | True |
+| [tests/ManualInspection/BackendReadHarness/Program.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L164-L164) | actual.Load | True |
+| [tests/ManualInspection/BackendReadHarness/Program.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L237-L237) | file.Load | True |
+| [tests/ManualInspection/BackendReadHarness/Program.cs:314–314](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L314-L314) | file.Load | True |
+| [tests/ManualInspection/BackendReadHarness/Program.cs:320–320](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L320-L320) | file.Load | True |
 
 호출하는 대상과 해석 범위:
 
@@ -332,7 +332,7 @@
 | 88 | ReadOptionalDouble | resolved | double Drilling.File.ReviewResult.CReviewResultFile.ReadOptionalDouble(System.Collections.Generic.IReadOnlyDictionary<string, string>, string) · Drilling.File/ReviewResult/CReviewResultFile.cs:750 |
 | 89 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
 | 90 | Task.FromResult | resolved | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA> System.Threading.Tasks.Task.FromResult<Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA>(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA) |
-| 90 | new ST_REVIEW_RESULT_FILE_DATA | resolved | Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA.ST_REVIEW_RESULT_FILE_DATA(string, string, string, System.DateTimeOffset, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW>) · Drilling.Common/Review/CReviewManager.cs:4246 |
+| 90 | new ST_REVIEW_RESULT_FILE_DATA | resolved | Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA.ST_REVIEW_RESULT_FILE_DATA(string, string, string, System.DateTimeOffset, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW>) · Drilling.Common/Review/CReviewManager.cs:4249 |
 | 90 | Path.GetFileName | resolved | string? System.IO.Path.GetFileName(string?) |
 | 90 | rows.Max | resolved | System.DateTimeOffset System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW>.Max<Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW, System.DateTimeOffset>(System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW, System.DateTimeOffset>) |
 | 92 | ReadConsistentMode | resolved | bool? Drilling.File.ReviewResult.CReviewResultFile.ReadConsistentMode(System.Collections.Generic.IEnumerable<System.Collections.Generic.IReadOnlyDictionary<string, string>>, params string[]) · Drilling.File/ReviewResult/CReviewResultFile.cs:113 |
@@ -464,7 +464,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadConsistentMode` · L113–119
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:113–119](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L113-L119)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:113–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L113-L119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -484,8 +484,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L92-L92) | ReadConsistentMode | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L93-L93) | ReadConsistentMode | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L92-L92) | ReadConsistentMode | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L93-L93) | ReadConsistentMode | False |
 
 호출하는 대상과 해석 범위:
 
@@ -515,7 +515,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Parse` · L115–116
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:115–116](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L115-L116)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:115–116](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L115-L116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -534,7 +534,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L117-L117) | Parse | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L117-L117) | Parse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -564,7 +564,7 @@ flowchart TD
 
 ### MethodDeclaration `Save` · L121–154
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:121–154](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L121-L154)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:121–154](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L121-L154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -584,12 +584,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L82-L82) | result.Save | True |
-| [tests/ManualInspection/BackendReadHarness/Program.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/Program.cs#L138-L138) | actualFile.Save | True |
-| [tests/ManualInspection/BackendReadHarness/Program.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/Program.cs#L152-L152) | actual.Save | True |
-| [tests/ManualInspection/BackendReadHarness/Program.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/Program.cs#L163-L163) | actual.Save | True |
-| [tests/ManualInspection/BackendReadHarness/Program.cs:235–235](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/Program.cs#L235-L235) | file.Save | True |
-| [tests/ManualInspection/BackendReadHarness/Program.cs:313–313](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/Program.cs#L313-L313) | file.Save | True |
+| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L82-L82) | result.Save | True |
+| [tests/ManualInspection/BackendReadHarness/Program.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L138-L138) | actualFile.Save | True |
+| [tests/ManualInspection/BackendReadHarness/Program.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L152-L152) | actual.Save | True |
+| [tests/ManualInspection/BackendReadHarness/Program.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L163-L163) | actual.Save | True |
+| [tests/ManualInspection/BackendReadHarness/Program.cs:235–235](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L235-L235) | file.Save | True |
+| [tests/ManualInspection/BackendReadHarness/Program.cs:313–313](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L313-L313) | file.Save | True |
 
 호출하는 대상과 해석 범위:
 
@@ -677,7 +677,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveReinspectionRevision` · L156–169
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:156–169](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L156-L169)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:156–169](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L156-L169)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -714,7 +714,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveEditedRevision` · L171–198
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:171–198](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L171-L198)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:171–198](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L171-L198)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -736,7 +736,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [tests/ManualInspection/BackendReadHarness/Program.cs:317–317](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/Program.cs#L317-L317) | file.SaveEditedRevision | True |
+| [tests/ManualInspection/BackendReadHarness/Program.cs:317–317](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L317-L317) | file.SaveEditedRevision | True |
 
 호출하는 대상과 해석 범위:
 
@@ -745,7 +745,7 @@ flowchart TD
 | 177 | ArgumentNullException.ThrowIfNull | resolved | void System.ArgumentNullException.ThrowIfNull(object?, string?) |
 | 178 | updates .Select(update => new ST_REVIEW_REINSPECTION_UPDATE( update.CellNo, update.ShotKey, update.ShotName, update.SourceBeamNo, update.SourceBeamNo, update.ResultX, update.ResultY, update.ResultX, update.ResultY, update.Judge)) .ToArray | resolved | Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE[] System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE>.ToArray<Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE>() |
 | 178 | updates .Select | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_RESULT_EDIT_UPDATE>.Select<Drilling.Common.Review.ST_REVIEW_RESULT_EDIT_UPDATE, Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE>(System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_EDIT_UPDATE, Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE>) |
-| 179 | new ST_REVIEW_REINSPECTION_UPDATE | resolved | Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE.ST_REVIEW_REINSPECTION_UPDATE(int, string, string, int, int, double, double, double, double, string) · Drilling.Common/Review/CReviewManager.cs:4269 |
+| 179 | new ST_REVIEW_REINSPECTION_UPDATE | resolved | Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE.ST_REVIEW_REINSPECTION_UPDATE(int, string, string, int, int, double, double, double, double, string) · Drilling.Common/Review/CReviewManager.cs:4272 |
 | 191 | SaveRevision | resolved | System.Threading.Tasks.Task<string> Drilling.File.ReviewResult.CReviewResultFile.SaveRevision(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE>, System.DateTimeOffset, string, System.Action<System.Collections.Generic.IDictionary<string, string>, System.Collections.Generic.IReadOnlySet<string>, Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE>, System.Threading.CancellationToken) · Drilling.File/ReviewResult/CReviewResultFile.cs:211 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -765,7 +765,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveJudgeRevision` · L200–209
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:200–209](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L200-L209)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:200–209](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L200-L209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -791,7 +791,7 @@ flowchart TD
 | --- | --- | --- | --- |
 | 205 | updates.Select(update => new ST_REVIEW_REINSPECTION_UPDATE( update.CellNo, update.ShotKey, update.ShotName, update.SourceBeamNo, update.SourceBeamNo, 0, 0, 0, 0, update.Judge)).ToArray | resolved | Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE[] System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE>.ToArray<Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE>() |
 | 205 | updates.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_RESULT_JUDGE_UPDATE>.Select<Drilling.Common.Review.ST_REVIEW_RESULT_JUDGE_UPDATE, Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE>(System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_JUDGE_UPDATE, Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE>) |
-| 205 | new ST_REVIEW_REINSPECTION_UPDATE | resolved | Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE.ST_REVIEW_REINSPECTION_UPDATE(int, string, string, int, int, double, double, double, double, string) · Drilling.Common/Review/CReviewManager.cs:4269 |
+| 205 | new ST_REVIEW_REINSPECTION_UPDATE | resolved | Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE.ST_REVIEW_REINSPECTION_UPDATE(int, string, string, int, int, double, double, double, double, string) · Drilling.Common/Review/CReviewManager.cs:4272 |
 | 208 | SaveRevision | resolved | System.Threading.Tasks.Task<string> Drilling.File.ReviewResult.CReviewResultFile.SaveRevision(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE>, System.DateTimeOffset, string, System.Action<System.Collections.Generic.IDictionary<string, string>, System.Collections.Generic.IReadOnlySet<string>, Drilling.Common.Review.ST_REVIEW_REINSPECTION_UPDATE>, System.Threading.CancellationToken) · Drilling.File/ReviewResult/CReviewResultFile.cs:211 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -810,7 +810,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveRevision` · L211–305
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:211–305](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L211-L305)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:211–305](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L211-L305)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -834,9 +834,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:162–168](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L162-L168) | SaveRevision | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:191–197](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L191-L197) | SaveRevision | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L208-L208) | SaveRevision | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:162–168](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L162-L168) | SaveRevision | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:191–197](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L191-L197) | SaveRevision | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L208-L208) | SaveRevision | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1015,7 +1015,7 @@ flowchart TD
 
 ### LocalFunctionStatement `AddModeColumn` · L260–264
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:260–264](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L260-L264)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:260–264](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L260-L264)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1036,8 +1036,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L256-L256) | AddModeColumn | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L257-L257) | AddModeColumn | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L256-L256) | AddModeColumn | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L257-L257) | AddModeColumn | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1073,7 +1073,7 @@ flowchart TD
 
 ### MethodDeclaration `StripRevisionSuffix` · L307–316
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:307–316](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L307-L316)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:307–316](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L307-L316)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1092,7 +1092,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L301-L301) | StripRevisionSuffix | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L301-L301) | StripRevisionSuffix | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1124,7 +1124,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateReinspectionUpdate` · L318–343
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:318–343](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L318-L343)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:318–343](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L318-L343)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1143,7 +1143,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L289-L289) | ValidateReinspectionUpdate | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L289-L289) | ValidateReinspectionUpdate | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1204,7 +1204,7 @@ flowchart TD
 
 ### MethodDeclaration `FindReinspectionRowIndex` · L345–372
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:345–372](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L345-L372)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:345–372](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L345-L372)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1224,7 +1224,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:290–290](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L290-L290) | FindReinspectionRowIndex | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:290–290](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L290-L290) | FindReinspectionRowIndex | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1282,7 +1282,7 @@ flowchart TD
 
 ### MethodDeclaration `IsReinspectionTargetRow` · L374–397
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:374–397](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L374-L397)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:374–397](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L374-L397)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1302,7 +1302,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L351-L351) | IsReinspectionTargetRow | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L351-L351) | IsReinspectionTargetRow | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1368,7 +1368,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyReinspectionUpdate` · L399–433
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:399–433](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L399-L433)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:399–433](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L399-L433)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1470,7 +1470,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyEditedResultUpdate` · L435–458
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:435–458](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L435-L458)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:435–458](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L435-L458)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1540,7 +1540,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyJudgeResultUpdate` · L460–471
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:460–471](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L460-L471)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:460–471](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L460-L471)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1561,7 +1561,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L456-L456) | ApplyJudgeResultUpdate | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L456-L456) | ApplyJudgeResultUpdate | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1613,7 +1613,7 @@ flowchart TD
 
 ### MethodDeclaration `SetCoordinatePair` · L473–496
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:473–496](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L473-L496)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:473–496](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L473-L496)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1637,16 +1637,16 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:418–418](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L418-L418) | SetCoordinatePair | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:419–419](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L419-L419) | SetCoordinatePair | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:420–420](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L420-L420) | SetCoordinatePair | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:421–421](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L421-L421) | SetCoordinatePair | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:422–422](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L422-L422) | SetCoordinatePair | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:442–442](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L442-L442) | SetCoordinatePair | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:443–443](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L443-L443) | SetCoordinatePair | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:444–444](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L444-L444) | SetCoordinatePair | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:447–447](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L447-L447) | SetCoordinatePair | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L448-L448) | SetCoordinatePair | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:418–418](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L418-L418) | SetCoordinatePair | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:419–419](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L419-L419) | SetCoordinatePair | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:420–420](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L420-L420) | SetCoordinatePair | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:421–421](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L421-L421) | SetCoordinatePair | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:422–422](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L422-L422) | SetCoordinatePair | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:442–442](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L442-L442) | SetCoordinatePair | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:443–443](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L443-L443) | SetCoordinatePair | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:444–444](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L444-L444) | SetCoordinatePair | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:447–447](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L447-L447) | SetCoordinatePair | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L448-L448) | SetCoordinatePair | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1694,7 +1694,7 @@ flowchart TD
 
 ### MethodDeclaration `SetIfPresent` · L498–508
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:498–508](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L498-L508)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:498–508](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L498-L508)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1716,22 +1716,22 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:405–405](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L405-L405) | SetIfPresent | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:408–408](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L408-L408) | SetIfPresent | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:409–409](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L409-L409) | SetIfPresent | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:413–413](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L413-L413) | SetIfPresent | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:414–414](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L414-L414) | SetIfPresent | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:428–428](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L428-L428) | SetIfPresent | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L429-L429) | SetIfPresent | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L430-L430) | SetIfPresent | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L431-L431) | SetIfPresent | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L432-L432) | SetIfPresent | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L457-L457) | SetIfPresent | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:466–466](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L466-L466) | SetIfPresent | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:467–467](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L467-L467) | SetIfPresent | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:468–468](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L468-L468) | SetIfPresent | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:469–469](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L469-L469) | SetIfPresent | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:470–470](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L470-L470) | SetIfPresent | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:405–405](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L405-L405) | SetIfPresent | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:408–408](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L408-L408) | SetIfPresent | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:409–409](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L409-L409) | SetIfPresent | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:413–413](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L413-L413) | SetIfPresent | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:414–414](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L414-L414) | SetIfPresent | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:428–428](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L428-L428) | SetIfPresent | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L429-L429) | SetIfPresent | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L430-L430) | SetIfPresent | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L431-L431) | SetIfPresent | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L432-L432) | SetIfPresent | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L457-L457) | SetIfPresent | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:466–466](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L466-L466) | SetIfPresent | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:467–467](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L467-L467) | SetIfPresent | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:468–468](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L468-L468) | SetIfPresent | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:469–469](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L469-L469) | SetIfPresent | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:470–470](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L470-L470) | SetIfPresent | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1760,7 +1760,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatRevisionSavedAt` · L510–515
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:510–515](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L510-L515)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:510–515](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L510-L515)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1780,7 +1780,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:281–281](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L281-L281) | FormatRevisionSavedAt | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:281–281](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L281-L281) | FormatRevisionSavedAt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1804,7 +1804,7 @@ flowchart TD
 
 ### MethodDeclaration `ToResultRows` · L517–545
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:517–545](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L517-L545)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:517–545](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L517-L545)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1824,7 +1824,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L71-L71) | ToResultRows | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L71-L71) | ToResultRows | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1891,7 +1891,7 @@ flowchart TD
 
 ### MethodDeclaration `ToResultRow` · L547–594
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:547–594](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L547-L594)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:547–594](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L547-L594)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1915,9 +1915,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:521–521](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L521-L521) | ToResultRow | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:533–539](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L533-L539) | ToResultRow | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:544–544](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L544-L544) | ToResultRow | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:521–521](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L521-L521) | ToResultRow | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:533–539](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L533-L539) | ToResultRow | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:544–544](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L544-L544) | ToResultRow | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1942,7 +1942,7 @@ flowchart TD
 | 575 | (judgeOverride ?? ReadFirstText(row, "JUDGE", "GROUP_JUDGE", "STATE")).Trim | resolved | string string.Trim() |
 | 575 | ReadFirstText | resolved | string Drilling.File.ReviewResult.CReviewResultFile.ReadFirstText(System.Collections.Generic.IReadOnlyDictionary<string, string>, params string[]) · Drilling.File/ReviewResult/CReviewResultFile.cs:706 |
 | 576 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 581 | new ST_REVIEW_RESULT_FILE_ROW | resolved | Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW.ST_REVIEW_RESULT_FILE_ROW(System.DateTimeOffset, string, string, string, int, int, double, double, string) · Drilling.Common/Review/CReviewManager.cs:4233 |
+| 581 | new ST_REVIEW_RESULT_FILE_ROW | resolved | Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW.ST_REVIEW_RESULT_FILE_ROW(System.DateTimeOffset, string, string, string, int, int, double, double, string) · Drilling.Common/Review/CReviewManager.cs:4236 |
 | 583 | ReadOptionalInt | resolved | int Drilling.File.ReviewResult.CReviewResultFile.ReadOptionalInt(System.Collections.Generic.IReadOnlyDictionary<string, string>, string, int) · Drilling.File/ReviewResult/CReviewResultFile.cs:701 |
 | 584 | ReadOneBasedIndex | resolved | int Drilling.File.ReviewResult.CReviewResultFile.ReadOneBasedIndex(System.Collections.Generic.IReadOnlyDictionary<string, string>, params string[]) · Drilling.File/ReviewResult/CReviewResultFile.cs:737 |
 | 585 | ReadOneBasedIndex | resolved | int Drilling.File.ReviewResult.CReviewResultFile.ReadOneBasedIndex(System.Collections.Generic.IReadOnlyDictionary<string, string>, params string[]) · Drilling.File/ReviewResult/CReviewResultFile.cs:737 |
@@ -2058,7 +2058,7 @@ flowchart TD
 
 ### MethodDeclaration `ToRow` · L596–645
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:596–645](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L596-L645)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:596–645](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L596-L645)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2079,8 +2079,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L145-L145) | ToRow | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L150-L150) | ToRow | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L145-L145) | ToRow | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L150-L150) | ToRow | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2212,7 +2212,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateMetadata` · L647–681
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:647–681](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L647-L681)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:647–681](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L647-L681)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2231,7 +2231,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L139-L139) | CreateMetadata | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L139-L139) | CreateMetadata | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2302,7 +2302,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatShotName` · L683–686
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:683–686](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L683-L686)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:683–686](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L683-L686)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2321,8 +2321,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:603–603](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L603-L603) | FormatShotName | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:677–677](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L677-L677) | FormatShotName | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:603–603](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L603-L603) | FormatShotName | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:677–677](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L677-L677) | FormatShotName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2342,7 +2342,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateResultFileName` · L688–699
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:688–699](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L688-L699)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:688–699](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L688-L699)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2393,7 +2393,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadOptionalInt` · L701–704
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:701–704](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L701-L704)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:701–704](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L701-L704)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2414,12 +2414,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L98-L98) | ReadOptionalInt | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L101-L101) | ReadOptionalInt | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L105-L105) | ReadOptionalInt | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L107-L107) | ReadOptionalInt | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L364-L364) | ReadOptionalInt | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:583–583](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L583-L583) | ReadOptionalInt | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L98-L98) | ReadOptionalInt | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L101-L101) | ReadOptionalInt | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L105-L105) | ReadOptionalInt | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L107-L107) | ReadOptionalInt | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L364-L364) | ReadOptionalInt | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:583–583](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L583-L583) | ReadOptionalInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2441,7 +2441,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadFirstText` · L706–718
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:706–718](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L706-L718)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:706–718](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L706-L718)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2461,20 +2461,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L86-L86) | ReadFirstText | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L94-L94) | ReadFirstText | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L95-L95) | ReadFirstText | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L96-L96) | ReadFirstText | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L97-L97) | ReadFirstText | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L117-L117) | ReadFirstText | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:378–378](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L378-L378) | ReadFirstText | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L386-L386) | ReadFirstText | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L395-L395) | ReadFirstText | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:562–562](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L562-L562) | ReadFirstText | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:575–575](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L575-L575) | ReadFirstText | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:722–722](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L722-L722) | ReadFirstText | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:739–739](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L739-L739) | ReadFirstText | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:762–762](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L762-L762) | ReadFirstText | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L86-L86) | ReadFirstText | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L94-L94) | ReadFirstText | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L95-L95) | ReadFirstText | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L96-L96) | ReadFirstText | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L97-L97) | ReadFirstText | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L117-L117) | ReadFirstText | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:378–378](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L378-L378) | ReadFirstText | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L386-L386) | ReadFirstText | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L395-L395) | ReadFirstText | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:562–562](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L562-L562) | ReadFirstText | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:575–575](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L575-L575) | ReadFirstText | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:722–722](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L722-L722) | ReadFirstText | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:739–739](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L739-L739) | ReadFirstText | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:762–762](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L762-L762) | ReadFirstText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2513,7 +2513,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadRequiredPositiveInt` · L720–735
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:720–735](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L720-L735)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:720–735](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L720-L735)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2534,8 +2534,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:571–571](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L571-L571) | ReadRequiredPositiveInt | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:572–572](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L572-L572) | ReadRequiredPositiveInt | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:571–571](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L571-L571) | ReadRequiredPositiveInt | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:572–572](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L572-L572) | ReadRequiredPositiveInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2587,7 +2587,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadOneBasedIndex` · L737–743
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:737–743](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L737-L743)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:737–743](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L737-L743)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2607,8 +2607,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:584–584](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L584-L584) | ReadOneBasedIndex | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:585–585](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L585-L585) | ReadOneBasedIndex | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:584–584](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L584-L584) | ReadOneBasedIndex | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:585–585](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L585-L585) | ReadOneBasedIndex | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2632,7 +2632,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadOptionalFiniteDouble` · L745–748
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:745–748](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L745-L748)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:745–748](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L745-L748)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2652,10 +2652,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:537–537](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L537-L537) | ReadOptionalFiniteDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:538–538](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L538-L538) | ReadOptionalFiniteDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:573–573](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L573-L573) | ReadOptionalFiniteDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:574–574](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L574-L574) | ReadOptionalFiniteDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:537–537](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L537-L537) | ReadOptionalFiniteDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:538–538](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L538-L538) | ReadOptionalFiniteDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:573–573](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L573-L573) | ReadOptionalFiniteDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:574–574](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L574-L574) | ReadOptionalFiniteDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2674,7 +2674,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadOptionalDouble` · L750–758
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:750–758](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L750-L758)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:750–758](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L750-L758)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2694,10 +2694,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L87-L87) | ReadOptionalDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L88-L88) | ReadOptionalDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L108-L108) | ReadOptionalDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L109-L109) | ReadOptionalDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L87-L87) | ReadOptionalDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L88-L88) | ReadOptionalDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L108-L108) | ReadOptionalDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L109-L109) | ReadOptionalDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2741,7 +2741,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadOptionalNullableFiniteDouble` · L760–766
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:760–766](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L760-L766)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:760–766](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L760-L766)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2761,9 +2761,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:586–586](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L586-L586) | ReadOptionalNullableFiniteDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:587–587](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L587-L587) | ReadOptionalNullableFiniteDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:747–747](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L747-L747) | ReadOptionalNullableFiniteDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:586–586](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L586-L586) | ReadOptionalNullableFiniteDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:587–587](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L587-L587) | ReadOptionalNullableFiniteDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:747–747](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L747-L747) | ReadOptionalNullableFiniteDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2789,7 +2789,7 @@ flowchart TD
 
 ### MethodDeclaration `HasThreeDecimalPlaces` · L768–774
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:768–774](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L768-L774)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:768–774](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L768-L774)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2808,8 +2808,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:588–588](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L588-L588) | HasThreeDecimalPlaces | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:589–589](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L589-L589) | HasThreeDecimalPlaces | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:588–588](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L588-L588) | HasThreeDecimalPlaces | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:589–589](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L589-L589) | HasThreeDecimalPlaces | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2842,7 +2842,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeResultStatus` · L776–781
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:776–781](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L776-L781)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:776–781](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L776-L781)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2861,8 +2861,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L97-L97) | NormalizeResultStatus | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:612–612](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L612-L612) | NormalizeResultStatus | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L97-L97) | NormalizeResultStatus | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:612–612](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L612-L612) | NormalizeResultStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2886,7 +2886,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeInspectionMethod` · L783–786
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:783–786](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L783-L786)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:783–786](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L783-L786)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2923,7 +2923,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadOptionalNullableInt` · L788–791
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:788–791](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L788-L791)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:788–791](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L788-L791)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2943,8 +2943,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L102-L102) | ReadOptionalNullableInt | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:591–591](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L591-L591) | ReadOptionalNullableInt | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L102-L102) | ReadOptionalNullableInt | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:591–591](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L591-L591) | ReadOptionalNullableInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2966,7 +2966,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatDate` · L793–796
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:793–796](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L793-L796)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:793–796](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L793-L796)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2985,13 +2985,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:514–514](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L514-L514) | FormatDate | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:607–607](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L607-L607) | FormatDate | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:906–906](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L906-L906) | FormatDate | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1122–1122](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1122-L1122) | FormatDate | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1235–1235](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1235-L1235) | FormatDate | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1240–1240](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1240-L1240) | FormatDate | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1363–1363](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1363-L1363) | FormatDate | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:514–514](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L514-L514) | FormatDate | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:607–607](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L607-L607) | FormatDate | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:906–906](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L906-L906) | FormatDate | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1122–1122](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1122-L1122) | FormatDate | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1235–1235](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1235-L1235) | FormatDate | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1240–1240](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1240-L1240) | FormatDate | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1363–1363](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1363-L1363) | FormatDate | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3010,7 +3010,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatDouble` · L798–801
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:798–801](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L798-L801)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:798–801](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L798-L801)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3029,21 +3029,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:493–493](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L493-L493) | FormatDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L494-L494) | FormatDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:623–623](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L623-L623) | FormatDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L624-L624) | FormatDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:629–629](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L629-L629) | FormatDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:630–630](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L630-L630) | FormatDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:637–637](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L637-L637) | FormatDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:638–638](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L638-L638) | FormatDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:639–639](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L639-L639) | FormatDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:640–640](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L640-L640) | FormatDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:915–915](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L915-L915) | FormatDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:916–916](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L916-L916) | FormatDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:923–923](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L923-L923) | FormatDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:924–924](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L924-L924) | FormatDouble | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1407–1407](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1407-L1407) | FormatDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:493–493](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L493-L493) | FormatDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L494-L494) | FormatDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:623–623](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L623-L623) | FormatDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L624-L624) | FormatDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:629–629](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L629-L629) | FormatDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:630–630](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L630-L630) | FormatDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:637–637](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L637-L637) | FormatDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:638–638](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L638-L638) | FormatDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:639–639](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L639-L639) | FormatDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:640–640](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L640-L640) | FormatDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:915–915](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L915-L915) | FormatDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:916–916](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L916-L916) | FormatDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:923–923](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L923-L923) | FormatDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:924–924](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L924-L924) | FormatDouble | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1407–1407](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1407-L1407) | FormatDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3062,7 +3062,7 @@ flowchart TD
 
 ### MethodDeclaration `SanitizeFileName` · L803–808
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:803–808](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L803-L808)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:803–808](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L803-L808)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3081,12 +3081,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:698–698](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L698-L698) | SanitizeFileName | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:810–810](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L810-L810) | SanitizeFileName | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:811–811](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L811-L811) | SanitizeFileName | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:812–812](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L812-L812) | SanitizeFileName | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:812–812](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L812-L812) | SanitizeFileName | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:813–813](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L813-L813) | SanitizeFileName | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:698–698](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L698-L698) | SanitizeFileName | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:810–810](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L810-L810) | SanitizeFileName | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:811–811](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L811-L811) | SanitizeFileName | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:812–812](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L812-L812) | SanitizeFileName | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:812–812](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L812-L812) | SanitizeFileName | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:813–813](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L813-L813) | SanitizeFileName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3121,7 +3121,7 @@ flowchart TD
 
 ### MethodDeclaration `ManualDirectory` · L810–810
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:810–810](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L810-L810)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:810–810](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L810-L810)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3141,11 +3141,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L144-L144) | ManualDirectory | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:930–930](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L930-L930) | ManualDirectory | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1159–1159](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1159-L1159) | ManualDirectory | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1296–1296](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1296-L1296) | ManualDirectory | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1401–1401](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1401-L1401) | ManualDirectory | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L144-L144) | ManualDirectory | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:930–930](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L930-L930) | ManualDirectory | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1159–1159](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1159-L1159) | ManualDirectory | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1296–1296](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1296-L1296) | ManualDirectory | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1401–1401](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1401-L1401) | ManualDirectory | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3165,7 +3165,7 @@ flowchart TD
 
 ### MethodDeclaration `AutoDirectory` · L811–811
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:811–811](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L811-L811)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:811–811](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L811-L811)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3184,7 +3184,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1295–1295](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1295-L1295) | AutoDirectory | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1295–1295](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1295-L1295) | AutoDirectory | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3204,7 +3204,7 @@ flowchart TD
 
 ### MethodDeclaration `ZeroDefenceDirectory` · L812–812
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:812–812](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L812-L812)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:812–812](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L812-L812)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3224,8 +3224,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1293–1293](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1293-L1293) | ZeroDefenceDirectory | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1410–1410](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1410-L1410) | ZeroDefenceDirectory | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1293–1293](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1293-L1293) | ZeroDefenceDirectory | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1410–1410](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1410-L1410) | ZeroDefenceDirectory | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3247,7 +3247,7 @@ flowchart TD
 
 ### MethodDeclaration `ResultFileStem` · L813–813
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:813–813](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L813-L813)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:813–813](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L813-L813)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3267,11 +3267,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L145-L145) | ResultFileStem | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:930–930](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L930-L930) | ResultFileStem | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1159–1159](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1159-L1159) | ResultFileStem | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1299–1299](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1299-L1299) | ResultFileStem | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1401–1401](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1401-L1401) | ResultFileStem | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L145-L145) | ResultFileStem | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:930–930](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L930-L930) | ResultFileStem | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1159–1159](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1159-L1159) | ResultFileStem | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1299–1299](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1299-L1299) | ResultFileStem | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1401–1401](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1401-L1401) | ResultFileStem | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3289,7 +3289,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteUniqueCsv` · L815–849
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:815–849](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L815-L849)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:815–849](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L815-L849)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3312,9 +3312,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L145-L145) | WriteUniqueCsv | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L303-L303) | WriteUniqueCsv | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1159–1159](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1159-L1159) | WriteUniqueCsv | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L145-L145) | WriteUniqueCsv | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L303-L303) | WriteUniqueCsv | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1159–1159](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1159-L1159) | WriteUniqueCsv | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3388,7 +3388,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteUniqueLines` · L851–883
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:851–883](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L851-L883)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:851–883](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L851-L883)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3410,7 +3410,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1425–1425](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1425-L1425) | WriteUniqueLines | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1425–1425](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1425-L1425) | WriteUniqueLines | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3489,7 +3489,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveBeamInspection` · L888–933
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:888–933](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L888-L933)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:888–933](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L888-L933)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3627,7 +3627,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadLastBeamInspection` · L935–935
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:935–935](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L935-L935)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:935–935](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L935-L935)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3662,7 +3662,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadLastBeamInspectionCore` · L936–1071
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:936–1071](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L936-L1071)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:936–1071](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L936-L1071)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3681,7 +3681,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:935–935](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L935-L935) | LoadLastBeamInspectionCore | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:935–935](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L935-L935) | LoadLastBeamInspectionCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3750,14 +3750,14 @@ flowchart TD
 | 1026 | Get | resolved | string Get(string) · Drilling.File/ReviewResult/CReviewResultFile.cs:990 |
 | 1030 | Error | resolved | System.IO.InvalidDataException Drilling.File.ReviewResult.CReviewResultFile.Error(long, string) · Drilling.File/ReviewResult/CReviewResultFile.cs:1100 |
 | 1031 | beams.Add | resolved | void System.Collections.Generic.List<Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_BEAM>.Add(Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_BEAM) |
-| 1031 | new | resolved | Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_BEAM.ST_BEAM_INSPECTION_RESULT_BEAM(int, double?, double?, string) · Drilling.Common/Review/CReviewManager.cs:3977 |
+| 1031 | new | resolved | Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_BEAM.ST_BEAM_INSPECTION_RESULT_BEAM(int, double?, double?, string) · Drilling.Common/Review/CReviewManager.cs:3980 |
 | 1035 | beams.Add | resolved | void System.Collections.Generic.List<Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_BEAM>.Add(Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_BEAM) |
-| 1035 | new | resolved | Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_BEAM.ST_BEAM_INSPECTION_RESULT_BEAM(int, double?, double?, string) · Drilling.Common/Review/CReviewManager.cs:3977 |
+| 1035 | new | resolved | Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_BEAM.ST_BEAM_INSPECTION_RESULT_BEAM(int, double?, double?, string) · Drilling.Common/Review/CReviewManager.cs:3980 |
 | 1035 | ReadFinite | resolved | double Drilling.File.ReviewResult.CReviewResultFile.ReadFinite(string, long, int, string) · Drilling.File/ReviewResult/CReviewResultFile.cs:1081 |
 | 1035 | ReadFinite | resolved | double Drilling.File.ReviewResult.CReviewResultFile.ReadFinite(string, long, int, string) · Drilling.File/ReviewResult/CReviewResultFile.cs:1081 |
 | 1038 | Error | resolved | System.IO.InvalidDataException Drilling.File.ReviewResult.CReviewResultFile.Error(long, string) · Drilling.File/ReviewResult/CReviewResultFile.cs:1100 |
 | 1041 | shots.Add | resolved | void System.Collections.Generic.List<Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_SHOT>.Add(Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_SHOT) |
-| 1041 | new | resolved | Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_SHOT.ST_BEAM_INSPECTION_RESULT_SHOT(string, string, int, string, int, string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_BEAM>) · Drilling.Common/Review/CReviewManager.cs:3982 |
+| 1041 | new | resolved | Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_SHOT.ST_BEAM_INSPECTION_RESULT_SHOT(string, string, int, string, int, string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_BEAM>) · Drilling.Common/Review/CReviewManager.cs:3985 |
 | 1041 | beams.AsReadOnly | resolved | System.Collections.ObjectModel.ReadOnlyCollection<Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_BEAM> System.Collections.Generic.List<Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_BEAM>.AsReadOnly() |
 | 1045 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
 | 1047 | new TextFieldParser | resolved | Microsoft.VisualBasic.FileIO.TextFieldParser.TextFieldParser(string, System.Text.Encoding, bool) |
@@ -3775,7 +3775,7 @@ flowchart TD
 | 1057 | metadata.GetValueOrDefault | resolved | string? System.Collections.Generic.IReadOnlyDictionary<string, string>.GetValueOrDefault<string, string>(string) |
 | 1059 | new DateTimeOffset(latest.LastWriteTimeUtc).ToLocalTime | resolved | System.DateTimeOffset System.DateTimeOffset.ToLocalTime() |
 | 1059 | new DateTimeOffset | resolved | System.DateTimeOffset.DateTimeOffset(System.DateTime) |
-| 1060 | new | resolved | Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_FILE_DATA.ST_BEAM_INSPECTION_RESULT_FILE_DATA(string, string, System.DateTimeOffset, bool, string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_SHOT>) · Drilling.Common/Review/CReviewManager.cs:3983 |
+| 1060 | new | resolved | Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_FILE_DATA.ST_BEAM_INSPECTION_RESULT_FILE_DATA(string, string, System.DateTimeOffset, bool, string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_SHOT>) · Drilling.Common/Review/CReviewManager.cs:3986 |
 | 1060 | shots.AsReadOnly | resolved | System.Collections.ObjectModel.ReadOnlyCollection<Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_SHOT> System.Collections.Generic.List<Drilling.Common.Review.ST_BEAM_INSPECTION_RESULT_SHOT>.AsReadOnly() |
 | 1069 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?, System.Exception?) |
 
@@ -4047,7 +4047,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Get` · L990–990
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:990–990](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L990-L990)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:990–990](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L990-L990)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4066,18 +4066,18 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:993–993](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L993-L993) | Get | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1008–1008](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1008-L1008) | Get | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1009–1009](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1009-L1009) | Get | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1024–1024](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1024-L1024) | Get | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1025–1025](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1025-L1025) | Get | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1026–1026](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1026-L1026) | Get | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:993–993](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L993-L993) | Get | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1008–1008](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1008-L1008) | Get | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1009–1009](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1009-L1009) | Get | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1024–1024](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1024-L1024) | Get | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1025–1025](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1025-L1025) | Get | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1026–1026](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1026-L1026) | Get | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### LocalFunctionStatement `RequireName` · L991–997
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:991–997](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L991-L997)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:991–997](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L991-L997)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4096,10 +4096,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:999–999](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L999-L999) | RequireName | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1003–1003](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1003-L1003) | RequireName | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1004–1004](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1004-L1004) | RequireName | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1005–1005](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1005-L1005) | RequireName | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:999–999](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L999-L999) | RequireName | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1003–1003](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1003-L1003) | RequireName | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1004–1004](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1004-L1004) | RequireName | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1005–1005](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1005-L1005) | RequireName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4135,7 +4135,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadNameNumber` · L1073–1079
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:1073–1079](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1073-L1079)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:1073–1079](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1073-L1079)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4156,8 +4156,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1015–1015](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1015-L1015) | ReadNameNumber | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1016–1016](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1016-L1016) | ReadNameNumber | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1015–1015](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1015-L1015) | ReadNameNumber | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1016–1016](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1016-L1016) | ReadNameNumber | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4195,7 +4195,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadFinite` · L1081–1091
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:1081–1091](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1081-L1091)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:1081–1091](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1081-L1091)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4217,8 +4217,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1035–1035](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1035-L1035) | ReadFinite | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1035–1035](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1035-L1035) | ReadFinite | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1035–1035](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1035-L1035) | ReadFinite | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1035–1035](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1035-L1035) | ReadFinite | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4253,7 +4253,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadFiniteValue` · L1093–1098
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:1093–1098](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1093-L1098)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:1093–1098](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1093-L1098)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4274,9 +4274,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1008–1008](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1008-L1008) | ReadFiniteValue | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1009–1009](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1009-L1009) | ReadFiniteValue | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1085–1085](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1085-L1085) | ReadFiniteValue | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1008–1008](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1008-L1008) | ReadFiniteValue | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1009–1009](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1009-L1009) | ReadFiniteValue | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1085–1085](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1085-L1085) | ReadFiniteValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4310,7 +4310,7 @@ flowchart TD
 
 ### MethodDeclaration `Error` · L1100–1100
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:1100–1100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1100-L1100)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:1100–1100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1100-L1100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4330,16 +4330,16 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:989–989](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L989-L989) | Error | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:995–995](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L995-L995) | Error | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1001–1001](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1001-L1001) | Error | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1011–1011](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1011-L1011) | Error | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1018–1018](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1018-L1018) | Error | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1020–1020](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1020-L1020) | Error | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1030–1030](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1030-L1030) | Error | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1038–1038](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1038-L1038) | Error | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1077–1077](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1077-L1077) | Error | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1089–1089](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1089-L1089) | Error | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:989–989](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L989-L989) | Error | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:995–995](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L995-L995) | Error | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1001–1001](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1001-L1001) | Error | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1011–1011](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1011-L1011) | Error | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1018–1018](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1018-L1018) | Error | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1020–1020](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1020-L1020) | Error | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1030–1030](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1030-L1030) | Error | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1038–1038](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1038-L1038) | Error | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1077–1077](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1077-L1077) | Error | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1089–1089](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1089-L1089) | Error | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4357,7 +4357,7 @@ flowchart TD
 
 ### MethodDeclaration `ParseOnOff` · L1101–1101
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:1101–1101](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1101-L1101)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:1101–1101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1101-L1101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4376,8 +4376,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1056–1056](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1056-L1056) | ParseOnOff | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1056–1056](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1056-L1056) | ParseOnOff | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1056–1056](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1056-L1056) | ParseOnOff | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1056–1056](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1056-L1056) | ParseOnOff | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4397,7 +4397,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveOneShot` · L1104–1162
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:1104–1162](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1104-L1162)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:1104–1162](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1104-L1162)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4557,7 +4557,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveFineCorrection` · L1165–1302
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:1165–1302](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1165-L1302)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:1165–1302](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1165-L1302)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4828,7 +4828,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveRoughCorrection` · L1304–1404
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:1304–1404](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1304-L1404)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:1304–1404](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1304-L1404)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5036,7 +5036,7 @@ flowchart TD
 
 ### MethodDeclaration `Int` · L1406–1406
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:1406–1406](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1406-L1406)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:1406–1406](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1406-L1406)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5055,30 +5055,30 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1132–1132](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1132-L1132) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1133–1133](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1133-L1133) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1136–1136](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1136-L1136) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1141–1141](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1141-L1141) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1242–1242](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1242-L1242) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1244–1244](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1244-L1244) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1245–1245](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1245-L1245) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1247–1247](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1247-L1247) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1252–1252](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1252-L1252) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1253–1253](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1253-L1253) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1256–1256](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1256-L1256) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1257–1257](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1257-L1257) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1260–1260](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1260-L1260) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1261–1261](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1261-L1261) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1262–1262](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1262-L1262) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1263–1263](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1263-L1263) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1372–1372](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1372-L1372) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1373–1373](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1373-L1373) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1374–1374](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1374-L1374) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1375–1375](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1375-L1375) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1378–1378](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1378-L1378) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1379–1379](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1379-L1379) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1380–1380](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1380-L1380) | Int | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1381–1381](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1381-L1381) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1132–1132](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1132-L1132) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1133–1133](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1133-L1133) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1136–1136](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1136-L1136) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1141–1141](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1141-L1141) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1242–1242](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1242-L1242) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1244–1244](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1244-L1244) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1245–1245](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1245-L1245) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1247–1247](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1247-L1247) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1252–1252](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1252-L1252) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1253–1253](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1253-L1253) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1256–1256](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1256-L1256) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1257–1257](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1257-L1257) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1260–1260](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1260-L1260) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1261–1261](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1261-L1261) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1262–1262](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1262-L1262) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1263–1263](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1263-L1263) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1372–1372](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1372-L1372) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1373–1373](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1373-L1373) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1374–1374](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1374-L1374) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1375–1375](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1375-L1375) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1378–1378](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1378-L1378) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1379–1379](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1379-L1379) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1380–1380](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1380-L1380) | Int | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1381–1381](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1381-L1381) | Int | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5096,7 +5096,7 @@ flowchart TD
 
 ### MethodDeclaration `Number` · L1407–1407
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:1407–1407](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1407-L1407)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:1407–1407](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1407-L1407)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5115,39 +5115,39 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1137–1137](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1137-L1137) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1138–1138](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1138-L1138) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1139–1139](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1139-L1139) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1140–1140](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1140-L1140) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1142–1142](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1142-L1142) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1143–1143](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1143-L1143) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1144–1144](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1144-L1144) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1145–1145](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1145-L1145) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1146–1146](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1146-L1146) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1150–1150](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1150-L1150) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1151–1151](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1151-L1151) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1152–1152](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1152-L1152) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1153–1153](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1153-L1153) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1264–1264](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1264-L1264) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1265–1265](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1265-L1265) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1266–1266](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1266-L1266) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1267–1267](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1267-L1267) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1268–1268](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1268-L1268) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1269–1269](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1269-L1269) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1273–1273](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1273-L1273) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1274–1274](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1274-L1274) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1275–1275](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1275-L1275) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1276–1276](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1276-L1276) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1382–1382](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1382-L1382) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1383–1383](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1383-L1383) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1384–1384](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1384-L1384) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1385–1385](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1385-L1385) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1386–1386](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1386-L1386) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1387–1387](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1387-L1387) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1391–1391](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1391-L1391) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1392–1392](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1392-L1392) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1393–1393](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1393-L1393) | Number | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:1394–1394](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1394-L1394) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1137–1137](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1137-L1137) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1138–1138](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1138-L1138) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1139–1139](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1139-L1139) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1140–1140](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1140-L1140) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1142–1142](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1142-L1142) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1143–1143](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1143-L1143) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1144–1144](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1144-L1144) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1145–1145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1145-L1145) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1146–1146](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1146-L1146) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1150–1150](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1150-L1150) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1151–1151](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1151-L1151) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1152–1152](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1152-L1152) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1153–1153](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1153-L1153) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1264–1264](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1264-L1264) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1265–1265](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1265-L1265) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1266–1266](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1266-L1266) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1267–1267](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1267-L1267) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1268–1268](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1268-L1268) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1269–1269](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1269-L1269) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1273–1273](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1273-L1273) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1274–1274](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1274-L1274) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1275–1275](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1275-L1275) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1276–1276](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1276-L1276) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1382–1382](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1382-L1382) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1383–1383](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1383-L1383) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1384–1384](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1384-L1384) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1385–1385](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1385-L1385) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1386–1386](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1386-L1386) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1387–1387](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1387-L1387) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1391–1391](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1391-L1391) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1392–1392](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1392-L1392) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1393–1393](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1393-L1393) | Number | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:1394–1394](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1394-L1394) | Number | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5165,7 +5165,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveZeroLine` · L1408–1428
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:1408–1428](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1408-L1428)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:1408–1428](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1408-L1428)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5251,7 +5251,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Field` · L1411–1411
 
-[Drilling.File/ReviewResult/CReviewResultFile.cs:1411–1411](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L1411-L1411)
+[Drilling.File/ReviewResult/CReviewResultFile.cs:1411–1411](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L1411-L1411)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

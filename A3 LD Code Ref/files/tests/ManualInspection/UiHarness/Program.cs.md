@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | 5c116d14d8ff595e9f18a6393e39b50604e1dcff702babf423ba8547403265d0 |
 | 파일 분류 | code |
 | 원본 크기/행 | 41,693 bytes / 368 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -65,7 +65,7 @@
 
 ### PropertyDeclaration `Snapshot` · L17–17
 
-[tests/ManualInspection/UiHarness/Program.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L17-L17)
+[tests/ManualInspection/UiHarness/Program.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -80,7 +80,7 @@
 
 ### GetAccessorDeclaration `get_Snapshot` · L17–17
 
-[tests/ManualInspection/UiHarness/Program.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L17-L17)
+[tests/ManualInspection/UiHarness/Program.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -95,7 +95,7 @@
 
 ### SetAccessorDeclaration `set_Snapshot` · L17–17
 
-[tests/ManualInspection/UiHarness/Program.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L17-L17)
+[tests/ManualInspection/UiHarness/Program.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -116,7 +116,7 @@
 
 ### EventFieldDeclaration `Changed` · L18–18
 
-[tests/ManualInspection/UiHarness/Program.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L18-L18)
+[tests/ManualInspection/UiHarness/Program.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -131,7 +131,7 @@
 
 ### PropertyDeclaration `Calls` · L19–19
 
-[tests/ManualInspection/UiHarness/Program.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L19-L19)
+[tests/ManualInspection/UiHarness/Program.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -146,7 +146,7 @@
 
 ### GetAccessorDeclaration `get_Calls` · L19–19
 
-[tests/ManualInspection/UiHarness/Program.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L19-L19)
+[tests/ManualInspection/UiHarness/Program.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -161,7 +161,7 @@
 
 ### PropertyDeclaration `OnExecute` · L20–20
 
-[tests/ManualInspection/UiHarness/Program.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L20-L20)
+[tests/ManualInspection/UiHarness/Program.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -176,7 +176,7 @@
 
 ### GetAccessorDeclaration `get_OnExecute` · L20–20
 
-[tests/ManualInspection/UiHarness/Program.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L20-L20)
+[tests/ManualInspection/UiHarness/Program.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -191,7 +191,7 @@
 
 ### SetAccessorDeclaration `set_OnExecute` · L20–20
 
-[tests/ManualInspection/UiHarness/Program.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L20-L20)
+[tests/ManualInspection/UiHarness/Program.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -212,7 +212,7 @@
 
 ### MethodDeclaration `ExecuteAsync` · L21–22
 
-[tests/ManualInspection/UiHarness/Program.cs:21–22](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L21-L22)
+[tests/ManualInspection/UiHarness/Program.cs:21–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L21-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -250,7 +250,7 @@
 
 ### MethodDeclaration `Replace` · L23–23
 
-[tests/ManualInspection/UiHarness/Program.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L23-L23)
+[tests/ManualInspection/UiHarness/Program.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -269,146 +269,146 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs#L83-L83) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs#L128-L128) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L49-L49) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L52-L52) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L53-L53) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L56-L56) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L66-L66) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L68-L68) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L75-L75) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L76-L76) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L81-L81) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L83-L83) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L85-L85) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L90-L90) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L93-L93) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L99-L99) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L102-L102) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L70-L70) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L73-L73) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L103-L103) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L106-L106) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L107-L107) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L127-L127) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L126-L126) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L162-L162) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L196-L196) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L207-L207) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L208-L208) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:227–227](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L227-L227) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:235–235](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L235-L235) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/CoverageCompactCases.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L103-L103) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/CoverageCompactCases.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L145-L145) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/CoverageCompactCases.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L175-L175) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L78-L78) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L83-L83) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L85-L85) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L87-L87) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/FinalOffsetCases.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/FinalOffsetCases.cs#L63-L63) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/FinalOffsetCases.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/FinalOffsetCases.cs#L68-L68) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/HardeningCases.cs:50–51](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/HardeningCases.cs#L50-L51) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/HardeningCases.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/HardeningCases.cs#L55-L55) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/HardeningCases.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/HardeningCases.cs#L57-L57) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/HardeningCases.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/HardeningCases.cs#L60-L60) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/HardeningCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/HardeningCases.cs#L78-L78) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/HardeningCases.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/HardeningCases.cs#L96-L96) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/HardeningCases.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/HardeningCases.cs#L102-L102) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/HardeningCases.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/HardeningCases.cs#L105-L105) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L40-L40) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L55-L55) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L58-L58) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L61-L61) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L66-L66) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L71-L71) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L77-L77) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L78-L78) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L112-L112) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L116-L116) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L148-L148) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L150-L150) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L152-L152) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L154-L154) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L156-L156) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/MapFirstCases.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MapFirstCases.cs#L100-L100) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/MapFirstCases.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MapFirstCases.cs#L104-L104) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/MapFirstCases.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MapFirstCases.cs#L124-L124) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/MapFirstCases.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MapFirstCases.cs#L163-L163) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L47-L47) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L50-L50) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L52-L52) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L61-L61) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L66-L66) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L78-L78) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/OffsetInitCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L23-L23) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/OffsetInitCases.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L31-L31) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L49-L49) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L61-L61) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L71-L71) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L77-L77) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L79-L79) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L156-L156) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L158-L158) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L160-L160) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L162-L162) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/Program.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L97-L97) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/Program.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L99-L99) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/Program.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L101-L101) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/Program.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L126-L126) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/Program.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L137-L137) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/Program.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L140-L140) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/Program.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L144-L144) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/Program.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L149-L149) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/Program.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L197-L197) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/Program.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L200-L200) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/Program.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L206-L206) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/Program.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L211-L211) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/Program.cs:224–224](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L224-L224) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/Program.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L257-L257) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/Program.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L275-L275) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/Program.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L296-L296) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/Program.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L304-L304) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L51-L51) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L55-L55) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L91-L91) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L96-L96) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L99-L99) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L59-L59) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L61-L61) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:69–70](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L69-L70) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L76-L76) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L81-L81) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L103-L103) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L106-L106) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L171-L171) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:181–181](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L181-L181) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L190-L190) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L198-L198) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L206-L206) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L207-L207) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L218-L218) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L220-L220) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:222–222](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L222-L222) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeCases.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L42-L42) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeCases.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L53-L53) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeCases.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L57-L57) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeCases.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L59-L59) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeCases.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L63-L63) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L66-L66) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeCases.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L70-L70) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/RepresentativeCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L79-L79) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/SidePanelsCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L92-L92) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/SidePanelsCases.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L100-L100) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L84-L84) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L92-L92) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L129-L129) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:181–181](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L181-L181) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:185–186](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L185-L186) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L190-L190) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L244-L244) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L279-L279) | fake.Replace | False |
-| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L301-L301) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs#L83-L83) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs#L128-L128) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L49-L49) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L52-L52) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L53-L53) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L56-L56) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L66-L66) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L68-L68) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L75-L75) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L76-L76) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L81-L81) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L83-L83) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L85-L85) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L90-L90) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L93-L93) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L99-L99) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/BulkHistoryCases.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L102-L102) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L70-L70) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L73-L73) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L103-L103) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L106-L106) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L107-L107) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L127-L127) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L126-L126) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L162-L162) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L196-L196) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L207-L207) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L208-L208) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:227–227](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L227-L227) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:235–235](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L235-L235) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/CoverageCompactCases.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L103-L103) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/CoverageCompactCases.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L145-L145) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/CoverageCompactCases.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L175-L175) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L78-L78) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L83-L83) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L85-L85) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L87-L87) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/FinalOffsetCases.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/FinalOffsetCases.cs#L63-L63) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/FinalOffsetCases.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/FinalOffsetCases.cs#L68-L68) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/HardeningCases.cs:50–51](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/HardeningCases.cs#L50-L51) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/HardeningCases.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/HardeningCases.cs#L55-L55) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/HardeningCases.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/HardeningCases.cs#L57-L57) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/HardeningCases.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/HardeningCases.cs#L60-L60) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/HardeningCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/HardeningCases.cs#L78-L78) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/HardeningCases.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/HardeningCases.cs#L96-L96) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/HardeningCases.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/HardeningCases.cs#L102-L102) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/HardeningCases.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/HardeningCases.cs#L105-L105) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L40-L40) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L55-L55) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L58-L58) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L61-L61) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L66-L66) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L71-L71) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L77-L77) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L78-L78) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L112-L112) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L116-L116) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L148-L148) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L150-L150) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L152-L152) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L154-L154) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L156-L156) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/MapFirstCases.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/MapFirstCases.cs#L100-L100) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/MapFirstCases.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/MapFirstCases.cs#L104-L104) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/MapFirstCases.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/MapFirstCases.cs#L124-L124) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/MapFirstCases.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/MapFirstCases.cs#L163-L163) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L47-L47) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L50-L50) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L52-L52) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L61-L61) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L66-L66) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L78-L78) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/OffsetInitCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L23-L23) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/OffsetInitCases.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L31-L31) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L49-L49) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L61-L61) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L71-L71) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L77-L77) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L79-L79) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L156-L156) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L158-L158) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L160-L160) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L162-L162) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/Program.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L97-L97) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/Program.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L99-L99) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/Program.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L101-L101) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/Program.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L126-L126) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/Program.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L137-L137) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/Program.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L140-L140) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/Program.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L144-L144) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/Program.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L149-L149) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/Program.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L197-L197) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/Program.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L200-L200) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/Program.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L206-L206) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/Program.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L211-L211) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/Program.cs:224–224](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L224-L224) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/Program.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L257-L257) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/Program.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L275-L275) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/Program.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L296-L296) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/Program.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L304-L304) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L51-L51) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L55-L55) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L91-L91) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L96-L96) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L99-L99) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L59-L59) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L61-L61) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:69–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L69-L70) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L76-L76) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L81-L81) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L103-L103) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L106-L106) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L171-L171) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:181–181](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L181-L181) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L190-L190) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L198-L198) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L206-L206) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L207-L207) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L218-L218) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L220-L220) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:222–222](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L222-L222) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeCases.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L42-L42) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeCases.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L53-L53) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeCases.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L57-L57) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeCases.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L59-L59) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeCases.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L63-L63) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L66-L66) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeCases.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L70-L70) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/RepresentativeCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L79-L79) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/SidePanelsCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L92-L92) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/SidePanelsCases.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L100-L100) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L84-L84) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L92-L92) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L129-L129) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:181–181](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L181-L181) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:185–186](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L185-L186) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L190-L190) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L244-L244) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L279-L279) | fake.Replace | False |
+| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L301-L301) | fake.Replace | False |
 
 호출하는 대상과 해석 범위:
 
@@ -427,7 +427,7 @@
 
 ### FieldDeclaration `Checks` · L28–28
 
-[tests/ManualInspection/UiHarness/Program.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L28-L28)
+[tests/ManualInspection/UiHarness/Program.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -448,7 +448,7 @@
 
 ### FieldDeclaration `_output` · L29–29
 
-[tests/ManualInspection/UiHarness/Program.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L29-L29)
+[tests/ManualInspection/UiHarness/Program.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -469,7 +469,7 @@
 
 ### FieldDeclaration `_uiSource` · L30–30
 
-[tests/ManualInspection/UiHarness/Program.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L30-L30)
+[tests/ManualInspection/UiHarness/Program.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -490,7 +490,7 @@
 
 ### FieldDeclaration `_application` · L31–31
 
-[tests/ManualInspection/UiHarness/Program.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L31-L31)
+[tests/ManualInspection/UiHarness/Program.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -511,7 +511,7 @@
 
 ### FieldDeclaration `_failures` · L32–32
 
-[tests/ManualInspection/UiHarness/Program.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L32-L32)
+[tests/ManualInspection/UiHarness/Program.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -526,7 +526,7 @@
 
 ### MethodDeclaration `Main` · L34–165
 
-[tests/ManualInspection/UiHarness/Program.cs:34–165](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L34-L165)
+[tests/ManualInspection/UiHarness/Program.cs:34–165](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L34-L165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1286,7 +1286,7 @@ flowchart TD
 
 ### MethodDeclaration `IntegrationImpact` · L166–236
 
-[tests/ManualInspection/UiHarness/Program.cs:166–236](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L166-L236)
+[tests/ManualInspection/UiHarness/Program.cs:166–236](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L166-L236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1669,7 +1669,7 @@ flowchart TD
 
 ### MethodDeclaration `Rejects` · L237–237
 
-[tests/ManualInspection/UiHarness/Program.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L237-L237)
+[tests/ManualInspection/UiHarness/Program.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L237-L237)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1717,7 +1717,7 @@ flowchart TD
 
 ### MethodDeclaration `SyncLevels` · L238–320
 
-[tests/ManualInspection/UiHarness/Program.cs:238–320](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L238-L320)
+[tests/ManualInspection/UiHarness/Program.cs:238–320](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L238-L320)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2316,7 +2316,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Brush` · L261–261
 
-[tests/ManualInspection/UiHarness/Program.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L261-L261)
+[tests/ManualInspection/UiHarness/Program.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L261-L261)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2353,7 +2353,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadResources` · L321–334
 
-[tests/ManualInspection/UiHarness/Program.cs:321–334](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L321-L334)
+[tests/ManualInspection/UiHarness/Program.cs:321–334](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L321-L334)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2451,7 +2451,7 @@ flowchart TD
 
 ### MethodDeclaration `Snapshot` · L335–349
 
-[tests/ManualInspection/UiHarness/Program.cs:335–349](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L335-L349)
+[tests/ManualInspection/UiHarness/Program.cs:335–349](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L335-L349)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2531,7 +2531,7 @@ flowchart TD
 
 ### MethodDeclaration `ResourceColor` · L350–350
 
-[tests/ManualInspection/UiHarness/Program.cs:350–350](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L350-L350)
+[tests/ManualInspection/UiHarness/Program.cs:350–350](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L350-L350)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2566,7 +2566,7 @@ flowchart TD
 
 ### MethodDeclaration `Render` · L351–355
 
-[tests/ManualInspection/UiHarness/Program.cs:351–355](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L351-L355)
+[tests/ManualInspection/UiHarness/Program.cs:351–355](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L351-L355)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2626,7 +2626,7 @@ flowchart TD
 
 ### MethodDeclaration `Pump` · L356–359
 
-[tests/ManualInspection/UiHarness/Program.cs:356–359](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L356-L359)
+[tests/ManualInspection/UiHarness/Program.cs:356–359](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L356-L359)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2662,7 +2662,7 @@ flowchart TD
 
 ### MethodDeclaration `Private` · L360–360
 
-[tests/ManualInspection/UiHarness/Program.cs:360–360](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L360-L360)
+[tests/ManualInspection/UiHarness/Program.cs:360–360](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L360-L360)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2700,7 +2700,7 @@ flowchart TD
 
 ### MethodDeclaration `Slots` · L361–363
 
-[tests/ManualInspection/UiHarness/Program.cs:361–363](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L361-L363)
+[tests/ManualInspection/UiHarness/Program.cs:361–363](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L361-L363)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2749,7 +2749,7 @@ flowchart TD
 
 ### MethodDeclaration `Field` · L364–364
 
-[tests/ManualInspection/UiHarness/Program.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L364-L364)
+[tests/ManualInspection/UiHarness/Program.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L364-L364)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2783,7 +2783,7 @@ flowchart TD
 
 ### MethodDeclaration `Set` · L365–365
 
-[tests/ManualInspection/UiHarness/Program.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L365-L365)
+[tests/ManualInspection/UiHarness/Program.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L365-L365)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2822,7 +2822,7 @@ flowchart TD
 
 ### MethodDeclaration `Invoke` · L366–366
 
-[tests/ManualInspection/UiHarness/Program.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L366-L366)
+[tests/ManualInspection/UiHarness/Program.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L366-L366)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2861,7 +2861,7 @@ flowchart TD
 
 ### MethodDeclaration `Test` · L367–367
 
-[tests/ManualInspection/UiHarness/Program.cs:367–367](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L367-L367)
+[tests/ManualInspection/UiHarness/Program.cs:367–367](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/Program.cs#L367-L367)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

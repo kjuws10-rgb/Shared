@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | 8d0d11e755fb0cef43a5d832fa7ef1f156bb04942edaffd5f6931a6ca125b1bf |
 | 파일 분류 | code |
 | 원본 크기/행 | 12,522 bytes / 131 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -76,7 +76,7 @@
 
 ### FieldDeclaration `Cases` · L15–15
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L15-L15)
+[tests/ManualInspection/PerformanceHarness/Program.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -97,7 +97,7 @@
 
 ### FieldDeclaration `JsonOptions` · L16–16
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L16-L16)
+[tests/ManualInspection/PerformanceHarness/Program.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -126,7 +126,7 @@
 
 ### FieldDeclaration `ForceCheckpointDue` · L17–17
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L17-L17)
+[tests/ManualInspection/PerformanceHarness/Program.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -141,7 +141,7 @@
 
 ### MethodDeclaration `Main` · L18–26
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:18–26](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L18-L26)
+[tests/ManualInspection/PerformanceHarness/Program.cs:18–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L18-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -207,7 +207,7 @@ flowchart TD
 
 ### MethodDeclaration `Run` · L27–56
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:27–56](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L27-L56)
+[tests/ManualInspection/PerformanceHarness/Program.cs:27–56](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L27-L56)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -342,7 +342,7 @@ flowchart TD
 
 ### MethodDeclaration `RunSize` · L57–78
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:57–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L57-L78)
+[tests/ManualInspection/PerformanceHarness/Program.cs:57–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L57-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -474,7 +474,7 @@ flowchart TD
 
 ### MethodDeclaration `Timed` · L79–88
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:79–88](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L79-L88)
+[tests/ManualInspection/PerformanceHarness/Program.cs:79–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L79-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -562,7 +562,7 @@ flowchart TD
 
 ### MethodDeclaration `Require` · L89–89
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L89-L89)
+[tests/ManualInspection/PerformanceHarness/Program.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L89-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -607,7 +607,7 @@ flowchart TD
 
 ### FieldDeclaration `timer` · L93–93
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L93-L93)
+[tests/ManualInspection/PerformanceHarness/Program.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -622,7 +622,7 @@ flowchart TD
 
 ### FieldDeclaration `pending` · L93–93
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L93-L93)
+[tests/ManualInspection/PerformanceHarness/Program.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -637,7 +637,7 @@ flowchart TD
 
 ### FieldDeclaration `stopped` · L93–93
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L93-L93)
+[tests/ManualInspection/PerformanceHarness/Program.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -652,7 +652,7 @@ flowchart TD
 
 ### FieldDeclaration `last` · L93–93
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L93-L93)
+[tests/ManualInspection/PerformanceHarness/Program.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -667,7 +667,7 @@ flowchart TD
 
 ### FieldDeclaration `gap` · L93–93
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L93-L93)
+[tests/ManualInspection/PerformanceHarness/Program.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -682,7 +682,7 @@ flowchart TD
 
 ### FieldDeclaration `delay` · L93–93
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L93-L93)
+[tests/ManualInspection/PerformanceHarness/Program.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -697,7 +697,7 @@ flowchart TD
 
 ### PropertyDeclaration `MaxGapMs` · L94–94
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L94-L94)
+[tests/ManualInspection/PerformanceHarness/Program.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -712,7 +712,7 @@ flowchart TD
 
 ### PropertyDeclaration `MaxQueueDelayMs` · L94–94
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L94-L94)
+[tests/ManualInspection/PerformanceHarness/Program.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -727,7 +727,7 @@ flowchart TD
 
 ### PropertyDeclaration `Pulses` · L94–94
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L94-L94)
+[tests/ManualInspection/PerformanceHarness/Program.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -742,7 +742,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Pulses` · L94–94
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L94-L94)
+[tests/ManualInspection/PerformanceHarness/Program.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -757,7 +757,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Pulses` · L94–94
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L94-L94)
+[tests/ManualInspection/PerformanceHarness/Program.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -778,7 +778,7 @@ flowchart TD
 
 ### MethodDeclaration `Ms` · L95–95
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L95-L95)
+[tests/ManualInspection/PerformanceHarness/Program.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L95-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -799,7 +799,7 @@ flowchart TD
 
 ### MethodDeclaration `Start` · L96–96
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L96-L96)
+[tests/ManualInspection/PerformanceHarness/Program.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L96-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -832,7 +832,7 @@ flowchart TD
 
 ### MethodDeclaration `Queue` · L97–102
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:97–102](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L97-L102)
+[tests/ManualInspection/PerformanceHarness/Program.cs:97–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L97-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -898,7 +898,7 @@ flowchart TD
 
 ### MethodDeclaration `Finish` · L103–103
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L103-L103)
+[tests/ManualInspection/PerformanceHarness/Program.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L103-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -935,7 +935,7 @@ flowchart TD
 
 ### MethodDeclaration `Dispose` · L104–104
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L104-L104)
+[tests/ManualInspection/PerformanceHarness/Program.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L104-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -963,7 +963,7 @@ flowchart TD
 
 ### FieldDeclaration `source` · L108–108
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L108-L108)
+[tests/ManualInspection/PerformanceHarness/Program.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L108-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -978,7 +978,7 @@ flowchart TD
 
 ### FieldDeclaration `CurrentChecks` · L108–108
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L108-L108)
+[tests/ManualInspection/PerformanceHarness/Program.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L108-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -993,7 +993,7 @@ flowchart TD
 
 ### FieldDeclaration `Measures` · L108–108
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L108-L108)
+[tests/ManualInspection/PerformanceHarness/Program.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L108-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1008,7 +1008,7 @@ flowchart TD
 
 ### FieldDeclaration `MotionCalls` · L108–108
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L108-L108)
+[tests/ManualInspection/PerformanceHarness/Program.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L108-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1023,7 +1023,7 @@ flowchart TD
 
 ### FieldDeclaration `Saves` · L108–108
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L108-L108)
+[tests/ManualInspection/PerformanceHarness/Program.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L108-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1038,7 +1038,7 @@ flowchart TD
 
 ### FieldDeclaration `BeforeReturn` · L109–109
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L109-L109)
+[tests/ManualInspection/PerformanceHarness/Program.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L109-L109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1053,7 +1053,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L110–116
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:110–116](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L110-L116)
+[tests/ManualInspection/PerformanceHarness/Program.cs:110–116](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L110-L116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1124,7 +1124,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsSimulation` · L117–117
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L117-L117)
+[tests/ManualInspection/PerformanceHarness/Program.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L117-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1139,7 +1139,7 @@ flowchart TD
 
 ### PropertyDeclaration `StateDirectory` · L117–117
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L117-L117)
+[tests/ManualInspection/PerformanceHarness/Program.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L117-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1154,7 +1154,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_StateDirectory` · L117–117
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L117-L117)
+[tests/ManualInspection/PerformanceHarness/Program.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L117-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1169,7 +1169,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadAsync` · L118–118
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L118-L118)
+[tests/ManualInspection/PerformanceHarness/Program.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L118-L118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1207,7 +1207,7 @@ flowchart TD
 
 ### MethodDeclaration `EnsureCurrentAsync` · L119–119
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L119-L119)
+[tests/ManualInspection/PerformanceHarness/Program.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L119-L119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1246,7 +1246,7 @@ flowchart TD
 
 ### MethodDeclaration `GuardOperation` · L120–120
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L120-L120)
+[tests/ManualInspection/PerformanceHarness/Program.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L120-L120)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1261,7 +1261,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecutePointAsync` · L121–126
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:121–126](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L121-L126)
+[tests/ManualInspection/PerformanceHarness/Program.cs:121–126](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L121-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1328,7 +1328,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFlyingAsync` · L127–127
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L127-L127)
+[tests/ManualInspection/PerformanceHarness/Program.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L127-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1366,7 +1366,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveAsync` · L128–128
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L128-L128)
+[tests/ManualInspection/PerformanceHarness/Program.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L128-L128)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1405,7 +1405,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L129–129
 
-[tests/ManualInspection/PerformanceHarness/Program.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L129-L129)
+[tests/ManualInspection/PerformanceHarness/Program.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L129-L129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

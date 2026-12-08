@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | 2e2845eaeefb78debf2e3eae3e71ae7a8dab3a2001a77c93678fa69dc5662008 |
 | 파일 분류 | code |
 | 원본 크기/행 | 19,683 bytes / 328 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -106,7 +106,7 @@
 
 ### FieldDeclaration `CountKey` · L12–12
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L12-L12)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -127,7 +127,7 @@
 
 ### MethodDeclaration `Key` · L13–13
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L13-L13)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -147,26 +147,26 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L44-L44) | Key | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L104-L104) | Key | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L105-L105) | Key | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L106-L106) | Key | False |
-| [Drilling.Common/Station/CStationProcess.cs:6276–6276](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Station/CStationProcess.cs#L6276-L6276) | CZeroDefenceRecipePlan.Key | False |
-| [Drilling.Common/Station/CStationProcess.cs:6276–6276](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Station/CStationProcess.cs#L6276-L6276) | CZeroDefenceRecipePlan.Key | False |
-| [Drilling.Common/Station/CStationProcess.cs:6276–6276](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Station/CStationProcess.cs#L6276-L6276) | CZeroDefenceRecipePlan.Key | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4459–4459](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4459-L4459) | CZeroDefenceRecipePlan.Key | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4460–4460](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4460-L4460) | CZeroDefenceRecipePlan.Key | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4461–4461](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4461-L4461) | CZeroDefenceRecipePlan.Key | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4570–4570](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4570-L4570) | CZeroDefenceRecipePlan.Key | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4570–4570](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4570-L4570) | CZeroDefenceRecipePlan.Key | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4570–4570](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4570-L4570) | CZeroDefenceRecipePlan.Key | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4656–4656](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4656-L4656) | CZeroDefenceRecipePlan.Key | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L44-L44) | Key | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L104-L104) | Key | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L105-L105) | Key | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L106-L106) | Key | False |
+| [Drilling.Common/Station/CStationProcess.cs:6299–6299](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6299-L6299) | CZeroDefenceRecipePlan.Key | False |
+| [Drilling.Common/Station/CStationProcess.cs:6299–6299](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6299-L6299) | CZeroDefenceRecipePlan.Key | False |
+| [Drilling.Common/Station/CStationProcess.cs:6299–6299](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6299-L6299) | CZeroDefenceRecipePlan.Key | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4459–4459](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4459-L4459) | CZeroDefenceRecipePlan.Key | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4460–4460](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4460-L4460) | CZeroDefenceRecipePlan.Key | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4461–4461](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4461-L4461) | CZeroDefenceRecipePlan.Key | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4570–4570](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4570-L4570) | CZeroDefenceRecipePlan.Key | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4570–4570](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4570-L4570) | CZeroDefenceRecipePlan.Key | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4570–4570](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4570-L4570) | CZeroDefenceRecipePlan.Key | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4656–4656](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4656-L4656) | CZeroDefenceRecipePlan.Key | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### FieldDeclaration `_mask` · L14–14
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L14-L14)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -181,7 +181,7 @@
 
 ### FieldDeclaration `_shots` · L15–15
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L15-L15)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -196,7 +196,7 @@
 
 ### FieldDeclaration `_beamPosition` · L16–16
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L16-L16)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -211,7 +211,7 @@
 
 ### FieldDeclaration `_alignKeyMargins` · L17–17
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L17-L17)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -226,7 +226,7 @@
 
 ### ConstructorDeclaration `.ctor` · L18–37
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:18–37](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L18-L37)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:18–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L18-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -246,10 +246,10 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L271-L271) | new CZeroDefenceRecipePlan | False |
-| [Drilling.Common/Station/CStationProcess.cs:6264–6264](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Station/CStationProcess.cs#L6264-L6264) | new CZeroDefenceRecipePlan | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:3209–3209](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L3209-L3209) | new CZeroDefenceRecipePlan | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4445–4445](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4445-L4445) | new | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L271-L271) | new CZeroDefenceRecipePlan | False |
+| [Drilling.Common/Station/CStationProcess.cs:6287–6287](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6287-L6287) | new CZeroDefenceRecipePlan | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:3209–3209](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L3209-L3209) | new CZeroDefenceRecipePlan | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4445–4445](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4445-L4445) | new | False |
 
 호출하는 대상과 해석 범위:
 
@@ -263,7 +263,7 @@
 | 26 | CShotCoordinatePlanBuilder.Build | resolved | Drilling.Common.Recipe.ST_SHOT_COORDINATE_PLAN Drilling.Common.Recipe.CShotCoordinatePlanBuilder.Build(System.Collections.Generic.IReadOnlyDictionary<string, string>) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:11 |
 | 27 | Plan.Shots.ToDictionary | resolved | System.Collections.Generic.Dictionary<(int CellNo, int CellShotNo), Drilling.Common.Recipe.ST_HEAD_SHOT_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Recipe.ST_HEAD_SHOT_POINT>.ToDictionary<Drilling.Common.Recipe.ST_HEAD_SHOT_POINT, (int CellNo, int CellShotNo)>(System.Func<Drilling.Common.Recipe.ST_HEAD_SHOT_POINT, (int CellNo, int CellShotNo)>) |
 | 28 | CRecipeShotMaskingPlan.Build | resolved | Drilling.Common.Recipe.CRecipeShotMaskingPlan Drilling.Common.Recipe.CRecipeShotMaskingPlan.Build(System.Collections.Generic.IReadOnlyDictionary<string, string>) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:836 |
-| 29 | ST_REVIEW_MOTION_PARAMETERS.Read | resolved | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Review/CReviewManager.cs:4546 |
+| 29 | ST_REVIEW_MOTION_PARAMETERS.Read | resolved | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Review/CReviewManager.cs:4549 |
 | 30 | CAlignKeyMarginSettings.Read | resolved | Drilling.Common.Managers.ST_ALIGN_KEY_MARGINS Drilling.Common.Managers.CAlignKeyMarginSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Managers/CAlignKeyMarginSettings.cs:15 |
 | 31 | new | resolved | Drilling.Common.Review.ST_ZERO_DEFENCE_TIMING_PROFILE.ST_ZERO_DEFENCE_TIMING_PROFILE(double, double, double, double, double) · Drilling.Common/Review/CZeroDefenceRecipePlan.cs:134 |
 | 31 | Read | resolved | double Drilling.Common.Review.CZeroDefenceRecipePlan.Read(string, double) · Drilling.Common/Review/CZeroDefenceRecipePlan.cs:55 |
@@ -328,7 +328,7 @@ flowchart TD
 
 ### PropertyDeclaration `Recipe` · L39–39
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L39-L39)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -343,7 +343,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Recipe` · L39–39
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L39-L39)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -358,7 +358,7 @@ flowchart TD
 
 ### PropertyDeclaration `Parameters` · L40–40
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L40-L40)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L40-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -373,7 +373,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Parameters` · L40–40
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L40-L40)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L40-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -388,7 +388,7 @@ flowchart TD
 
 ### PropertyDeclaration `Plan` · L41–41
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L41-L41)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L41-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -403,7 +403,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Plan` · L41–41
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L41-L41)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L41-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -418,7 +418,7 @@ flowchart TD
 
 ### PropertyDeclaration `Profile` · L42–42
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L42-L42)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L42-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -433,7 +433,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Profile` · L42–42
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L42-L42)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L42-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -448,7 +448,7 @@ flowchart TD
 
 ### PropertyDeclaration `Count` · L43–43
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L43-L43)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L43-L43)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -475,7 +475,7 @@ flowchart TD
 
 ### PropertyDeclaration `HasSelections` · L44–44
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L44-L44)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L44-L44)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -510,7 +510,7 @@ flowchart TD
 
 ### MethodDeclaration `Int` · L46–53
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:46–53](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L46-L53)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:46–53](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L46-L53)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -530,14 +530,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L43-L43) | Int | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L44-L44) | Int | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L104-L104) | Int | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L105-L105) | Int | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L106-L106) | Int | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4459–4459](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4459-L4459) | _plan.Int | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4460–4460](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4460-L4460) | _plan.Int | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4461–4461](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4461-L4461) | _plan.Int | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L43-L43) | Int | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L44-L44) | Int | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L104-L104) | Int | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L105-L105) | Int | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L106-L106) | Int | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4459–4459](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4459-L4459) | _plan.Int | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4460–4460](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4460-L4460) | _plan.Int | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4461–4461](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4461-L4461) | _plan.Int | False |
 
 호출하는 대상과 해석 범위:
 
@@ -575,7 +575,7 @@ flowchart TD
 
 ### MethodDeclaration `Read` · L55–62
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:55–62](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L55-L62)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:55–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L55-L62)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -595,17 +595,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L31-L31) | Read | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L31-L31) | Read | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L31-L31) | Read | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L73-L73) | Read | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L74-L74) | Read | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L77-L77) | Read | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L77-L77) | Read | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L80-L80) | Read | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L81-L81) | Read | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L84-L84) | Read | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L84-L84) | Read | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L31-L31) | Read | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L31-L31) | Read | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L31-L31) | Read | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L73-L73) | Read | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L74-L74) | Read | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L77-L77) | Read | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L77-L77) | Read | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L80-L80) | Read | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L81-L81) | Read | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L84-L84) | Read | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L84-L84) | Read | False |
 
 호출하는 대상과 해석 범위:
 
@@ -645,7 +645,7 @@ flowchart TD
 
 ### MethodDeclaration `CanProcess` · L64–64
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L64-L64)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L64-L64)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -664,8 +664,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L70-L70) | CanProcess | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4540–4540](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4540-L4540) | _plan!.CanProcess | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L70-L70) | CanProcess | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4540–4540](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4540-L4540) | _plan!.CanProcess | False |
 
 호출하는 대상과 해석 범위:
 
@@ -683,7 +683,7 @@ flowchart TD
 
 ### MethodDeclaration `Mask` · L65–65
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L65-L65)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L65-L65)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -702,8 +702,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4611–4611](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4611-L4611) | _plan.Mask | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4739–4739](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4739-L4739) | _plan.Mask | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4611–4611](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4611-L4611) | _plan.Mask | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4739–4739](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4739-L4739) | _plan.Mask | False |
 
 호출하는 대상과 해석 범위:
 
@@ -721,7 +721,7 @@ flowchart TD
 
 ### MethodDeclaration `GetPoint` · L66–97
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:66–97](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L66-L97)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:66–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L66-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -743,11 +743,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L111-L111) | GetPoint | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4466–4466](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4466-L4466) | _plan.GetPoint | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4562–4562](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4562-L4562) | _plan.GetPoint | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4624–4624](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4624-L4624) | _plan.GetPoint | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4769–4769](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4769-L4769) | _plan.GetPoint | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L111-L111) | GetPoint | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4466–4466](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4466-L4466) | _plan.GetPoint | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4562–4562](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4562-L4562) | _plan.GetPoint | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4624–4624](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4624-L4624) | _plan.GetPoint | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4769–4769](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4769-L4769) | _plan.GetPoint | False |
 
 호출하는 대상과 해석 범위:
 
@@ -758,7 +758,7 @@ flowchart TD
 | 70 | CanProcess | resolved | bool Drilling.Common.Review.CZeroDefenceRecipePlan.CanProcess(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT) · Drilling.Common/Review/CZeroDefenceRecipePlan.cs:64 |
 | 71 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 72 | _beamPosition | resolved · 동적 구현 선택 가능 | Drilling.Common.Review.ST_REVIEW_BEAM_POSITION System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, int, Drilling.Common.Review.ST_REVIEW_BEAM_POSITION>.Invoke(Drilling.Common.Review.ST_REVIEW_PLAN_POINT, int) |
-| 72 | new | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT.ST_REVIEW_PLAN_POINT(int, string, int, int, int, int, int, bool, double, double, double, double, double, double, Drilling.Common.Review.EN_REVIEW_POINT_STATE, string) · Drilling.Common/Review/CReviewManager.cs:4038 |
+| 72 | new | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT.ST_REVIEW_PLAN_POINT(int, string, int, int, int, int, int, bool, double, double, double, double, double, double, Drilling.Common.Review.EN_REVIEW_POINT_STATE, string) · Drilling.Common/Review/CReviewManager.cs:4041 |
 | 73 | Read | resolved | double Drilling.Common.Review.CZeroDefenceRecipePlan.Read(string, double) · Drilling.Common/Review/CZeroDefenceRecipePlan.cs:55 |
 | 74 | Read | resolved | double Drilling.Common.Review.CZeroDefenceRecipePlan.Read(string, double) · Drilling.Common/Review/CZeroDefenceRecipePlan.cs:55 |
 | 75 | double.IsFinite | resolved | bool double.IsFinite(double) |
@@ -853,7 +853,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadSelections` · L99–115
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:99–115](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L99-L115)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:99–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L99-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -872,9 +872,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L125-L125) | ReadSelections | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L278-L278) | source.ReadSelections | False |
-| [Drilling.Common/Station/CStationProcess.cs:6267–6267](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Station/CStationProcess.cs#L6267-L6267) | checkedPlan.ReadSelections | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L125-L125) | ReadSelections | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L278-L278) | source.ReadSelections | False |
+| [Drilling.Common/Station/CStationProcess.cs:6290–6290](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6290-L6290) | checkedPlan.ReadSelections | False |
 
 호출하는 대상과 해석 범위:
 
@@ -938,7 +938,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateForSave` · L117–131
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:117–131](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L117-L131)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:117–131](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L117-L131)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -951,7 +951,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:3209–3209](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L3209-L3209) | new CZeroDefenceRecipePlan(new("DRAFT", "DRAFT", parameters, []), settings).ValidateForSave | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:3209–3209](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L3209-L3209) | new CZeroDefenceRecipePlan(new("DRAFT", "DRAFT", parameters, []), settings).ValidateForSave | False |
 
 호출하는 대상과 해석 범위:
 
@@ -994,7 +994,7 @@ flowchart TD
 
 ### PropertyDeclaration `StageStroke` · L138–138
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L138-L138)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L138-L138)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1009,7 +1009,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_StageStroke` · L138–138
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L138-L138)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L138-L138)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1024,7 +1024,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_StageStroke` · L138–138
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L138-L138)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L138-L138)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1045,7 +1045,7 @@ flowchart TD
 
 ### PropertyDeclaration `StageAcceleration` · L139–139
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L139-L139)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L139-L139)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1060,7 +1060,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_StageAcceleration` · L139–139
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L139-L139)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L139-L139)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1075,7 +1075,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_StageAcceleration` · L139–139
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L139-L139)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L139-L139)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1096,7 +1096,7 @@ flowchart TD
 
 ### PropertyDeclaration `SettleSeconds` · L140–140
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L140-L140)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L140-L140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1111,7 +1111,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SettleSeconds` · L140–140
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L140-L140)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L140-L140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1126,7 +1126,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_SettleSeconds` · L140–140
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L140-L140)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L140-L140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1147,7 +1147,7 @@ flowchart TD
 
 ### PropertyDeclaration `ArrivalMarginSeconds` · L141–141
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L141-L141)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L141-L141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1162,7 +1162,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ArrivalMarginSeconds` · L141–141
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L141-L141)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L141-L141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1177,7 +1177,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ArrivalMarginSeconds` · L141–141
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L141-L141)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L141-L141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1198,7 +1198,7 @@ flowchart TD
 
 ### PropertyDeclaration `FramesPerSecond` · L142–142
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L142-L142)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L142-L142)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1213,7 +1213,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_FramesPerSecond` · L142–142
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L142-L142)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L142-L142)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1228,7 +1228,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_FramesPerSecond` · L142–142
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L142-L142)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L142-L142)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1249,7 +1249,7 @@ flowchart TD
 
 ### PropertyDeclaration `ExposureSeconds` · L143–143
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L143-L143)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L143-L143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1264,7 +1264,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ExposureSeconds` · L143–143
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L143-L143)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L143-L143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1279,7 +1279,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ExposureSeconds` · L143–143
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L143-L143)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L143-L143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1300,7 +1300,7 @@ flowchart TD
 
 ### PropertyDeclaration `MarginSeconds` · L161–161
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L161-L161)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L161-L161)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1315,7 +1315,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsValid` · L166–166
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L166-L166)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L166-L166)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1330,7 +1330,7 @@ flowchart TD
 
 ### PropertyDeclaration `Message` · L167–167
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L167-L167)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L167-L167)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1359,7 +1359,7 @@ flowchart TD
 
 ### MethodDeclaration `Validate` · L173–234
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:173–234](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L173-L234)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:173–234](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L173-L234)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1380,13 +1380,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L125-L125) | CZeroDefenceTiming.Validate | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L279-L279) | CZeroDefenceTiming.Validate | False |
-| [Drilling.Common/Station/CStationProcess.cs:6268–6268](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Station/CStationProcess.cs#L6268-L6268) | CZeroDefenceTiming.Validate | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4493–4493](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4493-L4493) | CZeroDefenceTiming.Validate | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4585–4585](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4585-L4585) | CZeroDefenceTiming.Validate | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4678–4678](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4678-L4678) | CZeroDefenceTiming.Validate | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4694–4694](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4694-L4694) | CZeroDefenceTiming.Validate | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L125-L125) | CZeroDefenceTiming.Validate | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L279-L279) | CZeroDefenceTiming.Validate | False |
+| [Drilling.Common/Station/CStationProcess.cs:6291–6291](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6291-L6291) | CZeroDefenceTiming.Validate | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4493–4493](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4493-L4493) | CZeroDefenceTiming.Validate | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4585–4585](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4585-L4585) | CZeroDefenceTiming.Validate | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4678–4678](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4678-L4678) | CZeroDefenceTiming.Validate | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:4694–4694](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L4694-L4694) | CZeroDefenceTiming.Validate | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1417,17 +1417,17 @@ flowchart TD
 | 185 | double.IsFinite | resolved | bool double.IsFinite(double) |
 | 186 | new | resolved | Drilling.Common.Review.ST_ZERO_DEFENCE_TIMING_RESULT.ST_ZERO_DEFENCE_TIMING_RESULT(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_ZERO_DEFENCE_TIMING_ISSUE>, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_ZERO_DEFENCE_TRANSITION>) · Drilling.Common/Review/CZeroDefenceRecipePlan.cs:164 |
 | 186 | new | resolved | Drilling.Common.Review.ST_ZERO_DEFENCE_TIMING_ISSUE.ST_ZERO_DEFENCE_TIMING_ISSUE(int, int, int, string, double, double) · Drilling.Common/Review/CZeroDefenceRecipePlan.cs:158 |
-| 187 | new CTrapezoidalMotion | resolved | Drilling.Common.Motion.CTrapezoidalMotion.CTrapezoidalMotion(double, double, double, double?) · Drilling.Common/Motion/CMotionManager.cs:1752 |
-| 188 | new CTrapezoidalMotion | resolved | Drilling.Common.Motion.CTrapezoidalMotion.CTrapezoidalMotion(double, double, double, double?) · Drilling.Common/Motion/CMotionManager.cs:1752 |
+| 187 | new CTrapezoidalMotion | resolved | Drilling.Common.Motion.CTrapezoidalMotion.CTrapezoidalMotion(double, double, double, double?) · Drilling.Common/Motion/CMotionManager.cs:1770 |
+| 188 | new CTrapezoidalMotion | resolved | Drilling.Common.Motion.CTrapezoidalMotion.CTrapezoidalMotion(double, double, double, double?) · Drilling.Common/Motion/CMotionManager.cs:1770 |
 | 189 | new List<(ST_ZERO_DEFENCE_POINT Point, double Time)> | resolved | System.Collections.Generic.List<(Drilling.Common.Review.ST_ZERO_DEFENCE_POINT Point, double Time)>.List() |
 | 194 | double.IsFinite | resolved | bool double.IsFinite(double) |
 | 194 | double.IsFinite | resolved | bool double.IsFinite(double) |
 | 196 | issues.Add | resolved | void System.Collections.Generic.List<Drilling.Common.Review.ST_ZERO_DEFENCE_TIMING_ISSUE>.Add(Drilling.Common.Review.ST_ZERO_DEFENCE_TIMING_ISSUE) |
 | 196 | new | resolved | Drilling.Common.Review.ST_ZERO_DEFENCE_TIMING_ISSUE.ST_ZERO_DEFENCE_TIMING_ISSUE(int, int, int, string, double, double) · Drilling.Common/Review/CZeroDefenceRecipePlan.cs:158 |
-| 200 | stage.TimeAt | resolved | double Drilling.Common.Motion.CTrapezoidalMotion.TimeAt(double) · Drilling.Common/Motion/CMotionManager.cs:1780 |
+| 200 | stage.TimeAt | resolved | double Drilling.Common.Motion.CTrapezoidalMotion.TimeAt(double) · Drilling.Common/Motion/CMotionManager.cs:1798 |
 | 201 | double.IsFinite | resolved | bool double.IsFinite(double) |
 | 201 | double.IsFinite | resolved | bool double.IsFinite(double) |
-| 201 | stage.TimeAt | resolved | double Drilling.Common.Motion.CTrapezoidalMotion.TimeAt(double) · Drilling.Common/Motion/CMotionManager.cs:1780 |
+| 201 | stage.TimeAt | resolved | double Drilling.Common.Motion.CTrapezoidalMotion.TimeAt(double) · Drilling.Common/Motion/CMotionManager.cs:1798 |
 | 203 | issues.Add | resolved | void System.Collections.Generic.List<Drilling.Common.Review.ST_ZERO_DEFENCE_TIMING_ISSUE>.Add(Drilling.Common.Review.ST_ZERO_DEFENCE_TIMING_ISSUE) |
 | 203 | new | resolved | Drilling.Common.Review.ST_ZERO_DEFENCE_TIMING_ISSUE.ST_ZERO_DEFENCE_TIMING_ISSUE(int, int, int, string, double, double) · Drilling.Common/Review/CZeroDefenceRecipePlan.cs:158 |
 | 207 | samples.Add | resolved | void System.Collections.Generic.List<(Drilling.Common.Review.ST_ZERO_DEFENCE_POINT Point, double Time)>.Add((Drilling.Common.Review.ST_ZERO_DEFENCE_POINT Point, double Time)) |
@@ -1435,7 +1435,7 @@ flowchart TD
 | 212 | group.OrderBy(s => s.Time).ThenBy(s => s.Point.HeadNo).ToArray | resolved | (Drilling.Common.Review.ST_ZERO_DEFENCE_POINT Point, double Time)[] System.Collections.Generic.IEnumerable<(Drilling.Common.Review.ST_ZERO_DEFENCE_POINT Point, double Time)>.ToArray<(Drilling.Common.Review.ST_ZERO_DEFENCE_POINT Point, double Time)>() |
 | 212 | group.OrderBy(s => s.Time).ThenBy | resolved | System.Linq.IOrderedEnumerable<(Drilling.Common.Review.ST_ZERO_DEFENCE_POINT Point, double Time)> System.Linq.IOrderedEnumerable<(Drilling.Common.Review.ST_ZERO_DEFENCE_POINT Point, double Time)>.ThenBy<(Drilling.Common.Review.ST_ZERO_DEFENCE_POINT Point, double Time), int>(System.Func<(Drilling.Common.Review.ST_ZERO_DEFENCE_POINT Point, double Time), int>) |
 | 212 | group.OrderBy | resolved | System.Linq.IOrderedEnumerable<(Drilling.Common.Review.ST_ZERO_DEFENCE_POINT Point, double Time)> System.Collections.Generic.IEnumerable<(Drilling.Common.Review.ST_ZERO_DEFENCE_POINT Point, double Time)>.OrderBy<(Drilling.Common.Review.ST_ZERO_DEFENCE_POINT Point, double Time), double>(System.Func<(Drilling.Common.Review.ST_ZERO_DEFENCE_POINT Point, double Time), double>) |
-| 217 | new CTrapezoidalMotion | resolved | Drilling.Common.Motion.CTrapezoidalMotion.CTrapezoidalMotion(double, double, double, double?) · Drilling.Common/Motion/CMotionManager.cs:1752 |
+| 217 | new CTrapezoidalMotion | resolved | Drilling.Common.Motion.CTrapezoidalMotion.CTrapezoidalMotion(double, double, double, double?) · Drilling.Common/Motion/CMotionManager.cs:1770 |
 | 217 | Math.Abs | resolved | double System.Math.Abs(double) |
 | 219 | Math.Max | resolved | double System.Math.Max(double, double) |
 | 220 | transitions.Add | resolved | void System.Collections.Generic.List<Drilling.Common.Review.ST_ZERO_DEFENCE_TRANSITION>.Add(Drilling.Common.Review.ST_ZERO_DEFENCE_TRANSITION) |
@@ -1578,7 +1578,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Positive` · L182–182
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:182–182](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L182-L182)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:182–182](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L182-L182)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1597,11 +1597,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L183-L183) | Positive | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L183-L183) | Positive | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L183-L183) | Positive | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L183-L183) | Positive | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L183-L183) | Positive | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L183-L183) | Positive | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L183-L183) | Positive | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L183-L183) | Positive | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L183-L183) | Positive | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L183-L183) | Positive | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1619,7 +1619,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsNg` · L250–250
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L250-L250)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L250-L250)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1634,7 +1634,7 @@ flowchart TD
 
 ### PropertyDeclaration `Plan` · L255–255
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L255-L255)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L255-L255)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1649,7 +1649,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Plan` · L255–255
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L255-L255)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L255-L255)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1664,7 +1664,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_Plan` · L255–255
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L255-L255)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L255-L255)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1685,7 +1685,7 @@ flowchart TD
 
 ### PropertyDeclaration `ResultSavedAt` · L256–256
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L256-L256)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L256-L256)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1700,7 +1700,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ResultSavedAt` · L256–256
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L256-L256)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L256-L256)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1715,7 +1715,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ResultSavedAt` · L256–256
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L256-L256)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L256-L256)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1736,7 +1736,7 @@ flowchart TD
 
 ### PropertyDeclaration `FollowUpRequested` · L257–257
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L257-L257)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L257-L257)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1751,7 +1751,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_FollowUpRequested` · L257–257
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L257-L257)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L257-L257)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1766,7 +1766,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_FollowUpRequested` · L257–257
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L257-L257)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L257-L257)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1787,7 +1787,7 @@ flowchart TD
 
 ### PropertyDeclaration `FollowUpCompleted` · L258–258
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L258-L258)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L258-L258)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1802,7 +1802,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_FollowUpCompleted` · L258–258
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L258-L258)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L258-L258)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1817,7 +1817,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_FollowUpCompleted` · L258–258
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L258-L258)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L258-L258)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1838,7 +1838,7 @@ flowchart TD
 
 ### PropertyDeclaration `Judge` · L259–259
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L259-L259)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L259-L259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1867,7 +1867,7 @@ flowchart TD
 
 ### MethodDeclaration `Build` · L266–326
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:266–326](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L266-L326)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:266–326](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L266-L326)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1888,16 +1888,16 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4294–4294](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Station/CStationProcess.cs#L4294-L4294) | CZeroLineCyclePlan.Build | False |
+| [Drilling.Common/Station/CStationProcess.cs:4292–4292](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4292-L4292) | CZeroLineCyclePlan.Build | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 268 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Managers/CSettingManager.cs:206 |
+| 268 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Managers/CSettingManager.cs:209 |
 | 271 | new CZeroDefenceRecipePlan | resolved | Drilling.Common.Review.CZeroDefenceRecipePlan.CZeroDefenceRecipePlan(Drilling.Common.Managers.ST_RECIPE_DEFINITION, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Review/CZeroDefenceRecipePlan.cs:18 |
 | 272 | CInterLockManager.EvaluateHeadUse(source.Parameters).Any | resolved | bool System.Collections.Generic.IEnumerable<Drilling.Common.InterLock.ST_INTERLOCK_ITEM>.Any<Drilling.Common.InterLock.ST_INTERLOCK_ITEM>(System.Func<Drilling.Common.InterLock.ST_INTERLOCK_ITEM, bool>) |
-| 272 | CInterLockManager.EvaluateHeadUse | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.InterLock.ST_INTERLOCK_ITEM> Drilling.Common.InterLock.CInterLockManager.EvaluateHeadUse(System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.Common/InterLock/CInterLockManager.cs:110 |
+| 272 | CInterLockManager.EvaluateHeadUse | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.InterLock.ST_INTERLOCK_ITEM> Drilling.Common.InterLock.CInterLockManager.EvaluateHeadUse(System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.Common/InterLock/CInterLockManager.cs:112 |
 | 273 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 275 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 277 | Math.Clamp | resolved | int System.Math.Clamp(int, int, int) |
@@ -1911,8 +1911,8 @@ flowchart TD
 | 283 | source.Plan.Shots.ToDictionary | resolved | System.Collections.Generic.Dictionary<(int CellNo, int CellShotNo), Drilling.Common.Recipe.ST_HEAD_SHOT_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Recipe.ST_HEAD_SHOT_POINT>.ToDictionary<Drilling.Common.Recipe.ST_HEAD_SHOT_POINT, (int CellNo, int CellShotNo)>(System.Func<Drilling.Common.Recipe.ST_HEAD_SHOT_POINT, (int CellNo, int CellShotNo)>) |
 | 284 | points.Select((point, index) => { var shot = shots[(point.CellNo, point.ShotNo)]; return new ST_REVIEW_PLAN_POINT( index + 1, point.ShotKey, point.HeadNo, point.CellNo, point.ShotNo, shot.GroupCountX, shot.GroupCountY, true, shot.DesignX, shot.DesignY, point.ReviewX, point.StageY, 0, 0, EN_REVIEW_POINT_STATE.Ready, "WAIT" ) { BeamNo = point.BeamNo … | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT[] System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.ToArray<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>() |
 | 284 | points.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_ZERO_DEFENCE_POINT>.Select<Drilling.Common.Review.ST_ZERO_DEFENCE_POINT, Drilling.Common.Review.ST_REVIEW_PLAN_POINT>(System.Func<Drilling.Common.Review.ST_ZERO_DEFENCE_POINT, int, Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) |
-| 287 | new ST_REVIEW_PLAN_POINT | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT.ST_REVIEW_PLAN_POINT(int, string, int, int, int, int, int, bool, double, double, double, double, double, double, Drilling.Common.Review.EN_REVIEW_POINT_STATE, string) · Drilling.Common/Review/CReviewManager.cs:4038 |
-| 309 | new ST_REVIEW_PLAN | resolved | Drilling.Common.Review.ST_REVIEW_PLAN.ST_REVIEW_PLAN(string, int, double, double, Drilling.Common.Review.EN_VISION_FLIP_TYPE, System.DateTimeOffset, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) · Drilling.Common/Review/CReviewManager.cs:4136 |
+| 287 | new ST_REVIEW_PLAN_POINT | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT.ST_REVIEW_PLAN_POINT(int, string, int, int, int, int, int, bool, double, double, double, double, double, double, Drilling.Common.Review.EN_REVIEW_POINT_STATE, string) · Drilling.Common/Review/CReviewManager.cs:4041 |
+| 309 | new ST_REVIEW_PLAN | resolved | Drilling.Common.Review.ST_REVIEW_PLAN.ST_REVIEW_PLAN(string, int, double, double, Drilling.Common.Review.EN_VISION_FLIP_TYPE, System.DateTimeOffset, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) · Drilling.Common/Review/CReviewManager.cs:4139 |
 | 311 | targets.Select(p => p.CellNo).Distinct().Count | resolved | int System.Collections.Generic.IEnumerable<int>.Count<int>() |
 | 311 | targets.Select(p => p.CellNo).Distinct | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Distinct<int>() |
 | 311 | targets.Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Select<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, int>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, int>) |
@@ -2016,7 +2016,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Tolerance` · L319–325
 
-[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:319–325](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L319-L325)
+[Drilling.Common/Review/CZeroDefenceRecipePlan.cs:319–325](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L319-L325)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2035,8 +2035,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:312–312](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L312-L312) | Tolerance | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:313–313](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L313-L313) | Tolerance | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:312–312](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L312-L312) | Tolerance | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:313–313](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L313-L313) | Tolerance | False |
 
 호출하는 대상과 해석 범위:
 

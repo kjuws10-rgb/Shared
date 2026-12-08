@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | 7ee454661d0a5fd8db65ae8b34cb2b38f0dd5ffa7ecb1e31c9d2932a32e0cf66 |
 | 파일 분류 | code |
 | 원본 크기/행 | 18,102 bytes / 159 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/SidePanelsCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/SidePanelsCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -41,7 +41,7 @@
 
 ### MethodDeclaration `SidePanels` · L12–27
 
-[tests/ManualInspection/UiHarness/SidePanelsCases.cs:12–27](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L12-L27)
+[tests/ManualInspection/UiHarness/SidePanelsCases.cs:12–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L12-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -122,7 +122,7 @@ flowchart TD
 
 ### MethodDeclaration `RunSidePanelLayoutChecks` · L29–120
 
-[tests/ManualInspection/UiHarness/SidePanelsCases.cs:29–120](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L29-L120)
+[tests/ManualInspection/UiHarness/SidePanelsCases.cs:29–120](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L29-L120)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -684,7 +684,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Named` · L38–38
 
-[tests/ManualInspection/UiHarness/SidePanelsCases.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L38-L38)
+[tests/ManualInspection/UiHarness/SidePanelsCases.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -717,7 +717,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Choose` · L39–39
 
-[tests/ManualInspection/UiHarness/SidePanelsCases.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L39-L39)
+[tests/ManualInspection/UiHarness/SidePanelsCases.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -754,7 +754,7 @@ flowchart TD
 
 ### LocalFunctionStatement `OpenBoth` · L40–40
 
-[tests/ManualInspection/UiHarness/SidePanelsCases.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L40-L40)
+[tests/ManualInspection/UiHarness/SidePanelsCases.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L40-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -787,7 +787,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Fits` · L41–47
 
-[tests/ManualInspection/UiHarness/SidePanelsCases.cs:41–47](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L41-L47)
+[tests/ManualInspection/UiHarness/SidePanelsCases.cs:41–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L41-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -847,7 +847,7 @@ flowchart TD
 
 ### LocalFunctionStatement `NoOuterScroll` · L48–48
 
-[tests/ManualInspection/UiHarness/SidePanelsCases.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L48-L48)
+[tests/ManualInspection/UiHarness/SidePanelsCases.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L48-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -878,7 +878,7 @@ flowchart TD
 
 ### MethodDeclaration `RunSidePanelFirstLoadChecks` · L122–148
 
-[tests/ManualInspection/UiHarness/SidePanelsCases.cs:122–148](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L122-L148)
+[tests/ManualInspection/UiHarness/SidePanelsCases.cs:122–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L122-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1051,7 +1051,7 @@ flowchart TD
 
 ### MethodDeclaration `RunSidePanelSourceChecks` · L150–158
 
-[tests/ManualInspection/UiHarness/SidePanelsCases.cs:150–158](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L150-L158)
+[tests/ManualInspection/UiHarness/SidePanelsCases.cs:150–158](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L150-L158)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

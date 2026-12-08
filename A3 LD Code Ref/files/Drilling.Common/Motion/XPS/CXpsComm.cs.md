@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
-| 원본 SHA256 | fb8437e505770f0e968b5f9f4a04c1860f3f79bc3e030c29faa51327a33131c1 |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 SHA256 | 2547fa677b62759bf61624c4dc2fdde006655b9b56079b894b432b3d899ee1f2 |
 | 파일 분류 | code |
-| 원본 크기/행 | 24,133 bytes / 622 physical lines |
+| 원본 크기/행 | 24,496 bytes / 629 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -21,7 +21,7 @@
 
 | 타입 | 구분 | 원본 범위 | 선언/상속 |
 | --- | --- | --- | --- |
-| CXpsComm | ClassDeclaration | 12–622 | CXpsComm: CCommBase(data, option) |
+| CXpsComm | ClassDeclaration | 12–629 | CXpsComm: CCommBase(data, option) |
 
 ## 멤버 빠른 목록
 
@@ -35,46 +35,46 @@
 | _api | FieldDeclaration | L20–20 | XPS? Drilling.Common.Motion.CXpsComm._api |
 | Connect | MethodDeclaration | L21–37 | System.Threading.Tasks.Task Drilling.Common.Motion.CXpsComm.Connect(System.Threading.CancellationToken) |
 | Disconnect | MethodDeclaration | L39–51 | System.Threading.Tasks.Task Drilling.Common.Motion.CXpsComm.Disconnect(System.Threading.CancellationToken) |
-| Execute | MethodDeclaration | L53–107 | System.Threading.Tasks.Task<string> Drilling.Common.Motion.CXpsComm.Execute(string, System.Threading.CancellationToken) |
+| Execute | MethodDeclaration | L53–114 | System.Threading.Tasks.Task<string> Drilling.Common.Motion.CXpsComm.Execute(string, System.Threading.CancellationToken) |
 | ThrowIfPriorityStopOccurredCallback | LocalFunctionStatement | L63–66 | void ThrowIfPriorityStopOccurredCallback() |
-| ConnectLocked | MethodDeclaration | L109–121 | void Drilling.Common.Motion.CXpsComm.ConnectLocked() |
-| ExecuteXpsFunction | MethodDeclaration | L123–138 | string Drilling.Common.Motion.CXpsComm.ExecuteXpsFunction(XPS, string, System.Threading.CancellationToken, System.Action?) |
-| ExecuteAxisFunction | MethodDeclaration | L140–254 | string Drilling.Common.Motion.CXpsComm.ExecuteAxisFunction(XPS, System.Collections.Generic.IReadOnlyList<string>, System.Threading.CancellationToken, System.Action?) |
-| ExecuteIoFunction | MethodDeclaration | L256–281 | string Drilling.Common.Motion.CXpsComm.ExecuteIoFunction(XPS, System.Collections.Generic.IReadOnlyList<string>) |
-| ExecuteRawCommand | MethodDeclaration | L283–302 | string Drilling.Common.Motion.CXpsComm.ExecuteRawCommand(XPS, string) |
-| ExecuteStatus | LocalFunctionStatement | L290–295 | string ExecuteStatus(XPS) |
-| ExecuteSockets | LocalFunctionStatement | L297–301 | string ExecuteSockets(XPS) |
-| CloseApi | MethodDeclaration | L304–323 | void Drilling.Common.Motion.CXpsComm.CloseApi() |
-| CheckResult | MethodDeclaration | L325–344 | void Drilling.Common.Motion.CXpsComm.CheckResult(XPS, int, string) |
-| ReadDouble | MethodDeclaration | L346–354 | double Drilling.Common.Motion.CXpsComm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) |
-| ExecutePriorityStop | MethodDeclaration | L356–385 | System.Threading.Tasks.Task<string> Drilling.Common.Motion.CXpsComm.ExecutePriorityStop(string, System.Threading.CancellationToken) |
-| SelectValue | LocalFunctionStatement | L359–362 | string SelectValue() |
-| SelectAggregateexception | LocalFunctionStatement | L364–367 | System.AggregateException? SelectAggregateexception(System.Threading.Tasks.Task<string>) |
-| BeginCommandDiagnostic | MethodDeclaration | L387–398 | long Drilling.Common.Motion.CXpsComm.BeginCommandDiagnostic(string) |
-| CompletePrimaryCommand | MethodDeclaration | L400–413 | void Drilling.Common.Motion.CXpsComm.CompletePrimaryCommand(long, string) |
-| FailPrimaryCommand | MethodDeclaration | L415–430 | string Drilling.Common.Motion.CXpsComm.FailPrimaryCommand(long, System.Exception) |
-| CompletePriorityStop | MethodDeclaration | L432–444 | void Drilling.Common.Motion.CXpsComm.CompletePriorityStop(long, string) |
-| FailPriorityStop | MethodDeclaration | L446–461 | string Drilling.Common.Motion.CXpsComm.FailPriorityStop(long, System.Exception) |
-| CreateErrorResponse | MethodDeclaration | L463–466 | string Drilling.Common.Motion.CXpsComm.CreateErrorResponse(System.Exception) |
-| CreateErrorResponse | MethodDeclaration | L468–472 | string Drilling.Common.Motion.CXpsComm.CreateErrorResponse(string) |
-| ThrowIfPriorityStopOccurred | MethodDeclaration | L474–480 | void Drilling.Common.Motion.CXpsComm.ThrowIfPriorityStopOccurred(long) |
-| SetPrimaryConnected | MethodDeclaration | L482–489 | void Drilling.Common.Motion.CXpsComm.SetPrimaryConnected() |
-| SetPrimaryState | MethodDeclaration | L491–497 | void Drilling.Common.Motion.CXpsComm.SetPrimaryState(Drilling.Common.Interface.EN_COMM_STATE) |
-| SetPrimaryError | MethodDeclaration | L499–505 | void Drilling.Common.Motion.CXpsComm.SetPrimaryError(System.Exception) |
-| ExecutePriorityStopCore | MethodDeclaration | L507–531 | string Drilling.Common.Motion.CXpsComm.ExecutePriorityStopCore(string) |
-| IsPriorityStopCommand | MethodDeclaration | L533–543 | bool Drilling.Common.Motion.CXpsComm.IsPriorityStopCommand(string) |
-| StopJogAndDisable | MethodDeclaration | L545–569 | void Drilling.Common.Motion.CXpsComm.StopJogAndDisable(XPS, string) |
-| IsGroupJogging | MethodDeclaration | L571–576 | bool Drilling.Common.Motion.CXpsComm.IsGroupJogging(XPS, string) |
-| ReadPositiveDouble | MethodDeclaration | L578–587 | double Drilling.Common.Motion.CXpsComm.ReadPositiveDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) |
-| ReadRequiredFirst | MethodDeclaration | L589–597 | double Drilling.Common.Motion.CXpsComm.ReadRequiredFirst(double[]?, string) |
-| ParseDigitalIoAddress | MethodDeclaration | L599–616 | (string GpioName, int BitNo) Drilling.Common.Motion.CXpsComm.ParseDigitalIoAddress(string) |
-| SanitizeResponseText | MethodDeclaration | L618–621 | string Drilling.Common.Motion.CXpsComm.SanitizeResponseText(string) |
+| ConnectLocked | MethodDeclaration | L116–128 | void Drilling.Common.Motion.CXpsComm.ConnectLocked() |
+| ExecuteXpsFunction | MethodDeclaration | L130–145 | string Drilling.Common.Motion.CXpsComm.ExecuteXpsFunction(XPS, string, System.Threading.CancellationToken, System.Action?) |
+| ExecuteAxisFunction | MethodDeclaration | L147–261 | string Drilling.Common.Motion.CXpsComm.ExecuteAxisFunction(XPS, System.Collections.Generic.IReadOnlyList<string>, System.Threading.CancellationToken, System.Action?) |
+| ExecuteIoFunction | MethodDeclaration | L263–288 | string Drilling.Common.Motion.CXpsComm.ExecuteIoFunction(XPS, System.Collections.Generic.IReadOnlyList<string>) |
+| ExecuteRawCommand | MethodDeclaration | L290–309 | string Drilling.Common.Motion.CXpsComm.ExecuteRawCommand(XPS, string) |
+| ExecuteStatus | LocalFunctionStatement | L297–302 | string ExecuteStatus(XPS) |
+| ExecuteSockets | LocalFunctionStatement | L304–308 | string ExecuteSockets(XPS) |
+| CloseApi | MethodDeclaration | L311–330 | void Drilling.Common.Motion.CXpsComm.CloseApi() |
+| CheckResult | MethodDeclaration | L332–351 | void Drilling.Common.Motion.CXpsComm.CheckResult(XPS, int, string) |
+| ReadDouble | MethodDeclaration | L353–361 | double Drilling.Common.Motion.CXpsComm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) |
+| ExecutePriorityStop | MethodDeclaration | L363–392 | System.Threading.Tasks.Task<string> Drilling.Common.Motion.CXpsComm.ExecutePriorityStop(string, System.Threading.CancellationToken) |
+| SelectValue | LocalFunctionStatement | L366–369 | string SelectValue() |
+| SelectAggregateexception | LocalFunctionStatement | L371–374 | System.AggregateException? SelectAggregateexception(System.Threading.Tasks.Task<string>) |
+| BeginCommandDiagnostic | MethodDeclaration | L394–405 | long Drilling.Common.Motion.CXpsComm.BeginCommandDiagnostic(string) |
+| CompletePrimaryCommand | MethodDeclaration | L407–420 | void Drilling.Common.Motion.CXpsComm.CompletePrimaryCommand(long, string) |
+| FailPrimaryCommand | MethodDeclaration | L422–437 | string Drilling.Common.Motion.CXpsComm.FailPrimaryCommand(long, System.Exception) |
+| CompletePriorityStop | MethodDeclaration | L439–451 | void Drilling.Common.Motion.CXpsComm.CompletePriorityStop(long, string) |
+| FailPriorityStop | MethodDeclaration | L453–468 | string Drilling.Common.Motion.CXpsComm.FailPriorityStop(long, System.Exception) |
+| CreateErrorResponse | MethodDeclaration | L470–473 | string Drilling.Common.Motion.CXpsComm.CreateErrorResponse(System.Exception) |
+| CreateErrorResponse | MethodDeclaration | L475–479 | string Drilling.Common.Motion.CXpsComm.CreateErrorResponse(string) |
+| ThrowIfPriorityStopOccurred | MethodDeclaration | L481–487 | void Drilling.Common.Motion.CXpsComm.ThrowIfPriorityStopOccurred(long) |
+| SetPrimaryConnected | MethodDeclaration | L489–496 | void Drilling.Common.Motion.CXpsComm.SetPrimaryConnected() |
+| SetPrimaryState | MethodDeclaration | L498–504 | void Drilling.Common.Motion.CXpsComm.SetPrimaryState(Drilling.Common.Interface.EN_COMM_STATE) |
+| SetPrimaryError | MethodDeclaration | L506–512 | void Drilling.Common.Motion.CXpsComm.SetPrimaryError(System.Exception) |
+| ExecutePriorityStopCore | MethodDeclaration | L514–538 | string Drilling.Common.Motion.CXpsComm.ExecutePriorityStopCore(string) |
+| IsPriorityStopCommand | MethodDeclaration | L540–550 | bool Drilling.Common.Motion.CXpsComm.IsPriorityStopCommand(string) |
+| StopJogAndDisable | MethodDeclaration | L552–576 | void Drilling.Common.Motion.CXpsComm.StopJogAndDisable(XPS, string) |
+| IsGroupJogging | MethodDeclaration | L578–583 | bool Drilling.Common.Motion.CXpsComm.IsGroupJogging(XPS, string) |
+| ReadPositiveDouble | MethodDeclaration | L585–594 | double Drilling.Common.Motion.CXpsComm.ReadPositiveDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) |
+| ReadRequiredFirst | MethodDeclaration | L596–604 | double Drilling.Common.Motion.CXpsComm.ReadRequiredFirst(double[]?, string) |
+| ParseDigitalIoAddress | MethodDeclaration | L606–623 | (string GpioName, int BitNo) Drilling.Common.Motion.CXpsComm.ParseDigitalIoAddress(string) |
+| SanitizeResponseText | MethodDeclaration | L625–628 | string Drilling.Common.Motion.CXpsComm.SanitizeResponseText(string) |
 
 ## 멤버별 상세 계약·호출·처리 해설
 
 ### FieldDeclaration `_commLock` · L15–15
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L15-L15)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -102,7 +102,7 @@
 
 ### FieldDeclaration `_diagnosticLock` · L16–16
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L16-L16)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -130,7 +130,7 @@
 
 ### FieldDeclaration `_diagnosticSequence` · L17–17
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L17-L17)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -145,7 +145,7 @@
 
 ### FieldDeclaration `_lastAppliedDiagnosticSequence` · L18–18
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L18-L18)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -160,7 +160,7 @@
 
 ### FieldDeclaration `_priorityStopGeneration` · L19–19
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L19-L19)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -175,7 +175,7 @@
 
 ### FieldDeclaration `_api` · L20–20
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L20-L20)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -190,7 +190,7 @@
 
 ### MethodDeclaration `Connect` · L21–37
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:21–37](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L21-L37)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:21–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L21-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -212,9 +212,9 @@
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 23 | _commLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
-| 26 | ConnectLocked | resolved | void Drilling.Common.Motion.CXpsComm.ConnectLocked() · Drilling.Common/Motion/XPS/CXpsComm.cs:109 |
-| 30 | CloseApi | resolved | void Drilling.Common.Motion.CXpsComm.CloseApi() · Drilling.Common/Motion/XPS/CXpsComm.cs:304 |
-| 31 | SetPrimaryError | resolved | void Drilling.Common.Motion.CXpsComm.SetPrimaryError(System.Exception) · Drilling.Common/Motion/XPS/CXpsComm.cs:499 |
+| 26 | ConnectLocked | resolved | void Drilling.Common.Motion.CXpsComm.ConnectLocked() · Drilling.Common/Motion/XPS/CXpsComm.cs:116 |
+| 30 | CloseApi | resolved | void Drilling.Common.Motion.CXpsComm.CloseApi() · Drilling.Common/Motion/XPS/CXpsComm.cs:311 |
+| 31 | SetPrimaryError | resolved | void Drilling.Common.Motion.CXpsComm.SetPrimaryError(System.Exception) · Drilling.Common/Motion/XPS/CXpsComm.cs:506 |
 | 35 | _commLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -248,7 +248,7 @@ flowchart TD
 
 ### MethodDeclaration `Disconnect` · L39–51
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:39–51](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L39-L51)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:39–51](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L39-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -270,8 +270,8 @@ flowchart TD
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 41 | _commLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
-| 44 | CloseApi | resolved | void Drilling.Common.Motion.CXpsComm.CloseApi() · Drilling.Common/Motion/XPS/CXpsComm.cs:304 |
-| 45 | SetPrimaryState | resolved | void Drilling.Common.Motion.CXpsComm.SetPrimaryState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Motion/XPS/CXpsComm.cs:491 |
+| 44 | CloseApi | resolved | void Drilling.Common.Motion.CXpsComm.CloseApi() · Drilling.Common/Motion/XPS/CXpsComm.cs:311 |
+| 45 | SetPrimaryState | resolved | void Drilling.Common.Motion.CXpsComm.SetPrimaryState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Motion/XPS/CXpsComm.cs:498 |
 | 49 | _commLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -299,9 +299,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Execute` · L53–107
+### MethodDeclaration `Execute` · L53–114
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:53–107](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L53-L107)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:53–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L53-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -324,21 +324,24 @@ flowchart TD
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 55 | Volatile.Read | resolved | long System.Threading.Volatile.Read(ref readonly long) |
-| 56 | IsPriorityStopCommand | resolved | bool Drilling.Common.Motion.CXpsComm.IsPriorityStopCommand(string) · Drilling.Common/Motion/XPS/CXpsComm.cs:533 |
+| 56 | IsPriorityStopCommand | resolved | bool Drilling.Common.Motion.CXpsComm.IsPriorityStopCommand(string) · Drilling.Common/Motion/XPS/CXpsComm.cs:540 |
 | 58 | Interlocked.Increment | resolved | long System.Threading.Interlocked.Increment(ref long) |
-| 59 | ExecutePriorityStop | resolved | System.Threading.Tasks.Task<string> Drilling.Common.Motion.CXpsComm.ExecutePriorityStop(string, System.Threading.CancellationToken) · Drilling.Common/Motion/XPS/CXpsComm.cs:356 |
+| 59 | ExecutePriorityStop | resolved | System.Threading.Tasks.Task<string> Drilling.Common.Motion.CXpsComm.ExecutePriorityStop(string, System.Threading.CancellationToken) · Drilling.Common/Motion/XPS/CXpsComm.cs:363 |
 | 62 | _commLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
 | 70 | Volatile.Read | resolved | long System.Threading.Volatile.Read(ref readonly long) |
-| 72 | CreateErrorResponse | resolved | string Drilling.Common.Motion.CXpsComm.CreateErrorResponse(string) · Drilling.Common/Motion/XPS/CXpsComm.cs:468 |
-| 75 | BeginCommandDiagnostic | resolved | long Drilling.Common.Motion.CXpsComm.BeginCommandDiagnostic(string) · Drilling.Common/Motion/XPS/CXpsComm.cs:387 |
-| 80 | ConnectLocked | resolved | void Drilling.Common.Motion.CXpsComm.ConnectLocked() · Drilling.Common/Motion/XPS/CXpsComm.cs:109 |
-| 85 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 88 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 89 | ThrowIfPriorityStopOccurred | resolved | void Drilling.Common.Motion.CXpsComm.ThrowIfPriorityStopOccurred(long) · Drilling.Common/Motion/XPS/CXpsComm.cs:474 |
-| 90 | ExecuteXpsFunction | candidate | OverloadResolutionFailure |
-| 91 | CompletePrimaryCommand | resolved | void Drilling.Common.Motion.CXpsComm.CompletePrimaryCommand(long, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:400 |
-| 100 | FailPrimaryCommand | resolved | string Drilling.Common.Motion.CXpsComm.FailPrimaryCommand(long, System.Exception) · Drilling.Common/Motion/XPS/CXpsComm.cs:415 |
-| 105 | _commLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
+| 72 | CreateErrorResponse | resolved | string Drilling.Common.Motion.CXpsComm.CreateErrorResponse(string) · Drilling.Common/Motion/XPS/CXpsComm.cs:475 |
+| 76 | function.StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
+| 77 | function.EndsWith | resolved | bool string.EndsWith(string, System.StringComparison) |
+| 79 | CreateErrorResponse | resolved | string Drilling.Common.Motion.CXpsComm.CreateErrorResponse(string) · Drilling.Common/Motion/XPS/CXpsComm.cs:475 |
+| 82 | BeginCommandDiagnostic | resolved | long Drilling.Common.Motion.CXpsComm.BeginCommandDiagnostic(string) · Drilling.Common/Motion/XPS/CXpsComm.cs:394 |
+| 87 | ConnectLocked | resolved | void Drilling.Common.Motion.CXpsComm.ConnectLocked() · Drilling.Common/Motion/XPS/CXpsComm.cs:116 |
+| 92 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 95 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 96 | ThrowIfPriorityStopOccurred | resolved | void Drilling.Common.Motion.CXpsComm.ThrowIfPriorityStopOccurred(long) · Drilling.Common/Motion/XPS/CXpsComm.cs:481 |
+| 97 | ExecuteXpsFunction | candidate | OverloadResolutionFailure |
+| 98 | CompletePrimaryCommand | resolved | void Drilling.Common.Motion.CXpsComm.CompletePrimaryCommand(long, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:407 |
+| 107 | FailPrimaryCommand | resolved | string Drilling.Common.Motion.CXpsComm.FailPrimaryCommand(long, System.Exception) · Drilling.Common/Motion/XPS/CXpsComm.cs:422 |
+| 112 | _commLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -360,29 +363,34 @@ flowchart TD
 | 70 | if | 조건에 따라 분기합니다: if (observedStopGeneration != Volatile.Read(ref _priorityStopGeneration)) |
 | 72 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorResponse("XPS command invalidated by priority stop.") |
 | 72 | return | 호출자에게 값 또는 제어를 반환합니다: return CreateErrorResponse("XPS command invalidated by priority stop."); |
-| 75 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BeginCommandDiagnostic(function) |
-| 75 | local-declaration | 지역 변수를 선언합니다: var diagnosticSequence = BeginCommandDiagnostic(function); |
-| 75 | variable-initializer | 변수의 초기값을 지정합니다: diagnosticSequence = BeginCommandDiagnostic(function) |
-| 76 | try | 예외 처리 범위입니다: try |
-| 78 | if | 조건에 따라 분기합니다: if (_api is null &#124;&#124; ConnectionState != EN_COMM_STATE.Online) |
-| 80 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConnectLocked() |
-| 83 | if | 조건에 따라 분기합니다: if (_api is null &#124;&#124; ConnectionState != EN_COMM_STATE.Online) |
-| 85 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("XPS primary connection is offline.") |
-| 85 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("XPS primary connection is offline."); |
-| 88 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
-| 89 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ThrowIfPriorityStopOccurred(observedStopGeneration) |
-| 90 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsFunction(_api, function, cancellationToken, ThrowIfPriorityStopOccurredCallback) |
-| 90 | local-declaration | 지역 변수를 선언합니다: var response = ExecuteXpsFunction(_api, function, cancellationToken, ThrowIfPriorityStopOccurredCallback); |
-| 90 | variable-initializer | 변수의 초기값을 지정합니다: response = ExecuteXpsFunction(_api, function, cancellationToken, ThrowIfPriorityStopOccurredCallback) |
-| 91 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CompletePrimaryCommand(diagnosticSequence, response) |
-| 92 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
-| 94 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested) |
-| 96 | throw | 예외를 발생/전달합니다: throw; |
-| 98 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
-| 100 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FailPrimaryCommand(diagnosticSequence, ex) |
-| 100 | return | 호출자에게 값 또는 제어를 반환합니다: return FailPrimaryCommand(diagnosticSequence, ex); |
-| 103 | finally | 종료 정리 구간입니다: finally |
-| 105 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _commLock.Release() |
+| 75 | if | 조건에 따라 분기합니다: if ((_api is null &#124;&#124; ConnectionState != EN_COMM_STATE.Online) && function.StartsWith("XPS:AXIS:", StringComparison.OrdinalIgnoreCase) && function.EndsWith(":READ", StringComparison.OrdinalIgnoreCase)) |
+| 76 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: function.StartsWith("XPS:AXIS:", StringComparison.OrdinalIgnoreCase) |
+| 77 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: function.EndsWith(":READ", StringComparison.OrdinalIgnoreCase) |
+| 79 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorResponse("XPS primary connection is offline.") |
+| 79 | return | 호출자에게 값 또는 제어를 반환합니다: return CreateErrorResponse("XPS primary connection is offline."); |
+| 82 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BeginCommandDiagnostic(function) |
+| 82 | local-declaration | 지역 변수를 선언합니다: var diagnosticSequence = BeginCommandDiagnostic(function); |
+| 82 | variable-initializer | 변수의 초기값을 지정합니다: diagnosticSequence = BeginCommandDiagnostic(function) |
+| 83 | try | 예외 처리 범위입니다: try |
+| 85 | if | 조건에 따라 분기합니다: if (_api is null &#124;&#124; ConnectionState != EN_COMM_STATE.Online) |
+| 87 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConnectLocked() |
+| 90 | if | 조건에 따라 분기합니다: if (_api is null &#124;&#124; ConnectionState != EN_COMM_STATE.Online) |
+| 92 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("XPS primary connection is offline.") |
+| 92 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("XPS primary connection is offline."); |
+| 95 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
+| 96 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ThrowIfPriorityStopOccurred(observedStopGeneration) |
+| 97 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsFunction(_api, function, cancellationToken, ThrowIfPriorityStopOccurredCallback) |
+| 97 | local-declaration | 지역 변수를 선언합니다: var response = ExecuteXpsFunction(_api, function, cancellationToken, ThrowIfPriorityStopOccurredCallback); |
+| 97 | variable-initializer | 변수의 초기값을 지정합니다: response = ExecuteXpsFunction(_api, function, cancellationToken, ThrowIfPriorityStopOccurredCallback) |
+| 98 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CompletePrimaryCommand(diagnosticSequence, response) |
+| 99 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
+| 101 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested) |
+| 103 | throw | 예외를 발생/전달합니다: throw; |
+| 105 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
+| 107 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FailPrimaryCommand(diagnosticSequence, ex) |
+| 107 | return | 호출자에게 값 또는 제어를 반환합니다: return FailPrimaryCommand(diagnosticSequence, ex); |
+| 110 | finally | 종료 정리 구간입니다: finally |
+| 112 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _commLock.Release() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
@@ -395,25 +403,27 @@ flowchart TD
  M -->|포함| N1
  N2["L70 if"]
  N1 -->|포함| N2
- N3["L76 try"]
+ N3["L75 if"]
  N1 -->|포함| N3
- N4["L78 if"]
- N3 -->|포함| N4
- N5["L83 if"]
- N3 -->|포함| N5
- N6["L94 catch"]
- N3 -->|포함| N6
- N7["L98 catch"]
- N3 -->|포함| N7
- N8["L103 finally"]
- N1 -->|포함| N8
+ N4["L83 try"]
+ N1 -->|포함| N4
+ N5["L85 if"]
+ N4 -->|포함| N5
+ N6["L90 if"]
+ N4 -->|포함| N6
+ N7["L101 catch"]
+ N4 -->|포함| N7
+ N8["L105 catch"]
+ N4 -->|포함| N8
+ N9["L110 finally"]
+ N1 -->|포함| N9
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### LocalFunctionStatement `ThrowIfPriorityStopOccurredCallback` · L63–66
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:63–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L63-L66)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:63–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L63-L66)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -428,7 +438,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 65 | ThrowIfPriorityStopOccurred | resolved | void Drilling.Common.Motion.CXpsComm.ThrowIfPriorityStopOccurred(long) · Drilling.Common/Motion/XPS/CXpsComm.cs:474 |
+| 65 | ThrowIfPriorityStopOccurred | resolved | void Drilling.Common.Motion.CXpsComm.ThrowIfPriorityStopOccurred(long) · Drilling.Common/Motion/XPS/CXpsComm.cs:481 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -438,9 +448,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ConnectLocked` · L109–121
+### MethodDeclaration `ConnectLocked` · L116–128
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:109–121](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L109-L121)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:116–128](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L116-L128)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -453,52 +463,52 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L26-L26) | ConnectLocked | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L80-L80) | ConnectLocked | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L26-L26) | ConnectLocked | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L87-L87) | ConnectLocked | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 111 | CloseApi | resolved | void Drilling.Common.Motion.CXpsComm.CloseApi() · Drilling.Common/Motion/XPS/CXpsComm.cs:304 |
-| 112 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 114 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 117 | new XPS | unresolved | None |
-| 118 | _api.OpenInstrument | unresolved | None |
-| 119 | CheckResult | candidate | OverloadResolutionFailure |
-| 120 | SetPrimaryConnected | resolved | void Drilling.Common.Motion.CXpsComm.SetPrimaryConnected() · Drilling.Common/Motion/XPS/CXpsComm.cs:482 |
+| 118 | CloseApi | resolved | void Drilling.Common.Motion.CXpsComm.CloseApi() · Drilling.Common/Motion/XPS/CXpsComm.cs:311 |
+| 119 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 121 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 124 | new XPS | unresolved | None |
+| 125 | _api.OpenInstrument | unresolved | None |
+| 126 | CheckResult | candidate | OverloadResolutionFailure |
+| 127 | SetPrimaryConnected | resolved | void Drilling.Common.Motion.CXpsComm.SetPrimaryConnected() · Drilling.Common/Motion/XPS/CXpsComm.cs:489 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 111 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseApi() |
-| 112 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(Option.RemoteAddress) |
-| 112 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(Option.RemoteAddress) &#124;&#124; Option.Port <= 0) |
-| 114 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("XPS endpoint is invalid.") |
-| 114 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("XPS endpoint is invalid."); |
-| 117 | assignment | 값을 대상에 대입합니다: _api = new XPS() |
-| 117 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new XPS() |
-| 118 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _api.OpenInstrument(Option.RemoteAddress, Option.Port, Option.TimeoutMs) |
-| 118 | local-declaration | 지역 변수를 선언합니다: var result = _api.OpenInstrument(Option.RemoteAddress, Option.Port, Option.TimeoutMs); |
-| 118 | variable-initializer | 변수의 초기값을 지정합니다: result = _api.OpenInstrument(Option.RemoteAddress, Option.Port, Option.TimeoutMs) |
-| 119 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(_api, result, "OpenInstrument") |
-| 120 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPrimaryConnected() |
+| 118 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseApi() |
+| 119 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(Option.RemoteAddress) |
+| 119 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(Option.RemoteAddress) &#124;&#124; Option.Port <= 0) |
+| 121 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("XPS endpoint is invalid.") |
+| 121 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("XPS endpoint is invalid."); |
+| 124 | assignment | 값을 대상에 대입합니다: _api = new XPS() |
+| 124 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new XPS() |
+| 125 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _api.OpenInstrument(Option.RemoteAddress, Option.Port, Option.TimeoutMs) |
+| 125 | local-declaration | 지역 변수를 선언합니다: var result = _api.OpenInstrument(Option.RemoteAddress, Option.Port, Option.TimeoutMs); |
+| 125 | variable-initializer | 변수의 초기값을 지정합니다: result = _api.OpenInstrument(Option.RemoteAddress, Option.Port, Option.TimeoutMs) |
+| 126 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(_api, result, "OpenInstrument") |
+| 127 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetPrimaryConnected() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ConnectLocked"]
- N0["L112 if"]
+ N0["L119 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteXpsFunction` · L123–138
+### MethodDeclaration `ExecuteXpsFunction` · L130–145
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:123–138](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L123-L138)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:130–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L130-L145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -520,58 +530,58 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:518–518](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L518-L518) | ExecuteXpsFunction | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:525–525](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L525-L525) | ExecuteXpsFunction | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 125 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 126 | .Invoke | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
-| 127 | function.Split | resolved | string[] string.Split(char, System.StringSplitOptions) |
-| 128 | tokens[0].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 130 | ExecuteRawCommand | resolved | string Drilling.Common.Motion.CXpsComm.ExecuteRawCommand(XPS, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:283 |
-| 133 | tokens[1].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 135 | ExecuteAxisFunction | resolved | string Drilling.Common.Motion.CXpsComm.ExecuteAxisFunction(XPS, System.Collections.Generic.IReadOnlyList<string>, System.Threading.CancellationToken, System.Action?) · Drilling.Common/Motion/XPS/CXpsComm.cs:140 |
-| 136 | ExecuteIoFunction | resolved | string Drilling.Common.Motion.CXpsComm.ExecuteIoFunction(XPS, System.Collections.Generic.IReadOnlyList<string>) · Drilling.Common/Motion/XPS/CXpsComm.cs:256 |
-| 137 | ExecuteRawCommand | resolved | string Drilling.Common.Motion.CXpsComm.ExecuteRawCommand(XPS, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:283 |
+| 132 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 133 | .Invoke | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
+| 134 | function.Split | resolved | string[] string.Split(char, System.StringSplitOptions) |
+| 135 | tokens[0].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 137 | ExecuteRawCommand | resolved | string Drilling.Common.Motion.CXpsComm.ExecuteRawCommand(XPS, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:290 |
+| 140 | tokens[1].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 142 | ExecuteAxisFunction | resolved | string Drilling.Common.Motion.CXpsComm.ExecuteAxisFunction(XPS, System.Collections.Generic.IReadOnlyList<string>, System.Threading.CancellationToken, System.Action?) · Drilling.Common/Motion/XPS/CXpsComm.cs:147 |
+| 143 | ExecuteIoFunction | resolved | string Drilling.Common.Motion.CXpsComm.ExecuteIoFunction(XPS, System.Collections.Generic.IReadOnlyList<string>) · Drilling.Common/Motion/XPS/CXpsComm.cs:263 |
+| 144 | ExecuteRawCommand | resolved | string Drilling.Common.Motion.CXpsComm.ExecuteRawCommand(XPS, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:290 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 125 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
-| 126 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke() |
-| 127 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: function.Split(':', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries) |
-| 127 | local-declaration | 지역 변수를 선언합니다: var tokens = function.Split(':', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries); |
-| 127 | variable-initializer | 변수의 초기값을 지정합니다: tokens = function.Split(':', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries) |
-| 128 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[0].Equals("XPS", StringComparison.OrdinalIgnoreCase) |
-| 128 | if | 조건에 따라 분기합니다: if (tokens.Length < 2 &#124;&#124; !tokens[0].Equals("XPS", StringComparison.OrdinalIgnoreCase)) |
-| 130 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteRawCommand(api, function) |
-| 130 | return | 호출자에게 값 또는 제어를 반환합니다: return ExecuteRawCommand(api, function); |
-| 133 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[1].ToUpperInvariant() |
-| 133 | return | 호출자에게 값 또는 제어를 반환합니다: return tokens[1].ToUpperInvariant() switch { "AXIS" => ExecuteAxisFunction(api, tokens, cancellationToken, validateCommandGeneration), "IO" => ExecuteIoFunction(api, tokens), _ => ExecuteRawCommand(api, function)}; |
-| 133 | switch-expression | 값별 결과식을 선택합니다: tokens[1].ToUpperInvariant() switch { "AXIS" => ExecuteAxisFunction(api, tokens, cancellationToken, validateCommandGeneration), "IO" => ExecuteIoFunction(api, tokens), _ => ExecuteRawCommand(api, function)} |
-| 135 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxisFunction(api, tokens, cancellationToken, validateCommandGeneration) |
-| 136 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteIoFunction(api, tokens) |
+| 132 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
+| 133 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke() |
+| 134 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: function.Split(':', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries) |
+| 134 | local-declaration | 지역 변수를 선언합니다: var tokens = function.Split(':', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries); |
+| 134 | variable-initializer | 변수의 초기값을 지정합니다: tokens = function.Split(':', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries) |
+| 135 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[0].Equals("XPS", StringComparison.OrdinalIgnoreCase) |
+| 135 | if | 조건에 따라 분기합니다: if (tokens.Length < 2 &#124;&#124; !tokens[0].Equals("XPS", StringComparison.OrdinalIgnoreCase)) |
 | 137 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteRawCommand(api, function) |
+| 137 | return | 호출자에게 값 또는 제어를 반환합니다: return ExecuteRawCommand(api, function); |
+| 140 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[1].ToUpperInvariant() |
+| 140 | return | 호출자에게 값 또는 제어를 반환합니다: return tokens[1].ToUpperInvariant() switch { "AXIS" => ExecuteAxisFunction(api, tokens, cancellationToken, validateCommandGeneration), "IO" => ExecuteIoFunction(api, tokens), _ => ExecuteRawCommand(api, function)}; |
+| 140 | switch-expression | 값별 결과식을 선택합니다: tokens[1].ToUpperInvariant() switch { "AXIS" => ExecuteAxisFunction(api, tokens, cancellationToken, validateCommandGeneration), "IO" => ExecuteIoFunction(api, tokens), _ => ExecuteRawCommand(api, function)} |
+| 142 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxisFunction(api, tokens, cancellationToken, validateCommandGeneration) |
+| 143 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteIoFunction(api, tokens) |
+| 144 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteRawCommand(api, function) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteXpsFunction"]
- N0["L128 if"]
+ N0["L135 if"]
  M -->|포함| N0
- N1["L133 switch-expression"]
+ N1["L140 switch-expression"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteAxisFunction` · L140–254
+### MethodDeclaration `ExecuteAxisFunction` · L147–261
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:140–254](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L140-L254)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:147–261](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L147-L261)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -593,241 +603,241 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L135-L135) | ExecuteAxisFunction | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L142-L142) | ExecuteAxisFunction | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 144 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 150 | tokens[commandIndex].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 151 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 152 | .Invoke | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
-| 156 | CheckResult | candidate | OverloadResolutionFailure |
-| 156 | api.GroupMotionEnable | unresolved | None |
-| 159 | CheckResult | candidate | OverloadResolutionFailure |
-| 159 | api.GroupMotionDisable | unresolved | None |
-| 162 | CheckResult | candidate | OverloadResolutionFailure |
-| 162 | api.GroupInitialize | unresolved | None |
-| 163 | .Invoke | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
-| 164 | CheckResult | candidate | OverloadResolutionFailure |
-| 164 | api.GroupHomeSearch | unresolved | None |
-| 167 | CheckResult | candidate | OverloadResolutionFailure |
-| 167 | api.GroupMoveAbsolute | unresolved | None |
-| 167 | ReadDouble | resolved | double Drilling.Common.Motion.CXpsComm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:346 |
-| 170 | CheckResult | candidate | OverloadResolutionFailure |
-| 170 | api.GroupMoveRelative | unresolved | None |
-| 170 | ReadDouble | resolved | double Drilling.Common.Motion.CXpsComm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:346 |
-| 173 | CheckResult | candidate | OverloadResolutionFailure |
-| 173 | api.PositionerSGammaVelocityAndAccelerationSet | unresolved | None |
-| 173 | ReadPositiveDouble | resolved | double Drilling.Common.Motion.CXpsComm.ReadPositiveDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:578 |
-| 173 | ReadPositiveDouble | resolved | double Drilling.Common.Motion.CXpsComm.ReadPositiveDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:578 |
-| 176 | ReadDouble | resolved | double Drilling.Common.Motion.CXpsComm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:346 |
-| 177 | ReadPositiveDouble | resolved | double Drilling.Common.Motion.CXpsComm.ReadPositiveDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:578 |
-| 178 | Math.Abs | resolved | double System.Math.Abs(double) |
-| 180 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 185 | .Invoke | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
-| 186 | CheckResult | candidate | OverloadResolutionFailure |
-| 186 | api.GroupJogModeEnable | unresolved | None |
-| 187 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 188 | .Invoke | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
-| 189 | CheckResult | candidate | OverloadResolutionFailure |
-| 189 | api.GroupJogParametersSet | unresolved | None |
-| 190 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 191 | .Invoke | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
-| 197 | StopJogAndDisable | resolved | void Drilling.Common.Motion.CXpsComm.StopJogAndDisable(XPS, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:545 |
-| 201 | new AggregateException | resolved | System.AggregateException.AggregateException(string?, params System.Exception[]) |
-| 209 | StopJogAndDisable | resolved | void Drilling.Common.Motion.CXpsComm.StopJogAndDisable(XPS, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:545 |
-| 212 | CheckResult | candidate | OverloadResolutionFailure |
-| 212 | api.GroupMoveAbort | unresolved | None |
-| 215 | CheckResult | candidate | OverloadResolutionFailure |
-| 215 | api.GroupInitialize | unresolved | None |
-| 218 | CheckResult | candidate | OverloadResolutionFailure |
-| 218 | api.GroupPositionCurrentGet | unresolved | None |
-| 219 | ReadRequiredFirst | candidate | OverloadResolutionFailure |
-| 220 | CheckResult | candidate | OverloadResolutionFailure |
-| 220 | api.GroupStatusGet | unresolved | None |
-| 221 | CheckResult | candidate | OverloadResolutionFailure |
-| 221 | api.GroupStatusStringGet | unresolved | None |
+| 151 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 157 | tokens[commandIndex].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 158 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 159 | .Invoke | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
+| 163 | CheckResult | candidate | OverloadResolutionFailure |
+| 163 | api.GroupMotionEnable | unresolved | None |
+| 166 | CheckResult | candidate | OverloadResolutionFailure |
+| 166 | api.GroupMotionDisable | unresolved | None |
+| 169 | CheckResult | candidate | OverloadResolutionFailure |
+| 169 | api.GroupInitialize | unresolved | None |
+| 170 | .Invoke | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
+| 171 | CheckResult | candidate | OverloadResolutionFailure |
+| 171 | api.GroupHomeSearch | unresolved | None |
+| 174 | CheckResult | candidate | OverloadResolutionFailure |
+| 174 | api.GroupMoveAbsolute | unresolved | None |
+| 174 | ReadDouble | resolved | double Drilling.Common.Motion.CXpsComm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:353 |
+| 177 | CheckResult | candidate | OverloadResolutionFailure |
+| 177 | api.GroupMoveRelative | unresolved | None |
+| 177 | ReadDouble | resolved | double Drilling.Common.Motion.CXpsComm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:353 |
+| 180 | CheckResult | candidate | OverloadResolutionFailure |
+| 180 | api.PositionerSGammaVelocityAndAccelerationSet | unresolved | None |
+| 180 | ReadPositiveDouble | resolved | double Drilling.Common.Motion.CXpsComm.ReadPositiveDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:585 |
+| 180 | ReadPositiveDouble | resolved | double Drilling.Common.Motion.CXpsComm.ReadPositiveDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:585 |
+| 183 | ReadDouble | resolved | double Drilling.Common.Motion.CXpsComm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:353 |
+| 184 | ReadPositiveDouble | resolved | double Drilling.Common.Motion.CXpsComm.ReadPositiveDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:585 |
+| 185 | Math.Abs | resolved | double System.Math.Abs(double) |
+| 187 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 192 | .Invoke | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
+| 193 | CheckResult | candidate | OverloadResolutionFailure |
+| 193 | api.GroupJogModeEnable | unresolved | None |
+| 194 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 195 | .Invoke | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
+| 196 | CheckResult | candidate | OverloadResolutionFailure |
+| 196 | api.GroupJogParametersSet | unresolved | None |
+| 197 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 198 | .Invoke | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
+| 204 | StopJogAndDisable | resolved | void Drilling.Common.Motion.CXpsComm.StopJogAndDisable(XPS, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:552 |
+| 208 | new AggregateException | resolved | System.AggregateException.AggregateException(string?, params System.Exception[]) |
+| 216 | StopJogAndDisable | resolved | void Drilling.Common.Motion.CXpsComm.StopJogAndDisable(XPS, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:552 |
+| 219 | CheckResult | candidate | OverloadResolutionFailure |
+| 219 | api.GroupMoveAbort | unresolved | None |
 | 222 | CheckResult | candidate | OverloadResolutionFailure |
-| 222 | api.GroupMotionStatusGet | unresolved | None |
-| 225 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 222 | api.GroupInitialize | unresolved | None |
+| 225 | CheckResult | candidate | OverloadResolutionFailure |
+| 225 | api.GroupPositionCurrentGet | unresolved | None |
+| 226 | ReadRequiredFirst | candidate | OverloadResolutionFailure |
+| 227 | CheckResult | candidate | OverloadResolutionFailure |
+| 227 | api.GroupStatusGet | unresolved | None |
 | 228 | CheckResult | candidate | OverloadResolutionFailure |
-| 228 | api.PositionerHardwareStatusGet | unresolved | None |
+| 228 | api.GroupStatusStringGet | unresolved | None |
 | 229 | CheckResult | candidate | OverloadResolutionFailure |
-| 229 | api.GroupVelocityCurrentGet | unresolved | None |
-| 230 | ReadRequiredFirst | candidate | OverloadResolutionFailure |
-| 231 | CheckResult | candidate | OverloadResolutionFailure |
-| 231 | api.GroupAccelerationCurrentGet | unresolved | None |
-| 232 | ReadRequiredFirst | candidate | OverloadResolutionFailure |
-| 233 | string.Join | candidate | OverloadResolutionFailure |
-| 239 | positionValue.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 241 | SanitizeResponseText | candidate | OverloadResolutionFailure |
-| 243 | motionStatus[0].ToString | unresolved | None |
-| 245 | hardwareStatus.ToString | unresolved | None |
-| 247 | velocity.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 249 | acceleration.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 252 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 229 | api.GroupMotionStatusGet | unresolved | None |
+| 232 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 235 | CheckResult | candidate | OverloadResolutionFailure |
+| 235 | api.PositionerHardwareStatusGet | unresolved | None |
+| 236 | CheckResult | candidate | OverloadResolutionFailure |
+| 236 | api.GroupVelocityCurrentGet | unresolved | None |
+| 237 | ReadRequiredFirst | candidate | OverloadResolutionFailure |
+| 238 | CheckResult | candidate | OverloadResolutionFailure |
+| 238 | api.GroupAccelerationCurrentGet | unresolved | None |
+| 239 | ReadRequiredFirst | candidate | OverloadResolutionFailure |
+| 240 | string.Join | candidate | OverloadResolutionFailure |
+| 246 | positionValue.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 248 | SanitizeResponseText | candidate | OverloadResolutionFailure |
+| 250 | motionStatus[0].ToString | unresolved | None |
+| 252 | hardwareStatus.ToString | unresolved | None |
+| 254 | velocity.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 256 | acceleration.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 259 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 142 | if | 조건에 따라 분기합니다: if (tokens.Count < 5) |
-| 144 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("XPS axis command is invalid.") |
-| 144 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("XPS axis command is invalid."); |
-| 147 | local-declaration | 지역 변수를 선언합니다: var axisName = tokens[3]; |
-| 147 | variable-initializer | 변수의 초기값을 지정합니다: axisName = tokens[3] |
-| 148 | conditional-expression | 조건에 따라 결과식을 선택합니다: tokens.Count >= 6 ? tokens[4] : axisName |
-| 148 | local-declaration | 지역 변수를 선언합니다: var groupName = tokens.Count >= 6 ? tokens[4] : axisName; |
-| 148 | variable-initializer | 변수의 초기값을 지정합니다: groupName = tokens.Count >= 6 ? tokens[4] : axisName |
-| 149 | conditional-expression | 조건에 따라 결과식을 선택합니다: tokens.Count >= 6 ? 5 : 4 |
-| 149 | local-declaration | 지역 변수를 선언합니다: var commandIndex = tokens.Count >= 6 ? 5 : 4; |
-| 149 | variable-initializer | 변수의 초기값을 지정합니다: commandIndex = tokens.Count >= 6 ? 5 : 4 |
-| 150 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[commandIndex].ToUpperInvariant() |
-| 150 | local-declaration | 지역 변수를 선언합니다: var command = tokens[commandIndex].ToUpperInvariant(); |
-| 150 | variable-initializer | 변수의 초기값을 지정합니다: command = tokens[commandIndex].ToUpperInvariant() |
-| 151 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
-| 152 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke() |
-| 153 | switch | 값에 따라 분기합니다: switch (command) |
-| 155 | case | 분기값/패턴의 구간입니다: case "SERVO_ON": |
-| 156 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupMotionEnable(groupName, out var servoOnError), servoOnError) |
-| 156 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupMotionEnable(groupName, out var servoOnError) |
-| 157 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:SERVO_ON"; |
-| 158 | case | 분기값/패턴의 구간입니다: case "SERVO_OFF": |
-| 159 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupMotionDisable(groupName, out var servoOffError), servoOffError) |
-| 159 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupMotionDisable(groupName, out var servoOffError) |
-| 160 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:SERVO_OFF"; |
-| 161 | case | 분기값/패턴의 구간입니다: case "HOME": |
-| 162 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupInitialize(groupName, out var initializeError), initializeError) |
-| 162 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupInitialize(groupName, out var initializeError) |
-| 163 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke() |
-| 164 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupHomeSearch(groupName, out var homeError), homeError) |
-| 164 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupHomeSearch(groupName, out var homeError) |
-| 165 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:HOME"; |
-| 166 | case | 분기값/패턴의 구간입니다: case "MOVE_ABS": |
-| 167 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupMoveAbsolute(groupName, [ReadDouble(tokens, commandIndex + 1, "MOVE_ABS")], 1, out var moveAbsError), moveAbsError) |
-| 167 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupMoveAbsolute(groupName, [ReadDouble(tokens, commandIndex + 1, "MOVE_ABS")], 1, out var moveAbsError) |
-| 167 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, commandIndex + 1, "MOVE_ABS") |
-| 168 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:MOVE_ABS"; |
-| 169 | case | 분기값/패턴의 구간입니다: case "MOVE_REL": |
-| 170 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupMoveRelative(groupName, [ReadDouble(tokens, commandIndex + 1, "MOVE_REL")], 1, out var moveRelError), moveRelError) |
-| 170 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupMoveRelative(groupName, [ReadDouble(tokens, commandIndex + 1, "MOVE_REL")], 1, out var moveRelError) |
-| 170 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, commandIndex + 1, "MOVE_REL") |
-| 171 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:MOVE_REL"; |
-| 172 | case | 분기값/패턴의 구간입니다: case "SET_PROFILE": |
-| 173 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.PositionerSGammaVelocityAndAccelerationSet(axisName, ReadPositiveDouble(tokens, commandIndex + 1, "SET_PROFILE VELOCITY"), ReadPositiveDouble(tokens, commandIndex + 2, "SET_PROFILE ACCELERATION"), ou… |
-| 173 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.PositionerSGammaVelocityAndAccelerationSet(axisName, ReadPositiveDouble(tokens, commandIndex + 1, "SET_PROFILE VELOCITY"), ReadPositiveDouble(tokens, commandIndex + 2, "SET_PROFILE ACCELERATION"), out var profileErro… |
-| 173 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadPositiveDouble(tokens, commandIndex + 1, "SET_PROFILE VELOCITY") |
-| 173 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadPositiveDouble(tokens, commandIndex + 2, "SET_PROFILE ACCELERATION") |
-| 174 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:SET_PROFILE"; |
-| 175 | case | 분기값/패턴의 구간입니다: case "JOG": |
-| 176 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, commandIndex + 1, "JOG VELOCITY") |
-| 176 | local-declaration | 지역 변수를 선언합니다: var jogVelocity = ReadDouble(tokens, commandIndex + 1, "JOG VELOCITY"); |
-| 176 | variable-initializer | 변수의 초기값을 지정합니다: jogVelocity = ReadDouble(tokens, commandIndex + 1, "JOG VELOCITY") |
-| 177 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadPositiveDouble(tokens, commandIndex + 2, "JOG ACCELERATION") |
-| 177 | local-declaration | 지역 변수를 선언합니다: var jogAcceleration = ReadPositiveDouble(tokens, commandIndex + 2, "JOG ACCELERATION"); |
-| 177 | variable-initializer | 변수의 초기값을 지정합니다: jogAcceleration = ReadPositiveDouble(tokens, commandIndex + 2, "JOG ACCELERATION") |
-| 178 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(jogVelocity) |
-| 178 | if | 조건에 따라 분기합니다: if (Math.Abs(jogVelocity) <= double.Epsilon) |
-| 180 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("XPS JOG velocity must not be zero.") |
-| 180 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("XPS JOG velocity must not be zero."); |
-| 183 | try | 예외 처리 범위입니다: try |
-| 185 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke() |
-| 186 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupJogModeEnable(groupName, out var jogEnableError), jogEnableError) |
-| 186 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupJogModeEnable(groupName, out var jogEnableError) |
-| 187 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
-| 188 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke() |
-| 189 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupJogParametersSet(groupName, [jogVelocity], [jogAcceleration], 1, out var jogSetError), jogSetError) |
-| 189 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupJogParametersSet(groupName, [jogVelocity], [jogAcceleration], 1, out var jogSetError) |
-| 190 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
-| 191 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke() |
-| 193 | catch | 지정 예외를 처리합니다: catch (Exception jogException) |
-| 195 | try | 예외 처리 범위입니다: try |
-| 197 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopJogAndDisable(api, groupName) |
-| 199 | catch | 지정 예외를 처리합니다: catch (Exception cleanupException) |
-| 201 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new AggregateException("XPS jog start and cleanup both failed.", jogException, cleanupException) |
-| 201 | throw | 예외를 발생/전달합니다: throw new AggregateException("XPS jog start and cleanup both failed.", jogException, cleanupException); |
-| 204 | throw | 예외를 발생/전달합니다: throw; |
-| 207 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:JOG"; |
-| 208 | case | 분기값/패턴의 구간입니다: case "JOG_STOP": |
-| 209 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopJogAndDisable(api, groupName) |
-| 210 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:JOG_STOP"; |
-| 211 | case | 분기값/패턴의 구간입니다: case "STOP": |
-| 212 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupMoveAbort(groupName, out var stopError), stopError) |
-| 212 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupMoveAbort(groupName, out var stopError) |
-| 213 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:STOP"; |
-| 214 | case | 분기값/패턴의 구간입니다: case "RESET_ALARM": |
-| 215 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupInitialize(groupName, out var resetError), resetError) |
-| 215 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupInitialize(groupName, out var resetError) |
-| 216 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:RESET_ALARM"; |
-| 217 | case | 분기값/패턴의 구간입니다: case "READ": |
-| 218 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupPositionCurrentGet(groupName, out var position, 1, out var readError), readError) |
-| 218 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupPositionCurrentGet(groupName, out var position, 1, out var readError) |
-| 219 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadRequiredFirst(position, "position") |
-| 219 | local-declaration | 지역 변수를 선언합니다: var positionValue = ReadRequiredFirst(position, "position"); |
-| 219 | variable-initializer | 변수의 초기값을 지정합니다: positionValue = ReadRequiredFirst(position, "position") |
-| 220 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupStatusGet(groupName, out var groupStatus, out var groupStatusError), groupStatusError) |
-| 220 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupStatusGet(groupName, out var groupStatus, out var groupStatusError) |
-| 221 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupStatusStringGet(groupStatus, out var groupStatusText, out var groupStatusTextError), groupStatusTextError) |
-| 221 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupStatusStringGet(groupStatus, out var groupStatusText, out var groupStatusTextError) |
-| 222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupMotionStatusGet(groupName, out var motionStatus, 1, out var motionStatusError), motionStatusError) |
-| 222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupMotionStatusGet(groupName, out var motionStatus, 1, out var motionStatusError) |
-| 223 | if | 조건에 따라 분기합니다: if (motionStatus.Length == 0) |
-| 225 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("XPS motion status response is empty.") |
-| 225 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("XPS motion status response is empty."); |
-| 228 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.PositionerHardwareStatusGet(axisName, out var hardwareStatus, out var hardwareStatusError), hardwareStatusError) |
-| 228 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.PositionerHardwareStatusGet(axisName, out var hardwareStatus, out var hardwareStatusError) |
-| 229 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupVelocityCurrentGet(groupName, out var currentVelocity, 1, out var velocityError), velocityError) |
-| 229 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupVelocityCurrentGet(groupName, out var currentVelocity, 1, out var velocityError) |
-| 230 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadRequiredFirst(currentVelocity, "velocity") |
-| 230 | local-declaration | 지역 변수를 선언합니다: var velocity = ReadRequiredFirst(currentVelocity, "velocity"); |
-| 230 | variable-initializer | 변수의 초기값을 지정합니다: velocity = ReadRequiredFirst(currentVelocity, "velocity") |
-| 231 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupAccelerationCurrentGet(groupName, out var currentAcceleration, 1, out var accelerationError), accelerationError) |
-| 231 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupAccelerationCurrentGet(groupName, out var currentAcceleration, 1, out var accelerationError) |
-| 232 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadRequiredFirst(currentAcceleration, "acceleration") |
-| 232 | local-declaration | 지역 변수를 선언합니다: var acceleration = ReadRequiredFirst(currentAcceleration, "acceleration"); |
-| 232 | variable-initializer | 변수의 초기값을 지정합니다: acceleration = ReadRequiredFirst(currentAcceleration, "acceleration") |
-| 233 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join( ":", "OK", "AXIS", axisName, "FPOS", positionValue.ToString("F6", CultureInfo.InvariantCulture), "GROUP_STATUS_TEXT", SanitizeResponseText(groupStatusText), "MOTION_STATUS", motionStatus[0].ToString(CultureI… |
-| 233 | return | 호출자에게 값 또는 제어를 반환합니다: return string.Join( ":", "OK", "AXIS", axisName, "FPOS", positionValue.ToString("F6", CultureInfo.InvariantCulture), "GROUP_STATUS_TEXT", SanitizeResponseText(groupStatusText), "MOTION_STATUS", motionStatus[0].ToString(CultureInfo |
-| 239 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: positionValue.ToString("F6", CultureInfo.InvariantCulture) |
-| 241 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SanitizeResponseText(groupStatusText) |
-| 243 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: motionStatus[0].ToString(CultureInfo.InvariantCulture) |
-| 245 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: hardwareStatus.ToString(CultureInfo.InvariantCulture) |
-| 247 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: velocity.ToString("F6", CultureInfo.InvariantCulture) |
-| 249 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: acceleration.ToString("F6", CultureInfo.InvariantCulture) |
-| 251 | case | 분기값/패턴의 구간입니다: default: |
-| 252 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"XPS axis command is unknown: {command}") |
-| 252 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"XPS axis command is unknown: {command}"); |
+| 149 | if | 조건에 따라 분기합니다: if (tokens.Count < 5) |
+| 151 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("XPS axis command is invalid.") |
+| 151 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("XPS axis command is invalid."); |
+| 154 | local-declaration | 지역 변수를 선언합니다: var axisName = tokens[3]; |
+| 154 | variable-initializer | 변수의 초기값을 지정합니다: axisName = tokens[3] |
+| 155 | conditional-expression | 조건에 따라 결과식을 선택합니다: tokens.Count >= 6 ? tokens[4] : axisName |
+| 155 | local-declaration | 지역 변수를 선언합니다: var groupName = tokens.Count >= 6 ? tokens[4] : axisName; |
+| 155 | variable-initializer | 변수의 초기값을 지정합니다: groupName = tokens.Count >= 6 ? tokens[4] : axisName |
+| 156 | conditional-expression | 조건에 따라 결과식을 선택합니다: tokens.Count >= 6 ? 5 : 4 |
+| 156 | local-declaration | 지역 변수를 선언합니다: var commandIndex = tokens.Count >= 6 ? 5 : 4; |
+| 156 | variable-initializer | 변수의 초기값을 지정합니다: commandIndex = tokens.Count >= 6 ? 5 : 4 |
+| 157 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[commandIndex].ToUpperInvariant() |
+| 157 | local-declaration | 지역 변수를 선언합니다: var command = tokens[commandIndex].ToUpperInvariant(); |
+| 157 | variable-initializer | 변수의 초기값을 지정합니다: command = tokens[commandIndex].ToUpperInvariant() |
+| 158 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
+| 159 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke() |
+| 160 | switch | 값에 따라 분기합니다: switch (command) |
+| 162 | case | 분기값/패턴의 구간입니다: case "SERVO_ON": |
+| 163 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupMotionEnable(groupName, out var servoOnError), servoOnError) |
+| 163 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupMotionEnable(groupName, out var servoOnError) |
+| 164 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:SERVO_ON"; |
+| 165 | case | 분기값/패턴의 구간입니다: case "SERVO_OFF": |
+| 166 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupMotionDisable(groupName, out var servoOffError), servoOffError) |
+| 166 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupMotionDisable(groupName, out var servoOffError) |
+| 167 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:SERVO_OFF"; |
+| 168 | case | 분기값/패턴의 구간입니다: case "HOME": |
+| 169 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupInitialize(groupName, out var initializeError), initializeError) |
+| 169 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupInitialize(groupName, out var initializeError) |
+| 170 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke() |
+| 171 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupHomeSearch(groupName, out var homeError), homeError) |
+| 171 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupHomeSearch(groupName, out var homeError) |
+| 172 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:HOME"; |
+| 173 | case | 분기값/패턴의 구간입니다: case "MOVE_ABS": |
+| 174 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupMoveAbsolute(groupName, [ReadDouble(tokens, commandIndex + 1, "MOVE_ABS")], 1, out var moveAbsError), moveAbsError) |
+| 174 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupMoveAbsolute(groupName, [ReadDouble(tokens, commandIndex + 1, "MOVE_ABS")], 1, out var moveAbsError) |
+| 174 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, commandIndex + 1, "MOVE_ABS") |
+| 175 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:MOVE_ABS"; |
+| 176 | case | 분기값/패턴의 구간입니다: case "MOVE_REL": |
+| 177 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupMoveRelative(groupName, [ReadDouble(tokens, commandIndex + 1, "MOVE_REL")], 1, out var moveRelError), moveRelError) |
+| 177 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupMoveRelative(groupName, [ReadDouble(tokens, commandIndex + 1, "MOVE_REL")], 1, out var moveRelError) |
+| 177 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, commandIndex + 1, "MOVE_REL") |
+| 178 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:MOVE_REL"; |
+| 179 | case | 분기값/패턴의 구간입니다: case "SET_PROFILE": |
+| 180 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.PositionerSGammaVelocityAndAccelerationSet(axisName, ReadPositiveDouble(tokens, commandIndex + 1, "SET_PROFILE VELOCITY"), ReadPositiveDouble(tokens, commandIndex + 2, "SET_PROFILE ACCELERATION"), ou… |
+| 180 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.PositionerSGammaVelocityAndAccelerationSet(axisName, ReadPositiveDouble(tokens, commandIndex + 1, "SET_PROFILE VELOCITY"), ReadPositiveDouble(tokens, commandIndex + 2, "SET_PROFILE ACCELERATION"), out var profileErro… |
+| 180 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadPositiveDouble(tokens, commandIndex + 1, "SET_PROFILE VELOCITY") |
+| 180 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadPositiveDouble(tokens, commandIndex + 2, "SET_PROFILE ACCELERATION") |
+| 181 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:SET_PROFILE"; |
+| 182 | case | 분기값/패턴의 구간입니다: case "JOG": |
+| 183 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, commandIndex + 1, "JOG VELOCITY") |
+| 183 | local-declaration | 지역 변수를 선언합니다: var jogVelocity = ReadDouble(tokens, commandIndex + 1, "JOG VELOCITY"); |
+| 183 | variable-initializer | 변수의 초기값을 지정합니다: jogVelocity = ReadDouble(tokens, commandIndex + 1, "JOG VELOCITY") |
+| 184 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadPositiveDouble(tokens, commandIndex + 2, "JOG ACCELERATION") |
+| 184 | local-declaration | 지역 변수를 선언합니다: var jogAcceleration = ReadPositiveDouble(tokens, commandIndex + 2, "JOG ACCELERATION"); |
+| 184 | variable-initializer | 변수의 초기값을 지정합니다: jogAcceleration = ReadPositiveDouble(tokens, commandIndex + 2, "JOG ACCELERATION") |
+| 185 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(jogVelocity) |
+| 185 | if | 조건에 따라 분기합니다: if (Math.Abs(jogVelocity) <= double.Epsilon) |
+| 187 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("XPS JOG velocity must not be zero.") |
+| 187 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("XPS JOG velocity must not be zero."); |
+| 190 | try | 예외 처리 범위입니다: try |
+| 192 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke() |
+| 193 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupJogModeEnable(groupName, out var jogEnableError), jogEnableError) |
+| 193 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupJogModeEnable(groupName, out var jogEnableError) |
+| 194 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
+| 195 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke() |
+| 196 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupJogParametersSet(groupName, [jogVelocity], [jogAcceleration], 1, out var jogSetError), jogSetError) |
+| 196 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupJogParametersSet(groupName, [jogVelocity], [jogAcceleration], 1, out var jogSetError) |
+| 197 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
+| 198 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke() |
+| 200 | catch | 지정 예외를 처리합니다: catch (Exception jogException) |
+| 202 | try | 예외 처리 범위입니다: try |
+| 204 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopJogAndDisable(api, groupName) |
+| 206 | catch | 지정 예외를 처리합니다: catch (Exception cleanupException) |
+| 208 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new AggregateException("XPS jog start and cleanup both failed.", jogException, cleanupException) |
+| 208 | throw | 예외를 발생/전달합니다: throw new AggregateException("XPS jog start and cleanup both failed.", jogException, cleanupException); |
+| 211 | throw | 예외를 발생/전달합니다: throw; |
+| 214 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:JOG"; |
+| 215 | case | 분기값/패턴의 구간입니다: case "JOG_STOP": |
+| 216 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopJogAndDisable(api, groupName) |
+| 217 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:JOG_STOP"; |
+| 218 | case | 분기값/패턴의 구간입니다: case "STOP": |
+| 219 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupMoveAbort(groupName, out var stopError), stopError) |
+| 219 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupMoveAbort(groupName, out var stopError) |
+| 220 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:STOP"; |
+| 221 | case | 분기값/패턴의 구간입니다: case "RESET_ALARM": |
+| 222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupInitialize(groupName, out var resetError), resetError) |
+| 222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupInitialize(groupName, out var resetError) |
+| 223 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{axisName}:RESET_ALARM"; |
+| 224 | case | 분기값/패턴의 구간입니다: case "READ": |
+| 225 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupPositionCurrentGet(groupName, out var position, 1, out var readError), readError) |
+| 225 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupPositionCurrentGet(groupName, out var position, 1, out var readError) |
+| 226 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadRequiredFirst(position, "position") |
+| 226 | local-declaration | 지역 변수를 선언합니다: var positionValue = ReadRequiredFirst(position, "position"); |
+| 226 | variable-initializer | 변수의 초기값을 지정합니다: positionValue = ReadRequiredFirst(position, "position") |
+| 227 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupStatusGet(groupName, out var groupStatus, out var groupStatusError), groupStatusError) |
+| 227 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupStatusGet(groupName, out var groupStatus, out var groupStatusError) |
+| 228 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupStatusStringGet(groupStatus, out var groupStatusText, out var groupStatusTextError), groupStatusTextError) |
+| 228 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupStatusStringGet(groupStatus, out var groupStatusText, out var groupStatusTextError) |
+| 229 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupMotionStatusGet(groupName, out var motionStatus, 1, out var motionStatusError), motionStatusError) |
+| 229 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupMotionStatusGet(groupName, out var motionStatus, 1, out var motionStatusError) |
+| 230 | if | 조건에 따라 분기합니다: if (motionStatus.Length == 0) |
+| 232 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("XPS motion status response is empty.") |
+| 232 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("XPS motion status response is empty."); |
+| 235 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.PositionerHardwareStatusGet(axisName, out var hardwareStatus, out var hardwareStatusError), hardwareStatusError) |
+| 235 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.PositionerHardwareStatusGet(axisName, out var hardwareStatus, out var hardwareStatusError) |
+| 236 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupVelocityCurrentGet(groupName, out var currentVelocity, 1, out var velocityError), velocityError) |
+| 236 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupVelocityCurrentGet(groupName, out var currentVelocity, 1, out var velocityError) |
+| 237 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadRequiredFirst(currentVelocity, "velocity") |
+| 237 | local-declaration | 지역 변수를 선언합니다: var velocity = ReadRequiredFirst(currentVelocity, "velocity"); |
+| 237 | variable-initializer | 변수의 초기값을 지정합니다: velocity = ReadRequiredFirst(currentVelocity, "velocity") |
+| 238 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupAccelerationCurrentGet(groupName, out var currentAcceleration, 1, out var accelerationError), accelerationError) |
+| 238 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupAccelerationCurrentGet(groupName, out var currentAcceleration, 1, out var accelerationError) |
+| 239 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadRequiredFirst(currentAcceleration, "acceleration") |
+| 239 | local-declaration | 지역 변수를 선언합니다: var acceleration = ReadRequiredFirst(currentAcceleration, "acceleration"); |
+| 239 | variable-initializer | 변수의 초기값을 지정합니다: acceleration = ReadRequiredFirst(currentAcceleration, "acceleration") |
+| 240 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join( ":", "OK", "AXIS", axisName, "FPOS", positionValue.ToString("F6", CultureInfo.InvariantCulture), "GROUP_STATUS_TEXT", SanitizeResponseText(groupStatusText), "MOTION_STATUS", motionStatus[0].ToString(CultureI… |
+| 240 | return | 호출자에게 값 또는 제어를 반환합니다: return string.Join( ":", "OK", "AXIS", axisName, "FPOS", positionValue.ToString("F6", CultureInfo.InvariantCulture), "GROUP_STATUS_TEXT", SanitizeResponseText(groupStatusText), "MOTION_STATUS", motionStatus[0].ToString(CultureInfo |
+| 246 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: positionValue.ToString("F6", CultureInfo.InvariantCulture) |
+| 248 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SanitizeResponseText(groupStatusText) |
+| 250 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: motionStatus[0].ToString(CultureInfo.InvariantCulture) |
+| 252 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: hardwareStatus.ToString(CultureInfo.InvariantCulture) |
+| 254 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: velocity.ToString("F6", CultureInfo.InvariantCulture) |
+| 256 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: acceleration.ToString("F6", CultureInfo.InvariantCulture) |
+| 258 | case | 분기값/패턴의 구간입니다: default: |
+| 259 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"XPS axis command is unknown: {command}") |
+| 259 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"XPS axis command is unknown: {command}"); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteAxisFunction"]
- N0["L142 if"]
+ N0["L149 if"]
  M -->|포함| N0
- N1["L153 switch"]
+ N1["L160 switch"]
  M -->|포함| N1
- N2["L178 if"]
+ N2["L185 if"]
  N1 -->|포함| N2
- N3["L183 try"]
+ N3["L190 try"]
  N1 -->|포함| N3
- N4["L193 catch"]
+ N4["L200 catch"]
  N3 -->|포함| N4
- N5["L195 try"]
+ N5["L202 try"]
  N4 -->|포함| N5
- N6["L199 catch"]
+ N6["L206 catch"]
  N5 -->|포함| N6
- N7["L223 if"]
+ N7["L230 if"]
  N1 -->|포함| N7
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteIoFunction` · L256–281
+### MethodDeclaration `ExecuteIoFunction` · L263–288
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:256–281](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L256-L281)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:263–288](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L263-L288)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -847,74 +857,74 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L136-L136) | ExecuteIoFunction | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L143-L143) | ExecuteIoFunction | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 260 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 263 | tokens[2].Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 263 | tokens[2].Trim | resolved | string string.Trim() |
-| 264 | ParseDigitalIoAddress | resolved | (string GpioName, int BitNo) Drilling.Common.Motion.CXpsComm.ParseDigitalIoAddress(string) · Drilling.Common/Motion/XPS/CXpsComm.cs:599 |
-| 265 | tokens[3].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 269 | CheckResult | candidate | OverloadResolutionFailure |
-| 269 | api.GPIODigitalGet | unresolved | None |
-| 275 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 279 | CheckResult | candidate | OverloadResolutionFailure |
-| 279 | api.GPIODigitalSet | unresolved | None |
+| 267 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 270 | tokens[2].Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 270 | tokens[2].Trim | resolved | string string.Trim() |
+| 271 | ParseDigitalIoAddress | resolved | (string GpioName, int BitNo) Drilling.Common.Motion.CXpsComm.ParseDigitalIoAddress(string) · Drilling.Common/Motion/XPS/CXpsComm.cs:606 |
+| 272 | tokens[3].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 276 | CheckResult | candidate | OverloadResolutionFailure |
+| 276 | api.GPIODigitalGet | unresolved | None |
+| 282 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 286 | CheckResult | candidate | OverloadResolutionFailure |
+| 286 | api.GPIODigitalSet | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 258 | if | 조건에 따라 분기합니다: if (tokens.Count < 4) |
-| 260 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("XPS IO command is invalid.") |
-| 260 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("XPS IO command is invalid."); |
-| 263 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Trim().ToUpperInvariant() |
-| 263 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Trim() |
-| 263 | local-declaration | 지역 변수를 선언합니다: var address = tokens[2].Trim().ToUpperInvariant(); |
-| 263 | variable-initializer | 변수의 초기값을 지정합니다: address = tokens[2].Trim().ToUpperInvariant() |
-| 264 | assignment | 값을 대상에 대입합니다: var(gpioName, bitNo) = ParseDigitalIoAddress(address) |
-| 264 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseDigitalIoAddress(address) |
-| 265 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[3].ToUpperInvariant() |
-| 265 | local-declaration | 지역 변수를 선언합니다: var command = tokens[3].ToUpperInvariant(); |
-| 265 | variable-initializer | 변수의 초기값을 지정합니다: command = tokens[3].ToUpperInvariant() |
-| 266 | local-declaration | 지역 변수를 선언합니다: var mask = checked((ushort)(1 << bitNo)); |
-| 266 | variable-initializer | 변수의 초기값을 지정합니다: mask = checked((ushort)(1 << bitNo)) |
-| 267 | if | 조건에 따라 분기합니다: if (command == "READ") |
-| 269 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GPIODigitalGet(gpioName, out var value, out var readError), readError) |
-| 269 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GPIODigitalGet(gpioName, out var value, out var readError) |
-| 270 | conditional-expression | 조건에 따라 결과식을 선택합니다: (value & mask) != 0 ? "ON" : "OFF" |
-| 270 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:IO:{address}:{((value & mask) != 0 ? "ON" : "OFF")}"; |
-| 273 | if | 조건에 따라 분기합니다: if (command is not ("ON" or "OFF")) |
-| 275 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"XPS IO command is unknown: {command}") |
-| 275 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"XPS IO command is unknown: {command}"); |
-| 278 | conditional-expression | 조건에 따라 결과식을 선택합니다: command == "ON" ? mask : (ushort)0 |
-| 278 | local-declaration | 지역 변수를 선언합니다: var output = command == "ON" ? mask : (ushort)0; |
-| 278 | variable-initializer | 변수의 초기값을 지정합니다: output = command == "ON" ? mask : (ushort)0 |
-| 279 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GPIODigitalSet(gpioName, mask, output, out var writeError), writeError) |
-| 279 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GPIODigitalSet(gpioName, mask, output, out var writeError) |
-| 280 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:IO:{address}:{command}"; |
+| 265 | if | 조건에 따라 분기합니다: if (tokens.Count < 4) |
+| 267 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("XPS IO command is invalid.") |
+| 267 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("XPS IO command is invalid."); |
+| 270 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Trim().ToUpperInvariant() |
+| 270 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Trim() |
+| 270 | local-declaration | 지역 변수를 선언합니다: var address = tokens[2].Trim().ToUpperInvariant(); |
+| 270 | variable-initializer | 변수의 초기값을 지정합니다: address = tokens[2].Trim().ToUpperInvariant() |
+| 271 | assignment | 값을 대상에 대입합니다: var(gpioName, bitNo) = ParseDigitalIoAddress(address) |
+| 271 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseDigitalIoAddress(address) |
+| 272 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[3].ToUpperInvariant() |
+| 272 | local-declaration | 지역 변수를 선언합니다: var command = tokens[3].ToUpperInvariant(); |
+| 272 | variable-initializer | 변수의 초기값을 지정합니다: command = tokens[3].ToUpperInvariant() |
+| 273 | local-declaration | 지역 변수를 선언합니다: var mask = checked((ushort)(1 << bitNo)); |
+| 273 | variable-initializer | 변수의 초기값을 지정합니다: mask = checked((ushort)(1 << bitNo)) |
+| 274 | if | 조건에 따라 분기합니다: if (command == "READ") |
+| 276 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GPIODigitalGet(gpioName, out var value, out var readError), readError) |
+| 276 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GPIODigitalGet(gpioName, out var value, out var readError) |
+| 277 | conditional-expression | 조건에 따라 결과식을 선택합니다: (value & mask) != 0 ? "ON" : "OFF" |
+| 277 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:IO:{address}:{((value & mask) != 0 ? "ON" : "OFF")}"; |
+| 280 | if | 조건에 따라 분기합니다: if (command is not ("ON" or "OFF")) |
+| 282 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"XPS IO command is unknown: {command}") |
+| 282 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"XPS IO command is unknown: {command}"); |
+| 285 | conditional-expression | 조건에 따라 결과식을 선택합니다: command == "ON" ? mask : (ushort)0 |
+| 285 | local-declaration | 지역 변수를 선언합니다: var output = command == "ON" ? mask : (ushort)0; |
+| 285 | variable-initializer | 변수의 초기값을 지정합니다: output = command == "ON" ? mask : (ushort)0 |
+| 286 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GPIODigitalSet(gpioName, mask, output, out var writeError), writeError) |
+| 286 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GPIODigitalSet(gpioName, mask, output, out var writeError) |
+| 287 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:IO:{address}:{command}"; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteIoFunction"]
- N0["L258 if"]
+ N0["L265 if"]
  M -->|포함| N0
- N1["L267 if"]
+ N1["L274 if"]
  M -->|포함| N1
- N2["L273 if"]
+ N2["L280 if"]
  M -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteRawCommand` · L283–302
+### MethodDeclaration `ExecuteRawCommand` · L290–309
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:283–302](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L283-L302)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:290–309](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L290-L309)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -934,46 +944,46 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L130-L130) | ExecuteRawCommand | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L137-L137) | ExecuteRawCommand | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L137-L137) | ExecuteRawCommand | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L144-L144) | ExecuteRawCommand | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 285 | function.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 285 | function.Trim | resolved | string string.Trim() |
-| 287 | ExecuteStatus | resolved | string ExecuteStatus(XPS) · Drilling.Common/Motion/XPS/CXpsComm.cs:290 |
-| 288 | ExecuteSockets | resolved | string ExecuteSockets(XPS) · Drilling.Common/Motion/XPS/CXpsComm.cs:297 |
-| 289 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 292 | function.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 292 | function.Trim | resolved | string string.Trim() |
+| 294 | ExecuteStatus | resolved | string ExecuteStatus(XPS) · Drilling.Common/Motion/XPS/CXpsComm.cs:297 |
+| 295 | ExecuteSockets | resolved | string ExecuteSockets(XPS) · Drilling.Common/Motion/XPS/CXpsComm.cs:304 |
+| 296 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 285 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: function.Trim().ToUpperInvariant() |
-| 285 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: function.Trim() |
-| 285 | return | 호출자에게 값 또는 제어를 반환합니다: return function.Trim().ToUpperInvariant() switch { "STATUS" => ExecuteStatus(api), "SOCKETS" => ExecuteSockets(api), _ => throw new InvalidOperationException($"XPS raw command is not supported yet: {function}")}; |
-| 285 | switch-expression | 값별 결과식을 선택합니다: function.Trim().ToUpperInvariant() switch { "STATUS" => ExecuteStatus(api), "SOCKETS" => ExecuteSockets(api), _ => throw new InvalidOperationException($"XPS raw command is not supported yet: {function}")} |
-| 287 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteStatus(api) |
-| 288 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteSockets(api) |
-| 289 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"XPS raw command is not supported yet: {function}") |
-| 289 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"XPS raw command is not supported yet: {function}") |
+| 292 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: function.Trim().ToUpperInvariant() |
+| 292 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: function.Trim() |
+| 292 | return | 호출자에게 값 또는 제어를 반환합니다: return function.Trim().ToUpperInvariant() switch { "STATUS" => ExecuteStatus(api), "SOCKETS" => ExecuteSockets(api), _ => throw new InvalidOperationException($"XPS raw command is not supported yet: {function}")}; |
+| 292 | switch-expression | 값별 결과식을 선택합니다: function.Trim().ToUpperInvariant() switch { "STATUS" => ExecuteStatus(api), "SOCKETS" => ExecuteSockets(api), _ => throw new InvalidOperationException($"XPS raw command is not supported yet: {function}")} |
+| 294 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteStatus(api) |
+| 295 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteSockets(api) |
+| 296 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"XPS raw command is not supported yet: {function}") |
+| 296 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"XPS raw command is not supported yet: {function}") |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteRawCommand"]
- N0["L285 switch-expression"]
+ N0["L292 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ExecuteStatus` · L290–295
+### LocalFunctionStatement `ExecuteStatus` · L297–302
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:290–295](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L290-L295)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:297–302](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L297-L302)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -992,32 +1002,32 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:287–287](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L287-L287) | ExecuteStatus | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L294-L294) | ExecuteStatus | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 292 | CheckResult | candidate | OverloadResolutionFailure |
-| 292 | xps.ControllerStatusGet | unresolved | None |
-| 293 | CheckResult | candidate | OverloadResolutionFailure |
-| 293 | xps.ControllerStatusStringGet | unresolved | None |
+| 299 | CheckResult | candidate | OverloadResolutionFailure |
+| 299 | xps.ControllerStatusGet | unresolved | None |
+| 300 | CheckResult | candidate | OverloadResolutionFailure |
+| 300 | xps.ControllerStatusStringGet | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 292 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(xps, xps.ControllerStatusGet(out var status, out var statusError), statusError) |
-| 292 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: xps.ControllerStatusGet(out var status, out var statusError) |
-| 293 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(xps, xps.ControllerStatusStringGet(status, out var statusText, out var statusTextError), statusTextError) |
-| 293 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: xps.ControllerStatusStringGet(status, out var statusText, out var statusTextError) |
-| 294 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:STATUS:{status}:{statusText}"; |
+| 299 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(xps, xps.ControllerStatusGet(out var status, out var statusError), statusError) |
+| 299 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: xps.ControllerStatusGet(out var status, out var statusError) |
+| 300 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(xps, xps.ControllerStatusStringGet(status, out var statusText, out var statusTextError), statusTextError) |
+| 300 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: xps.ControllerStatusStringGet(status, out var statusText, out var statusTextError) |
+| 301 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:STATUS:{status}:{statusText}"; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ExecuteSockets` · L297–301
+### LocalFunctionStatement `ExecuteSockets` · L304–308
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:297–301](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L297-L301)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:304–308](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L304-L308)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1036,28 +1046,28 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L288-L288) | ExecuteSockets | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L295-L295) | ExecuteSockets | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 299 | CheckResult | candidate | OverloadResolutionFailure |
-| 299 | xps.SocketsStatusGet | unresolved | None |
+| 306 | CheckResult | candidate | OverloadResolutionFailure |
+| 306 | xps.SocketsStatusGet | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 299 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(xps, xps.SocketsStatusGet(out var result, out var socketError), socketError) |
-| 299 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: xps.SocketsStatusGet(out var result, out var socketError) |
-| 300 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:SOCKETS:{result}"; |
+| 306 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(xps, xps.SocketsStatusGet(out var result, out var socketError), socketError) |
+| 306 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: xps.SocketsStatusGet(out var result, out var socketError) |
+| 307 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:SOCKETS:{result}"; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CloseApi` · L304–323
+### MethodDeclaration `CloseApi` · L311–330
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:304–323](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L304-L323)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:311–330](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L311-L330)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1070,48 +1080,48 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L30-L30) | CloseApi | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L44-L44) | CloseApi | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L111-L111) | CloseApi | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L30-L30) | CloseApi | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L44-L44) | CloseApi | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L118-L118) | CloseApi | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 313 | _api.CloseInstrument | unresolved | None |
+| 320 | _api.CloseInstrument | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 306 | if | 조건에 따라 분기합니다: if (_api is null) |
-| 308 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 311 | try | 예외 처리 범위입니다: try |
-| 313 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _api.CloseInstrument() |
-| 315 | catch | 지정 예외를 처리합니다: catch  |
-| 319 | finally | 종료 정리 구간입니다: finally |
-| 321 | assignment | 값을 대상에 대입합니다: _api = null |
+| 313 | if | 조건에 따라 분기합니다: if (_api is null) |
+| 315 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 318 | try | 예외 처리 범위입니다: try |
+| 320 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _api.CloseInstrument() |
+| 322 | catch | 지정 예외를 처리합니다: catch  |
+| 326 | finally | 종료 정리 구간입니다: finally |
+| 328 | assignment | 값을 대상에 대입합니다: _api = null |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["CloseApi"]
- N0["L306 if"]
+ N0["L313 if"]
  M -->|포함| N0
- N1["L311 try"]
+ N1["L318 try"]
  M -->|포함| N1
- N2["L315 catch"]
+ N2["L322 catch"]
  N1 -->|포함| N2
- N3["L319 finally"]
+ N3["L326 finally"]
  N1 -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CheckResult` · L325–344
+### MethodDeclaration `CheckResult` · L332–351
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:325–344](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L325-L344)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:332–351](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L332-L351)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1134,48 +1144,48 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 335 | api.ErrorStringGet | unresolved | None |
-| 342 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 343 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 342 | api.ErrorStringGet | unresolved | None |
+| 349 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 350 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 327 | if | 조건에 따라 분기합니다: if (result == 0) |
-| 329 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 332 | local-declaration | 지역 변수를 선언합니다: var error = ""; |
-| 332 | variable-initializer | 변수의 초기값을 지정합니다: error = "" |
-| 333 | try | 예외 처리 범위입니다: try |
-| 335 | assignment | 값을 대상에 대입합니다: _ = api.ErrorStringGet(result, out error, out _) |
-| 335 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.ErrorStringGet(result, out error, out _) |
-| 337 | catch | 지정 예외를 처리합니다: catch  |
-| 339 | assignment | 값을 대상에 대입합니다: error = "" |
-| 342 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(error) |
-| 342 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(error) ? detail : error |
-| 342 | local-declaration | 지역 변수를 선언합니다: var message = string.IsNullOrWhiteSpace(error) ? detail : error; |
-| 342 | variable-initializer | 변수의 초기값을 지정합니다: message = string.IsNullOrWhiteSpace(error) ? detail : error |
-| 343 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"XPS command failed. Code={result}, Detail={message}") |
-| 343 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"XPS command failed. Code={result}, Detail={message}"); |
+| 334 | if | 조건에 따라 분기합니다: if (result == 0) |
+| 336 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 339 | local-declaration | 지역 변수를 선언합니다: var error = ""; |
+| 339 | variable-initializer | 변수의 초기값을 지정합니다: error = "" |
+| 340 | try | 예외 처리 범위입니다: try |
+| 342 | assignment | 값을 대상에 대입합니다: _ = api.ErrorStringGet(result, out error, out _) |
+| 342 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.ErrorStringGet(result, out error, out _) |
+| 344 | catch | 지정 예외를 처리합니다: catch  |
+| 346 | assignment | 값을 대상에 대입합니다: error = "" |
+| 349 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(error) |
+| 349 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(error) ? detail : error |
+| 349 | local-declaration | 지역 변수를 선언합니다: var message = string.IsNullOrWhiteSpace(error) ? detail : error; |
+| 349 | variable-initializer | 변수의 초기값을 지정합니다: message = string.IsNullOrWhiteSpace(error) ? detail : error |
+| 350 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"XPS command failed. Code={result}, Detail={message}") |
+| 350 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"XPS command failed. Code={result}, Detail={message}"); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["CheckResult"]
- N0["L327 if"]
+ N0["L334 if"]
  M -->|포함| N0
- N1["L333 try"]
+ N1["L340 try"]
  M -->|포함| N1
- N2["L337 catch"]
+ N2["L344 catch"]
  N1 -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadDouble` · L346–354
+### MethodDeclaration `ReadDouble` · L353–361
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:346–354](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L346-L354)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:353–361](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L353-L361)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1196,44 +1206,44 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L167-L167) | ReadDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L170-L170) | ReadDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L176-L176) | ReadDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:580–580](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L580-L580) | ReadDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L174-L174) | ReadDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:177–177](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L177-L177) | ReadDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L183-L183) | ReadDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:587–587](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L587-L587) | ReadDouble | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 348 | double.TryParse | resolved | bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
-| 348 | double.IsFinite | resolved | bool double.IsFinite(double) |
-| 350 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 355 | double.TryParse | resolved | bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
+| 355 | double.IsFinite | resolved | bool double.IsFinite(double) |
+| 357 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 348 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(tokens[index], NumberStyles.Float, CultureInfo.InvariantCulture, out var result) |
-| 348 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(result) |
-| 348 | if | 조건에 따라 분기합니다: if (tokens.Count <= index &#124;&#124; !double.TryParse(tokens[index], NumberStyles.Float, CultureInfo.InvariantCulture, out var result) &#124;&#124; !double.IsFinite(result)) |
-| 350 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"XPS {command} parameter must be finite.") |
-| 350 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"XPS {command} parameter must be finite."); |
-| 353 | return | 호출자에게 값 또는 제어를 반환합니다: return result; |
+| 355 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(tokens[index], NumberStyles.Float, CultureInfo.InvariantCulture, out var result) |
+| 355 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(result) |
+| 355 | if | 조건에 따라 분기합니다: if (tokens.Count <= index &#124;&#124; !double.TryParse(tokens[index], NumberStyles.Float, CultureInfo.InvariantCulture, out var result) &#124;&#124; !double.IsFinite(result)) |
+| 357 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"XPS {command} parameter must be finite.") |
+| 357 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"XPS {command} parameter must be finite."); |
+| 360 | return | 호출자에게 값 또는 제어를 반환합니다: return result; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReadDouble"]
- N0["L348 if"]
+ N0["L355 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecutePriorityStop` · L356–385
+### MethodDeclaration `ExecutePriorityStop` · L363–392
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:356–385](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L356-L385)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:363–392](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L363-L392)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1253,67 +1263,67 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L59-L59) | ExecutePriorityStop | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L59-L59) | ExecutePriorityStop | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 358 | BeginCommandDiagnostic | resolved | long Drilling.Common.Motion.CXpsComm.BeginCommandDiagnostic(string) · Drilling.Common/Motion/XPS/CXpsComm.cs:387 |
-| 371 | Task.Factory.StartNew | resolved | System.Threading.Tasks.Task<string> System.Threading.Tasks.TaskFactory.StartNew<string>(System.Func<string>, System.Threading.CancellationToken, System.Threading.Tasks.TaskCreationOptions, System.Threading.Tasks.TaskScheduler) |
-| 372 | stopTask.ContinueWith | resolved | System.Threading.Tasks.Task<System.AggregateException?> System.Threading.Tasks.Task<string>.ContinueWith<System.AggregateException?>(System.Func<System.Threading.Tasks.Task<string>, System.AggregateException?>, System.Threading.CancellationToken, System.Threading.Tasks.TaskContinuationOptions, System.Threading.Tasks.TaskScheduler) |
-| 373 | stopTask.WaitAsync | resolved | System.Threading.Tasks.Task<string> System.Threading.Tasks.Task<string>.WaitAsync(System.Threading.CancellationToken) |
-| 374 | CompletePriorityStop | resolved | void Drilling.Common.Motion.CXpsComm.CompletePriorityStop(long, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:432 |
-| 379 | FailPriorityStop | resolved | string Drilling.Common.Motion.CXpsComm.FailPriorityStop(long, System.Exception) · Drilling.Common/Motion/XPS/CXpsComm.cs:446 |
-| 379 | new TimeoutException | resolved | System.TimeoutException.TimeoutException(string?, System.Exception?) |
-| 383 | FailPriorityStop | resolved | string Drilling.Common.Motion.CXpsComm.FailPriorityStop(long, System.Exception) · Drilling.Common/Motion/XPS/CXpsComm.cs:446 |
+| 365 | BeginCommandDiagnostic | resolved | long Drilling.Common.Motion.CXpsComm.BeginCommandDiagnostic(string) · Drilling.Common/Motion/XPS/CXpsComm.cs:394 |
+| 378 | Task.Factory.StartNew | resolved | System.Threading.Tasks.Task<string> System.Threading.Tasks.TaskFactory.StartNew<string>(System.Func<string>, System.Threading.CancellationToken, System.Threading.Tasks.TaskCreationOptions, System.Threading.Tasks.TaskScheduler) |
+| 379 | stopTask.ContinueWith | resolved | System.Threading.Tasks.Task<System.AggregateException?> System.Threading.Tasks.Task<string>.ContinueWith<System.AggregateException?>(System.Func<System.Threading.Tasks.Task<string>, System.AggregateException?>, System.Threading.CancellationToken, System.Threading.Tasks.TaskContinuationOptions, System.Threading.Tasks.TaskScheduler) |
+| 380 | stopTask.WaitAsync | resolved | System.Threading.Tasks.Task<string> System.Threading.Tasks.Task<string>.WaitAsync(System.Threading.CancellationToken) |
+| 381 | CompletePriorityStop | resolved | void Drilling.Common.Motion.CXpsComm.CompletePriorityStop(long, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:439 |
+| 386 | FailPriorityStop | resolved | string Drilling.Common.Motion.CXpsComm.FailPriorityStop(long, System.Exception) · Drilling.Common/Motion/XPS/CXpsComm.cs:453 |
+| 386 | new TimeoutException | resolved | System.TimeoutException.TimeoutException(string?, System.Exception?) |
+| 390 | FailPriorityStop | resolved | string Drilling.Common.Motion.CXpsComm.FailPriorityStop(long, System.Exception) · Drilling.Common/Motion/XPS/CXpsComm.cs:453 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 358 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BeginCommandDiagnostic(function) |
-| 358 | local-declaration | 지역 변수를 선언합니다: var diagnosticSequence = BeginCommandDiagnostic(function); |
-| 358 | variable-initializer | 변수의 초기값을 지정합니다: diagnosticSequence = BeginCommandDiagnostic(function) |
-| 369 | try | 예외 처리 범위입니다: try |
-| 371 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Factory.StartNew(SelectValue, CancellationToken.None, TaskCreationOptions.LongRunning &#124; TaskCreationOptions.DenyChildAttach, TaskScheduler.Default) |
-| 371 | local-declaration | 지역 변수를 선언합니다: var stopTask = Task.Factory.StartNew(SelectValue, CancellationToken.None, TaskCreationOptions.LongRunning &#124; TaskCreationOptions.DenyChildAttach, TaskScheduler.Default); |
-| 371 | variable-initializer | 변수의 초기값을 지정합니다: stopTask = Task.Factory.StartNew(SelectValue, CancellationToken.None, TaskCreationOptions.LongRunning &#124; TaskCreationOptions.DenyChildAttach, TaskScheduler.Default) |
-| 372 | assignment | 값을 대상에 대입합니다: _ = stopTask.ContinueWith(SelectAggregateexception, CancellationToken.None, TaskContinuationOptions.OnlyOnFaulted &#124; TaskContinuationOptions.ExecuteSynchronously, TaskScheduler.Default) |
-| 372 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: stopTask.ContinueWith(SelectAggregateexception, CancellationToken.None, TaskContinuationOptions.OnlyOnFaulted &#124; TaskContinuationOptions.ExecuteSynchronously, TaskScheduler.Default) |
-| 373 | await | 비동기 완료를 기다립니다: await stopTask.WaitAsync(cancellationToken) |
-| 373 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: stopTask.WaitAsync(cancellationToken) |
-| 373 | local-declaration | 지역 변수를 선언합니다: var response = await stopTask.WaitAsync(cancellationToken); |
-| 373 | variable-initializer | 변수의 초기값을 지정합니다: response = await stopTask.WaitAsync(cancellationToken) |
-| 374 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CompletePriorityStop(diagnosticSequence, response) |
-| 375 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
-| 377 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException exception) when (cancellationToken.IsCancellationRequested) |
-| 379 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FailPriorityStop(diagnosticSequence, new TimeoutException($"XPS priority stop timed out after {(Option.TimeoutMs > 0 ? Option.TimeoutMs : 5000)} ms.", exception)) |
-| 379 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException($"XPS priority stop timed out after {(Option.TimeoutMs > 0 ? Option.TimeoutMs : 5000)} ms.", exception) |
-| 379 | conditional-expression | 조건에 따라 결과식을 선택합니다: Option.TimeoutMs > 0 ? Option.TimeoutMs : 5000 |
-| 379 | return | 호출자에게 값 또는 제어를 반환합니다: return FailPriorityStop(diagnosticSequence, new TimeoutException($"XPS priority stop timed out after {(Option.TimeoutMs > 0 ? Option.TimeoutMs : 5000)} ms.", exception)); |
-| 381 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
-| 383 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FailPriorityStop(diagnosticSequence, ex) |
-| 383 | return | 호출자에게 값 또는 제어를 반환합니다: return FailPriorityStop(diagnosticSequence, ex); |
+| 365 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: BeginCommandDiagnostic(function) |
+| 365 | local-declaration | 지역 변수를 선언합니다: var diagnosticSequence = BeginCommandDiagnostic(function); |
+| 365 | variable-initializer | 변수의 초기값을 지정합니다: diagnosticSequence = BeginCommandDiagnostic(function) |
+| 376 | try | 예외 처리 범위입니다: try |
+| 378 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Factory.StartNew(SelectValue, CancellationToken.None, TaskCreationOptions.LongRunning &#124; TaskCreationOptions.DenyChildAttach, TaskScheduler.Default) |
+| 378 | local-declaration | 지역 변수를 선언합니다: var stopTask = Task.Factory.StartNew(SelectValue, CancellationToken.None, TaskCreationOptions.LongRunning &#124; TaskCreationOptions.DenyChildAttach, TaskScheduler.Default); |
+| 378 | variable-initializer | 변수의 초기값을 지정합니다: stopTask = Task.Factory.StartNew(SelectValue, CancellationToken.None, TaskCreationOptions.LongRunning &#124; TaskCreationOptions.DenyChildAttach, TaskScheduler.Default) |
+| 379 | assignment | 값을 대상에 대입합니다: _ = stopTask.ContinueWith(SelectAggregateexception, CancellationToken.None, TaskContinuationOptions.OnlyOnFaulted &#124; TaskContinuationOptions.ExecuteSynchronously, TaskScheduler.Default) |
+| 379 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: stopTask.ContinueWith(SelectAggregateexception, CancellationToken.None, TaskContinuationOptions.OnlyOnFaulted &#124; TaskContinuationOptions.ExecuteSynchronously, TaskScheduler.Default) |
+| 380 | await | 비동기 완료를 기다립니다: await stopTask.WaitAsync(cancellationToken) |
+| 380 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: stopTask.WaitAsync(cancellationToken) |
+| 380 | local-declaration | 지역 변수를 선언합니다: var response = await stopTask.WaitAsync(cancellationToken); |
+| 380 | variable-initializer | 변수의 초기값을 지정합니다: response = await stopTask.WaitAsync(cancellationToken) |
+| 381 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CompletePriorityStop(diagnosticSequence, response) |
+| 382 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
+| 384 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException exception) when (cancellationToken.IsCancellationRequested) |
+| 386 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FailPriorityStop(diagnosticSequence, new TimeoutException($"XPS priority stop timed out after {(Option.TimeoutMs > 0 ? Option.TimeoutMs : 5000)} ms.", exception)) |
+| 386 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException($"XPS priority stop timed out after {(Option.TimeoutMs > 0 ? Option.TimeoutMs : 5000)} ms.", exception) |
+| 386 | conditional-expression | 조건에 따라 결과식을 선택합니다: Option.TimeoutMs > 0 ? Option.TimeoutMs : 5000 |
+| 386 | return | 호출자에게 값 또는 제어를 반환합니다: return FailPriorityStop(diagnosticSequence, new TimeoutException($"XPS priority stop timed out after {(Option.TimeoutMs > 0 ? Option.TimeoutMs : 5000)} ms.", exception)); |
+| 388 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
+| 390 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FailPriorityStop(diagnosticSequence, ex) |
+| 390 | return | 호출자에게 값 또는 제어를 반환합니다: return FailPriorityStop(diagnosticSequence, ex); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecutePriorityStop"]
- N0["L369 try"]
+ N0["L376 try"]
  M -->|포함| N0
- N1["L377 catch"]
+ N1["L384 catch"]
  N0 -->|포함| N1
- N2["L381 catch"]
+ N2["L388 catch"]
  N0 -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectValue` · L359–362
+### LocalFunctionStatement `SelectValue` · L366–369
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:359–362](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L359-L362)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:366–369](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L366-L369)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1328,20 +1338,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 361 | ExecutePriorityStopCore | resolved | string Drilling.Common.Motion.CXpsComm.ExecutePriorityStopCore(string) · Drilling.Common/Motion/XPS/CXpsComm.cs:507 |
+| 368 | ExecutePriorityStopCore | resolved | string Drilling.Common.Motion.CXpsComm.ExecutePriorityStopCore(string) · Drilling.Common/Motion/XPS/CXpsComm.cs:514 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 361 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecutePriorityStopCore(function) |
-| 361 | return | 호출자에게 값 또는 제어를 반환합니다: return ExecutePriorityStopCore(function); |
+| 368 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecutePriorityStopCore(function) |
+| 368 | return | 호출자에게 값 또는 제어를 반환합니다: return ExecutePriorityStopCore(function); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectAggregateexception` · L364–367
+### LocalFunctionStatement `SelectAggregateexception` · L371–374
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:364–367](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L364-L367)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:371–374](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L371-L374)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1362,14 +1372,14 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 366 | assignment | 값을 대상에 대입합니다: _ = task.Exception |
-| 366 | return | 호출자에게 값 또는 제어를 반환합니다: return _ = task.Exception; |
+| 373 | assignment | 값을 대상에 대입합니다: _ = task.Exception |
+| 373 | return | 호출자에게 값 또는 제어를 반환합니다: return _ = task.Exception; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `BeginCommandDiagnostic` · L387–398
+### MethodDeclaration `BeginCommandDiagnostic` · L394–405
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:387–398](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L387-L398)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:394–405](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L394-L405)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1388,36 +1398,36 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L75-L75) | BeginCommandDiagnostic | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:358–358](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L358-L358) | BeginCommandDiagnostic | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L82-L82) | BeginCommandDiagnostic | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L365-L365) | BeginCommandDiagnostic | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 389 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_diagnosticLock) |
-| 391 | local-declaration | 지역 변수를 선언합니다: var sequence = ++_diagnosticSequence; |
-| 391 | variable-initializer | 변수의 초기값을 지정합니다: sequence = ++_diagnosticSequence |
-| 392 | assignment | 값을 대상에 대입합니다: _lastAppliedDiagnosticSequence = sequence |
-| 393 | assignment | 값을 대상에 대입합니다: LastSent = function |
-| 394 | assignment | 값을 대상에 대입합니다: LastReceived = "" |
-| 395 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
-| 396 | return | 호출자에게 값 또는 제어를 반환합니다: return sequence; |
+| 396 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_diagnosticLock) |
+| 398 | local-declaration | 지역 변수를 선언합니다: var sequence = ++_diagnosticSequence; |
+| 398 | variable-initializer | 변수의 초기값을 지정합니다: sequence = ++_diagnosticSequence |
+| 399 | assignment | 값을 대상에 대입합니다: _lastAppliedDiagnosticSequence = sequence |
+| 400 | assignment | 값을 대상에 대입합니다: LastSent = function |
+| 401 | assignment | 값을 대상에 대입합니다: LastReceived = "" |
+| 402 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
+| 403 | return | 호출자에게 값 또는 제어를 반환합니다: return sequence; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["BeginCommandDiagnostic"]
- N0["L389 lock"]
+ N0["L396 lock"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CompletePrimaryCommand` · L400–413
+### MethodDeclaration `CompletePrimaryCommand` · L407–420
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:400–413](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L400-L413)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:407–420](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L407-L420)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1437,41 +1447,41 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L91-L91) | CompletePrimaryCommand | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L98-L98) | CompletePrimaryCommand | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 411 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
+| 418 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 402 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_diagnosticLock) |
-| 404 | if | 조건에 따라 분기합니다: if (sequence < _lastAppliedDiagnosticSequence) |
-| 406 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 409 | assignment | 값을 대상에 대입합니다: LastReceived = response |
-| 410 | assignment | 값을 대상에 대입합니다: LastError = "" |
-| 411 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
+| 409 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_diagnosticLock) |
+| 411 | if | 조건에 따라 분기합니다: if (sequence < _lastAppliedDiagnosticSequence) |
+| 413 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 416 | assignment | 값을 대상에 대입합니다: LastReceived = response |
+| 417 | assignment | 값을 대상에 대입합니다: LastError = "" |
+| 418 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["CompletePrimaryCommand"]
- N0["L402 lock"]
+ N0["L409 lock"]
  M -->|포함| N0
- N1["L404 if"]
+ N1["L411 if"]
  N0 -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `FailPrimaryCommand` · L415–430
+### MethodDeclaration `FailPrimaryCommand` · L422–437
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:415–430](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L415-L430)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:422–437](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L422-L437)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1491,46 +1501,46 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L100-L100) | FailPrimaryCommand | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L107-L107) | FailPrimaryCommand | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 417 | CreateErrorResponse | resolved | string Drilling.Common.Motion.CXpsComm.CreateErrorResponse(System.Exception) · Drilling.Common/Motion/XPS/CXpsComm.cs:463 |
-| 427 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
+| 424 | CreateErrorResponse | resolved | string Drilling.Common.Motion.CXpsComm.CreateErrorResponse(System.Exception) · Drilling.Common/Motion/XPS/CXpsComm.cs:470 |
+| 434 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 417 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorResponse(exception) |
-| 417 | local-declaration | 지역 변수를 선언합니다: var response = CreateErrorResponse(exception); |
-| 417 | variable-initializer | 변수의 초기값을 지정합니다: response = CreateErrorResponse(exception) |
-| 418 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_diagnosticLock) |
-| 420 | if | 조건에 따라 분기합니다: if (sequence < _lastAppliedDiagnosticSequence) |
-| 422 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
-| 425 | assignment | 값을 대상에 대입합니다: LastReceived = response |
-| 426 | assignment | 값을 대상에 대입합니다: LastError = exception.Message |
-| 427 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Offline) |
-| 428 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
+| 424 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorResponse(exception) |
+| 424 | local-declaration | 지역 변수를 선언합니다: var response = CreateErrorResponse(exception); |
+| 424 | variable-initializer | 변수의 초기값을 지정합니다: response = CreateErrorResponse(exception) |
+| 425 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_diagnosticLock) |
+| 427 | if | 조건에 따라 분기합니다: if (sequence < _lastAppliedDiagnosticSequence) |
+| 429 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
+| 432 | assignment | 값을 대상에 대입합니다: LastReceived = response |
+| 433 | assignment | 값을 대상에 대입합니다: LastError = exception.Message |
+| 434 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Offline) |
+| 435 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["FailPrimaryCommand"]
- N0["L418 lock"]
+ N0["L425 lock"]
  M -->|포함| N0
- N1["L420 if"]
+ N1["L427 if"]
  N0 -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CompletePriorityStop` · L432–444
+### MethodDeclaration `CompletePriorityStop` · L439–451
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:432–444](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L432-L444)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:439–451](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L439-L451)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1550,34 +1560,34 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:374–374](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L374-L374) | CompletePriorityStop | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:381–381](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L381-L381) | CompletePriorityStop | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 434 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_diagnosticLock) |
-| 436 | if | 조건에 따라 분기합니다: if (sequence < _lastAppliedDiagnosticSequence) |
-| 438 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 441 | assignment | 값을 대상에 대입합니다: LastReceived = response |
-| 442 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
+| 441 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_diagnosticLock) |
+| 443 | if | 조건에 따라 분기합니다: if (sequence < _lastAppliedDiagnosticSequence) |
+| 445 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 448 | assignment | 값을 대상에 대입합니다: LastReceived = response |
+| 449 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["CompletePriorityStop"]
- N0["L434 lock"]
+ N0["L441 lock"]
  M -->|포함| N0
- N1["L436 if"]
+ N1["L443 if"]
  N0 -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `FailPriorityStop` · L446–461
+### MethodDeclaration `FailPriorityStop` · L453–468
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:446–461](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L446-L461)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:453–468](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L453-L468)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1597,46 +1607,46 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:379–379](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L379-L379) | FailPriorityStop | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:383–383](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L383-L383) | FailPriorityStop | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L386-L386) | FailPriorityStop | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L390-L390) | FailPriorityStop | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 448 | CreateErrorResponse | resolved | string Drilling.Common.Motion.CXpsComm.CreateErrorResponse(System.Exception) · Drilling.Common/Motion/XPS/CXpsComm.cs:463 |
+| 455 | CreateErrorResponse | resolved | string Drilling.Common.Motion.CXpsComm.CreateErrorResponse(System.Exception) · Drilling.Common/Motion/XPS/CXpsComm.cs:470 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 448 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorResponse(exception) |
-| 448 | local-declaration | 지역 변수를 선언합니다: var response = CreateErrorResponse(exception); |
-| 448 | variable-initializer | 변수의 초기값을 지정합니다: response = CreateErrorResponse(exception) |
-| 449 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_diagnosticLock) |
-| 451 | if | 조건에 따라 분기합니다: if (sequence < _lastAppliedDiagnosticSequence) |
-| 453 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
-| 456 | assignment | 값을 대상에 대입합니다: LastReceived = response |
-| 457 | assignment | 값을 대상에 대입합니다: LastError = $"XPS priority stop failed. {exception.Message}" |
-| 458 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
-| 459 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
+| 455 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorResponse(exception) |
+| 455 | local-declaration | 지역 변수를 선언합니다: var response = CreateErrorResponse(exception); |
+| 455 | variable-initializer | 변수의 초기값을 지정합니다: response = CreateErrorResponse(exception) |
+| 456 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_diagnosticLock) |
+| 458 | if | 조건에 따라 분기합니다: if (sequence < _lastAppliedDiagnosticSequence) |
+| 460 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
+| 463 | assignment | 값을 대상에 대입합니다: LastReceived = response |
+| 464 | assignment | 값을 대상에 대입합니다: LastError = $"XPS priority stop failed. {exception.Message}" |
+| 465 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
+| 466 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["FailPriorityStop"]
- N0["L449 lock"]
+ N0["L456 lock"]
  M -->|포함| N0
- N1["L451 if"]
+ N1["L458 if"]
  N0 -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CreateErrorResponse` · L463–466
+### MethodDeclaration `CreateErrorResponse` · L470–473
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:463–466](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L463-L466)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:470–473](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L470-L473)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1655,27 +1665,27 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:417–417](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L417-L417) | CreateErrorResponse | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L448-L448) | CreateErrorResponse | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:424–424](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L424-L424) | CreateErrorResponse | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L455-L455) | CreateErrorResponse | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 465 | CreateErrorResponse | resolved | string Drilling.Common.Motion.CXpsComm.CreateErrorResponse(string) · Drilling.Common/Motion/XPS/CXpsComm.cs:468 |
+| 472 | CreateErrorResponse | resolved | string Drilling.Common.Motion.CXpsComm.CreateErrorResponse(string) · Drilling.Common/Motion/XPS/CXpsComm.cs:475 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 465 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorResponse(exception.Message) |
-| 465 | return | 호출자에게 값 또는 제어를 반환합니다: return CreateErrorResponse(exception.Message); |
+| 472 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorResponse(exception.Message) |
+| 472 | return | 호출자에게 값 또는 제어를 반환합니다: return CreateErrorResponse(exception.Message); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CreateErrorResponse` · L468–472
+### MethodDeclaration `CreateErrorResponse` · L475–479
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:468–472](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L468-L472)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:475–479](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L475-L479)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1694,32 +1704,33 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L72-L72) | CreateErrorResponse | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:465–465](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L465-L465) | CreateErrorResponse | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L72-L72) | CreateErrorResponse | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L79-L79) | CreateErrorResponse | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:472–472](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L472-L472) | CreateErrorResponse | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 470 | SanitizeResponseText | resolved | string Drilling.Common.Motion.CXpsComm.SanitizeResponseText(string) · Drilling.Common/Motion/XPS/CXpsComm.cs:618 |
-| 471 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 477 | SanitizeResponseText | resolved | string Drilling.Common.Motion.CXpsComm.SanitizeResponseText(string) · Drilling.Common/Motion/XPS/CXpsComm.cs:625 |
+| 478 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 470 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SanitizeResponseText(message) |
-| 470 | local-declaration | 지역 변수를 선언합니다: var detail = SanitizeResponseText(message); |
-| 470 | variable-initializer | 변수의 초기값을 지정합니다: detail = SanitizeResponseText(message) |
-| 471 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(detail) |
-| 471 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(detail) ? "UNKNOWN" : detail |
-| 471 | return | 호출자에게 값 또는 제어를 반환합니다: return $"ERR:XPS:{(string.IsNullOrWhiteSpace(detail) ? "UNKNOWN" : detail)}"; |
+| 477 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SanitizeResponseText(message) |
+| 477 | local-declaration | 지역 변수를 선언합니다: var detail = SanitizeResponseText(message); |
+| 477 | variable-initializer | 변수의 초기값을 지정합니다: detail = SanitizeResponseText(message) |
+| 478 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(detail) |
+| 478 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(detail) ? "UNKNOWN" : detail |
+| 478 | return | 호출자에게 값 또는 제어를 반환합니다: return $"ERR:XPS:{(string.IsNullOrWhiteSpace(detail) ? "UNKNOWN" : detail)}"; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ThrowIfPriorityStopOccurred` · L474–480
+### MethodDeclaration `ThrowIfPriorityStopOccurred` · L481–487
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:474–480](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L474-L480)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:481–487](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L481-L487)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1738,39 +1749,39 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L65-L65) | ThrowIfPriorityStopOccurred | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L89-L89) | ThrowIfPriorityStopOccurred | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L65-L65) | ThrowIfPriorityStopOccurred | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L96-L96) | ThrowIfPriorityStopOccurred | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 476 | Volatile.Read | resolved | long System.Threading.Volatile.Read(ref readonly long) |
-| 478 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 483 | Volatile.Read | resolved | long System.Threading.Volatile.Read(ref readonly long) |
+| 485 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 476 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Read(ref _priorityStopGeneration) |
-| 476 | if | 조건에 따라 분기합니다: if (observedStopGeneration != Volatile.Read(ref _priorityStopGeneration)) |
-| 478 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("XPS command invalidated by priority stop.") |
-| 478 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("XPS command invalidated by priority stop."); |
+| 483 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Read(ref _priorityStopGeneration) |
+| 483 | if | 조건에 따라 분기합니다: if (observedStopGeneration != Volatile.Read(ref _priorityStopGeneration)) |
+| 485 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("XPS command invalidated by priority stop.") |
+| 485 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("XPS command invalidated by priority stop."); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ThrowIfPriorityStopOccurred"]
- N0["L476 if"]
+ N0["L483 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SetPrimaryConnected` · L482–489
+### MethodDeclaration `SetPrimaryConnected` · L489–496
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:482–489](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L482-L489)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:489–496](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L489-L496)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1783,36 +1794,36 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L120-L120) | SetPrimaryConnected | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L127-L127) | SetPrimaryConnected | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 487 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
+| 494 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 484 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_diagnosticLock) |
-| 486 | assignment | 값을 대상에 대입합니다: LastError = "" |
-| 487 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
+| 491 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_diagnosticLock) |
+| 493 | assignment | 값을 대상에 대입합니다: LastError = "" |
+| 494 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["SetPrimaryConnected"]
- N0["L484 lock"]
+ N0["L491 lock"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SetPrimaryState` · L491–497
+### MethodDeclaration `SetPrimaryState` · L498–504
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:491–497](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L491-L497)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:498–504](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L498-L504)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1831,35 +1842,35 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L45-L45) | SetPrimaryState | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L45-L45) | SetPrimaryState | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 495 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
+| 502 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 493 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_diagnosticLock) |
-| 495 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(state) |
+| 500 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_diagnosticLock) |
+| 502 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(state) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["SetPrimaryState"]
- N0["L493 lock"]
+ N0["L500 lock"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SetPrimaryError` · L499–505
+### MethodDeclaration `SetPrimaryError` · L506–512
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:499–505](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L499-L505)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:506–512](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L506-L512)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1878,35 +1889,35 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L31-L31) | SetPrimaryError | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L31-L31) | SetPrimaryError | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 503 | SetError | resolved | void Drilling.Common.Interface.CCommBase.SetError(System.Exception) · Drilling.Common/Interface/CComm.cs:120 |
+| 510 | SetError | resolved | void Drilling.Common.Interface.CCommBase.SetError(System.Exception) · Drilling.Common/Interface/CComm.cs:120 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 501 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_diagnosticLock) |
-| 503 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetError(exception) |
+| 508 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_diagnosticLock) |
+| 510 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetError(exception) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["SetPrimaryError"]
- N0["L501 lock"]
+ N0["L508 lock"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecutePriorityStopCore` · L507–531
+### MethodDeclaration `ExecutePriorityStopCore` · L514–538
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:507–531](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L507-L531)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:514–538](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L514-L538)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1925,63 +1936,63 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L361-L361) | ExecutePriorityStopCore | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:368–368](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L368-L368) | ExecutePriorityStopCore | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 509 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 511 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 514 | new XPS | unresolved | None |
-| 517 | CheckResult | candidate | OverloadResolutionFailure |
-| 517 | stopApi.OpenInstrument | unresolved | None |
-| 518 | ExecuteXpsFunction | resolved | string Drilling.Common.Motion.CXpsComm.ExecuteXpsFunction(XPS, string, System.Threading.CancellationToken, System.Action?) · Drilling.Common/Motion/XPS/CXpsComm.cs:123 |
-| 524 | stopApi.CloseInstrument | unresolved | None |
+| 516 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 518 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 521 | new XPS | unresolved | None |
+| 524 | CheckResult | candidate | OverloadResolutionFailure |
+| 524 | stopApi.OpenInstrument | unresolved | None |
+| 525 | ExecuteXpsFunction | resolved | string Drilling.Common.Motion.CXpsComm.ExecuteXpsFunction(XPS, string, System.Threading.CancellationToken, System.Action?) · Drilling.Common/Motion/XPS/CXpsComm.cs:130 |
+| 531 | stopApi.CloseInstrument | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 509 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(Option.RemoteAddress) |
-| 509 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(Option.RemoteAddress) &#124;&#124; Option.Port <= 0) |
-| 511 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("XPS endpoint is invalid.") |
-| 511 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("XPS endpoint is invalid."); |
-| 514 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new XPS() |
-| 514 | local-declaration | 지역 변수를 선언합니다: var stopApi = new XPS(); |
-| 514 | variable-initializer | 변수의 초기값을 지정합니다: stopApi = new XPS() |
-| 515 | try | 예외 처리 범위입니다: try |
-| 517 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(stopApi, stopApi.OpenInstrument(Option.RemoteAddress, Option.Port, Option.TimeoutMs), "OpenInstrument for priority stop") |
-| 517 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: stopApi.OpenInstrument(Option.RemoteAddress, Option.Port, Option.TimeoutMs) |
-| 518 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsFunction(stopApi, function, CancellationToken.None) |
-| 518 | return | 호출자에게 값 또는 제어를 반환합니다: return ExecuteXpsFunction(stopApi, function, CancellationToken.None); |
-| 520 | finally | 종료 정리 구간입니다: finally |
+| 516 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(Option.RemoteAddress) |
+| 516 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(Option.RemoteAddress) &#124;&#124; Option.Port <= 0) |
+| 518 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("XPS endpoint is invalid.") |
+| 518 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("XPS endpoint is invalid."); |
+| 521 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new XPS() |
+| 521 | local-declaration | 지역 변수를 선언합니다: var stopApi = new XPS(); |
+| 521 | variable-initializer | 변수의 초기값을 지정합니다: stopApi = new XPS() |
 | 522 | try | 예외 처리 범위입니다: try |
-| 524 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: stopApi.CloseInstrument() |
-| 526 | catch | 지정 예외를 처리합니다: catch  |
+| 524 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(stopApi, stopApi.OpenInstrument(Option.RemoteAddress, Option.Port, Option.TimeoutMs), "OpenInstrument for priority stop") |
+| 524 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: stopApi.OpenInstrument(Option.RemoteAddress, Option.Port, Option.TimeoutMs) |
+| 525 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteXpsFunction(stopApi, function, CancellationToken.None) |
+| 525 | return | 호출자에게 값 또는 제어를 반환합니다: return ExecuteXpsFunction(stopApi, function, CancellationToken.None); |
+| 527 | finally | 종료 정리 구간입니다: finally |
+| 529 | try | 예외 처리 범위입니다: try |
+| 531 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: stopApi.CloseInstrument() |
+| 533 | catch | 지정 예외를 처리합니다: catch  |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecutePriorityStopCore"]
- N0["L509 if"]
+ N0["L516 if"]
  M -->|포함| N0
- N1["L515 try"]
+ N1["L522 try"]
  M -->|포함| N1
- N2["L520 finally"]
+ N2["L527 finally"]
  N1 -->|포함| N2
- N3["L522 try"]
+ N3["L529 try"]
  N2 -->|포함| N3
- N4["L526 catch"]
+ N4["L533 catch"]
  N3 -->|포함| N4
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `IsPriorityStopCommand` · L533–543
+### MethodDeclaration `IsPriorityStopCommand` · L540–550
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:533–543](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L533-L543)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:540–550](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L540-L550)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2000,50 +2011,50 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L56-L56) | IsPriorityStopCommand | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L56-L56) | IsPriorityStopCommand | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 535 | function.Split | resolved | string[] string.Split(char, System.StringSplitOptions) |
-| 536 | tokens[0].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 536 | tokens[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 542 | tokens[commandIndex].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 542 | tokens[commandIndex].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 542 | function.Split | resolved | string[] string.Split(char, System.StringSplitOptions) |
+| 543 | tokens[0].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 543 | tokens[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 549 | tokens[commandIndex].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 549 | tokens[commandIndex].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 535 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: function.Split(':', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries) |
-| 535 | local-declaration | 지역 변수를 선언합니다: var tokens = function.Split(':', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries); |
-| 535 | variable-initializer | 변수의 초기값을 지정합니다: tokens = function.Split(':', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries) |
-| 536 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[0].Equals("XPS", StringComparison.OrdinalIgnoreCase) |
-| 536 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[1].Equals("AXIS", StringComparison.OrdinalIgnoreCase) |
-| 536 | if | 조건에 따라 분기합니다: if (tokens.Length < 5 &#124;&#124; !tokens[0].Equals("XPS", StringComparison.OrdinalIgnoreCase) &#124;&#124; !tokens[1].Equals("AXIS", StringComparison.OrdinalIgnoreCase)) |
-| 538 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 541 | conditional-expression | 조건에 따라 결과식을 선택합니다: tokens.Length >= 6 ? 5 : 4 |
-| 541 | local-declaration | 지역 변수를 선언합니다: var commandIndex = tokens.Length >= 6 ? 5 : 4; |
-| 541 | variable-initializer | 변수의 초기값을 지정합니다: commandIndex = tokens.Length >= 6 ? 5 : 4 |
-| 542 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[commandIndex].Equals("JOG_STOP", StringComparison.OrdinalIgnoreCase) |
-| 542 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[commandIndex].Equals("STOP", StringComparison.OrdinalIgnoreCase) |
-| 542 | return | 호출자에게 값 또는 제어를 반환합니다: return tokens[commandIndex].Equals("JOG_STOP", StringComparison.OrdinalIgnoreCase) &#124;&#124; tokens[commandIndex].Equals("STOP", StringComparison.OrdinalIgnoreCase); |
+| 542 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: function.Split(':', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries) |
+| 542 | local-declaration | 지역 변수를 선언합니다: var tokens = function.Split(':', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries); |
+| 542 | variable-initializer | 변수의 초기값을 지정합니다: tokens = function.Split(':', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries) |
+| 543 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[0].Equals("XPS", StringComparison.OrdinalIgnoreCase) |
+| 543 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[1].Equals("AXIS", StringComparison.OrdinalIgnoreCase) |
+| 543 | if | 조건에 따라 분기합니다: if (tokens.Length < 5 &#124;&#124; !tokens[0].Equals("XPS", StringComparison.OrdinalIgnoreCase) &#124;&#124; !tokens[1].Equals("AXIS", StringComparison.OrdinalIgnoreCase)) |
+| 545 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 548 | conditional-expression | 조건에 따라 결과식을 선택합니다: tokens.Length >= 6 ? 5 : 4 |
+| 548 | local-declaration | 지역 변수를 선언합니다: var commandIndex = tokens.Length >= 6 ? 5 : 4; |
+| 548 | variable-initializer | 변수의 초기값을 지정합니다: commandIndex = tokens.Length >= 6 ? 5 : 4 |
+| 549 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[commandIndex].Equals("JOG_STOP", StringComparison.OrdinalIgnoreCase) |
+| 549 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[commandIndex].Equals("STOP", StringComparison.OrdinalIgnoreCase) |
+| 549 | return | 호출자에게 값 또는 제어를 반환합니다: return tokens[commandIndex].Equals("JOG_STOP", StringComparison.OrdinalIgnoreCase) &#124;&#124; tokens[commandIndex].Equals("STOP", StringComparison.OrdinalIgnoreCase); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["IsPriorityStopCommand"]
- N0["L536 if"]
+ N0["L543 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `StopJogAndDisable` · L545–569
+### MethodDeclaration `StopJogAndDisable` · L552–576
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:545–569](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L545-L569)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:552–576](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L552-L576)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2063,67 +2074,67 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L197-L197) | StopJogAndDisable | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L209-L209) | StopJogAndDisable | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L204-L204) | StopJogAndDisable | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L216-L216) | StopJogAndDisable | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 547 | CheckResult | candidate | OverloadResolutionFailure |
-| 547 | api.GroupMoveAbort | unresolved | None |
-| 548 | Stopwatch.GetTimestamp | resolved | long System.Diagnostics.Stopwatch.GetTimestamp() |
-| 551 | api.GroupJogModeDisable | unresolved | None |
-| 557 | IsGroupJogging | resolved | bool Drilling.Common.Motion.CXpsComm.IsGroupJogging(XPS, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:571 |
-| 562 | Stopwatch.GetElapsedTime | resolved | System.TimeSpan System.Diagnostics.Stopwatch.GetElapsedTime(long) |
-| 562 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
-| 564 | CheckResult | candidate | OverloadResolutionFailure |
-| 567 | Thread.Sleep | resolved | void System.Threading.Thread.Sleep(int) |
+| 554 | CheckResult | candidate | OverloadResolutionFailure |
+| 554 | api.GroupMoveAbort | unresolved | None |
+| 555 | Stopwatch.GetTimestamp | resolved | long System.Diagnostics.Stopwatch.GetTimestamp() |
+| 558 | api.GroupJogModeDisable | unresolved | None |
+| 564 | IsGroupJogging | resolved | bool Drilling.Common.Motion.CXpsComm.IsGroupJogging(XPS, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:578 |
+| 569 | Stopwatch.GetElapsedTime | resolved | System.TimeSpan System.Diagnostics.Stopwatch.GetElapsedTime(long) |
+| 569 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
+| 571 | CheckResult | candidate | OverloadResolutionFailure |
+| 574 | Thread.Sleep | resolved | void System.Threading.Thread.Sleep(int) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 547 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupMoveAbort(groupName, out var abortError), abortError) |
-| 547 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupMoveAbort(groupName, out var abortError) |
-| 548 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Stopwatch.GetTimestamp() |
-| 548 | local-declaration | 지역 변수를 선언합니다: var startedAt = Stopwatch.GetTimestamp(); |
-| 548 | variable-initializer | 변수의 초기값을 지정합니다: startedAt = Stopwatch.GetTimestamp() |
-| 549 | while | 조건을 먼저 확인하며 반복합니다: while (true) |
-| 551 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupJogModeDisable(groupName, out var disableError) |
-| 551 | local-declaration | 지역 변수를 선언합니다: var disableResult = api.GroupJogModeDisable(groupName, out var disableError); |
-| 551 | variable-initializer | 변수의 초기값을 지정합니다: disableResult = api.GroupJogModeDisable(groupName, out var disableError) |
-| 552 | if | 조건에 따라 분기합니다: if (disableResult == 0) |
-| 554 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 557 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsGroupJogging(api, groupName) |
-| 557 | if | 조건에 따라 분기합니다: if (!IsGroupJogging(api, groupName)) |
-| 559 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 562 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Stopwatch.GetElapsedTime(startedAt) |
-| 562 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(2) |
-| 562 | if | 조건에 따라 분기합니다: if (Stopwatch.GetElapsedTime(startedAt) >= TimeSpan.FromSeconds(2)) |
-| 564 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, disableResult, disableError) |
-| 567 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Thread.Sleep(20) |
+| 554 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupMoveAbort(groupName, out var abortError), abortError) |
+| 554 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupMoveAbort(groupName, out var abortError) |
+| 555 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Stopwatch.GetTimestamp() |
+| 555 | local-declaration | 지역 변수를 선언합니다: var startedAt = Stopwatch.GetTimestamp(); |
+| 555 | variable-initializer | 변수의 초기값을 지정합니다: startedAt = Stopwatch.GetTimestamp() |
+| 556 | while | 조건을 먼저 확인하며 반복합니다: while (true) |
+| 558 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupJogModeDisable(groupName, out var disableError) |
+| 558 | local-declaration | 지역 변수를 선언합니다: var disableResult = api.GroupJogModeDisable(groupName, out var disableError); |
+| 558 | variable-initializer | 변수의 초기값을 지정합니다: disableResult = api.GroupJogModeDisable(groupName, out var disableError) |
+| 559 | if | 조건에 따라 분기합니다: if (disableResult == 0) |
+| 561 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 564 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsGroupJogging(api, groupName) |
+| 564 | if | 조건에 따라 분기합니다: if (!IsGroupJogging(api, groupName)) |
+| 566 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 569 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Stopwatch.GetElapsedTime(startedAt) |
+| 569 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(2) |
+| 569 | if | 조건에 따라 분기합니다: if (Stopwatch.GetElapsedTime(startedAt) >= TimeSpan.FromSeconds(2)) |
+| 571 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, disableResult, disableError) |
+| 574 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Thread.Sleep(20) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["StopJogAndDisable"]
- N0["L549 while"]
+ N0["L556 while"]
  M -->|포함| N0
- N1["L552 if"]
+ N1["L559 if"]
  N0 -->|포함| N1
- N2["L557 if"]
+ N2["L564 if"]
  N0 -->|포함| N2
- N3["L562 if"]
+ N3["L569 if"]
  N0 -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `IsGroupJogging` · L571–576
+### MethodDeclaration `IsGroupJogging` · L578–583
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:571–576](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L571-L576)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:578–583](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L578-L583)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2143,34 +2154,34 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:557–557](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L557-L557) | IsGroupJogging | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:564–564](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L564-L564) | IsGroupJogging | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 573 | CheckResult | candidate | OverloadResolutionFailure |
-| 573 | api.GroupStatusGet | unresolved | None |
-| 574 | CheckResult | candidate | OverloadResolutionFailure |
-| 574 | api.GroupStatusStringGet | unresolved | None |
-| 575 | statusText.Contains | unresolved | None |
+| 580 | CheckResult | candidate | OverloadResolutionFailure |
+| 580 | api.GroupStatusGet | unresolved | None |
+| 581 | CheckResult | candidate | OverloadResolutionFailure |
+| 581 | api.GroupStatusStringGet | unresolved | None |
+| 582 | statusText.Contains | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 573 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupStatusGet(groupName, out var status, out var statusError), statusError) |
-| 573 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupStatusGet(groupName, out var status, out var statusError) |
-| 574 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupStatusStringGet(status, out var statusText, out var statusTextError), statusTextError) |
-| 574 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupStatusStringGet(status, out var statusText, out var statusTextError) |
-| 575 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: statusText.Contains("JOGGING", StringComparison.OrdinalIgnoreCase) |
-| 575 | return | 호출자에게 값 또는 제어를 반환합니다: return statusText.Contains("JOGGING", StringComparison.OrdinalIgnoreCase); |
+| 580 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupStatusGet(groupName, out var status, out var statusError), statusError) |
+| 580 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupStatusGet(groupName, out var status, out var statusError) |
+| 581 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckResult(api, api.GroupStatusStringGet(status, out var statusText, out var statusTextError), statusTextError) |
+| 581 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: api.GroupStatusStringGet(status, out var statusText, out var statusTextError) |
+| 582 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: statusText.Contains("JOGGING", StringComparison.OrdinalIgnoreCase) |
+| 582 | return | 호출자에게 값 또는 제어를 반환합니다: return statusText.Contains("JOGGING", StringComparison.OrdinalIgnoreCase); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadPositiveDouble` · L578–587
+### MethodDeclaration `ReadPositiveDouble` · L585–594
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:578–587](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L578-L587)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:585–594](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L585-L594)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2191,43 +2202,43 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L173-L173) | ReadPositiveDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L173-L173) | ReadPositiveDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:177–177](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L177-L177) | ReadPositiveDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:180–180](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L180-L180) | ReadPositiveDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:180–180](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L180-L180) | ReadPositiveDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:184–184](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L184-L184) | ReadPositiveDouble | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 580 | ReadDouble | resolved | double Drilling.Common.Motion.CXpsComm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:346 |
-| 583 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 587 | ReadDouble | resolved | double Drilling.Common.Motion.CXpsComm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Motion/XPS/CXpsComm.cs:353 |
+| 590 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 580 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, index, command) |
-| 580 | local-declaration | 지역 변수를 선언합니다: var value = ReadDouble(tokens, index, command); |
-| 580 | variable-initializer | 변수의 초기값을 지정합니다: value = ReadDouble(tokens, index, command) |
-| 581 | if | 조건에 따라 분기합니다: if (value <= 0.0) |
-| 583 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"XPS {command} must be greater than 0.") |
-| 583 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"XPS {command} must be greater than 0."); |
-| 586 | return | 호출자에게 값 또는 제어를 반환합니다: return value; |
+| 587 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, index, command) |
+| 587 | local-declaration | 지역 변수를 선언합니다: var value = ReadDouble(tokens, index, command); |
+| 587 | variable-initializer | 변수의 초기값을 지정합니다: value = ReadDouble(tokens, index, command) |
+| 588 | if | 조건에 따라 분기합니다: if (value <= 0.0) |
+| 590 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"XPS {command} must be greater than 0.") |
+| 590 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"XPS {command} must be greater than 0."); |
+| 593 | return | 호출자에게 값 또는 제어를 반환합니다: return value; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReadPositiveDouble"]
- N0["L581 if"]
+ N0["L588 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadRequiredFirst` · L589–597
+### MethodDeclaration `ReadRequiredFirst` · L596–604
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:589–597](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L589-L597)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:596–604](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L596-L604)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2249,33 +2260,33 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 591 | double.IsFinite | resolved | bool double.IsFinite(double) |
-| 593 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 598 | double.IsFinite | resolved | bool double.IsFinite(double) |
+| 600 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 591 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(values[0]) |
-| 591 | if | 조건에 따라 분기합니다: if (values is not { Length: > 0 } &#124;&#124; !double.IsFinite(values[0])) |
-| 593 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"XPS {valueName} status response is empty or non-finite.") |
-| 593 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"XPS {valueName} status response is empty or non-finite."); |
-| 596 | return | 호출자에게 값 또는 제어를 반환합니다: return values[0]; |
+| 598 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(values[0]) |
+| 598 | if | 조건에 따라 분기합니다: if (values is not { Length: > 0 } &#124;&#124; !double.IsFinite(values[0])) |
+| 600 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"XPS {valueName} status response is empty or non-finite.") |
+| 600 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"XPS {valueName} status response is empty or non-finite."); |
+| 603 | return | 호출자에게 값 또는 제어를 반환합니다: return values[0]; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReadRequiredFirst"]
- N0["L591 if"]
+ N0["L598 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ParseDigitalIoAddress` · L599–616
+### MethodDeclaration `ParseDigitalIoAddress` · L606–623
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:599–616](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L599-L616)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:606–623](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L606-L623)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2294,65 +2305,65 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:264–264](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L264-L264) | ParseDigitalIoAddress | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L271-L271) | ParseDigitalIoAddress | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 601 | address.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 601 | address.Trim | resolved | string string.Trim() |
-| 602 | normalized.LastIndexOfAny | resolved | int string.LastIndexOfAny(char[]) |
-| 605 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 608 | normalized[..separatorIndex].TrimEnd | resolved | string string.TrimEnd(char) |
-| 609 | normalized[(separatorIndex + 1)..].TrimEnd | resolved | string string.TrimEnd(char) |
-| 610 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 610 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
+| 608 | address.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 608 | address.Trim | resolved | string string.Trim() |
+| 609 | normalized.LastIndexOfAny | resolved | int string.LastIndexOfAny(char[]) |
 | 612 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 615 | normalized[..separatorIndex].TrimEnd | resolved | string string.TrimEnd(char) |
+| 616 | normalized[(separatorIndex + 1)..].TrimEnd | resolved | string string.TrimEnd(char) |
+| 617 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 617 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
+| 619 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 601 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: address.Trim().ToUpperInvariant() |
-| 601 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: address.Trim() |
-| 601 | local-declaration | 지역 변수를 선언합니다: var normalized = address.Trim().ToUpperInvariant(); |
-| 601 | variable-initializer | 변수의 초기값을 지정합니다: normalized = address.Trim().ToUpperInvariant() |
-| 602 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.LastIndexOfAny(['.', ':', '/', '[']) |
-| 602 | local-declaration | 지역 변수를 선언합니다: var separatorIndex = normalized.LastIndexOfAny(['.', ':', '/', '[']); |
-| 602 | variable-initializer | 변수의 초기값을 지정합니다: separatorIndex = normalized.LastIndexOfAny(['.', ':', '/', '[']) |
-| 603 | if | 조건에 따라 분기합니다: if (separatorIndex < 1) |
-| 605 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"XPS digital IO address is invalid: {address}. Use GPIOName.BitNo, for example GPIO1.0") |
-| 605 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"XPS digital IO address is invalid: {address}. Use GPIOName.BitNo, for example GPIO1.0"); |
-| 608 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized[..separatorIndex].TrimEnd(']') |
-| 608 | local-declaration | 지역 변수를 선언합니다: var gpioName = normalized[..separatorIndex].TrimEnd(']'); |
-| 608 | variable-initializer | 변수의 초기값을 지정합니다: gpioName = normalized[..separatorIndex].TrimEnd(']') |
-| 609 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized[(separatorIndex + 1)..].TrimEnd(']') |
-| 609 | local-declaration | 지역 변수를 선언합니다: var bitText = normalized[(separatorIndex + 1)..].TrimEnd(']'); |
-| 609 | variable-initializer | 변수의 초기값을 지정합니다: bitText = normalized[(separatorIndex + 1)..].TrimEnd(']') |
-| 610 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(gpioName) |
-| 610 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(bitText, NumberStyles.Integer, CultureInfo.InvariantCulture, out var bitNo) |
-| 610 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(gpioName) &#124;&#124; !int.TryParse(bitText, NumberStyles.Integer, CultureInfo.InvariantCulture, out var bitNo) &#124;&#124; bitNo < 0 &#124;&#124; bitNo > 15) |
-| 612 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"XPS digital IO address is invalid: {address}. Bit number must be 0~15.") |
-| 612 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"XPS digital IO address is invalid: {address}. Bit number must be 0~15."); |
-| 615 | return | 호출자에게 값 또는 제어를 반환합니다: return (gpioName, bitNo); |
+| 608 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: address.Trim().ToUpperInvariant() |
+| 608 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: address.Trim() |
+| 608 | local-declaration | 지역 변수를 선언합니다: var normalized = address.Trim().ToUpperInvariant(); |
+| 608 | variable-initializer | 변수의 초기값을 지정합니다: normalized = address.Trim().ToUpperInvariant() |
+| 609 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.LastIndexOfAny(['.', ':', '/', '[']) |
+| 609 | local-declaration | 지역 변수를 선언합니다: var separatorIndex = normalized.LastIndexOfAny(['.', ':', '/', '[']); |
+| 609 | variable-initializer | 변수의 초기값을 지정합니다: separatorIndex = normalized.LastIndexOfAny(['.', ':', '/', '[']) |
+| 610 | if | 조건에 따라 분기합니다: if (separatorIndex < 1) |
+| 612 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"XPS digital IO address is invalid: {address}. Use GPIOName.BitNo, for example GPIO1.0") |
+| 612 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"XPS digital IO address is invalid: {address}. Use GPIOName.BitNo, for example GPIO1.0"); |
+| 615 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized[..separatorIndex].TrimEnd(']') |
+| 615 | local-declaration | 지역 변수를 선언합니다: var gpioName = normalized[..separatorIndex].TrimEnd(']'); |
+| 615 | variable-initializer | 변수의 초기값을 지정합니다: gpioName = normalized[..separatorIndex].TrimEnd(']') |
+| 616 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized[(separatorIndex + 1)..].TrimEnd(']') |
+| 616 | local-declaration | 지역 변수를 선언합니다: var bitText = normalized[(separatorIndex + 1)..].TrimEnd(']'); |
+| 616 | variable-initializer | 변수의 초기값을 지정합니다: bitText = normalized[(separatorIndex + 1)..].TrimEnd(']') |
+| 617 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(gpioName) |
+| 617 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(bitText, NumberStyles.Integer, CultureInfo.InvariantCulture, out var bitNo) |
+| 617 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(gpioName) &#124;&#124; !int.TryParse(bitText, NumberStyles.Integer, CultureInfo.InvariantCulture, out var bitNo) &#124;&#124; bitNo < 0 &#124;&#124; bitNo > 15) |
+| 619 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"XPS digital IO address is invalid: {address}. Bit number must be 0~15.") |
+| 619 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"XPS digital IO address is invalid: {address}. Bit number must be 0~15."); |
+| 622 | return | 호출자에게 값 또는 제어를 반환합니다: return (gpioName, bitNo); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ParseDigitalIoAddress"]
- N0["L603 if"]
+ N0["L610 if"]
  M -->|포함| N0
- N1["L610 if"]
+ N1["L617 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SanitizeResponseText` · L618–621
+### MethodDeclaration `SanitizeResponseText` · L625–628
 
-[Drilling.Common/Motion/XPS/CXpsComm.cs:618–621](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L618-L621)
+[Drilling.Common/Motion/XPS/CXpsComm.cs:625–628](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L625-L628)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2371,26 +2382,26 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:470–470](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Motion/XPS/CXpsComm.cs#L470-L470) | SanitizeResponseText | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:477–477](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L477-L477) | SanitizeResponseText | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 620 | value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal).Trim | resolved | string string.Trim() |
-| 620 | value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
-| 620 | value.Replace(":", " ", StringComparison.Ordinal).Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
-| 620 | value.Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
+| 627 | value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal).Trim | resolved | string string.Trim() |
+| 627 | value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
+| 627 | value.Replace(":", " ", StringComparison.Ordinal).Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
+| 627 | value.Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 620 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal).Trim() |
-| 620 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal) |
-| 620 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal) |
-| 620 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace(":", " ", StringComparison.Ordinal) |
-| 620 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal).Trim(); |
+| 627 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal).Trim() |
+| 627 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal) |
+| 627 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal) |
+| 627 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace(":", " ", StringComparison.Ordinal) |
+| 627 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal).Trim(); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 

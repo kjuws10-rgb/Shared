@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs
-Commit: 1ae1e0ec14397888be6f3d084c575f7c210c34af
+Commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Menu.Menus;
@@ -62,8 +62,8 @@ L000030 |  ⟦EOL⟧
 L000031 |         var preview = BuildSampleInspectionPreview(request); ⟦EOL⟧
 // 해설 L32: 조건에 따라 분기합니다: if (preview.Targets.Count == 0)
 L000032 |         if (preview.Targets.Count == 0) ⟦EOL⟧
-// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("검사 대상 Shot이 없습니다. 검사 조건 또는 Shot 선택을 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("검사 대상 Shot이 없습니다. 검사 조건 또는 Shot 선택을 확인해 주세요.");
-L000033 |             throw new InvalidOperationException("검사 대상 Shot이 없습니다. 검사 조건 또는 Shot 선택을 확인해 주세요."); ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(preview.ValidationMessage ?? "검사 대상 Shot이 없습니다. 검사 조건 또는 Shot 선택을 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException(preview.ValidationMessage ?? "검사 대상 Shot이 없습니다. 검사 조건 또는 Shot 선택을 확인해 주세요.");
+L000033 |             throw new InvalidOperationException(preview.ValidationMessage ?? "검사 대상 Shot이 없습니다. 검사 조건 또는 Shot 선택을 확인해 주세요."); ⟦EOL⟧
 L000034 |  ⟦EOL⟧
 // 해설 L35: 지역 변수를 선언합니다: var detail = $"Recipe: {recipeId}\n{preview.Summary}\n{request.InspectionMethod} / Beam {request.BeamNo}"; / 변수의 초기값을 지정합니다: detail = $"Recipe: {recipeId}\n{preview.Summary}\n{request.InspectionMethod} / Beam {request.BeamNo}"
 L000035 |         var detail = $"Recipe: {recipeId}\n{preview.Summary}\n{request.InspectionMethod} / Beam {request.BeamNo}"; ⟦EOL⟧
@@ -456,60 +456,66 @@ L000234 |         IReadOnlyList<CSampleInspectionTarget> confirmedTargets) ⟦EO
 L000235 |     { ⟦EOL⟧
 // 해설 L236: 함수·델리게이트 또는 객체 생성자를 호출합니다: confirmedTargets.ToHashSet() / 지역 변수를 선언합니다: var confirmed = confirmedTargets.ToHashSet(); / 변수의 초기값을 지정합니다: confirmed = confirmedTargets.ToHashSet()
 L000236 |         var confirmed = confirmedTargets.ToHashSet(); ⟦EOL⟧
-// 해설 L237: 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildSampleInspectionPreview(request, allPlan) / 지역 변수를 선언합니다: var targets = BuildSampleInspectionPreview(request, allPlan).Targets; / 변수의 초기값을 지정합니다: targets = BuildSampleInspectionPreview(request, allPlan).Targets
-L000237 |         var targets = BuildSampleInspectionPreview(request, allPlan).Targets; ⟦EOL⟧
-// 해설 L238: 함수·델리게이트 또는 객체 생성자를 호출합니다: confirmed.SetEquals(targets) / 조건에 따라 분기합니다: if (confirmed.Count == 0 || !confirmed.SetEquals(targets))
-L000238 |         if (confirmed.Count == 0 || !confirmed.SetEquals(targets)) ⟦EOL⟧
-// 해설 L239: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Recipe 또는 Setting 변경으로 검사 대상이 달라졌습니다. 도면을 다시 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("Recipe 또는 Setting 변경으로 검사 대상이 달라졌습니다. 도면을 다시 확인해 주세요.");
-L000239 |             throw new InvalidOperationException("Recipe 또는 Setting 변경으로 검사 대상이 달라졌습니다. 도면을 다시 확인해 주세요."); ⟦EOL⟧
-L000240 |  ⟦EOL⟧
-// 해설 L241: 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Select(target => target.ShotKey).ToHashSet(StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Select(target => target.ShotKey) / 지역 변수를 선언합니다: var keys = targets.Select(target => target.ShotKey).ToHashSet(StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: keys = targets.Select(target => target.ShotKey).ToHashSet(StringComparer.OrdinalIgnoreCase)
-L000241 |         var keys = targets.Select(target => target.ShotKey).ToHashSet(StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
-// 해설 L242: 함수·델리게이트 또는 객체 생성자를 호출합니다: allPlan.ReviewPoints.Where(point => keys.Contains(point.ShotKey)).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: allPlan.ReviewPoints.Where(point => keys.Contains(point.ShotKey)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: keys.Contains(point.ShotKey) / 지역 변수를 선언합니다: var points = allPlan.ReviewPoints.Where(point => keys.Contains(point.ShotKey)).ToArray(); / 변수의 초기값을 지정합니다: points = allPlan.ReviewPoints.Where(point => keys.Contains(point.ShotKey)).ToArray()
-L000242 |         var points = allPlan.ReviewPoints.Where(point => keys.Contains(point.ShotKey)).ToArray(); ⟦EOL⟧
-// 해설 L243: 지역 변수를 선언합니다: var correction = request.Mode switch { "ROUGH" => new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Rough, request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head, allPlan.Points), "F / 값별 결과식을 선택합니다: request.Mode switch { "ROUGH" => new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Rough, request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head, allPlan.Points), "FINE" => new ST_RE / 변수의 초기값을 지정합니다: correction = request.Mode swi
-L000243 |         var correction = request.Mode switch ⟦EOL⟧
-// 해설 L244: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
-L000244 |         { ⟦EOL⟧
-// 해설 L245: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Rough, request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head, allPlan.Points)
-L000245 |             "ROUGH" => new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Rough, ⟦EOL⟧
-// 해설 L246: 조건에 따라 결과식을 선택합니다: request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head
-L000246 |                 request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head, ⟦EOL⟧
-// 해설 L247: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
-L000247 |                 allPlan.Points), ⟦EOL⟧
-// 해설 L248: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Fine, EN_REVIEW_CORRECTION_SCOPE.HeadCell, allPlan.Points, FineLineCount: request.FineLineCount)
-L000248 |             "FINE" => new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Fine, ⟦EOL⟧
-// 해설 L249: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
-L000249 |                 EN_REVIEW_CORRECTION_SCOPE.HeadCell, allPlan.Points, FineLineCount: request.FineLineCount), ⟦EOL⟧
+// 해설 L237: 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildSampleInspectionPreview(request, allPlan) / 지역 변수를 선언합니다: var preview = BuildSampleInspectionPreview(request, allPlan); / 변수의 초기값을 지정합니다: preview = BuildSampleInspectionPreview(request, allPlan)
+L000237 |         var preview = BuildSampleInspectionPreview(request, allPlan); ⟦EOL⟧
+// 해설 L238: 지역 변수를 선언합니다: var targets = preview.Targets; / 변수의 초기값을 지정합니다: targets = preview.Targets
+L000238 |         var targets = preview.Targets; ⟦EOL⟧
+// 해설 L239: 조건에 따라 분기합니다: if (preview.ValidationMessage is { } validationMessage)
+L000239 |         if (preview.ValidationMessage is { } validationMessage) ⟦EOL⟧
+// 해설 L240: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(validationMessage) / 예외를 발생/전달합니다: throw new InvalidOperationException(validationMessage);
+L000240 |             throw new InvalidOperationException(validationMessage); ⟦EOL⟧
+// 해설 L241: 함수·델리게이트 또는 객체 생성자를 호출합니다: confirmed.SetEquals(targets) / 조건에 따라 분기합니다: if (confirmed.Count == 0 || !confirmed.SetEquals(targets))
+L000241 |         if (confirmed.Count == 0 || !confirmed.SetEquals(targets)) ⟦EOL⟧
+// 해설 L242: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Recipe 또는 Setting 변경으로 검사 대상이 달라졌습니다. 도면을 다시 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("Recipe 또는 Setting 변경으로 검사 대상이 달라졌습니다. 도면을 다시 확인해 주세요.");
+L000242 |             throw new InvalidOperationException("Recipe 또는 Setting 변경으로 검사 대상이 달라졌습니다. 도면을 다시 확인해 주세요."); ⟦EOL⟧
+L000243 |  ⟦EOL⟧
+// 해설 L244: 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Select(target => target.ShotKey).ToHashSet(StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Select(target => target.ShotKey) / 지역 변수를 선언합니다: var keys = targets.Select(target => target.ShotKey).ToHashSet(StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: keys = targets.Select(target => target.ShotKey).ToHashSet(StringComparer.OrdinalIgnoreCase)
+L000244 |         var keys = targets.Select(target => target.ShotKey).ToHashSet(StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L245: 함수·델리게이트 또는 객체 생성자를 호출합니다: allPlan.ReviewPoints.Where(point => keys.Contains(point.ShotKey)).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: allPlan.ReviewPoints.Where(point => keys.Contains(point.ShotKey)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: keys.Contains(point.ShotKey) / 지역 변수를 선언합니다: var points = allPlan.ReviewPoints.Where(point => keys.Contains(point.ShotKey)).ToArray(); / 변수의 초기값을 지정합니다: points = allPlan.ReviewPoints.Where(point => keys.Contains(point.ShotKey)).ToArray()
+L000245 |         var points = allPlan.ReviewPoints.Where(point => keys.Contains(point.ShotKey)).ToArray(); ⟦EOL⟧
+// 해설 L246: 지역 변수를 선언합니다: var correction = request.Mode switch { "ROUGH" => new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Rough, request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head, allPlan.Points), "F / 값별 결과식을 선택합니다: request.Mode switch { "ROUGH" => new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Rough, request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head, allPlan.Points), "FINE" => new ST_RE / 변수의 초기값을 지정합니다: correction = request.Mode swi
+L000246 |         var correction = request.Mode switch ⟦EOL⟧
+// 해설 L247: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
+L000247 |         { ⟦EOL⟧
+// 해설 L248: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Rough, request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head, allPlan.Points)
+L000248 |             "ROUGH" => new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Rough, ⟦EOL⟧
+// 해설 L249: 조건에 따라 결과식을 선택합니다: request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head
+L000249 |                 request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head, ⟦EOL⟧
 // 해설 L250: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
-L000250 |             _ => null ⟦EOL⟧
-// 해설 L251: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
-L000251 |         }; ⟦EOL⟧
-// 해설 L252: 호출자에게 값 또는 제어를 반환합니다: return allPlan with { Points = points, CorrectionPlan = correction, InspectionMethod = request.InspectionMethod switch { "PtoP" => PointToPointInspectionMethod, "FLYING" => InspectionOnFlyMethod, _ => throw new ArgumentException("
-L000252 |         return allPlan with ⟦EOL⟧
-// 해설 L253: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
-L000253 |         { ⟦EOL⟧
-// 해설 L254: 값을 대상에 대입합니다: Points = points
-L000254 |             Points = points, ⟦EOL⟧
-// 해설 L255: 값을 대상에 대입합니다: CorrectionPlan = correction
-L000255 |             CorrectionPlan = correction, ⟦EOL⟧
-// 해설 L256: 값을 대상에 대입합니다: InspectionMethod = request.InspectionMethod switch { "PtoP" => PointToPointInspectionMethod, "FLYING" => InspectionOnFlyMethod, _ => throw new ArgumentException("지원하지 않는 검사 방식입니다.", nameof(request)) } / 값별 결과식을 선택합니다: request.InspectionMethod switch { "PtoP" => PointToPointInspectionMethod, "FLYING" => InspectionOnFlyMethod, _ => throw new ArgumentException("지원하지 않는 검사 방식입니다.", nameof(request)) }
-L000256 |             InspectionMethod = request.InspectionMethod switch ⟦EOL⟧
-// 해설 L257: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
-L000257 |             { ⟦EOL⟧
-// 해설 L258: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
-L000258 |                 "PtoP" => PointToPointInspectionMethod, ⟦EOL⟧
-// 해설 L259: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
-L000259 |                 "FLYING" => InspectionOnFlyMethod, ⟦EOL⟧
-// 해설 L260: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException("지원하지 않는 검사 방식입니다.", nameof(request)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(request) / 예외를 발생/전달합니다: throw new ArgumentException("지원하지 않는 검사 방식입니다.", nameof(request))
-L000260 |                 _ => throw new ArgumentException("지원하지 않는 검사 방식입니다.", nameof(request)) ⟦EOL⟧
+L000250 |                 allPlan.Points), ⟦EOL⟧
+// 해설 L251: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Fine, EN_REVIEW_CORRECTION_SCOPE.HeadCell, allPlan.Points, FineLineCount: request.FineLineCount)
+L000251 |             "FINE" => new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Fine, ⟦EOL⟧
+// 해설 L252: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
+L000252 |                 EN_REVIEW_CORRECTION_SCOPE.HeadCell, allPlan.Points, FineLineCount: request.FineLineCount), ⟦EOL⟧
+// 해설 L253: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
+L000253 |             _ => null ⟦EOL⟧
+// 해설 L254: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
+L000254 |         }; ⟦EOL⟧
+// 해설 L255: 호출자에게 값 또는 제어를 반환합니다: return allPlan with { Points = points, CorrectionPlan = correction, InspectionMethod = request.InspectionMethod switch { "PtoP" => PointToPointInspectionMethod, "FLYING" => InspectionOnFlyMethod, _ => throw new ArgumentException("
+L000255 |         return allPlan with ⟦EOL⟧
+// 해설 L256: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
+L000256 |         { ⟦EOL⟧
+// 해설 L257: 값을 대상에 대입합니다: Points = points
+L000257 |             Points = points, ⟦EOL⟧
+// 해설 L258: 값을 대상에 대입합니다: CorrectionPlan = correction
+L000258 |             CorrectionPlan = correction, ⟦EOL⟧
+// 해설 L259: 값을 대상에 대입합니다: InspectionMethod = request.InspectionMethod switch { "PtoP" => PointToPointInspectionMethod, "FLYING" => InspectionOnFlyMethod, _ => throw new ArgumentException("지원하지 않는 검사 방식입니다.", nameof(request)) } / 값별 결과식을 선택합니다: request.InspectionMethod switch { "PtoP" => PointToPointInspectionMethod, "FLYING" => InspectionOnFlyMethod, _ => throw new ArgumentException("지원하지 않는 검사 방식입니다.", nameof(request)) }
+L000259 |             InspectionMethod = request.InspectionMethod switch ⟦EOL⟧
+// 해설 L260: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
+L000260 |             { ⟦EOL⟧
 // 해설 L261: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
-L000261 |             }, ⟦EOL⟧
-// 해설 L262: 값을 대상에 대입합니다: ResultType = request.Mode.Replace(' ', '_') / 함수·델리게이트 또는 객체 생성자를 호출합니다: request.Mode.Replace(' ', '_')
-L000262 |             ResultType = request.Mode.Replace(' ', '_') ⟦EOL⟧
-// 해설 L263: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
-L000263 |         }; ⟦EOL⟧
-// 해설 L264: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
-L000264 |     } ⟦EOL⟧
-// 해설 L265: 구문 블록 경계입니다.
-L000265 | } ⟦EOL⟧
+L000261 |                 "PtoP" => PointToPointInspectionMethod, ⟦EOL⟧
+// 해설 L262: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
+L000262 |                 "FLYING" => InspectionOnFlyMethod, ⟦EOL⟧
+// 해설 L263: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException("지원하지 않는 검사 방식입니다.", nameof(request)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(request) / 예외를 발생/전달합니다: throw new ArgumentException("지원하지 않는 검사 방식입니다.", nameof(request))
+L000263 |                 _ => throw new ArgumentException("지원하지 않는 검사 방식입니다.", nameof(request)) ⟦EOL⟧
+// 해설 L264: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
+L000264 |             }, ⟦EOL⟧
+// 해설 L265: 값을 대상에 대입합니다: ResultType = request.Mode.Replace(' ', '_') / 함수·델리게이트 또는 객체 생성자를 호출합니다: request.Mode.Replace(' ', '_')
+L000265 |             ResultType = request.Mode.Replace(' ', '_') ⟦EOL⟧
+// 해설 L266: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
+L000266 |         }; ⟦EOL⟧
+// 해설 L267: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
+L000267 |     } ⟦EOL⟧
+// 해설 L268: 구문 블록 경계입니다.
+L000268 | } ⟦EOL⟧

@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.Common/Alarm/CAlarmManager.cs
-Commit: 1ae1e0ec14397888be6f3d084c575f7c210c34af
+Commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Alarm
@@ -800,28 +800,28 @@ L000414 |             EnsureDefinitionsRequested(); ⟦EOL⟧
 L000415 |             ArgumentNullException.ThrowIfNull(readDeviceSnapshot); ⟦EOL⟧
 // 해설 L416: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CScannerTemperatureAlarmMonitor(this, settings, automation) / 지역 변수를 선언합니다: var temperatures = new CScannerTemperatureAlarmMonitor(this, settings, automation); / 변수의 초기값을 지정합니다: temperatures = new CScannerTemperatureAlarmMonitor(this, settings, automation)
 L000416 |             var temperatures = new CScannerTemperatureAlarmMonitor(this, settings, automation); ⟦EOL⟧
-// 해설 L417: 함수·델리게이트 또는 객체 생성자를 호출합니다: StartMonitoring([token => { token.ThrowIfCancellationRequested(); temperatures.Check(); }, token => { token.ThrowIfCancellationRequested(); var status = readDeviceSnapshot(); Build(status, interLocks.Evaluate(status)); i…
-L000417 |             StartMonitoring([token => ⟦EOL⟧
+// 해설 L417: 함수·델리게이트 또는 객체 생성자를 호출합니다: StartMonitoringChecks([token => { token.ThrowIfCancellationRequested(); temperatures.Check(); return null; }, token => { token.ThrowIfCancellationRequested(); var status = readDeviceSnapshot(); Build(status, interLocks.E…
+L000417 |             StartMonitoringChecks([token => ⟦EOL⟧
 // 해설 L418: 구문 블록 경계입니다 · 소속 StartMonitoring.
 L000418 |             { ⟦EOL⟧
 // 해설 L419: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
 L000419 |                 token.ThrowIfCancellationRequested(); ⟦EOL⟧
 // 해설 L420: 함수·델리게이트 또는 객체 생성자를 호출합니다: temperatures.Check()
 L000420 |                 temperatures.Check(); ⟦EOL⟧
-// 해설 L421: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Alarm.CAlarmManager.StartMonitoring(Drilling.Common.Managers.CSettingManager, Drilling.Common.Automation.CAutomationManager, System.Func<Drilling.Common.Managers.ST_DEVICE_STATUS>, Drilling
-L000421 |             }, token => ⟦EOL⟧
-// 해설 L422: 구문 블록 경계입니다 · 소속 StartMonitoring.
-L000422 |             { ⟦EOL⟧
-// 해설 L423: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
-L000423 |                 token.ThrowIfCancellationRequested(); ⟦EOL⟧
-// 해설 L424: 함수·델리게이트 또는 객체 생성자를 호출합니다: readDeviceSnapshot() / 지역 변수를 선언합니다: var status = readDeviceSnapshot(); / 변수의 초기값을 지정합니다: status = readDeviceSnapshot()
-L000424 |                 var status = readDeviceSnapshot(); ⟦EOL⟧
-// 해설 L425: 함수·델리게이트 또는 객체 생성자를 호출합니다: Build(status, interLocks.Evaluate(status)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: interLocks.Evaluate(status)
-L000425 |                 Build(status, interLocks.Evaluate(status)); ⟦EOL⟧
-// 해설 L426: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrEmpty(status.SnapshotError) / 조건에 따라 분기합니다: if (!string.IsNullOrEmpty(status.SnapshotError))
-L000426 |                 if (!string.IsNullOrEmpty(status.SnapshotError)) ⟦EOL⟧
-// 해설 L427: 함수·델리게이트 또는 객체 생성자를 호출합니다: new IOException(status.SnapshotError) / 예외를 발생/전달합니다: throw new IOException(status.SnapshotError);
-L000427 |                     throw new IOException(status.SnapshotError); ⟦EOL⟧
+// 해설 L421: 호출자에게 값 또는 제어를 반환합니다: return null;
+L000421 |                 return null; ⟦EOL⟧
+// 해설 L422: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Alarm.CAlarmManager.StartMonitoring(Drilling.Common.Managers.CSettingManager, Drilling.Common.Automation.CAutomationManager, System.Func<Drilling.Common.Managers.ST_DEVICE_STATUS>, Drilling
+L000422 |             }, token => ⟦EOL⟧
+// 해설 L423: 구문 블록 경계입니다 · 소속 StartMonitoring.
+L000423 |             { ⟦EOL⟧
+// 해설 L424: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
+L000424 |                 token.ThrowIfCancellationRequested(); ⟦EOL⟧
+// 해설 L425: 함수·델리게이트 또는 객체 생성자를 호출합니다: readDeviceSnapshot() / 지역 변수를 선언합니다: var status = readDeviceSnapshot(); / 변수의 초기값을 지정합니다: status = readDeviceSnapshot()
+L000425 |                 var status = readDeviceSnapshot(); ⟦EOL⟧
+// 해설 L426: 함수·델리게이트 또는 객체 생성자를 호출합니다: Build(status, interLocks.Evaluate(status)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: interLocks.Evaluate(status)
+L000426 |                 Build(status, interLocks.Evaluate(status)); ⟦EOL⟧
+// 해설 L427: 호출자에게 값 또는 제어를 반환합니다: return status.SnapshotError;
+L000427 |                 return status.SnapshotError; ⟦EOL⟧
 // 해설 L428: 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(1)
 L000428 |             }], reportError, TimeSpan.FromSeconds(1)); ⟦EOL⟧
 // 해설 L429: 구문 블록 경계입니다 · 소속 StartMonitoring.
@@ -835,472 +835,503 @@ L000432 |         internal void StartMonitoring(Action<CancellationToken>[] chec
 L000433 |         { ⟦EOL⟧
 // 해설 L434: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(checks)
 L000434 |             ArgumentNullException.ThrowIfNull(checks); ⟦EOL⟧
-// 해설 L435: 함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureDefinitionsRequested()
-L000435 |             EnsureDefinitionsRequested(); ⟦EOL⟧
-// 해설 L436: 조건에 따라 분기합니다: if (interval <= TimeSpan.Zero)
-L000436 |             if (interval <= TimeSpan.Zero) ⟦EOL⟧
-// 해설 L437: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(interval)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(interval) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(interval));
-L000437 |                 throw new ArgumentOutOfRangeException(nameof(interval)); ⟦EOL⟧
-// 해설 L438: 함수·델리게이트 또는 객체 생성자를 호출합니다: checks.ToArray() / 지역 변수를 선언합니다: var registeredChecks = checks.ToArray(); / 변수의 초기값을 지정합니다: registeredChecks = checks.ToArray()
-L000438 |             var registeredChecks = checks.ToArray(); ⟦EOL⟧
-// 해설 L439: 공유 상태의 임계 구역에 진입합니다: lock (_monitoringLock)
-L000439 |             lock (_monitoringLock) ⟦EOL⟧
+// 해설 L435: 함수·델리게이트 또는 객체 생성자를 호출합니다: StartMonitoringChecks(checks.Select<Action<CancellationToken>, Func<CancellationToken, string?>>(check => token => { check(token); return null; }).ToArray(), reportError, interval) / 함수·델리게이트 또는 객체 생성자를 호출합니다: checks.Select<Action<CancellationToken>, Func<CancellationToken, string?>>(check => token => { check(token); return null; }).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: checks.Select<Action<CancellationToken>, Func<CancellationToken, string?>>(check => token => { check(token); return null; })
+L000435 |             StartMonitoringChecks(checks.Select<Action<CancellationToken>, Func<CancellationToken, string?>>(check => token => ⟦EOL⟧
+// 해설 L436: 구문 블록 경계입니다 · 소속 StartMonitoring.
+L000436 |             { ⟦EOL⟧
+// 해설 L437: 함수·델리게이트 또는 객체 생성자를 호출합니다: check(token)
+L000437 |                 check(token); ⟦EOL⟧
+// 해설 L438: 호출자에게 값 또는 제어를 반환합니다: return null;
+L000438 |                 return null; ⟦EOL⟧
+// 해설 L439: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Alarm.CAlarmManager.StartMonitoring(System.Action<System.Threading.CancellationToken>[], System.Action<System.Exception>?, System.TimeSpan)
+L000439 |             }).ToArray(), reportError, interval); ⟦EOL⟧
 // 해설 L440: 구문 블록 경계입니다 · 소속 StartMonitoring.
-L000440 |             { ⟦EOL⟧
-// 해설 L441: 조건에 따라 분기합니다: if (_monitoringTask is not null)
-L000441 |                 if (_monitoringTask is not null) ⟦EOL⟧
-// 해설 L442: 호출자에게 값 또는 제어를 반환합니다: return;
-L000442 |                     return; ⟦EOL⟧
-// 해설 L443: 값을 대상에 대입합니다: _monitoringStop = new CancellationTokenSource() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource()
-L000443 |                 _monitoringStop = new CancellationTokenSource(); ⟦EOL⟧
-// 해설 L444: 지역 변수를 선언합니다: var token = _monitoringStop.Token; / 변수의 초기값을 지정합니다: token = _monitoringStop.Token
-L000444 |                 var token = _monitoringStop.Token; ⟦EOL⟧
-// 해설 L445: 값을 대상에 대입합니다: _monitoringTask = Task.Run(() => Monitor(registeredChecks, reportError, interval, token)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => Monitor(registeredChecks, reportError, interval, token)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Monitor(registeredChecks, reportError, interval, token)
-L000445 |                 _monitoringTask = Task.Run(() => Monitor(registeredChecks, reportError, interval, token)); ⟦EOL⟧
-// 해설 L446: 구문 블록 경계입니다 · 소속 StartMonitoring.
-L000446 |             } ⟦EOL⟧
-// 해설 L447: 구문 블록 경계입니다 · 소속 StartMonitoring.
-L000447 |         } ⟦EOL⟧
-L000448 |  ⟦EOL⟧
-// 해설 L449: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Alarm.CAlarmManager.StopMonitoringAsync()
-L000449 |         public async Task StopMonitoringAsync() ⟦EOL⟧
-// 해설 L450: 구문 블록 경계입니다 · 소속 StopMonitoringAsync.
-L000450 |         { ⟦EOL⟧
-// 해설 L451: 지역 변수를 선언합니다: Task task;
-L000451 |             Task task; ⟦EOL⟧
-// 해설 L452: 지역 변수를 선언합니다: CancellationTokenSource stop;
-L000452 |             CancellationTokenSource stop; ⟦EOL⟧
-// 해설 L453: 공유 상태의 임계 구역에 진입합니다: lock (_monitoringLock)
-L000453 |             lock (_monitoringLock) ⟦EOL⟧
-// 해설 L454: 구문 블록 경계입니다 · 소속 StopMonitoringAsync.
-L000454 |             { ⟦EOL⟧
-// 해설 L455: 조건에 따라 분기합니다: if (_monitoringTask is null || _monitoringStop is null)
-L000455 |                 if (_monitoringTask is null || _monitoringStop is null) ⟦EOL⟧
-// 해설 L456: 호출자에게 값 또는 제어를 반환합니다: return;
-L000456 |                     return; ⟦EOL⟧
-// 해설 L457: 값을 대상에 대입합니다: task = _monitoringTask
-L000457 |                 task = _monitoringTask; ⟦EOL⟧
-// 해설 L458: 값을 대상에 대입합니다: stop = _monitoringStop
-L000458 |                 stop = _monitoringStop; ⟦EOL⟧
-// 해설 L459: 함수·델리게이트 또는 객체 생성자를 호출합니다: stop.Cancel()
-L000459 |                 stop.Cancel(); ⟦EOL⟧
-// 해설 L460: 구문 블록 경계입니다 · 소속 StopMonitoringAsync.
-L000460 |             } ⟦EOL⟧
-L000461 |  ⟦EOL⟧
-// 해설 L462: 비동기 완료를 기다립니다: await task.ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: task.ConfigureAwait(false)
-L000462 |             await task.ConfigureAwait(false); ⟦EOL⟧
-// 해설 L463: 공유 상태의 임계 구역에 진입합니다: lock (_monitoringLock)
-L000463 |             lock (_monitoringLock) ⟦EOL⟧
-// 해설 L464: 구문 블록 경계입니다 · 소속 StopMonitoringAsync.
-L000464 |             { ⟦EOL⟧
-// 해설 L465: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_monitoringTask, task) / 조건에 따라 분기합니다: if (!ReferenceEquals(_monitoringTask, task))
-L000465 |                 if (!ReferenceEquals(_monitoringTask, task)) ⟦EOL⟧
-// 해설 L466: 호출자에게 값 또는 제어를 반환합니다: return;
-L000466 |                     return; ⟦EOL⟧
-// 해설 L467: 값을 대상에 대입합니다: _monitoringTask = null
-L000467 |                 _monitoringTask = null; ⟦EOL⟧
-// 해설 L468: 값을 대상에 대입합니다: _monitoringStop = null
-L000468 |                 _monitoringStop = null; ⟦EOL⟧
-// 해설 L469: 함수·델리게이트 또는 객체 생성자를 호출합니다: stop.Dispose()
-L000469 |                 stop.Dispose(); ⟦EOL⟧
-// 해설 L470: 구문 블록 경계입니다 · 소속 StopMonitoringAsync.
-L000470 |             } ⟦EOL⟧
-// 해설 L471: 구문 블록 경계입니다 · 소속 StopMonitoringAsync.
-L000471 |         } ⟦EOL⟧
-L000472 |  ⟦EOL⟧
-// 해설 L473: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Alarm.CAlarmManager.Monitor(System.Action<System.Threading.CancellationToken>[], System.Action<System.Exception>?, System.TimeSpan, System.Threading.CancellationToken
-L000473 |         private async Task Monitor(Action<CancellationToken>[] checks, Action<Exception>? reportError, TimeSpan interval, CancellationToken token) ⟦EOL⟧
-// 해설 L474: 구문 블록 경계입니다 · 소속 Monitor.
-L000474 |         { ⟦EOL⟧
-// 해설 L475: 함수·델리게이트 또는 객체 생성자를 호출합니다: new PeriodicTimer(interval) / 정리할 자원을 선언합니다: using var timer = new PeriodicTimer(interval); / 변수의 초기값을 지정합니다: timer = new PeriodicTimer(interval)
-L000475 |             using var timer = new PeriodicTimer(interval); ⟦EOL⟧
-// 해설 L476: 지역 변수를 선언합니다: var previousErrors = new string[checks.Length]; / 변수의 초기값을 지정합니다: previousErrors = new string[checks.Length]
-L000476 |             var previousErrors = new string[checks.Length]; ⟦EOL⟧
-// 해설 L477: 지역 변수를 선언합니다: var previousDefinitionError = ""; / 변수의 초기값을 지정합니다: previousDefinitionError = ""
-L000477 |             var previousDefinitionError = ""; ⟦EOL⟧
-// 해설 L478: 예외 처리 범위입니다: try
-L000478 |             try ⟦EOL⟧
-// 해설 L479: 구문 블록 경계입니다 · 소속 Monitor.
-L000479 |             { ⟦EOL⟧
-// 해설 L480: 본문 실행 후 반복 조건을 확인합니다: do ... while (await timer.WaitForNextTickAsync(token).ConfigureAwait(false))
-L000480 |                 do ⟦EOL⟧
-// 해설 L481: 구문 블록 경계입니다 · 소속 Monitor.
-L000481 |                 { ⟦EOL⟧
-// 해설 L482: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string>() / 지역 변수를 선언합니다: var errors = new List<string>(); / 변수의 초기값을 지정합니다: errors = new List<string>()
-L000482 |                     var errors = new List<string>(); ⟦EOL⟧
-// 해설 L483: 함수·델리게이트 또는 객체 생성자를 호출합니다: RetryDefinitionInitialization() / 지역 변수를 선언합니다: var definitionError = RetryDefinitionInitialization(); / 변수의 초기값을 지정합니다: definitionError = RetryDefinitionInitialization()
-L000483 |                     var definitionError = RetryDefinitionInitialization(); ⟦EOL⟧
-// 해설 L484: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrEmpty(definitionError) / 조건에 따라 분기합니다: if (!string.IsNullOrEmpty(definitionError))
-L000484 |                     if (!string.IsNullOrEmpty(definitionError)) ⟦EOL⟧
-// 해설 L485: 구문 블록 경계입니다 · 소속 Monitor.
-L000485 |                     { ⟦EOL⟧
-// 해설 L486: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _monitoringError, $"Alarm definitions: {definitionError}")
-L000486 |                         Volatile.Write(ref _monitoringError, $"Alarm definitions: {definitionError}"); ⟦EOL⟧
-// 해설 L487: 조건에 따라 분기합니다: if (previousDefinitionError != definitionError)
-L000487 |                         if (previousDefinitionError != definitionError) ⟦EOL⟧
+L000440 |         } ⟦EOL⟧
+L000441 |  ⟦EOL⟧
+// 해설 L442: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Alarm.CAlarmManager.StartMonitoringChecks(System.Func<System.Threading.CancellationToken, string?>[], System.Action<System.Exception>?, System.TimeSpan)
+L000442 |         internal void StartMonitoringChecks(Func<CancellationToken, string?>[] checks, Action<Exception>? reportError, TimeSpan interval) ⟦EOL⟧
+// 해설 L443: 구문 블록 경계입니다 · 소속 StartMonitoringChecks.
+L000443 |         { ⟦EOL⟧
+// 해설 L444: 함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureDefinitionsRequested()
+L000444 |             EnsureDefinitionsRequested(); ⟦EOL⟧
+// 해설 L445: 조건에 따라 분기합니다: if (interval <= TimeSpan.Zero)
+L000445 |             if (interval <= TimeSpan.Zero) ⟦EOL⟧
+// 해설 L446: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(interval)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(interval) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(interval));
+L000446 |                 throw new ArgumentOutOfRangeException(nameof(interval)); ⟦EOL⟧
+// 해설 L447: 함수·델리게이트 또는 객체 생성자를 호출합니다: checks.ToArray() / 지역 변수를 선언합니다: var registeredChecks = checks.ToArray(); / 변수의 초기값을 지정합니다: registeredChecks = checks.ToArray()
+L000447 |             var registeredChecks = checks.ToArray(); ⟦EOL⟧
+// 해설 L448: 공유 상태의 임계 구역에 진입합니다: lock (_monitoringLock)
+L000448 |             lock (_monitoringLock) ⟦EOL⟧
+// 해설 L449: 구문 블록 경계입니다 · 소속 StartMonitoringChecks.
+L000449 |             { ⟦EOL⟧
+// 해설 L450: 조건에 따라 분기합니다: if (_monitoringTask is not null)
+L000450 |                 if (_monitoringTask is not null) ⟦EOL⟧
+// 해설 L451: 호출자에게 값 또는 제어를 반환합니다: return;
+L000451 |                     return; ⟦EOL⟧
+// 해설 L452: 값을 대상에 대입합니다: _monitoringStop = new CancellationTokenSource() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource()
+L000452 |                 _monitoringStop = new CancellationTokenSource(); ⟦EOL⟧
+// 해설 L453: 지역 변수를 선언합니다: var token = _monitoringStop.Token; / 변수의 초기값을 지정합니다: token = _monitoringStop.Token
+L000453 |                 var token = _monitoringStop.Token; ⟦EOL⟧
+// 해설 L454: 값을 대상에 대입합니다: _monitoringTask = Task.Run(() => Monitor(registeredChecks, reportError, interval, token)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => Monitor(registeredChecks, reportError, interval, token)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Monitor(registeredChecks, reportError, interval, token)
+L000454 |                 _monitoringTask = Task.Run(() => Monitor(registeredChecks, reportError, interval, token)); ⟦EOL⟧
+// 해설 L455: 구문 블록 경계입니다 · 소속 StartMonitoringChecks.
+L000455 |             } ⟦EOL⟧
+// 해설 L456: 구문 블록 경계입니다 · 소속 StartMonitoringChecks.
+L000456 |         } ⟦EOL⟧
+L000457 |  ⟦EOL⟧
+// 해설 L458: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Alarm.CAlarmManager.StopMonitoringAsync()
+L000458 |         public async Task StopMonitoringAsync() ⟦EOL⟧
+// 해설 L459: 구문 블록 경계입니다 · 소속 StopMonitoringAsync.
+L000459 |         { ⟦EOL⟧
+// 해설 L460: 지역 변수를 선언합니다: Task task;
+L000460 |             Task task; ⟦EOL⟧
+// 해설 L461: 지역 변수를 선언합니다: CancellationTokenSource stop;
+L000461 |             CancellationTokenSource stop; ⟦EOL⟧
+// 해설 L462: 공유 상태의 임계 구역에 진입합니다: lock (_monitoringLock)
+L000462 |             lock (_monitoringLock) ⟦EOL⟧
+// 해설 L463: 구문 블록 경계입니다 · 소속 StopMonitoringAsync.
+L000463 |             { ⟦EOL⟧
+// 해설 L464: 조건에 따라 분기합니다: if (_monitoringTask is null || _monitoringStop is null)
+L000464 |                 if (_monitoringTask is null || _monitoringStop is null) ⟦EOL⟧
+// 해설 L465: 호출자에게 값 또는 제어를 반환합니다: return;
+L000465 |                     return; ⟦EOL⟧
+// 해설 L466: 값을 대상에 대입합니다: task = _monitoringTask
+L000466 |                 task = _monitoringTask; ⟦EOL⟧
+// 해설 L467: 값을 대상에 대입합니다: stop = _monitoringStop
+L000467 |                 stop = _monitoringStop; ⟦EOL⟧
+// 해설 L468: 함수·델리게이트 또는 객체 생성자를 호출합니다: stop.Cancel()
+L000468 |                 stop.Cancel(); ⟦EOL⟧
+// 해설 L469: 구문 블록 경계입니다 · 소속 StopMonitoringAsync.
+L000469 |             } ⟦EOL⟧
+L000470 |  ⟦EOL⟧
+// 해설 L471: 비동기 완료를 기다립니다: await task.ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: task.ConfigureAwait(false)
+L000471 |             await task.ConfigureAwait(false); ⟦EOL⟧
+// 해설 L472: 공유 상태의 임계 구역에 진입합니다: lock (_monitoringLock)
+L000472 |             lock (_monitoringLock) ⟦EOL⟧
+// 해설 L473: 구문 블록 경계입니다 · 소속 StopMonitoringAsync.
+L000473 |             { ⟦EOL⟧
+// 해설 L474: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_monitoringTask, task) / 조건에 따라 분기합니다: if (!ReferenceEquals(_monitoringTask, task))
+L000474 |                 if (!ReferenceEquals(_monitoringTask, task)) ⟦EOL⟧
+// 해설 L475: 호출자에게 값 또는 제어를 반환합니다: return;
+L000475 |                     return; ⟦EOL⟧
+// 해설 L476: 값을 대상에 대입합니다: _monitoringTask = null
+L000476 |                 _monitoringTask = null; ⟦EOL⟧
+// 해설 L477: 값을 대상에 대입합니다: _monitoringStop = null
+L000477 |                 _monitoringStop = null; ⟦EOL⟧
+// 해설 L478: 함수·델리게이트 또는 객체 생성자를 호출합니다: stop.Dispose()
+L000478 |                 stop.Dispose(); ⟦EOL⟧
+// 해설 L479: 구문 블록 경계입니다 · 소속 StopMonitoringAsync.
+L000479 |             } ⟦EOL⟧
+// 해설 L480: 구문 블록 경계입니다 · 소속 StopMonitoringAsync.
+L000480 |         } ⟦EOL⟧
+L000481 |  ⟦EOL⟧
+// 해설 L482: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Alarm.CAlarmManager.Monitor(System.Func<System.Threading.CancellationToken, string?>[], System.Action<System.Exception>?, System.TimeSpan, System.Threading.Cancellati
+L000482 |         private async Task Monitor(Func<CancellationToken, string?>[] checks, Action<Exception>? reportError, TimeSpan interval, CancellationToken token) ⟦EOL⟧
+// 해설 L483: 구문 블록 경계입니다 · 소속 Monitor.
+L000483 |         { ⟦EOL⟧
+// 해설 L484: 함수·델리게이트 또는 객체 생성자를 호출합니다: new PeriodicTimer(interval) / 정리할 자원을 선언합니다: using var timer = new PeriodicTimer(interval); / 변수의 초기값을 지정합니다: timer = new PeriodicTimer(interval)
+L000484 |             using var timer = new PeriodicTimer(interval); ⟦EOL⟧
+// 해설 L485: 지역 변수를 선언합니다: var previousErrors = new string[checks.Length]; / 변수의 초기값을 지정합니다: previousErrors = new string[checks.Length]
+L000485 |             var previousErrors = new string[checks.Length]; ⟦EOL⟧
+// 해설 L486: 지역 변수를 선언합니다: var previousDefinitionError = ""; / 변수의 초기값을 지정합니다: previousDefinitionError = ""
+L000486 |             var previousDefinitionError = ""; ⟦EOL⟧
+// 해설 L487: 예외 처리 범위입니다: try
+L000487 |             try ⟦EOL⟧
 // 해설 L488: 구문 블록 경계입니다 · 소속 Monitor.
-L000488 |                         { ⟦EOL⟧
-// 해설 L489: 값을 대상에 대입합니다: previousDefinitionError = definitionError
-L000489 |                             previousDefinitionError = definitionError; ⟦EOL⟧
-// 해설 L490: 예외 처리 범위입니다: try
-L000490 |                             try ⟦EOL⟧
-// 해설 L491: 구문 블록 경계입니다 · 소속 Monitor.
-L000491 |                             { ⟦EOL⟧
-// 해설 L492: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(new InvalidOperationException($"알람 정의 초기화 대기: {definitionError}")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"알람 정의 초기화 대기: {definitionError}")
-L000492 |                                 reportError?.Invoke(new InvalidOperationException($"알람 정의 초기화 대기: {definitionError}")); ⟦EOL⟧
-// 해설 L493: 구문 블록 경계입니다 · 소속 Monitor.
-L000493 |                             } ⟦EOL⟧
-// 해설 L494: 지정 예외를 처리합니다: catch (Exception reportException)
-L000494 |                             catch (Exception reportException) ⟦EOL⟧
-// 해설 L495: 구문 블록 경계입니다 · 소속 Monitor.
-L000495 |                             { ⟦EOL⟧
-// 해설 L496: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Diagnostics.Debug.WriteLine(reportException)
-L000496 |                                 System.Diagnostics.Debug.WriteLine(reportException); ⟦EOL⟧
+L000488 |             { ⟦EOL⟧
+// 해설 L489: 본문 실행 후 반복 조건을 확인합니다: do ... while (await timer.WaitForNextTickAsync(token).ConfigureAwait(false))
+L000489 |                 do ⟦EOL⟧
+// 해설 L490: 구문 블록 경계입니다 · 소속 Monitor.
+L000490 |                 { ⟦EOL⟧
+// 해설 L491: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string>() / 지역 변수를 선언합니다: var errors = new List<string>(); / 변수의 초기값을 지정합니다: errors = new List<string>()
+L000491 |                     var errors = new List<string>(); ⟦EOL⟧
+// 해설 L492: 함수·델리게이트 또는 객체 생성자를 호출합니다: RetryDefinitionInitialization() / 지역 변수를 선언합니다: var definitionError = RetryDefinitionInitialization(); / 변수의 초기값을 지정합니다: definitionError = RetryDefinitionInitialization()
+L000492 |                     var definitionError = RetryDefinitionInitialization(); ⟦EOL⟧
+// 해설 L493: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrEmpty(definitionError) / 조건에 따라 분기합니다: if (!string.IsNullOrEmpty(definitionError))
+L000493 |                     if (!string.IsNullOrEmpty(definitionError)) ⟦EOL⟧
+// 해설 L494: 구문 블록 경계입니다 · 소속 Monitor.
+L000494 |                     { ⟦EOL⟧
+// 해설 L495: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _monitoringError, $"Alarm definitions: {definitionError}")
+L000495 |                         Volatile.Write(ref _monitoringError, $"Alarm definitions: {definitionError}"); ⟦EOL⟧
+// 해설 L496: 조건에 따라 분기합니다: if (previousDefinitionError != definitionError)
+L000496 |                         if (previousDefinitionError != definitionError) ⟦EOL⟧
 // 해설 L497: 구문 블록 경계입니다 · 소속 Monitor.
-L000497 |                             } ⟦EOL⟧
-// 해설 L498: 구문 블록 경계입니다 · 소속 Monitor.
-L000498 |                         } ⟦EOL⟧
-L000499 |  ⟦EOL⟧
-// 해설 L500: 다음 반복으로 진행합니다: continue;
-L000500 |                         continue; // No SetAlarm/Build/device snapshot checks until catalog recovery succeeds. ⟦EOL⟧
-// 해설 L501: 구문 블록 경계입니다 · 소속 Monitor.
-L000501 |                     } ⟦EOL⟧
-L000502 |  ⟦EOL⟧
-// 해설 L503: 값을 대상에 대입합니다: previousDefinitionError = ""
-L000503 |                     previousDefinitionError = ""; ⟦EOL⟧
-// 해설 L504: 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < checks.Length; index++) / 변수의 초기값을 지정합니다: index = 0
-L000504 |                     for (var index = 0; index < checks.Length; index++) ⟦EOL⟧
-// 해설 L505: 구문 블록 경계입니다 · 소속 Monitor.
-L000505 |                     { ⟦EOL⟧
-// 해설 L506: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
-L000506 |                         token.ThrowIfCancellationRequested(); ⟦EOL⟧
-// 해설 L507: 예외 처리 범위입니다: try
-L000507 |                         try ⟦EOL⟧
-// 해설 L508: 구문 블록 경계입니다 · 소속 Monitor.
-L000508 |                         { ⟦EOL⟧
-// 해설 L509: 함수·델리게이트 또는 객체 생성자를 호출합니다: checks[index](token)
-L000509 |                             checks[index](token); ⟦EOL⟧
-// 해설 L510: 값을 대상에 대입합니다: previousErrors[index] = ""
-L000510 |                             previousErrors[index] = ""; ⟦EOL⟧
-// 해설 L511: 구문 블록 경계입니다 · 소속 Monitor.
-L000511 |                         } ⟦EOL⟧
-// 해설 L512: 지정 예외를 처리합니다: catch (OperationCanceledException) when (token.IsCancellationRequested)
-L000512 |                         catch (OperationCanceledException)when (token.IsCancellationRequested) ⟦EOL⟧
-// 해설 L513: 구문 블록 경계입니다 · 소속 Monitor.
-L000513 |                         { ⟦EOL⟧
-// 해설 L514: 예외를 발생/전달합니다: throw;
-L000514 |                             throw; ⟦EOL⟧
-// 해설 L515: 구문 블록 경계입니다 · 소속 Monitor.
-L000515 |                         } ⟦EOL⟧
-// 해설 L516: 지정 예외를 처리합니다: catch (Exception exception)
-L000516 |                         catch (Exception exception) ⟦EOL⟧
-// 해설 L517: 구문 블록 경계입니다 · 소속 Monitor.
-L000517 |                         { ⟦EOL⟧
-// 해설 L518: 지역 변수를 선언합니다: var message = $"Alarm check {index + 1}: {exception.Message}"; / 변수의 초기값을 지정합니다: message = $"Alarm check {index + 1}: {exception.Message}"
-L000518 |                             var message = $"Alarm check {index + 1}: {exception.Message}"; ⟦EOL⟧
-// 해설 L519: 함수·델리게이트 또는 객체 생성자를 호출합니다: errors.Add(message)
-L000519 |                             errors.Add(message); ⟦EOL⟧
-// 해설 L520: 조건에 따라 분기합니다: if (previousErrors[index] != message)
-L000520 |                             if (previousErrors[index] != message) ⟦EOL⟧
+L000497 |                         { ⟦EOL⟧
+// 해설 L498: 값을 대상에 대입합니다: previousDefinitionError = definitionError
+L000498 |                             previousDefinitionError = definitionError; ⟦EOL⟧
+// 해설 L499: 예외 처리 범위입니다: try
+L000499 |                             try ⟦EOL⟧
+// 해설 L500: 구문 블록 경계입니다 · 소속 Monitor.
+L000500 |                             { ⟦EOL⟧
+// 해설 L501: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(new InvalidOperationException($"알람 정의 초기화 대기: {definitionError}")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"알람 정의 초기화 대기: {definitionError}")
+L000501 |                                 reportError?.Invoke(new InvalidOperationException($"알람 정의 초기화 대기: {definitionError}")); ⟦EOL⟧
+// 해설 L502: 구문 블록 경계입니다 · 소속 Monitor.
+L000502 |                             } ⟦EOL⟧
+// 해설 L503: 지정 예외를 처리합니다: catch (Exception reportException)
+L000503 |                             catch (Exception reportException) ⟦EOL⟧
+// 해설 L504: 구문 블록 경계입니다 · 소속 Monitor.
+L000504 |                             { ⟦EOL⟧
+// 해설 L505: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Diagnostics.Debug.WriteLine(reportException)
+L000505 |                                 System.Diagnostics.Debug.WriteLine(reportException); ⟦EOL⟧
+// 해설 L506: 구문 블록 경계입니다 · 소속 Monitor.
+L000506 |                             } ⟦EOL⟧
+// 해설 L507: 구문 블록 경계입니다 · 소속 Monitor.
+L000507 |                         } ⟦EOL⟧
+L000508 |  ⟦EOL⟧
+// 해설 L509: 다음 반복으로 진행합니다: continue;
+L000509 |                         continue; // No SetAlarm/Build/device snapshot checks until catalog recovery succeeds. ⟦EOL⟧
+// 해설 L510: 구문 블록 경계입니다 · 소속 Monitor.
+L000510 |                     } ⟦EOL⟧
+L000511 |  ⟦EOL⟧
+// 해설 L512: 값을 대상에 대입합니다: previousDefinitionError = ""
+L000512 |                     previousDefinitionError = ""; ⟦EOL⟧
+// 해설 L513: 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < checks.Length; index++) / 변수의 초기값을 지정합니다: index = 0
+L000513 |                     for (var index = 0; index < checks.Length; index++) ⟦EOL⟧
+// 해설 L514: 구문 블록 경계입니다 · 소속 Monitor.
+L000514 |                     { ⟦EOL⟧
+// 해설 L515: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
+L000515 |                         token.ThrowIfCancellationRequested(); ⟦EOL⟧
+// 해설 L516: 지역 변수를 선언합니다: string? detail;
+L000516 |                         string? detail; ⟦EOL⟧
+// 해설 L517: 지역 변수를 선언합니다: Exception? checkError = null; / 변수의 초기값을 지정합니다: checkError = null
+L000517 |                         Exception? checkError = null; ⟦EOL⟧
+// 해설 L518: 예외 처리 범위입니다: try
+L000518 |                         try ⟦EOL⟧
+// 해설 L519: 구문 블록 경계입니다 · 소속 Monitor.
+L000519 |                         { ⟦EOL⟧
+// 해설 L520: 값을 대상에 대입합니다: detail = checks[index](token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: checks[index](token)
+L000520 |                             detail = checks[index](token); ⟦EOL⟧
 // 해설 L521: 구문 블록 경계입니다 · 소속 Monitor.
-L000521 |                             { ⟦EOL⟧
-// 해설 L522: 값을 대상에 대입합니다: previousErrors[index] = message
-L000522 |                                 previousErrors[index] = message; ⟦EOL⟧
-// 해설 L523: 예외 처리 범위입니다: try
-L000523 |                                 try ⟦EOL⟧
-// 해설 L524: 구문 블록 경계입니다 · 소속 Monitor.
-L000524 |                                 { ⟦EOL⟧
-// 해설 L525: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(exception)
-L000525 |                                     reportError?.Invoke(exception); ⟦EOL⟧
-// 해설 L526: 구문 블록 경계입니다 · 소속 Monitor.
-L000526 |                                 } ⟦EOL⟧
-// 해설 L527: 지정 예외를 처리합니다: catch (Exception reportException)
-L000527 |                                 catch (Exception reportException) ⟦EOL⟧
-// 해설 L528: 구문 블록 경계입니다 · 소속 Monitor.
-L000528 |                                 { ⟦EOL⟧
-// 해설 L529: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Diagnostics.Debug.WriteLine(reportException)
-L000529 |                                     System.Diagnostics.Debug.WriteLine(reportException); ⟦EOL⟧
+L000521 |                         } ⟦EOL⟧
+// 해설 L522: 지정 예외를 처리합니다: catch (OperationCanceledException) when (token.IsCancellationRequested)
+L000522 |                         catch (OperationCanceledException)when (token.IsCancellationRequested) ⟦EOL⟧
+// 해설 L523: 구문 블록 경계입니다 · 소속 Monitor.
+L000523 |                         { ⟦EOL⟧
+// 해설 L524: 예외를 발생/전달합니다: throw;
+L000524 |                             throw; ⟦EOL⟧
+// 해설 L525: 구문 블록 경계입니다 · 소속 Monitor.
+L000525 |                         } ⟦EOL⟧
+// 해설 L526: 지정 예외를 처리합니다: catch (Exception exception)
+L000526 |                         catch (Exception exception) ⟦EOL⟧
+// 해설 L527: 구문 블록 경계입니다 · 소속 Monitor.
+L000527 |                         { ⟦EOL⟧
+// 해설 L528: 값을 대상에 대입합니다: detail = exception.Message
+L000528 |                             detail = exception.Message; ⟦EOL⟧
+// 해설 L529: 값을 대상에 대입합니다: checkError = exception
+L000529 |                             checkError = exception; ⟦EOL⟧
 // 해설 L530: 구문 블록 경계입니다 · 소속 Monitor.
-L000530 |                                 } ⟦EOL⟧
-// 해설 L531: 구문 블록 경계입니다 · 소속 Monitor.
-L000531 |                             } ⟦EOL⟧
-// 해설 L532: 구문 블록 경계입니다 · 소속 Monitor.
-L000532 |                         } ⟦EOL⟧
+L000530 |                         } ⟦EOL⟧
+L000531 |  ⟦EOL⟧
+// 해설 L532: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrEmpty(detail) / 조건에 따라 분기합니다: if (string.IsNullOrEmpty(detail) && checkError is null)
+L000532 |                         if (string.IsNullOrEmpty(detail) && checkError is null) ⟦EOL⟧
 // 해설 L533: 구문 블록 경계입니다 · 소속 Monitor.
-L000533 |                     } ⟦EOL⟧
-L000534 |  ⟦EOL⟧
-// 해설 L535: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _monitoringError, string.Join(Environment.NewLine, errors)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(Environment.NewLine, errors)
-L000535 |                     Volatile.Write(ref _monitoringError, string.Join(Environment.NewLine, errors)); ⟦EOL⟧
+L000533 |                         { ⟦EOL⟧
+// 해설 L534: 값을 대상에 대입합니다: previousErrors[index] = ""
+L000534 |                             previousErrors[index] = ""; ⟦EOL⟧
+// 해설 L535: 다음 반복으로 진행합니다: continue;
+L000535 |                             continue; ⟦EOL⟧
 // 해설 L536: 구문 블록 경계입니다 · 소속 Monitor.
-L000536 |                 } ⟦EOL⟧
-// 해설 L537: 비동기 완료를 기다립니다: await timer.WaitForNextTickAsync(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: timer.WaitForNextTickAsync(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: timer.WaitForNextTickAsync(token)
-L000537 |                 while (await timer.WaitForNextTickAsync(token).ConfigureAwait(false)); ⟦EOL⟧
-// 해설 L538: 구문 블록 경계입니다 · 소속 Monitor.
-L000538 |             } ⟦EOL⟧
-// 해설 L539: 지정 예외를 처리합니다: catch (OperationCanceledException) when (token.IsCancellationRequested)
-L000539 |             catch (OperationCanceledException)when (token.IsCancellationRequested) ⟦EOL⟧
-// 해설 L540: 구문 블록 경계입니다 · 소속 Monitor.
-L000540 |             { ⟦EOL⟧
-// 해설 L541: 구문 블록 경계입니다 · 소속 Monitor.
-L000541 |             } ⟦EOL⟧
-// 해설 L542: 구문 블록 경계입니다 · 소속 Monitor.
-L000542 |         } ⟦EOL⟧
-// 해설 L543: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endregion
-L000543 | #endregion ⟦EOL⟧
-// 해설 L544: 구문 블록 경계입니다.
-L000544 |     } ⟦EOL⟧
-L000545 |  ⟦EOL⟧
-// 해설 L546: 타입의 구조/상속 선언입니다: public sealed record ST_ALARM_DEFINITION(int Code, string Group, string Id, string Level, string Cause, string Solution, string CimAddress);
-L000546 |     public sealed record ST_ALARM_DEFINITION(int Code, string Group, string Id, string Level, string Cause, string Solution, string CimAddress); ⟦EOL⟧
-// 해설 L547: 타입의 구조/상속 선언입니다: public abstract class CAlarmListFileBase
-L000547 |     public abstract class CAlarmListFileBase ⟦EOL⟧
-// 해설 L548: 구문 블록 경계입니다.
-L000548 |     { ⟦EOL⟧
-// 해설 L549: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Alarm.ST_ALARM_DEFINITION> Drilling.Common.Alarm.CAlarmListFileBase.Load()
-L000549 |         public abstract IReadOnlyList<ST_ALARM_DEFINITION> Load(); ⟦EOL⟧
-// 해설 L550: 구문 블록 경계입니다.
-L000550 |     } ⟦EOL⟧
+L000536 |                         } ⟦EOL⟧
+L000537 |  ⟦EOL⟧
+// 해설 L538: 지역 변수를 선언합니다: var message = $"Alarm check {index + 1}: {detail}"; / 변수의 초기값을 지정합니다: message = $"Alarm check {index + 1}: {detail}"
+L000538 |                         var message = $"Alarm check {index + 1}: {detail}"; ⟦EOL⟧
+// 해설 L539: 함수·델리게이트 또는 객체 생성자를 호출합니다: errors.Add(message)
+L000539 |                         errors.Add(message); ⟦EOL⟧
+// 해설 L540: 다음 반복으로 진행합니다: continue; / 조건에 따라 분기합니다: if (previousErrors[index] == message)
+L000540 |                         if (previousErrors[index] == message) continue; ⟦EOL⟧
+// 해설 L541: 값을 대상에 대입합니다: previousErrors[index] = message
+L000541 |                         previousErrors[index] = message; ⟦EOL⟧
+// 해설 L542: 예외 처리 범위입니다: try
+L000542 |                         try ⟦EOL⟧
+// 해설 L543: 구문 블록 경계입니다 · 소속 Monitor.
+L000543 |                         { ⟦EOL⟧
+// 해설 L544: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(checkError ?? new IOException(detail)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new IOException(detail)
+L000544 |                             reportError?.Invoke(checkError ?? new IOException(detail)); ⟦EOL⟧
+// 해설 L545: 구문 블록 경계입니다 · 소속 Monitor.
+L000545 |                         } ⟦EOL⟧
+// 해설 L546: 지정 예외를 처리합니다: catch (Exception reportException)
+L000546 |                         catch (Exception reportException) ⟦EOL⟧
+// 해설 L547: 구문 블록 경계입니다 · 소속 Monitor.
+L000547 |                         { ⟦EOL⟧
+// 해설 L548: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Diagnostics.Debug.WriteLine(reportException)
+L000548 |                             System.Diagnostics.Debug.WriteLine(reportException); ⟦EOL⟧
+// 해설 L549: 구문 블록 경계입니다 · 소속 Monitor.
+L000549 |                         } ⟦EOL⟧
+// 해설 L550: 구문 블록 경계입니다 · 소속 Monitor.
+L000550 |                     } ⟦EOL⟧
 L000551 |  ⟦EOL⟧
-// 해설 L552: 타입의 구조/상속 선언입니다: public sealed record ST_ALARM_DEFINITION_SNAPSHOT(IReadOnlyList<ST_ALARM_DEFINITION> Rows, string Error);
-L000552 |     public sealed record ST_ALARM_DEFINITION_SNAPSHOT(IReadOnlyList<ST_ALARM_DEFINITION> Rows, string Error); ⟦EOL⟧
-// 해설 L553: 타입의 구조/상속 선언입니다: public enum EN_ALARM_LEVEL
-L000553 |     public enum EN_ALARM_LEVEL ⟦EOL⟧
-// 해설 L554: 구문 블록 경계입니다.
-L000554 |     { ⟦EOL⟧
-// 해설 L555: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Alarm.EN_ALARM_LEVEL.Info
-L000555 |         Info, ⟦EOL⟧
-// 해설 L556: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Alarm.EN_ALARM_LEVEL.Warning
-L000556 |         Warning, ⟦EOL⟧
-// 해설 L557: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Alarm.EN_ALARM_LEVEL.Critical
-L000557 |         Critical ⟦EOL⟧
-// 해설 L558: 구문 블록 경계입니다.
-L000558 |     } ⟦EOL⟧
-L000559 |  ⟦EOL⟧
-// 해설 L560: 타입의 구조/상속 선언입니다: public enum EN_ALARM_STATE
-L000560 |     public enum EN_ALARM_STATE ⟦EOL⟧
+// 해설 L552: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _monitoringError, string.Join(Environment.NewLine, errors)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(Environment.NewLine, errors)
+L000552 |                     Volatile.Write(ref _monitoringError, string.Join(Environment.NewLine, errors)); ⟦EOL⟧
+// 해설 L553: 구문 블록 경계입니다 · 소속 Monitor.
+L000553 |                 } ⟦EOL⟧
+// 해설 L554: 비동기 완료를 기다립니다: await timer.WaitForNextTickAsync(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: timer.WaitForNextTickAsync(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: timer.WaitForNextTickAsync(token)
+L000554 |                 while (await timer.WaitForNextTickAsync(token).ConfigureAwait(false)); ⟦EOL⟧
+// 해설 L555: 구문 블록 경계입니다 · 소속 Monitor.
+L000555 |             } ⟦EOL⟧
+// 해설 L556: 지정 예외를 처리합니다: catch (OperationCanceledException) when (token.IsCancellationRequested)
+L000556 |             catch (OperationCanceledException)when (token.IsCancellationRequested) ⟦EOL⟧
+// 해설 L557: 구문 블록 경계입니다 · 소속 Monitor.
+L000557 |             { ⟦EOL⟧
+// 해설 L558: 구문 블록 경계입니다 · 소속 Monitor.
+L000558 |             } ⟦EOL⟧
+// 해설 L559: 구문 블록 경계입니다 · 소속 Monitor.
+L000559 |         } ⟦EOL⟧
+// 해설 L560: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endregion
+L000560 | #endregion ⟦EOL⟧
 // 해설 L561: 구문 블록 경계입니다.
-L000561 |     { ⟦EOL⟧
-// 해설 L562: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Alarm.EN_ALARM_STATE.Clear
-L000562 |         Clear, ⟦EOL⟧
-// 해설 L563: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Alarm.EN_ALARM_STATE.Occur
-L000563 |         Occur ⟦EOL⟧
-// 해설 L564: 구문 블록 경계입니다.
-L000564 |     } ⟦EOL⟧
-L000565 |  ⟦EOL⟧
-// 해설 L566: 타입의 구조/상속 선언입니다: public sealed record ST_ALARM_DATA(int Code, EN_ALARM_LEVEL Severity, string Message, string RecoveryAction, DateTimeOffset OccurredAt, string Device = "SYSTEM", string StationName = "COMMON")
-L000566 |     public sealed record ST_ALARM_DATA(int Code, EN_ALARM_LEVEL Severity, string Message, string RecoveryAction, DateTimeOffset OccurredAt, string Device = "SYSTEM", string StationName = "COMMON") ⟦EOL⟧
+L000561 |     } ⟦EOL⟧
+L000562 |  ⟦EOL⟧
+// 해설 L563: 타입의 구조/상속 선언입니다: public sealed record ST_ALARM_DEFINITION(int Code, string Group, string Id, string Level, string Cause, string Solution, string CimAddress);
+L000563 |     public sealed record ST_ALARM_DEFINITION(int Code, string Group, string Id, string Level, string Cause, string Solution, string CimAddress); ⟦EOL⟧
+// 해설 L564: 타입의 구조/상속 선언입니다: public abstract class CAlarmListFileBase
+L000564 |     public abstract class CAlarmListFileBase ⟦EOL⟧
+// 해설 L565: 구문 블록 경계입니다.
+L000565 |     { ⟦EOL⟧
+// 해설 L566: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Alarm.ST_ALARM_DEFINITION> Drilling.Common.Alarm.CAlarmListFileBase.Load()
+L000566 |         public abstract IReadOnlyList<ST_ALARM_DEFINITION> Load(); ⟦EOL⟧
 // 해설 L567: 구문 블록 경계입니다.
-L000567 |     { ⟦EOL⟧
-// 해설 L568: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Alarm.ST_ALARM_DATA.Id
-L000568 |         public string Id { get; init; } = ""; ⟦EOL⟧
-// 해설 L569: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Alarm.ST_ALARM_DATA.Group
-L000569 |         public string Group { get; init; } = ""; ⟦EOL⟧
-// 해설 L570: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Alarm.ST_ALARM_DATA.CimAddress
-L000570 |         public string CimAddress { get; init; } = ""; ⟦EOL⟧
+L000567 |     } ⟦EOL⟧
+L000568 |  ⟦EOL⟧
+// 해설 L569: 타입의 구조/상속 선언입니다: public sealed record ST_ALARM_DEFINITION_SNAPSHOT(IReadOnlyList<ST_ALARM_DEFINITION> Rows, string Error);
+L000569 |     public sealed record ST_ALARM_DEFINITION_SNAPSHOT(IReadOnlyList<ST_ALARM_DEFINITION> Rows, string Error); ⟦EOL⟧
+// 해설 L570: 타입의 구조/상속 선언입니다: public enum EN_ALARM_LEVEL
+L000570 |     public enum EN_ALARM_LEVEL ⟦EOL⟧
 // 해설 L571: 구문 블록 경계입니다.
-L000571 |     } ⟦EOL⟧
-L000572 |  ⟦EOL⟧
-// 해설 L573: 타입의 구조/상속 선언입니다: public sealed record ST_CURRENT_ALARM_SNAPSHOT(long Revision, long OccurrenceVersion, IReadOnlyList<ST_ALARM_DATA> Rows, string LogError);
-L000573 |     public sealed record ST_CURRENT_ALARM_SNAPSHOT(long Revision, long OccurrenceVersion, IReadOnlyList<ST_ALARM_DATA> Rows, string LogError); ⟦EOL⟧
-// 해설 L574: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000574 |     // Uses the shared settings/Automation caches regardless of the currently selected menu or heads. ⟦EOL⟧
-// 해설 L575: 타입의 구조/상속 선언입니다: internal sealed class CScannerTemperatureAlarmMonitor(CAlarmManager alarms, CSettingManager settings, CAutomationManager automation)
-L000575 |     internal sealed class CScannerTemperatureAlarmMonitor(CAlarmManager alarms, CSettingManager settings, CAutomationManager automation) ⟦EOL⟧
-// 해설 L576: 구문 블록 경계입니다.
-L000576 |     { ⟦EOL⟧
-// 해설 L577: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Alarm.CScannerTemperatureAlarmMonitor.Check()
-L000577 |         public void Check() ⟦EOL⟧
-// 해설 L578: 구문 블록 경계입니다 · 소속 Check.
-L000578 |         { ⟦EOL⟧
-// 해설 L579: 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.LoadSection(EN_SETTING_TAB.Option) / 지역 변수를 선언합니다: var options = settings.LoadSection(EN_SETTING_TAB.Option); / 변수의 초기값을 지정합니다: options = settings.LoadSection(EN_SETTING_TAB.Option)
-L000579 |             var options = settings.LoadSection(EN_SETTING_TAB.Option); ⟦EOL⟧
-// 해설 L580: 함수·델리게이트 또는 객체 생성자를 호출합니다: options.FirstOrDefault(option => option.Key.Equals("SCANNER_TEMP_LIMIT", StringComparison.OrdinalIgnoreCase) || option.Name.Equals("SCANNER_TEMP_LIMIT", StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: option.Key.Equals("SCANNER_TEMP_LIMIT", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: option.Name.Equals("SCANNER_TEMP_LIMIT", StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var limitText = options.FirstOrDefault(option => option.Key.Equals("SCANNER_TEMP_LIMIT", StringC
-L000580 |             var limitText = options.FirstOrDefault(option => option.Key.Equals("SCANNER_TEMP_LIMIT", StringComparison.OrdinalIgnoreCase) || option.Name.Equals("SCANNER_TEMP_LIMIT", StringComparison.OrdinalIgnoreCase))?.Value; ⟦EOL⟧
-// 해설 L581: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(limitText, NumberStyles.Float, CultureInfo.InvariantCulture, out var limit) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(limitText, NumberStyles.Float, CultureInfo.CurrentCulture, out limit) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(limit) / 조건에 따라 분기합니다: if ((!double.TryParse(limitText, NumberStyles.Float, CultureInfo.InvariantCulture, out var limit) && !double.TryParse(limitText, NumberStyles.Float, CultureInfo.CurrentCulture, out limit)) || !double.IsFinite(limit) || limit…)
-L000581 |             if ((!double.TryParse(limitText, NumberStyles.Float, CultureInfo.InvariantCulture, out var limit) && !double.TryParse(limitText, NumberStyles.Float, CultureInfo.CurrentCulture, out limit)) || !double.IsFinite(limit) || limit < 0) ⟦EOL⟧
-// 해설 L582: 구문 블록 경계입니다 · 소속 Check.
-L000582 |             { ⟦EOL⟧
-// 해설 L583: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(limitText) / 조건에 따라 결과식을 선택합니다: limitText is null ? "<누락>" : string.IsNullOrWhiteSpace(limitText) ? "<빈 값>" : limitText / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(limitText) ? "<빈 값>" : limitText / 지역 변수를 선언합니다: var displayedValue = limitText is null ? "<누락>" : string.IsNullOrWhiteSpace(limitText) ? "<빈 값>" : limitText; / 변수의 초기값을 지정합니다: displayedValue = limitText is null ? "<누락>" : string.IsNullOrWhiteSpace(limitText) ? "<빈 값>" : limitText
-L000583 |                 var displayedValue = limitText is null ? "<누락>" : string.IsNullOrWhiteSpace(limitText) ? "<빈 값>" : limitText; ⟦EOL⟧
-// 해설 L584: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000584 |                 // Let the owning monitor expose MonitoringError and reportError instead of ⟦EOL⟧
-// 해설 L585: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000585 |                 // silently treating a disabled temperature check as a successful cycle. ⟦EOL⟧
-// 해설 L586: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Scanner Temp Limit (SCANNER_TEMP_LIMIT) 설정 오류: " + $"0 이상의 유한한 온도(°C)가 필요합니다. 현재 값: {displayedValue}. " + "Setting > OPTION > INTERLOCK에서 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidDataException($"Scanner Temp Limit (SCANNER_TEMP_LIMIT) 설정 오류: " + $"0 이상의 유한한 온도(°C)가 필요합니다. 현재 값: {displayedValue}. " + "Setting > OPTION > INTERLOCK에서 확인해 주세요.");
-L000586 |                 throw new InvalidDataException($"Scanner Temp Limit (SCANNER_TEMP_LIMIT) 설정 오류: " + $"0 이상의 유한한 온도(°C)가 필요합니다. 현재 값: {displayedValue}. " + "Setting > OPTION > INTERLOCK에서 확인해 주세요."); ⟦EOL⟧
-// 해설 L587: 구문 블록 경계입니다 · 소속 Check.
-L000587 |             } ⟦EOL⟧
-L000588 |  ⟦EOL⟧
-// 해설 L589: 초기화·조건·증감이 있는 반복입니다: for (var headNo = 1; headNo <= 8; headNo++) / 변수의 초기값을 지정합니다: headNo = 1
-L000589 |             for (var headNo = 1; headNo <= 8; headNo++) ⟦EOL⟧
-// 해설 L590: 구문 블록 경계입니다 · 소속 Check.
-L000590 |             { ⟦EOL⟧
-// 해설 L591: 지역 변수를 선언합니다: var overLimit = false; / 변수의 초기값을 지정합니다: overLimit = false
-L000591 |                 var overLimit = false; ⟦EOL⟧
-// 해설 L592: 함수·델리게이트 또는 객체 생성자를 호출합니다: CScannerAxisConfiguration.BuildAxisDefinitions(options, headNo) / 컬렉션 요소를 순회합니다: foreach (var axis in CScannerAxisConfiguration.BuildAxisDefinitions(options, headNo))
-L000592 |                 foreach (var axis in CScannerAxisConfiguration.BuildAxisDefinitions(options, headNo)) ⟦EOL⟧
-// 해설 L593: 구문 블록 경계입니다 · 소속 Check.
-L000593 |                 { ⟦EOL⟧
-// 해설 L594: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrEmpty(axis.ConfigurationError) / 조건에 따라 분기합니다: if (!axis.IsUsed || !axis.ReadExtendedStatus || !string.IsNullOrEmpty(axis.ConfigurationError))
-L000594 |                     if (!axis.IsUsed || !axis.ReadExtendedStatus || !string.IsNullOrEmpty(axis.ConfigurationError)) ⟦EOL⟧
-// 해설 L595: 다음 반복으로 진행합니다: continue;
-L000595 |                         continue; ⟦EOL⟧
-// 해설 L596: 함수·델리게이트 또는 객체 생성자를 호출합니다: automation.IsSimul(axis.AutomationNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: automation.IsConnect(axis.AutomationNo) / 조건에 따라 분기합니다: if (!automation.IsSimul(axis.AutomationNo) && !automation.IsConnect(axis.AutomationNo))
-L000596 |                     if (!automation.IsSimul(axis.AutomationNo) && !automation.IsConnect(axis.AutomationNo)) ⟦EOL⟧
-// 해설 L597: 다음 반복으로 진행합니다: continue;
-L000597 |                         continue; ⟦EOL⟧
-// 해설 L598: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000598 |                     // GetAxis only registers/reads the cache; the shared acquisition service owns device reads. ⟦EOL⟧
-// 해설 L599: 함수·델리게이트 또는 객체 생성자를 호출합니다: automation.StatusSnapshots.GetAxis(axis.AxisReference, axis.AutomationNo, axis.AioNo, axis.ReadExtendedStatus) / 지역 변수를 선언합니다: var snapshot = automation.StatusSnapshots.GetAxis(axis.AxisReference, axis.AutomationNo, axis.AioNo, axis.ReadExtendedStatus); / 변수의 초기값을 지정합니다: snapshot = automation.StatusSnapshots.GetAxis(axis.AxisReference, axis.AutomationNo, axis.AioNo, axis.ReadExtendedStatus)
-L000599 |                     var snapshot = automation.StatusSnapshots.GetAxis(axis.AxisReference, axis.AutomationNo, axis.AioNo, axis.ReadExtendedStatus); ⟦EOL⟧
-// 해설 L600: 조건에 따라 분기합니다: if (snapshot.State != "OK" || snapshot.Value is not { } status)
-L000600 |                     if (snapshot.State != "OK" || snapshot.Value is not { } status) ⟦EOL⟧
-// 해설 L601: 다음 반복으로 진행합니다: continue;
-L000601 |                         continue; ⟦EOL⟧
-// 해설 L602: 값을 대상에 대입합니다: overLimit |= double.IsFinite(status.MotorTemperature) && status.MotorTemperature > limit / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(status.MotorTemperature)
-L000602 |                     overLimit |= double.IsFinite(status.MotorTemperature) && status.MotorTemperature > limit; ⟦EOL⟧
-// 해설 L603: 구문 블록 경계입니다 · 소속 Check.
-L000603 |                 } ⟦EOL⟧
-L000604 |  ⟦EOL⟧
-// 해설 L605: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000605 |                 // 1048..1055 correspond to SCANNER 1..8. Keep both X/Y subscribed even when one is hot. ⟦EOL⟧
-// 해설 L606: 조건에 따라 분기합니다: if (overLimit)
-L000606 |                 if (overLimit) ⟦EOL⟧
-// 해설 L607: 함수·델리게이트 또는 객체 생성자를 호출합니다: alarms.SetAlarm(1047 + headNo)
-L000607 |                     alarms.SetAlarm(1047 + headNo); ⟦EOL⟧
-// 해설 L608: 구문 블록 경계입니다 · 소속 Check.
-L000608 |             } ⟦EOL⟧
-// 해설 L609: 구문 블록 경계입니다 · 소속 Check.
-L000609 |         } ⟦EOL⟧
-// 해설 L610: 구문 블록 경계입니다.
-L000610 |     } ⟦EOL⟧
-L000611 |  ⟦EOL⟧
-// 해설 L612: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000612 |     /// <summary>Preserve the innermost failing scenario/action or signal across nested sequence calls.</summary> ⟦EOL⟧
-// 해설 L613: 타입의 구조/상속 선언입니다: public sealed class CSequenceFailureException : InvalidOperationException
-L000613 |     public sealed class CSequenceFailureException : InvalidOperationException ⟦EOL⟧
-// 해설 L614: 구문 블록 경계입니다.
-L000614 |     { ⟦EOL⟧
-// 해설 L615: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Alarm.CSequenceFailureException._reported
-L000615 |         private int _reported; ⟦EOL⟧
-// 해설 L616: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Alarm.CSequenceFailureException.CSequenceFailureException(string, string, string, System.Exception)
-L000616 |         private CSequenceFailureException(string scenario, string subject, string kind, Exception error) ⟦EOL⟧
-// 해설 L617: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Alarm.CSequenceFailureException.CSequenceFailureException(string, string, string, System.Exception)
-L000617 |             : base($"{scenario} / {subject} {kind}: {error.Message}", error) ⟦EOL⟧
-// 해설 L618: 값을 대상에 대입합니다: Scenario = scenario / 값을 대상에 대입합니다: Subject = subject / 값을 대상에 대입합니다: Kind = kind
-L000618 |         { Scenario = scenario; Subject = subject; Kind = kind; } ⟦EOL⟧
-// 해설 L619: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Alarm.CSequenceFailureException.Scenario
-L000619 |         public string Scenario { get; } ⟦EOL⟧
-// 해설 L620: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Alarm.CSequenceFailureException.Subject
-L000620 |         public string Subject { get; } ⟦EOL⟧
-// 해설 L621: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Alarm.CSequenceFailureException.Kind
-L000621 |         public string Kind { get; } ⟦EOL⟧
-// 해설 L622: 조건에 따라 결과식을 선택합니다: Subject.Length == 0 ? $"SEQ_{Scenario}_NG" : $"SEQ_{Scenario}_{Subject}_{Kind}"
-L000622 |         public string AlarmId => Subject.Length == 0 ? $"SEQ_{Scenario}_NG" : $"SEQ_{Scenario}_{Subject}_{Kind}"; ⟦EOL⟧
-// 해설 L623: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.StartsWith("MOVE_", StringComparison.Ordinal) / 조건에 따라 결과식을 선택합니다: id.StartsWith("MOVE_", StringComparison.Ordinal) ? "PROCESS_MOVE" : id.StartsWith("DISTORTION_", StringComparison.Ordinal) ? "DISTORTION" : id.StartsWith("IOF_", StringComparison.Ordinal) ? "IOF" : id.StartsWith("DOREADY_", String
-L000623 |         public static string ActionScenario(string id) => id.StartsWith("MOVE_", StringComparison.Ordinal) ? "PROCESS_MOVE" ⟦EOL⟧
-// 해설 L624: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.StartsWith("DISTORTION_", StringComparison.Ordinal) / 조건에 따라 결과식을 선택합니다: id.StartsWith("DISTORTION_", StringComparison.Ordinal) ? "DISTORTION" : id.StartsWith("IOF_", StringComparison.Ordinal) ? "IOF" : id.StartsWith("DOREADY_", StringComparison.Ordinal) ? "DOREADY" : id.StartsWith("PROCESS_", StringCo
-L000624 |             : id.StartsWith("DISTORTION_", StringComparison.Ordinal) ? "DISTORTION" ⟦EOL⟧
-// 해설 L625: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.StartsWith("IOF_", StringComparison.Ordinal) / 조건에 따라 결과식을 선택합니다: id.StartsWith("IOF_", StringComparison.Ordinal) ? "IOF" : id.StartsWith("DOREADY_", StringComparison.Ordinal) ? "DOREADY" : id.StartsWith("PROCESS_", StringComparison.Ordinal) ? "PROCESS" : id.StartsWith("REVIEW_", StringCompariso
-L000625 |             : id.StartsWith("IOF_", StringComparison.Ordinal) ? "IOF" ⟦EOL⟧
-// 해설 L626: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.StartsWith("DOREADY_", StringComparison.Ordinal) / 조건에 따라 결과식을 선택합니다: id.StartsWith("DOREADY_", StringComparison.Ordinal) ? "DOREADY" : id.StartsWith("PROCESS_", StringComparison.Ordinal) ? "PROCESS" : id.StartsWith("REVIEW_", StringComparison.Ordinal) ? "REVIEW" : id.StartsWith("TPM_", StringCompar
-L000626 |             : id.StartsWith("DOREADY_", StringComparison.Ordinal) ? "DOREADY" ⟦EOL⟧
-// 해설 L627: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.StartsWith("PROCESS_", StringComparison.Ordinal) / 조건에 따라 결과식을 선택합니다: id.StartsWith("PROCESS_", StringComparison.Ordinal) ? "PROCESS" : id.StartsWith("REVIEW_", StringComparison.Ordinal) ? "REVIEW" : id.StartsWith("TPM_", StringComparison.Ordinal) ? "TPM" : "AUTO"
-L000627 |             : id.StartsWith("PROCESS_", StringComparison.Ordinal) ? "PROCESS" ⟦EOL⟧
-// 해설 L628: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.StartsWith("REVIEW_", StringComparison.Ordinal) / 조건에 따라 결과식을 선택합니다: id.StartsWith("REVIEW_", StringComparison.Ordinal) ? "REVIEW" : id.StartsWith("TPM_", StringComparison.Ordinal) ? "TPM" : "AUTO"
-L000628 |             : id.StartsWith("REVIEW_", StringComparison.Ordinal) ? "REVIEW" ⟦EOL⟧
-// 해설 L629: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.StartsWith("TPM_", StringComparison.Ordinal) / 조건에 따라 결과식을 선택합니다: id.StartsWith("TPM_", StringComparison.Ordinal) ? "TPM" : "AUTO"
-L000629 |             : id.StartsWith("TPM_", StringComparison.Ordinal) ? "TPM" : "AUTO"; ⟦EOL⟧
-// 해설 L630: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Alarm.CSequenceFailureException.SignalScenario(string, string)
-L000630 |         public static string SignalScenario(string id, string fallback) ⟦EOL⟧
-// 해설 L631: 구문 블록 경계입니다 · 소속 SignalScenario.
-L000631 |         { ⟦EOL⟧
-// 해설 L632: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("DISTORTION", StringComparison.Ordinal) / 조건에 따라 분기합니다: if (id.Contains("DISTORTION", StringComparison.Ordinal)) / 호출자에게 값 또는 제어를 반환합니다: return "DISTORTION";
-L000632 |             if (id.Contains("DISTORTION", StringComparison.Ordinal)) return "DISTORTION"; ⟦EOL⟧
-// 해설 L633: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("TOP_POWERMETER", StringComparison.Ordinal) / 조건에 따라 분기합니다: if (id.Contains("TOP_POWERMETER", StringComparison.Ordinal) || id == "PROCESS_SEQUENCE_TPM_LASER_ON") / 호출자에게 값 또는 제어를 반환합니다: return "TPM";
-L000633 |             if (id.Contains("TOP_POWERMETER", StringComparison.Ordinal) || id == "PROCESS_SEQUENCE_TPM_LASER_ON") return "TPM"; ⟦EOL⟧
-// 해설 L634: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("DOREADY", StringComparison.Ordinal) / 조건에 따라 분기합니다: if (id.Contains("DOREADY", StringComparison.Ordinal)) / 호출자에게 값 또는 제어를 반환합니다: return "DOREADY";
-L000634 |             if (id.Contains("DOREADY", StringComparison.Ordinal)) return "DOREADY"; ⟦EOL⟧
-// 해설 L635: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("DO_ALIGN", StringComparison.Ordinal) / 조건에 따라 분기합니다: if (id.Contains("DO_ALIGN", StringComparison.Ordinal) || id == "STAGE_MCC_BUSY_FLAGS") / 호출자에게 값 또는 제어를 반환합니다: return "DO_ALIGN";
-L000635 |             if (id.Contains("DO_ALIGN", StringComparison.Ordinal) || id == "STAGE_MCC_BUSY_FLAGS") return "DO_ALIGN"; ⟦EOL⟧
-// 해설 L636: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("IOF", StringComparison.Ordinal) / 조건에 따라 분기합니다: if (id.Contains("IOF", StringComparison.Ordinal)) / 호출자에게 값 또는 제어를 반환합니다: return "IOF";
-L000636 |             if (id.Contains("IOF", StringComparison.Ordinal)) return "IOF"; ⟦EOL⟧
-// 해설 L637: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("_SDC", StringComparison.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("REVIEW_MOVE_START", StringComparison.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("REVIEW_GENERAL_RUNNING", StringComparison.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: id.StartsWith("PROCESS_REVIEW_", StringComparison.Ordinal) / 조건에 따라 분기합니다: if (id.Contains("_SDC", StringComparison.Ordinal) || id.Contains("REVIEW_MOVE_START", StringComparison.Ordinal) || id.Contains("REVIEW_GENERAL_RUNNING", StringComparison.Ordinal) ||
-L000637 |             if (id.Contains("_SDC", StringComparison.Ordinal) || id.Contains("REVIEW_MOVE_START", StringComparison.Ordinal) || id.Contains("REVIEW_GENERAL_RUNNING", StringComparison.Ordinal) || id.StartsWith("PROCESS_REVIEW_", StringComparison.Ordinal)) return "PROCESS_MOVE"; ⟦EOL⟧
-// 해설 L638: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("HANDSHAKE_", StringComparison.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("_PROCESS_", StringComparison.Ordinal) / 조건에 따라 분기합니다: if (id.Contains("HANDSHAKE_", StringComparison.Ordinal) && id.Contains("_PROCESS_", StringComparison.Ordinal)) / 호출자에게 값 또는 제어를 반환합니다: return "PROCESS";
-L000638 |             if (id.Contains("HANDSHAKE_", StringComparison.Ordinal) && id.Contains("_PROCESS_", StringComparison.Ordinal)) return "PROCESS"; ⟦EOL⟧
-// 해설 L639: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("HANDSHAKE_", StringComparison.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("_REVIEW_", StringComparison.Ordinal) / 조건에 따라 분기합니다: if (id.Contains("HANDSHAKE_", StringComparison.Ordinal) && id.Contains("_REVIEW_", StringComparison.Ordinal)) / 호출자에게 값 또는 제어를 반환합니다: return "REVIEW";
-L000639 |             if (id.Contains("HANDSHAKE_", StringComparison.Ordinal) && id.Contains("_REVIEW_", StringComparison.Ordinal)) return "REVIEW"; ⟦EOL⟧
-// 해설 L640: 호출자에게 값 또는 제어를 반환합니다: return fallback;
-L000640 |             return fallback; ⟦EOL⟧
-// 해설 L641: 구문 블록 경계입니다 · 소속 SignalScenario.
-L000641 |         } ⟦EOL⟧
-// 해설 L642: 조건에 따라 결과식을 선택합니다: error is CSequenceFailureException found ? found : error is AggregateException group ? group.InnerExceptions.Select(Existing).FirstOrDefault(item => item is not null) : error.InnerException is { } inner ? Existing(inner) : null
-L000642 |         private static CSequenceFailureException? Existing(Exception error) => error is CSequenceFailureException found ? found ⟦EOL⟧
-// 해설 L643: 함수·델리게이트 또는 객체 생성자를 호출합니다: group.InnerExceptions.Select(Existing).FirstOrDefault(item => item is not null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: group.InnerExceptions.Select(Existing) / 조건에 따라 결과식을 선택합니다: error is AggregateException group ? group.InnerExceptions.Select(Existing).FirstOrDefault(item => item is not null) : error.InnerException is { } inner ? Existing(inner) : null
-L000643 |             : error is AggregateException group ? group.InnerExceptions.Select(Existing).FirstOrDefault(item => item is not null) ⟦EOL⟧
-// 해설 L644: 함수·델리게이트 또는 객체 생성자를 호출합니다: Existing(inner) / 조건에 따라 결과식을 선택합니다: error.InnerException is { } inner ? Existing(inner) : null
-L000644 |             : error.InnerException is { } inner ? Existing(inner) : null; ⟦EOL⟧
-// 해설 L645: 함수·델리게이트 또는 객체 생성자를 호출합니다: Existing(error)
-L000645 |         public static CSequenceFailureException Action(string id, Exception error) => Existing(error) ⟦EOL⟧
-// 해설 L646: 함수·델리게이트 또는 객체 생성자를 호출합니다: Signal(wait.Scenario, wait.Signal, true, error) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(ActionScenario(id), id, "NG", error) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ActionScenario(id) / 조건에 따라 결과식을 선택합니다: error is CSequenceSignalCanceledException wait ? Signal(wait.Scenario, wait.Signal, true, error) : new(ActionScenario(id), id, "NG", error)
-L000646 |             ?? (error is CSequenceSignalCanceledException wait ? Signal(wait.Scenario, wait.Signal, true, error) : new(ActionScenario(id), id, "NG", error)); ⟦EOL⟧
-// 해설 L647: 함수·델리게이트 또는 객체 생성자를 호출합니다: Existing(error)
-L000647 |         public static CSequenceFailureException Signal(string scenario, string id, bool timeout, Exception error) => Existing(error) ⟦EOL⟧
-// 해설 L648: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(SignalScenario(id, scenario), id, timeout ? "TIMEOUT" : "NG", error) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SignalScenario(id, scenario) / 조건에 따라 결과식을 선택합니다: timeout ? "TIMEOUT" : "NG"
-L000648 |             ?? new(SignalScenario(id, scenario), id, timeout ? "TIMEOUT" : "NG", error); ⟦EOL⟧
-// 해설 L649: 함수·델리게이트 또는 객체 생성자를 호출합니다: Existing(error) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(scenario, "", "NG", error)
-L000649 |         public static CSequenceFailureException ScenarioFailure(string scenario, Exception error) => Existing(error) ?? new(scenario, "", "NG", error); ⟦EOL⟧
-// 해설 L650: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Alarm.CSequenceFailureException.Publish(System.Action<Drilling.Common.Alarm.CSequenceFailureException>?)
-L000650 |         public void Publish(Action<CSequenceFailureException>? subscribers) ⟦EOL⟧
-// 해설 L651: 구문 블록 경계입니다 · 소속 Publish.
-L000651 |         { ⟦EOL⟧
-// 해설 L652: 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Exchange(ref _reported, 1) / 조건에 따라 분기합니다: if (subscribers is null || Interlocked.Exchange(ref _reported, 1) != 0) / 호출자에게 값 또는 제어를 반환합니다: return;
-L000652 |             if (subscribers is null || Interlocked.Exchange(ref _reported, 1) != 0) return; ⟦EOL⟧
-// 해설 L653: 함수·델리게이트 또는 객체 생성자를 호출합니다: subscribers.GetInvocationList() / 컬렉션 요소를 순회합니다: foreach (var subscriber in subscribers.GetInvocationList())
-L000653 |             foreach (var subscriber in subscribers.GetInvocationList()) ⟦EOL⟧
-// 해설 L654: 함수·델리게이트 또는 객체 생성자를 호출합니다: ((Action<CSequenceFailureException>)subscriber)(this) / 예외 처리 범위입니다: try
-L000654 |                 try { ((Action<CSequenceFailureException>)subscriber)(this); } ⟦EOL⟧
-// 해설 L655: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Diagnostics.Trace.TraceError($"Sequence alarm publish failed: {AlarmId}: {error}") / 지정 예외를 처리합니다: catch (Exception error) / 지정 예외를 처리합니다: catch  / 예외 처리 범위입니다: try
-L000655 |                 catch (Exception error) { try { System.Diagnostics.Trace.TraceError($"Sequence alarm publish failed: {AlarmId}: {error}"); } catch { } } ⟦EOL⟧
-// 해설 L656: 구문 블록 경계입니다 · 소속 Publish.
-L000656 |         } ⟦EOL⟧
-// 해설 L657: 구문 블록 경계입니다.
-L000657 |     } ⟦EOL⟧
-// 해설 L658: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000658 |     // A parent Action can distinguish its own deadline from an operator's cancellation ⟦EOL⟧
-// 해설 L659: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000659 |     // while retaining the exact signal being awaited. ⟦EOL⟧
-// 해설 L660: 타입의 구조/상속 선언입니다: public sealed class CSequenceSignalCanceledException(string scenario, string signal, OperationCanceledException error)
-L000660 |     public sealed class CSequenceSignalCanceledException(string scenario, string signal, OperationCanceledException error) ⟦EOL⟧
-// 해설 L661: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000661 |         : OperationCanceledException(error.Message, error, error.CancellationToken) ⟦EOL⟧
-// 해설 L662: 구문 블록 경계입니다.
-L000662 |     { ⟦EOL⟧
-// 해설 L663: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Alarm.CSequenceSignalCanceledException.Scenario
-L000663 |         public string Scenario { get; } = scenario; ⟦EOL⟧
-// 해설 L664: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Alarm.CSequenceSignalCanceledException.Signal
-L000664 |         public string Signal { get; } = signal; ⟦EOL⟧
-// 해설 L665: 구문 블록 경계입니다.
-L000665 |     } ⟦EOL⟧
-L000666 |  ⟦EOL⟧
-// 해설 L667: 타입의 구조/상속 선언입니다: public sealed record ST_ALARM_HISTORY_ENTRY(DateTimeOffset OccurredAt, int Code, string Id, string Group, string Level, string Cause, string Solution, string CimAddress);
-L000667 |     public sealed record ST_ALARM_HISTORY_ENTRY(DateTimeOffset OccurredAt, int Code, string Id, string Group, string Level, string Cause, string Solution, string CimAddress); ⟦EOL⟧
-// 해설 L668: 타입의 구조/상속 선언입니다: public sealed record ST_ALARM_HISTORY_RESULT(IReadOnlyList<ST_ALARM_HISTORY_ENTRY> Rows, string Warning);
-L000668 |     public sealed record ST_ALARM_HISTORY_RESULT(IReadOnlyList<ST_ALARM_HISTORY_ENTRY> Rows, string Warning); ⟦EOL⟧
-// 해설 L669: 타입의 구조/상속 선언입니다: public interface IAlarmHistoryStore
-L000669 |     public interface IAlarmHistoryStore ⟦EOL⟧
-// 해설 L670: 구문 블록 경계입니다.
-L000670 |     { ⟦EOL⟧
-// 해설 L671: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000671 |         // Called in FIFO order by a dedicated writer, outside the alarm-state lock and monitoring worker. ⟦EOL⟧
-// 해설 L672: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000672 |         // Implementations synchronize shared storage with readers/other manager instances themselves. ⟦EOL⟧
-// 해설 L673: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Alarm.IAlarmHistoryStore.Append(Drilling.Common.Alarm.ST_ALARM_DATA)
-L000673 |         void Append(ST_ALARM_DATA alarm); ⟦EOL⟧
-// 해설 L674: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Alarm.ST_ALARM_HISTORY_RESULT Drilling.Common.Alarm.IAlarmHistoryStore.Read(System.DateTime, System.DateTime, System.Threading.CancellationToken)
-L000674 |         ST_ALARM_HISTORY_RESULT Read(DateTime from, DateTime through, CancellationToken token = default); ⟦EOL⟧
-// 해설 L675: 구문 블록 경계입니다.
-L000675 |     } ⟦EOL⟧
-// 해설 L676: 구문 블록 경계입니다.
-L000676 | } ⟦EOL⟧
+L000571 |     { ⟦EOL⟧
+// 해설 L572: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Alarm.EN_ALARM_LEVEL.Info
+L000572 |         Info, ⟦EOL⟧
+// 해설 L573: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Alarm.EN_ALARM_LEVEL.Warning
+L000573 |         Warning, ⟦EOL⟧
+// 해설 L574: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Alarm.EN_ALARM_LEVEL.Critical
+L000574 |         Critical ⟦EOL⟧
+// 해설 L575: 구문 블록 경계입니다.
+L000575 |     } ⟦EOL⟧
+L000576 |  ⟦EOL⟧
+// 해설 L577: 타입의 구조/상속 선언입니다: public enum EN_ALARM_STATE
+L000577 |     public enum EN_ALARM_STATE ⟦EOL⟧
+// 해설 L578: 구문 블록 경계입니다.
+L000578 |     { ⟦EOL⟧
+// 해설 L579: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Alarm.EN_ALARM_STATE.Clear
+L000579 |         Clear, ⟦EOL⟧
+// 해설 L580: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Alarm.EN_ALARM_STATE.Occur
+L000580 |         Occur ⟦EOL⟧
+// 해설 L581: 구문 블록 경계입니다.
+L000581 |     } ⟦EOL⟧
+L000582 |  ⟦EOL⟧
+// 해설 L583: 타입의 구조/상속 선언입니다: public sealed record ST_ALARM_DATA(int Code, EN_ALARM_LEVEL Severity, string Message, string RecoveryAction, DateTimeOffset OccurredAt, string Device = "SYSTEM", string StationName = "COMMON")
+L000583 |     public sealed record ST_ALARM_DATA(int Code, EN_ALARM_LEVEL Severity, string Message, string RecoveryAction, DateTimeOffset OccurredAt, string Device = "SYSTEM", string StationName = "COMMON") ⟦EOL⟧
+// 해설 L584: 구문 블록 경계입니다.
+L000584 |     { ⟦EOL⟧
+// 해설 L585: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Alarm.ST_ALARM_DATA.Id
+L000585 |         public string Id { get; init; } = ""; ⟦EOL⟧
+// 해설 L586: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Alarm.ST_ALARM_DATA.Group
+L000586 |         public string Group { get; init; } = ""; ⟦EOL⟧
+// 해설 L587: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Alarm.ST_ALARM_DATA.CimAddress
+L000587 |         public string CimAddress { get; init; } = ""; ⟦EOL⟧
+// 해설 L588: 구문 블록 경계입니다.
+L000588 |     } ⟦EOL⟧
+L000589 |  ⟦EOL⟧
+// 해설 L590: 타입의 구조/상속 선언입니다: public sealed record ST_CURRENT_ALARM_SNAPSHOT(long Revision, long OccurrenceVersion, IReadOnlyList<ST_ALARM_DATA> Rows, string LogError);
+L000590 |     public sealed record ST_CURRENT_ALARM_SNAPSHOT(long Revision, long OccurrenceVersion, IReadOnlyList<ST_ALARM_DATA> Rows, string LogError); ⟦EOL⟧
+// 해설 L591: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000591 |     // Uses the shared settings/Automation caches regardless of the currently selected menu or heads. ⟦EOL⟧
+// 해설 L592: 타입의 구조/상속 선언입니다: internal sealed class CScannerTemperatureAlarmMonitor(CAlarmManager alarms, CSettingManager settings, CAutomationManager automation)
+L000592 |     internal sealed class CScannerTemperatureAlarmMonitor(CAlarmManager alarms, CSettingManager settings, CAutomationManager automation) ⟦EOL⟧
+// 해설 L593: 구문 블록 경계입니다.
+L000593 |     { ⟦EOL⟧
+// 해설 L594: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Alarm.CScannerTemperatureAlarmMonitor.Check()
+L000594 |         public void Check() ⟦EOL⟧
+// 해설 L595: 구문 블록 경계입니다 · 소속 Check.
+L000595 |         { ⟦EOL⟧
+// 해설 L596: 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.LoadSection(EN_SETTING_TAB.Option) / 지역 변수를 선언합니다: var options = settings.LoadSection(EN_SETTING_TAB.Option); / 변수의 초기값을 지정합니다: options = settings.LoadSection(EN_SETTING_TAB.Option)
+L000596 |             var options = settings.LoadSection(EN_SETTING_TAB.Option); ⟦EOL⟧
+// 해설 L597: 함수·델리게이트 또는 객체 생성자를 호출합니다: options.FirstOrDefault(option => option.Key.Equals("SCANNER_TEMP_LIMIT", StringComparison.OrdinalIgnoreCase) || option.Name.Equals("SCANNER_TEMP_LIMIT", StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: option.Key.Equals("SCANNER_TEMP_LIMIT", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: option.Name.Equals("SCANNER_TEMP_LIMIT", StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var limitText = options.FirstOrDefault(option => option.Key.Equals("SCANNER_TEMP_LIMIT", StringC
+L000597 |             var limitText = options.FirstOrDefault(option => option.Key.Equals("SCANNER_TEMP_LIMIT", StringComparison.OrdinalIgnoreCase) || option.Name.Equals("SCANNER_TEMP_LIMIT", StringComparison.OrdinalIgnoreCase))?.Value; ⟦EOL⟧
+// 해설 L598: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(limitText, NumberStyles.Float, CultureInfo.InvariantCulture, out var limit) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(limitText, NumberStyles.Float, CultureInfo.CurrentCulture, out limit) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(limit) / 조건에 따라 분기합니다: if ((!double.TryParse(limitText, NumberStyles.Float, CultureInfo.InvariantCulture, out var limit) && !double.TryParse(limitText, NumberStyles.Float, CultureInfo.CurrentCulture, out limit)) || !double.IsFinite(limit) || limit…)
+L000598 |             if ((!double.TryParse(limitText, NumberStyles.Float, CultureInfo.InvariantCulture, out var limit) && !double.TryParse(limitText, NumberStyles.Float, CultureInfo.CurrentCulture, out limit)) || !double.IsFinite(limit) || limit < 0) ⟦EOL⟧
+// 해설 L599: 구문 블록 경계입니다 · 소속 Check.
+L000599 |             { ⟦EOL⟧
+// 해설 L600: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(limitText) / 조건에 따라 결과식을 선택합니다: limitText is null ? "<누락>" : string.IsNullOrWhiteSpace(limitText) ? "<빈 값>" : limitText / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(limitText) ? "<빈 값>" : limitText / 지역 변수를 선언합니다: var displayedValue = limitText is null ? "<누락>" : string.IsNullOrWhiteSpace(limitText) ? "<빈 값>" : limitText; / 변수의 초기값을 지정합니다: displayedValue = limitText is null ? "<누락>" : string.IsNullOrWhiteSpace(limitText) ? "<빈 값>" : limitText
+L000600 |                 var displayedValue = limitText is null ? "<누락>" : string.IsNullOrWhiteSpace(limitText) ? "<빈 값>" : limitText; ⟦EOL⟧
+// 해설 L601: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000601 |                 // Let the owning monitor expose MonitoringError and reportError instead of ⟦EOL⟧
+// 해설 L602: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000602 |                 // silently treating a disabled temperature check as a successful cycle. ⟦EOL⟧
+// 해설 L603: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Scanner Temp Limit (SCANNER_TEMP_LIMIT) 설정 오류: " + $"0 이상의 유한한 온도(°C)가 필요합니다. 현재 값: {displayedValue}. " + "Setting > OPTION > INTERLOCK에서 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidDataException($"Scanner Temp Limit (SCANNER_TEMP_LIMIT) 설정 오류: " + $"0 이상의 유한한 온도(°C)가 필요합니다. 현재 값: {displayedValue}. " + "Setting > OPTION > INTERLOCK에서 확인해 주세요.");
+L000603 |                 throw new InvalidDataException($"Scanner Temp Limit (SCANNER_TEMP_LIMIT) 설정 오류: " + $"0 이상의 유한한 온도(°C)가 필요합니다. 현재 값: {displayedValue}. " + "Setting > OPTION > INTERLOCK에서 확인해 주세요."); ⟦EOL⟧
+// 해설 L604: 구문 블록 경계입니다 · 소속 Check.
+L000604 |             } ⟦EOL⟧
+L000605 |  ⟦EOL⟧
+// 해설 L606: 초기화·조건·증감이 있는 반복입니다: for (var headNo = 1; headNo <= 8; headNo++) / 변수의 초기값을 지정합니다: headNo = 1
+L000606 |             for (var headNo = 1; headNo <= 8; headNo++) ⟦EOL⟧
+// 해설 L607: 구문 블록 경계입니다 · 소속 Check.
+L000607 |             { ⟦EOL⟧
+// 해설 L608: 지역 변수를 선언합니다: var overLimit = false; / 변수의 초기값을 지정합니다: overLimit = false
+L000608 |                 var overLimit = false; ⟦EOL⟧
+// 해설 L609: 함수·델리게이트 또는 객체 생성자를 호출합니다: CScannerAxisConfiguration.BuildAxisDefinitions(options, headNo) / 컬렉션 요소를 순회합니다: foreach (var axis in CScannerAxisConfiguration.BuildAxisDefinitions(options, headNo))
+L000609 |                 foreach (var axis in CScannerAxisConfiguration.BuildAxisDefinitions(options, headNo)) ⟦EOL⟧
+// 해설 L610: 구문 블록 경계입니다 · 소속 Check.
+L000610 |                 { ⟦EOL⟧
+// 해설 L611: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrEmpty(axis.ConfigurationError) / 조건에 따라 분기합니다: if (!axis.IsUsed || !axis.ReadExtendedStatus || !string.IsNullOrEmpty(axis.ConfigurationError))
+L000611 |                     if (!axis.IsUsed || !axis.ReadExtendedStatus || !string.IsNullOrEmpty(axis.ConfigurationError)) ⟦EOL⟧
+// 해설 L612: 다음 반복으로 진행합니다: continue;
+L000612 |                         continue; ⟦EOL⟧
+// 해설 L613: 함수·델리게이트 또는 객체 생성자를 호출합니다: automation.IsSimul(axis.AutomationNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: automation.IsConnect(axis.AutomationNo) / 조건에 따라 분기합니다: if (!automation.IsSimul(axis.AutomationNo) && !automation.IsConnect(axis.AutomationNo))
+L000613 |                     if (!automation.IsSimul(axis.AutomationNo) && !automation.IsConnect(axis.AutomationNo)) ⟦EOL⟧
+// 해설 L614: 다음 반복으로 진행합니다: continue;
+L000614 |                         continue; ⟦EOL⟧
+// 해설 L615: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000615 |                     // GetAxis only registers/reads the cache; the shared acquisition service owns device reads. ⟦EOL⟧
+// 해설 L616: 함수·델리게이트 또는 객체 생성자를 호출합니다: automation.StatusSnapshots.GetAxis(axis.AxisReference, axis.AutomationNo, axis.AioNo, axis.ReadExtendedStatus) / 지역 변수를 선언합니다: var snapshot = automation.StatusSnapshots.GetAxis(axis.AxisReference, axis.AutomationNo, axis.AioNo, axis.ReadExtendedStatus); / 변수의 초기값을 지정합니다: snapshot = automation.StatusSnapshots.GetAxis(axis.AxisReference, axis.AutomationNo, axis.AioNo, axis.ReadExtendedStatus)
+L000616 |                     var snapshot = automation.StatusSnapshots.GetAxis(axis.AxisReference, axis.AutomationNo, axis.AioNo, axis.ReadExtendedStatus); ⟦EOL⟧
+// 해설 L617: 조건에 따라 분기합니다: if (snapshot.State != "OK" || snapshot.Value is not { } status)
+L000617 |                     if (snapshot.State != "OK" || snapshot.Value is not { } status) ⟦EOL⟧
+// 해설 L618: 다음 반복으로 진행합니다: continue;
+L000618 |                         continue; ⟦EOL⟧
+// 해설 L619: 값을 대상에 대입합니다: overLimit |= double.IsFinite(status.MotorTemperature) && status.MotorTemperature > limit / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(status.MotorTemperature)
+L000619 |                     overLimit |= double.IsFinite(status.MotorTemperature) && status.MotorTemperature > limit; ⟦EOL⟧
+// 해설 L620: 구문 블록 경계입니다 · 소속 Check.
+L000620 |                 } ⟦EOL⟧
+L000621 |  ⟦EOL⟧
+// 해설 L622: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000622 |                 // 1048..1055 correspond to SCANNER 1..8. Keep both X/Y subscribed even when one is hot. ⟦EOL⟧
+// 해설 L623: 조건에 따라 분기합니다: if (overLimit)
+L000623 |                 if (overLimit) ⟦EOL⟧
+// 해설 L624: 함수·델리게이트 또는 객체 생성자를 호출합니다: alarms.SetAlarm(1047 + headNo)
+L000624 |                     alarms.SetAlarm(1047 + headNo); ⟦EOL⟧
+// 해설 L625: 구문 블록 경계입니다 · 소속 Check.
+L000625 |             } ⟦EOL⟧
+// 해설 L626: 구문 블록 경계입니다 · 소속 Check.
+L000626 |         } ⟦EOL⟧
+// 해설 L627: 구문 블록 경계입니다.
+L000627 |     } ⟦EOL⟧
+L000628 |  ⟦EOL⟧
+// 해설 L629: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000629 |     /// <summary>Preserve the innermost failing scenario/action or signal across nested sequence calls.</summary> ⟦EOL⟧
+// 해설 L630: 타입의 구조/상속 선언입니다: public sealed class CSequenceFailureException : InvalidOperationException
+L000630 |     public sealed class CSequenceFailureException : InvalidOperationException ⟦EOL⟧
+// 해설 L631: 구문 블록 경계입니다.
+L000631 |     { ⟦EOL⟧
+// 해설 L632: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Alarm.CSequenceFailureException._reported
+L000632 |         private int _reported; ⟦EOL⟧
+// 해설 L633: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Alarm.CSequenceFailureException.CSequenceFailureException(string, string, string, System.Exception)
+L000633 |         private CSequenceFailureException(string scenario, string subject, string kind, Exception error) ⟦EOL⟧
+// 해설 L634: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Alarm.CSequenceFailureException.CSequenceFailureException(string, string, string, System.Exception)
+L000634 |             : base($"{scenario} / {subject} {kind}: {error.Message}", error) ⟦EOL⟧
+// 해설 L635: 값을 대상에 대입합니다: Scenario = scenario / 값을 대상에 대입합니다: Subject = subject / 값을 대상에 대입합니다: Kind = kind
+L000635 |         { Scenario = scenario; Subject = subject; Kind = kind; } ⟦EOL⟧
+// 해설 L636: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Alarm.CSequenceFailureException.Scenario
+L000636 |         public string Scenario { get; } ⟦EOL⟧
+// 해설 L637: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Alarm.CSequenceFailureException.Subject
+L000637 |         public string Subject { get; } ⟦EOL⟧
+// 해설 L638: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Alarm.CSequenceFailureException.Kind
+L000638 |         public string Kind { get; } ⟦EOL⟧
+// 해설 L639: 조건에 따라 결과식을 선택합니다: Subject.Length == 0 ? $"SEQ_{Scenario}_NG" : $"SEQ_{Scenario}_{Subject}_{Kind}"
+L000639 |         public string AlarmId => Subject.Length == 0 ? $"SEQ_{Scenario}_NG" : $"SEQ_{Scenario}_{Subject}_{Kind}"; ⟦EOL⟧
+// 해설 L640: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.StartsWith("MOVE_", StringComparison.Ordinal) / 조건에 따라 결과식을 선택합니다: id.StartsWith("MOVE_", StringComparison.Ordinal) ? "PROCESS_MOVE" : id.StartsWith("DISTORTION_", StringComparison.Ordinal) ? "DISTORTION" : id.StartsWith("IOF_", StringComparison.Ordinal) ? "IOF" : id.StartsWith("DOREADY_", String
+L000640 |         public static string ActionScenario(string id) => id.StartsWith("MOVE_", StringComparison.Ordinal) ? "PROCESS_MOVE" ⟦EOL⟧
+// 해설 L641: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.StartsWith("DISTORTION_", StringComparison.Ordinal) / 조건에 따라 결과식을 선택합니다: id.StartsWith("DISTORTION_", StringComparison.Ordinal) ? "DISTORTION" : id.StartsWith("IOF_", StringComparison.Ordinal) ? "IOF" : id.StartsWith("DOREADY_", StringComparison.Ordinal) ? "DOREADY" : id.StartsWith("PROCESS_", StringCo
+L000641 |             : id.StartsWith("DISTORTION_", StringComparison.Ordinal) ? "DISTORTION" ⟦EOL⟧
+// 해설 L642: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.StartsWith("IOF_", StringComparison.Ordinal) / 조건에 따라 결과식을 선택합니다: id.StartsWith("IOF_", StringComparison.Ordinal) ? "IOF" : id.StartsWith("DOREADY_", StringComparison.Ordinal) ? "DOREADY" : id.StartsWith("PROCESS_", StringComparison.Ordinal) ? "PROCESS" : id.StartsWith("REVIEW_", StringCompariso
+L000642 |             : id.StartsWith("IOF_", StringComparison.Ordinal) ? "IOF" ⟦EOL⟧
+// 해설 L643: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.StartsWith("DOREADY_", StringComparison.Ordinal) / 조건에 따라 결과식을 선택합니다: id.StartsWith("DOREADY_", StringComparison.Ordinal) ? "DOREADY" : id.StartsWith("PROCESS_", StringComparison.Ordinal) ? "PROCESS" : id.StartsWith("REVIEW_", StringComparison.Ordinal) ? "REVIEW" : id.StartsWith("TPM_", StringCompar
+L000643 |             : id.StartsWith("DOREADY_", StringComparison.Ordinal) ? "DOREADY" ⟦EOL⟧
+// 해설 L644: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.StartsWith("PROCESS_", StringComparison.Ordinal) / 조건에 따라 결과식을 선택합니다: id.StartsWith("PROCESS_", StringComparison.Ordinal) ? "PROCESS" : id.StartsWith("REVIEW_", StringComparison.Ordinal) ? "REVIEW" : id.StartsWith("TPM_", StringComparison.Ordinal) ? "TPM" : "AUTO"
+L000644 |             : id.StartsWith("PROCESS_", StringComparison.Ordinal) ? "PROCESS" ⟦EOL⟧
+// 해설 L645: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.StartsWith("REVIEW_", StringComparison.Ordinal) / 조건에 따라 결과식을 선택합니다: id.StartsWith("REVIEW_", StringComparison.Ordinal) ? "REVIEW" : id.StartsWith("TPM_", StringComparison.Ordinal) ? "TPM" : "AUTO"
+L000645 |             : id.StartsWith("REVIEW_", StringComparison.Ordinal) ? "REVIEW" ⟦EOL⟧
+// 해설 L646: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.StartsWith("TPM_", StringComparison.Ordinal) / 조건에 따라 결과식을 선택합니다: id.StartsWith("TPM_", StringComparison.Ordinal) ? "TPM" : "AUTO"
+L000646 |             : id.StartsWith("TPM_", StringComparison.Ordinal) ? "TPM" : "AUTO"; ⟦EOL⟧
+// 해설 L647: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Alarm.CSequenceFailureException.SignalScenario(string, string)
+L000647 |         public static string SignalScenario(string id, string fallback) ⟦EOL⟧
+// 해설 L648: 구문 블록 경계입니다 · 소속 SignalScenario.
+L000648 |         { ⟦EOL⟧
+// 해설 L649: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("DISTORTION", StringComparison.Ordinal) / 조건에 따라 분기합니다: if (id.Contains("DISTORTION", StringComparison.Ordinal)) / 호출자에게 값 또는 제어를 반환합니다: return "DISTORTION";
+L000649 |             if (id.Contains("DISTORTION", StringComparison.Ordinal)) return "DISTORTION"; ⟦EOL⟧
+// 해설 L650: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("TOP_POWERMETER", StringComparison.Ordinal) / 조건에 따라 분기합니다: if (id.Contains("TOP_POWERMETER", StringComparison.Ordinal) || id == "PROCESS_SEQUENCE_TPM_LASER_ON") / 호출자에게 값 또는 제어를 반환합니다: return "TPM";
+L000650 |             if (id.Contains("TOP_POWERMETER", StringComparison.Ordinal) || id == "PROCESS_SEQUENCE_TPM_LASER_ON") return "TPM"; ⟦EOL⟧
+// 해설 L651: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("DOREADY", StringComparison.Ordinal) / 조건에 따라 분기합니다: if (id.Contains("DOREADY", StringComparison.Ordinal)) / 호출자에게 값 또는 제어를 반환합니다: return "DOREADY";
+L000651 |             if (id.Contains("DOREADY", StringComparison.Ordinal)) return "DOREADY"; ⟦EOL⟧
+// 해설 L652: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("DO_ALIGN", StringComparison.Ordinal) / 조건에 따라 분기합니다: if (id.Contains("DO_ALIGN", StringComparison.Ordinal) || id == "STAGE_MCC_BUSY_FLAGS") / 호출자에게 값 또는 제어를 반환합니다: return "DO_ALIGN";
+L000652 |             if (id.Contains("DO_ALIGN", StringComparison.Ordinal) || id == "STAGE_MCC_BUSY_FLAGS") return "DO_ALIGN"; ⟦EOL⟧
+// 해설 L653: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("IOF", StringComparison.Ordinal) / 조건에 따라 분기합니다: if (id.Contains("IOF", StringComparison.Ordinal)) / 호출자에게 값 또는 제어를 반환합니다: return "IOF";
+L000653 |             if (id.Contains("IOF", StringComparison.Ordinal)) return "IOF"; ⟦EOL⟧
+// 해설 L654: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("_SDC", StringComparison.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("REVIEW_MOVE_START", StringComparison.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("REVIEW_GENERAL_RUNNING", StringComparison.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: id.StartsWith("PROCESS_REVIEW_", StringComparison.Ordinal) / 조건에 따라 분기합니다: if (id.Contains("_SDC", StringComparison.Ordinal) || id.Contains("REVIEW_MOVE_START", StringComparison.Ordinal) || id.Contains("REVIEW_GENERAL_RUNNING", StringComparison.Ordinal) ||
+L000654 |             if (id.Contains("_SDC", StringComparison.Ordinal) || id.Contains("REVIEW_MOVE_START", StringComparison.Ordinal) || id.Contains("REVIEW_GENERAL_RUNNING", StringComparison.Ordinal) || id.StartsWith("PROCESS_REVIEW_", StringComparison.Ordinal)) return "PROCESS_MOVE"; ⟦EOL⟧
+// 해설 L655: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("HANDSHAKE_", StringComparison.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("_PROCESS_", StringComparison.Ordinal) / 조건에 따라 분기합니다: if (id.Contains("HANDSHAKE_", StringComparison.Ordinal) && id.Contains("_PROCESS_", StringComparison.Ordinal)) / 호출자에게 값 또는 제어를 반환합니다: return "PROCESS";
+L000655 |             if (id.Contains("HANDSHAKE_", StringComparison.Ordinal) && id.Contains("_PROCESS_", StringComparison.Ordinal)) return "PROCESS"; ⟦EOL⟧
+// 해설 L656: 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("HANDSHAKE_", StringComparison.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: id.Contains("_REVIEW_", StringComparison.Ordinal) / 조건에 따라 분기합니다: if (id.Contains("HANDSHAKE_", StringComparison.Ordinal) && id.Contains("_REVIEW_", StringComparison.Ordinal)) / 호출자에게 값 또는 제어를 반환합니다: return "REVIEW";
+L000656 |             if (id.Contains("HANDSHAKE_", StringComparison.Ordinal) && id.Contains("_REVIEW_", StringComparison.Ordinal)) return "REVIEW"; ⟦EOL⟧
+// 해설 L657: 호출자에게 값 또는 제어를 반환합니다: return fallback;
+L000657 |             return fallback; ⟦EOL⟧
+// 해설 L658: 구문 블록 경계입니다 · 소속 SignalScenario.
+L000658 |         } ⟦EOL⟧
+// 해설 L659: 조건에 따라 결과식을 선택합니다: error is CSequenceFailureException found ? found : error is AggregateException group ? group.InnerExceptions.Select(Existing).FirstOrDefault(item => item is not null) : error.InnerException is { } inner ? Existing(inner) : null
+L000659 |         private static CSequenceFailureException? Existing(Exception error) => error is CSequenceFailureException found ? found ⟦EOL⟧
+// 해설 L660: 함수·델리게이트 또는 객체 생성자를 호출합니다: group.InnerExceptions.Select(Existing).FirstOrDefault(item => item is not null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: group.InnerExceptions.Select(Existing) / 조건에 따라 결과식을 선택합니다: error is AggregateException group ? group.InnerExceptions.Select(Existing).FirstOrDefault(item => item is not null) : error.InnerException is { } inner ? Existing(inner) : null
+L000660 |             : error is AggregateException group ? group.InnerExceptions.Select(Existing).FirstOrDefault(item => item is not null) ⟦EOL⟧
+// 해설 L661: 함수·델리게이트 또는 객체 생성자를 호출합니다: Existing(inner) / 조건에 따라 결과식을 선택합니다: error.InnerException is { } inner ? Existing(inner) : null
+L000661 |             : error.InnerException is { } inner ? Existing(inner) : null; ⟦EOL⟧
+// 해설 L662: 함수·델리게이트 또는 객체 생성자를 호출합니다: Existing(error)
+L000662 |         public static CSequenceFailureException Action(string id, Exception error) => Existing(error) ⟦EOL⟧
+// 해설 L663: 함수·델리게이트 또는 객체 생성자를 호출합니다: Signal(wait.Scenario, wait.Signal, true, error) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(ActionScenario(id), id, "NG", error) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ActionScenario(id) / 조건에 따라 결과식을 선택합니다: error is CSequenceSignalCanceledException wait ? Signal(wait.Scenario, wait.Signal, true, error) : new(ActionScenario(id), id, "NG", error)
+L000663 |             ?? (error is CSequenceSignalCanceledException wait ? Signal(wait.Scenario, wait.Signal, true, error) : new(ActionScenario(id), id, "NG", error)); ⟦EOL⟧
+// 해설 L664: 함수·델리게이트 또는 객체 생성자를 호출합니다: Existing(error)
+L000664 |         public static CSequenceFailureException Signal(string scenario, string id, bool timeout, Exception error) => Existing(error) ⟦EOL⟧
+// 해설 L665: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(SignalScenario(id, scenario), id, timeout ? "TIMEOUT" : "NG", error) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SignalScenario(id, scenario) / 조건에 따라 결과식을 선택합니다: timeout ? "TIMEOUT" : "NG"
+L000665 |             ?? new(SignalScenario(id, scenario), id, timeout ? "TIMEOUT" : "NG", error); ⟦EOL⟧
+// 해설 L666: 함수·델리게이트 또는 객체 생성자를 호출합니다: Existing(error) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(scenario, "", "NG", error)
+L000666 |         public static CSequenceFailureException ScenarioFailure(string scenario, Exception error) => Existing(error) ?? new(scenario, "", "NG", error); ⟦EOL⟧
+// 해설 L667: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Alarm.CSequenceFailureException.Publish(System.Action<Drilling.Common.Alarm.CSequenceFailureException>?)
+L000667 |         public void Publish(Action<CSequenceFailureException>? subscribers) ⟦EOL⟧
+// 해설 L668: 구문 블록 경계입니다 · 소속 Publish.
+L000668 |         { ⟦EOL⟧
+// 해설 L669: 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Exchange(ref _reported, 1) / 조건에 따라 분기합니다: if (subscribers is null || Interlocked.Exchange(ref _reported, 1) != 0) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000669 |             if (subscribers is null || Interlocked.Exchange(ref _reported, 1) != 0) return; ⟦EOL⟧
+// 해설 L670: 함수·델리게이트 또는 객체 생성자를 호출합니다: subscribers.GetInvocationList() / 컬렉션 요소를 순회합니다: foreach (var subscriber in subscribers.GetInvocationList())
+L000670 |             foreach (var subscriber in subscribers.GetInvocationList()) ⟦EOL⟧
+// 해설 L671: 함수·델리게이트 또는 객체 생성자를 호출합니다: ((Action<CSequenceFailureException>)subscriber)(this) / 예외 처리 범위입니다: try
+L000671 |                 try { ((Action<CSequenceFailureException>)subscriber)(this); } ⟦EOL⟧
+// 해설 L672: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Diagnostics.Trace.TraceError($"Sequence alarm publish failed: {AlarmId}: {error}") / 지정 예외를 처리합니다: catch (Exception error) / 지정 예외를 처리합니다: catch  / 예외 처리 범위입니다: try
+L000672 |                 catch (Exception error) { try { System.Diagnostics.Trace.TraceError($"Sequence alarm publish failed: {AlarmId}: {error}"); } catch { } } ⟦EOL⟧
+// 해설 L673: 구문 블록 경계입니다 · 소속 Publish.
+L000673 |         } ⟦EOL⟧
+// 해설 L674: 구문 블록 경계입니다.
+L000674 |     } ⟦EOL⟧
+// 해설 L675: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000675 |     // A parent Action can distinguish its own deadline from an operator's cancellation ⟦EOL⟧
+// 해설 L676: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000676 |     // while retaining the exact signal being awaited. ⟦EOL⟧
+// 해설 L677: 타입의 구조/상속 선언입니다: public sealed class CSequenceSignalCanceledException(string scenario, string signal, OperationCanceledException error)
+L000677 |     public sealed class CSequenceSignalCanceledException(string scenario, string signal, OperationCanceledException error) ⟦EOL⟧
+// 해설 L678: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000678 |         : OperationCanceledException(error.Message, error, error.CancellationToken) ⟦EOL⟧
+// 해설 L679: 구문 블록 경계입니다.
+L000679 |     { ⟦EOL⟧
+// 해설 L680: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Alarm.CSequenceSignalCanceledException.Scenario
+L000680 |         public string Scenario { get; } = scenario; ⟦EOL⟧
+// 해설 L681: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Alarm.CSequenceSignalCanceledException.Signal
+L000681 |         public string Signal { get; } = signal; ⟦EOL⟧
+// 해설 L682: 구문 블록 경계입니다.
+L000682 |     } ⟦EOL⟧
+L000683 |  ⟦EOL⟧
+// 해설 L684: 타입의 구조/상속 선언입니다: public sealed record ST_ALARM_HISTORY_ENTRY(DateTimeOffset OccurredAt, int Code, string Id, string Group, string Level, string Cause, string Solution, string CimAddress);
+L000684 |     public sealed record ST_ALARM_HISTORY_ENTRY(DateTimeOffset OccurredAt, int Code, string Id, string Group, string Level, string Cause, string Solution, string CimAddress); ⟦EOL⟧
+// 해설 L685: 타입의 구조/상속 선언입니다: public sealed record ST_ALARM_HISTORY_RESULT(IReadOnlyList<ST_ALARM_HISTORY_ENTRY> Rows, string Warning);
+L000685 |     public sealed record ST_ALARM_HISTORY_RESULT(IReadOnlyList<ST_ALARM_HISTORY_ENTRY> Rows, string Warning); ⟦EOL⟧
+// 해설 L686: 타입의 구조/상속 선언입니다: public interface IAlarmHistoryStore
+L000686 |     public interface IAlarmHistoryStore ⟦EOL⟧
+// 해설 L687: 구문 블록 경계입니다.
+L000687 |     { ⟦EOL⟧
+// 해설 L688: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000688 |         // Called in FIFO order by a dedicated writer, outside the alarm-state lock and monitoring worker. ⟦EOL⟧
+// 해설 L689: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000689 |         // Implementations synchronize shared storage with readers/other manager instances themselves. ⟦EOL⟧
+// 해설 L690: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Alarm.IAlarmHistoryStore.Append(Drilling.Common.Alarm.ST_ALARM_DATA)
+L000690 |         void Append(ST_ALARM_DATA alarm); ⟦EOL⟧
+// 해설 L691: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Alarm.ST_ALARM_HISTORY_RESULT Drilling.Common.Alarm.IAlarmHistoryStore.Read(System.DateTime, System.DateTime, System.Threading.CancellationToken)
+L000691 |         ST_ALARM_HISTORY_RESULT Read(DateTime from, DateTime through, CancellationToken token = default); ⟦EOL⟧
+// 해설 L692: 구문 블록 경계입니다.
+L000692 |     } ⟦EOL⟧
+// 해설 L693: 구문 블록 경계입니다.
+L000693 | } ⟦EOL⟧

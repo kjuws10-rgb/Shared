@@ -1,0 +1,57 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml
+Commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: XAML UI 구조·속성·리소스 선언입니다: <Window x:Class="Drilling.UI.Popup.CInterfaceConnectProgressDialog"
+L000001 | <Window x:Class="Drilling.UI.Popup.CInterfaceConnectProgressDialog" ⟦EOL⟧
+// 해설 L2: XAML UI 구조·속성·리소스 선언입니다: xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+L000002 |         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" ⟦EOL⟧
+// 해설 L3: XAML UI 구조·속성·리소스 선언입니다: xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+L000003 |         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" ⟦EOL⟧
+// 해설 L4: XAML UI 구조·속성·리소스 선언입니다: Title="ALL CONNECT" Width="560" SizeToContent="Height" ResizeMode="NoResize"
+L000004 |         Title="ALL CONNECT" Width="560" SizeToContent="Height" ResizeMode="NoResize" ⟦EOL⟧
+// 해설 L5: XAML UI 구조·속성·리소스 선언입니다: WindowStartupLocation="CenterOwner" ShowInTaskbar="False"
+L000005 |         WindowStartupLocation="CenterOwner" ShowInTaskbar="False" ⟦EOL⟧
+// 해설 L6: XAML UI 구조·속성·리소스 선언입니다: Background="{DynamicResource ButtonSecondaryBrush}" Foreground="{DynamicResource TextPrimaryBrush}">
+L000006 |         Background="{DynamicResource ButtonSecondaryBrush}" Foreground="{DynamicResource TextPrimaryBrush}"> ⟦EOL⟧
+// 해설 L7: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Margin="24">
+L000007 |     <StackPanel Margin="24"> ⟦EOL⟧
+// 해설 L8: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="ALL CONNECT" FontSize="20" FontWeight="SemiBold" />
+L000008 |         <TextBlock Text="ALL CONNECT" FontSize="20" FontWeight="SemiBold" /> ⟦EOL⟧
+// 해설 L9: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="CurrentDeviceText" Text="연결 대상 확인 중" Margin="0,14,0,0"
+L000009 |         <TextBlock x:Name="CurrentDeviceText" Text="연결 대상 확인 중" Margin="0,14,0,0" ⟦EOL⟧
+// 해설 L10: XAML UI 구조·속성·리소스 선언입니다: TextWrapping="Wrap" FontSize="15" />
+L000010 |                    TextWrapping="Wrap" FontSize="15" /> ⟦EOL⟧
+// 해설 L11: XAML UI 구조·속성·리소스 선언입니다: <ProgressBar x:Name="ConnectionProgress" Height="16" Margin="0,12,0,0"
+L000011 |         <ProgressBar x:Name="ConnectionProgress" Height="16" Margin="0,12,0,0" ⟦EOL⟧
+// 해설 L12: XAML UI 구조·속성·리소스 선언입니다: Maximum="1" IsIndeterminate="True" Foreground="{DynamicResource ButtonPrimaryBrush}"
+L000012 |                      Maximum="1" IsIndeterminate="True" Foreground="{DynamicResource ButtonPrimaryBrush}" ⟦EOL⟧
+// 해설 L13: XAML UI 구조·속성·리소스 선언입니다: Background="{DynamicResource GridBackgroundBrush}" />
+L000013 |                      Background="{DynamicResource GridBackgroundBrush}" /> ⟦EOL⟧
+// 해설 L14: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="ProgressText" Margin="0,6,0,0" HorizontalAlignment="Right" />
+L000014 |         <TextBlock x:Name="ProgressText" Margin="0,6,0,0" HorizontalAlignment="Right" /> ⟦EOL⟧
+// 해설 L15: XAML UI 구조·속성·리소스 선언입니다: <ScrollViewer x:Name="FailurePanel" Visibility="Collapsed" Margin="0,12,0,0" MaxHeight="160"
+L000015 |         <ScrollViewer x:Name="FailurePanel" Visibility="Collapsed" Margin="0,12,0,0" MaxHeight="160" ⟦EOL⟧
+// 해설 L16: XAML UI 구조·속성·리소스 선언입니다: HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
+L000016 |                       HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto"> ⟦EOL⟧
+// 해설 L17: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="FailureText" TextWrapping="Wrap" />
+L000017 |             <TextBlock x:Name="FailureText" TextWrapping="Wrap" /> ⟦EOL⟧
+// 해설 L18: XAML 요소 범위를 닫습니다.
+L000018 |         </ScrollViewer> ⟦EOL⟧
+// 해설 L19: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,16,0,0">
+L000019 |         <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,16,0,0"> ⟦EOL⟧
+// 해설 L20: XAML UI 구조·속성·리소스 선언입니다: <Button x:Name="StopButton" Content="중지" Style="{StaticResource SecondaryButton}" Width="118"
+L000020 |             <Button x:Name="StopButton" Content="중지" Style="{StaticResource SecondaryButton}" Width="118" ⟦EOL⟧
+// 해설 L21: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: Margin="0,0,8,0" Click="StopClicked" />
+L000021 |                     Margin="0,0,8,0" Click="StopClicked" /> ⟦EOL⟧
+// 해설 L22: XAML UI 구조·속성·리소스 선언입니다: <Button x:Name="CloseButton" Content="닫기" Style="{StaticResource SecondaryButton}" Width="96"
+L000022 |             <Button x:Name="CloseButton" Content="닫기" Style="{StaticResource SecondaryButton}" Width="96" ⟦EOL⟧
+// 해설 L23: XAML UI 구조·속성·리소스 선언입니다: IsEnabled="False" IsCancel="True" />
+L000023 |                     IsEnabled="False" IsCancel="True" /> ⟦EOL⟧
+// 해설 L24: XAML 요소 범위를 닫습니다.
+L000024 |         </StackPanel> ⟦EOL⟧
+// 해설 L25: XAML 요소 범위를 닫습니다.
+L000025 |     </StackPanel> ⟦EOL⟧
+// 해설 L26: XAML 요소 범위를 닫습니다.
+L000026 | </Window> ⟦EOL⟧

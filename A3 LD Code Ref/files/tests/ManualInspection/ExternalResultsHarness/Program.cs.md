@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | 6f5148a81a72ded2daf197c2f43bc170bf6e8bb50b604a4d3fc111a0ce06d37b |
 | 파일 분류 | code |
 | 원본 크기/행 | 9,388 bytes / 79 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/Program.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ExternalResultsHarness/Program.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -44,7 +44,7 @@
 
 ### FieldDeclaration `Start` · L7–7
 
-[tests/ManualInspection/ExternalResultsHarness/Program.cs:7–7](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/Program.cs#L7-L7)
+[tests/ManualInspection/ExternalResultsHarness/Program.cs:7–7](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ExternalResultsHarness/Program.cs#L7-L7)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -72,7 +72,7 @@
 
 ### FieldDeclaration `Frame` · L8–8
 
-[tests/ManualInspection/ExternalResultsHarness/Program.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/Program.cs#L8-L8)
+[tests/ManualInspection/ExternalResultsHarness/Program.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ExternalResultsHarness/Program.cs#L8-L8)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -100,7 +100,7 @@
 
 ### FieldDeclaration `Results` · L9–9
 
-[tests/ManualInspection/ExternalResultsHarness/Program.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/Program.cs#L9-L9)
+[tests/ManualInspection/ExternalResultsHarness/Program.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ExternalResultsHarness/Program.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -121,7 +121,7 @@
 
 ### FieldDeclaration `Failed` · L10–10
 
-[tests/ManualInspection/ExternalResultsHarness/Program.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/Program.cs#L10-L10)
+[tests/ManualInspection/ExternalResultsHarness/Program.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ExternalResultsHarness/Program.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -136,7 +136,7 @@
 
 ### MethodDeclaration `Target` · L11–12
 
-[tests/ManualInspection/ExternalResultsHarness/Program.cs:11–12](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/Program.cs#L11-L12)
+[tests/ManualInspection/ExternalResultsHarness/Program.cs:11–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ExternalResultsHarness/Program.cs#L11-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -159,7 +159,7 @@
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 12 | new | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT.ST_REVIEW_PLAN_POINT(int, string, int, int, int, int, int, bool, double, double, double, double, double, double, Drilling.Common.Review.EN_REVIEW_POINT_STATE, string) · Drilling.Common/Review/CReviewManager.cs:4038 |
+| 12 | new | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT.ST_REVIEW_PLAN_POINT(int, string, int, int, int, int, int, bool, double, double, double, double, double, double, Drilling.Common.Review.EN_REVIEW_POINT_STATE, string) · Drilling.Common/Review/CReviewManager.cs:4041 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -172,7 +172,7 @@
 
 ### MethodDeclaration `Row` · L13–15
 
-[tests/ManualInspection/ExternalResultsHarness/Program.cs:13–15](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/Program.cs#L13-L15)
+[tests/ManualInspection/ExternalResultsHarness/Program.cs:13–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ExternalResultsHarness/Program.cs#L13-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -198,7 +198,7 @@
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 14 | new | resolved | Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW.ST_REVIEW_RESULT_FILE_ROW(System.DateTimeOffset, string, string, string, int, int, double, double, string) · Drilling.Common/Review/CReviewManager.cs:4233 |
+| 14 | new | resolved | Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW.ST_REVIEW_RESULT_FILE_ROW(System.DateTimeOffset, string, string, string, int, int, double, double, string) · Drilling.Common/Review/CReviewManager.cs:4236 |
 | 14 | Start.AddMinutes | resolved | System.DateTimeOffset System.DateTimeOffset.AddMinutes(double) |
 | 14 | CReviewShotNameFormatter.ToMatrixName | candidate | OverloadResolutionFailure |
 
@@ -218,7 +218,7 @@
 
 ### MethodDeclaration `File` · L16–18
 
-[tests/ManualInspection/ExternalResultsHarness/Program.cs:16–18](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/Program.cs#L16-L18)
+[tests/ManualInspection/ExternalResultsHarness/Program.cs:16–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ExternalResultsHarness/Program.cs#L16-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -240,7 +240,7 @@
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 17 | new | resolved | Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA.ST_REVIEW_RESULT_FILE_DATA(string, string, string, System.DateTimeOffset, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW>) · Drilling.Common/Review/CReviewManager.cs:4246 |
+| 17 | new | resolved | Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA.ST_REVIEW_RESULT_FILE_DATA(string, string, string, System.DateTimeOffset, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW>) · Drilling.Common/Review/CReviewManager.cs:4249 |
 | 17 | Path.GetFileName | resolved | string? System.IO.Path.GetFileName(string?) |
 | 17 | rows.Max | resolved | System.DateTimeOffset System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW>.Max<Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW, System.DateTimeOffset>(System.Func<Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW, System.DateTimeOffset>) |
 
@@ -262,7 +262,7 @@
 
 ### MethodDeclaration `Merge` · L19–20
 
-[tests/ManualInspection/ExternalResultsHarness/Program.cs:19–20](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/Program.cs#L19-L20)
+[tests/ManualInspection/ExternalResultsHarness/Program.cs:19–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ExternalResultsHarness/Program.cs#L19-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -307,7 +307,7 @@
 
 ### MethodDeclaration `True` · L21–21
 
-[tests/ManualInspection/ExternalResultsHarness/Program.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/Program.cs#L21-L21)
+[tests/ManualInspection/ExternalResultsHarness/Program.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ExternalResultsHarness/Program.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -351,7 +351,7 @@ flowchart TD
 
 ### MethodDeclaration `Check` · L22–26
 
-[tests/ManualInspection/ExternalResultsHarness/Program.cs:22–26](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/Program.cs#L22-L26)
+[tests/ManualInspection/ExternalResultsHarness/Program.cs:22–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ExternalResultsHarness/Program.cs#L22-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -408,7 +408,7 @@ flowchart TD
 
 ### MethodDeclaration `Main` · L27–76
 
-[tests/ManualInspection/ExternalResultsHarness/Program.cs:27–76](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/Program.cs#L27-L76)
+[tests/ManualInspection/ExternalResultsHarness/Program.cs:27–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ExternalResultsHarness/Program.cs#L27-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -927,7 +927,7 @@ flowchart TD
 
 ### MethodDeclaration `VendorAssemblies` · L77–78
 
-[tests/ManualInspection/ExternalResultsHarness/Program.cs:77–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/Program.cs#L77-L78)
+[tests/ManualInspection/ExternalResultsHarness/Program.cs:77–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ExternalResultsHarness/Program.cs#L77-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | 52be19d632488f70435f9c08a0b0ae82c36635c914161a731333839df3aaa94b |
 | 파일 분류 | code |
 | 원본 크기/행 | 36,208 bytes / 499 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -136,7 +136,7 @@
 
 ### FieldDeclaration `AlgorithmName` · L13–13
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L13-L13)
+[Drilling.Common/Correction/CAlignInterpolation.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -157,7 +157,7 @@
 
 ### FieldDeclaration `_normalizedY` · L14–14
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L14-L14)
+[Drilling.Common/Correction/CAlignInterpolation.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -172,7 +172,7 @@
 
 ### FieldDeclaration `_weights` · L15–15
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L15-L15)
+[Drilling.Common/Correction/CAlignInterpolation.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -187,7 +187,7 @@
 
 ### PropertyDeclaration `Rows` · L16–16
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L16-L16)
+[Drilling.Common/Correction/CAlignInterpolation.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -202,7 +202,7 @@
 
 ### GetAccessorDeclaration `get_Rows` · L16–16
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L16-L16)
+[Drilling.Common/Correction/CAlignInterpolation.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -217,7 +217,7 @@
 
 ### ConstructorDeclaration `.ctor` · L18–53
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:18–53](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L18-L53)
+[Drilling.Common/Correction/CAlignInterpolation.cs:18–53](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L18-L53)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -372,7 +372,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Find` · L21–21
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L21-L21)
+[Drilling.Common/Correction/CAlignInterpolation.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -409,7 +409,7 @@ flowchart TD
 
 ### MethodDeclaration `Contains` · L55–63
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:55–63](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L55-L63)
+[Drilling.Common/Correction/CAlignInterpolation.cs:55–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L55-L63)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -464,7 +464,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateMeasurements` · L65–72
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:65–72](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L65-L72)
+[Drilling.Common/Correction/CAlignInterpolation.cs:65–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L65-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -503,7 +503,7 @@ flowchart TD
 
 ### MethodDeclaration `Evaluate` · L74–94
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:74–94](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L74-L94)
+[Drilling.Common/Correction/CAlignInterpolation.cs:74–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L74-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -586,7 +586,7 @@ flowchart TD
 
 ### MethodDeclaration `FindInterval` · L96–102
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:96–102](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L96-L102)
+[Drilling.Common/Correction/CAlignInterpolation.cs:96–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L96-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -635,7 +635,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateRow` · L104–108
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:104–108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L104-L108)
+[Drilling.Common/Correction/CAlignInterpolation.cs:104–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L104-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -687,7 +687,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadCorrection` · L110–110
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L110-L110)
+[Drilling.Common/Correction/CAlignInterpolation.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L110-L110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -728,7 +728,7 @@ flowchart TD
 
 ### MethodDeclaration `EvaluateRow` · L111–111
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L111-L111)
+[Drilling.Common/Correction/CAlignInterpolation.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L111-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -766,7 +766,7 @@ flowchart TD
 
 ### MethodDeclaration `Blend` · L112–112
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L112-L112)
+[Drilling.Common/Correction/CAlignInterpolation.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L112-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -803,7 +803,7 @@ flowchart TD
 
 ### MethodDeclaration `Finite` · L113–113
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L113-L113)
+[Drilling.Common/Correction/CAlignInterpolation.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L113-L113)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -842,7 +842,7 @@ flowchart TD
 
 ### PropertyDeclaration `Y` · L119–119
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L119-L119)
+[Drilling.Common/Correction/CAlignInterpolation.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L119-L119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -857,7 +857,7 @@ flowchart TD
 
 ### PropertyDeclaration `Tolerance` · L146–146
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L146-L146)
+[Drilling.Common/Correction/CAlignInterpolation.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L146-L146)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -872,7 +872,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Tolerance` · L146–146
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L146-L146)
+[Drilling.Common/Correction/CAlignInterpolation.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L146-L146)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -887,7 +887,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_Tolerance` · L146–146
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L146-L146)
+[Drilling.Common/Correction/CAlignInterpolation.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L146-L146)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -908,7 +908,7 @@ flowchart TD
 
 ### PropertyDeclaration `CalculatedOffsets` · L147–147
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L147-L147)
+[Drilling.Common/Correction/CAlignInterpolation.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L147-L147)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -923,7 +923,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CalculatedOffsets` · L147–147
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L147-L147)
+[Drilling.Common/Correction/CAlignInterpolation.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L147-L147)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -938,7 +938,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_CalculatedOffsets` · L147–147
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L147-L147)
+[Drilling.Common/Correction/CAlignInterpolation.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L147-L147)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -959,7 +959,7 @@ flowchart TD
 
 ### PropertyDeclaration `ExcludedOffsets` · L148–148
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L148-L148)
+[Drilling.Common/Correction/CAlignInterpolation.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L148-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -974,7 +974,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ExcludedOffsets` · L148–148
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L148-L148)
+[Drilling.Common/Correction/CAlignInterpolation.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L148-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -989,7 +989,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ExcludedOffsets` · L148–148
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L148-L148)
+[Drilling.Common/Correction/CAlignInterpolation.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L148-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1010,7 +1010,7 @@ flowchart TD
 
 ### MethodDeclaration `Save` · L153–153
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L153-L153)
+[Drilling.Common/Correction/CAlignInterpolation.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L153-L153)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1030,14 +1030,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L364-L364) | audit.Save | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3053–3053](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3053-L3053) | logFile.Save | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L364-L364) | audit.Save | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3053–3053](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3053-L3053) | logFile.Save | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### PropertyDeclaration `ApplyCount` · L158–158
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L158-L158)
+[Drilling.Common/Correction/CAlignInterpolation.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L158-L158)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1052,7 +1052,7 @@ flowchart TD
 
 ### PropertyDeclaration `CanApplyRemaining` · L159–159
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L159-L159)
+[Drilling.Common/Correction/CAlignInterpolation.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L159-L159)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1067,7 +1067,7 @@ flowchart TD
 
 ### PropertyDeclaration `Summary` · L160–160
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L160-L160)
+[Drilling.Common/Correction/CAlignInterpolation.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L160-L160)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1094,7 +1094,7 @@ flowchart TD
 
 ### FieldDeclaration `SettingKey` · L165–165
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L165-L165)
+[Drilling.Common/Correction/CAlignInterpolation.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L165-L165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1115,7 +1115,7 @@ flowchart TD
 
 ### FieldDeclaration `DefaultValue` · L166–166
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L166-L166)
+[Drilling.Common/Correction/CAlignInterpolation.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L166-L166)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1136,7 +1136,7 @@ flowchart TD
 
 ### MethodDeclaration `Parse` · L167–172
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:167–172](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L167-L172)
+[Drilling.Common/Correction/CAlignInterpolation.cs:167–172](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L167-L172)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1155,8 +1155,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L288-L288) | CAlignOffsetTolerance.Parse | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3080–3080](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3080-L3080) | CAlignOffsetTolerance.Parse | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L288-L288) | CAlignOffsetTolerance.Parse | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3080–3080](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3080-L3080) | CAlignOffsetTolerance.Parse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1192,7 +1192,7 @@ flowchart TD
 
 ### MethodDeclaration `Exceeds` · L175–175
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L175-L175)
+[Drilling.Common/Correction/CAlignInterpolation.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L175-L175)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1212,8 +1212,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L176-L176) | Exceeds | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3019–3019](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3019-L3019) | CAlignOffsetTolerance.Exceeds | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L176-L176) | Exceeds | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3019–3019](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3019-L3019) | CAlignOffsetTolerance.Exceeds | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1233,7 +1233,7 @@ flowchart TD
 
 ### MethodDeclaration `Check` · L176–176
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L176-L176)
+[Drilling.Common/Correction/CAlignInterpolation.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L176-L176)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1253,8 +1253,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:341–341](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L341-L341) | CAlignOffsetTolerance.Check | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3009–3009](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3009-L3009) | CAlignOffsetTolerance.Check | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:341–341](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L341-L341) | CAlignOffsetTolerance.Check | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3009–3009](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3009-L3009) | CAlignOffsetTolerance.Check | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1278,7 +1278,7 @@ flowchart TD
 
 ### MethodDeclaration `StagePositionKey` · L182–182
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:182–182](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L182-L182)
+[Drilling.Common/Correction/CAlignInterpolation.cs:182–182](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L182-L182)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1297,8 +1297,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:186–186](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L186-L186) | StagePositionKey | False |
-| [Drilling.UI/Menu/Menus/CCellPreviewDrawing.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCellPreviewDrawing.cs#L67-L67) | Drilling.Common.Correction.CAlignKeyGeometry.StagePositionKey | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:186–186](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L186-L186) | StagePositionKey | False |
+| [Drilling.UI/Menu/Menus/CCellPreviewDrawing.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCellPreviewDrawing.cs#L67-L67) | Drilling.Common.Correction.CAlignKeyGeometry.StagePositionKey | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1320,7 +1320,7 @@ flowchart TD
 
 ### MethodDeclaration `DesignY` · L183–183
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L183-L183)
+[Drilling.Common/Correction/CAlignInterpolation.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L183-L183)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1341,9 +1341,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L208-L208) | DesignY | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L209-L209) | DesignY | False |
-| [Drilling.UI/Menu/Menus/CCellPreviewDrawing.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCellPreviewDrawing.cs#L69-L69) | Drilling.Common.Correction.CAlignKeyGeometry.DesignY | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L208-L208) | DesignY | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L209-L209) | DesignY | False |
+| [Drilling.UI/Menu/Menus/CCellPreviewDrawing.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCellPreviewDrawing.cs#L69-L69) | Drilling.Common.Correction.CAlignKeyGeometry.DesignY | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1361,7 +1361,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadStagePositions` · L184–190
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:184–190](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L184-L190)
+[Drilling.Common/Correction/CAlignInterpolation.cs:184–190](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L184-L190)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1380,8 +1380,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L285-L285) | CAlignKeyGeometry.ReadStagePositions | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3072–3072](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3072-L3072) | CAlignKeyGeometry.ReadStagePositions | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L285-L285) | CAlignKeyGeometry.ReadStagePositions | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3072–3072](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3072-L3072) | CAlignKeyGeometry.ReadStagePositions | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1422,7 +1422,7 @@ flowchart TD
 
 ### MethodDeclaration `Create` · L191–211
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:191–211](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L191-L211)
+[Drilling.Common/Correction/CAlignInterpolation.cs:191–211](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L191-L211)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1443,8 +1443,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L273-L273) | CAlignKeyGeometry.Create | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5322–5322](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5322-L5322) | CAlignKeyGeometry.Create | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L273-L273) | CAlignKeyGeometry.Create | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5322–5322](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5322-L5322) | CAlignKeyGeometry.Create | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1524,7 +1524,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Read` · L197–198
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:197–198](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L197-L198)
+[Drilling.Common/Correction/CAlignInterpolation.cs:197–198](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L197-L198)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1543,8 +1543,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L199-L199) | Read | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L199-L199) | Read | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L199-L199) | Read | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L199-L199) | Read | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1570,7 +1570,7 @@ flowchart TD
 
 ### PropertyDeclaration `StageYPositions` · L220–220
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L220-L220)
+[Drilling.Common/Correction/CAlignInterpolation.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L220-L220)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1585,7 +1585,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_StageYPositions` · L220–220
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L220-L220)
+[Drilling.Common/Correction/CAlignInterpolation.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L220-L220)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1600,7 +1600,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_StageYPositions` · L220–220
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L220-L220)
+[Drilling.Common/Correction/CAlignInterpolation.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L220-L220)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1621,7 +1621,7 @@ flowchart TD
 
 ### PropertyDeclaration `AlignKeyMargins` · L221–223
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:221–223](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L221-L223)
+[Drilling.Common/Correction/CAlignInterpolation.cs:221–223](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L221-L223)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1648,7 +1648,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AlignKeyMargins` · L221–221
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L221-L221)
+[Drilling.Common/Correction/CAlignInterpolation.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L221-L221)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1663,7 +1663,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_AlignKeyMargins` · L221–221
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L221-L221)
+[Drilling.Common/Correction/CAlignInterpolation.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L221-L221)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1684,7 +1684,7 @@ flowchart TD
 
 ### FieldDeclaration `_io` · L230–230
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:230–230](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L230-L230)
+[Drilling.Common/Correction/CAlignInterpolation.cs:230–230](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L230-L230)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1712,7 +1712,7 @@ flowchart TD
 
 ### FieldDeclaration `_input` · L231–231
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L231-L231)
+[Drilling.Common/Correction/CAlignInterpolation.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L231-L231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1727,7 +1727,7 @@ flowchart TD
 
 ### FieldDeclaration `_pending` · L231–231
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L231-L231)
+[Drilling.Common/Correction/CAlignInterpolation.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L231-L231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1742,7 +1742,7 @@ flowchart TD
 
 ### FieldDeclaration `_recipe` · L232–232
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L232-L232)
+[Drilling.Common/Correction/CAlignInterpolation.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L232-L232)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1757,7 +1757,7 @@ flowchart TD
 
 ### FieldDeclaration `_groups` · L233–233
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:233–233](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L233-L233)
+[Drilling.Common/Correction/CAlignInterpolation.cs:233–233](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L233-L233)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1778,7 +1778,7 @@ flowchart TD
 
 ### FieldDeclaration `_stageYPositions` · L234–234
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:234–234](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L234-L234)
+[Drilling.Common/Correction/CAlignInterpolation.cs:234–234](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L234-L234)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1799,7 +1799,7 @@ flowchart TD
 
 ### FieldDeclaration `_alignKeyMargins` · L235–237
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:235–237](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L235-L237)
+[Drilling.Common/Correction/CAlignInterpolation.cs:235–237](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L235-L237)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1827,7 +1827,7 @@ flowchart TD
 
 ### FieldDeclaration `_tolerance` · L238–238
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L238-L238)
+[Drilling.Common/Correction/CAlignInterpolation.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L238-L238)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1842,7 +1842,7 @@ flowchart TD
 
 ### FieldDeclaration `_results` · L239–239
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:239–239](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L239-L239)
+[Drilling.Common/Correction/CAlignInterpolation.cs:239–239](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L239-L239)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1857,7 +1857,7 @@ flowchart TD
 
 ### FieldDeclaration `_model` · L240–240
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L240-L240)
+[Drilling.Common/Correction/CAlignInterpolation.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L240-L240)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1872,7 +1872,7 @@ flowchart TD
 
 ### FieldDeclaration `_offsets` · L241–241
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L241-L241)
+[Drilling.Common/Correction/CAlignInterpolation.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L241-L241)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1887,7 +1887,7 @@ flowchart TD
 
 ### FieldDeclaration `_loadedAt` · L242–242
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L242-L242)
+[Drilling.Common/Correction/CAlignInterpolation.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L242-L242)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1902,7 +1902,7 @@ flowchart TD
 
 ### FieldDeclaration `_saved` · L243–243
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L243-L243)
+[Drilling.Common/Correction/CAlignInterpolation.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L243-L243)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1917,7 +1917,7 @@ flowchart TD
 
 ### FieldDeclaration `_snapshot` · L244–244
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L244-L244)
+[Drilling.Common/Correction/CAlignInterpolation.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L244-L244)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1932,7 +1932,7 @@ flowchart TD
 
 ### PropertyDeclaration `Snapshot` · L245–245
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:245–245](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L245-L245)
+[Drilling.Common/Correction/CAlignInterpolation.cs:245–245](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L245-L245)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1959,7 +1959,7 @@ flowchart TD
 
 ### PropertyDeclaration `GlassId` · L246–246
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L246-L246)
+[Drilling.Common/Correction/CAlignInterpolation.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L246-L246)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1974,7 +1974,7 @@ flowchart TD
 
 ### MethodDeclaration `ResultId` · L247–258
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:247–258](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L247-L258)
+[Drilling.Common/Correction/CAlignInterpolation.cs:247–258](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L247-L258)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1993,10 +1993,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:327–327](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L327-L327) | ResultId | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:332–332](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L332-L332) | ResultId | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5856–5856](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5856-L5856) | CAlignDistortionCycle.ResultId | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L77-L77) | CAlignDistortionCycle.ResultId | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:327–327](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L327-L327) | ResultId | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:332–332](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L332-L332) | ResultId | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5856–5856](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5856-L5856) | CAlignDistortionCycle.ResultId | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L77-L77) | CAlignDistortionCycle.ResultId | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2049,7 +2049,7 @@ flowchart TD
 
 ### MethodDeclaration `Names` · L259–260
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:259–260](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L259-L260)
+[Drilling.Common/Correction/CAlignInterpolation.cs:259–260](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L259-L260)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2068,10 +2068,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L261-L261) | Names | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L294-L294) | Names | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L338-L338) | Names | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:353–353](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L353-L353) | Names | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L261-L261) | Names | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L294-L294) | Names | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L338-L338) | Names | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:353–353](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L353-L353) | Names | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2099,7 +2099,7 @@ flowchart TD
 
 ### MethodDeclaration `ParameterKeys` · L261–261
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L261-L261)
+[Drilling.Common/Correction/CAlignInterpolation.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L261-L261)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2118,10 +2118,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L296-L296) | ParameterKeys | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L298-L298) | ParameterKeys | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:313–313](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L313-L313) | ParameterKeys | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:325–325](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L325-L325) | ParameterKeys | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L296-L296) | ParameterKeys | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L298-L298) | ParameterKeys | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:313–313](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L313-L313) | ParameterKeys | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:325–325](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L325-L325) | ParameterKeys | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2143,7 +2143,7 @@ flowchart TD
 
 ### MethodDeclaration `Read` · L262–267
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:262–267](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L262-L267)
+[Drilling.Common/Correction/CAlignInterpolation.cs:262–267](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L262-L267)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2163,10 +2163,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L272-L272) | Read | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L289-L289) | Read | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:290–290](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L290-L290) | Read | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L296-L296) | Read | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L272-L272) | Read | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L289-L289) | Read | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:290–290](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L290-L290) | Read | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L296-L296) | Read | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2202,7 +2202,7 @@ flowchart TD
 
 ### MethodDeclaration `Keys` · L268–274
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:268–274](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L268-L274)
+[Drilling.Common/Correction/CAlignInterpolation.cs:268–274](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L268-L274)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2215,9 +2215,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L294-L294) | Keys | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L338-L338) | Keys | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L356-L356) | Keys | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L294-L294) | Keys | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L338-L338) | Keys | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L356-L356) | Keys | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2255,7 +2255,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Delta` · L272–272
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L272-L272)
+[Drilling.Common/Correction/CAlignInterpolation.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L272-L272)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2275,8 +2275,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L273-L273) | Delta | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L273-L273) | Delta | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L273-L273) | Delta | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L273-L273) | Delta | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2297,7 +2297,7 @@ flowchart TD
 
 ### MethodDeclaration `Prepare` · L276–321
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:276–321](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L276-L321)
+[Drilling.Common/Correction/CAlignInterpolation.cs:276–321](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L276-L321)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2331,7 +2331,7 @@ flowchart TD
 | 285 | CAlignKeyGeometry.ReadStagePositions | resolved | double[] Drilling.Common.Correction.CAlignKeyGeometry.ReadStagePositions(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Correction/CAlignInterpolation.cs:184 |
 | 285 | settings.LoadSection | candidate | OverloadResolutionFailure |
 | 286 | CRunOptionSettings.Read(option).DistortionGroups.ToArray | resolved | int[] System.Collections.Generic.IEnumerable<int>.ToArray<int>() |
-| 286 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Managers/CSettingManager.cs:206 |
+| 286 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Managers/CSettingManager.cs:209 |
 | 287 | option.ToDictionary | resolved | System.Collections.Generic.Dictionary<string, string> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.ToDictionary<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, string, string>(System.Func<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, string>, System.Func<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, string>, System.Collections.Generic.IEqualityComparer<string>?) |
 | 288 | CAlignOffsetTolerance.Parse | resolved | double Drilling.Common.Correction.CAlignOffsetTolerance.Parse(string) · Drilling.Common/Correction/CAlignInterpolation.cs:167 |
 | 288 | op.GetValueOrDefault | resolved | string System.Collections.Generic.IReadOnlyDictionary<string, string>.GetValueOrDefault<string, string>(string, string) |
@@ -2558,7 +2558,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadResults` · L322–333
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:322–333](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L322-L333)
+[Drilling.Common/Correction/CAlignInterpolation.cs:322–333](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L322-L333)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2641,7 +2641,7 @@ flowchart TD
 
 ### MethodDeclaration `Calculate` · L334–345
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:334–345](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L334-L345)
+[Drilling.Common/Correction/CAlignInterpolation.cs:334–345](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L334-L345)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2725,7 +2725,7 @@ flowchart TD
 
 ### MethodDeclaration `Save` · L346–371
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:346–371](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L346-L371)
+[Drilling.Common/Correction/CAlignInterpolation.cs:346–371](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L346-L371)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2766,7 +2766,7 @@ flowchart TD
 | 361 | _results.GetValueOrDefault | resolved | double System.Collections.Generic.IReadOnlyDictionary<string, double>.GetValueOrDefault<string, double>(string, double) |
 | 361 | double.IsFinite | resolved | bool double.IsFinite(double) |
 | 363 | interfaces.GetInterfaceCommunicationList(EN_EQP_MODULE.Melsec).Any | resolved | bool System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.Any<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>(System.Func<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS, bool>) |
-| 363 | interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:472 |
+| 363 | interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:527 |
 | 364 | audit.Save(new(_recipe.Id, _recipe.Name, false, DateTimeOffset.Now, _loadedAt, simulation, keyLog, _offsets) { Tolerance = _tolerance, CalculatedOffsets = _offsets }, token).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable<string> System.Threading.Tasks.Task<string>.ConfigureAwait(bool) |
 | 364 | audit.Save | resolved | System.Threading.Tasks.Task<string> Drilling.Common.Correction.CAlignOffsetLogFileBase.Save(Drilling.Common.Correction.ST_ALIGN_OFFSET_LOG, System.Threading.CancellationToken) · Drilling.Common/Correction/CAlignInterpolation.cs:153 |
 | 364 | new | resolved | Drilling.Common.Correction.ST_ALIGN_OFFSET_LOG.ST_ALIGN_OFFSET_LOG(string, string, bool, System.DateTimeOffset, System.DateTimeOffset?, bool, System.Collections.Generic.IReadOnlyList<Drilling.Common.Correction.ST_ALIGN_OFFSET_KEY_LOG>, System.Collections.Generic.IReadOnlyList<Drilling.Common.Recipe.ST_ALIGN_SHOT_OFFSET>) · Drilling.Common/Correction/CAlignInterpolation.cs:135 |
@@ -2868,7 +2868,7 @@ flowchart TD
 
 ### LocalFunctionStatement `OptionalBase` · L355–355
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L355-L355)
+[Drilling.Common/Correction/CAlignInterpolation.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L355-L355)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2888,8 +2888,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L359-L359) | OptionalBase | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L359-L359) | OptionalBase | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L359-L359) | OptionalBase | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L359-L359) | OptionalBase | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2912,7 +2912,7 @@ flowchart TD
 
 ### MethodDeclaration `TakePreparedRequest` · L372–378
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:372–378](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L372-L378)
+[Drilling.Common/Correction/CAlignInterpolation.cs:372–378](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L372-L378)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2931,7 +2931,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:3329–3329](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CRootView.cs#L3329-L3329) | .TakePreparedRequest | False |
+| [Drilling.UI/CRootView.cs:3329–3329](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CRootView.cs#L3329-L3329) | .TakePreparedRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2974,7 +2974,7 @@ flowchart TD
 
 ### MethodDeclaration `Log` · L379–379
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:379–379](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L379-L379)
+[Drilling.Common/Correction/CAlignInterpolation.cs:379–379](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L379-L379)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2993,11 +2993,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:315–315](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L315-L315) | Log | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:320–320](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L320-L320) | Log | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:332–332](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L332-L332) | Log | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L344-L344) | Log | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:370–370](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L370-L370) | Log | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:315–315](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L315-L315) | Log | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:320–320](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L320-L320) | Log | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:332–332](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L332-L332) | Log | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L344-L344) | Log | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:370–370](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L370-L370) | Log | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3030,7 +3030,7 @@ flowchart TD
 
 ### PropertyDeclaration `Points` · L387–393
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:387–393](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L387-L393)
+[Drilling.Common/Correction/CAlignInterpolation.cs:387–393](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L387-L393)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3069,7 +3069,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Points` · L387–387
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L387-L387)
+[Drilling.Common/Correction/CAlignInterpolation.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L387-L387)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3084,7 +3084,7 @@ flowchart TD
 
 ### FieldDeclaration `_map` · L394–394
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:394–394](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L394-L394)
+[Drilling.Common/Correction/CAlignInterpolation.cs:394–394](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L394-L394)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3099,7 +3099,7 @@ flowchart TD
 
 ### FieldDeclaration `_connections` · L395–395
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L395-L395)
+[Drilling.Common/Correction/CAlignInterpolation.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L395-L395)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3114,7 +3114,7 @@ flowchart TD
 
 ### FieldDeclaration `_read` · L396–396
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:396–396](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L396-L396)
+[Drilling.Common/Correction/CAlignInterpolation.cs:396–396](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L396-L396)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3129,7 +3129,7 @@ flowchart TD
 
 ### FieldDeclaration `_write` · L397–397
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:397–397](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L397-L397)
+[Drilling.Common/Correction/CAlignInterpolation.cs:397–397](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L397-L397)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3144,7 +3144,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L398–401
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:398–401](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L398-L401)
+[Drilling.Common/Correction/CAlignInterpolation.cs:398–401](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L398-L401)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3163,15 +3163,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:230–230](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L230-L230) | new | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L140-L140) | new CAlignWapageService | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:230–230](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L230-L230) | new | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L140-L140) | new CAlignWapageService | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 398 | .Melsec.GetMapList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> Drilling.Common.Interface.CMelsec.GetMapList(string) · Drilling.Common/Interface/Melsec/CMelsec.cs:298 |
-| 399 | .GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:472 |
+| 399 | .GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:527 |
 | 400 | .Melsec.ReadDoubleNoLog | resolved | double Drilling.Common.Interface.CMelsec.ReadDoubleNoLog(string, System.Threading.CancellationToken) · Drilling.Common/Interface/Melsec/CMelsec.cs:384 |
 | 400 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 401 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
@@ -3204,7 +3204,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L402–404
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:402–404](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L402-L404)
+[Drilling.Common/Correction/CAlignInterpolation.cs:402–404](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L402-L404)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3237,7 +3237,7 @@ flowchart TD
 
 ### MethodDeclaration `Validate` · L406–424
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:406–424](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L406-L424)
+[Drilling.Common/Correction/CAlignInterpolation.cs:406–424](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L406-L424)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3257,12 +3257,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:312–312](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L312-L312) | _io.Validate | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:313–313](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L313-L313) | _io.Validate | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:314–314](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L314-L314) | _io.Validate | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L430-L430) | Validate | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:435–435](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L435-L435) | Validate | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:464–464](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L464-L464) | Validate | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:312–312](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L312-L312) | _io.Validate | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:313–313](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L313-L313) | _io.Validate | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:314–314](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L314-L314) | _io.Validate | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L430-L430) | Validate | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:435–435](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L435-L435) | Validate | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:464–464](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L464-L464) | Validate | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3341,7 +3341,7 @@ flowchart TD
 
 ### MethodDeclaration `Load` · L426–432
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:426–432](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L426-L432)
+[Drilling.Common/Correction/CAlignInterpolation.cs:426–432](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L426-L432)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3360,7 +3360,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2881–2881](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2881-L2881) | _wapage.Load | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2881–2881](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2881-L2881) | _wapage.Load | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3401,7 +3401,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadValues` · L433–437
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:433–437](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L433-L437)
+[Drilling.Common/Correction/CAlignInterpolation.cs:433–437](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L433-L437)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3421,8 +3421,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:316–316](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L316-L316) | _io.ReadValues | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:326–326](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L326-L326) | _io.ReadValues | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:316–316](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L316-L316) | _io.ReadValues | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:326–326](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L326-L326) | _io.ReadValues | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3445,7 +3445,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteValues` · L438–438
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:438–438](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L438-L438)
+[Drilling.Common/Correction/CAlignInterpolation.cs:438–438](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L438-L438)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3465,7 +3465,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:319–319](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L319-L319) | _io.WriteValues | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:319–319](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L319-L319) | _io.WriteValues | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3483,7 +3483,7 @@ flowchart TD
 
 ### MethodDeclaration `Read` · L439–450
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:439–450](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L439-L450)
+[Drilling.Common/Correction/CAlignInterpolation.cs:439–450](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L439-L450)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3503,9 +3503,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L431-L431) | Read | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:436–436](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L436-L436) | Read | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:484–484](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L484-L484) | Read | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L431-L431) | Read | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:436–436](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L436-L436) | Read | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:484–484](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L484-L484) | Read | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3552,7 +3552,7 @@ flowchart TD
 
 ### MethodDeclaration `SetBase` · L451–456
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:451–456](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L451-L456)
+[Drilling.Common/Correction/CAlignInterpolation.cs:451–456](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L451-L456)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3572,8 +3572,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:317–317](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L317-L317) | _io.SetBase | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2896–2896](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2896-L2896) | _wapage.SetBase | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:317–317](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L317-L317) | _io.SetBase | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2896–2896](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2896-L2896) | _wapage.SetBase | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3615,7 +3615,7 @@ flowchart TD
 
 ### MethodDeclaration `SetRange` · L457–461
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:457–461](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L457-L461)
+[Drilling.Common/Correction/CAlignInterpolation.cs:457–461](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L457-L461)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3635,8 +3635,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L318-L318) | _io.SetRange | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2907–2907](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2907-L2907) | _wapage.SetRange | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L318-L318) | _io.SetRange | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2907–2907](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2907-L2907) | _wapage.SetRange | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3674,7 +3674,7 @@ flowchart TD
 
 ### MethodDeclaration `Write` · L462–495
 
-[Drilling.Common/Correction/CAlignInterpolation.cs:462–495](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L462-L495)
+[Drilling.Common/Correction/CAlignInterpolation.cs:462–495](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L462-L495)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3694,9 +3694,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:438–438](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L438-L438) | Write | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L455-L455) | Write | False |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Correction/CAlignInterpolation.cs#L460-L460) | Write | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:438–438](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L438-L438) | Write | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L455-L455) | Write | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L460-L460) | Write | False |
 
 호출하는 대상과 해석 범위:
 

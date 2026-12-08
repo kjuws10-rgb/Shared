@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | 88ed7cc137b5a82067211fa10479f5ec33aea74b6f8717f84e47901d8944b5da |
 | 파일 분류 | code |
 | 원본 크기/행 | 138,998 bytes / 1,889 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -196,7 +196,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_production` · L23–23
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L23-L23)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -211,7 +211,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_backend` · L24–24
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L24-L24)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -226,7 +226,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_reviewLevelSettingsProvider` · L25–25
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L25-L25)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -241,7 +241,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_engine` · L26–26
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L26-L26)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -269,7 +269,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_previousWorkspace` · L27–27
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L27-L27)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -284,7 +284,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_loadFailureRecovered` · L28–28
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L28-L28)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -299,7 +299,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_offsetDraftRecoveryBlockedPath` · L29–29
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L29-L29)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -314,7 +314,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_command` · L30–30
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L30-L30)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -342,7 +342,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_report` · L31–31
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L31-L31)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -357,7 +357,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_presentationTime` · L32–32
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L32-L32)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -372,7 +372,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastProgressTimestamp` · L33–33
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L33-L33)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L33-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -387,7 +387,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_hasProgressTimestamp` · L34–34
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L34-L34)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -402,7 +402,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_pendingPointPublication` · L34–34
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L34-L34)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -417,7 +417,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_source` · L35–35
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L35-L35)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L35-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -432,7 +432,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_cancellation` · L36–36
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L36-L36)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L36-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -447,7 +447,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_idle` · L37–37
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L37-L37)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L37-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -462,7 +462,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_busy` · L38–38
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L38-L38)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -477,7 +477,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_allowManual` · L38–38
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L38-L38)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -492,7 +492,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_waitForControlStop` · L38–38
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L38-L38)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -507,7 +507,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_sessionWriteGate` · L39–39
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L39-L39)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -535,7 +535,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_sessionWriteInProgress` · L40–40
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L40-L40)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L40-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -550,7 +550,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_checkpointDue` · L41–41
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L41-L41)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L41-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -565,7 +565,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_progressStage` · L42–42
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L42-L42)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L42-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -586,7 +586,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_progressText` · L42–42
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L42-L42)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L42-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -607,7 +607,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_isProgressIndeterminate` · L43–43
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L43-L43)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L43-L43)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -622,7 +622,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_version` · L44–44
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L44-L44)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L44-L44)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -637,7 +637,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_measurementSequence` · L46–46
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L46-L46)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L46-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -652,7 +652,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastMeasuredPointKey` · L47–47
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L47-L47)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L47-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -667,7 +667,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastMeasurementText` · L48–48
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L48-L48)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L48-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -688,7 +688,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_isMeasurementInProgress` · L49–49
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L49-L49)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L49-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -703,7 +703,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_activeMeasurementPointKey` · L50–50
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L50-L50)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L50-L50)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -718,7 +718,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_activeMeasurementPointKeys` · L51–51
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L51-L51)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L51-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -739,7 +739,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_status` · L52–52
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L52-L52)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L52-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -760,7 +760,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_message` · L52–52
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L52-L52)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L52-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -781,7 +781,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_persistence` · L52–52
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L52-L52)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L52-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -802,7 +802,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_stageX` · L53–53
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L53-L53)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L53-L53)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -823,7 +823,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_stageY` · L53–53
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L53-L53)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L53-L53)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -844,7 +844,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_currentPositionPointKey` · L54–54
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L54-L54)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L54-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -859,7 +859,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_levelMetric` · L55–55
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L55-L55)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L55-L55)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -880,7 +880,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_levelBounds` · L56–56
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L56-L56)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L56-L56)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -901,7 +901,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_levelNames` · L57–57
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L57-L57)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L57-L57)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -922,7 +922,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastCheckpoint` · L58–58
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L58-L58)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L58-L58)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -937,7 +937,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_simulationScenario` · L59–59
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L59-L59)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L59-L59)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -958,7 +958,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_stopRequestError` · L60–60
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L60-L60)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L60-L60)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -979,7 +979,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_syncPending` · L61–61
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L61-L61)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L61-L61)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -994,7 +994,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_syncQueued` · L61–61
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L61-L61)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L61-L61)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1009,7 +1009,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_explicitResultView` · L61–61
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L61-L61)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L61-L61)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1024,7 +1024,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_fileChangeVersion` · L64–64
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L64-L64)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L64-L64)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1039,7 +1039,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_loadedFileChangeVersion` · L64–64
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L64-L64)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L64-L64)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1054,7 +1054,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_synchronizationText` · L65–65
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L65-L65)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L65-L65)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1075,7 +1075,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_updateMonitor` · L66–66
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L66-L66)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L66-L66)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1090,7 +1090,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_finalOffsets` · L67–67
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L67-L67)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L67-L67)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1105,7 +1105,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_finalUiPoints` · L68–68
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L68-L68)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L68-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1133,7 +1133,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_finalInitializedPointKeys` · L69–69
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L69-L69)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L69-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1154,7 +1154,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_finalOffsetReadGate` · L70–70
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L70-L70)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L70-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1182,7 +1182,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_finalOffsetReadQueued` · L71–71
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L71-L71)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L71-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1197,7 +1197,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_finalOffsetFollowupScheduled` · L71–71
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L71-L71)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L71-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1212,7 +1212,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_finalOffsetStatus` · L72–72
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L72-L72)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L72-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1233,7 +1233,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastSavedContext` · L73–73
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L73-L73)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L73-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1248,7 +1248,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastSaveVerificationCode` · L74–74
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L74-L74)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L74-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1269,7 +1269,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastSaveVerificationText` · L74–74
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L74-L74)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L74-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1290,7 +1290,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_displayedImports` · L75–75
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L75-L75)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1318,7 +1318,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_pointProjectionCache` · L76–76
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L76-L76)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1346,7 +1346,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_projectionSource` · L77–77
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L77-L77)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1361,7 +1361,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_projectionContext` · L78–78
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L78-L78)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1376,7 +1376,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_projectionBases` · L79–79
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L79-L79)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1391,7 +1391,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_projectionRows` · L80–80
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L80-L80)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1406,7 +1406,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_projectionImports` · L81–81
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L81-L81)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1421,7 +1421,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_projectionOffsetEdit` · L82–82
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L82-L82)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1436,7 +1436,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_projectionMetric` · L83–83
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L83-L83)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L83-L83)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1451,7 +1451,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_projectionBounds` · L84–84
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L84-L84)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L84-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1466,7 +1466,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_candidateUiSource` · L85–85
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L85-L85)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L85-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1481,7 +1481,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_candidateUiRows` · L86–86
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L86-L86)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L86-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1502,7 +1502,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Snapshot` · L87–87
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L87-L87)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1529,7 +1529,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Snapshot` · L87–87
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L87-L87)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1544,7 +1544,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_Snapshot` · L87–87
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L87-L87)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1565,7 +1565,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EventFieldDeclaration `Changed` · L88–88
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L88-L88)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L88-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1580,7 +1580,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `IsBusy` · L89–89
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L89-L89)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L89-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1595,7 +1595,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `BlocksNavigation` · L91–91
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L91-L91)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1616,7 +1616,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ChooseFile` · L92–92
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L92-L92)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1631,7 +1631,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_ChooseFile` · L92–92
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L92-L92)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1646,7 +1646,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_ChooseFile` · L92–92
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L92-L92)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1667,7 +1667,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ShowDetails` · L93–94
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:93–94](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L93-L94)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:93–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L93-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1694,7 +1694,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_ShowDetails` · L93–93
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L93-L93)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1709,7 +1709,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_ShowDetails` · L93–93
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L93-L93)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1730,7 +1730,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L96–105
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:96–105](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L96-L105)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:96–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L96-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1752,65 +1752,65 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:144–147](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L144-L147) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L30-L30) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L43-L43) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L57-L57) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L67-L67) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L77-L77) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L30-L30) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L64-L64) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs#L26-L26) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L82-L82) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L96-L96) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L108-L108) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L123-L123) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L143-L143) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L166-L166) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L179-L179) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L199-L199) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:212–212](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L212-L212) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L221-L221) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L29-L29) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L44-L44) | new CManualInspectionController | False |
-| [tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L60-L60) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L12-L12) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L18-L18) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L25-L25) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L31-L31) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L37-L37) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L43-L43) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L56-L56) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L47-L47) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L55-L55) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L71-L71) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/CellOverviewCases.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellOverviewCases.cs#L113-L113) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L183-L183) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs#L42-L42) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs#L52-L52) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs#L66-L66) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs#L76-L76) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L88-L88) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/OffsetInitCases.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/OffsetInitCases.cs#L88-L88) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/OffsetInitCases.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/OffsetInitCases.cs#L93-L93) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/OffsetInitCases.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/OffsetInitCases.cs#L102-L102) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/OffsetInitCases.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/OffsetInitCases.cs#L127-L127) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/PresentationCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/PresentationCases.cs#L23-L23) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/Program.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Program.cs#L56-L56) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/Program.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Program.cs#L57-L57) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/Program.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Program.cs#L58-L58) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/Program.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Program.cs#L197-L197) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/Program.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Program.cs#L210-L210) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/Program.cs:224–224](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Program.cs#L224-L224) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/Program.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Program.cs#L236-L236) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/Program.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Program.cs#L249-L249) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/Program.cs:352–352](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Program.cs#L352-L352) | new | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L13-L13) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L23-L23) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L35-L35) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L47-L47) | new CManualInspectionController | False |
-| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L59-L59) | new CManualInspectionController | False |
-| [tests/ManualInspection/PerformanceHarness/Program.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L59-L59) | new CManualInspectionController | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:144–147](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L144-L147) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L30-L30) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L43-L43) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L57-L57) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L67-L67) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L77-L77) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L30-L30) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L64-L64) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs#L26-L26) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L82-L82) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L96-L96) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L108-L108) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L123-L123) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L143-L143) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L166-L166) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L179-L179) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L199-L199) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:212–212](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L212-L212) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L221-L221) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L29-L29) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L44-L44) | new CManualInspectionController | False |
+| [tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L60-L60) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L12-L12) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L18-L18) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L25-L25) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L31-L31) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L37-L37) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L43-L43) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L56-L56) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L47-L47) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L55-L55) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L71-L71) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/CellOverviewCases.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellOverviewCases.cs#L113-L113) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L183-L183) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs#L42-L42) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs#L52-L52) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs#L66-L66) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs#L76-L76) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L88-L88) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/OffsetInitCases.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/OffsetInitCases.cs#L88-L88) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/OffsetInitCases.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/OffsetInitCases.cs#L93-L93) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/OffsetInitCases.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/OffsetInitCases.cs#L102-L102) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/OffsetInitCases.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/OffsetInitCases.cs#L127-L127) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/PresentationCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/PresentationCases.cs#L23-L23) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/Program.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/Program.cs#L56-L56) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/Program.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/Program.cs#L57-L57) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/Program.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/Program.cs#L58-L58) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/Program.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/Program.cs#L197-L197) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/Program.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/Program.cs#L210-L210) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/Program.cs:224–224](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/Program.cs#L224-L224) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/Program.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/Program.cs#L236-L236) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/Program.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/Program.cs#L249-L249) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/Program.cs:352–352](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/Program.cs#L352-L352) | new | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L13-L13) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L23-L23) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L35-L35) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L47-L47) | new CManualInspectionController | False |
+| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L59-L59) | new CManualInspectionController | False |
+| [tests/ManualInspection/PerformanceHarness/Program.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L59-L59) | new CManualInspectionController | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1833,7 +1833,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `EnsureLoaded` · L107–150
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:107–150](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L107-L150)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:107–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L107-L150)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1852,76 +1852,76 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1634–1634](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CRootView.cs#L1634-L1634) | menu.ManualInspection.EnsureLoaded | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L111-L111) | EnsureLoaded | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L624-L624) | ManualInspection.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L30-L30) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L43-L43) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L57-L57) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L67-L67) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L71-L71) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L77-L77) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L30-L30) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L64-L64) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs#L26-L26) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L82-L82) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L96-L96) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L108-L108) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L123-L123) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L143-L143) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L166-L166) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L179-L179) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L199-L199) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:212–212](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L212-L212) | reopened.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L221-L221) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L29-L29) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L44-L44) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L52-L52) | c.EnsureLoaded | False |
-| [tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L60-L60) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L12-L12) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L18-L18) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L21-L21) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L25-L25) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L31-L31) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L37-L37) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L43-L43) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L56-L56) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L15-L15) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L25-L25) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L31-L31) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L47-L47) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L55-L55) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L71-L71) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L195-L195) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L202-L202) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L66-L66) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L78-L78) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L81-L81) | d.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L86-L86) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L92-L92) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L100-L100) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L107-L107) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L13-L13) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L20-L20) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L28-L28) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L41-L41) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L42-L42) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L58-L58) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L109-L109) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L110-L110) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L111-L111) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L118-L118) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L119-L119) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/ReplacementWorkflowCases.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/ReplacementWorkflowCases.cs#L68-L68) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/RepresentativeApplyCases.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RepresentativeApplyCases.cs#L21-L21) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L25-L25) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L36-L36) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L39-L39) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L50-L50) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L52-L52) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L60-L60) | c.EnsureLoaded | False |
-| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L66-L66) | c.EnsureLoaded | False |
-| [tests/ManualInspection/PerformanceHarness/Program.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L63-L63) | controller.EnsureLoaded | False |
+| [Drilling.UI/CRootView.cs:1634–1634](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CRootView.cs#L1634-L1634) | menu.ManualInspection.EnsureLoaded | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L111-L111) | EnsureLoaded | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L624-L624) | ManualInspection.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L30-L30) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L43-L43) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L57-L57) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L67-L67) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L71-L71) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L77-L77) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L30-L30) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L64-L64) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs#L26-L26) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L82-L82) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L96-L96) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L108-L108) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L123-L123) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L143-L143) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L166-L166) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L179-L179) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L199-L199) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:212–212](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L212-L212) | reopened.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L221-L221) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L29-L29) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L44-L44) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L52-L52) | c.EnsureLoaded | False |
+| [tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L60-L60) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L12-L12) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L18-L18) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L21-L21) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L25-L25) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L31-L31) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L37-L37) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L43-L43) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs#L56-L56) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L15-L15) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L25-L25) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L31-L31) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L47-L47) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L55-L55) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs#L71-L71) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L195-L195) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L202-L202) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L66-L66) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L78-L78) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L81-L81) | d.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L86-L86) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L92-L92) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L100-L100) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L107-L107) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L13-L13) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L20-L20) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L28-L28) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L41-L41) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L42-L42) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L58-L58) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L109-L109) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L110-L110) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L111-L111) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L118-L118) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L119-L119) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/ReplacementWorkflowCases.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/ReplacementWorkflowCases.cs#L68-L68) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/RepresentativeApplyCases.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RepresentativeApplyCases.cs#L21-L21) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L25-L25) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L36-L36) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L39-L39) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L50-L50) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L52-L52) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L60-L60) | c.EnsureLoaded | False |
+| [tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs#L66-L66) | c.EnsureLoaded | False |
+| [tests/ManualInspection/PerformanceHarness/Program.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L63-L63) | controller.EnsureLoaded | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2046,7 +2046,7 @@ flowchart TD
 
 ### MethodDeclaration `EnableAutomaticUpdates` · L153–163
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:153–163](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L153-L163)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:153–163](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L153-L163)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2065,12 +2065,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L148-L148) | ManualInspection.EnableAutomaticUpdates | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L190-L190) | c.EnableAutomaticUpdates | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L190-L190) | c.EnableAutomaticUpdates | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L201-L201) | c.EnableAutomaticUpdates | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L34-L34) | c.EnableAutomaticUpdates | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L50-L50) | c.EnableAutomaticUpdates | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L148-L148) | ManualInspection.EnableAutomaticUpdates | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L190-L190) | c.EnableAutomaticUpdates | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L190-L190) | c.EnableAutomaticUpdates | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L201-L201) | c.EnableAutomaticUpdates | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L34-L34) | c.EnableAutomaticUpdates | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L50-L50) | c.EnableAutomaticUpdates | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2119,7 +2119,7 @@ flowchart TD
 
 ### MethodDeclaration `DisableAutomaticUpdates` · L165–165
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L165-L165)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L165-L165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2132,11 +2132,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L150-L150) | ManualInspection.DisableAutomaticUpdates | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L197-L197) | c.DisableAutomaticUpdates | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L206-L206) | c.DisableAutomaticUpdates | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L44-L44) | c.DisableAutomaticUpdates | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L60-L60) | c.DisableAutomaticUpdates | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L150-L150) | ManualInspection.DisableAutomaticUpdates | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L197-L197) | c.DisableAutomaticUpdates | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L206-L206) | c.DisableAutomaticUpdates | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L44-L44) | c.DisableAutomaticUpdates | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L60-L60) | c.DisableAutomaticUpdates | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2155,7 +2155,7 @@ flowchart TD
 
 ### MethodDeclaration `NotifyFilesChanged` · L172–175
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:172–175](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L172-L175)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:172–175](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L172-L175)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2178,14 +2178,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L65-L65) | c.NotifyFilesChanged | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L67-L67) | c.NotifyFilesChanged | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L89-L89) | c.NotifyFilesChanged | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L98-L98) | c.NotifyFilesChanged | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L100-L100) | c2.NotifyFilesChanged | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L107-L107) | c.NotifyFilesChanged | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L108-L108) | c.NotifyFilesChanged | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L115-L115) | c.NotifyFilesChanged | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L65-L65) | c.NotifyFilesChanged | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L67-L67) | c.NotifyFilesChanged | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L89-L89) | c.NotifyFilesChanged | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L98-L98) | c.NotifyFilesChanged | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L100-L100) | c2.NotifyFilesChanged | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L107-L107) | c.NotifyFilesChanged | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L108-L108) | c.NotifyFilesChanged | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L115-L115) | c.NotifyFilesChanged | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2213,7 +2213,7 @@ flowchart TD
 
 ### MethodDeclaration `NotifyExternalReviewChangedAsync` · L178–179
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:178–179](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L178-L179)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:178–179](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L178-L179)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2238,35 +2238,35 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:560–560](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L560-L560) | ManualInspection.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L14-L14) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L21-L21) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L28-L28) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L37-L37) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L45-L45) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L53-L53) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L56-L56) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L62-L62) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L69-L69) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L76-L76) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L82-L82) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L103-L103) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L109-L109) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L110-L110) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L117-L117) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L125-L125) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L134-L134) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L135-L135) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L143-L143) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L153-L153) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L154-L154) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L161-L161) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L162-L162) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L170-L170) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L170-L170) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L172-L172) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L80-L80) | c.NotifyExternalReviewChangedAsync | False |
-| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L83-L83) | c.NotifyExternalReviewChangedAsync | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:560–560](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L560-L560) | ManualInspection.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L14-L14) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L21-L21) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L28-L28) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L37-L37) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L45-L45) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L53-L53) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L56-L56) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L62-L62) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L69-L69) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L76-L76) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L82-L82) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L103-L103) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L109-L109) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L110-L110) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L117-L117) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L125-L125) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L134-L134) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L135-L135) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L143-L143) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L153-L153) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L154-L154) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L161-L161) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L162-L162) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L170-L170) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L170-L170) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L172-L172) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L80-L80) | c.NotifyExternalReviewChangedAsync | False |
+| [tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L83-L83) | c.NotifyExternalReviewChangedAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2284,7 +2284,7 @@ flowchart TD
 
 ### MethodDeclaration `SameSavedFrame` · L181–182
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:181–182](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L181-L182)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:181–182](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L181-L182)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2304,14 +2304,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L187-L187) | SameSavedFrame | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1805–1805](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1805-L1805) | SameSavedFrame | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L187-L187) | SameSavedFrame | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1805–1805](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1805-L1805) | SameSavedFrame | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `AcceptFinalOffsets` · L184–202
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:184–202](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L184-L202)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:184–202](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L184-L202)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2417,7 +2417,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshFinalOffsets` · L204–250
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:204–250](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L204-L250)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:204–250](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L204-L250)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2437,17 +2437,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L131-L131) | RefreshFinalOffsets | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:293–293](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L293-L293) | RefreshFinalOffsets | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:317–317](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L317-L317) | RefreshFinalOffsets | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:614–614](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L614-L614) | RefreshFinalOffsets | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:707–707](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L707-L707) | RefreshFinalOffsets | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:882–882](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L882-L882) | RefreshFinalOffsets | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1004–1004](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1004-L1004) | RefreshFinalOffsets | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1346–1346](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1346-L1346) | RefreshFinalOffsets | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1369–1369](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1369-L1369) | RefreshFinalOffsets | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1518–1518](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1518-L1518) | RefreshFinalOffsets | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1553–1553](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1553-L1553) | RefreshFinalOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L131-L131) | RefreshFinalOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:293–293](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L293-L293) | RefreshFinalOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:317–317](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L317-L317) | RefreshFinalOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:614–614](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L614-L614) | RefreshFinalOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:707–707](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L707-L707) | RefreshFinalOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:882–882](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L882-L882) | RefreshFinalOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1004–1004](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1004-L1004) | RefreshFinalOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1346–1346](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1346-L1346) | RefreshFinalOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1369–1369](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1369-L1369) | RefreshFinalOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1518–1518](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1518-L1518) | RefreshFinalOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1553–1553](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1553-L1553) | RefreshFinalOffsets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2566,7 +2566,7 @@ flowchart TD
 
 ### LocalFunctionStatement `CurrentFrame` · L218–219
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:218–219](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L218-L219)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:218–219](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L218-L219)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2579,15 +2579,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L223-L223) | CurrentFrame | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L229-L229) | CurrentFrame | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:234–234](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L234-L234) | CurrentFrame | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L223-L223) | CurrentFrame | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L229-L229) | CurrentFrame | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:234–234](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L234-L234) | CurrentFrame | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### PropertyDeclaration `HasCurrentSaveConfirmation` · L252–254
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:252–254](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L252-L254)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:252–254](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L252-L254)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2602,7 +2602,7 @@ flowchart TD
 
 ### MethodDeclaration `BeginSaveConfirmation` · L255–259
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:255–259](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L255-L259)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:255–259](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L255-L259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2615,8 +2615,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1345–1345](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1345-L1345) | BeginSaveConfirmation | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1368–1368](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1368-L1368) | BeginSaveConfirmation | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1345–1345](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1345-L1345) | BeginSaveConfirmation | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1368–1368](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1368-L1368) | BeginSaveConfirmation | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2630,7 +2630,7 @@ flowchart TD
 
 ### MethodDeclaration `VerifyLastSavedOffsets` · L260–280
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:260–280](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L260-L280)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:260–280](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L260-L280)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2643,7 +2643,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L242-L242) | VerifyLastSavedOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L242-L242) | VerifyLastSavedOffsets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2716,7 +2716,7 @@ flowchart TD
 
 ### PropertyDeclaration `SaveConfirmationSuffix` · L281–281
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:281–281](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L281-L281)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:281–281](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L281-L281)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2737,7 +2737,7 @@ flowchart TD
 
 ### MethodDeclaration `ScheduleFinalOffsetFollowup` · L283–296
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:283–296](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L283-L296)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:283–296](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L283-L296)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2750,9 +2750,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L247-L247) | ScheduleFinalOffsetFollowup | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1541–1541](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1541-L1541) | ScheduleFinalOffsetFollowup | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1575–1575](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1575-L1575) | ScheduleFinalOffsetFollowup | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L247-L247) | ScheduleFinalOffsetFollowup | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1541–1541](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1541-L1541) | ScheduleFinalOffsetFollowup | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1575–1575](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1575-L1575) | ScheduleFinalOffsetFollowup | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2808,7 +2808,7 @@ flowchart TD
 
 ### MethodDeclaration `SynchronizeExternalAsync` · L302–360
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:302–360](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L302-L360)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:302–360](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L302-L360)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2836,30 +2836,30 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L144-L144) | SynchronizeExternalAsync | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L179-L179) | SynchronizeExternalAsync | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:306–306](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L306-L306) | SynchronizeExternalAsync | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:370–370](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L370-L370) | SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L15-L15) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L68-L68) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L97-L97) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L122-L122) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L126-L126) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L168-L168) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:180–180](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L180-L180) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/SyncCases.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/SyncCases.cs#L47-L47) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/SyncCases.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/SyncCases.cs#L63-L63) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/SyncCases.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/SyncCases.cs#L65-L65) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/SyncCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/SyncCases.cs#L77-L77) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/SyncCases.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/SyncCases.cs#L86-L86) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/SyncCases.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/SyncCases.cs#L90-L90) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/SyncCases.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/SyncCases.cs#L98-L98) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/SyncCases.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/SyncCases.cs#L108-L108) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/SyncCases.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/SyncCases.cs#L123-L123) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/SyncCases.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/SyncCases.cs#L134-L134) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/SyncCases.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/SyncCases.cs#L145-L145) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/SyncCases.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/SyncCases.cs#L156-L156) | c.SynchronizeExternalAsync | False |
-| [tests/ManualInspection/ControllerHarness/SyncCases.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/SyncCases.cs#L165-L165) | c.SynchronizeExternalAsync | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L144-L144) | SynchronizeExternalAsync | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L179-L179) | SynchronizeExternalAsync | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:306–306](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L306-L306) | SynchronizeExternalAsync | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:370–370](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L370-L370) | SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L15-L15) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L68-L68) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L97-L97) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L122-L122) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L126-L126) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L168-L168) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:180–180](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L180-L180) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/SyncCases.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L47-L47) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/SyncCases.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L63-L63) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/SyncCases.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L65-L65) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/SyncCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L77-L77) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/SyncCases.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L86-L86) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/SyncCases.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L90-L90) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/SyncCases.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L98-L98) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/SyncCases.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L108-L108) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/SyncCases.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L123-L123) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/SyncCases.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L134-L134) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/SyncCases.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L145-L145) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/SyncCases.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L156-L156) | c.SynchronizeExternalAsync | False |
+| [tests/ManualInspection/ControllerHarness/SyncCases.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L165-L165) | c.SynchronizeExternalAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3016,7 +3016,7 @@ flowchart TD
 
 ### MethodDeclaration `ScheduleQueuedSynchronization` · L362–373
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:362–373](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L362-L373)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:362–373](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L362-L373)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3029,7 +3029,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:358–358](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L358-L358) | ScheduleQueuedSynchronization | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:358–358](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L358-L358) | ScheduleQueuedSynchronization | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3075,7 +3075,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteAsync` · L375–609
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:375–609](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L375-L609)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:375–609](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L375-L609)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3096,20 +3096,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:148–149](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L148-L149) | ExecuteAsync | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:380–380](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L380-L380) | ExecuteAsync | False |
-| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L16-L16) | c.ExecuteAsync | False |
-| [tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L17-L17) | c.ExecuteAsync | False |
-| [tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs#L34-L34) | c.ExecuteAsync | False |
-| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L23-L23) | c.ExecuteAsync | False |
-| [tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L20-L20) | controller.ExecuteAsync | False |
-| [tests/ManualInspection/ControllerHarness/CellOverviewCases.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/CellOverviewCases.cs#L82-L82) | c.ExecuteAsync | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L16-L16) | c.ExecuteAsync | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L158-L158) | c.ExecuteAsync | False |
-| [tests/ManualInspection/ControllerHarness/Program.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Program.cs#L28-L28) | c.ExecuteAsync | False |
-| [tests/ManualInspection/ControllerHarness/Program.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Program.cs#L289-L289) | c.ExecuteAsync | False |
-| [tests/ManualInspection/ControllerHarness/Program.cs:350–350](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Program.cs#L350-L350) | c.ExecuteAsync | False |
-| [tests/ManualInspection/PerformanceHarness/Program.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/PerformanceHarness/Program.cs#L69-L69) | controller.ExecuteAsync | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:148–149](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L148-L149) | ExecuteAsync | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:380–380](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L380-L380) | ExecuteAsync | False |
+| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L16-L16) | c.ExecuteAsync | False |
+| [tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs#L17-L17) | c.ExecuteAsync | False |
+| [tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs#L34-L34) | c.ExecuteAsync | False |
+| [tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs#L23-L23) | c.ExecuteAsync | False |
+| [tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L20-L20) | controller.ExecuteAsync | False |
+| [tests/ManualInspection/ControllerHarness/CellOverviewCases.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/CellOverviewCases.cs#L82-L82) | c.ExecuteAsync | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L16-L16) | c.ExecuteAsync | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L158-L158) | c.ExecuteAsync | False |
+| [tests/ManualInspection/ControllerHarness/Program.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/Program.cs#L28-L28) | c.ExecuteAsync | False |
+| [tests/ManualInspection/ControllerHarness/Program.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/Program.cs#L289-L289) | c.ExecuteAsync | False |
+| [tests/ManualInspection/ControllerHarness/Program.cs:350–350](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/Program.cs#L350-L350) | c.ExecuteAsync | False |
+| [tests/ManualInspection/PerformanceHarness/Program.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/PerformanceHarness/Program.cs#L69-L69) | controller.ExecuteAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3700,7 +3700,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadSource` · L611–709
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:611–709](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L611-L709)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:611–709](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L611-L709)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3723,12 +3723,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L336-L336) | LoadSource | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:424–424](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L424-L424) | LoadSource | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L427-L427) | LoadSource | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L432-L432) | LoadSource | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:439–439](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L439-L439) | LoadSource | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:475–475](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L475-L475) | LoadSource | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L336-L336) | LoadSource | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:424–424](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L424-L424) | LoadSource | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L427-L427) | LoadSource | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L432-L432) | LoadSource | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:439–439](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L439-L439) | LoadSource | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:475–475](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L475-L475) | LoadSource | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4002,7 +4002,7 @@ flowchart TD
 
 ### MethodDeclaration `CaptureBookmark` · L715–716
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:715–716](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L715-L716)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:715–716](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L715-L716)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4015,7 +4015,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:725–725](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L725-L725) | CaptureBookmark | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:725–725](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L725-L725) | CaptureBookmark | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4037,7 +4037,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenResultWorkspace` · L718–786
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:718–786](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L718-L786)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:718–786](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L718-L786)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4058,7 +4058,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:614–614](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L614-L614) | OpenResultWorkspace | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:614–614](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L614-L614) | OpenResultWorkspace | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4223,7 +4223,7 @@ flowchart TD
 
 ### MethodDeclaration `ReturnToPreviousWorkspace` · L788–883
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:788–883](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L788-L883)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:788–883](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L788-L883)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4242,8 +4242,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:423–423](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L423-L423) | ReturnToPreviousWorkspace | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L429-L429) | ReturnToPreviousWorkspace | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:423–423](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L423-L423) | ReturnToPreviousWorkspace | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L429-L429) | ReturnToPreviousWorkspace | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4462,7 +4462,7 @@ flowchart TD
 
 ### MethodDeclaration `SameFrame` · L885–886
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:885–886](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L885-L886)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:885–886](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L885-L886)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4482,17 +4482,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:802–802](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L802-L802) | SameFrame | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:822–822](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L822-L822) | SameFrame | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:851–851](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L851-L851) | SameFrame | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:952–952](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L952-L952) | SameFrame | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:956–956](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L956-L956) | SameFrame | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:802–802](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L802-L802) | SameFrame | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:822–822](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L822-L822) | SameFrame | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:851–851](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L851-L851) | SameFrame | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:952–952](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L952-L952) | SameFrame | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:956–956](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L956-L956) | SameFrame | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `ReconcileDisplayedImports` · L888–901
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:888–901](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L888-L901)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:888–901](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L888-L901)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4511,8 +4511,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:870–870](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L870-L870) | ReconcileDisplayedImports | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1000–1000](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1000-L1000) | ReconcileDisplayedImports | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:870–870](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L870-L870) | ReconcileDisplayedImports | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1000–1000](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1000-L1000) | ReconcileDisplayedImports | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4566,7 +4566,7 @@ flowchart TD
 
 ### MethodDeclaration `ExpandSession` · L904–921
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:904–921](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L904-L921)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:904–921](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L904-L921)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4592,8 +4592,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:858–858](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L858-L858) | ExpandSession | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:984–984](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L984-L984) | ExpandSession | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:858–858](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L858-L858) | ExpandSession | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:984–984](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L984-L984) | ExpandSession | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4649,7 +4649,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Extend` · L909–915
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:909–915](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L909-L915)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:909–915](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L909-L915)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4668,8 +4668,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:918–918](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L918-L918) | Extend | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:919–919](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L919-L919) | Extend | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:918–918](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L918-L918) | Extend | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:919–919](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L919-L919) | Extend | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4711,7 +4711,7 @@ flowchart TD
 
 ### MethodDeclaration `Current` · L923–934
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:923–934](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L923-L934)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:923–934](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L923-L934)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4730,21 +4730,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:444–444](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L444-L444) | Current | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L499-L499) | Current | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:514–514](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L514-L514) | Current | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:516–516](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L516-L516) | Current | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:551–551](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L551-L551) | Current | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:553–553](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L553-L553) | Current | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:566–566](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L566-L566) | Current | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1010–1010](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1010-L1010) | Current | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1149–1149](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1149-L1149) | Current | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1176–1176](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1176-L1176) | Current | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1202–1202](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1202-L1202) | Current | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1226–1226](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1226-L1226) | Current | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1256–1256](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1256-L1256) | Current | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1307–1307](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1307-L1307) | Current | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1354–1354](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1354-L1354) | Current | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:444–444](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L444-L444) | Current | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L499-L499) | Current | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:514–514](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L514-L514) | Current | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:516–516](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L516-L516) | Current | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:551–551](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L551-L551) | Current | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:553–553](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L553-L553) | Current | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:566–566](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L566-L566) | Current | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1010–1010](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1010-L1010) | Current | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1149–1149](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1149-L1149) | Current | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1176–1176](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1176-L1176) | Current | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1202–1202](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1202-L1202) | Current | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1226–1226](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1226-L1226) | Current | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1256–1256](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1256-L1256) | Current | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1307–1307](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1307-L1307) | Current | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1354–1354](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1354-L1354) | Current | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4796,7 +4796,7 @@ flowchart TD
 
 ### MethodDeclaration `ReconnectEditableSource` · L936–1006
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:936–1006](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L936-L1006)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:936–1006](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L936-L1006)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4815,8 +4815,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:927–927](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L927-L927) | ReconnectEditableSource | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:931–931](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L931-L931) | ReconnectEditableSource | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:927–927](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L927-L927) | ReconnectEditableSource | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:931–931](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L931-L931) | ReconnectEditableSource | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5049,7 +5049,7 @@ flowchart TD
 
 ### MethodDeclaration `Run` · L1008–1108
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1008–1108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1008-L1108)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1008–1108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1008-L1108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5070,7 +5070,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:580–580](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L580-L580) | Run | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:580–580](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L580-L580) | Run | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5254,7 +5254,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Received` · L1039–1054
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1039–1054](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1039-L1054)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1039–1054](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1039-L1054)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5333,7 +5333,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Progress` · L1055–1056
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1055–1056](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1055-L1056)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1055–1056](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1055-L1056)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5372,7 +5372,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ActiveTargets` · L1057–1066
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1057–1066](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1057-L1066)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1057–1066](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1057-L1066)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5436,7 +5436,7 @@ flowchart TD
 
 ### MethodDeclaration `InitializeOffsets` · L1110–1123
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1110–1123](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1110-L1123)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1110–1123](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1110-L1123)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5455,7 +5455,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L448-L448) | InitializeOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L448-L448) | InitializeOffsets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5503,7 +5503,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyOffsetInitialization` · L1125–1131
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1125–1131](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1125-L1131)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1125–1131](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1125-L1131)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5523,8 +5523,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1115–1115](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1115-L1115) | ApplyOffsetInitialization | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1122–1122](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1122-L1122) | ApplyOffsetInitialization | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1115–1115](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1115-L1115) | ApplyOffsetInitialization | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1122–1122](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1122-L1122) | ApplyOffsetInitialization | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5561,7 +5561,7 @@ flowchart TD
 
 ### MethodDeclaration `RequireCurrentCell` · L1133–1137
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1133–1137](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1133-L1137)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1133–1137](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1133-L1137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5580,9 +5580,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:500–500](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L500-L500) | RequireCurrentCell | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1177–1177](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1177-L1177) | RequireCurrentCell | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1255–1255](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1255-L1255) | RequireCurrentCell | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:500–500](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L500-L500) | RequireCurrentCell | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1177–1177](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1177-L1177) | RequireCurrentCell | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1255–1255](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1255-L1255) | RequireCurrentCell | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5614,7 +5614,7 @@ flowchart TD
 
 ### MethodDeclaration `IdleTransitionPreview` · L1139–1145
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1139–1145](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1139-L1145)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1139–1145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1139-L1145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5627,9 +5627,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1114–1114](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1114-L1114) | IdleTransitionPreview | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1154–1154](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1154-L1154) | IdleTransitionPreview | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1207–1207](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1207-L1207) | IdleTransitionPreview | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1114–1114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1114-L1114) | IdleTransitionPreview | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1154–1154](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1154-L1154) | IdleTransitionPreview | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1207–1207](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1207-L1207) | IdleTransitionPreview | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5658,7 +5658,7 @@ flowchart TD
 
 ### MethodDeclaration `CopyReference` · L1147–1172
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1147–1172](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1147-L1172)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1147–1172](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1147-L1172)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5678,7 +5678,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:545–545](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L545-L545) | CopyReference | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:545–545](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L545-L545) | CopyReference | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5759,7 +5759,7 @@ flowchart TD
 
 ### MethodDeclaration `StageOffsetValue` · L1174–1198
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1174–1198](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1174-L1198)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1174–1198](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1174-L1198)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5779,7 +5779,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:549–549](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L549-L549) | StageOffsetValue | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:549–549](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L549-L549) | StageOffsetValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5875,7 +5875,7 @@ flowchart TD
 
 ### MethodDeclaration `ForceMeasurement` · L1200–1213
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1200–1213](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1200-L1213)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1200–1213](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1200-L1213)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5895,7 +5895,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:547–547](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L547-L547) | ForceMeasurement | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:547–547](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L547-L547) | ForceMeasurement | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5950,7 +5950,7 @@ flowchart TD
 
 ### MethodDeclaration `BulkApply` · L1215–1248
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1215–1248](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1215-L1248)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1215–1248](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1215-L1248)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5970,10 +5970,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:526–526](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L526-L526) | BulkApply | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:531–531](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L531-L531) | BulkApply | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:535–535](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L535-L535) | BulkApply | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:536–536](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L536-L536) | BulkApply | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:526–526](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L526-L526) | BulkApply | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:531–531](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L531-L531) | BulkApply | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:535–535](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L535-L535) | BulkApply | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:536–536](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L536-L536) | BulkApply | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6122,7 +6122,7 @@ flowchart TD
 
 ### MethodDeclaration `RecalculateResultOffsets` · L1250–1295
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1250–1295](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1250-L1295)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1250–1295](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1250-L1295)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6143,8 +6143,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:538–538](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L538-L538) | RecalculateResultOffsets | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:540–540](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L540-L540) | RecalculateResultOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:538–538](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L538-L538) | RecalculateResultOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:540–540](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L540-L540) | RecalculateResultOffsets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6275,7 +6275,7 @@ flowchart TD
 
 ### MethodDeclaration `HasNewWorkingResult` · L1297–1299
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1297–1299](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1297-L1299)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1297–1299](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1297-L1299)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6294,13 +6294,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1275–1275](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1275-L1275) | HasNewWorkingResult | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1275–1275](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1275-L1275) | HasNewWorkingResult | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `HasNewOutsideObservation` · L1301–1303
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1301–1303](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1301-L1303)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1301–1303](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1301-L1303)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6319,13 +6319,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1262–1262](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1262-L1262) | HasNewOutsideObservation | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1262–1262](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1262-L1262) | HasNewOutsideObservation | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `Apply` · L1305–1350
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1305–1350](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1305-L1350)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1305–1350](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1305-L1350)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6345,9 +6345,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:452–452](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L452-L452) | Apply | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1235–1235](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1235-L1235) | Apply | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1246–1246](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1246-L1246) | Apply | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:452–452](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L452-L452) | Apply | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1235–1235](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1235-L1235) | Apply | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1246–1246](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1246-L1246) | Apply | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6495,7 +6495,7 @@ flowchart TD
 
 ### MethodDeclaration `Restore` · L1352–1373
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1352–1373](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1352-L1373)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1352–1373](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1352-L1373)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6515,8 +6515,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:542–542](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L542-L542) | Restore | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:543–543](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L543-L543) | Restore | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:542–542](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L542-L542) | Restore | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:543–543](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L543-L543) | Restore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6601,7 +6601,7 @@ flowchart TD
 
 ### MethodDeclaration `RequestStop` · L1375–1390
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1375–1390](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1375-L1390)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1375–1390](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1375-L1390)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6614,16 +6614,16 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:381–381](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L381-L381) | RequestStop | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1396–1396](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1396-L1396) | RequestStop | False |
-| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L54-L54) | c.RequestStop | False |
-| [tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs#L12-L12) | c.RequestStop | False |
-| [tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs#L16-L16) | c.RequestStop | False |
-| [tests/ManualInspection/ControllerHarness/PresentationCases.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/PresentationCases.cs#L62-L62) | c.RequestStop | False |
-| [tests/ManualInspection/ControllerHarness/Program.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Program.cs#L44-L44) | c.RequestStop | False |
-| [tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs#L61-L61) | c.RequestStop | False |
-| [tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs#L92-L92) | c.RequestStop | False |
-| [tests/ManualInspection/ControllerHarness/SyncCases.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/SyncCases.cs#L147-L147) | c.RequestStop | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:381–381](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L381-L381) | RequestStop | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1396–1396](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1396-L1396) | RequestStop | False |
+| [tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L54-L54) | c.RequestStop | False |
+| [tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs#L12-L12) | c.RequestStop | False |
+| [tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs#L16-L16) | c.RequestStop | False |
+| [tests/ManualInspection/ControllerHarness/PresentationCases.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/PresentationCases.cs#L62-L62) | c.RequestStop | False |
+| [tests/ManualInspection/ControllerHarness/Program.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/Program.cs#L44-L44) | c.RequestStop | False |
+| [tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs#L61-L61) | c.RequestStop | False |
+| [tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs#L92-L92) | c.RequestStop | False |
+| [tests/ManualInspection/ControllerHarness/SyncCases.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L147-L147) | c.RequestStop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6692,7 +6692,7 @@ flowchart TD
 
 ### MethodDeclaration `StopAsync` · L1391–1398
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1391–1398](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1391-L1398)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1391–1398](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1391-L1398)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6705,14 +6705,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2767–2767](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2767-L2767) | ManualInspection.StopAsync | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L110-L110) | c.StopAsync | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L133-L133) | c.StopAsync | False |
-| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L146-L146) | c.StopAsync | False |
-| [tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L53-L53) | c.StopAsync | False |
-| [tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs#L52-L52) | c.StopAsync | False |
-| [tests/ManualInspection/ControllerHarness/PresentationCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/PresentationCases.cs#L66-L66) | c.StopAsync | False |
-| [tests/ManualInspection/ControllerHarness/Program.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Program.cs#L61-L61) | c.StopAsync | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2767–2767](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2767-L2767) | ManualInspection.StopAsync | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L110-L110) | c.StopAsync | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L133-L133) | c.StopAsync | False |
+| [tests/ManualInspection/ControllerHarness/HardeningCases.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L146-L146) | c.StopAsync | False |
+| [tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L53-L53) | c.StopAsync | False |
+| [tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs#L52-L52) | c.StopAsync | False |
+| [tests/ManualInspection/ControllerHarness/PresentationCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/PresentationCases.cs#L66-L66) | c.StopAsync | False |
+| [tests/ManualInspection/ControllerHarness/Program.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/Program.cs#L61-L61) | c.StopAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6753,7 +6753,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateLevels` · L1400–1410
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1400–1410](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1400-L1410)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1400–1410](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1400-L1410)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6772,8 +6772,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:562–562](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L562-L562) | UpdateLevels | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1589–1589](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1589-L1589) | UpdateLevels | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:562–562](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L562-L562) | UpdateLevels | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1589–1589](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1589-L1589) | UpdateLevels | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6828,7 +6828,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowPoint` · L1412–1428
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1412–1428](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1412-L1428)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1412–1428](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1412-L1428)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6847,7 +6847,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:563–563](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L563-L563) | ShowPoint | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:563–563](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L563-L563) | ShowPoint | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6937,7 +6937,7 @@ flowchart TD
 
 ### MethodDeclaration `ImportSession` · L1430–1453
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1430–1453](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1430-L1453)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1430–1453](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1430-L1453)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6956,7 +6956,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:440–440](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L440-L440) | ImportSession | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:440–440](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L440-L440) | ImportSession | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7051,7 +7051,7 @@ flowchart TD
 
 ### MethodDeclaration `ExportSession` · L1455–1462
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1455–1462](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1455-L1462)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1455–1462](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1455-L1462)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7070,7 +7070,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:441–441](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L441-L441) | ExportSession | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:441–441](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L441-L441) | ExportSession | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7119,7 +7119,7 @@ flowchart TD
 
 ### MethodDeclaration `ExportCsv` · L1464–1484
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1464–1484](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1464-L1484)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1464–1484](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1464-L1484)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7138,7 +7138,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:442–442](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L442-L442) | ExportCsv | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:442–442](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L442-L442) | ExportCsv | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7222,7 +7222,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Q` · L1468–1468
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1468–1468](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1468-L1468)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1468–1468](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1468-L1468)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7260,7 +7260,7 @@ flowchart TD
 
 ### MethodDeclaration `ExportOffsetBundle` · L1486–1508
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1486–1508](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1486-L1508)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1486–1508](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1486-L1508)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7280,7 +7280,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:493–493](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L493-L493) | ExportOffsetBundle | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:493–493](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L493-L493) | ExportOffsetBundle | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7355,7 +7355,7 @@ flowchart TD
 
 ### MethodDeclaration `ExportFinalOffsets` · L1510–1542
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1510–1542](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1510-L1542)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1510–1542](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1510-L1542)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7375,7 +7375,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L495-L495) | ExportFinalOffsets | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L495-L495) | ExportFinalOffsets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7490,7 +7490,7 @@ flowchart TD
 
 ### MethodDeclaration `ExportCurrentOffsetCsv` · L1544–1576
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1544–1576](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1544-L1576)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1544–1576](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1544-L1576)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7510,7 +7510,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:497–497](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L497-L497) | ExportCurrentOffsetCsv | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:497–497](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L497-L497) | ExportCurrentOffsetCsv | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7615,7 +7615,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateCurrentOffsetCsvSaveDialog` · L1578–1581
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1578–1581](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1578-L1581)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1578–1581](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1578-L1581)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7634,7 +7634,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1556–1556](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1556-L1556) | CreateCurrentOffsetCsvSaveDialog | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1556–1556](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1556-L1556) | CreateCurrentOffsetCsvSaveDialog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7662,7 +7662,7 @@ flowchart TD
 
 ### MethodDeclaration `ClearMeasurementReceipt` · L1583–1583
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1583–1583](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1583-L1583)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1583–1583](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1583-L1583)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7675,12 +7675,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:626–626](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L626-L626) | ClearMeasurementReceipt | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:760–760](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L760-L760) | ClearMeasurementReceipt | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:868–868](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L868-L868) | ClearMeasurementReceipt | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:998–998](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L998-L998) | ClearMeasurementReceipt | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1367–1367](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1367-L1367) | ClearMeasurementReceipt | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1446–1446](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1446-L1446) | ClearMeasurementReceipt | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:626–626](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L626-L626) | ClearMeasurementReceipt | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:760–760](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L760-L760) | ClearMeasurementReceipt | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:868–868](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L868-L868) | ClearMeasurementReceipt | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:998–998](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L998-L998) | ClearMeasurementReceipt | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1367–1367](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1367-L1367) | ClearMeasurementReceipt | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1446–1446](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1446-L1446) | ClearMeasurementReceipt | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -7693,7 +7693,7 @@ flowchart TD
 
 ### MethodDeclaration `Bundle` · L1585–1586
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1585–1586](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1585-L1586)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1585–1586](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1585-L1586)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7706,10 +7706,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:715–715](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L715-L715) | Bundle | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:972–972](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L972-L972) | Bundle | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1459–1459](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1459-L1459) | Bundle | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1641–1641](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1641-L1641) | Bundle | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:715–715](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L715-L715) | Bundle | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:972–972](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L972-L972) | Bundle | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1459–1459](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1459-L1459) | Bundle | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1641–1641](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1641-L1641) | Bundle | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7729,7 +7729,7 @@ flowchart TD
 
 ### MethodDeclaration `RestoreOptions` · L1587–1594
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1587–1594](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1587-L1594)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1587–1594](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1587-L1594)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7748,10 +7748,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:668–668](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L668-L668) | RestoreOptions | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:869–869](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L869-L869) | RestoreOptions | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:986–986](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L986-L986) | RestoreOptions | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1446–1446](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1446-L1446) | RestoreOptions | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:668–668](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L668-L668) | RestoreOptions | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:869–869](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L869-L869) | RestoreOptions | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:986–986](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L986-L986) | RestoreOptions | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1446–1446](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1446-L1446) | RestoreOptions | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7792,7 +7792,7 @@ flowchart TD
 
 ### MethodDeclaration `SessionPath` · L1595–1595
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1595–1595](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1595-L1595)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1595–1595](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1595-L1595)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7805,9 +7805,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:616–616](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L616-L616) | SessionPath | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:631–631](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L631-L631) | SessionPath | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1638–1638](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1638-L1638) | SessionPath | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:616–616](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L616-L616) | SessionPath | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:631–631](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L631-L631) | SessionPath | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1638–1638](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1638-L1638) | SessionPath | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7826,7 +7826,7 @@ flowchart TD
 
 ### MethodDeclaration `SessionPathFor` · L1596–1598
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1596–1598](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1596-L1598)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1596–1598](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1596-L1598)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7846,8 +7846,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:961–961](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L961-L961) | SessionPathFor | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1595–1595](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1595-L1595) | SessionPathFor | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:961–961](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L961-L961) | SessionPathFor | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1595–1595](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1595-L1595) | SessionPathFor | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7868,7 +7868,7 @@ flowchart TD
 
 ### MethodDeclaration `ArchiveCheckpoint` · L1599–1613
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1599–1613](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1599-L1613)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1599–1613](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1599-L1613)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7887,7 +7887,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:962–962](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L962-L962) | ArchiveCheckpoint | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:962–962](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L962-L962) | ArchiveCheckpoint | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7962,7 +7962,7 @@ flowchart TD
 
 ### MethodDeclaration `ArchiveOffsetDraft` · L1614–1624
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1614–1624](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1614-L1624)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1614–1624](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1614-L1624)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7982,7 +7982,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:656–656](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L656-L656) | ArchiveOffsetDraft | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:656–656](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L656-L656) | ArchiveOffsetDraft | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8043,7 +8043,7 @@ flowchart TD
 
 ### MethodDeclaration `FlushDueCheckpointAsync` · L1625–1634
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1625–1634](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1625-L1634)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1625–1634](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1625-L1634)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8062,9 +8062,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1085–1085](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1085-L1085) | FlushDueCheckpointAsync | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1099–1099](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1099-L1099) | FlushDueCheckpointAsync | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1629–1629](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1629-L1629) | FlushDueCheckpointAsync | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1085–1085](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1085-L1085) | FlushDueCheckpointAsync | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1099–1099](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1099-L1099) | FlushDueCheckpointAsync | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1629–1629](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1629-L1629) | FlushDueCheckpointAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8118,7 +8118,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveLocalSessionAsync` · L1635–1654
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1635–1654](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1635-L1654)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1635–1654](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1635-L1654)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8131,15 +8131,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:354–354](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L354-L354) | SaveLocalSessionAsync | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:597–597](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L597-L597) | SaveLocalSessionAsync | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:617–617](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L617-L617) | SaveLocalSessionAsync | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:726–726](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L726-L726) | SaveLocalSessionAsync | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:796–796](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L796-L796) | SaveLocalSessionAsync | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1038–1038](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1038-L1038) | SaveLocalSessionAsync | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1312–1312](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1312-L1312) | SaveLocalSessionAsync | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1358–1358](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1358-L1358) | SaveLocalSessionAsync | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1632–1632](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1632-L1632) | SaveLocalSessionAsync | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:354–354](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L354-L354) | SaveLocalSessionAsync | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:597–597](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L597-L597) | SaveLocalSessionAsync | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:617–617](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L617-L617) | SaveLocalSessionAsync | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:726–726](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L726-L726) | SaveLocalSessionAsync | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:796–796](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L796-L796) | SaveLocalSessionAsync | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1038–1038](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1038-L1038) | SaveLocalSessionAsync | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1312–1312](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1312-L1312) | SaveLocalSessionAsync | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1358–1358](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1358-L1358) | SaveLocalSessionAsync | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1632–1632](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1632-L1632) | SaveLocalSessionAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8216,7 +8216,7 @@ flowchart TD
 
 ### MethodDeclaration `SetProgress` · L1655–1660
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1655–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1655-L1660)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1655–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1655-L1660)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8238,22 +8238,22 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L121-L121) | SetProgress | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L130-L130) | SetProgress | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L138-L138) | SetProgress | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L331-L331) | SetProgress | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L355-L355) | SetProgress | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:402–402](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L402-L402) | SetProgress | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:567–567](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L567-L567) | SetProgress | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:598–598](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L598-L598) | SetProgress | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1037–1037](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1037-L1037) | SetProgress | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1050–1050](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1050-L1050) | SetProgress | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1055–1056](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1055-L1056) | SetProgress | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1312–1312](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1312-L1312) | SetProgress | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1358–1358](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1358-L1358) | SetProgress | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1389–1389](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1389-L1389) | SetProgress | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1645–1645](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1645-L1645) | SetProgress | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1652–1652](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1652-L1652) | SetProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L121-L121) | SetProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L130-L130) | SetProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L138-L138) | SetProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L331-L331) | SetProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L355-L355) | SetProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:402–402](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L402-L402) | SetProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:567–567](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L567-L567) | SetProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:598–598](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L598-L598) | SetProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1037–1037](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1037-L1037) | SetProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1050–1050](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1050-L1050) | SetProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1055–1056](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1055-L1056) | SetProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1312–1312](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1312-L1312) | SetProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1358–1358](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1358-L1358) | SetProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1389–1389](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1389-L1389) | SetProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1645–1645](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1645-L1645) | SetProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1652–1652](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1652-L1652) | SetProgress | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8288,7 +8288,7 @@ flowchart TD
 
 ### MethodDeclaration `YieldToPresentation` · L1661–1666
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1661–1666](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1661-L1666)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1661–1666](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1661-L1666)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8301,8 +8301,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:405–405](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L405-L405) | YieldToPresentation | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1645–1645](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1645-L1645) | YieldToPresentation | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:405–405](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L405-L405) | YieldToPresentation | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1645–1645](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1645-L1645) | YieldToPresentation | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8335,7 +8335,7 @@ flowchart TD
 
 ### MethodDeclaration `IsOffsetDraftRecoveryBlocked` · L1667–1668
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1667–1668](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1667-L1668)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1667–1668](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1667-L1668)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8354,10 +8354,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:616–616](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L616-L616) | IsOffsetDraftRecoveryBlocked | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:658–658](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L658-L658) | IsOffsetDraftRecoveryBlocked | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:669–669](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L669-L669) | IsOffsetDraftRecoveryBlocked | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1638–1638](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1638-L1638) | IsOffsetDraftRecoveryBlocked | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:616–616](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L616-L616) | IsOffsetDraftRecoveryBlocked | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:658–658](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L658-L658) | IsOffsetDraftRecoveryBlocked | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:669–669](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L669-L669) | IsOffsetDraftRecoveryBlocked | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1638–1638](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1638-L1638) | IsOffsetDraftRecoveryBlocked | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8377,7 +8377,7 @@ flowchart TD
 
 ### FieldDeclaration `JsonOptions` · L1669–1669
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1669–1669](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1669-L1669)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1669–1669](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1669-L1669)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8406,7 +8406,7 @@ flowchart TD
 
 ### FieldDeclaration `CheckpointJsonOptions` · L1672–1672
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1672–1672](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1672-L1672)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1672–1672](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1672-L1672)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8435,7 +8435,7 @@ flowchart TD
 
 ### MethodDeclaration `PublishProgress` · L1676–1687
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1676–1687](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1676-L1687)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1676–1687](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1676-L1687)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8455,9 +8455,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1051–1052](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1051-L1052) | PublishProgress | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1056–1056](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1056-L1056) | PublishProgress | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1082–1083](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1082-L1083) | PublishProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1051–1052](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1051-L1052) | PublishProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1056–1056](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1056-L1056) | PublishProgress | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1082–1083](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1082-L1083) | PublishProgress | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8497,7 +8497,7 @@ flowchart TD
 
 ### MethodDeclaration `Publish` · L1689–1865
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1689–1865](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1689-L1865)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1689–1865](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1689-L1865)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8516,28 +8516,28 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L104-L104) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L139-L139) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L162-L162) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L246-L246) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:293–293](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L293-L293) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:313–313](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L313-L313) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:319–319](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L319-L319) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:327–327](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L327-L327) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:329–329](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L329-L329) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L356-L356) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:419–419](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L419-L419) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:601–601](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L601-L601) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:619–619](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L619-L619) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1038–1038](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1038-L1038) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1065–1065](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1065-L1065) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1077–1077](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1077-L1077) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1105–1105](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1105-L1105) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1312–1312](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1312-L1312) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1358–1358](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1358-L1358) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1389–1389](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1389-L1389) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1659–1659](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1659-L1659) | Publish | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1686–1686](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1686-L1686) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L104-L104) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L139-L139) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L162-L162) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L246-L246) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:293–293](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L293-L293) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:313–313](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L313-L313) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:319–319](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L319-L319) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:327–327](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L327-L327) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:329–329](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L329-L329) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L356-L356) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:419–419](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L419-L419) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:601–601](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L601-L601) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:619–619](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L619-L619) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1038–1038](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1038-L1038) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1065–1065](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1065-L1065) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1077–1077](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1077-L1077) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1105–1105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1105-L1105) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1312–1312](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1312-L1312) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1358–1358](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1358-L1358) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1389–1389](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1389-L1389) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1659–1659](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1659-L1659) | Publish | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1686–1686](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1686-L1686) | Publish | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9086,7 +9086,7 @@ flowchart TD
 
 ### MethodDeclaration `TraceObserverFailure` · L1866–1870
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1866–1870](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1866-L1870)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1866–1870](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1866-L1870)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9106,10 +9106,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:603–603](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L603-L603) | TraceObserverFailure | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1381–1381](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1381-L1381) | TraceObserverFailure | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1383–1383](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1383-L1383) | TraceObserverFailure | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1864–1864](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1864-L1864) | TraceObserverFailure | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:603–603](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L603-L603) | TraceObserverFailure | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1381–1381](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1381-L1381) | TraceObserverFailure | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1383–1383](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1383-L1383) | TraceObserverFailure | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1864–1864](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1864-L1864) | TraceObserverFailure | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9140,7 +9140,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadCommonReviewLevels` · L1871–1876
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1871–1876](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1871-L1876)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1871–1876](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1871-L1876)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9153,7 +9153,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1692–1692](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1692-L1692) | ReadCommonReviewLevels | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1692–1692](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1692-L1692) | ReadCommonReviewLevels | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9190,7 +9190,7 @@ flowchart TD
 
 ### MethodDeclaration `OnUi` · L1877–1881
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1877–1881](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1877-L1881)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1877–1881](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1877-L1881)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9209,10 +9209,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:172–175](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L172-L175) | OnUi | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1039–1054](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1039-L1054) | OnUi | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1055–1056](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1055-L1056) | OnUi | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1057–1066](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1057-L1066) | OnUi | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:172–175](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L172-L175) | OnUi | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1039–1054](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1039-L1054) | OnUi | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1055–1056](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1055-L1056) | OnUi | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:1057–1066](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1057-L1066) | OnUi | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9249,7 +9249,7 @@ flowchart TD
 
 ### MethodDeclaration `DefaultChooseFile` · L1882–1888
 
-[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1882–1888](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1882-L1888)
+[Drilling.UI/Menu/Menus/CManualInspectionController.cs:1882–1888](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1882-L1888)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

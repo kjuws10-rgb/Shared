@@ -1,13 +1,13 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/Views/CManualInspectionScatterControl.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/Views/CManualInspectionScatterControl.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs">Git 원본</a></p><h1>Drilling.UI/Views/CManualInspectionScatterControl.cs</h1>
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/Views/CManualInspectionScatterControl.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/Views/CManualInspectionScatterControl.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs">Git 원본</a></p><h1>Drilling.UI/Views/CManualInspectionScatterControl.cs</h1>
 <table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
-<tr><td>원본 Commit</td><td>1ae1e0ec14397888be6f3d084c575f7c210c34af</td></tr>
+<tr><td>원본 Commit</td><td>c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9</td></tr>
 <tr><td>원본 SHA256</td><td>b235410900c61e3361ecd10ca5804c636a2a4a1c2aef270980c10c72630b4655</td></tr>
 <tr><td>파일 분류</td><td>code</td></tr>
 <tr><td>원본 크기/행</td><td>31,920 bytes / 532 physical lines</td></tr>
 <tr><td>인코딩</td><td>utf-8-sig</td></tr>
 <tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
-<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs">고정 Commit 원본</a></td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs">고정 Commit 원본</a></td></tr>
 </tbody></table>
 <h2>파일의 역할과 읽는 순서</h2>
 <p>WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트와 코드 비하인드, RootView의 조립 경로를 함께 추적합니다.</p>
@@ -145,7 +145,7 @@
 </tbody></table>
 <h2>멤버별 상세 계약·호출·처리 해설</h2>
 <h3 id="L13">PropertyDeclaration <code>Total</code> · L13–13</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L13-L13">Drilling.UI/Views/CManualInspectionScatterControl.cs:13–13</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L13-L13">Drilling.UI/Views/CManualInspectionScatterControl.cs:13–13</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Views.CManualInspectionScatterMetrics.Total</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -155,7 +155,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L13">GetAccessorDeclaration <code>get_Total</code> · L13–13</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L13-L13">Drilling.UI/Views/CManualInspectionScatterControl.cs:13–13</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L13-L13">Drilling.UI/Views/CManualInspectionScatterControl.cs:13–13</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Views.CManualInspectionScatterMetrics.Total.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -165,7 +165,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L13">InitAccessorDeclaration <code>set_Total</code> · L13–13</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L13-L13">Drilling.UI/Views/CManualInspectionScatterControl.cs:13–13</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L13-L13">Drilling.UI/Views/CManualInspectionScatterControl.cs:13–13</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterMetrics.Total.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -179,7 +179,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L14">PropertyDeclaration <code>Count</code> · L14–14</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L14-L14">Drilling.UI/Views/CManualInspectionScatterControl.cs:14–14</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L14-L14">Drilling.UI/Views/CManualInspectionScatterControl.cs:14–14</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Views.CManualInspectionScatterMetrics.Count</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -189,7 +189,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L14">GetAccessorDeclaration <code>get_Count</code> · L14–14</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L14-L14">Drilling.UI/Views/CManualInspectionScatterControl.cs:14–14</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L14-L14">Drilling.UI/Views/CManualInspectionScatterControl.cs:14–14</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Views.CManualInspectionScatterMetrics.Count.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -199,7 +199,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L14">InitAccessorDeclaration <code>set_Count</code> · L14–14</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L14-L14">Drilling.UI/Views/CManualInspectionScatterControl.cs:14–14</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L14-L14">Drilling.UI/Views/CManualInspectionScatterControl.cs:14–14</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterMetrics.Count.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -213,7 +213,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L15">PropertyDeclaration <code>ProxyCount</code> · L15–15</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L15-L15">Drilling.UI/Views/CManualInspectionScatterControl.cs:15–15</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L15-L15">Drilling.UI/Views/CManualInspectionScatterControl.cs:15–15</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Views.CManualInspectionScatterMetrics.ProxyCount</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -223,7 +223,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L15">GetAccessorDeclaration <code>get_ProxyCount</code> · L15–15</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L15-L15">Drilling.UI/Views/CManualInspectionScatterControl.cs:15–15</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L15-L15">Drilling.UI/Views/CManualInspectionScatterControl.cs:15–15</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Views.CManualInspectionScatterMetrics.ProxyCount.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -233,7 +233,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L15">InitAccessorDeclaration <code>set_ProxyCount</code> · L15–15</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L15-L15">Drilling.UI/Views/CManualInspectionScatterControl.cs:15–15</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L15-L15">Drilling.UI/Views/CManualInspectionScatterControl.cs:15–15</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterMetrics.ProxyCount.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -247,7 +247,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L16">PropertyDeclaration <code>CorrectionBasedCount</code> · L16–16</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L16-L16">Drilling.UI/Views/CManualInspectionScatterControl.cs:16–16</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L16-L16">Drilling.UI/Views/CManualInspectionScatterControl.cs:16–16</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Views.CManualInspectionScatterMetrics.CorrectionBasedCount</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -257,7 +257,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L16">GetAccessorDeclaration <code>get_CorrectionBasedCount</code> · L16–16</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L16-L16">Drilling.UI/Views/CManualInspectionScatterControl.cs:16–16</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L16-L16">Drilling.UI/Views/CManualInspectionScatterControl.cs:16–16</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Views.CManualInspectionScatterMetrics.CorrectionBasedCount.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -267,7 +267,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L16">InitAccessorDeclaration <code>set_CorrectionBasedCount</code> · L16–16</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L16-L16">Drilling.UI/Views/CManualInspectionScatterControl.cs:16–16</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L16-L16">Drilling.UI/Views/CManualInspectionScatterControl.cs:16–16</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterMetrics.CorrectionBasedCount.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -281,7 +281,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L17">PropertyDeclaration <code>Masked</code> · L17–17</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L17-L17">Drilling.UI/Views/CManualInspectionScatterControl.cs:17–17</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L17-L17">Drilling.UI/Views/CManualInspectionScatterControl.cs:17–17</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Views.CManualInspectionScatterMetrics.Masked</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -291,7 +291,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L17">GetAccessorDeclaration <code>get_Masked</code> · L17–17</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L17-L17">Drilling.UI/Views/CManualInspectionScatterControl.cs:17–17</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L17-L17">Drilling.UI/Views/CManualInspectionScatterControl.cs:17–17</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Views.CManualInspectionScatterMetrics.Masked.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -301,7 +301,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L17">InitAccessorDeclaration <code>set_Masked</code> · L17–17</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L17-L17">Drilling.UI/Views/CManualInspectionScatterControl.cs:17–17</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L17-L17">Drilling.UI/Views/CManualInspectionScatterControl.cs:17–17</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterMetrics.Masked.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -315,7 +315,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L18">PropertyDeclaration <code>Unmeasured</code> · L18–18</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L18-L18">Drilling.UI/Views/CManualInspectionScatterControl.cs:18–18</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L18-L18">Drilling.UI/Views/CManualInspectionScatterControl.cs:18–18</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Views.CManualInspectionScatterMetrics.Unmeasured</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -325,7 +325,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L18">GetAccessorDeclaration <code>get_Unmeasured</code> · L18–18</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L18-L18">Drilling.UI/Views/CManualInspectionScatterControl.cs:18–18</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L18-L18">Drilling.UI/Views/CManualInspectionScatterControl.cs:18–18</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Views.CManualInspectionScatterMetrics.Unmeasured.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -335,7 +335,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L18">InitAccessorDeclaration <code>set_Unmeasured</code> · L18–18</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L18-L18">Drilling.UI/Views/CManualInspectionScatterControl.cs:18–18</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L18-L18">Drilling.UI/Views/CManualInspectionScatterControl.cs:18–18</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterMetrics.Unmeasured.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -349,7 +349,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L19">PropertyDeclaration <code>Errors</code> · L19–19</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L19-L19">Drilling.UI/Views/CManualInspectionScatterControl.cs:19–19</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L19-L19">Drilling.UI/Views/CManualInspectionScatterControl.cs:19–19</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Views.CManualInspectionScatterMetrics.Errors</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -359,7 +359,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L19">GetAccessorDeclaration <code>get_Errors</code> · L19–19</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L19-L19">Drilling.UI/Views/CManualInspectionScatterControl.cs:19–19</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L19-L19">Drilling.UI/Views/CManualInspectionScatterControl.cs:19–19</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Views.CManualInspectionScatterMetrics.Errors.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -369,7 +369,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L19">InitAccessorDeclaration <code>set_Errors</code> · L19–19</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L19-L19">Drilling.UI/Views/CManualInspectionScatterControl.cs:19–19</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L19-L19">Drilling.UI/Views/CManualInspectionScatterControl.cs:19–19</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterMetrics.Errors.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -383,7 +383,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L20">PropertyDeclaration <code>Invalid</code> · L20–20</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L20-L20">Drilling.UI/Views/CManualInspectionScatterControl.cs:20–20</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L20-L20">Drilling.UI/Views/CManualInspectionScatterControl.cs:20–20</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Views.CManualInspectionScatterMetrics.Invalid</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -393,7 +393,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L20">GetAccessorDeclaration <code>get_Invalid</code> · L20–20</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L20-L20">Drilling.UI/Views/CManualInspectionScatterControl.cs:20–20</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L20-L20">Drilling.UI/Views/CManualInspectionScatterControl.cs:20–20</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Views.CManualInspectionScatterMetrics.Invalid.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -403,7 +403,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L20">InitAccessorDeclaration <code>set_Invalid</code> · L20–20</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L20-L20">Drilling.UI/Views/CManualInspectionScatterControl.cs:20–20</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L20-L20">Drilling.UI/Views/CManualInspectionScatterControl.cs:20–20</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterMetrics.Invalid.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -417,7 +417,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L21">PropertyDeclaration <code>MeanX</code> · L21–21</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L21-L21">Drilling.UI/Views/CManualInspectionScatterControl.cs:21–21</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L21-L21">Drilling.UI/Views/CManualInspectionScatterControl.cs:21–21</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double? Drilling.UI.Views.CManualInspectionScatterMetrics.MeanX</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -427,7 +427,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L21">GetAccessorDeclaration <code>get_MeanX</code> · L21–21</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L21-L21">Drilling.UI/Views/CManualInspectionScatterControl.cs:21–21</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L21-L21">Drilling.UI/Views/CManualInspectionScatterControl.cs:21–21</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double? Drilling.UI.Views.CManualInspectionScatterMetrics.MeanX.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -437,7 +437,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L21">InitAccessorDeclaration <code>set_MeanX</code> · L21–21</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L21-L21">Drilling.UI/Views/CManualInspectionScatterControl.cs:21–21</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L21-L21">Drilling.UI/Views/CManualInspectionScatterControl.cs:21–21</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterMetrics.MeanX.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -451,7 +451,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L22">PropertyDeclaration <code>MeanY</code> · L22–22</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L22-L22">Drilling.UI/Views/CManualInspectionScatterControl.cs:22–22</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L22-L22">Drilling.UI/Views/CManualInspectionScatterControl.cs:22–22</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double? Drilling.UI.Views.CManualInspectionScatterMetrics.MeanY</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -461,7 +461,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L22">GetAccessorDeclaration <code>get_MeanY</code> · L22–22</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L22-L22">Drilling.UI/Views/CManualInspectionScatterControl.cs:22–22</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L22-L22">Drilling.UI/Views/CManualInspectionScatterControl.cs:22–22</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double? Drilling.UI.Views.CManualInspectionScatterMetrics.MeanY.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -471,7 +471,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L22">InitAccessorDeclaration <code>set_MeanY</code> · L22–22</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L22-L22">Drilling.UI/Views/CManualInspectionScatterControl.cs:22–22</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L22-L22">Drilling.UI/Views/CManualInspectionScatterControl.cs:22–22</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterMetrics.MeanY.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -485,7 +485,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L23">PropertyDeclaration <code>SigmaX</code> · L23–23</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L23-L23">Drilling.UI/Views/CManualInspectionScatterControl.cs:23–23</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L23-L23">Drilling.UI/Views/CManualInspectionScatterControl.cs:23–23</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double? Drilling.UI.Views.CManualInspectionScatterMetrics.SigmaX</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -495,7 +495,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L23">GetAccessorDeclaration <code>get_SigmaX</code> · L23–23</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L23-L23">Drilling.UI/Views/CManualInspectionScatterControl.cs:23–23</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L23-L23">Drilling.UI/Views/CManualInspectionScatterControl.cs:23–23</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double? Drilling.UI.Views.CManualInspectionScatterMetrics.SigmaX.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -505,7 +505,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L23">InitAccessorDeclaration <code>set_SigmaX</code> · L23–23</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L23-L23">Drilling.UI/Views/CManualInspectionScatterControl.cs:23–23</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L23-L23">Drilling.UI/Views/CManualInspectionScatterControl.cs:23–23</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterMetrics.SigmaX.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -519,7 +519,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L24">PropertyDeclaration <code>SigmaY</code> · L24–24</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L24-L24">Drilling.UI/Views/CManualInspectionScatterControl.cs:24–24</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L24-L24">Drilling.UI/Views/CManualInspectionScatterControl.cs:24–24</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double? Drilling.UI.Views.CManualInspectionScatterMetrics.SigmaY</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -529,7 +529,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L24">GetAccessorDeclaration <code>get_SigmaY</code> · L24–24</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L24-L24">Drilling.UI/Views/CManualInspectionScatterControl.cs:24–24</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L24-L24">Drilling.UI/Views/CManualInspectionScatterControl.cs:24–24</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double? Drilling.UI.Views.CManualInspectionScatterMetrics.SigmaY.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -539,7 +539,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L24">InitAccessorDeclaration <code>set_SigmaY</code> · L24–24</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L24-L24">Drilling.UI/Views/CManualInspectionScatterControl.cs:24–24</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L24-L24">Drilling.UI/Views/CManualInspectionScatterControl.cs:24–24</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterMetrics.SigmaY.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -553,7 +553,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L25">PropertyDeclaration <code>MaximumVector</code> · L25–25</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L25-L25">Drilling.UI/Views/CManualInspectionScatterControl.cs:25–25</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L25-L25">Drilling.UI/Views/CManualInspectionScatterControl.cs:25–25</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double? Drilling.UI.Views.CManualInspectionScatterMetrics.MaximumVector</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -563,7 +563,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L25">GetAccessorDeclaration <code>get_MaximumVector</code> · L25–25</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L25-L25">Drilling.UI/Views/CManualInspectionScatterControl.cs:25–25</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L25-L25">Drilling.UI/Views/CManualInspectionScatterControl.cs:25–25</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double? Drilling.UI.Views.CManualInspectionScatterMetrics.MaximumVector.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -573,7 +573,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L25">InitAccessorDeclaration <code>set_MaximumVector</code> · L25–25</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L25-L25">Drilling.UI/Views/CManualInspectionScatterControl.cs:25–25</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L25-L25">Drilling.UI/Views/CManualInspectionScatterControl.cs:25–25</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterMetrics.MaximumVector.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -587,7 +587,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L26">PropertyDeclaration <code>ValidPoints</code> · L26–26</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L26-L26">Drilling.UI/Views/CManualInspectionScatterControl.cs:26–26</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L26-L26">Drilling.UI/Views/CManualInspectionScatterControl.cs:26–26</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt; Drilling.UI.Views.CManualInspectionScatterMetrics.ValidPoints</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -597,7 +597,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L26">GetAccessorDeclaration <code>get_ValidPoints</code> · L26–26</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L26-L26">Drilling.UI/Views/CManualInspectionScatterControl.cs:26–26</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L26-L26">Drilling.UI/Views/CManualInspectionScatterControl.cs:26–26</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt; Drilling.UI.Views.CManualInspectionScatterMetrics.ValidPoints.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -607,7 +607,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L26">InitAccessorDeclaration <code>set_ValidPoints</code> · L26–26</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L26-L26">Drilling.UI/Views/CManualInspectionScatterControl.cs:26–26</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L26-L26">Drilling.UI/Views/CManualInspectionScatterControl.cs:26–26</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterMetrics.ValidPoints.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -621,7 +621,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L28">MethodDeclaration <code>Calculate</code> · L28–74</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L28-L74">Drilling.UI/Views/CManualInspectionScatterControl.cs:28–74</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L28-L74">Drilling.UI/Views/CManualInspectionScatterControl.cs:28–74</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Views.CManualInspectionScatterMetrics Drilling.UI.Views.CManualInspectionScatterMetrics.Calculate(System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -634,9 +634,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L165-L165">Drilling.UI/Views/CManualInspectionScatterControl.cs:165–165</a></td><td>CManualInspectionScatterMetrics.Calculate</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionView.xaml.cs#L682-L682">Drilling.UI/Views/CManualInspectionView.xaml.cs:682–682</a></td><td>CManualInspectionScatterMetrics.Calculate</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L80-L80">tests/ManualInspection/UiHarness/CoverageCompactCases.cs:80–80</a></td><td>CManualInspectionScatterMetrics.Calculate</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L165-L165">Drilling.UI/Views/CManualInspectionScatterControl.cs:165–165</a></td><td>CManualInspectionScatterMetrics.Calculate</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionView.xaml.cs#L682-L682">Drilling.UI/Views/CManualInspectionView.xaml.cs:682–682</a></td><td>CManualInspectionScatterMetrics.Calculate</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L80-L80">tests/ManualInspection/UiHarness/CoverageCompactCases.cs:80–80</a></td><td>CManualInspectionScatterMetrics.Calculate</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -810,7 +810,7 @@
  N14 --&gt;|포함| N16</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L80">FieldDeclaration <code>_points</code> · L80–80</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L80-L80">Drilling.UI/Views/CManualInspectionScatterControl.cs:80–80</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L80-L80">Drilling.UI/Views/CManualInspectionScatterControl.cs:80–80</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt; Drilling.UI.Views.CManualInspectionScatterControl._points</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -824,7 +824,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L81">FieldDeclaration <code>_selected</code> · L81–81</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L81-L81">Drilling.UI/Views/CManualInspectionScatterControl.cs:81–81</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L81-L81">Drilling.UI/Views/CManualInspectionScatterControl.cs:81–81</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.HashSet&lt;string&gt; Drilling.UI.Views.CManualInspectionScatterControl._selected</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -843,7 +843,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L82">FieldDeclaration <code>_hits</code> · L82–82</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L82-L82">Drilling.UI/Views/CManualInspectionScatterControl.cs:82–82</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L82-L82">Drilling.UI/Views/CManualInspectionScatterControl.cs:82–82</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.List&lt;(string Key, Point Point)&gt; Drilling.UI.Views.CManualInspectionScatterControl._hits</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -857,7 +857,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L83">FieldDeclaration <code>_hitBuckets</code> · L83–83</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L83-L83">Drilling.UI/Views/CManualInspectionScatterControl.cs:83–83</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L83-L83">Drilling.UI/Views/CManualInspectionScatterControl.cs:83–83</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.Dictionary&lt;(int X, int Y), System.Collections.Generic.List&lt;int&gt;&gt; Drilling.UI.Views.CManualInspectionScatterControl._hitBuckets</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -871,7 +871,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L84">FieldDeclaration <code>_pointByKey</code> · L84–84</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L84-L84">Drilling.UI/Views/CManualInspectionScatterControl.cs:84–84</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L84-L84">Drilling.UI/Views/CManualInspectionScatterControl.cs:84–84</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.UI.Views.CManualInspectionUiPoint&gt; Drilling.UI.Views.CManualInspectionScatterControl._pointByKey</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -890,7 +890,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L85">FieldDeclaration <code>_columnCountByCell</code> · L85–85</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L85-L85">Drilling.UI/Views/CManualInspectionScatterControl.cs:85–85</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L85-L85">Drilling.UI/Views/CManualInspectionScatterControl.cs:85–85</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.Dictionary&lt;int, int&gt; Drilling.UI.Views.CManualInspectionScatterControl._columnCountByCell</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -904,7 +904,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L86">FieldDeclaration <code>_tip</code> · L86–86</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L86-L86">Drilling.UI/Views/CManualInspectionScatterControl.cs:86–86</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L86-L86">Drilling.UI/Views/CManualInspectionScatterControl.cs:86–86</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>ToolTip Drilling.UI.Views.CManualInspectionScatterControl._tip</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -924,7 +924,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L87">FieldDeclaration <code>_hoverKey</code> · L87–87</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L87-L87">Drilling.UI/Views/CManualInspectionScatterControl.cs:87–87</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L87-L87">Drilling.UI/Views/CManualInspectionScatterControl.cs:87–87</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string? Drilling.UI.Views.CManualInspectionScatterControl._hoverKey</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -934,7 +934,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L88">FieldDeclaration <code>_hoverSignature</code> · L88–88</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L88-L88">Drilling.UI/Views/CManualInspectionScatterControl.cs:88–88</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L88-L88">Drilling.UI/Views/CManualInspectionScatterControl.cs:88–88</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Views.CManualInspectionScatterControl._hoverSignature</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -948,7 +948,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L89">FieldDeclaration <code>_cycleCluster</code> · L89–89</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L89-L89">Drilling.UI/Views/CManualInspectionScatterControl.cs:89–89</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L89-L89">Drilling.UI/Views/CManualInspectionScatterControl.cs:89–89</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Views.CManualInspectionScatterControl._cycleCluster</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -962,7 +962,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L90">FieldDeclaration <code>_cycleIndex</code> · L90–90</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L90-L90">Drilling.UI/Views/CManualInspectionScatterControl.cs:90–90</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L90-L90">Drilling.UI/Views/CManualInspectionScatterControl.cs:90–90</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Views.CManualInspectionScatterControl._cycleIndex</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -972,7 +972,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L91">FieldDeclaration <code>_byHead</code> · L91–91</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L91-L91">Drilling.UI/Views/CManualInspectionScatterControl.cs:91–91</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L91-L91">Drilling.UI/Views/CManualInspectionScatterControl.cs:91–91</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Views.CManualInspectionScatterControl._byHead</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -982,7 +982,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L92">FieldDeclaration <code>_toleranceX</code> · L92–92</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L92-L92">Drilling.UI/Views/CManualInspectionScatterControl.cs:92–92</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L92-L92">Drilling.UI/Views/CManualInspectionScatterControl.cs:92–92</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.UI.Views.CManualInspectionScatterControl._toleranceX</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -996,7 +996,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L93">FieldDeclaration <code>_toleranceY</code> · L93–93</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L93-L93">Drilling.UI/Views/CManualInspectionScatterControl.cs:93–93</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L93-L93">Drilling.UI/Views/CManualInspectionScatterControl.cs:93–93</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.UI.Views.CManualInspectionScatterControl._toleranceY</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1010,7 +1010,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L94">FieldDeclaration <code>_dataKind</code> · L94–94</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L94-L94">Drilling.UI/Views/CManualInspectionScatterControl.cs:94–94</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L94-L94">Drilling.UI/Views/CManualInspectionScatterControl.cs:94–94</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Views.CManualInspectionScatterControl._dataKind</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1024,7 +1024,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L95">PropertyDeclaration <code>IsOffsetData</code> · L95–95</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L95-L95">Drilling.UI/Views/CManualInspectionScatterControl.cs:95–95</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L95-L95">Drilling.UI/Views/CManualInspectionScatterControl.cs:95–95</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Views.CManualInspectionScatterControl.IsOffsetData</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1034,7 +1034,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L96">FieldDeclaration <code>_emptyText</code> · L96–96</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L96-L96">Drilling.UI/Views/CManualInspectionScatterControl.cs:96–96</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L96-L96">Drilling.UI/Views/CManualInspectionScatterControl.cs:96–96</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Views.CManualInspectionScatterControl._emptyText</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1048,7 +1048,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L97">FieldDeclaration <code>_autoScale</code> · L97–97</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L97-L97">Drilling.UI/Views/CManualInspectionScatterControl.cs:97–97</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L97-L97">Drilling.UI/Views/CManualInspectionScatterControl.cs:97–97</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Views.CManualInspectionScatterControl._autoScale</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1062,7 +1062,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L98">FieldDeclaration <code>_halfRange</code> · L98–98</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L98-L98">Drilling.UI/Views/CManualInspectionScatterControl.cs:98–98</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L98-L98">Drilling.UI/Views/CManualInspectionScatterControl.cs:98–98</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.UI.Views.CManualInspectionScatterControl._halfRange</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1076,7 +1076,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L99">FieldDeclaration <code>_referenceHalfRange</code> · L99–99</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L99-L99">Drilling.UI/Views/CManualInspectionScatterControl.cs:99–99</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L99-L99">Drilling.UI/Views/CManualInspectionScatterControl.cs:99–99</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.UI.Views.CManualInspectionScatterControl._referenceHalfRange</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1090,7 +1090,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L100">FieldDeclaration <code>_gridUnitUm</code> · L100–100</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L100-L100">Drilling.UI/Views/CManualInspectionScatterControl.cs:100–100</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L100-L100">Drilling.UI/Views/CManualInspectionScatterControl.cs:100–100</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double? Drilling.UI.Views.CManualInspectionScatterControl._gridUnitUm</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1100,7 +1100,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L101">FieldDeclaration <code>_centerX</code> · L101–101</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L101-L101">Drilling.UI/Views/CManualInspectionScatterControl.cs:101–101</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L101-L101">Drilling.UI/Views/CManualInspectionScatterControl.cs:101–101</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.UI.Views.CManualInspectionScatterControl._centerX</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1110,7 +1110,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L101">FieldDeclaration <code>_centerY</code> · L101–101</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L101-L101">Drilling.UI/Views/CManualInspectionScatterControl.cs:101–101</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L101-L101">Drilling.UI/Views/CManualInspectionScatterControl.cs:101–101</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.UI.Views.CManualInspectionScatterControl._centerY</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1120,7 +1120,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L102">FieldDeclaration <code>_displayValuesInMm</code> · L102–102</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L102-L102">Drilling.UI/Views/CManualInspectionScatterControl.cs:102–102</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L102-L102">Drilling.UI/Views/CManualInspectionScatterControl.cs:102–102</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Views.CManualInspectionScatterControl._displayValuesInMm</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1130,7 +1130,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L103">FieldDeclaration <code>_plotBounds</code> · L103–103</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L103-L103">Drilling.UI/Views/CManualInspectionScatterControl.cs:103–103</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L103-L103">Drilling.UI/Views/CManualInspectionScatterControl.cs:103–103</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Rect Drilling.UI.Views.CManualInspectionScatterControl._plotBounds</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1140,7 +1140,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L104">FieldDeclaration <code>_focusKey</code> · L104–104</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L104-L104">Drilling.UI/Views/CManualInspectionScatterControl.cs:104–104</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L104-L104">Drilling.UI/Views/CManualInspectionScatterControl.cs:104–104</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string? Drilling.UI.Views.CManualInspectionScatterControl._focusKey</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1150,7 +1150,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L105">FieldDeclaration <code>_contextIdentity</code> · L105–105</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L105-L105">Drilling.UI/Views/CManualInspectionScatterControl.cs:105–105</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L105-L105">Drilling.UI/Views/CManualInspectionScatterControl.cs:105–105</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Views.CManualInspectionScatterControl._contextIdentity</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1164,7 +1164,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L105">FieldDeclaration <code>_scopeIdentity</code> · L105–105</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L105-L105">Drilling.UI/Views/CManualInspectionScatterControl.cs:105–105</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L105-L105">Drilling.UI/Views/CManualInspectionScatterControl.cs:105–105</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Views.CManualInspectionScatterControl._scopeIdentity</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1178,7 +1178,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L107">FieldDeclaration <code>_selectionBeforeClick</code> · L107–107</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L107-L107">Drilling.UI/Views/CManualInspectionScatterControl.cs:107–107</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L107-L107">Drilling.UI/Views/CManualInspectionScatterControl.cs:107–107</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Views.CManualInspectionScatterControl.ClickSelection? Drilling.UI.Views.CManualInspectionScatterControl._selectionBeforeClick</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1188,7 +1188,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L108">FieldDeclaration <code>_selectionDispatching</code> · L108–108</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L108-L108">Drilling.UI/Views/CManualInspectionScatterControl.cs:108–108</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L108-L108">Drilling.UI/Views/CManualInspectionScatterControl.cs:108–108</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Views.CManualInspectionScatterControl._selectionDispatching</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1198,7 +1198,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L109">EventFieldDeclaration <code>SelectionRequested</code> · L109–109</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L109-L109">Drilling.UI/Views/CManualInspectionScatterControl.cs:109–109</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L109-L109">Drilling.UI/Views/CManualInspectionScatterControl.cs:109–109</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.EventHandler&lt;Drilling.UI.Views.CManualInspectionSelectionEventArgs&gt;? Drilling.UI.Views.CManualInspectionScatterControl.SelectionRequested</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, event</td></tr>
@@ -1208,7 +1208,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L110">EventFieldDeclaration <code>ViewChanged</code> · L110–110</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L110-L110">Drilling.UI/Views/CManualInspectionScatterControl.cs:110–110</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L110-L110">Drilling.UI/Views/CManualInspectionScatterControl.cs:110–110</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.EventHandler? Drilling.UI.Views.CManualInspectionScatterControl.ViewChanged</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, event</td></tr>
@@ -1218,7 +1218,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L111">PropertyDeclaration <code>Metrics</code> · L111–111</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L111-L111">Drilling.UI/Views/CManualInspectionScatterControl.cs:111–111</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L111-L111">Drilling.UI/Views/CManualInspectionScatterControl.cs:111–111</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Views.CManualInspectionScatterMetrics Drilling.UI.Views.CManualInspectionScatterControl.Metrics</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1236,7 +1236,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L111">GetAccessorDeclaration <code>get_Metrics</code> · L111–111</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L111-L111">Drilling.UI/Views/CManualInspectionScatterControl.cs:111–111</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L111-L111">Drilling.UI/Views/CManualInspectionScatterControl.cs:111–111</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Views.CManualInspectionScatterMetrics Drilling.UI.Views.CManualInspectionScatterControl.Metrics.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -1246,7 +1246,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L111">SetAccessorDeclaration <code>set_Metrics</code> · L111–111</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L111-L111">Drilling.UI/Views/CManualInspectionScatterControl.cs:111–111</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L111-L111">Drilling.UI/Views/CManualInspectionScatterControl.cs:111–111</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterControl.Metrics.set</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, set</td></tr>
@@ -1260,7 +1260,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L112">PropertyDeclaration <code>DataKind</code> · L112–112</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L112-L112">Drilling.UI/Views/CManualInspectionScatterControl.cs:112–112</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L112-L112">Drilling.UI/Views/CManualInspectionScatterControl.cs:112–112</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Views.CManualInspectionScatterControl.DataKind</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1270,7 +1270,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L113">PropertyDeclaration <code>IsAutoScale</code> · L113–113</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L113-L113">Drilling.UI/Views/CManualInspectionScatterControl.cs:113–113</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L113-L113">Drilling.UI/Views/CManualInspectionScatterControl.cs:113–113</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Views.CManualInspectionScatterControl.IsAutoScale</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1280,7 +1280,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L114">PropertyDeclaration <code>Zoom</code> · L114–114</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L114-L114">Drilling.UI/Views/CManualInspectionScatterControl.cs:114–114</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L114-L114">Drilling.UI/Views/CManualInspectionScatterControl.cs:114–114</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.UI.Views.CManualInspectionScatterControl.Zoom</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1290,7 +1290,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L115">PropertyDeclaration <code>MinXUm</code> · L115–115</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L115-L115">Drilling.UI/Views/CManualInspectionScatterControl.cs:115–115</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L115-L115">Drilling.UI/Views/CManualInspectionScatterControl.cs:115–115</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.UI.Views.CManualInspectionScatterControl.MinXUm</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1300,7 +1300,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L116">PropertyDeclaration <code>MaxXUm</code> · L116–116</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L116-L116">Drilling.UI/Views/CManualInspectionScatterControl.cs:116–116</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L116-L116">Drilling.UI/Views/CManualInspectionScatterControl.cs:116–116</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.UI.Views.CManualInspectionScatterControl.MaxXUm</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1310,7 +1310,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L117">PropertyDeclaration <code>MinYUm</code> · L117–117</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L117-L117">Drilling.UI/Views/CManualInspectionScatterControl.cs:117–117</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L117-L117">Drilling.UI/Views/CManualInspectionScatterControl.cs:117–117</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.UI.Views.CManualInspectionScatterControl.MinYUm</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1320,7 +1320,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L118">PropertyDeclaration <code>MaxYUm</code> · L118–118</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L118-L118">Drilling.UI/Views/CManualInspectionScatterControl.cs:118–118</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L118-L118">Drilling.UI/Views/CManualInspectionScatterControl.cs:118–118</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.UI.Views.CManualInspectionScatterControl.MaxYUm</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1330,7 +1330,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L119">PropertyDeclaration <code>GridUnitUm</code> · L119–119</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L119-L119">Drilling.UI/Views/CManualInspectionScatterControl.cs:119–119</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L119-L119">Drilling.UI/Views/CManualInspectionScatterControl.cs:119–119</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double? Drilling.UI.Views.CManualInspectionScatterControl.GridUnitUm</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1340,7 +1340,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L120">PropertyDeclaration <code>DisplayValuesInMm</code> · L120–130</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L120-L130">Drilling.UI/Views/CManualInspectionScatterControl.cs:120–130</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L120-L130">Drilling.UI/Views/CManualInspectionScatterControl.cs:120–130</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Views.CManualInspectionScatterControl.DisplayValuesInMm</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1350,7 +1350,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L122">GetAccessorDeclaration <code>get_DisplayValuesInMm</code> · L122–122</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L122-L122">Drilling.UI/Views/CManualInspectionScatterControl.cs:122–122</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L122-L122">Drilling.UI/Views/CManualInspectionScatterControl.cs:122–122</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Views.CManualInspectionScatterControl.DisplayValuesInMm.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -1360,7 +1360,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L123">SetAccessorDeclaration <code>set_DisplayValuesInMm</code> · L123–129</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L123-L129">Drilling.UI/Views/CManualInspectionScatterControl.cs:123–129</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L123-L129">Drilling.UI/Views/CManualInspectionScatterControl.cs:123–129</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterControl.DisplayValuesInMm.set</td></tr>
 <tr><td>접근/수식자</td><td>Public / set</td></tr>
@@ -1392,7 +1392,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L131">PropertyDeclaration <code>RangeText</code> · L131–132</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L132">Drilling.UI/Views/CManualInspectionScatterControl.cs:131–132</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L132">Drilling.UI/Views/CManualInspectionScatterControl.cs:131–132</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Views.CManualInspectionScatterControl.RangeText</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1419,7 +1419,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L134">ConstructorDeclaration <code>.ctor</code> · L134–146</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L134-L146">Drilling.UI/Views/CManualInspectionScatterControl.cs:134–146</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L134-L146">Drilling.UI/Views/CManualInspectionScatterControl.cs:134–146</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Views.CManualInspectionScatterControl.CManualInspectionScatterControl()</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1428,8 +1428,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L41-L41">tests/ManualInspection/UiHarness/CellOverviewCases.cs:41–41</a></td><td>new CManualInspectionScatterControl</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L202-L202">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:202–202</a></td><td>new CManualInspectionScatterControl</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L41-L41">tests/ManualInspection/UiHarness/CellOverviewCases.cs:41–41</a></td><td>new CManualInspectionScatterControl</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L202-L202">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:202–202</a></td><td>new CManualInspectionScatterControl</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1460,7 +1460,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L148">MethodDeclaration <code>OnCreateAutomationPeer</code> · L148–148</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L148-L148">Drilling.UI/Views/CManualInspectionScatterControl.cs:148–148</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L148-L148">Drilling.UI/Views/CManualInspectionScatterControl.cs:148–148</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>AutomationPeer Drilling.UI.Views.CManualInspectionScatterControl.OnCreateAutomationPeer()</td></tr>
 <tr><td>접근/수식자</td><td>Protected / protected, override</td></tr>
@@ -1478,7 +1478,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L150">MethodDeclaration <code>Configure</code> · L150–174</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L150-L174">Drilling.UI/Views/CManualInspectionScatterControl.cs:150–174</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L150-L174">Drilling.UI/Views/CManualInspectionScatterControl.cs:150–174</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterControl.Configure(System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;, System.Collections.Generic.IEnumerable&lt;string&gt;, bool, double, double, string, string?, string, string, string)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1500,16 +1500,16 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L44-L44">tests/ManualInspection/UiHarness/CellOverviewCases.cs:44–44</a></td><td>scatter.Configure</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L55-L55">tests/ManualInspection/UiHarness/CellOverviewCases.cs:55–55</a></td><td>scatter.Configure</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L58-L58">tests/ManualInspection/UiHarness/CellOverviewCases.cs:58–58</a></td><td>scatter.Configure</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L64-L64">tests/ManualInspection/UiHarness/CellOverviewCases.cs:64–64</a></td><td>scatter.Configure</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L76-L76">tests/ManualInspection/UiHarness/CellOverviewCases.cs:76–76</a></td><td>scatter.Configure</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L78-L78">tests/ManualInspection/UiHarness/CellOverviewCases.cs:78–78</a></td><td>scatter.Configure</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L206-L206">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:206–206</a></td><td>standaloneScatter.Configure</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L216-L216">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:216–216</a></td><td>standaloneScatter.Configure</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L219-L219">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:219–219</a></td><td>standaloneScatter.Configure</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L225-L225">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:225–225</a></td><td>standaloneScatter.Configure</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L44-L44">tests/ManualInspection/UiHarness/CellOverviewCases.cs:44–44</a></td><td>scatter.Configure</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L55-L55">tests/ManualInspection/UiHarness/CellOverviewCases.cs:55–55</a></td><td>scatter.Configure</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L58-L58">tests/ManualInspection/UiHarness/CellOverviewCases.cs:58–58</a></td><td>scatter.Configure</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L64-L64">tests/ManualInspection/UiHarness/CellOverviewCases.cs:64–64</a></td><td>scatter.Configure</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L76-L76">tests/ManualInspection/UiHarness/CellOverviewCases.cs:76–76</a></td><td>scatter.Configure</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L78-L78">tests/ManualInspection/UiHarness/CellOverviewCases.cs:78–78</a></td><td>scatter.Configure</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L206-L206">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:206–206</a></td><td>standaloneScatter.Configure</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L216-L216">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:216–216</a></td><td>standaloneScatter.Configure</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L219-L219">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:219–219</a></td><td>standaloneScatter.Configure</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L225-L225">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:225–225</a></td><td>standaloneScatter.Configure</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1594,7 +1594,7 @@
  M --&gt;|포함| N4</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L177">MethodDeclaration <code>UpdateInteractionContext</code> · L177–182</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L177-L182">Drilling.UI/Views/CManualInspectionScatterControl.cs:177–182</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L177-L182">Drilling.UI/Views/CManualInspectionScatterControl.cs:177–182</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterControl.UpdateInteractionContext(string?, string, string)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1611,7 +1611,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L158-L158">Drilling.UI/Views/CManualInspectionScatterControl.cs:158–158</a></td><td>UpdateInteractionContext</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L158-L158">Drilling.UI/Views/CManualInspectionScatterControl.cs:158–158</a></td><td>UpdateInteractionContext</td><td>False</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
@@ -1628,7 +1628,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L184">MethodDeclaration <code>SetFixedHalfRange</code> · L184–189</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L184-L189">Drilling.UI/Views/CManualInspectionScatterControl.cs:184–189</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L184-L189">Drilling.UI/Views/CManualInspectionScatterControl.cs:184–189</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterControl.SetFixedHalfRange(double)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1641,10 +1641,10 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L50-L50">tests/ManualInspection/UiHarness/CellOverviewCases.cs:50–50</a></td><td>scatter.SetFixedHalfRange</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L71-L71">tests/ManualInspection/UiHarness/CellOverviewCases.cs:71–71</a></td><td>scatter.SetFixedHalfRange</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L204-L204">tests/ManualInspection/UiHarness/CellOverviewCases.cs:204–204</a></td><td>scatter.SetFixedHalfRange</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L52-L52">tests/ManualInspection/UiHarness/OffsetInitCases.cs:52–52</a></td><td>plot.SetFixedHalfRange</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L50-L50">tests/ManualInspection/UiHarness/CellOverviewCases.cs:50–50</a></td><td>scatter.SetFixedHalfRange</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L71-L71">tests/ManualInspection/UiHarness/CellOverviewCases.cs:71–71</a></td><td>scatter.SetFixedHalfRange</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L204-L204">tests/ManualInspection/UiHarness/CellOverviewCases.cs:204–204</a></td><td>scatter.SetFixedHalfRange</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L52-L52">tests/ManualInspection/UiHarness/OffsetInitCases.cs:52–52</a></td><td>plot.SetFixedHalfRange</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1670,7 +1670,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L192">MethodDeclaration <code>SetFixedRange</code> · L192–201</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L192-L201">Drilling.UI/Views/CManualInspectionScatterControl.cs:192–201</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L192-L201">Drilling.UI/Views/CManualInspectionScatterControl.cs:192–201</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterControl.SetFixedRange(double, double, double, double, double)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1689,7 +1689,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1644-L1644">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1644–1644</a></td><td>scatter.SetFixedRange</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1646-L1646">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1646–1646</a></td><td>scatter.SetFixedRange</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1737,7 +1737,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L203">MethodDeclaration <code>ResetView</code> · L203–203</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L203-L203">Drilling.UI/Views/CManualInspectionScatterControl.cs:203–203</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L203-L203">Drilling.UI/Views/CManualInspectionScatterControl.cs:203–203</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterControl.ResetView()</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1746,13 +1746,13 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L483-L483">Drilling.UI/Views/CManualInspectionScatterControl.cs:483–483</a></td><td>ResetView</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L57-L57">tests/ManualInspection/UiHarness/CellOverviewCases.cs:57–57</a></td><td>scatter.ResetView</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L74-L74">tests/ManualInspection/UiHarness/CellOverviewCases.cs:74–74</a></td><td>scatter.ResetView</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L76-L76">tests/ManualInspection/UiHarness/CellOverviewCases.cs:76–76</a></td><td>scatter.ResetView</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L78-L78">tests/ManualInspection/UiHarness/CellOverviewCases.cs:78–78</a></td><td>scatter.ResetView</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L211-L211">tests/ManualInspection/UiHarness/CellOverviewCases.cs:211–211</a></td><td>scatter.ResetView</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L52-L52">tests/ManualInspection/UiHarness/OffsetInitCases.cs:52–52</a></td><td>plot.ResetView</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L483-L483">Drilling.UI/Views/CManualInspectionScatterControl.cs:483–483</a></td><td>ResetView</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L57-L57">tests/ManualInspection/UiHarness/CellOverviewCases.cs:57–57</a></td><td>scatter.ResetView</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L74-L74">tests/ManualInspection/UiHarness/CellOverviewCases.cs:74–74</a></td><td>scatter.ResetView</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L76-L76">tests/ManualInspection/UiHarness/CellOverviewCases.cs:76–76</a></td><td>scatter.ResetView</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L78-L78">tests/ManualInspection/UiHarness/CellOverviewCases.cs:78–78</a></td><td>scatter.ResetView</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L211-L211">tests/ManualInspection/UiHarness/CellOverviewCases.cs:211–211</a></td><td>scatter.ResetView</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L52-L52">tests/ManualInspection/UiHarness/OffsetInitCases.cs:52–52</a></td><td>plot.ResetView</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1765,7 +1765,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L205">MethodDeclaration <code>SetGridUnit</code> · L205–211</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L205-L211">Drilling.UI/Views/CManualInspectionScatterControl.cs:205–211</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L205-L211">Drilling.UI/Views/CManualInspectionScatterControl.cs:205–211</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterControl.SetGridUnit(double)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1778,7 +1778,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1645-L1645">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1645–1645</a></td><td>scatter.SetGridUnit</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1647-L1647">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1647–1647</a></td><td>scatter.SetGridUnit</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1808,7 +1808,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L213">MethodDeclaration <code>FitPopulation</code> · L213–219</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L213-L219">Drilling.UI/Views/CManualInspectionScatterControl.cs:213–219</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L213-L219">Drilling.UI/Views/CManualInspectionScatterControl.cs:213–219</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterControl.FitPopulation()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1817,8 +1817,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L169-L169">Drilling.UI/Views/CManualInspectionScatterControl.cs:169–169</a></td><td>FitPopulation</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L203-L203">Drilling.UI/Views/CManualInspectionScatterControl.cs:203–203</a></td><td>FitPopulation</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L169-L169">Drilling.UI/Views/CManualInspectionScatterControl.cs:169–169</a></td><td>FitPopulation</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L203-L203">Drilling.UI/Views/CManualInspectionScatterControl.cs:203–203</a></td><td>FitPopulation</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1852,7 +1852,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L221">MethodDeclaration <code>ValidRange</code> · L221–223</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L221-L223">Drilling.UI/Views/CManualInspectionScatterControl.cs:221–223</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L221-L223">Drilling.UI/Views/CManualInspectionScatterControl.cs:221–223</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Views.CManualInspectionScatterControl.ValidRange(double, double, double)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1867,7 +1867,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L198-L198">Drilling.UI/Views/CManualInspectionScatterControl.cs:198–198</a></td><td>ValidRange</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L198-L198">Drilling.UI/Views/CManualInspectionScatterControl.cs:198–198</a></td><td>ValidRange</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1891,7 +1891,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L225">MethodDeclaration <code>SetRange</code> · L225–229</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L225-L229">Drilling.UI/Views/CManualInspectionScatterControl.cs:225–229</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L225-L229">Drilling.UI/Views/CManualInspectionScatterControl.cs:225–229</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterControl.SetRange(double, double, double, bool, double)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1908,9 +1908,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L188-L188">Drilling.UI/Views/CManualInspectionScatterControl.cs:188–188</a></td><td>SetRange</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L200-L200">Drilling.UI/Views/CManualInspectionScatterControl.cs:200–200</a></td><td>SetRange</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L218-L218">Drilling.UI/Views/CManualInspectionScatterControl.cs:218–218</a></td><td>SetRange</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L188-L188">Drilling.UI/Views/CManualInspectionScatterControl.cs:188–188</a></td><td>SetRange</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L200-L200">Drilling.UI/Views/CManualInspectionScatterControl.cs:200–200</a></td><td>SetRange</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L218-L218">Drilling.UI/Views/CManualInspectionScatterControl.cs:218–218</a></td><td>SetRange</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1931,7 +1931,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L231">MethodDeclaration <code>ClearHover</code> · L231–237</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L231-L237">Drilling.UI/Views/CManualInspectionScatterControl.cs:231–237</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L231-L237">Drilling.UI/Views/CManualInspectionScatterControl.cs:231–237</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterControl.ClearHover()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1940,9 +1940,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L210-L210">Drilling.UI/Views/CManualInspectionScatterControl.cs:210–210</a></td><td>ClearHover</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L228-L228">Drilling.UI/Views/CManualInspectionScatterControl.cs:228–228</a></td><td>ClearHover</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L249-L249">Drilling.UI/Views/CManualInspectionScatterControl.cs:249–249</a></td><td>ClearHover</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L210-L210">Drilling.UI/Views/CManualInspectionScatterControl.cs:210–210</a></td><td>ClearHover</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L228-L228">Drilling.UI/Views/CManualInspectionScatterControl.cs:228–228</a></td><td>ClearHover</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L249-L249">Drilling.UI/Views/CManualInspectionScatterControl.cs:249–249</a></td><td>ClearHover</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1962,7 +1962,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L239">MethodDeclaration <code>ZoomAt</code> · L239–250</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L239-L250">Drilling.UI/Views/CManualInspectionScatterControl.cs:239–250</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L239-L250">Drilling.UI/Views/CManualInspectionScatterControl.cs:239–250</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterControl.ZoomAt(double, Point)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1976,10 +1976,10 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L62-L62">tests/ManualInspection/UiHarness/CellOverviewCases.cs:62–62</a></td><td>scatter.ZoomAt</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L66-L66">tests/ManualInspection/UiHarness/CellOverviewCases.cs:66–66</a></td><td>scatter.ZoomAt</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L67-L67">tests/ManualInspection/UiHarness/CellOverviewCases.cs:67–67</a></td><td>scatter.ZoomAt</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L204-L204">tests/ManualInspection/UiHarness/CellOverviewCases.cs:204–204</a></td><td>scatter.ZoomAt</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L62-L62">tests/ManualInspection/UiHarness/CellOverviewCases.cs:62–62</a></td><td>scatter.ZoomAt</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L66-L66">tests/ManualInspection/UiHarness/CellOverviewCases.cs:66–66</a></td><td>scatter.ZoomAt</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L67-L67">tests/ManualInspection/UiHarness/CellOverviewCases.cs:67–67</a></td><td>scatter.ZoomAt</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L204-L204">tests/ManualInspection/UiHarness/CellOverviewCases.cs:204–204</a></td><td>scatter.ZoomAt</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -2042,7 +2042,7 @@
  M --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L252">MethodDeclaration <code>PlotBounds</code> · L252–259</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L252-L259">Drilling.UI/Views/CManualInspectionScatterControl.cs:252–259</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L252-L259">Drilling.UI/Views/CManualInspectionScatterControl.cs:252–259</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Rect Drilling.UI.Views.CManualInspectionScatterControl.PlotBounds()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -2051,8 +2051,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L242-L242">Drilling.UI/Views/CManualInspectionScatterControl.cs:242–242</a></td><td>PlotBounds</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L294-L294">Drilling.UI/Views/CManualInspectionScatterControl.cs:294–294</a></td><td>PlotBounds</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L242-L242">Drilling.UI/Views/CManualInspectionScatterControl.cs:242–242</a></td><td>PlotBounds</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L294-L294">Drilling.UI/Views/CManualInspectionScatterControl.cs:294–294</a></td><td>PlotBounds</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -2087,7 +2087,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L261">MethodDeclaration <code>Normalized</code> · L261–262</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L261-L262">Drilling.UI/Views/CManualInspectionScatterControl.cs:261–262</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L261-L262">Drilling.UI/Views/CManualInspectionScatterControl.cs:261–262</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.UI.Views.CManualInspectionScatterControl.Normalized(double, double, double)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2102,16 +2102,16 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L304-L304">Drilling.UI/Views/CManualInspectionScatterControl.cs:304–304</a></td><td>Normalized</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L304-L304">Drilling.UI/Views/CManualInspectionScatterControl.cs:304–304</a></td><td>Normalized</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L309-L309">Drilling.UI/Views/CManualInspectionScatterControl.cs:309–309</a></td><td>Normalized</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L309-L309">Drilling.UI/Views/CManualInspectionScatterControl.cs:309–309</a></td><td>Normalized</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L310-L310">Drilling.UI/Views/CManualInspectionScatterControl.cs:310–310</a></td><td>Normalized</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L310-L310">Drilling.UI/Views/CManualInspectionScatterControl.cs:310–310</a></td><td>Normalized</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L337-L337">Drilling.UI/Views/CManualInspectionScatterControl.cs:337–337</a></td><td>Normalized</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L338-L338">Drilling.UI/Views/CManualInspectionScatterControl.cs:338–338</a></td><td>Normalized</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L364-L364">Drilling.UI/Views/CManualInspectionScatterControl.cs:364–364</a></td><td>Normalized</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L365-L365">Drilling.UI/Views/CManualInspectionScatterControl.cs:365–365</a></td><td>Normalized</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L304-L304">Drilling.UI/Views/CManualInspectionScatterControl.cs:304–304</a></td><td>Normalized</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L304-L304">Drilling.UI/Views/CManualInspectionScatterControl.cs:304–304</a></td><td>Normalized</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L309-L309">Drilling.UI/Views/CManualInspectionScatterControl.cs:309–309</a></td><td>Normalized</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L309-L309">Drilling.UI/Views/CManualInspectionScatterControl.cs:309–309</a></td><td>Normalized</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L310-L310">Drilling.UI/Views/CManualInspectionScatterControl.cs:310–310</a></td><td>Normalized</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L310-L310">Drilling.UI/Views/CManualInspectionScatterControl.cs:310–310</a></td><td>Normalized</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L337-L337">Drilling.UI/Views/CManualInspectionScatterControl.cs:337–337</a></td><td>Normalized</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L338-L338">Drilling.UI/Views/CManualInspectionScatterControl.cs:338–338</a></td><td>Normalized</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L364-L364">Drilling.UI/Views/CManualInspectionScatterControl.cs:364–364</a></td><td>Normalized</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L365-L365">Drilling.UI/Views/CManualInspectionScatterControl.cs:365–365</a></td><td>Normalized</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -2127,7 +2127,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L263">MethodDeclaration <code>AxisNumber</code> · L263–264</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L263-L264">Drilling.UI/Views/CManualInspectionScatterControl.cs:263–264</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L263-L264">Drilling.UI/Views/CManualInspectionScatterControl.cs:263–264</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Views.CManualInspectionScatterControl.AxisNumber(double)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2140,7 +2140,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L268-L268">Drilling.UI/Views/CManualInspectionScatterControl.cs:268–268</a></td><td>AxisNumber</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L268-L268">Drilling.UI/Views/CManualInspectionScatterControl.cs:268–268</a></td><td>AxisNumber</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -2159,7 +2159,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L266">MethodDeclaration <code>DisplayAxisNumber</code> · L266–268</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L266-L268">Drilling.UI/Views/CManualInspectionScatterControl.cs:266–268</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L266-L268">Drilling.UI/Views/CManualInspectionScatterControl.cs:266–268</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Views.CManualInspectionScatterControl.DisplayAxisNumber(double)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -2172,15 +2172,15 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L131">Drilling.UI/Views/CManualInspectionScatterControl.cs:131–131</a></td><td>DisplayAxisNumber</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L131">Drilling.UI/Views/CManualInspectionScatterControl.cs:131–131</a></td><td>DisplayAxisNumber</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L131">Drilling.UI/Views/CManualInspectionScatterControl.cs:131–131</a></td><td>DisplayAxisNumber</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L131">Drilling.UI/Views/CManualInspectionScatterControl.cs:131–131</a></td><td>DisplayAxisNumber</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L132-L132">Drilling.UI/Views/CManualInspectionScatterControl.cs:132–132</a></td><td>DisplayAxisNumber</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L328-L328">Drilling.UI/Views/CManualInspectionScatterControl.cs:328–328</a></td><td>DisplayAxisNumber</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L328-L328">Drilling.UI/Views/CManualInspectionScatterControl.cs:328–328</a></td><td>DisplayAxisNumber</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L403-L403">Drilling.UI/Views/CManualInspectionScatterControl.cs:403–403</a></td><td>DisplayAxisNumber</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L409-L409">Drilling.UI/Views/CManualInspectionScatterControl.cs:409–409</a></td><td>DisplayAxisNumber</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L131">Drilling.UI/Views/CManualInspectionScatterControl.cs:131–131</a></td><td>DisplayAxisNumber</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L131">Drilling.UI/Views/CManualInspectionScatterControl.cs:131–131</a></td><td>DisplayAxisNumber</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L131">Drilling.UI/Views/CManualInspectionScatterControl.cs:131–131</a></td><td>DisplayAxisNumber</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L131">Drilling.UI/Views/CManualInspectionScatterControl.cs:131–131</a></td><td>DisplayAxisNumber</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L132-L132">Drilling.UI/Views/CManualInspectionScatterControl.cs:132–132</a></td><td>DisplayAxisNumber</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L328-L328">Drilling.UI/Views/CManualInspectionScatterControl.cs:328–328</a></td><td>DisplayAxisNumber</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L328-L328">Drilling.UI/Views/CManualInspectionScatterControl.cs:328–328</a></td><td>DisplayAxisNumber</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L403-L403">Drilling.UI/Views/CManualInspectionScatterControl.cs:403–403</a></td><td>DisplayAxisNumber</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L409-L409">Drilling.UI/Views/CManualInspectionScatterControl.cs:409–409</a></td><td>DisplayAxisNumber</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -2195,7 +2195,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L269">PropertyDeclaration <code>DisplayUnit</code> · L269–269</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L269-L269">Drilling.UI/Views/CManualInspectionScatterControl.cs:269–269</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L269-L269">Drilling.UI/Views/CManualInspectionScatterControl.cs:269–269</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Views.CManualInspectionScatterControl.DisplayUnit</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -2209,7 +2209,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L270">MethodDeclaration <code>DisplayPair</code> · L270–279</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L270-L279">Drilling.UI/Views/CManualInspectionScatterControl.cs:270–279</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L270-L279">Drilling.UI/Views/CManualInspectionScatterControl.cs:270–279</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Views.CManualInspectionScatterControl.DisplayPair(double?, double?)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -2223,8 +2223,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L497-L497">Drilling.UI/Views/CManualInspectionScatterControl.cs:497–497</a></td><td>DisplayPair</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L498-L498">Drilling.UI/Views/CManualInspectionScatterControl.cs:498–498</a></td><td>DisplayPair</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L497-L497">Drilling.UI/Views/CManualInspectionScatterControl.cs:497–497</a></td><td>DisplayPair</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L498-L498">Drilling.UI/Views/CManualInspectionScatterControl.cs:498–498</a></td><td>DisplayPair</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -2239,7 +2239,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L272">LocalFunctionStatement <code>Number</code> · L272–277</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L272-L277">Drilling.UI/Views/CManualInspectionScatterControl.cs:272–277</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L272-L277">Drilling.UI/Views/CManualInspectionScatterControl.cs:272–277</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Number(double?)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -2252,8 +2252,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L278-L278">Drilling.UI/Views/CManualInspectionScatterControl.cs:278–278</a></td><td>Number</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L278-L278">Drilling.UI/Views/CManualInspectionScatterControl.cs:278–278</a></td><td>Number</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L278-L278">Drilling.UI/Views/CManualInspectionScatterControl.cs:278–278</a></td><td>Number</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L278-L278">Drilling.UI/Views/CManualInspectionScatterControl.cs:278–278</a></td><td>Number</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -2279,7 +2279,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L281">MethodDeclaration <code>UpdateAutomationHelpText</code> · L281–288</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L281-L288">Drilling.UI/Views/CManualInspectionScatterControl.cs:281–288</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L281-L288">Drilling.UI/Views/CManualInspectionScatterControl.cs:281–288</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterControl.UpdateAutomationHelpText()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -2288,9 +2288,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L127-L127">Drilling.UI/Views/CManualInspectionScatterControl.cs:127–127</a></td><td>UpdateAutomationHelpText</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L144-L144">Drilling.UI/Views/CManualInspectionScatterControl.cs:144–144</a></td><td>UpdateAutomationHelpText</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L162-L162">Drilling.UI/Views/CManualInspectionScatterControl.cs:162–162</a></td><td>UpdateAutomationHelpText</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L127-L127">Drilling.UI/Views/CManualInspectionScatterControl.cs:127–127</a></td><td>UpdateAutomationHelpText</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L144-L144">Drilling.UI/Views/CManualInspectionScatterControl.cs:144–144</a></td><td>UpdateAutomationHelpText</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L162-L162">Drilling.UI/Views/CManualInspectionScatterControl.cs:162–162</a></td><td>UpdateAutomationHelpText</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -2303,7 +2303,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L290">MethodDeclaration <code>OnRender</code> · L290–393</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L290-L393">Drilling.UI/Views/CManualInspectionScatterControl.cs:290–393</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L290-L393">Drilling.UI/Views/CManualInspectionScatterControl.cs:290–393</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterControl.OnRender(DrawingContext)</td></tr>
 <tr><td>접근/수식자</td><td>Protected / protected, override</td></tr>
@@ -2771,7 +2771,7 @@
  M --&gt;|포함| N17</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L395">MethodDeclaration <code>DrawGrid</code> · L395–411</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L395-L411">Drilling.UI/Views/CManualInspectionScatterControl.cs:395–411</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L395-L411">Drilling.UI/Views/CManualInspectionScatterControl.cs:395–411</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterControl.DrawGrid(DrawingContext, Rect, Brush, double)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -2847,7 +2847,7 @@
  M --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L413">MethodDeclaration <code>GridValues</code> · L413–423</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L413-L423">Drilling.UI/Views/CManualInspectionScatterControl.cs:413–423</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L413-L423">Drilling.UI/Views/CManualInspectionScatterControl.cs:413–423</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IEnumerable&lt;double&gt; Drilling.UI.Views.CManualInspectionScatterControl.GridValues(double, double, double)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2862,8 +2862,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L399-L399">Drilling.UI/Views/CManualInspectionScatterControl.cs:399–399</a></td><td>GridValues</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L405-L405">Drilling.UI/Views/CManualInspectionScatterControl.cs:405–405</a></td><td>GridValues</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L399-L399">Drilling.UI/Views/CManualInspectionScatterControl.cs:399–399</a></td><td>GridValues</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L405-L405">Drilling.UI/Views/CManualInspectionScatterControl.cs:405–405</a></td><td>GridValues</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -2903,7 +2903,7 @@
  N1 --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L425">MethodDeclaration <code>OnMouseLeftButtonDown</code> · L425–431</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L425-L431">Drilling.UI/Views/CManualInspectionScatterControl.cs:425–431</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L425-L431">Drilling.UI/Views/CManualInspectionScatterControl.cs:425–431</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterControl.OnMouseLeftButtonDown(MouseButtonEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Protected / protected, override</td></tr>
@@ -2948,7 +2948,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L436">MethodDeclaration <code>HitGroup</code> · L436–452</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L436-L452">Drilling.UI/Views/CManualInspectionScatterControl.cs:436–452</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L436-L452">Drilling.UI/Views/CManualInspectionScatterControl.cs:436–452</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.List&lt;(string Key, Point Point)&gt; Drilling.UI.Views.CManualInspectionScatterControl.HitGroup(Point)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -2961,7 +2961,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L457-L457">Drilling.UI/Views/CManualInspectionScatterControl.cs:457–457</a></td><td>HitGroup</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L457-L457">Drilling.UI/Views/CManualInspectionScatterControl.cs:457–457</a></td><td>HitGroup</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -3036,7 +3036,7 @@
  M --&gt;|포함| N6</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L454">MethodDeclaration <code>SelectHit</code> · L454–470</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L454-L470">Drilling.UI/Views/CManualInspectionScatterControl.cs:454–470</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L454-L470">Drilling.UI/Views/CManualInspectionScatterControl.cs:454–470</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Views.CManualInspectionScatterControl.SelectHit(Point, bool)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -3105,7 +3105,7 @@
  N1 --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L472">MethodDeclaration <code>TryResetOnDoubleClick</code> · L472–484</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L472-L484">Drilling.UI/Views/CManualInspectionScatterControl.cs:472–484</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L472-L484">Drilling.UI/Views/CManualInspectionScatterControl.cs:472–484</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Views.CManualInspectionScatterControl.TryResetOnDoubleClick(int)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -3156,7 +3156,7 @@
  N2 --&gt;|포함| N3</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L486">MethodDeclaration <code>OnMouseMove</code> · L486–503</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L486-L503">Drilling.UI/Views/CManualInspectionScatterControl.cs:486–503</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L486-L503">Drilling.UI/Views/CManualInspectionScatterControl.cs:486–503</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterControl.OnMouseMove(MouseEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Protected / protected, override</td></tr>
@@ -3238,7 +3238,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L505">MethodDeclaration <code>OnMouseLeave</code> · L505–508</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L505-L508">Drilling.UI/Views/CManualInspectionScatterControl.cs:505–508</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L505-L508">Drilling.UI/Views/CManualInspectionScatterControl.cs:505–508</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Views.CManualInspectionScatterControl.OnMouseLeave(MouseEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Protected / protected, override</td></tr>
@@ -3265,7 +3265,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L510">MethodDeclaration <code>PointDisplayIdentity</code> · L510–515</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L510-L515">Drilling.UI/Views/CManualInspectionScatterControl.cs:510–515</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L510-L515">Drilling.UI/Views/CManualInspectionScatterControl.cs:510–515</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Views.CManualInspectionScatterControl.PointDisplayIdentity(Drilling.UI.Views.CManualInspectionUiPoint)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -3278,8 +3278,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L496-L496">Drilling.UI/Views/CManualInspectionScatterControl.cs:496–496</a></td><td>PointDisplayIdentity</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L500-L500">Drilling.UI/Views/CManualInspectionScatterControl.cs:500–500</a></td><td>PointDisplayIdentity</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L496-L496">Drilling.UI/Views/CManualInspectionScatterControl.cs:496–496</a></td><td>PointDisplayIdentity</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L500-L500">Drilling.UI/Views/CManualInspectionScatterControl.cs:500–500</a></td><td>PointDisplayIdentity</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -3299,7 +3299,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L517">MethodDeclaration <code>MatrixShotName</code> · L517–531</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L517-L531">Drilling.UI/Views/CManualInspectionScatterControl.cs:517–531</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L517-L531">Drilling.UI/Views/CManualInspectionScatterControl.cs:517–531</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Views.CManualInspectionScatterControl.MatrixShotName(int, int)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -3313,7 +3313,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionScatterControl.cs#L513-L513">Drilling.UI/Views/CManualInspectionScatterControl.cs:513–513</a></td><td>MatrixShotName</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L513-L513">Drilling.UI/Views/CManualInspectionScatterControl.cs:513–513</a></td><td>MatrixShotName</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>

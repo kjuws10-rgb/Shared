@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | b0ae9ccbc275b7642adcce3d8e9abf015e41793763575e9662d286e8ffe8b7cf |
 | 파일 분류 | binary_reference |
 | 원본 크기/행 | 63,488 bytes / 0 physical lines |
 | 인코딩 | binary |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/PicoMotor/Sdk/UsbDllWrap.dll) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/Sdk/UsbDllWrap.dll) |
 
 ## 파일의 역할과 읽는 순서
 

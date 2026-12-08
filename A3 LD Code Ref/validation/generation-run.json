@@ -1,39 +1,38 @@
 {
   "schemaVersion": "a3-generation-run/1",
-  "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
-  "plannedDocumentVersion": "12.04.0",
+  "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+  "plannedDocumentVersion": "12.08.0",
   "documentVersionOwner": "parent/root",
   "passed": true,
   "equipmentBuild": "not run",
   "equipmentExecution": "not run",
   "vendorAssembliesLoaded": false,
-  "metadataInputSha256": "d9ca95f6be8e8e3c4f96422f3d2d5428ef0a9c8085a96355f9fd537a36dd7cc1",
+  "metadataInputSha256": "88fb97312a4767a8c69e324b112c6ed82e59648459c57beb81d166a6bb1d4b58",
   "generatorVersion": "12.02.0",
   "extractorVersion": "12.02.0",
   "coverage": {
-    "trackedFiles": 3863,
-    "filePages": 3863,
+    "trackedFiles": 860,
+    "filePages": 860,
     "byKind": {
-      "build_or_reference": 170,
-      "data_schema": 1852,
-      "code": 1769,
+      "build_or_reference": 49,
+      "code": 739,
       "binary_reference": 72
     },
-    "csharpFiles": 273,
-    "typeCount": 1217,
-    "memberCount": 20266,
-    "callSites": 72834,
-    "sourceLines": 41658568,
-    "annotatedFiles": 1939,
-    "ragRecords": 384364
+    "csharpFiles": 274,
+    "typeCount": 1219,
+    "memberCount": 20330,
+    "callSites": 72979,
+    "sourceLines": 386776,
+    "annotatedFiles": 788,
+    "ragRecords": 31273
   },
   "xamlCoverage": {
-    "files": 62,
-    "namedElements": 645,
-    "events": 429,
-    "bindings": 3029
+    "files": 63,
+    "namedElements": 652,
+    "events": 432,
+    "bindings": 3031
   },
-  "manualFiles": 42,
+  "manualFiles": 43,
   "copiedToolFiles": [
     "build_reference.py",
     "README.md",
@@ -48,5 +47,5 @@
   "toolsExactByteCopies": true,
   "manualInputsUnchanged": true,
   "sourceGitUnchanged": true,
-  "elapsedSeconds": 1190.83
+  "elapsedSeconds": 84.22
 }

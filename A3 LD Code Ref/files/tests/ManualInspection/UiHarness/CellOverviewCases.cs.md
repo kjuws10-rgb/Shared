@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | 726f9f2f980c2f48d737d421efc16a1b5a5fc4f4c8428577b36239bd92592a86 |
 | 파일 분류 | code |
 | 원본 크기/행 | 73,731 bytes / 658 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -68,7 +68,7 @@
 
 ### MethodDeclaration `CellOverview` · L14–35
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:14–35](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L14-L35)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:14–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L14-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -161,7 +161,7 @@ flowchart TD
 
 ### MethodDeclaration `RunScatterAxisChecks` · L36–82
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:36–82](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L36-L82)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:36–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L36-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -443,7 +443,7 @@ flowchart TD
 
 ### LocalFunctionStatement `At` · L39–39
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L39-L39)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -474,7 +474,7 @@ flowchart TD
 
 ### LocalFunctionStatement `X` · L60–60
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L60-L60)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L60-L60)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -489,7 +489,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Y` · L61–61
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L61-L61)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L61-L61)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -504,7 +504,7 @@ flowchart TD
 
 ### MethodDeclaration `RunCellOverviewViewChecks` · L83–241
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:83–241](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L83-L241)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:83–241](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L83-L241)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1505,7 +1505,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Refresh` · L91–91
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L91-L91)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1534,7 +1534,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Choose` · L92–92
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L92-L92)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1569,7 +1569,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Click` · L93–93
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L93-L93)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1608,7 +1608,7 @@ flowchart TD
 
 ### LocalFunctionStatement `HeaderAt` · L101–105
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:101–105](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L101-L105)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:101–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L101-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1648,7 +1648,7 @@ flowchart TD
 
 ### LocalFunctionStatement `DragCell` · L107–114
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:107–114](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L107-L114)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:107–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L107-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1703,7 +1703,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Screen` · L110–110
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L110-L110)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L110-L110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1736,7 +1736,7 @@ flowchart TD
 
 ### MethodDeclaration `RunRotatedCellChecks` · L242–258
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:242–258](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L242-L258)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:242–258](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L242-L258)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1887,7 +1887,7 @@ flowchart TD
 
 ### MethodDeclaration `OverviewSnapshot` · L259–268
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:259–268](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L259-L268)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:259–268](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L259-L268)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1980,7 +1980,7 @@ flowchart TD
 
 ### MethodDeclaration `RunOverviewPointerGestureChecks` · L269–363
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:269–363](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L269-L363)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:269–363](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L269-L363)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2589,7 +2589,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Configure` · L276–281
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:276–281](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L276-L281)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:276–281](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L276-L281)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2633,7 +2633,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Screen` · L282–282
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:282–282](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L282-L282)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:282–282](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L282-L282)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2666,7 +2666,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Centre` · L283–284
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:283–284](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L283-L284)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:283–284](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L283-L284)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2706,7 +2706,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Header` · L285–286
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:285–286](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L285-L286)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:285–286](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L285-L286)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2748,7 +2748,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Down` · L287–287
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:287–287](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L287-L287)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:287–287](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L287-L287)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2782,7 +2782,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Up` · L288–288
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L288-L288)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L288-L288)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2815,7 +2815,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Click` · L289–289
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L289-L289)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L289-L289)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2853,7 +2853,7 @@ flowchart TD
 
 ### MethodDeclaration `RunEmptyReviewMenuChecks` · L364–400
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:364–400](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L364-L400)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:364–400](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L364-L400)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3078,7 +3078,7 @@ flowchart TD
 
 ### MethodDeclaration `RunMapKeyboardChecks` · L402–513
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:402–513](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L402-L513)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:402–513](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L402-L513)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3726,7 +3726,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Publish` · L409–409
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:409–409](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L409-L409)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:409–409](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L409-L409)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3753,7 +3753,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Configure` · L416–417
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:416–417](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L416-L417)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:416–417](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L416-L417)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3811,7 +3811,7 @@ flowchart TD
 
 ### LocalFunctionStatement `KeyPress` · L418–419
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:418–419](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L418-L419)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:418–419](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L418-L419)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3851,7 +3851,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Point` · L420–420
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:420–420](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L420-L420)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:420–420](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L420-L420)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3886,7 +3886,7 @@ flowchart TD
 
 ### MethodDeclaration `RunPersistentCellLabelChecks` · L515–566
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:515–566](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L515-L566)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:515–566](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L515-L566)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4248,7 +4248,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Labels` · L531–536
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:531–536](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L531-L536)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:531–536](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L531-L536)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4311,7 +4311,7 @@ flowchart TD
 
 ### LocalFunctionStatement `GeometryJson` · L537–537
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:537–537](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L537-L537)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:537–537](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L537-L537)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4338,7 +4338,7 @@ flowchart TD
 
 ### MethodDeclaration `RunMeasurementBlinkChecks` · L567–624
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:567–624](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L567-L624)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:567–624](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L567-L624)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4675,7 +4675,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Configure` · L575–576
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:575–576](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L575-L576)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:575–576](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L575-L576)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4712,7 +4712,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Phase` · L578–578
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:578–578](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L578-L578)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:578–578](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L578-L578)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4739,7 +4739,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Keys` · L579–579
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:579–579](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L579-L579)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:579–579](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L579-L579)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4766,7 +4766,7 @@ flowchart TD
 
 ### MethodDeclaration `RunExpandedScatterMapChecks` · L626–657
 
-[tests/ManualInspection/UiHarness/CellOverviewCases.cs:626–657](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L626-L657)
+[tests/ManualInspection/UiHarness/CellOverviewCases.cs:626–657](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L626-L657)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

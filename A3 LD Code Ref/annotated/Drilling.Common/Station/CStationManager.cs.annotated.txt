@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.Common/Station/CStationManager.cs
-Commit: 1ae1e0ec14397888be6f3d084c575f7c210c34af
+Commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Station
@@ -85,7 +85,7 @@ L000041 |             CProductManager? productManager = null,  ⟦EOL⟧
 // 해설 L42: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.CStationManager.CStationManager(Drilling.Common.Interface.CInterfaceManager, Drilling.Common.Motion.CMotionManager, Drilling.Common.InterLock.CInterLockManager, Drilling.Common.Managers.
 L000042 |             CLogManager? logManager = null,  ⟦EOL⟧
 // 해설 L43: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.CStationManager.CStationManager(Drilling.Common.Interface.CInterfaceManager, Drilling.Common.Motion.CMotionManager, Drilling.Common.InterLock.CInterLockManager, Drilling.Common.Managers.
-L000043 |             string? scriptDirectory = null,  ⟦EOL⟧
+L000043 |             string? dataDirectory = null, ⟦EOL⟧
 // 해설 L44: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.CStationManager.CStationManager(Drilling.Common.Interface.CInterfaceManager, Drilling.Common.Motion.CMotionManager, Drilling.Common.InterLock.CInterLockManager, Drilling.Common.Managers.
 L000044 |             CRecipeManager? recipeManager = null,  ⟦EOL⟧
 // 해설 L45: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.CStationManager.CStationManager(Drilling.Common.Interface.CInterfaceManager, Drilling.Common.Motion.CMotionManager, Drilling.Common.InterLock.CInterLockManager, Drilling.Common.Managers.
@@ -96,7 +96,7 @@ L000046 |             Action<ST_PROTECT_WINDOW_RETRY_EXHAUSTED>? protectWindowRe
 L000047 |         ) ⟦EOL⟧
 // 해설 L48: 구문 블록 경계입니다 · 소속 .ctor.
 L000048 |         { ⟦EOL⟧
-// 해설 L49: 값을 대상에 대입합니다: _processStation = new CStationProcess( interfaceManager, motionManager, interLockManager, settingManager, automationScriptFile, automationManager, reviewOffsetFile, productManager, logManager, scriptDirectory: scriptDirectory, rec / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CStationProcess( interfaceManager, motionManager, interLockManager, settingManager, automationScriptFile, automationManager, reviewOffsetFile, productManager, logManager, scriptDirectory: scriptDirectory, recipeManag…
+// 해설 L49: 값을 대상에 대입합니다: _processStation = new CStationProcess( interfaceManager, motionManager, interLockManager, settingManager, automationScriptFile, automationManager, reviewOffsetFile, productManager, logManager, dataDirectory: dataDirectory, recipeM / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CStationProcess( interfaceManager, motionManager, interLockManager, settingManager, automationScriptFile, automationManager, reviewOffsetFile, productManager, logManager, dataDirectory: dataDirectory, recipeManager: …
 L000049 |             _processStation = new CStationProcess( ⟦EOL⟧
 // 해설 L50: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.CStationManager.CStationManager(Drilling.Common.Interface.CInterfaceManager, Drilling.Common.Motion.CMotionManager, Drilling.Common.InterLock.CInterLockManager, Drilling.Common.Managers.
 L000050 |                 interfaceManager,  ⟦EOL⟧
@@ -117,7 +117,7 @@ L000057 |                 productManager,  ⟦EOL⟧
 // 해설 L58: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.CStationManager.CStationManager(Drilling.Common.Interface.CInterfaceManager, Drilling.Common.Motion.CMotionManager, Drilling.Common.InterLock.CInterLockManager, Drilling.Common.Managers.
 L000058 |                 logManager,  ⟦EOL⟧
 // 해설 L59: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.CStationManager.CStationManager(Drilling.Common.Interface.CInterfaceManager, Drilling.Common.Motion.CMotionManager, Drilling.Common.InterLock.CInterLockManager, Drilling.Common.Managers.
-L000059 |                 scriptDirectory: scriptDirectory,  ⟦EOL⟧
+L000059 |                 dataDirectory: dataDirectory, ⟦EOL⟧
 // 해설 L60: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.CStationManager.CStationManager(Drilling.Common.Interface.CInterfaceManager, Drilling.Common.Motion.CMotionManager, Drilling.Common.InterLock.CInterLockManager, Drilling.Common.Managers.
 L000060 |                 recipeManager: recipeManager,  ⟦EOL⟧
 // 해설 L61: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.CStationManager.CStationManager(Drilling.Common.Interface.CInterfaceManager, Drilling.Common.Motion.CMotionManager, Drilling.Common.InterLock.CInterLockManager, Drilling.Common.Managers.

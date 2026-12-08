@@ -3,24 +3,23 @@
   "generatorVersion": "12.02.0",
   "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
   "sourceBranch": "master",
-  "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
-  "generatedAt": "2026-12-04T00:39:27.193841+00:00",
+  "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+  "generatedAt": "2026-12-08T00:26:25.812022+00:00",
   "coverage": {
-    "trackedFiles": 3863,
-    "filePages": 3863,
+    "trackedFiles": 860,
+    "filePages": 860,
     "byKind": {
-      "build_or_reference": 170,
-      "data_schema": 1852,
-      "code": 1769,
+      "build_or_reference": 49,
+      "code": 739,
       "binary_reference": 72
     },
-    "csharpFiles": 273,
-    "typeCount": 1217,
-    "memberCount": 20266,
-    "callSites": 72834,
-    "sourceLines": 41658568,
-    "annotatedFiles": 1939,
-    "ragRecords": 384364
+    "csharpFiles": 274,
+    "typeCount": 1219,
+    "memberCount": 20330,
+    "callSites": 72979,
+    "sourceLines": 386776,
+    "annotatedFiles": 788,
+    "ragRecords": 31273
   },
   "semanticScope": {
     "syntax": "All Git-tracked C# files parsed with Roslyn; inactive conditional-compilation branches are reported separately as disabled text.",
@@ -93,32 +92,32 @@
     ]
   },
   "syntaxSummary": {
-    "trackedFiles": 3863,
-    "csharpFiles": 273,
-    "sourceLines": 153311,
-    "types": 1217,
-    "members": 20266,
-    "calls": 72834,
-    "operations": 155707,
+    "trackedFiles": 860,
+    "csharpFiles": 274,
+    "sourceLines": 153826,
+    "types": 1219,
+    "members": 20330,
+    "calls": 72979,
+    "operations": 156196,
     "callResolution": {
-      "resolved": 51940,
-      "unresolved": 6385,
-      "candidate": 14509
+      "resolved": 52061,
+      "unresolved": 6395,
+      "candidate": 14523
     },
     "compilationDiagnostics": {
-      "Error": 11832,
-      "Hidden": 704,
+      "Error": 11884,
+      "Hidden": 703,
       "Warning": 30,
       "Info": 5
     },
     "diagnosticCodes": [
       {
         "code": "CS0246",
-        "count": 3703
+        "count": 3721
       },
       {
         "code": "CS0103",
-        "count": 2776
+        "count": 2805
       },
       {
         "code": "CS0121",
@@ -126,11 +125,11 @@
       },
       {
         "code": "CS1061",
-        "count": 1404
+        "count": 1407
       },
       {
         "code": "CS8019",
-        "count": 621
+        "count": 622
       },
       {
         "code": "CS0229",
@@ -142,7 +141,7 @@
       },
       {
         "code": "CS0234",
-        "count": 232
+        "count": 233
       },
       {
         "code": "CS0119",
@@ -154,7 +153,7 @@
       },
       {
         "code": "CS0117",
-        "count": 124
+        "count": 125
       },
       {
         "code": "CS8933",
@@ -221,15 +220,15 @@
         "count": 6
       },
       {
-        "code": "CS9335",
-        "count": 6
-      },
-      {
         "code": "CS8602",
         "count": 6
       },
       {
         "code": "CS9236",
+        "count": 5
+      },
+      {
+        "code": "CS8130",
         "count": 5
       }
     ]
@@ -237,18 +236,18 @@
   "originalSourceModified": false,
   "detailedReview": "Agent-authored and cross-checked static tracing chapters cover selected critical domains; generated per-file/member/line explanations are structural analysis, not human semantic certification",
   "build": "Equipment project not built/executed by documentation generator",
-  "operationalRecords": "All CSV/bak and Data JSON bodies omitted; schemas/aggregate change analysis only",
+  "operationalRecords": "Current source has zero Config/Data tracked files and zero CSV/bak; no external operational records copied",
   "binaryPolicy": "names/path/size/SHA only; no code load or decompilation",
   "retrievalPolicy": "Primary: implementation/configuration and authored manual. Optional: Data generated evidence and docs source reports. JSONL and individual documents retain every record; docs JSON values are not schema-filtered.",
   "extractorVersion": "12.02.0",
   "xamlCoverage": {
-    "files": 62,
-    "namedElements": 645,
-    "events": 429,
-    "bindings": 3029
+    "files": 63,
+    "namedElements": 652,
+    "events": 432,
+    "bindings": 3031
   },
   "memberScope": "Explicit C# source declarations; compiler-synthesized record/primary-constructor members and WPF-generated fields are not counted. Static XAML named elements/events/bindings are recorded separately in metadata/xaml.",
-  "documentVersion": "12.04.0",
+  "documentVersion": "12.08.0",
   "validation": {
     "status": "passed",
     "scope": "Documentation/source provenance/navigation validation only; static UI candidates and operational validation remain open",
@@ -273,12 +272,13 @@
     "modelWeightTraining": "not_run",
     "modelInferenceAccuracy": "not_tested",
     "gitDiffCheck": "passed_final_staged_tree_before_publication",
+    "pureMathReport": "validation/review-math-validation.json",
     "legacyEvidencePolicy": "Only reports linked by this manifest/current validation README describe this run; preserved unlinked legacy reports keep their original source Commit and execution scope."
   },
   "architectureBaseline": {
-    "sharedPath": "20261204_085619_SW아키텍쳐분석/README.md",
-    "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
-    "comparisonBaseCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
+    "sharedPath": "20261208_090017_SW아키텍쳐분석/README.md",
+    "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+    "comparisonBaseCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af"
   },
   "recurringUpdate": {
     "automationId": "a3",
@@ -288,104 +288,122 @@
   "evidenceRedaction": [
     {
       "report": "static-validation.json",
-      "privateEvidenceSha256": "e758b7c06bf4bb3d7b4a364b4b7b7e9140b1e434d222bc714cac17e621e59ce0",
-      "publishedSha256": "357e723f246236ee12ea9216fec2d924a9662c46f6ef77831042e9c434902e2b",
+      "privateEvidenceSha256": "c43c189d28b18028d92d98ed90bce0d45a03a73190f8cb6be344538ce99c7ede",
+      "publishedSha256": "56fd30cab7a7c98fb78680f1df5d6a09b8878a2d69c08b54b2f1444ec6735e70",
       "privatePathsRedacted": true
     },
     {
       "report": "tool-consumption-audit.json",
-      "privateEvidenceSha256": "d2c22ce34cf65ef82b97637b641f989ce62bc792f94294db272219988fa092e7",
-      "publishedSha256": "d2c22ce34cf65ef82b97637b641f989ce62bc792f94294db272219988fa092e7",
+      "privateEvidenceSha256": "1f6de1394a7ee8ebc48f37ed79e1e8398e9dc57f38115564b2d210707b8ad263",
+      "publishedSha256": "1f6de1394a7ee8ebc48f37ed79e1e8398e9dc57f38115564b2d210707b8ad263",
       "privatePathsRedacted": true
     },
     {
       "report": "extractor-regression-validation.json",
-      "privateEvidenceSha256": "57ddd57882aa5ee3061bd448d7737a020142a02cbd593ed624e9a289c11df089",
-      "publishedSha256": "57ddd57882aa5ee3061bd448d7737a020142a02cbd593ed624e9a289c11df089",
+      "privateEvidenceSha256": "cdbef2eeac8c29eb5b9a8181feb78caec3d465c2150f788bd9774b9d2b2a4825",
+      "publishedSha256": "cdbef2eeac8c29eb5b9a8181feb78caec3d465c2150f788bd9774b9d2b2a4825",
       "privatePathsRedacted": true
     },
     {
       "report": "python-regression-validation.json",
-      "privateEvidenceSha256": "1ff127a50f4cdeb642120c8e47e1ec6c3b7f641732aa8f70cec1c6ae4f2d5204",
-      "publishedSha256": "1ff127a50f4cdeb642120c8e47e1ec6c3b7f641732aa8f70cec1c6ae4f2d5204",
+      "privateEvidenceSha256": "e5ddf930c26a35ec995995817b91a6dc561c1951c027e58c2c924c5a7e600f20",
+      "publishedSha256": "e5ddf930c26a35ec995995817b91a6dc561c1951c027e58c2c924c5a7e600f20",
       "privatePathsRedacted": true
     },
     {
       "report": "model-source-audit.json",
-      "privateEvidenceSha256": "a719300d86128d1fc7ea236cac9f782de710f9e95fe66d5b49fe5e09eb4d58ce",
-      "publishedSha256": "a719300d86128d1fc7ea236cac9f782de710f9e95fe66d5b49fe5e09eb4d58ce",
+      "privateEvidenceSha256": "1663a610da470215abed9135401b42f362c38215d787d12892b3532a46eb1e20",
+      "publishedSha256": "1663a610da470215abed9135401b42f362c38215d787d12892b3532a46eb1e20",
       "privatePathsRedacted": true
     },
     {
       "report": "browser-validation.json",
-      "privateEvidenceSha256": "b17a930504ed1af5549af4e7c71a49148d6af3416a158e5c8b55edd0d0a3026f",
-      "publishedSha256": "6e4d81a548dcfb267919478887e7eabd39656bde3fb315713662eca0a77ee843",
+      "privateEvidenceSha256": "bba63f1e5de6e01143fdb68cec160017602ec11c5bd0601820e9abe22400fd1b",
+      "publishedSha256": "b1e8af1581237bbced45a77f09a0d3f66113b863e8fc5741c69b880d7c6b653b",
       "privatePathsRedacted": true
     },
     {
       "report": "diagram-browser-validation.json",
-      "privateEvidenceSha256": "742661ebec79edb85b6dadca79812255c7e06f7970f889f5a7e64354c1b18269",
-      "publishedSha256": "1852db31b5d889915b084891a58debeb6227af383c83c1d59edcf6952f2f9920",
+      "privateEvidenceSha256": "0bbb82f580426ec40e7b0b0af81f3bbb3b2d90683e60aed4bf66a30d1c4c3021",
+      "publishedSha256": "ff91def69fa2862033b8e206ef56727be4976bc7629436a35df071f63b591406",
       "privatePathsRedacted": true
     },
     {
       "report": "manual-integrated-validation.json",
-      "privateEvidenceSha256": "38e8443c484a20b23fb24a8b88c7caacd87ac6e78f53a76e6e082b7c54ebf7d9",
-      "publishedSha256": "38e8443c484a20b23fb24a8b88c7caacd87ac6e78f53a76e6e082b7c54ebf7d9",
+      "privateEvidenceSha256": "b58406de970e23dbfbf08db075ffa257b3f20267ef0f8b1fb35eda6064b58d57",
+      "publishedSha256": "b58406de970e23dbfbf08db075ffa257b3f20267ef0f8b1fb35eda6064b58d57",
       "privatePathsRedacted": true
     },
     {
       "report": "publication-privacy-check.json",
-      "privateEvidenceSha256": "324aeaaa9df40d288e78d95233010b8edca024924d783e69e38a875acce1f931",
-      "publishedSha256": "edcad5540da4df344c786a529ed91a3d4c39a6229167341c4c9126263a888be9",
+      "privateEvidenceSha256": "6e14c3ab69145eee1c05b812bdc670372e2461dccf535f0e3e00867ff8c5bc94",
+      "publishedSha256": "eee17445865e9d0a6382ee6634e5f725da3f0d4c1dd9f365e39197dc05815a4a",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "review-math-validation.json",
+      "privateEvidenceSha256": "fb4afa6a90354d4d434292bde8a163009cf1ef8267f02e4d9622a014cc83f477",
+      "publishedSha256": "fb4afa6a90354d4d434292bde8a163009cf1ef8267f02e4d9622a014cc83f477",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "generated-source-link-audit.json",
+      "privateEvidenceSha256": "2f3b4220888c29417c8235e23d06a82bd573b53b56542d541c77a3590695c483",
+      "publishedSha256": "2f3b4220888c29417c8235e23d06a82bd573b53b56542d541c77a3590695c483",
       "privatePathsRedacted": true
     },
     {
       "report": "manual-ui-crosscheck.json",
-      "privateEvidenceSha256": "70ac9ad0b82ab04faffdbb5a577a46f723f9a32c31d8496c44cb55ad6abc8462",
-      "publishedSha256": "424e94ab45c4dd420282950a85ebfe0d27051d150477704af4cfd2879bd693b1",
+      "privateEvidenceSha256": "0371ec1417580e3eee585a6d363eacfc236d9c514c9fc4376c162f4b3f696e6f",
+      "publishedSha256": "04190d137b0b907fb3f01e922e83d1f751d80233c3cf46ee0e0d05cf95e3c0cc",
       "privatePathsRedacted": true
     },
     {
       "report": "review-offset-crosscheck.json",
-      "privateEvidenceSha256": "5aef7c984169dc45dacec599c27bae4b7f6cced6cb85fa1cd24bb5aef0b6922a",
-      "publishedSha256": "6a1226886444973dfdff9c1046cce54e4bd2b3aa9b79e64a48828cc328883359",
+      "privateEvidenceSha256": "94583b06912908e2019c7cfacbda15baa600537800ccc6a0fd619696cedade10",
+      "publishedSha256": "94583b06912908e2019c7cfacbda15baa600537800ccc6a0fd619696cedade10",
       "privatePathsRedacted": true
     },
     {
       "report": "report-content-independent.json",
-      "privateEvidenceSha256": "3591e67238a699b9c3bea8c1892e073f1a861055e663ee90fa765904a60f88fa",
-      "publishedSha256": "73d345e9356c89437f1cc192c4a26b080dffc88854af46c28213629d3b22a41c",
+      "privateEvidenceSha256": "cdbc4d84b61f4785409b89ea9fa66c4c39863cd6a9f41e25d3d86a11f21fff08",
+      "publishedSha256": "c9d0eba609016ca377b26283789549519cf9d9c93fe6be6db8b46824c924daa3",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "browser-harness-adjustment.json",
+      "privateEvidenceSha256": "c6798cad377df443f04211bc3c8d629e77d94a20f581e1dc247f4cc08bfa4074",
+      "publishedSha256": "4dc0b16dd2321b60c186fa6bb31cfdf86c239fd22f378c7cdcaba3e603661273",
       "privatePathsRedacted": true
     },
     {
       "report": "source-model-extraction.json",
-      "privateEvidenceSha256": "31f0a12402518b2045a9135cc5f1b876fd80156b6baed7a57f15d4106d2e7946",
-      "publishedSha256": "31f0a12402518b2045a9135cc5f1b876fd80156b6baed7a57f15d4106d2e7946",
+      "privateEvidenceSha256": "1025fddef90bdc0d58bcc22088d9c340df8646f03d96b3162f870f412c730a8e",
+      "publishedSha256": "1025fddef90bdc0d58bcc22088d9c340df8646f03d96b3162f870f412c730a8e",
       "privatePathsRedacted": true
     },
     {
       "report": "source-model-verification.json",
-      "privateEvidenceSha256": "e4f347ea8f87199b7c3a8c97f4b5d550b7357b7e9c4563fee2e3f8c4cfc3b89b",
-      "publishedSha256": "b2a5da3e7d717ab27fe1b65d970f2bd0fa5c3326355700e5b359b1572f89e855",
+      "privateEvidenceSha256": "dbc453a585e84e39746425fea6e481936fb7ac6f0c066aff8b3876d559a43ac9",
+      "publishedSha256": "c500c7a54cf77c453e0ba560ef670adaf974a391be817c00f0bd778ddca45956",
       "privatePathsRedacted": true
     },
     {
       "report": "generation-run.json",
-      "privateEvidenceSha256": "47168e4282992e64e1e5243719a6ac2f7a713817c769a95569dd67abc5b93f57",
-      "publishedSha256": "47168e4282992e64e1e5243719a6ac2f7a713817c769a95569dd67abc5b93f57",
+      "privateEvidenceSha256": "c58aa420d8f2af213dbb69d18f83d6a100b3519d1078e3e26879c85cc6f64908",
+      "publishedSha256": "c58aa420d8f2af213dbb69d18f83d6a100b3519d1078e3e26879c85cc6f64908",
       "privatePathsRedacted": true
     },
     {
       "report": "static-validation-run.json",
-      "privateEvidenceSha256": "9c70049722ea97128ae4d680ea706adaae0a2bdd842db67ba3a1961c034005ec",
-      "publishedSha256": "9c70049722ea97128ae4d680ea706adaae0a2bdd842db67ba3a1961c034005ec",
+      "privateEvidenceSha256": "c6c3a79b18a30ed7ac788261ff64dfc61e4f064b87ed01e0a3a9183193da6593",
+      "publishedSha256": "c6c3a79b18a30ed7ac788261ff64dfc61e4f064b87ed01e0a3a9183193da6593",
       "privatePathsRedacted": true
     },
     {
       "report": "manual-consumed-snapshot.json",
-      "privateEvidenceSha256": "0b4a4de5b25c465790e6abbee525ab7f627b3c3f6d2343a950268d31fad376fe",
-      "publishedSha256": "0b4a4de5b25c465790e6abbee525ab7f627b3c3f6d2343a950268d31fad376fe",
+      "privateEvidenceSha256": "f9b0af0ac6b483666f0ca2ee4efc1c05f46445d4a6f94bde4275d35502109800",
+      "publishedSha256": "f9b0af0ac6b483666f0ca2ee4efc1c05f46445d4a6f94bde4275d35502109800",
       "privatePathsRedacted": true
     },
     {
@@ -396,15 +414,15 @@
     },
     {
       "report": "source-classification-counts.json",
-      "privateEvidenceSha256": "9abddba78931c37d831f0e090781afa2687d92814a4813b643e4644a493a4d76",
-      "publishedSha256": "9abddba78931c37d831f0e090781afa2687d92814a4813b643e4644a493a4d76",
+      "privateEvidenceSha256": "1ddef1e7402d288048af560d47b23f30560d5ab99138c66b74222e3f005c3b46",
+      "publishedSha256": "1ddef1e7402d288048af560d47b23f30560d5ab99138c66b74222e3f005c3b46",
       "privatePathsRedacted": true
     }
   ],
   "manualSourceReview": {
     "chapters": 19,
     "navigationGuides": 1,
-    "sourceLinks": 1244,
+    "sourceLinks": 1383,
     "runtimeCertified": false
   }
 }

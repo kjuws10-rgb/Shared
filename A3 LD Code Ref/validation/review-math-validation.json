@@ -1,0 +1,120 @@
+{
+  "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+  "passed": true,
+  "total": 20,
+  "failures": 0,
+  "scope": "Exact current source files compiled in an isolated math-only console. Synthetic values only. No application Main, UI, equipment, communications, vendor DLL or AeroScript.",
+  "checks": [
+    {
+      "name": "two anchors linear interior",
+      "passed": true
+    },
+    {
+      "name": "three anchors Lagrange interior 7.5",
+      "passed": true
+    },
+    {
+      "name": "below range clamps first anchor",
+      "passed": true
+    },
+    {
+      "name": "above range clamps last anchor",
+      "passed": true
+    },
+    {
+      "name": "exact first endpoint",
+      "passed": true
+    },
+    {
+      "name": "exact interior anchor",
+      "passed": true
+    },
+    {
+      "name": "one anchor is constant both directions",
+      "passed": true
+    },
+    {
+      "name": "duplicate Y rejected",
+      "passed": true
+    },
+    {
+      "name": "rounded duplicate Y rejected",
+      "passed": true
+    },
+    {
+      "name": "different cells remain separate",
+      "passed": true
+    },
+    {
+      "name": "MatrixColumn joins X drift within logical column",
+      "passed": true
+    },
+    {
+      "name": "different logical columns remain separate",
+      "passed": true
+    },
+    {
+      "name": "null MatrixColumn preserves rounded X fallback",
+      "passed": true
+    },
+    {
+      "name": "null MatrixColumn does not join different X",
+      "passed": true
+    },
+    {
+      "name": "zero-anchor column skipped while other column survives",
+      "passed": true
+    },
+    {
+      "name": "empty measurements rejected",
+      "passed": true
+    },
+    {
+      "name": "nonfinite input rejected",
+      "passed": true
+    },
+    {
+      "name": "same math preserves caller units",
+      "passed": true
+    },
+    {
+      "name": "actual 45-degree layout uses global DesignY and logical column",
+      "passed": true
+    },
+    {
+      "name": "actual 90-degree logical column still rejects duplicate global Y",
+      "passed": true
+    }
+  ],
+  "executionCountMeaning": "20 unique current cases, not added to prior run test totals; repeat only captured artifact",
+  "formalEquipmentBuild": "not_run",
+  "sourceFiles": [
+    {
+      "path": "Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs",
+      "readonlySourceSha256": "ec4e9d5bd7ad1129c23e2f1c83b1351ff81095c321d6224d40eb3e362c10792c",
+      "verificationCloneSha256": "ec4e9d5bd7ad1129c23e2f1c83b1351ff81095c321d6224d40eb3e362c10792c",
+      "match": true
+    },
+    {
+      "path": "Drilling.Common/Recipe/CCellPatternCalculator.cs",
+      "readonlySourceSha256": "2d09557b69d8cf7e03b380e9adf01f5938a8d0b9f7bdf79dff397778013431fd",
+      "verificationCloneSha256": "2d09557b69d8cf7e03b380e9adf01f5938a8d0b9f7bdf79dff397778013431fd",
+      "match": true
+    }
+  ],
+  "verificationClone": {
+    "head": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+    "pushUrl": "DISABLED",
+    "status": ""
+  },
+  "staticOnlyChecks": [
+    "CReviewManager未측정/NG/중복ShotKey보호 및 mm변환:원문정적확인,console실행에포함하지않음",
+    "별도ManualWorkspace입력µm/MatrixColumn미주입:정적추적",
+    "Sampling MASKING/CHESS/ZeroLine flag와ValidationMessage전파:정적추적,실제UI/Stage실행안함"
+  ],
+  "limitations": [
+    "90도globalDesignY중복거부는현재순수함수의제한을기대한검사로PASS;회전완전지원/실기결함확정아님",
+    "새Sample수치한계/Field/원자성잔건이해결됐다는시험아님",
+    "production CSV/JSON records used: none; all inputs synthetic"
+  ]
+}

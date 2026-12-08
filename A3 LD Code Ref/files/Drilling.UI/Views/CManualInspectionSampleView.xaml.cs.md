@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
-| 원본 SHA256 | c038466f94a8677a4db6667d60681ed89842b020dae2f84d39da76023aba9b52 |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 SHA256 | 5619eea2e9a9dcbdec98ed95efa516e3a32857408dc22fe81251b1ab7ccc05b0 |
 | 파일 분류 | code |
-| 원본 크기/행 | 81,881 bytes / 1,665 physical lines |
+| 원본 크기/행 | 82,020 bytes / 1,667 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -21,7 +21,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 타입 | 구분 | 원본 범위 | 선언/상속 |
 | --- | --- | --- | --- |
-| CManualInspectionSampleView | ClassDeclaration | 12–1665 | CManualInspectionSampleView: UserControl |
+| CManualInspectionSampleView | ClassDeclaration | 12–1667 | CManualInspectionSampleView: UserControl |
 | ViewChoice | RecordDeclaration | 26–35 | ViewChoice |
 | InspectionHeadChoice | ClassDeclaration | 37–42 | InspectionHeadChoice |
 | InspectionProjection | RecordDeclaration | 44–47 | InspectionProjection |
@@ -194,38 +194,38 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | InvalidateInspectionPreviewCache | MethodDeclaration | L1128–1133 | void Drilling.UI.Views.CManualInspectionSampleView.InvalidateInspectionPreviewCache() |
 | InspectionConditionSummary | MethodDeclaration | L1135–1146 | string Drilling.UI.Views.CManualInspectionSampleView.InspectionConditionSummary() |
 | RefreshMaps | MethodDeclaration | L1148–1148 | void Drilling.UI.Views.CManualInspectionSampleView.RefreshMaps() |
-| RefreshMapsCore | MethodDeclaration | L1150–1313 | void Drilling.UI.Views.CManualInspectionSampleView.RefreshMapsCore(bool) |
-| FormatReferenceAxis | MethodDeclaration | L1315–1317 | string Drilling.UI.Views.CManualInspectionSampleView.FormatReferenceAxis(double?) |
-| SampleReviewMeasurementSource | FieldDeclaration | L1319–1319 | string Drilling.UI.Views.CManualInspectionSampleView.SampleReviewMeasurementSource |
-| HasDisplayedResult | MethodDeclaration | L1321–1322 | bool Drilling.UI.Views.CManualInspectionSampleView.HasDisplayedResult(Drilling.UI.Views.CManualInspectionUiPoint) |
-| FilterEditedResultPoints | MethodDeclaration | L1324–1336 | Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.FilterEditedResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiSnapshot) |
-| AddEditedFineLineMasks | MethodDeclaration | L1338–1347 | Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.AddEditedFineLineMasks(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiPoint[]) |
-| OverlaySampleReviewResults | MethodDeclaration | L1349–1386 | Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleReviewResults(Drilling.UI.Views.CManualInspectionUiPoint[]) |
-| GetResultPoints | MethodDeclaration | L1388–1405 | Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.GetResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionSampleView.InspectionProjection) |
-| MapViewport_SizeChanged | MethodDeclaration | L1407–1407 | void Drilling.UI.Views.CManualInspectionSampleView.MapViewport_SizeChanged(object, SizeChangedEventArgs) |
-| ResultMapScrollViewer_ScrollChanged | MethodDeclaration | L1409–1410 | void Drilling.UI.Views.CManualInspectionSampleView.ResultMapScrollViewer_ScrollChanged(object, ScrollChangedEventArgs) |
-| OffsetMapScrollViewer_ScrollChanged | MethodDeclaration | L1412–1413 | void Drilling.UI.Views.CManualInspectionSampleView.OffsetMapScrollViewer_ScrollChanged(object, ScrollChangedEventArgs) |
-| SynchronizeMapScroll | MethodDeclaration | L1415–1425 | void Drilling.UI.Views.CManualInspectionSampleView.SynchronizeMapScroll(ScrollViewer, ScrollViewer) |
-| QueueMapCanvasUpdate | MethodDeclaration | L1427–1439 | void Drilling.UI.Views.CManualInspectionSampleView.QueueMapCanvasUpdate(bool) |
-| UpdateMapCanvasSize | MethodDeclaration | L1441–1502 | void Drilling.UI.Views.CManualInspectionSampleView.UpdateMapCanvasSize(bool) |
-| HeadCardHeight | MethodDeclaration | L1504–1511 | double Drilling.UI.Views.CManualInspectionSampleView.HeadCardHeight(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>) |
-| ViewportSize | MethodDeclaration | L1513–1518 | Size Drilling.UI.Views.CManualInspectionSampleView.ViewportSize(ScrollViewer) |
-| SetMapCanvasSize | MethodDeclaration | L1520–1526 | void Drilling.UI.Views.CManualInspectionSampleView.SetMapCanvasSize(FrameworkElement, double, double) |
-| TryGetHeadCellGrid | MethodDeclaration | L1528–1534 | bool Drilling.UI.Views.CManualInspectionSampleView.TryGetHeadCellGrid(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, out int, out int) |
-| TryGetAllCellCardGrid | MethodDeclaration | L1536–1543 | bool Drilling.UI.Views.CManualInspectionSampleView.TryGetAllCellCardGrid(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, out int, out int) |
-| OffsetScatterPoints | MethodDeclaration | L1545–1566 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint> Drilling.UI.Views.CManualInspectionSampleView.OffsetScatterPoints(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, string) |
-| RefreshLevelLegend | MethodDeclaration | L1568–1621 | void Drilling.UI.Views.CManualInspectionSampleView.RefreshLevelLegend() |
-| SeedScatterAxis | MethodDeclaration | L1623–1632 | void Drilling.UI.Views.CManualInspectionSampleView.SeedScatterAxis(Drilling.UI.Views.CManualInspectionScatterControl, TextBox, TextBox, TextBox) |
-| ApplyScatterAxis | MethodDeclaration | L1634–1649 | void Drilling.UI.Views.CManualInspectionSampleView.ApplyScatterAxis(Drilling.UI.Views.CManualInspectionScatterControl, TextBox, TextBox, TextBox) |
-| TryAxisValue | MethodDeclaration | L1651–1655 | bool Drilling.UI.Views.CManualInspectionSampleView.TryAxisValue(string, out double) |
-| AxisText | MethodDeclaration | L1657–1657 | string Drilling.UI.Views.CManualInspectionSampleView.AxisText(double) |
-| ShowAxisError | MethodDeclaration | L1659–1664 | void Drilling.UI.Views.CManualInspectionSampleView.ShowAxisError(string) |
+| RefreshMapsCore | MethodDeclaration | L1150–1315 | void Drilling.UI.Views.CManualInspectionSampleView.RefreshMapsCore(bool) |
+| FormatReferenceAxis | MethodDeclaration | L1317–1319 | string Drilling.UI.Views.CManualInspectionSampleView.FormatReferenceAxis(double?) |
+| SampleReviewMeasurementSource | FieldDeclaration | L1321–1321 | string Drilling.UI.Views.CManualInspectionSampleView.SampleReviewMeasurementSource |
+| HasDisplayedResult | MethodDeclaration | L1323–1324 | bool Drilling.UI.Views.CManualInspectionSampleView.HasDisplayedResult(Drilling.UI.Views.CManualInspectionUiPoint) |
+| FilterEditedResultPoints | MethodDeclaration | L1326–1338 | Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.FilterEditedResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiSnapshot) |
+| AddEditedFineLineMasks | MethodDeclaration | L1340–1349 | Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.AddEditedFineLineMasks(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiPoint[]) |
+| OverlaySampleReviewResults | MethodDeclaration | L1351–1388 | Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleReviewResults(Drilling.UI.Views.CManualInspectionUiPoint[]) |
+| GetResultPoints | MethodDeclaration | L1390–1407 | Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.GetResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionSampleView.InspectionProjection) |
+| MapViewport_SizeChanged | MethodDeclaration | L1409–1409 | void Drilling.UI.Views.CManualInspectionSampleView.MapViewport_SizeChanged(object, SizeChangedEventArgs) |
+| ResultMapScrollViewer_ScrollChanged | MethodDeclaration | L1411–1412 | void Drilling.UI.Views.CManualInspectionSampleView.ResultMapScrollViewer_ScrollChanged(object, ScrollChangedEventArgs) |
+| OffsetMapScrollViewer_ScrollChanged | MethodDeclaration | L1414–1415 | void Drilling.UI.Views.CManualInspectionSampleView.OffsetMapScrollViewer_ScrollChanged(object, ScrollChangedEventArgs) |
+| SynchronizeMapScroll | MethodDeclaration | L1417–1427 | void Drilling.UI.Views.CManualInspectionSampleView.SynchronizeMapScroll(ScrollViewer, ScrollViewer) |
+| QueueMapCanvasUpdate | MethodDeclaration | L1429–1441 | void Drilling.UI.Views.CManualInspectionSampleView.QueueMapCanvasUpdate(bool) |
+| UpdateMapCanvasSize | MethodDeclaration | L1443–1504 | void Drilling.UI.Views.CManualInspectionSampleView.UpdateMapCanvasSize(bool) |
+| HeadCardHeight | MethodDeclaration | L1506–1513 | double Drilling.UI.Views.CManualInspectionSampleView.HeadCardHeight(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>) |
+| ViewportSize | MethodDeclaration | L1515–1520 | Size Drilling.UI.Views.CManualInspectionSampleView.ViewportSize(ScrollViewer) |
+| SetMapCanvasSize | MethodDeclaration | L1522–1528 | void Drilling.UI.Views.CManualInspectionSampleView.SetMapCanvasSize(FrameworkElement, double, double) |
+| TryGetHeadCellGrid | MethodDeclaration | L1530–1536 | bool Drilling.UI.Views.CManualInspectionSampleView.TryGetHeadCellGrid(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, out int, out int) |
+| TryGetAllCellCardGrid | MethodDeclaration | L1538–1545 | bool Drilling.UI.Views.CManualInspectionSampleView.TryGetAllCellCardGrid(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, out int, out int) |
+| OffsetScatterPoints | MethodDeclaration | L1547–1568 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint> Drilling.UI.Views.CManualInspectionSampleView.OffsetScatterPoints(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, string) |
+| RefreshLevelLegend | MethodDeclaration | L1570–1623 | void Drilling.UI.Views.CManualInspectionSampleView.RefreshLevelLegend() |
+| SeedScatterAxis | MethodDeclaration | L1625–1634 | void Drilling.UI.Views.CManualInspectionSampleView.SeedScatterAxis(Drilling.UI.Views.CManualInspectionScatterControl, TextBox, TextBox, TextBox) |
+| ApplyScatterAxis | MethodDeclaration | L1636–1651 | void Drilling.UI.Views.CManualInspectionSampleView.ApplyScatterAxis(Drilling.UI.Views.CManualInspectionScatterControl, TextBox, TextBox, TextBox) |
+| TryAxisValue | MethodDeclaration | L1653–1657 | bool Drilling.UI.Views.CManualInspectionSampleView.TryAxisValue(string, out double) |
+| AxisText | MethodDeclaration | L1659–1659 | string Drilling.UI.Views.CManualInspectionSampleView.AxisText(double) |
+| ShowAxisError | MethodDeclaration | L1661–1666 | void Drilling.UI.Views.CManualInspectionSampleView.ShowAxisError(string) |
 
 ## 멤버별 상세 계약·호출·처리 해설
 
 ### FieldDeclaration `InspectionPreviewProviderProperty` · L14–18
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:14–18](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L14-L18)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:14–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L14-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -257,7 +257,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `InspectionPreviewProvider` · L20–24
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:20–24](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L20-L24)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:20–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L20-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -272,7 +272,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_InspectionPreviewProvider` · L22–22
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L22-L22)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -299,7 +299,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_InspectionPreviewProvider` · L23–23
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L23-L23)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -332,7 +332,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Label` · L28–33
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:28–33](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L28-L33)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:28–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L28-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -362,7 +362,7 @@ flowchart TD
 
 ### MethodDeclaration `ToString` · L34–34
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L34-L34)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -377,7 +377,7 @@ flowchart TD
 
 ### PropertyDeclaration `Number` · L39–39
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L39-L39)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -392,7 +392,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Number` · L39–39
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L39-L39)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -407,7 +407,7 @@ flowchart TD
 
 ### PropertyDeclaration `Label` · L40–40
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L40-L40)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L40-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -422,7 +422,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsSelected` · L41–41
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L41-L41)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L41-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -437,7 +437,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsSelected` · L41–41
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L41-L41)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L41-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -452,7 +452,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_IsSelected` · L41–41
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L41-L41)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L41-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -473,7 +473,7 @@ flowchart TD
 
 ### FieldDeclaration `ResultEditMode` · L53–53
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L53-L53)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L53-L53)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -494,7 +494,7 @@ flowchart TD
 
 ### FieldDeclaration `InspectionModes` · L54–54
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L54-L54)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L54-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -515,7 +515,7 @@ flowchart TD
 
 ### FieldDeclaration `GlassLineToleranceMm` · L55–55
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L55-L55)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L55-L55)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -536,7 +536,7 @@ flowchart TD
 
 ### FieldDeclaration `_controller` · L57–57
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L57-L57)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L57-L57)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -551,7 +551,7 @@ flowchart TD
 
 ### FieldDeclaration `_snapshot` · L58–58
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L58-L58)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L58-L58)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -579,7 +579,7 @@ flowchart TD
 
 ### FieldDeclaration `_selected` · L59–59
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L59-L59)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L59-L59)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -607,7 +607,7 @@ flowchart TD
 
 ### FieldDeclaration `_inspectionHeads` · L60–60
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L60-L60)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L60-L60)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -628,7 +628,7 @@ flowchart TD
 
 ### FieldDeclaration `_focusKey` · L61–61
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L61-L61)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L61-L61)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -643,7 +643,7 @@ flowchart TD
 
 ### FieldDeclaration `_workspaceIdentity` · L62–62
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L62-L62)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L62-L62)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -664,7 +664,7 @@ flowchart TD
 
 ### FieldDeclaration `_viewChoiceSignature` · L63–63
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L63-L63)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L63-L63)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -685,7 +685,7 @@ flowchart TD
 
 ### FieldDeclaration `_inspectionHeadSignature` · L64–64
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L64-L64)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L64-L64)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -706,7 +706,7 @@ flowchart TD
 
 ### FieldDeclaration `_viewBasis` · L65–65
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L65-L65)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L65-L65)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -727,7 +727,7 @@ flowchart TD
 
 ### FieldDeclaration `_inspectionMode` · L66–66
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L66-L66)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L66-L66)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -748,7 +748,7 @@ flowchart TD
 
 ### FieldDeclaration `_selectionScope` · L67–67
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L67-L67)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L67-L67)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -769,7 +769,7 @@ flowchart TD
 
 ### FieldDeclaration `_selectedCell` · L68–68
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L68-L68)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L68-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -784,7 +784,7 @@ flowchart TD
 
 ### FieldDeclaration `_selectedHead` · L69–69
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L69-L69)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L69-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -799,7 +799,7 @@ flowchart TD
 
 ### FieldDeclaration `_inspectionFilterEnabled` · L70–70
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L70-L70)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L70-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -814,7 +814,7 @@ flowchart TD
 
 ### FieldDeclaration `_refreshPending` · L71–71
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L71-L71)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L71-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -829,7 +829,7 @@ flowchart TD
 
 ### FieldDeclaration `_attached` · L72–72
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L72-L72)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L72-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -844,7 +844,7 @@ flowchart TD
 
 ### FieldDeclaration `_updating` · L73–73
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L73-L73)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L73-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -859,7 +859,7 @@ flowchart TD
 
 ### FieldDeclaration `_resultDispersion` · L74–74
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L74-L74)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L74-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -874,7 +874,7 @@ flowchart TD
 
 ### FieldDeclaration `_offsetDispersion` · L75–75
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L75-L75)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -889,7 +889,7 @@ flowchart TD
 
 ### FieldDeclaration `_offsetCollapsed` · L76–76
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L76-L76)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -904,7 +904,7 @@ flowchart TD
 
 ### FieldDeclaration `_levelLegendSignature` · L77–77
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L77-L77)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -925,7 +925,7 @@ flowchart TD
 
 ### FieldDeclaration `_offsetScatterSource` · L78–78
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L78-L78)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -940,7 +940,7 @@ flowchart TD
 
 ### FieldDeclaration `_offsetScatterPoints` · L79–79
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L79-L79)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -961,7 +961,7 @@ flowchart TD
 
 ### FieldDeclaration `_offsetScatterScope` · L80–80
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L80-L80)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -982,7 +982,7 @@ flowchart TD
 
 ### FieldDeclaration `_resultAxisInitialized` · L81–81
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L81-L81)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -997,7 +997,7 @@ flowchart TD
 
 ### FieldDeclaration `_offsetAxisInitialized` · L82–82
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L82-L82)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1012,7 +1012,7 @@ flowchart TD
 
 ### FieldDeclaration `_syncingMapScroll` · L83–83
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L83-L83)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L83-L83)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1027,7 +1027,7 @@ flowchart TD
 
 ### FieldDeclaration `_resetMapScrollPending` · L84–84
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L84-L84)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L84-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1042,7 +1042,7 @@ flowchart TD
 
 ### FieldDeclaration `_mapCanvasUpdatePending` · L85–85
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L85-L85)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L85-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1057,7 +1057,7 @@ flowchart TD
 
 ### FieldDeclaration `_mapCanvasScope` · L86–86
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L86-L86)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L86-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1078,7 +1078,7 @@ flowchart TD
 
 ### FieldDeclaration `_inspectionPreviewPreparationCancellation` · L87–87
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L87-L87)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1093,7 +1093,7 @@ flowchart TD
 
 ### FieldDeclaration `_inspectionPreview` · L88–88
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L88-L88)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L88-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1108,7 +1108,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 88 | CSampleInspectionPreview.Empty | resolved | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.CSampleInspectionPreview.Empty(string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:78 |
+| 88 | CSampleInspectionPreview.Empty | resolved | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.CSampleInspectionPreview.Empty(string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:79 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1121,7 +1121,7 @@ flowchart TD
 
 ### FieldDeclaration `_inspectionPreviewCacheProvider` · L89–89
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L89-L89)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L89-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1136,7 +1136,7 @@ flowchart TD
 
 ### FieldDeclaration `_inspectionPreviewCacheSource` · L90–90
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L90-L90)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L90-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1151,7 +1151,7 @@ flowchart TD
 
 ### FieldDeclaration `_inspectionPreviewRequestSignature` · L91–91
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L91-L91)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1172,7 +1172,7 @@ flowchart TD
 
 ### FieldDeclaration `_roughRepresentativeOverrides` · L92–92
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L92-L92)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1193,7 +1193,7 @@ flowchart TD
 
 ### FieldDeclaration `_basisPointSource` · L93–93
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L93-L93)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1208,7 +1208,7 @@ flowchart TD
 
 ### FieldDeclaration `_basisPointCacheKey` · L94–94
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L94-L94)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1229,7 +1229,7 @@ flowchart TD
 
 ### FieldDeclaration `_basisPointCache` · L95–95
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L95-L95)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L95-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1250,7 +1250,7 @@ flowchart TD
 
 ### FieldDeclaration `_inspectionProjectionSource` · L96–96
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L96-L96)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L96-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1265,7 +1265,7 @@ flowchart TD
 
 ### FieldDeclaration `_inspectionProjectionPreview` · L97–97
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L97-L97)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L97-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1280,7 +1280,7 @@ flowchart TD
 
 ### FieldDeclaration `_inspectionProjectionMode` · L98–98
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L98-L98)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L98-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1301,7 +1301,7 @@ flowchart TD
 
 ### FieldDeclaration `_inspectionProjectionBeam` · L99–99
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L99-L99)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L99-L99)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1316,7 +1316,7 @@ flowchart TD
 
 ### FieldDeclaration `_inspectionProjectionSelection` · L100–100
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L100-L100)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L100-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1344,7 +1344,7 @@ flowchart TD
 
 ### FieldDeclaration `_inspectionProjection` · L101–101
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L101-L101)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L101-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1376,7 +1376,7 @@ flowchart TD
 
 ### FieldDeclaration `_resultPointBasisSource` · L102–102
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L102-L102)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L102-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1391,7 +1391,7 @@ flowchart TD
 
 ### FieldDeclaration `_resultPointProjection` · L103–103
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L103-L103)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L103-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1406,7 +1406,7 @@ flowchart TD
 
 ### FieldDeclaration `_filteredResultPointCache` · L104–104
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L104-L104)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L104-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1427,7 +1427,7 @@ flowchart TD
 
 ### FieldDeclaration `_renderedResultPoints` · L105–105
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L105-L105)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L105-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1448,7 +1448,7 @@ flowchart TD
 
 ### FieldDeclaration `_renderedOffsetPoints` · L106–106
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L106-L106)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L106-L106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1469,7 +1469,7 @@ flowchart TD
 
 ### FieldDeclaration `_reviewViewerWindow` · L107–107
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L107-L107)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L107-L107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1484,7 +1484,7 @@ flowchart TD
 
 ### FieldDeclaration `_sampleStartClickInProgress` · L108–108
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L108-L108)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L108-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1499,7 +1499,7 @@ flowchart TD
 
 ### FieldDeclaration `_sampleResultPending` · L109–109
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L109-L109)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L109-L109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1514,7 +1514,7 @@ flowchart TD
 
 ### FieldDeclaration `_loadedSampleResult` · L110–110
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L110-L110)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L110-L110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1529,7 +1529,7 @@ flowchart TD
 
 ### FieldDeclaration `_sampleDisplayFrame` · L111–111
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L111-L111)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L111-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1544,7 +1544,7 @@ flowchart TD
 
 ### FieldDeclaration `_sampleDisplayPoints` · L112–112
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L112-L112)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L112-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1572,7 +1572,7 @@ flowchart TD
 
 ### PropertyDeclaration `RoughReferenceConfirmation` · L114–115
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:114–115](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L114-L115)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:114–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L114-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1599,7 +1599,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RoughReferenceConfirmation` · L114–114
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L114-L114)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L114-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1614,7 +1614,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_RoughReferenceConfirmation` · L114–114
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L114-L114)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L114-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1635,7 +1635,7 @@ flowchart TD
 
 ### PropertyDeclaration `FineSelectionBlockedNotice` · L116–117
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:116–117](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L116-L117)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:116–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L116-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1662,7 +1662,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_FineSelectionBlockedNotice` · L116–116
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L116-L116)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L116-L116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1677,7 +1677,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_FineSelectionBlockedNotice` · L116–116
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L116-L116)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L116-L116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1698,7 +1698,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L119–133
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:119–133](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L119-L133)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:119–133](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L119-L133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1753,7 +1753,7 @@ flowchart TD
 
 ### MethodDeclaration `InspectionPreviewProviderChanged` · L135–148
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:135–148](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L135-L148)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:135–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L135-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1817,7 +1817,7 @@ flowchart TD
 
 ### MethodDeclaration `View_Loaded` · L150–158
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:150–158](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L150-L158)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:150–158](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L150-L158)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1869,7 +1869,7 @@ flowchart TD
 
 ### MethodDeclaration `View_Unloaded` · L160–171
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:160–171](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L160-L171)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:160–171](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L160-L171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1924,7 +1924,7 @@ flowchart TD
 
 ### MethodDeclaration `PrepareInspectionPreviewAsync` · L173–199
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:173–199](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L173-L199)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:173–199](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L173-L199)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1937,8 +1937,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L147-L147) | view.PrepareInspectionPreviewAsync | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L157-L157) | PrepareInspectionPreviewAsync | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L147-L147) | view.PrepareInspectionPreviewAsync | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L157-L157) | PrepareInspectionPreviewAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1947,7 +1947,7 @@ flowchart TD
 | 175 | .Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
 | 176 | .Dispose | resolved | void System.Threading.CancellationTokenSource.Dispose() |
 | 177 | new CancellationTokenSource | resolved | System.Threading.CancellationTokenSource.CancellationTokenSource() |
-| 183 | provider.PrepareSampleInspectionPreviewAsync | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task Drilling.UI.Views.ISampleInspectionPreviewProvider.PrepareSampleInspectionPreviewAsync(System.Threading.CancellationToken) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:100 |
+| 183 | provider.PrepareSampleInspectionPreviewAsync | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task Drilling.UI.Views.ISampleInspectionPreviewProvider.PrepareSampleInspectionPreviewAsync(System.Threading.CancellationToken) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:101 |
 | 185 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
 | 187 | InvalidateInspectionPreviewCache | resolved | void Drilling.UI.Views.CManualInspectionSampleView.InvalidateInspectionPreviewCache() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1128 |
 | 188 | Refresh | resolved | void Drilling.UI.Views.CManualInspectionSampleView.Refresh() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:234 |
@@ -2001,7 +2001,7 @@ flowchart TD
 
 ### MethodDeclaration `View_DataContextChanged` · L201–207
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:201–207](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L201-L207)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:201–207](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L201-L207)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2053,7 +2053,7 @@ flowchart TD
 
 ### MethodDeclaration `AttachController` · L209–215
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:209–215](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L209-L215)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:209–215](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L209-L215)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2066,8 +2066,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L154-L154) | AttachController | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L205-L205) | AttachController | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L154-L154) | AttachController | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L205-L205) | AttachController | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2092,7 +2092,7 @@ flowchart TD
 
 ### MethodDeclaration `DetachController` · L217–221
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:217–221](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L217-L221)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:217–221](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L217-L221)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2105,8 +2105,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L170-L170) | DetachController | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L203-L203) | DetachController | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L170-L170) | DetachController | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L203-L203) | DetachController | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2129,7 +2129,7 @@ flowchart TD
 
 ### MethodDeclaration `Controller_Changed` · L223–232
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:223–232](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L223-L232)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:223–232](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L223-L232)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2196,7 +2196,7 @@ flowchart TD
 
 ### MethodDeclaration `Refresh` · L234–303
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:234–303](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L234-L303)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:234–303](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L234-L303)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2209,20 +2209,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L176-L176) | Refresh | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L206-L206) | Refresh | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L131-L131) | Refresh | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L146-L146) | view.Refresh | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L156-L156) | Refresh | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L188-L188) | Refresh | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L206-L206) | Refresh | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L225-L225) | Refresh | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:230–230](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L230-L230) | Refresh | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L330-L330) | Refresh | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:346–346](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L346-L346) | Refresh | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L386-L386) | Refresh | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:409–409](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L409-L409) | Refresh | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1056–1056](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1056-L1056) | Refresh | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L176-L176) | Refresh | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L206-L206) | Refresh | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L131-L131) | Refresh | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L146-L146) | view.Refresh | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L156-L156) | Refresh | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L188-L188) | Refresh | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L206-L206) | Refresh | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L225-L225) | Refresh | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:230–230](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L230-L230) | Refresh | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L330-L330) | Refresh | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:346–346](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L346-L346) | Refresh | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L386-L386) | Refresh | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:409–409](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L409-L409) | Refresh | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1056–1056](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1056-L1056) | Refresh | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2249,7 +2249,7 @@ flowchart TD
 | 255 | _inspectionHeads.Add | resolved | bool System.Collections.Generic.HashSet<int>.Add(int) |
 | 257 | _selected.Clear | resolved | void System.Collections.Generic.HashSet<string>.Clear() |
 | 259 | _roughRepresentativeOverrides.Clear | resolved | void System.Collections.Generic.Dictionary<(string Scope, int HeadNo, int CellNo), string>.Clear() |
-| 260 | CSampleInspectionPreview.Empty | resolved | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.CSampleInspectionPreview.Empty(string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:78 |
+| 260 | CSampleInspectionPreview.Empty | resolved | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.CSampleInspectionPreview.Empty(string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:79 |
 | 262 | cells.Contains | resolved | bool System.ReadOnlySpan<int>.Contains<int>(int) |
 | 262 | cells.FirstOrDefault | resolved | int System.Collections.Generic.IEnumerable<int>.FirstOrDefault<int>() |
 | 263 | heads.Contains | resolved | bool System.ReadOnlySpan<int>.Contains<int>(int) |
@@ -2416,7 +2416,7 @@ flowchart TD
 
 ### MethodDeclaration `CellSelector_SelectionChanged` · L305–321
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:305–321](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L305-L321)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:305–321](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L305-L321)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2480,7 +2480,7 @@ flowchart TD
 
 ### MethodDeclaration `GlassCellPreviewLabel_Click` · L323–331
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:323–331](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L323-L331)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:323–331](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L323-L331)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2535,7 +2535,7 @@ flowchart TD
 
 ### MethodDeclaration `CellBasisMode_Click` · L333–333
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L333-L333)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L333-L333)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2569,7 +2569,7 @@ flowchart TD
 
 ### MethodDeclaration `HeadBasisMode_Click` · L334–334
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L334-L334)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L334-L334)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2603,7 +2603,7 @@ flowchart TD
 
 ### MethodDeclaration `InspectionBasisMode_Click` · L335–347
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:335–347](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L335-L347)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:335–347](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L335-L347)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2666,7 +2666,7 @@ flowchart TD
 
 ### PropertyDeclaration `ResultEditOnlyNg` · L349–349
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:349–349](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L349-L349)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:349–349](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L349-L349)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2681,7 +2681,7 @@ flowchart TD
 
 ### PropertyDeclaration `ResultEditLevel` · L350–351
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:350–351](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L350-L351)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:350–351](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L350-L351)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2702,7 +2702,7 @@ flowchart TD
 
 ### PropertyDeclaration `HasResultViewFilter` · L352–353
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:352–353](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L352-L353)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:352–353](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L352-L353)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2729,7 +2729,7 @@ flowchart TD
 
 ### MethodDeclaration `ResultEditViewFilter_Click` · L355–355
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L355-L355)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L355-L355)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2763,7 +2763,7 @@ flowchart TD
 
 ### MethodDeclaration `ResultLevelSelector_SelectionChanged` · L357–360
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:357–360](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L357-L360)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:357–360](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L357-L360)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2807,7 +2807,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshResultEditViewFilters` · L362–368
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:362–368](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L362-L368)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:362–368](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L362-L368)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2820,9 +2820,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:340–340](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L340-L340) | RefreshResultEditViewFilters | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L355-L355) | RefreshResultEditViewFilters | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L359-L359) | RefreshResultEditViewFilters | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:340–340](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L340-L340) | RefreshResultEditViewFilters | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L355-L355) | RefreshResultEditViewFilters | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L359-L359) | RefreshResultEditViewFilters | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2855,7 +2855,7 @@ flowchart TD
 
 ### MethodDeclaration `ResetResultEditViewFilters` · L370–377
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:370–377](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L370-L377)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:370–377](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L370-L377)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2868,8 +2868,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:402–402](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L402-L402) | ResetResultEditViewFilters | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1047–1047](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1047-L1047) | ResetResultEditViewFilters | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:402–402](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L402-L402) | ResetResultEditViewFilters | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1047–1047](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1047-L1047) | ResetResultEditViewFilters | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2885,7 +2885,7 @@ flowchart TD
 
 ### MethodDeclaration `SetViewBasis` · L379–387
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:379–387](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L379-L387)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:379–387](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L379-L387)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2904,8 +2904,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L333-L333) | SetViewBasis | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L334-L334) | SetViewBasis | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L333-L333) | SetViewBasis | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L334-L334) | SetViewBasis | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2939,7 +2939,7 @@ flowchart TD
 
 ### MethodDeclaration `InspectionModeSelector_SelectionChanged` · L389–415
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:389–415](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L389-L415)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:389–415](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L389-L415)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3014,7 +3014,7 @@ flowchart TD
 
 ### MethodDeclaration `UsesModeDefinedInspectionTargets` · L417–418
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:417–418](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L417-L418)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:417–418](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L417-L418)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3033,13 +3033,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:477–477](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L477-L477) | UsesModeDefinedInspectionTargets | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:477–477](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L477-L477) | UsesModeDefinedInspectionTargets | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `ClearTransientMapSelection` · L420–426
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:420–426](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L420-L426)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:420–426](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L420-L426)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3052,9 +3052,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L318-L318) | ClearTransientMapSelection | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:328–328](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L328-L328) | ClearTransientMapSelection | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:384–384](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L384-L384) | ClearTransientMapSelection | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L318-L318) | ClearTransientMapSelection | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:328–328](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L328-L328) | ClearTransientMapSelection | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:384–384](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L384-L384) | ClearTransientMapSelection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3082,7 +3082,7 @@ flowchart TD
 
 ### MethodDeclaration `InspectionHeadToggle_Click` · L428–435
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:428–435](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L428-L435)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:428–435](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L428-L435)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3139,7 +3139,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateInspectionHeadSelectionText` · L437–447
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:437–447](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L437-L447)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:437–447](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L437-L447)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3152,8 +3152,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L294-L294) | UpdateInspectionHeadSelectionText | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:433–433](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L433-L433) | UpdateInspectionHeadSelectionText | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L294-L294) | UpdateInspectionHeadSelectionText | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:433–433](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L433-L433) | UpdateInspectionHeadSelectionText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3194,7 +3194,7 @@ flowchart TD
 
 ### MethodDeclaration `RoughScope_Click` · L449–453
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:449–453](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L449-L453)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:449–453](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L449-L453)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3230,7 +3230,7 @@ flowchart TD
 
 ### MethodDeclaration `InspectionOption_Click` · L455–455
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L455-L455)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L455-L455)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3264,7 +3264,7 @@ flowchart TD
 
 ### MethodDeclaration `BeamSelector_SelectionChanged` · L456–456
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L456-L456)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L456-L456)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3298,7 +3298,7 @@ flowchart TD
 
 ### MethodDeclaration `SelectionScope_Click` · L458–472
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:458–472](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L458-L472)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:458–472](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L458-L472)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3360,7 +3360,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshInspectionView` · L474–485
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:474–485](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L474-L485)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:474–485](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L474-L485)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3373,11 +3373,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:414–414](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L414-L414) | RefreshInspectionView | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:434–434](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L434-L434) | RefreshInspectionView | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:452–452](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L452-L452) | RefreshInspectionView | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L455-L455) | RefreshInspectionView | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L456-L456) | RefreshInspectionView | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:414–414](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L414-L414) | RefreshInspectionView | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:434–434](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L434-L434) | RefreshInspectionView | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:452–452](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L452-L452) | RefreshInspectionView | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L455-L455) | RefreshInspectionView | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L456-L456) | RefreshInspectionView | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3414,7 +3414,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateInspectionOptions` · L487–501
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:487–501](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L487-L501)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:487–501](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L487-L501)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3427,11 +3427,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L132-L132) | UpdateInspectionOptions | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:299–299](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L299-L299) | UpdateInspectionOptions | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:408–408](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L408-L408) | UpdateInspectionOptions | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:413–413](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L413-L413) | UpdateInspectionOptions | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:451–451](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L451-L451) | UpdateInspectionOptions | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L132-L132) | UpdateInspectionOptions | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:299–299](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L299-L299) | UpdateInspectionOptions | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:408–408](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L408-L408) | UpdateInspectionOptions | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:413–413](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L413-L413) | UpdateInspectionOptions | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:451–451](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L451-L451) | UpdateInspectionOptions | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -3471,7 +3471,7 @@ flowchart TD
 
 ### MethodDeclaration `ResultMap_SelectionRequested` · L503–528
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:503–528](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L503-L528)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:503–528](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L503-L528)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3596,7 +3596,7 @@ flowchart TD
 
 ### MethodDeclaration `SampleReviewResultsChanged` · L530–533
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:530–533](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L530-L533)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:530–533](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L530-L533)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3640,7 +3640,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyScopedSelection` · L535–547
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:535–547](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L535-L547)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:535–547](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L535-L547)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3659,7 +3659,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:511–511](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L511-L511) | ApplyScopedSelection | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:511–511](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L511-L511) | ApplyScopedSelection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3718,7 +3718,7 @@ flowchart TD
 
 ### MethodDeclaration `ExpandScopedSelectionKeys` · L549–608
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:549–608](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L549-L608)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:549–608](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L549-L608)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3737,7 +3737,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:537–537](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L537-L537) | ExpandScopedSelectionKeys | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:537–537](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L537-L537) | ExpandScopedSelectionKeys | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3911,7 +3911,7 @@ flowchart TD
 
 ### LocalFunctionStatement `IsSelectedGlassLine` · L597–604
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:597–604](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L597-L604)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:597–604](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L597-L604)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3930,7 +3930,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:606–606](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L606-L606) | IsSelectedGlassLine | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:606–606](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L606-L606) | IsSelectedGlassLine | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3967,7 +3967,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildCellModelIdentities` · L610–626
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:610–626](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L610-L626)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:610–626](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L610-L626)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3986,7 +3986,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:559–559](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L559-L559) | BuildCellModelIdentities | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:559–559](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L559-L559) | BuildCellModelIdentities | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4044,7 +4044,7 @@ flowchart TD
 
 ### MethodDeclaration `TryBlockFineSelectionChange` · L628–651
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:628–651](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L628-L651)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:628–651](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L628-L651)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4063,7 +4063,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:507–507](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L507-L507) | TryBlockFineSelectionChange | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:507–507](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L507-L507) | TryBlockFineSelectionChange | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4132,7 +4132,7 @@ flowchart TD
 
 ### MethodDeclaration `TryChangeRoughRepresentative` · L653–685
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:653–685](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L653-L685)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:653–685](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L653-L685)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4151,7 +4151,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:508–508](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L508-L508) | TryChangeRoughRepresentative | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:508–508](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L508-L508) | TryChangeRoughRepresentative | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4230,7 +4230,7 @@ flowchart TD
 
 ### MethodDeclaration `ResultMapMode_Click` · L687–687
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:687–687](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L687-L687)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:687–687](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L687-L687)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4264,7 +4264,7 @@ flowchart TD
 
 ### MethodDeclaration `ResultDispersionMode_Click` · L688–688
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:688–688](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L688-L688)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:688–688](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L688-L688)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4298,7 +4298,7 @@ flowchart TD
 
 ### MethodDeclaration `OffsetMapMode_Click` · L689–689
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:689–689](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L689-L689)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:689–689](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L689-L689)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4332,7 +4332,7 @@ flowchart TD
 
 ### MethodDeclaration `OffsetDispersionMode_Click` · L690–690
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:690–690](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L690-L690)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:690–690](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L690-L690)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4366,7 +4366,7 @@ flowchart TD
 
 ### MethodDeclaration `OffsetCollapse_Click` · L691–691
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:691–691](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L691-L691)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:691–691](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L691-L691)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4400,7 +4400,7 @@ flowchart TD
 
 ### MethodDeclaration `OffsetExpand_Click` · L692–692
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:692–692](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L692-L692)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:692–692](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L692-L692)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4434,7 +4434,7 @@ flowchart TD
 
 ### MethodDeclaration `ResultScatterAxisApply_Click` · L693–694
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:693–694](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L693-L694)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:693–694](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L693-L694)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4468,7 +4468,7 @@ flowchart TD
 
 ### MethodDeclaration `OffsetScatterAxisApply_Click` · L695–696
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:695–696](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L695-L696)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:695–696](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L695-L696)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4502,7 +4502,7 @@ flowchart TD
 
 ### MethodDeclaration `SetResultMode` · L698–704
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:698–704](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L698-L704)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:698–704](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L698-L704)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4521,10 +4521,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L72-L72) | SetResultMode | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:687–687](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L687-L687) | SetResultMode | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:688–688](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L688-L688) | SetResultMode | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1053–1053](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1053-L1053) | SetResultMode | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L72-L72) | SetResultMode | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:687–687](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L687-L687) | SetResultMode | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:688–688](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L688-L688) | SetResultMode | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1053–1053](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1053-L1053) | SetResultMode | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4556,7 +4556,7 @@ flowchart TD
 
 ### MethodDeclaration `SetOffsetMode` · L706–712
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:706–712](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L706-L712)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:706–712](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L706-L712)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4575,10 +4575,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L133-L133) | SetOffsetMode | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L195-L195) | SetOffsetMode | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:689–689](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L689-L689) | SetOffsetMode | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:690–690](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L690-L690) | SetOffsetMode | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L133-L133) | SetOffsetMode | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L195-L195) | SetOffsetMode | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:689–689](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L689-L689) | SetOffsetMode | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:690–690](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L690-L690) | SetOffsetMode | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4610,7 +4610,7 @@ flowchart TD
 
 ### MethodDeclaration `SetOffsetCollapsed` · L714–720
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:714–720](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L714-L720)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:714–720](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L714-L720)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4629,10 +4629,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L132-L132) | SetOffsetCollapsed | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L194-L194) | SetOffsetCollapsed | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:691–691](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L691-L691) | SetOffsetCollapsed | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:692–692](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L692-L692) | SetOffsetCollapsed | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L132-L132) | SetOffsetCollapsed | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L194-L194) | SetOffsetCollapsed | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:691–691](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L691-L691) | SetOffsetCollapsed | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:692–692](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L692-L692) | SetOffsetCollapsed | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4667,7 +4667,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateViewModes` · L722–741
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:722–741](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L722-L741)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:722–741](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L722-L741)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4680,9 +4680,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L155-L155) | UpdateViewModes | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:702–702](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L702-L702) | UpdateViewModes | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:710–710](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L710-L710) | UpdateViewModes | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L155-L155) | UpdateViewModes | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:702–702](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L702-L702) | UpdateViewModes | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:710–710](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L710-L710) | UpdateViewModes | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4690,7 +4690,7 @@ flowchart TD
 | --- | --- | --- | --- |
 | 725 | UpdateGlassCellPreviewVisibility | resolved | void Drilling.UI.Views.CManualInspectionSampleView.UpdateGlassCellPreviewVisibility(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:773 |
 | 739 | UpdateOffsetCollapse | resolved | void Drilling.UI.Views.CManualInspectionSampleView.UpdateOffsetCollapse() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:743 |
-| 740 | QueueMapCanvasUpdate | resolved | void Drilling.UI.Views.CManualInspectionSampleView.QueueMapCanvasUpdate(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1427 |
+| 740 | QueueMapCanvasUpdate | resolved | void Drilling.UI.Views.CManualInspectionSampleView.QueueMapCanvasUpdate(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1429 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -4735,7 +4735,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateOffsetCollapse` · L743–748
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:743–748](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L743-L748)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:743–748](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L743-L748)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4748,15 +4748,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:718–718](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L718-L718) | UpdateOffsetCollapse | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:739–739](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L739-L739) | UpdateOffsetCollapse | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:718–718](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L718-L718) | UpdateOffsetCollapse | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:739–739](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L739-L739) | UpdateOffsetCollapse | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 746 | UpdateGlassCellPreviewVisibility | resolved | void Drilling.UI.Views.CManualInspectionSampleView.UpdateGlassCellPreviewVisibility(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:773 |
-| 747 | QueueMapCanvasUpdate | resolved | void Drilling.UI.Views.CManualInspectionSampleView.QueueMapCanvasUpdate(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1427 |
+| 747 | QueueMapCanvasUpdate | resolved | void Drilling.UI.Views.CManualInspectionSampleView.QueueMapCanvasUpdate(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1429 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -4780,7 +4780,7 @@ flowchart TD
 
 ### MethodDeclaration `GetScopedPoints` · L750–756
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:750–756](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L750-L756)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:750–756](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L750-L756)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4831,7 +4831,7 @@ flowchart TD
 
 ### MethodDeclaration `GetBasisPoints` · L758–769
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:758–769](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L758-L769)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:758–769](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L758-L769)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4844,8 +4844,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:752–752](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L752-L752) | GetBasisPoints | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1156–1156](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1156-L1156) | GetBasisPoints | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:752–752](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L752-L752) | GetBasisPoints | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1156–1156](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1156-L1156) | GetBasisPoints | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4889,7 +4889,7 @@ flowchart TD
 
 ### MethodDeclaration `IsAllCellScope` · L771–771
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:771–771](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L771-L771)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:771–771](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L771-L771)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4902,14 +4902,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1174–1174](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1174-L1174) | IsAllCellScope | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1453–1453](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1453-L1453) | IsAllCellScope | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1174–1174](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1174-L1174) | IsAllCellScope | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1455–1455](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1455-L1455) | IsAllCellScope | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `UpdateGlassCellPreviewVisibility` · L773–783
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:773–783](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L773-L783)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:773–783](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L773-L783)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4928,9 +4928,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:725–725](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L725-L725) | UpdateGlassCellPreviewVisibility | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:746–746](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L746-L746) | UpdateGlassCellPreviewVisibility | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1175–1175](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1175-L1175) | UpdateGlassCellPreviewVisibility | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:725–725](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L725-L725) | UpdateGlassCellPreviewVisibility | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:746–746](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L746-L746) | UpdateGlassCellPreviewVisibility | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1175–1175](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1175-L1175) | UpdateGlassCellPreviewVisibility | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4966,7 +4966,7 @@ flowchart TD
 
 ### MethodDeclaration `GetInspectionProjection` · L785–843
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:785–843](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L785-L843)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:785–843](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L785-L843)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4979,9 +4979,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:640–640](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L640-L640) | GetInspectionProjection | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:754–754](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L754-L754) | GetInspectionProjection | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1155–1155](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1155-L1155) | GetInspectionProjection | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:640–640](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L640-L640) | GetInspectionProjection | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:754–754](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L754-L754) | GetInspectionProjection | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1155–1155](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1155-L1155) | GetInspectionProjection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5118,7 +5118,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildPreviewPointIndex` · L845–855
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:845–855](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L845-L855)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:845–855](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L845-L855)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5137,7 +5137,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:807–807](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L807-L807) | BuildPreviewPointIndex | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:807–807](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L807-L807) | BuildPreviewPointIndex | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5176,7 +5176,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolvePreviewPointKeys` · L857–875
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:857–875](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L857-L875)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:857–875](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L857-L875)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5197,8 +5197,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:808–808](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L808-L808) | ResolvePreviewPointKeys | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:816–816](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L816-L816) | ResolvePreviewPointKeys | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:808–808](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L808-L808) | ResolvePreviewPointKeys | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:816–816](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L816-L816) | ResolvePreviewPointKeys | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5246,7 +5246,7 @@ flowchart TD
 
 ### MethodDeclaration `PreviewTargetMatchesPoint` · L877–881
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:877–881](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L877-L881)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:877–881](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L877-L881)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5266,7 +5266,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:663–663](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L663-L663) | PreviewTargetMatchesPoint | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:663–663](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L663-L663) | PreviewTargetMatchesPoint | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5288,7 +5288,7 @@ flowchart TD
 
 ### MethodDeclaration `SamePreviewTarget` · L883–884
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:883–884](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L883-L884)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:883–884](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L883-L884)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5308,7 +5308,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:670–670](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L670-L670) | SamePreviewTarget | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:670–670](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L670-L670) | SamePreviewTarget | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5326,7 +5326,7 @@ flowchart TD
 
 ### MethodDeclaration `PlanShotKey` · L886–887
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:886–887](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L886-L887)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:886–887](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L886-L887)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5346,8 +5346,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:852–852](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L852-L852) | PlanShotKey | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:881–881](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L881-L881) | PlanShotKey | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:852–852](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L852-L852) | PlanShotKey | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:881–881](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L881-L881) | PlanShotKey | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5367,7 +5367,7 @@ flowchart TD
 
 ### MethodDeclaration `SelectedFineLineCount` · L889–892
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:889–892](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L889-L892)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:889–892](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L889-L892)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5380,9 +5380,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:920–920](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L920-L920) | SelectedFineLineCount | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:968–968](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L968-L968) | SelectedFineLineCount | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1140–1140](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1140-L1140) | SelectedFineLineCount | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:920–920](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L920-L920) | SelectedFineLineCount | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:968–968](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L968-L968) | SelectedFineLineCount | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1140–1140](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1140-L1140) | SelectedFineLineCount | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -5396,7 +5396,7 @@ flowchart TD
 
 ### MethodDeclaration `SelectedBeamNo` · L894–894
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:894–894](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L894-L894)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:894–894](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L894-L894)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5409,12 +5409,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:789–789](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L789-L789) | SelectedBeamNo | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:922–922](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L922-L922) | SelectedBeamNo | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:970–970](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L970-L970) | SelectedBeamNo | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1119–1119](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1119-L1119) | SelectedBeamNo | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1145–1145](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1145-L1145) | SelectedBeamNo | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1359–1359](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1359-L1359) | SelectedBeamNo | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:789–789](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L789-L789) | SelectedBeamNo | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:922–922](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L922-L922) | SelectedBeamNo | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:970–970](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L970-L970) | SelectedBeamNo | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1119–1119](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1119-L1119) | SelectedBeamNo | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1145–1145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1145-L1145) | SelectedBeamNo | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1361–1361](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1361-L1361) | SelectedBeamNo | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -5426,7 +5426,7 @@ flowchart TD
 
 ### MethodDeclaration `SelectedInspectionMethod` · L895–895
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:895–895](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L895-L895)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:895–895](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L895-L895)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5439,9 +5439,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:921–921](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L921-L921) | SelectedInspectionMethod | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:969–969](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L969-L969) | SelectedInspectionMethod | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1145–1145](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1145-L1145) | SelectedInspectionMethod | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:921–921](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L921-L921) | SelectedInspectionMethod | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:969–969](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L969-L969) | SelectedInspectionMethod | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1145–1145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1145-L1145) | SelectedInspectionMethod | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -5453,7 +5453,7 @@ flowchart TD
 
 ### MethodDeclaration `IsInspectionCandidate` · L896–897
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:896–897](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L896-L897)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:896–897](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L896-L897)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5472,7 +5472,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:553–553](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L553-L553) | IsInspectionCandidate | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:553–553](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L553-L553) | IsInspectionCandidate | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5492,7 +5492,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshInspectionPreview` · L899–945
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:899–945](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L899-L945)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:899–945](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L899-L945)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5505,13 +5505,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1153–1153](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1153-L1153) | RefreshInspectionPreview | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1153–1153](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1153-L1153) | RefreshInspectionPreview | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 905 | CSampleInspectionPreview.Empty | resolved | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.CSampleInspectionPreview.Empty(string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:78 |
+| 905 | CSampleInspectionPreview.Empty | resolved | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.CSampleInspectionPreview.Empty(string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:79 |
 | 906 | InvalidateInspectionPreviewCache | resolved | void Drilling.UI.Views.CManualInspectionSampleView.InvalidateInspectionPreviewCache() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1128 |
 | 910 | BuildInspectionPreviewRequest | resolved | Drilling.UI.Views.CSampleInspectionPreviewRequest Drilling.UI.Views.CManualInspectionSampleView.BuildInspectionPreviewRequest() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:947 |
 | 915 | string.Join | resolved | string string.Join(string?, params System.ReadOnlySpan<object?>) |
@@ -5527,8 +5527,8 @@ flowchart TD
 | 924 | selectedShots .OrderBy | resolved | System.Linq.IOrderedEnumerable<Drilling.UI.Views.CSampleInspectionShot> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleInspectionShot>.OrderBy<Drilling.UI.Views.CSampleInspectionShot, int>(System.Func<Drilling.UI.Views.CSampleInspectionShot, int>) |
 | 927 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
 | 928 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
-| 936 | provider.BuildSampleInspectionPreview | resolved · 동적 구현 선택 가능 | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:101 |
-| 940 | CSampleInspectionPreview.Empty | resolved | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.CSampleInspectionPreview.Empty(string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:78 |
+| 936 | provider.BuildSampleInspectionPreview | resolved · 동적 구현 선택 가능 | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:102 |
+| 940 | CSampleInspectionPreview.Empty | resolved | Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.CSampleInspectionPreview.Empty(string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:79 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -5604,7 +5604,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildInspectionPreviewRequest` · L947–975
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:947–975](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L947-L975)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:947–975](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L947-L975)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5617,9 +5617,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:910–910](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L910-L910) | BuildInspectionPreviewRequest | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:985–985](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L985-L985) | BuildInspectionPreviewRequest | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1113–1113](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1113-L1113) | BuildInspectionPreviewRequest | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:910–910](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L910-L910) | BuildInspectionPreviewRequest | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:985–985](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L985-L985) | BuildInspectionPreviewRequest | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1113–1113](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1113-L1113) | BuildInspectionPreviewRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5681,7 +5681,7 @@ flowchart TD
 
 ### MethodDeclaration `ReviewStartButton_Click` · L977–999
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:977–999](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L977-L999)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:977–999](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L977-L999)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5704,7 +5704,7 @@ flowchart TD
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 985 | BuildInspectionPreviewRequest | resolved | Drilling.UI.Views.CSampleInspectionPreviewRequest Drilling.UI.Views.CManualInspectionSampleView.BuildInspectionPreviewRequest() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:947 |
-| 987 | provider.StartSampleReviewAsync | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<string?> Drilling.UI.Views.ISampleInspectionPreviewProvider.StartSampleReviewAsync(Drilling.UI.Views.CSampleInspectionPreviewRequest, string, string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:112 |
+| 987 | provider.StartSampleReviewAsync | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<string?> Drilling.UI.Views.ISampleInspectionPreviewProvider.StartSampleReviewAsync(Drilling.UI.Views.CSampleInspectionPreviewRequest, string, string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:113 |
 | 988 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 | 989 | OpenSampleResult | resolved | System.Threading.Tasks.Task Drilling.UI.Views.CManualInspectionSampleView.OpenSampleResult(string?, string, string) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1021 |
 | 993 | CRecipeConfirmDialog.ShowWarning | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -5757,7 +5757,7 @@ flowchart TD
 
 ### MethodDeclaration `ReviewStopButton_Click` · L1001–1006
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1001–1006](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1001-L1006)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1001–1006](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1001-L1006)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5779,7 +5779,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1004 | provider.StopSampleReview | resolved · 동적 구현 선택 가능 | void Drilling.UI.Views.ISampleInspectionPreviewProvider.StopSampleReview() · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:113 |
+| 1004 | provider.StopSampleReview | resolved · 동적 구현 선택 가능 | void Drilling.UI.Views.ISampleInspectionPreviewProvider.StopSampleReview() · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:114 |
 | 1005 | CRecipeConfirmDialog.ShowWarning | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -5810,7 +5810,7 @@ flowchart TD
 
 ### MethodDeclaration `SampleResultFile_Click` · L1008–1014
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1008–1014](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1008-L1014)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1008–1014](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1008-L1014)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5875,7 +5875,7 @@ flowchart TD
 
 ### MethodDeclaration `SampleLastResult_Click` · L1016–1019
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1016–1019](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1016-L1019)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1016–1019](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1016-L1019)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5920,7 +5920,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenSampleResult` · L1021–1041
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1021–1041](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1021-L1041)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1021–1041](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1021-L1041)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5941,14 +5941,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:989–989](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L989-L989) | OpenSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1018–1018](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1018-L1018) | OpenSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:989–989](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L989-L989) | OpenSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1018–1018](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1018-L1018) | OpenSampleResult | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1028 | provider.OpenSampleResultAsync | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.OpenSampleResultAsync(string?, string, string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:114 |
+| 1028 | provider.OpenSampleResultAsync | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.OpenSampleResultAsync(string?, string, string) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:115 |
 | 1030 | ShowLoadedSampleResult | resolved | void Drilling.UI.Views.CManualInspectionSampleView.ShowLoadedSampleResult(Drilling.UI.Views.CSampleReviewResultFrame) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1043 |
 | 1034 | CRecipeConfirmDialog.ShowWarning | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 
@@ -5994,7 +5994,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowLoadedSampleResult` · L1043–1060
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1043–1060](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1043-L1060)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1043–1060](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1043-L1060)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6013,7 +6013,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1030–1030](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1030-L1030) | ShowLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1030–1030](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1030-L1030) | ShowLoadedSampleResult | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6063,7 +6063,7 @@ flowchart TD
 
 ### MethodDeclaration `SamplePointId` · L1062–1063
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1062–1063](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1062-L1063)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1062–1063](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1062-L1063)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6082,19 +6082,19 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:213–213](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L213-L213) | SamplePointId | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L226-L226) | SamplePointId | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L20-L20) | SamplePointId | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L27-L27) | SamplePointId | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L37-L37) | SamplePointId | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L47-L47) | SamplePointId | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L82-L82) | SamplePointId | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L111-L111) | SamplePointId | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1069–1069](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1069-L1069) | SamplePointId | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1116–1116](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1116-L1116) | SamplePointId | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1309–1309](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1309-L1309) | SamplePointId | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1332–1332](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1332-L1332) | SamplePointId | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1364–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1364-L1364) | SamplePointId | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:213–213](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L213-L213) | SamplePointId | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L226-L226) | SamplePointId | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L20-L20) | SamplePointId | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L27-L27) | SamplePointId | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L37-L37) | SamplePointId | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L47-L47) | SamplePointId | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L82-L82) | SamplePointId | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L111-L111) | SamplePointId | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1069–1069](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1069-L1069) | SamplePointId | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1116–1116](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1116-L1116) | SamplePointId | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1311–1311](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1311-L1311) | SamplePointId | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1334–1334](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1334-L1334) | SamplePointId | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1366–1366](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1366-L1366) | SamplePointId | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6112,7 +6112,7 @@ flowchart TD
 
 ### MethodDeclaration `CurrentLoadedSampleResult` · L1065–1066
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1065–1066](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1065-L1066)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1065–1066](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1065-L1066)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6125,25 +6125,25 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L21-L21) | CurrentLoadedSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L59-L59) | CurrentLoadedSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L69-L69) | CurrentLoadedSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L117-L117) | CurrentLoadedSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L130-L130) | CurrentLoadedSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L150-L150) | CurrentLoadedSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L162-L162) | CurrentLoadedSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L188-L188) | CurrentLoadedSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L16-L16) | CurrentLoadedSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L49-L49) | CurrentLoadedSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L117-L117) | CurrentLoadedSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L130-L130) | CurrentLoadedSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L136-L136) | CurrentLoadedSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1069–1069](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1069-L1069) | CurrentLoadedSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1114–1114](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1114-L1114) | CurrentLoadedSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1302–1302](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1302-L1302) | CurrentLoadedSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1328–1328](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1328-L1328) | CurrentLoadedSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1342–1342](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1342-L1342) | CurrentLoadedSampleResult | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1352–1352](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1352-L1352) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L21-L21) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L59-L59) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L69-L69) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L117-L117) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L130-L130) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L150-L150) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L162-L162) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L188-L188) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L16-L16) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L49-L49) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L117-L117) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L130-L130) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L136-L136) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1069–1069](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1069-L1069) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1114–1114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1114-L1114) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1304–1304](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1304-L1304) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1330–1330](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1330-L1330) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1344–1344](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1344-L1344) | CurrentLoadedSampleResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1354–1354](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1354-L1354) | CurrentLoadedSampleResult | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -6155,7 +6155,7 @@ flowchart TD
 
 ### MethodDeclaration `IsLoadedResultShot` · L1068–1069
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1068–1069](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1068-L1069)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1068–1069](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1068-L1069)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6192,7 +6192,7 @@ flowchart TD
 
 ### MethodDeclaration `ReviewViewerButton_Click` · L1071–1109
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1071–1109](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1071-L1109)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1071–1109](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1071-L1109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6215,7 +6215,7 @@ flowchart TD
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 1076 | CRecipeConfirmDialog.ShowWarning | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 1082 | provider.PrepareSampleInspectionPreviewAsync | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task Drilling.UI.Views.ISampleInspectionPreviewProvider.PrepareSampleInspectionPreviewAsync(System.Threading.CancellationToken) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:100 |
+| 1082 | provider.PrepareSampleInspectionPreviewAsync | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task Drilling.UI.Views.ISampleInspectionPreviewProvider.PrepareSampleInspectionPreviewAsync(System.Threading.CancellationToken) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:101 |
 | 1083 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
 | 1084 | BuildReviewViewerRequest | resolved | Drilling.UI.Views.CSampleInspectionPreviewRequest Drilling.UI.Views.CManualInspectionSampleView.BuildReviewViewerRequest() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1111 |
 | 1087 | _reviewViewerWindow.UpdateRequest | resolved | void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.UpdateRequest(Drilling.UI.Views.CSampleInspectionPreviewRequest, int) · Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:65 |
@@ -6289,7 +6289,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildReviewViewerRequest` · L1111–1120
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1111–1120](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1111-L1120)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1111–1120](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1111-L1120)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6302,8 +6302,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1084–1084](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1084-L1084) | BuildReviewViewerRequest | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1125–1125](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1125-L1125) | BuildReviewViewerRequest | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1084–1084](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1084-L1084) | BuildReviewViewerRequest | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1125–1125](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1125-L1125) | BuildReviewViewerRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6362,7 +6362,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshOpenReviewViewerRequest` · L1122–1126
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1122–1126](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1122-L1126)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1122–1126](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1122-L1126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6375,10 +6375,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:367–367](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L367-L367) | RefreshOpenReviewViewerRequest | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:410–410](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L410-L410) | RefreshOpenReviewViewerRequest | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:527–527](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L527-L527) | RefreshOpenReviewViewerRequest | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1057–1057](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1057-L1057) | RefreshOpenReviewViewerRequest | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:367–367](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L367-L367) | RefreshOpenReviewViewerRequest | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:410–410](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L410-L410) | RefreshOpenReviewViewerRequest | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:527–527](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L527-L527) | RefreshOpenReviewViewerRequest | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1057–1057](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1057-L1057) | RefreshOpenReviewViewerRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6408,7 +6408,7 @@ flowchart TD
 
 ### MethodDeclaration `InvalidateInspectionPreviewCache` · L1128–1133
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1128–1133](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1128-L1133)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1128–1133](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1128-L1133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6421,9 +6421,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L145-L145) | view.InvalidateInspectionPreviewCache | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L187-L187) | InvalidateInspectionPreviewCache | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:906–906](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L906-L906) | InvalidateInspectionPreviewCache | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L145-L145) | view.InvalidateInspectionPreviewCache | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L187-L187) | InvalidateInspectionPreviewCache | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:906–906](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L906-L906) | InvalidateInspectionPreviewCache | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -6437,7 +6437,7 @@ flowchart TD
 
 ### MethodDeclaration `InspectionConditionSummary` · L1135–1146
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1135–1146](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1135-L1146)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1135–1146](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1135-L1146)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6450,8 +6450,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1179–1179](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1179-L1179) | InspectionConditionSummary | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1277–1277](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1277-L1277) | InspectionConditionSummary | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1179–1179](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1179-L1179) | InspectionConditionSummary | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1277–1277](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1277-L1277) | InspectionConditionSummary | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6494,7 +6494,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshMaps` · L1148–1148
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1148–1148](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1148-L1148)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1148–1148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1148-L1148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6507,21 +6507,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L85-L85) | RefreshMaps | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L97-L97) | RefreshMaps | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L122-L122) | RefreshMaps | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L142-L142) | RefreshMaps | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L52-L52) | RefreshMaps | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L139-L139) | RefreshMaps | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:300–300](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L300-L300) | RefreshMaps | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:320–320](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L320-L320) | RefreshMaps | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:471–471](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L471-L471) | RefreshMaps | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:484–484](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L484-L484) | RefreshMaps | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:526–526](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L526-L526) | RefreshMaps | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:546–546](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L546-L546) | RefreshMaps | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:683–683](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L683-L683) | RefreshMaps | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:711–711](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L711-L711) | RefreshMaps | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:719–719](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L719-L719) | RefreshMaps | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L85-L85) | RefreshMaps | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L97-L97) | RefreshMaps | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L122-L122) | RefreshMaps | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L142-L142) | RefreshMaps | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L52-L52) | RefreshMaps | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L139-L139) | RefreshMaps | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:300–300](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L300-L300) | RefreshMaps | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:320–320](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L320-L320) | RefreshMaps | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:471–471](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L471-L471) | RefreshMaps | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:484–484](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L484-L484) | RefreshMaps | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:526–526](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L526-L526) | RefreshMaps | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:546–546](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L546-L546) | RefreshMaps | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:683–683](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L683-L683) | RefreshMaps | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:711–711](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L711-L711) | RefreshMaps | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:719–719](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L719-L719) | RefreshMaps | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6537,9 +6537,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `RefreshMapsCore` · L1150–1313
+### MethodDeclaration `RefreshMapsCore` · L1150–1315
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1150–1313](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1150-L1313)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1150–1315](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1150-L1315)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6558,10 +6558,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L366-L366) | RefreshMapsCore | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:532–532](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L532-L532) | RefreshMapsCore | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:703–703](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L703-L703) | RefreshMapsCore | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1148–1148](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1148-L1148) | RefreshMapsCore | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L366-L366) | RefreshMapsCore | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:532–532](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L532-L532) | RefreshMapsCore | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:703–703](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L703-L703) | RefreshMapsCore | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1148–1148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1148-L1148) | RefreshMapsCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6573,16 +6573,16 @@ flowchart TD
 | 1157 | CurrentSampleOffsetWritePreview | resolved | Drilling.UI.Views.CSampleOffsetApplyPreview? Drilling.UI.Views.CManualInspectionSampleView.CurrentSampleOffsetWritePreview() · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:24 |
 | 1158 | OverlaySampleOffsetWritePreview | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleOffsetWritePreview(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>, Drilling.UI.Views.CSampleOffsetApplyPreview) · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:210 |
 | 1165 | CurrentSampleOffsetPreview | resolved | System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset>? Drilling.UI.Views.CManualInspectionSampleView.CurrentSampleOffsetPreview() · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:20 |
-| 1167 | OverlaySampleReviewResults | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleReviewResults(Drilling.UI.Views.CManualInspectionUiPoint[]) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1349 |
-| 1167 | FilterEditedResultPoints | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.FilterEditedResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1324 |
-| 1168 | GetResultPoints | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.GetResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionSampleView.InspectionProjection) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1388 |
+| 1167 | OverlaySampleReviewResults | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleReviewResults(Drilling.UI.Views.CManualInspectionUiPoint[]) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1351 |
+| 1167 | FilterEditedResultPoints | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.FilterEditedResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1326 |
+| 1168 | GetResultPoints | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.GetResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionSampleView.InspectionProjection) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1390 |
 | 1169 | OverlaySampleOffsetPreview | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleOffsetPreview(System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>, System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset>) · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:223 |
-| 1171 | AddEditedFineLineMasks | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.AddEditedFineLineMasks(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiPoint[]) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1338 |
+| 1171 | AddEditedFineLineMasks | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.AddEditedFineLineMasks(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiPoint[]) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1340 |
 | 1174 | IsAllCellScope | resolved | bool Drilling.UI.Views.CManualInspectionSampleView.IsAllCellScope() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:771 |
 | 1175 | UpdateGlassCellPreviewVisibility | resolved | void Drilling.UI.Views.CManualInspectionSampleView.UpdateGlassCellPreviewVisibility(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:773 |
 | 1179 | InspectionConditionSummary | resolved | string Drilling.UI.Views.CManualInspectionSampleView.InspectionConditionSummary() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1135 |
-| 1184 | TryGetHeadCellGrid | resolved | bool Drilling.UI.Views.CManualInspectionSampleView.TryGetHeadCellGrid(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, out int, out int) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1528 |
-| 1185 | TryGetHeadCellGrid | resolved | bool Drilling.UI.Views.CManualInspectionSampleView.TryGetHeadCellGrid(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, out int, out int) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1528 |
+| 1184 | TryGetHeadCellGrid | resolved | bool Drilling.UI.Views.CManualInspectionSampleView.TryGetHeadCellGrid(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, out int, out int) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1530 |
+| 1185 | TryGetHeadCellGrid | resolved | bool Drilling.UI.Views.CManualInspectionSampleView.TryGetHeadCellGrid(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, out int, out int) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1530 |
 | 1186 | points.Select(point => point.CellNo).ToHashSet | resolved | System.Collections.Generic.HashSet<int> System.Collections.Generic.IEnumerable<int>.ToHashSet<int>() |
 | 1186 | points.Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, int>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, int>) |
 | 1187 | offsetPoints.Select(point => point.CellNo).ToHashSet | resolved | System.Collections.Generic.HashSet<int> System.Collections.Generic.IEnumerable<int>.ToHashSet<int>() |
@@ -6600,7 +6600,7 @@ flowchart TD
 | 1207 | keys.Contains | resolved | bool System.Collections.Generic.HashSet<string>.Contains(string) |
 | 1218 | OffsetMap.Configure | unresolved | None |
 | 1227 | OffsetScatter.Configure | unresolved | None |
-| 1227 | OffsetScatterPoints | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint> Drilling.UI.Views.CManualInspectionSampleView.OffsetScatterPoints(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, string) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1545 |
+| 1227 | OffsetScatterPoints | resolved | System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint> Drilling.UI.Views.CManualInspectionSampleView.OffsetScatterPoints(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, string) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1547 |
 | 1232 | SeedScatterAxis | candidate | OverloadResolutionFailure |
 | 1239 | Enumerable.Empty<string> | resolved | System.Collections.Generic.IEnumerable<string> System.Linq.Enumerable.Empty<string>() |
 | 1240 | points.Where(point => projection.TargetKeys.Contains(point.Key)).Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, string>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, string>) |
@@ -6609,42 +6609,42 @@ flowchart TD
 | 1243 | ResultMap.Configure | unresolved | None |
 | 1252 | ResultScatter.Configure | unresolved | None |
 | 1257 | SeedScatterAxis | candidate | OverloadResolutionFailure |
-| 1265 | RefreshLevelLegend | resolved | void Drilling.UI.Views.CManualInspectionSampleView.RefreshLevelLegend() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1568 |
-| 1268 | QueueMapCanvasUpdate | resolved | void Drilling.UI.Views.CManualInspectionSampleView.QueueMapCanvasUpdate(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1427 |
+| 1265 | RefreshLevelLegend | resolved | void Drilling.UI.Views.CManualInspectionSampleView.RefreshLevelLegend() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1570 |
+| 1268 | QueueMapCanvasUpdate | resolved | void Drilling.UI.Views.CManualInspectionSampleView.QueueMapCanvasUpdate(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1429 |
 | 1270 | points.Select(point => (point.CellNo, point.ShotNo)).Distinct().Count | resolved | int System.Collections.Generic.IEnumerable<(int CellNo, int ShotNo)>.Count<(int CellNo, int ShotNo)>() |
 | 1270 | points.Select(point => (point.CellNo, point.ShotNo)).Distinct | resolved | System.Collections.Generic.IEnumerable<(int CellNo, int ShotNo)> System.Collections.Generic.IEnumerable<(int CellNo, int ShotNo)>.Distinct<(int CellNo, int ShotNo)>() |
 | 1270 | points.Select | resolved | System.Collections.Generic.IEnumerable<(int CellNo, int ShotNo)> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, (int CellNo, int ShotNo)>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, (int CellNo, int ShotNo)>) |
 | 1271 | points.Count | resolved | int System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Count<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 1272 | points.Count | resolved | int System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Count<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 1273 | points.Count | resolved | int System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Count<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
-| 1273 | HasDisplayedResult | resolved | bool Drilling.UI.Views.CManualInspectionSampleView.HasDisplayedResult(Drilling.UI.Views.CManualInspectionUiPoint) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1321 |
+| 1273 | HasDisplayedResult | resolved | bool Drilling.UI.Views.CManualInspectionSampleView.HasDisplayedResult(Drilling.UI.Views.CManualInspectionUiPoint) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1323 |
 | 1274 | offsetPoints.Count | resolved | int System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Count<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 1275 | offsetPoints.Count | resolved | int System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Count<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
 | 1277 | InspectionConditionSummary | resolved | string Drilling.UI.Views.CManualInspectionSampleView.InspectionConditionSummary() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1135 |
-| 1280 | points.Select(point => point.CellNo).Distinct().Count | resolved | int System.Collections.Generic.IEnumerable<int>.Count<int>() |
-| 1280 | points.Select(point => point.CellNo).Distinct | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Distinct<int>() |
-| 1280 | points.Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, int>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, int>) |
-| 1282 | points.Select(point => point.CellNo).Distinct().Count | resolved | int System.Collections.Generic.IEnumerable<int>.Count<int>() |
-| 1282 | points.Select(point => point.CellNo).Distinct | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Distinct<int>() |
-| 1282 | points.Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, int>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, int>) |
-| 1283 | points.Select(point => point.HeadNo).Distinct().Count | resolved | int System.Collections.Generic.IEnumerable<int>.Count<int>() |
-| 1283 | points.Select(point => point.HeadNo).Distinct | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Distinct<int>() |
+| 1281 | points.Select(point => point.CellNo).Distinct().Count | resolved | int System.Collections.Generic.IEnumerable<int>.Count<int>() |
+| 1281 | points.Select(point => point.CellNo).Distinct | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Distinct<int>() |
+| 1281 | points.Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, int>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, int>) |
+| 1283 | points.Select(point => point.CellNo).Distinct().Count | resolved | int System.Collections.Generic.IEnumerable<int>.Count<int>() |
+| 1283 | points.Select(point => point.CellNo).Distinct | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Distinct<int>() |
 | 1283 | points.Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, int>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, int>) |
-| 1287 | Math.Max | resolved | int System.Math.Max(int, int) |
-| 1288 | Math.Max | resolved | int System.Math.Max(int, int) |
-| 1297 | Math.Max | resolved | int System.Math.Max(int, int) |
-| 1299 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 1284 | points.Select(point => point.HeadNo).Distinct().Count | resolved | int System.Collections.Generic.IEnumerable<int>.Count<int>() |
+| 1284 | points.Select(point => point.HeadNo).Distinct | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Distinct<int>() |
+| 1284 | points.Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, int>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, int>) |
+| 1289 | Math.Max | resolved | int System.Math.Max(int, int) |
+| 1290 | Math.Max | resolved | int System.Math.Max(int, int) |
+| 1299 | Math.Max | resolved | int System.Math.Max(int, int) |
 | 1301 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 1302 | CurrentLoadedSampleResult | resolved | Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1065 |
-| 1303 | UpdateSampleOffsetControls | resolved | void Drilling.UI.Views.CManualInspectionSampleView.UpdateSampleOffsetControls(Drilling.UI.Views.CSampleReviewResultFrame?, bool) · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:27 |
-| 1305 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 1306 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 1306 | Path.GetFileName | resolved | string? System.IO.Path.GetFileName(string?) |
-| 1309 | .Shots.GetValueOrDefault | resolved | Drilling.UI.Views.CSampleReviewMeasurement? System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleReviewMeasurement?>.GetValueOrDefault<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleReviewMeasurement?>(Drilling.UI.Views.CSampleReviewPointId) |
-| 1309 | SamplePointId | resolved | Drilling.UI.Views.CSampleReviewPointId Drilling.UI.Views.CManualInspectionSampleView.SamplePointId(Drilling.UI.Views.CManualInspectionUiPoint) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1062 |
-| 1310 | SampleResultShotLabel | resolved | string Drilling.UI.Views.CManualInspectionSampleView.SampleResultShotLabel(Drilling.UI.Views.CManualInspectionUiPoint) · Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:101 |
-| 1311 | FormatReferenceAxis | resolved | string Drilling.UI.Views.CManualInspectionSampleView.FormatReferenceAxis(double?) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1315 |
-| 1312 | FormatReferenceAxis | resolved | string Drilling.UI.Views.CManualInspectionSampleView.FormatReferenceAxis(double?) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1315 |
+| 1303 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 1304 | CurrentLoadedSampleResult | resolved | Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1065 |
+| 1305 | UpdateSampleOffsetControls | resolved | void Drilling.UI.Views.CManualInspectionSampleView.UpdateSampleOffsetControls(Drilling.UI.Views.CSampleReviewResultFrame?, bool) · Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:27 |
+| 1307 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 1308 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 1308 | Path.GetFileName | resolved | string? System.IO.Path.GetFileName(string?) |
+| 1311 | .Shots.GetValueOrDefault | resolved | Drilling.UI.Views.CSampleReviewMeasurement? System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleReviewMeasurement?>.GetValueOrDefault<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleReviewMeasurement?>(Drilling.UI.Views.CSampleReviewPointId) |
+| 1311 | SamplePointId | resolved | Drilling.UI.Views.CSampleReviewPointId Drilling.UI.Views.CManualInspectionSampleView.SamplePointId(Drilling.UI.Views.CManualInspectionUiPoint) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1062 |
+| 1312 | SampleResultShotLabel | resolved | string Drilling.UI.Views.CManualInspectionSampleView.SampleResultShotLabel(Drilling.UI.Views.CManualInspectionUiPoint) · Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:101 |
+| 1313 | FormatReferenceAxis | resolved | string Drilling.UI.Views.CManualInspectionSampleView.FormatReferenceAxis(double?) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1317 |
+| 1314 | FormatReferenceAxis | resolved | string Drilling.UI.Views.CManualInspectionSampleView.FormatReferenceAxis(double?) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1317 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -6821,74 +6821,78 @@ flowchart TD
 | 1278 | conditional-expression | 조건에 따라 결과식을 선택합니다: editing ? "검사 결과 MAP" : "검사 대상 SHOT MAP" |
 | 1278 | local-declaration | 지역 변수를 선언합니다: var allScopeMapName = preview is not null ? "계산된 OFFSET MAP" : editing ? "검사 결과 MAP" : "검사 대상 SHOT MAP"; |
 | 1278 | variable-initializer | 변수의 초기값을 지정합니다: allScopeMapName = preview is not null ? "계산된 OFFSET MAP" : editing ? "검사 결과 MAP" : "검사 대상 SHOT MAP" |
-| 1279 | conditional-expression | 조건에 따라 결과식을 선택합니다: _viewBasis == "HEAD" ? $"H{_selectedHead:00} 기준 · {(preserveHeadCellPlacement ? "실제 CELL 행열" : "CELL 배치 정보 없음")} · CELL {points.Select(point => point.CellNo).Distinct().Count():N0}개 · SHOT {shotCount:N0}개" : allCellScope ? $"ALL · |
-| 1279 | assignment | 값을 대상에 대입합니다: CellBasisText.Text = (_viewBasis == "HEAD" ? $"H{_selectedHead:00} 기준 · {(preserveHeadCellPlacement ? "실제 CELL 행열" : "CELL 배치 정보 없음")} · CELL {points.Select(point => point.CellNo).Distinct().Count():N0}개 · SHOT {shotCount:N0}개" :  |
-| 1280 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Distinct().Count() |
-| 1280 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Distinct() |
-| 1280 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo) |
-| 1280 | conditional-expression | 조건에 따라 결과식을 선택합니다: preserveHeadCellPlacement ? "실제 CELL 행열" : "CELL 배치 정보 없음" |
-| 1281 | conditional-expression | 조건에 따라 결과식을 선택합니다: allCellScope ? $"ALL · {allScopeMapName} · CELL {points.Select(point => point.CellNo).Distinct().Count():N0}개 · SHOT {shotCount:N0}개" : $"CELL {_selectedCell:00} 기준 · HEAD {points.Select(point => point.HeadNo).Distinct().Count():N |
-| 1282 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Distinct().Count() |
-| 1282 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Distinct() |
-| 1282 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo) |
-| 1283 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.HeadNo).Distinct().Count() |
-| 1283 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.HeadNo).Distinct() |
-| 1283 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.HeadNo) |
-| 1285 | assignment | 값을 대상에 대입합니다: ResultMapTitle.Text = preview is null ? "검사 결과" : "계산된 OFFSET" |
-| 1285 | conditional-expression | 조건에 따라 결과식을 선택합니다: preview is null ? "검사 결과" : "계산된 OFFSET" |
-| 1286 | assignment | 값을 대상에 대입합니다: ResultSummaryText.Text = preview is null ? $"측정 {measured:N0} · OK {ok:N0} · NG {ng:N0} · 미측정 {Math.Max(0, points.Length - measured):N0}" : $"계산 {measured:N0} · 값 없음 {Math.Max(0, points.Length - measured):N0}" |
-| 1286 | conditional-expression | 조건에 따라 결과식을 선택합니다: preview is null ? $"측정 {measured:N0} · OK {ok:N0} · NG {ng:N0} · 미측정 {Math.Max(0, points.Length - measured):N0}" : $"계산 {measured:N0} · 값 없음 {Math.Max(0, points.Length - measured):N0}" |
-| 1287 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, points.Length - measured) |
-| 1288 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, points.Length - measured) |
-| 1289 | local-declaration | 지역 변수를 선언합니다: var offsetTitle = writePreview?.Mode switch { ENSampleOffsetApplyMode.Replace => "갱신 OFFSET 미리보기", ENSampleOffsetApplyMode.Accumulate => "누적 OFFSET 미리보기", _ => "현재 REVIEW OFFSET" }; |
-| 1289 | switch-expression | 값별 결과식을 선택합니다: writePreview?.Mode switch { ENSampleOffsetApplyMode.Replace => "갱신 OFFSET 미리보기", ENSampleOffsetApplyMode.Accumulate => "누적 OFFSET 미리보기", _ => "현재 REVIEW OFFSET" } |
-| 1289 | variable-initializer | 변수의 초기값을 지정합니다: offsetTitle = writePreview?.Mode switch { ENSampleOffsetApplyMode.Replace => "갱신 OFFSET 미리보기", ENSampleOffsetApplyMode.Accumulate => "누적 OFFSET 미리보기", _ => "현재 REVIEW OFFSET" } |
-| 1295 | assignment | 값을 대상에 대입합니다: OffsetMapTitle.Text = OffsetCollapsedTitle.Text = offsetTitle |
-| 1295 | assignment | 값을 대상에 대입합니다: OffsetCollapsedTitle.Text = offsetTitle |
-| 1296 | conditional-expression | 조건에 따라 결과식을 선택합니다: writePreview is null ? "현재값" : "미리보기" |
-| 1296 | local-declaration | 지역 변수를 선언합니다: var offsetCountLabel = writePreview is null ? "현재값" : "미리보기"; |
-| 1296 | variable-initializer | 변수의 초기값을 지정합니다: offsetCountLabel = writePreview is null ? "현재값" : "미리보기" |
-| 1297 | assignment | 값을 대상에 대입합니다: OffsetSummaryText.Text = $"{offsetCountLabel} {offsets:N0} · 초기화 {initialized:N0} · 값 없음 {Math.Max(0, offsetPoints.Length - offsets - initialized):N0}" |
-| 1297 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, offsetPoints.Length - offsets - initialized) |
-| 1298 | local-declaration | 지역 변수를 선언합니다: var offsetFileName = writePreview?.BasisFileName ?? _snapshot.FinalOffsetFileName; |
-| 1298 | variable-initializer | 변수의 초기값을 지정합니다: offsetFileName = writePreview?.BasisFileName ?? _snapshot.FinalOffsetFileName |
-| 1299 | assignment | 값을 대상에 대입합니다: OffsetFileNameText.Text = !string.IsNullOrWhiteSpace(offsetFileName) ? offsetFileName : "Review Offset 파일 없음" |
-| 1299 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(offsetFileName) |
-| 1299 | conditional-expression | 조건에 따라 결과식을 선택합니다: !string.IsNullOrWhiteSpace(offsetFileName) ? offsetFileName : "Review Offset 파일 없음" |
-| 1300 | assignment | 값을 대상에 대입합니다: OffsetFileNameText.ToolTip = writePreview is not null ? OffsetFileNameText.Text : !string.IsNullOrWhiteSpace(_snapshot.FinalOffsetFilePath) ? _snapshot.FinalOffsetFilePath : _snapshot.FinalOffsetStatusText |
-| 1300 | conditional-expression | 조건에 따라 결과식을 선택합니다: writePreview is not null ? OffsetFileNameText.Text : !string.IsNullOrWhiteSpace(_snapshot.FinalOffsetFilePath) ? _snapshot.FinalOffsetFilePath : _snapshot.FinalOffsetStatusText |
-| 1301 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(_snapshot.FinalOffsetFilePath) |
-| 1301 | conditional-expression | 조건에 따라 결과식을 선택합니다: !string.IsNullOrWhiteSpace(_snapshot.FinalOffsetFilePath) ? _snapshot.FinalOffsetFilePath : _snapshot.FinalOffsetStatusText |
-| 1302 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() |
-| 1302 | conditional-expression | 조건에 따라 결과식을 선택합니다: editing ? CurrentLoadedSampleResult() : null |
-| 1302 | local-declaration | 지역 변수를 선언합니다: var loadedResult = editing ? CurrentLoadedSampleResult() : null; |
-| 1302 | variable-initializer | 변수의 초기값을 지정합니다: loadedResult = editing ? CurrentLoadedSampleResult() : null |
-| 1303 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: UpdateSampleOffsetControls(loadedResult, preview is not null) |
-| 1304 | local-declaration | 지역 변수를 선언합니다: var resultPath = loadedResult?.FilePath; |
-| 1304 | variable-initializer | 변수의 초기값을 지정합니다: resultPath = loadedResult?.FilePath |
-| 1305 | assignment | 값을 대상에 대입합니다: SampleResultInspectionText.Text = string.IsNullOrWhiteSpace(loadedResult?.InspectionSummary) ? "-" : loadedResult.InspectionSummary |
-| 1305 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(loadedResult?.InspectionSummary) |
-| 1305 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(loadedResult?.InspectionSummary) ? "-" : loadedResult.InspectionSummary |
-| 1306 | assignment | 값을 대상에 대입합니다: SampleResultFileText.Text = string.IsNullOrWhiteSpace(resultPath) ? "-" : Path.GetFileName(resultPath) |
-| 1306 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(resultPath) |
-| 1306 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileName(resultPath) |
-| 1306 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(resultPath) ? "-" : Path.GetFileName(resultPath) |
-| 1307 | assignment | 값을 대상에 대입합니다: SampleResultFileText.ToolTip = resultPath |
-| 1308 | conditional-expression | 조건에 따라 결과식을 선택합니다: loadedResult is not null ? _sampleCopyReference : null |
-| 1308 | local-declaration | 지역 변수를 선언합니다: var reference = loadedResult is not null ? _sampleCopyReference : null; |
-| 1308 | variable-initializer | 변수의 초기값을 지정합니다: reference = loadedResult is not null ? _sampleCopyReference : null |
-| 1309 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Shots.GetValueOrDefault(SamplePointId(reference)) |
-| 1309 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(reference) |
-| 1309 | conditional-expression | 조건에 따라 결과식을 선택합니다: reference is null ? null : loadedResult?.Shots.GetValueOrDefault(SamplePointId(reference)) |
-| 1309 | local-declaration | 지역 변수를 선언합니다: var referenceResult = reference is null ? null : loadedResult?.Shots.GetValueOrDefault(SamplePointId(reference)); |
-| 1309 | variable-initializer | 변수의 초기값을 지정합니다: referenceResult = reference is null ? null : loadedResult?.Shots.GetValueOrDefault(SamplePointId(reference)) |
-| 1310 | assignment | 값을 대상에 대입합니다: SampleCopyReferenceText.Text = reference is null ? "-" : SampleResultShotLabel(reference) |
-| 1310 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultShotLabel(reference) |
-| 1310 | conditional-expression | 조건에 따라 결과식을 선택합니다: reference is null ? "-" : SampleResultShotLabel(reference) |
-| 1311 | assignment | 값을 대상에 대입합니다: SampleCopyReferenceXText.Text = FormatReferenceAxis(referenceResult?.XUm) |
-| 1311 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatReferenceAxis(referenceResult?.XUm) |
-| 1312 | assignment | 값을 대상에 대입합니다: SampleCopyReferenceYText.Text = FormatReferenceAxis(referenceResult?.YUm) |
-| 1312 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatReferenceAxis(referenceResult?.YUm) |
+| 1279 | conditional-expression | 조건에 따라 결과식을 선택합니다: editing ? null : _inspectionPreview.ValidationMessage |
+| 1279 | local-declaration | 지역 변수를 선언합니다: var planError = editing ? null : _inspectionPreview.ValidationMessage; |
+| 1279 | variable-initializer | 변수의 초기값을 지정합니다: planError = editing ? null : _inspectionPreview.ValidationMessage |
+| 1280 | conditional-expression | 조건에 따라 결과식을 선택합니다: _viewBasis == "HEAD" ? $"H{_selectedHead:00} 기준 · {(preserveHeadCellPlacement ? "실제 CELL 행열" : "CELL 배치 정보 없음")} · CELL {points.Select(point => point.CellNo).Distinct().Count():N0}개 · SHOT {shotCount:N0}개" : allCellScope ? $"ALL · |
+| 1280 | assignment | 값을 대상에 대입합니다: CellBasisText.Text = planError ?? ((_viewBasis == "HEAD" ? $"H{_selectedHead:00} 기준 · {(preserveHeadCellPlacement ? "실제 CELL 행열" : "CELL 배치 정보 없음")} · CELL {points.Select(point => point.CellNo).Distinct().Count():N0}개 · SHOT {shot |
+| 1281 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Distinct().Count() |
+| 1281 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Distinct() |
+| 1281 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo) |
+| 1281 | conditional-expression | 조건에 따라 결과식을 선택합니다: preserveHeadCellPlacement ? "실제 CELL 행열" : "CELL 배치 정보 없음" |
+| 1282 | conditional-expression | 조건에 따라 결과식을 선택합니다: allCellScope ? $"ALL · {allScopeMapName} · CELL {points.Select(point => point.CellNo).Distinct().Count():N0}개 · SHOT {shotCount:N0}개" : $"CELL {_selectedCell:00} 기준 · HEAD {points.Select(point => point.HeadNo).Distinct().Count():N |
+| 1283 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Distinct().Count() |
+| 1283 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Distinct() |
+| 1283 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo) |
+| 1284 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.HeadNo).Distinct().Count() |
+| 1284 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.HeadNo).Distinct() |
+| 1284 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.HeadNo) |
+| 1286 | assignment | 값을 대상에 대입합니다: CellBasisText.ToolTip = planError |
+| 1287 | assignment | 값을 대상에 대입합니다: ResultMapTitle.Text = preview is null ? "검사 결과" : "계산된 OFFSET" |
+| 1287 | conditional-expression | 조건에 따라 결과식을 선택합니다: preview is null ? "검사 결과" : "계산된 OFFSET" |
+| 1288 | assignment | 값을 대상에 대입합니다: ResultSummaryText.Text = preview is null ? $"측정 {measured:N0} · OK {ok:N0} · NG {ng:N0} · 미측정 {Math.Max(0, points.Length - measured):N0}" : $"계산 {measured:N0} · 값 없음 {Math.Max(0, points.Length - measured):N0}" |
+| 1288 | conditional-expression | 조건에 따라 결과식을 선택합니다: preview is null ? $"측정 {measured:N0} · OK {ok:N0} · NG {ng:N0} · 미측정 {Math.Max(0, points.Length - measured):N0}" : $"계산 {measured:N0} · 값 없음 {Math.Max(0, points.Length - measured):N0}" |
+| 1289 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, points.Length - measured) |
+| 1290 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, points.Length - measured) |
+| 1291 | local-declaration | 지역 변수를 선언합니다: var offsetTitle = writePreview?.Mode switch { ENSampleOffsetApplyMode.Replace => "갱신 OFFSET 미리보기", ENSampleOffsetApplyMode.Accumulate => "누적 OFFSET 미리보기", _ => "현재 REVIEW OFFSET" }; |
+| 1291 | switch-expression | 값별 결과식을 선택합니다: writePreview?.Mode switch { ENSampleOffsetApplyMode.Replace => "갱신 OFFSET 미리보기", ENSampleOffsetApplyMode.Accumulate => "누적 OFFSET 미리보기", _ => "현재 REVIEW OFFSET" } |
+| 1291 | variable-initializer | 변수의 초기값을 지정합니다: offsetTitle = writePreview?.Mode switch { ENSampleOffsetApplyMode.Replace => "갱신 OFFSET 미리보기", ENSampleOffsetApplyMode.Accumulate => "누적 OFFSET 미리보기", _ => "현재 REVIEW OFFSET" } |
+| 1297 | assignment | 값을 대상에 대입합니다: OffsetMapTitle.Text = OffsetCollapsedTitle.Text = offsetTitle |
+| 1297 | assignment | 값을 대상에 대입합니다: OffsetCollapsedTitle.Text = offsetTitle |
+| 1298 | conditional-expression | 조건에 따라 결과식을 선택합니다: writePreview is null ? "현재값" : "미리보기" |
+| 1298 | local-declaration | 지역 변수를 선언합니다: var offsetCountLabel = writePreview is null ? "현재값" : "미리보기"; |
+| 1298 | variable-initializer | 변수의 초기값을 지정합니다: offsetCountLabel = writePreview is null ? "현재값" : "미리보기" |
+| 1299 | assignment | 값을 대상에 대입합니다: OffsetSummaryText.Text = $"{offsetCountLabel} {offsets:N0} · 초기화 {initialized:N0} · 값 없음 {Math.Max(0, offsetPoints.Length - offsets - initialized):N0}" |
+| 1299 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, offsetPoints.Length - offsets - initialized) |
+| 1300 | local-declaration | 지역 변수를 선언합니다: var offsetFileName = writePreview?.BasisFileName ?? _snapshot.FinalOffsetFileName; |
+| 1300 | variable-initializer | 변수의 초기값을 지정합니다: offsetFileName = writePreview?.BasisFileName ?? _snapshot.FinalOffsetFileName |
+| 1301 | assignment | 값을 대상에 대입합니다: OffsetFileNameText.Text = !string.IsNullOrWhiteSpace(offsetFileName) ? offsetFileName : "Review Offset 파일 없음" |
+| 1301 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(offsetFileName) |
+| 1301 | conditional-expression | 조건에 따라 결과식을 선택합니다: !string.IsNullOrWhiteSpace(offsetFileName) ? offsetFileName : "Review Offset 파일 없음" |
+| 1302 | assignment | 값을 대상에 대입합니다: OffsetFileNameText.ToolTip = writePreview is not null ? OffsetFileNameText.Text : !string.IsNullOrWhiteSpace(_snapshot.FinalOffsetFilePath) ? _snapshot.FinalOffsetFilePath : _snapshot.FinalOffsetStatusText |
+| 1302 | conditional-expression | 조건에 따라 결과식을 선택합니다: writePreview is not null ? OffsetFileNameText.Text : !string.IsNullOrWhiteSpace(_snapshot.FinalOffsetFilePath) ? _snapshot.FinalOffsetFilePath : _snapshot.FinalOffsetStatusText |
+| 1303 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(_snapshot.FinalOffsetFilePath) |
+| 1303 | conditional-expression | 조건에 따라 결과식을 선택합니다: !string.IsNullOrWhiteSpace(_snapshot.FinalOffsetFilePath) ? _snapshot.FinalOffsetFilePath : _snapshot.FinalOffsetStatusText |
+| 1304 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() |
+| 1304 | conditional-expression | 조건에 따라 결과식을 선택합니다: editing ? CurrentLoadedSampleResult() : null |
+| 1304 | local-declaration | 지역 변수를 선언합니다: var loadedResult = editing ? CurrentLoadedSampleResult() : null; |
+| 1304 | variable-initializer | 변수의 초기값을 지정합니다: loadedResult = editing ? CurrentLoadedSampleResult() : null |
+| 1305 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: UpdateSampleOffsetControls(loadedResult, preview is not null) |
+| 1306 | local-declaration | 지역 변수를 선언합니다: var resultPath = loadedResult?.FilePath; |
+| 1306 | variable-initializer | 변수의 초기값을 지정합니다: resultPath = loadedResult?.FilePath |
+| 1307 | assignment | 값을 대상에 대입합니다: SampleResultInspectionText.Text = string.IsNullOrWhiteSpace(loadedResult?.InspectionSummary) ? "-" : loadedResult.InspectionSummary |
+| 1307 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(loadedResult?.InspectionSummary) |
+| 1307 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(loadedResult?.InspectionSummary) ? "-" : loadedResult.InspectionSummary |
+| 1308 | assignment | 값을 대상에 대입합니다: SampleResultFileText.Text = string.IsNullOrWhiteSpace(resultPath) ? "-" : Path.GetFileName(resultPath) |
+| 1308 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(resultPath) |
+| 1308 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileName(resultPath) |
+| 1308 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(resultPath) ? "-" : Path.GetFileName(resultPath) |
+| 1309 | assignment | 값을 대상에 대입합니다: SampleResultFileText.ToolTip = resultPath |
+| 1310 | conditional-expression | 조건에 따라 결과식을 선택합니다: loadedResult is not null ? _sampleCopyReference : null |
+| 1310 | local-declaration | 지역 변수를 선언합니다: var reference = loadedResult is not null ? _sampleCopyReference : null; |
+| 1310 | variable-initializer | 변수의 초기값을 지정합니다: reference = loadedResult is not null ? _sampleCopyReference : null |
+| 1311 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Shots.GetValueOrDefault(SamplePointId(reference)) |
+| 1311 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(reference) |
+| 1311 | conditional-expression | 조건에 따라 결과식을 선택합니다: reference is null ? null : loadedResult?.Shots.GetValueOrDefault(SamplePointId(reference)) |
+| 1311 | local-declaration | 지역 변수를 선언합니다: var referenceResult = reference is null ? null : loadedResult?.Shots.GetValueOrDefault(SamplePointId(reference)); |
+| 1311 | variable-initializer | 변수의 초기값을 지정합니다: referenceResult = reference is null ? null : loadedResult?.Shots.GetValueOrDefault(SamplePointId(reference)) |
+| 1312 | assignment | 값을 대상에 대입합니다: SampleCopyReferenceText.Text = reference is null ? "-" : SampleResultShotLabel(reference) |
+| 1312 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultShotLabel(reference) |
+| 1312 | conditional-expression | 조건에 따라 결과식을 선택합니다: reference is null ? "-" : SampleResultShotLabel(reference) |
+| 1313 | assignment | 값을 대상에 대입합니다: SampleCopyReferenceXText.Text = FormatReferenceAxis(referenceResult?.XUm) |
+| 1313 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatReferenceAxis(referenceResult?.XUm) |
+| 1314 | assignment | 값을 대상에 대입합니다: SampleCopyReferenceYText.Text = FormatReferenceAxis(referenceResult?.YUm) |
+| 1314 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatReferenceAxis(referenceResult?.YUm) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
@@ -6915,15 +6919,15 @@ flowchart TD
  N7 -->|포함| N8
  N9["L1255 if"]
  N8 -->|포함| N9
- N10["L1289 switch-expression"]
+ N10["L1291 switch-expression"]
  M -->|포함| N10
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `FormatReferenceAxis` · L1315–1317
+### MethodDeclaration `FormatReferenceAxis` · L1317–1319
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1315–1317](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1315-L1317)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1317–1319](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1317-L1319)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6942,29 +6946,29 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1311–1311](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1311-L1311) | FormatReferenceAxis | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1312–1312](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1312-L1312) | FormatReferenceAxis | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1313–1313](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1313-L1313) | FormatReferenceAxis | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1314–1314](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1314-L1314) | FormatReferenceAxis | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1315 | double.IsFinite | resolved | bool double.IsFinite(double) |
-| 1316 | (value / 1000.0).ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 1317 | double.IsFinite | resolved | bool double.IsFinite(double) |
+| 1318 | (value / 1000.0).ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1315 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) |
-| 1315 | conditional-expression | 조건에 따라 결과식을 선택합니다: valueUm is double value && double.IsFinite(value) ? (value / 1000.0).ToString("+0.0000;-0.0000;0.0000", CultureInfo.InvariantCulture) + " mm" : "-" |
-| 1316 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: (value / 1000.0).ToString("+0.0000;-0.0000;0.0000", CultureInfo.InvariantCulture) |
+| 1317 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) |
+| 1317 | conditional-expression | 조건에 따라 결과식을 선택합니다: valueUm is double value && double.IsFinite(value) ? (value / 1000.0).ToString("+0.0000;-0.0000;0.0000", CultureInfo.InvariantCulture) + " mm" : "-" |
+| 1318 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: (value / 1000.0).ToString("+0.0000;-0.0000;0.0000", CultureInfo.InvariantCulture) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `SampleReviewMeasurementSource` · L1319–1319
+### FieldDeclaration `SampleReviewMeasurementSource` · L1321–1321
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1319–1319](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1319-L1319)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1321–1321](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1321-L1321)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6979,13 +6983,13 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1319 | variable-initializer | 변수의 초기값을 지정합니다: SampleReviewMeasurementSource = "SAMPLE_REVIEW" |
+| 1321 | variable-initializer | 변수의 초기값을 지정합니다: SampleReviewMeasurementSource = "SAMPLE_REVIEW" |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `HasDisplayedResult` · L1321–1322
+### MethodDeclaration `HasDisplayedResult` · L1323–1324
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1321–1322](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1321-L1322)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1323–1324](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1323-L1324)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7004,13 +7008,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1273–1273](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1273-L1273) | HasDisplayedResult | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1273–1273](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1273-L1273) | HasDisplayedResult | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `FilterEditedResultPoints` · L1324–1336
+### MethodDeclaration `FilterEditedResultPoints` · L1326–1338
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1324–1336](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1324-L1336)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1326–1338](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1326-L1338)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7030,55 +7034,55 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1167–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1167-L1167) | FilterEditedResultPoints | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1167–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1167-L1167) | FilterEditedResultPoints | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1328 | CurrentLoadedSampleResult | resolved | Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1065 |
-| 1331 | basisPoints.Where(point => !point.IsMasked && frame.Shots.GetValueOrDefault(SamplePointId(point)) is { Judge: "OK" or "NG" } result && (!onlyNg &#124;&#124; result.Judge == "NG") && (level < 0 &#124;&#124; CManualInspectionLevels.Evaluate(result.XUm, result.YUm, displaySnapshot.LevelMetric, displaySnapshot.LevelBoundsUm) == level)).ToArray | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.ToArray<Drilling.UI.Views.CManualInspectionUiPoint>() |
-| 1331 | basisPoints.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Where<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
-| 1332 | frame.Shots.GetValueOrDefault | resolved | Drilling.UI.Views.CSampleReviewMeasurement? System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleReviewMeasurement?>.GetValueOrDefault<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleReviewMeasurement?>(Drilling.UI.Views.CSampleReviewPointId) |
-| 1332 | SamplePointId | resolved | Drilling.UI.Views.CSampleReviewPointId Drilling.UI.Views.CManualInspectionSampleView.SamplePointId(Drilling.UI.Views.CManualInspectionUiPoint) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1062 |
-| 1334 | CManualInspectionLevels.Evaluate | resolved | int? Drilling.UI.Views.CManualInspectionLevels.Evaluate(double?, double?, string, System.Collections.Generic.IReadOnlyList<double>) · Drilling.UI/Views/CManualInspectionUiContract.cs:170 |
+| 1330 | CurrentLoadedSampleResult | resolved | Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1065 |
+| 1333 | basisPoints.Where(point => !point.IsMasked && frame.Shots.GetValueOrDefault(SamplePointId(point)) is { Judge: "OK" or "NG" } result && (!onlyNg &#124;&#124; result.Judge == "NG") && (level < 0 &#124;&#124; CManualInspectionLevels.Evaluate(result.XUm, result.YUm, displaySnapshot.LevelMetric, displaySnapshot.LevelBoundsUm) == level)).ToArray | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.ToArray<Drilling.UI.Views.CManualInspectionUiPoint>() |
+| 1333 | basisPoints.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Where<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
+| 1334 | frame.Shots.GetValueOrDefault | resolved | Drilling.UI.Views.CSampleReviewMeasurement? System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleReviewMeasurement?>.GetValueOrDefault<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleReviewMeasurement?>(Drilling.UI.Views.CSampleReviewPointId) |
+| 1334 | SamplePointId | resolved | Drilling.UI.Views.CSampleReviewPointId Drilling.UI.Views.CManualInspectionSampleView.SamplePointId(Drilling.UI.Views.CManualInspectionUiPoint) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1062 |
+| 1336 | CManualInspectionLevels.Evaluate | resolved | int? Drilling.UI.Views.CManualInspectionLevels.Evaluate(double?, double?, string, System.Collections.Generic.IReadOnlyList<double>) · Drilling.UI/Views/CManualInspectionUiContract.cs:170 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1327 | if | 조건에 따라 분기합니다: if (!HasResultViewFilter) |
-| 1327 | return | 호출자에게 값 또는 제어를 반환합니다: return basisPoints; |
-| 1328 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() |
-| 1328 | if | 조건에 따라 분기합니다: if (CurrentLoadedSampleResult() is not { } frame) |
-| 1328 | return | 호출자에게 값 또는 제어를 반환합니다: return []; |
-| 1329 | local-declaration | 지역 변수를 선언합니다: var onlyNg = ResultEditOnlyNg; |
-| 1329 | variable-initializer | 변수의 초기값을 지정합니다: onlyNg = ResultEditOnlyNg |
-| 1330 | local-declaration | 지역 변수를 선언합니다: var level = ResultEditLevel; |
-| 1330 | variable-initializer | 변수의 초기값을 지정합니다: level = ResultEditLevel |
-| 1331 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints.Where(point => !point.IsMasked && frame.Shots.GetValueOrDefault(SamplePointId(point)) is { Judge: "OK" or "NG" } result && (!onlyNg &#124;&#124; result.Judge == "NG") && (level < 0 &#124;&#124; CManualInspectionLevels.Evaluate(r… |
-| 1331 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints.Where(point => !point.IsMasked && frame.Shots.GetValueOrDefault(SamplePointId(point)) is { Judge: "OK" or "NG" } result && (!onlyNg &#124;&#124; result.Judge == "NG") && (level < 0 &#124;&#124; CManualInspectionLevels.Evaluate(r… |
-| 1331 | return | 호출자에게 값 또는 제어를 반환합니다: return basisPoints.Where(point => !point.IsMasked && frame.Shots.GetValueOrDefault(SamplePointId(point)) is { Judge: "OK" or "NG" } result && (!onlyNg &#124;&#124; result.Judge == "NG") && (level < 0 &#124;&#124; CManualInspectionLevels.Evaluate(resu |
-| 1332 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.Shots.GetValueOrDefault(SamplePointId(point)) |
-| 1332 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point) |
-| 1334 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionLevels.Evaluate(result.XUm, result.YUm, displaySnapshot.LevelMetric, displaySnapshot.LevelBoundsUm) |
+| 1329 | if | 조건에 따라 분기합니다: if (!HasResultViewFilter) |
+| 1329 | return | 호출자에게 값 또는 제어를 반환합니다: return basisPoints; |
+| 1330 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() |
+| 1330 | if | 조건에 따라 분기합니다: if (CurrentLoadedSampleResult() is not { } frame) |
+| 1330 | return | 호출자에게 값 또는 제어를 반환합니다: return []; |
+| 1331 | local-declaration | 지역 변수를 선언합니다: var onlyNg = ResultEditOnlyNg; |
+| 1331 | variable-initializer | 변수의 초기값을 지정합니다: onlyNg = ResultEditOnlyNg |
+| 1332 | local-declaration | 지역 변수를 선언합니다: var level = ResultEditLevel; |
+| 1332 | variable-initializer | 변수의 초기값을 지정합니다: level = ResultEditLevel |
+| 1333 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints.Where(point => !point.IsMasked && frame.Shots.GetValueOrDefault(SamplePointId(point)) is { Judge: "OK" or "NG" } result && (!onlyNg &#124;&#124; result.Judge == "NG") && (level < 0 &#124;&#124; CManualInspectionLevels.Evaluate(r… |
+| 1333 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints.Where(point => !point.IsMasked && frame.Shots.GetValueOrDefault(SamplePointId(point)) is { Judge: "OK" or "NG" } result && (!onlyNg &#124;&#124; result.Judge == "NG") && (level < 0 &#124;&#124; CManualInspectionLevels.Evaluate(r… |
+| 1333 | return | 호출자에게 값 또는 제어를 반환합니다: return basisPoints.Where(point => !point.IsMasked && frame.Shots.GetValueOrDefault(SamplePointId(point)) is { Judge: "OK" or "NG" } result && (!onlyNg &#124;&#124; result.Judge == "NG") && (level < 0 &#124;&#124; CManualInspectionLevels.Evaluate(resu |
+| 1334 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.Shots.GetValueOrDefault(SamplePointId(point)) |
+| 1334 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point) |
+| 1336 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionLevels.Evaluate(result.XUm, result.YUm, displaySnapshot.LevelMetric, displaySnapshot.LevelBoundsUm) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["FilterEditedResultPoints"]
- N0["L1327 if"]
+ N0["L1329 if"]
  M -->|포함| N0
- N1["L1328 if"]
+ N1["L1330 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `AddEditedFineLineMasks` · L1338–1347
+### MethodDeclaration `AddEditedFineLineMasks` · L1340–1349
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1338–1347](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1338-L1347)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1340–1349](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1340-L1349)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7098,54 +7102,54 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1171–1171](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1171-L1171) | AddEditedFineLineMasks | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1171–1171](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1171-L1171) | AddEditedFineLineMasks | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1342 | string.Equals | resolved | bool string.Equals(string?, string?, System.StringComparison) |
-| 1342 | CurrentLoadedSampleResult | resolved | Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1065 |
-| 1343 | results.Select(point => (point.CellNo, point.HeadNo, point.Row)).ToHashSet | resolved | System.Collections.Generic.HashSet<(int CellNo, int HeadNo, int Row)> System.Collections.Generic.IEnumerable<(int CellNo, int HeadNo, int Row)>.ToHashSet<(int CellNo, int HeadNo, int Row)>() |
-| 1343 | results.Select | resolved | System.Collections.Generic.IEnumerable<(int CellNo, int HeadNo, int Row)> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, (int CellNo, int HeadNo, int Row)>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, (int CellNo, int HeadNo, int Row)>) |
-| 1344 | basisPoints.Where(point => point.IsMasked && measuredLines.Contains((point.CellNo, point.HeadNo, point.Row))) .Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint>) |
-| 1344 | basisPoints.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Where<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
-| 1345 | measuredLines.Contains | resolved | bool System.Collections.Generic.HashSet<(int CellNo, int HeadNo, int Row)>.Contains((int CellNo, int HeadNo, int Row)) |
+| 1344 | string.Equals | resolved | bool string.Equals(string?, string?, System.StringComparison) |
+| 1344 | CurrentLoadedSampleResult | resolved | Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1065 |
+| 1345 | results.Select(point => (point.CellNo, point.HeadNo, point.Row)).ToHashSet | resolved | System.Collections.Generic.HashSet<(int CellNo, int HeadNo, int Row)> System.Collections.Generic.IEnumerable<(int CellNo, int HeadNo, int Row)>.ToHashSet<(int CellNo, int HeadNo, int Row)>() |
+| 1345 | results.Select | resolved | System.Collections.Generic.IEnumerable<(int CellNo, int HeadNo, int Row)> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, (int CellNo, int HeadNo, int Row)>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, (int CellNo, int HeadNo, int Row)>) |
+| 1346 | basisPoints.Where(point => point.IsMasked && measuredLines.Contains((point.CellNo, point.HeadNo, point.Row))) .Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint>) |
+| 1346 | basisPoints.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Where<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
+| 1347 | measuredLines.Contains | resolved | bool System.Collections.Generic.HashSet<(int CellNo, int HeadNo, int Row)>.Contains((int CellNo, int HeadNo, int Row)) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1341 | if | 조건에 따라 분기합니다: if (!_inspectionFilterEnabled &#124;&#124; ResultEditOnlyNg &#124;&#124; ResultEditLevel >= 0 &#124;&#124; results.Length == 0 &#124;&#124; !string.Equals(CurrentLoadedSampleResult()?.Mode, "FINE", StringComparison.OrdinalIgnoreCase)) |
-| 1342 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Equals(CurrentLoadedSampleResult()?.Mode, "FINE", StringComparison.OrdinalIgnoreCase) |
-| 1342 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() |
-| 1342 | return | 호출자에게 값 또는 제어를 반환합니다: return results; |
-| 1343 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: results.Select(point => (point.CellNo, point.HeadNo, point.Row)).ToHashSet() |
-| 1343 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: results.Select(point => (point.CellNo, point.HeadNo, point.Row)) |
-| 1343 | local-declaration | 지역 변수를 선언합니다: var measuredLines = results.Select(point => (point.CellNo, point.HeadNo, point.Row)).ToHashSet(); |
-| 1343 | variable-initializer | 변수의 초기값을 지정합니다: measuredLines = results.Select(point => (point.CellNo, point.HeadNo, point.Row)).ToHashSet() |
-| 1344 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints.Where(point => point.IsMasked && measuredLines.Contains((point.CellNo, point.HeadNo, point.Row))) |
-| 1344 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints.Where(point => point.IsMasked && measuredLines.Contains((point.CellNo, point.HeadNo, point.Row))) .Select(point => point with { WorkingJudge = "UNMEASURED", WorkingXUm = null, WorkingYUm = null }) |
-| 1344 | return | 호출자에게 값 또는 제어를 반환합니다: return [..results, ..basisPoints.Where(point => point.IsMasked && measuredLines.Contains((point.CellNo, point.HeadNo, point.Row))) .Select(point => point with { WorkingJudge = "UNMEASURED", WorkingXUm = null, WorkingYUm = null })] |
-| 1345 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: measuredLines.Contains((point.CellNo, point.HeadNo, point.Row)) |
-| 1346 | assignment | 값을 대상에 대입합니다: WorkingJudge = "UNMEASURED" |
-| 1346 | assignment | 값을 대상에 대입합니다: WorkingXUm = null |
-| 1346 | assignment | 값을 대상에 대입합니다: WorkingYUm = null |
+| 1343 | if | 조건에 따라 분기합니다: if (!_inspectionFilterEnabled &#124;&#124; ResultEditOnlyNg &#124;&#124; ResultEditLevel >= 0 &#124;&#124; results.Length == 0 &#124;&#124; !string.Equals(CurrentLoadedSampleResult()?.Mode, "FINE", StringComparison.OrdinalIgnoreCase)) |
+| 1344 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Equals(CurrentLoadedSampleResult()?.Mode, "FINE", StringComparison.OrdinalIgnoreCase) |
+| 1344 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() |
+| 1344 | return | 호출자에게 값 또는 제어를 반환합니다: return results; |
+| 1345 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: results.Select(point => (point.CellNo, point.HeadNo, point.Row)).ToHashSet() |
+| 1345 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: results.Select(point => (point.CellNo, point.HeadNo, point.Row)) |
+| 1345 | local-declaration | 지역 변수를 선언합니다: var measuredLines = results.Select(point => (point.CellNo, point.HeadNo, point.Row)).ToHashSet(); |
+| 1345 | variable-initializer | 변수의 초기값을 지정합니다: measuredLines = results.Select(point => (point.CellNo, point.HeadNo, point.Row)).ToHashSet() |
+| 1346 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints.Where(point => point.IsMasked && measuredLines.Contains((point.CellNo, point.HeadNo, point.Row))) |
+| 1346 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints.Where(point => point.IsMasked && measuredLines.Contains((point.CellNo, point.HeadNo, point.Row))) .Select(point => point with { WorkingJudge = "UNMEASURED", WorkingXUm = null, WorkingYUm = null }) |
+| 1346 | return | 호출자에게 값 또는 제어를 반환합니다: return [..results, ..basisPoints.Where(point => point.IsMasked && measuredLines.Contains((point.CellNo, point.HeadNo, point.Row))) .Select(point => point with { WorkingJudge = "UNMEASURED", WorkingXUm = null, WorkingYUm = null })] |
+| 1347 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: measuredLines.Contains((point.CellNo, point.HeadNo, point.Row)) |
+| 1348 | assignment | 값을 대상에 대입합니다: WorkingJudge = "UNMEASURED" |
+| 1348 | assignment | 값을 대상에 대입합니다: WorkingXUm = null |
+| 1348 | assignment | 값을 대상에 대입합니다: WorkingYUm = null |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["AddEditedFineLineMasks"]
- N0["L1341 if"]
+ N0["L1343 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `OverlaySampleReviewResults` · L1349–1386
+### MethodDeclaration `OverlaySampleReviewResults` · L1351–1388
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1349–1386](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1349-L1386)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1351–1388](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1351-L1388)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7164,102 +7168,102 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1167–1168](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1167-L1168) | OverlaySampleReviewResults | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1167–1168](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1167-L1168) | OverlaySampleReviewResults | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1352 | CurrentLoadedSampleResult | resolved | Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1065 |
-| 1353 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
-| 1356 | _sampleDisplayPoints.Clear | resolved | void System.Collections.Generic.Dictionary<string, (Drilling.UI.Views.CManualInspectionUiPoint Source, Drilling.UI.Views.CSampleReviewMeasurement? Result, Drilling.UI.Views.CManualInspectionUiPoint Display)>.Clear() |
-| 1358 | frame.RecipeId.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 1359 | SelectedBeamNo | resolved | int Drilling.UI.Views.CManualInspectionSampleView.SelectedBeamNo() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:894 |
-| 1362 | points.Select(point => { var id = SamplePointId(point); var result = frame?.Shots.GetValueOrDefault(id); if (point.IsMasked &#124;&#124; (!editing && frame?.Shots.ContainsKey(id) != true)) return point; if (_sampleDisplayPoints.TryGetValue(point.Key, out var cached) && ReferenceEquals(point, cached.Source) && Equals(cached.Result, result)) return cached.Disp… | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.ToArray<Drilling.UI.Views.CManualInspectionUiPoint>() |
-| 1362 | points.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint>) |
-| 1364 | SamplePointId | resolved | Drilling.UI.Views.CSampleReviewPointId Drilling.UI.Views.CManualInspectionSampleView.SamplePointId(Drilling.UI.Views.CManualInspectionUiPoint) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1062 |
-| 1365 | .Shots.GetValueOrDefault | resolved | Drilling.UI.Views.CSampleReviewMeasurement? System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleReviewMeasurement?>.GetValueOrDefault<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleReviewMeasurement?>(Drilling.UI.Views.CSampleReviewPointId) |
-| 1366 | .Shots.ContainsKey | resolved · 동적 구현 선택 가능 | bool System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleReviewMeasurement?>.ContainsKey(Drilling.UI.Views.CSampleReviewPointId) |
-| 1367 | _sampleDisplayPoints.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<string, (Drilling.UI.Views.CManualInspectionUiPoint Source, Drilling.UI.Views.CSampleReviewMeasurement? Result, Drilling.UI.Views.CManualInspectionUiPoint Display)>.TryGetValue(string, out (Drilling.UI.Views.CManualInspectionUiPoint Source, Drilling.UI.Views.CSampleReviewMeasurement? Result, Drilling.UI.Views.CManualInspectionUiPoint Display)) |
-| 1368 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
-| 1368 | Equals | resolved | bool object.Equals(object?, object?) |
-| 1375 | frame!.GetShotBeam | resolved | int Drilling.UI.Views.CSampleReviewResultFrame.GetShotBeam(Drilling.UI.Views.CSampleReviewPointId) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:47 |
-| 1381 | frame.GetShotBeam | resolved | int Drilling.UI.Views.CSampleReviewResultFrame.GetShotBeam(Drilling.UI.Views.CSampleReviewPointId) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:47 |
+| 1354 | CurrentLoadedSampleResult | resolved | Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.CManualInspectionSampleView.CurrentLoadedSampleResult() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1065 |
+| 1355 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
+| 1358 | _sampleDisplayPoints.Clear | resolved | void System.Collections.Generic.Dictionary<string, (Drilling.UI.Views.CManualInspectionUiPoint Source, Drilling.UI.Views.CSampleReviewMeasurement? Result, Drilling.UI.Views.CManualInspectionUiPoint Display)>.Clear() |
+| 1360 | frame.RecipeId.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 1361 | SelectedBeamNo | resolved | int Drilling.UI.Views.CManualInspectionSampleView.SelectedBeamNo() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:894 |
+| 1364 | points.Select(point => { var id = SamplePointId(point); var result = frame?.Shots.GetValueOrDefault(id); if (point.IsMasked &#124;&#124; (!editing && frame?.Shots.ContainsKey(id) != true)) return point; if (_sampleDisplayPoints.TryGetValue(point.Key, out var cached) && ReferenceEquals(point, cached.Source) && Equals(cached.Result, result)) return cached.Disp… | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.ToArray<Drilling.UI.Views.CManualInspectionUiPoint>() |
+| 1364 | points.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint>) |
+| 1366 | SamplePointId | resolved | Drilling.UI.Views.CSampleReviewPointId Drilling.UI.Views.CManualInspectionSampleView.SamplePointId(Drilling.UI.Views.CManualInspectionUiPoint) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1062 |
+| 1367 | .Shots.GetValueOrDefault | resolved | Drilling.UI.Views.CSampleReviewMeasurement? System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleReviewMeasurement?>.GetValueOrDefault<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleReviewMeasurement?>(Drilling.UI.Views.CSampleReviewPointId) |
+| 1368 | .Shots.ContainsKey | resolved · 동적 구현 선택 가능 | bool System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleReviewMeasurement?>.ContainsKey(Drilling.UI.Views.CSampleReviewPointId) |
+| 1369 | _sampleDisplayPoints.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<string, (Drilling.UI.Views.CManualInspectionUiPoint Source, Drilling.UI.Views.CSampleReviewMeasurement? Result, Drilling.UI.Views.CManualInspectionUiPoint Display)>.TryGetValue(string, out (Drilling.UI.Views.CManualInspectionUiPoint Source, Drilling.UI.Views.CSampleReviewMeasurement? Result, Drilling.UI.Views.CManualInspectionUiPoint Display)) |
+| 1370 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
+| 1370 | Equals | resolved | bool object.Equals(object?, object?) |
+| 1377 | frame!.GetShotBeam | resolved | int Drilling.UI.Views.CSampleReviewResultFrame.GetShotBeam(Drilling.UI.Views.CSampleReviewPointId) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:47 |
+| 1383 | frame.GetShotBeam | resolved | int Drilling.UI.Views.CSampleReviewResultFrame.GetShotBeam(Drilling.UI.Views.CSampleReviewPointId) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:47 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1351 | local-declaration | 지역 변수를 선언합니다: var editing = _inspectionMode == ResultEditMode; |
-| 1351 | variable-initializer | 변수의 초기값을 지정합니다: editing = _inspectionMode == ResultEditMode |
-| 1352 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() |
-| 1352 | conditional-expression | 조건에 따라 결과식을 선택합니다: editing ? CurrentLoadedSampleResult() : InspectionPreviewProvider?.SampleReviewResults |
-| 1352 | local-declaration | 지역 변수를 선언합니다: var frame = editing ? CurrentLoadedSampleResult() : InspectionPreviewProvider?.SampleReviewResults; |
-| 1352 | variable-initializer | 변수의 초기값을 지정합니다: frame = editing ? CurrentLoadedSampleResult() : InspectionPreviewProvider?.SampleReviewResults |
-| 1353 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, _sampleDisplayFrame) |
-| 1353 | if | 조건에 따라 분기합니다: if (!ReferenceEquals(frame, _sampleDisplayFrame)) |
-| 1355 | assignment | 값을 대상에 대입합니다: _sampleDisplayFrame = frame |
-| 1356 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _sampleDisplayPoints.Clear() |
-| 1358 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.RecipeId.Equals(_snapshot.RecipeId, StringComparison.OrdinalIgnoreCase) |
-| 1358 | if | 조건에 따라 분기합니다: if (!editing && (frame is null &#124;&#124; !frame.RecipeId.Equals(_snapshot.RecipeId, StringComparison.OrdinalIgnoreCase) &#124;&#124; frame.RunId != _snapshot.RunId &#124;&#124; frame.BeamNo != SelectedBeamNo())) |
-| 1359 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectedBeamNo() |
-| 1360 | return | 호출자에게 값 또는 제어를 반환합니다: return points; |
-| 1362 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => { var id = SamplePointId(point); var result = frame?.Shots.GetValueOrDefault(id); if (point.IsMasked &#124;&#124; (!editing && frame?.Shots.ContainsKey(id) != true)) return point; if (_sampleDisplayPoints.Tr… |
-| 1362 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => { var id = SamplePointId(point); var result = frame?.Shots.GetValueOrDefault(id); if (point.IsMasked &#124;&#124; (!editing && frame?.Shots.ContainsKey(id) != true)) return point; if (_sampleDisplayPoints.Tr… |
-| 1362 | return | 호출자에게 값 또는 제어를 반환합니다: return points.Select(point => { var id = SamplePointId(point); var result = frame?.Shots.GetValueOrDefault(id); if (point.IsMasked &#124;&#124; (!editing && frame?.Shots.ContainsKey(id) != true)) return point; if (_sampleDisplayPoints.TryGe |
-| 1364 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point) |
-| 1364 | local-declaration | 지역 변수를 선언합니다: var id = SamplePointId(point); |
-| 1364 | variable-initializer | 변수의 초기값을 지정합니다: id = SamplePointId(point) |
-| 1365 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Shots.GetValueOrDefault(id) |
-| 1365 | local-declaration | 지역 변수를 선언합니다: var result = frame?.Shots.GetValueOrDefault(id); |
-| 1365 | variable-initializer | 변수의 초기값을 지정합니다: result = frame?.Shots.GetValueOrDefault(id) |
-| 1366 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Shots.ContainsKey(id) |
-| 1366 | if | 조건에 따라 분기합니다: if (point.IsMasked &#124;&#124; (!editing && frame?.Shots.ContainsKey(id) != true)) |
-| 1366 | return | 호출자에게 값 또는 제어를 반환합니다: return point; |
-| 1367 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _sampleDisplayPoints.TryGetValue(point.Key, out var cached) |
-| 1367 | if | 조건에 따라 분기합니다: if (_sampleDisplayPoints.TryGetValue(point.Key, out var cached) && ReferenceEquals(point, cached.Source) && Equals(cached.Result, result)) |
-| 1368 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(point, cached.Source) |
-| 1368 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Equals(cached.Result, result) |
-| 1369 | return | 호출자에게 값 또는 제어를 반환합니다: return cached.Display; |
-| 1370 | local-declaration | 지역 변수를 선언합니다: var display = point with { WorkingJudge = result?.Judge ?? "UNMEASURED", WorkingXUm = result?.XUm, WorkingYUm = result?.YUm, BeamNo = result is null ? point.BeamNo : frame!.GetShotBeam(id), IsMeasurementOffsetInitialized = false,  |
-| 1370 | variable-initializer | 변수의 초기값을 지정합니다: display = point with { WorkingJudge = result?.Judge ?? "UNMEASURED", WorkingXUm = result?.XUm, WorkingYUm = result?.YUm, BeamNo = result is null ? point.BeamNo : frame!.GetShotBeam(id), IsMeasurementOffsetInitialized = false, IsMe |
-| 1372 | assignment | 값을 대상에 대입합니다: WorkingJudge = result?.Judge ?? "UNMEASURED" |
-| 1373 | assignment | 값을 대상에 대입합니다: WorkingXUm = result?.XUm |
-| 1374 | assignment | 값을 대상에 대입합니다: WorkingYUm = result?.YUm |
-| 1375 | assignment | 값을 대상에 대입합니다: BeamNo = result is null ? point.BeamNo : frame!.GetShotBeam(id) |
-| 1375 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: frame!.GetShotBeam(id) |
-| 1375 | conditional-expression | 조건에 따라 결과식을 선택합니다: result is null ? point.BeamNo : frame!.GetShotBeam(id) |
-| 1376 | assignment | 값을 대상에 대입합니다: IsMeasurementOffsetInitialized = false |
-| 1377 | assignment | 값을 대상에 대입합니다: IsMeasurementStateCleared = result is { Judge: "NG", XUm: null } |
-| 1378 | assignment | 값을 대상에 대입합니다: Source = SampleReviewMeasurementSource |
-| 1379 | assignment | 값을 대상에 대입합니다: IsProxy = false |
-| 1380 | assignment | 값을 대상에 대입합니다: ReferenceKey = "" |
-| 1381 | assignment | 값을 대상에 대입합니다: DisplayedMeasurementOrigin = result is null ? "" : $"SAMPLE {frame!.Mode} · Beam {frame.GetShotBeam(id)}" |
-| 1381 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.GetShotBeam(id) |
-| 1381 | conditional-expression | 조건에 따라 결과식을 선택합니다: result is null ? "" : $"SAMPLE {frame!.Mode} · Beam {frame.GetShotBeam(id)}" |
-| 1383 | assignment | 값을 대상에 대입합니다: _sampleDisplayPoints[point.Key] = (point, result, display) |
-| 1384 | return | 호출자에게 값 또는 제어를 반환합니다: return display; |
+| 1353 | local-declaration | 지역 변수를 선언합니다: var editing = _inspectionMode == ResultEditMode; |
+| 1353 | variable-initializer | 변수의 초기값을 지정합니다: editing = _inspectionMode == ResultEditMode |
+| 1354 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() |
+| 1354 | conditional-expression | 조건에 따라 결과식을 선택합니다: editing ? CurrentLoadedSampleResult() : InspectionPreviewProvider?.SampleReviewResults |
+| 1354 | local-declaration | 지역 변수를 선언합니다: var frame = editing ? CurrentLoadedSampleResult() : InspectionPreviewProvider?.SampleReviewResults; |
+| 1354 | variable-initializer | 변수의 초기값을 지정합니다: frame = editing ? CurrentLoadedSampleResult() : InspectionPreviewProvider?.SampleReviewResults |
+| 1355 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, _sampleDisplayFrame) |
+| 1355 | if | 조건에 따라 분기합니다: if (!ReferenceEquals(frame, _sampleDisplayFrame)) |
+| 1357 | assignment | 값을 대상에 대입합니다: _sampleDisplayFrame = frame |
+| 1358 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _sampleDisplayPoints.Clear() |
+| 1360 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.RecipeId.Equals(_snapshot.RecipeId, StringComparison.OrdinalIgnoreCase) |
+| 1360 | if | 조건에 따라 분기합니다: if (!editing && (frame is null &#124;&#124; !frame.RecipeId.Equals(_snapshot.RecipeId, StringComparison.OrdinalIgnoreCase) &#124;&#124; frame.RunId != _snapshot.RunId &#124;&#124; frame.BeamNo != SelectedBeamNo())) |
+| 1361 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectedBeamNo() |
+| 1362 | return | 호출자에게 값 또는 제어를 반환합니다: return points; |
+| 1364 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => { var id = SamplePointId(point); var result = frame?.Shots.GetValueOrDefault(id); if (point.IsMasked &#124;&#124; (!editing && frame?.Shots.ContainsKey(id) != true)) return point; if (_sampleDisplayPoints.Tr… |
+| 1364 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => { var id = SamplePointId(point); var result = frame?.Shots.GetValueOrDefault(id); if (point.IsMasked &#124;&#124; (!editing && frame?.Shots.ContainsKey(id) != true)) return point; if (_sampleDisplayPoints.Tr… |
+| 1364 | return | 호출자에게 값 또는 제어를 반환합니다: return points.Select(point => { var id = SamplePointId(point); var result = frame?.Shots.GetValueOrDefault(id); if (point.IsMasked &#124;&#124; (!editing && frame?.Shots.ContainsKey(id) != true)) return point; if (_sampleDisplayPoints.TryGe |
+| 1366 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point) |
+| 1366 | local-declaration | 지역 변수를 선언합니다: var id = SamplePointId(point); |
+| 1366 | variable-initializer | 변수의 초기값을 지정합니다: id = SamplePointId(point) |
+| 1367 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Shots.GetValueOrDefault(id) |
+| 1367 | local-declaration | 지역 변수를 선언합니다: var result = frame?.Shots.GetValueOrDefault(id); |
+| 1367 | variable-initializer | 변수의 초기값을 지정합니다: result = frame?.Shots.GetValueOrDefault(id) |
+| 1368 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Shots.ContainsKey(id) |
+| 1368 | if | 조건에 따라 분기합니다: if (point.IsMasked &#124;&#124; (!editing && frame?.Shots.ContainsKey(id) != true)) |
+| 1368 | return | 호출자에게 값 또는 제어를 반환합니다: return point; |
+| 1369 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _sampleDisplayPoints.TryGetValue(point.Key, out var cached) |
+| 1369 | if | 조건에 따라 분기합니다: if (_sampleDisplayPoints.TryGetValue(point.Key, out var cached) && ReferenceEquals(point, cached.Source) && Equals(cached.Result, result)) |
+| 1370 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(point, cached.Source) |
+| 1370 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Equals(cached.Result, result) |
+| 1371 | return | 호출자에게 값 또는 제어를 반환합니다: return cached.Display; |
+| 1372 | local-declaration | 지역 변수를 선언합니다: var display = point with { WorkingJudge = result?.Judge ?? "UNMEASURED", WorkingXUm = result?.XUm, WorkingYUm = result?.YUm, BeamNo = result is null ? point.BeamNo : frame!.GetShotBeam(id), IsMeasurementOffsetInitialized = false,  |
+| 1372 | variable-initializer | 변수의 초기값을 지정합니다: display = point with { WorkingJudge = result?.Judge ?? "UNMEASURED", WorkingXUm = result?.XUm, WorkingYUm = result?.YUm, BeamNo = result is null ? point.BeamNo : frame!.GetShotBeam(id), IsMeasurementOffsetInitialized = false, IsMe |
+| 1374 | assignment | 값을 대상에 대입합니다: WorkingJudge = result?.Judge ?? "UNMEASURED" |
+| 1375 | assignment | 값을 대상에 대입합니다: WorkingXUm = result?.XUm |
+| 1376 | assignment | 값을 대상에 대입합니다: WorkingYUm = result?.YUm |
+| 1377 | assignment | 값을 대상에 대입합니다: BeamNo = result is null ? point.BeamNo : frame!.GetShotBeam(id) |
+| 1377 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: frame!.GetShotBeam(id) |
+| 1377 | conditional-expression | 조건에 따라 결과식을 선택합니다: result is null ? point.BeamNo : frame!.GetShotBeam(id) |
+| 1378 | assignment | 값을 대상에 대입합니다: IsMeasurementOffsetInitialized = false |
+| 1379 | assignment | 값을 대상에 대입합니다: IsMeasurementStateCleared = result is { Judge: "NG", XUm: null } |
+| 1380 | assignment | 값을 대상에 대입합니다: Source = SampleReviewMeasurementSource |
+| 1381 | assignment | 값을 대상에 대입합니다: IsProxy = false |
+| 1382 | assignment | 값을 대상에 대입합니다: ReferenceKey = "" |
+| 1383 | assignment | 값을 대상에 대입합니다: DisplayedMeasurementOrigin = result is null ? "" : $"SAMPLE {frame!.Mode} · Beam {frame.GetShotBeam(id)}" |
+| 1383 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.GetShotBeam(id) |
+| 1383 | conditional-expression | 조건에 따라 결과식을 선택합니다: result is null ? "" : $"SAMPLE {frame!.Mode} · Beam {frame.GetShotBeam(id)}" |
+| 1385 | assignment | 값을 대상에 대입합니다: _sampleDisplayPoints[point.Key] = (point, result, display) |
+| 1386 | return | 호출자에게 값 또는 제어를 반환합니다: return display; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["OverlaySampleReviewResults"]
- N0["L1353 if"]
+ N0["L1355 if"]
  M -->|포함| N0
- N1["L1358 if"]
+ N1["L1360 if"]
  M -->|포함| N1
- N2["L1366 if"]
+ N2["L1368 if"]
  M -->|포함| N2
- N3["L1367 if"]
+ N3["L1369 if"]
  M -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetResultPoints` · L1388–1405
+### MethodDeclaration `GetResultPoints` · L1390–1407
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1388–1405](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1388-L1405)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1390–1407](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1390-L1407)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7279,52 +7283,52 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1168–1168](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1168-L1168) | GetResultPoints | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1168–1168](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1168-L1168) | GetResultPoints | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1393 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
-| 1394 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
-| 1401 | basisPoints .Where(point => projection.PointKeys.Contains(point.Key)) .ToArray | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.ToArray<Drilling.UI.Views.CManualInspectionUiPoint>() |
-| 1401 | basisPoints .Where | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Where<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
-| 1402 | projection.PointKeys.Contains | resolved | bool System.Collections.Generic.HashSet<string>.Contains(string) |
+| 1395 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
+| 1396 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
+| 1403 | basisPoints .Where(point => projection.PointKeys.Contains(point.Key)) .ToArray | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.ToArray<Drilling.UI.Views.CManualInspectionUiPoint>() |
+| 1403 | basisPoints .Where | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Where<Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, bool>) |
+| 1404 | projection.PointKeys.Contains | resolved | bool System.Collections.Generic.HashSet<string>.Contains(string) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1392 | if | 조건에 따라 분기합니다: if (!_inspectionFilterEnabled) |
-| 1392 | return | 호출자에게 값 또는 제어를 반환합니다: return basisPoints; |
-| 1393 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_resultPointBasisSource, basisPoints) |
-| 1393 | if | 조건에 따라 분기합니다: if (ReferenceEquals(_resultPointBasisSource, basisPoints) && ReferenceEquals(_resultPointProjection, projection)) |
-| 1394 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_resultPointProjection, projection) |
-| 1396 | return | 호출자에게 값 또는 제어를 반환합니다: return _filteredResultPointCache; |
-| 1399 | assignment | 값을 대상에 대입합니다: _resultPointBasisSource = basisPoints |
-| 1400 | assignment | 값을 대상에 대입합니다: _resultPointProjection = projection |
-| 1401 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints .Where(point => projection.PointKeys.Contains(point.Key)) |
-| 1401 | assignment | 값을 대상에 대입합니다: _filteredResultPointCache = basisPoints .Where(point => projection.PointKeys.Contains(point.Key)) .ToArray() |
-| 1401 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints .Where(point => projection.PointKeys.Contains(point.Key)) .ToArray() |
-| 1402 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: projection.PointKeys.Contains(point.Key) |
-| 1404 | return | 호출자에게 값 또는 제어를 반환합니다: return _filteredResultPointCache; |
+| 1394 | if | 조건에 따라 분기합니다: if (!_inspectionFilterEnabled) |
+| 1394 | return | 호출자에게 값 또는 제어를 반환합니다: return basisPoints; |
+| 1395 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_resultPointBasisSource, basisPoints) |
+| 1395 | if | 조건에 따라 분기합니다: if (ReferenceEquals(_resultPointBasisSource, basisPoints) && ReferenceEquals(_resultPointProjection, projection)) |
+| 1396 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_resultPointProjection, projection) |
+| 1398 | return | 호출자에게 값 또는 제어를 반환합니다: return _filteredResultPointCache; |
+| 1401 | assignment | 값을 대상에 대입합니다: _resultPointBasisSource = basisPoints |
+| 1402 | assignment | 값을 대상에 대입합니다: _resultPointProjection = projection |
+| 1403 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints .Where(point => projection.PointKeys.Contains(point.Key)) |
+| 1403 | assignment | 값을 대상에 대입합니다: _filteredResultPointCache = basisPoints .Where(point => projection.PointKeys.Contains(point.Key)) .ToArray() |
+| 1403 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints .Where(point => projection.PointKeys.Contains(point.Key)) .ToArray() |
+| 1404 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: projection.PointKeys.Contains(point.Key) |
+| 1406 | return | 호출자에게 값 또는 제어를 반환합니다: return _filteredResultPointCache; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["GetResultPoints"]
- N0["L1392 if"]
+ N0["L1394 if"]
  M -->|포함| N0
- N1["L1393 if"]
+ N1["L1395 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `MapViewport_SizeChanged` · L1407–1407
+### MethodDeclaration `MapViewport_SizeChanged` · L1409–1409
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1407–1407](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1407-L1407)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1409–1409](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1409-L1409)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7346,19 +7350,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1407 | QueueMapCanvasUpdate | resolved | void Drilling.UI.Views.CManualInspectionSampleView.QueueMapCanvasUpdate(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1427 |
+| 1409 | QueueMapCanvasUpdate | resolved | void Drilling.UI.Views.CManualInspectionSampleView.QueueMapCanvasUpdate(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1429 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1407 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: QueueMapCanvasUpdate(false) |
+| 1409 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: QueueMapCanvasUpdate(false) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ResultMapScrollViewer_ScrollChanged` · L1409–1410
+### MethodDeclaration `ResultMapScrollViewer_ScrollChanged` · L1411–1412
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1409–1410](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1409-L1410)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1411–1412](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1411-L1412)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7380,19 +7384,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1410 | SynchronizeMapScroll | candidate | OverloadResolutionFailure |
+| 1412 | SynchronizeMapScroll | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1410 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SynchronizeMapScroll(ResultMapScrollViewer, OffsetMapScrollViewer) |
+| 1412 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SynchronizeMapScroll(ResultMapScrollViewer, OffsetMapScrollViewer) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `OffsetMapScrollViewer_ScrollChanged` · L1412–1413
+### MethodDeclaration `OffsetMapScrollViewer_ScrollChanged` · L1414–1415
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1412–1413](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1412-L1413)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1414–1415](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1414-L1415)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7414,19 +7418,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1413 | SynchronizeMapScroll | candidate | OverloadResolutionFailure |
+| 1415 | SynchronizeMapScroll | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1413 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SynchronizeMapScroll(OffsetMapScrollViewer, ResultMapScrollViewer) |
+| 1415 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SynchronizeMapScroll(OffsetMapScrollViewer, ResultMapScrollViewer) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SynchronizeMapScroll` · L1415–1425
+### MethodDeclaration `SynchronizeMapScroll` · L1417–1427
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1415–1425](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1415-L1425)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1417–1427](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1417-L1427)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7448,40 +7452,40 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1421 | target.ScrollToHorizontalOffset | unresolved | None |
-| 1422 | target.ScrollToVerticalOffset | unresolved | None |
+| 1423 | target.ScrollToHorizontalOffset | unresolved | None |
+| 1424 | target.ScrollToVerticalOffset | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1417 | if | 조건에 따라 분기합니다: if (_syncingMapScroll &#124;&#124; _viewBasis != "HEAD" &#124;&#124; HasResultViewFilter) |
-| 1417 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 1418 | try | 예외 처리 범위입니다: try |
-| 1420 | assignment | 값을 대상에 대입합니다: _syncingMapScroll = true |
-| 1421 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: target.ScrollToHorizontalOffset(source.HorizontalOffset) |
-| 1422 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: target.ScrollToVerticalOffset(source.VerticalOffset) |
-| 1424 | assignment | 값을 대상에 대입합니다: _syncingMapScroll = false |
-| 1424 | finally | 종료 정리 구간입니다: finally |
+| 1419 | if | 조건에 따라 분기합니다: if (_syncingMapScroll &#124;&#124; _viewBasis != "HEAD" &#124;&#124; HasResultViewFilter) |
+| 1419 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 1420 | try | 예외 처리 범위입니다: try |
+| 1422 | assignment | 값을 대상에 대입합니다: _syncingMapScroll = true |
+| 1423 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: target.ScrollToHorizontalOffset(source.HorizontalOffset) |
+| 1424 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: target.ScrollToVerticalOffset(source.VerticalOffset) |
+| 1426 | assignment | 값을 대상에 대입합니다: _syncingMapScroll = false |
+| 1426 | finally | 종료 정리 구간입니다: finally |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["SynchronizeMapScroll"]
- N0["L1417 if"]
+ N0["L1419 if"]
  M -->|포함| N0
- N1["L1418 try"]
+ N1["L1420 try"]
  M -->|포함| N1
- N2["L1424 finally"]
+ N2["L1426 finally"]
  N1 -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `QueueMapCanvasUpdate` · L1427–1439
+### MethodDeclaration `QueueMapCanvasUpdate` · L1429–1441
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1427–1439](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1427-L1439)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1429–1441](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1429-L1441)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7500,55 +7504,55 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:740–740](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L740-L740) | QueueMapCanvasUpdate | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:747–747](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L747-L747) | QueueMapCanvasUpdate | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1268–1268](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1268-L1268) | QueueMapCanvasUpdate | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1407–1407](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1407-L1407) | QueueMapCanvasUpdate | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:740–740](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L740-L740) | QueueMapCanvasUpdate | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:747–747](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L747-L747) | QueueMapCanvasUpdate | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1268–1268](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1268-L1268) | QueueMapCanvasUpdate | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1409–1409](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1409-L1409) | QueueMapCanvasUpdate | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1430 | Interlocked.Exchange | resolved | int System.Threading.Interlocked.Exchange(ref int, int) |
-| 1431 | Dispatcher.BeginInvoke | unresolved | None |
-| 1431 | new Action | unresolved | None |
-| 1433 | Interlocked.Exchange | resolved | int System.Threading.Interlocked.Exchange(ref int, int) |
-| 1437 | UpdateMapCanvasSize | resolved | void Drilling.UI.Views.CManualInspectionSampleView.UpdateMapCanvasSize(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1441 |
+| 1432 | Interlocked.Exchange | resolved | int System.Threading.Interlocked.Exchange(ref int, int) |
+| 1433 | Dispatcher.BeginInvoke | unresolved | None |
+| 1433 | new Action | unresolved | None |
+| 1435 | Interlocked.Exchange | resolved | int System.Threading.Interlocked.Exchange(ref int, int) |
+| 1439 | UpdateMapCanvasSize | resolved | void Drilling.UI.Views.CManualInspectionSampleView.UpdateMapCanvasSize(bool) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1443 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1429 | assignment | 값을 대상에 대입합니다: _resetMapScrollPending &#124;= resetScroll |
-| 1430 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Exchange(ref _mapCanvasUpdatePending, 1) |
-| 1430 | if | 조건에 따라 분기합니다: if (!IsLoaded &#124;&#124; Interlocked.Exchange(ref _mapCanvasUpdatePending, 1) != 0) |
-| 1430 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 1431 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.BeginInvoke(DispatcherPriority.Loaded, new Action(() => { Interlocked.Exchange(ref _mapCanvasUpdatePending, 0); if (!IsLoaded) return; var reset = _resetMapScrollPending; _resetMapScrollPending = false; Update… |
-| 1431 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Action(() => { Interlocked.Exchange(ref _mapCanvasUpdatePending, 0); if (!IsLoaded) return; var reset = _resetMapScrollPending; _resetMapScrollPending = false; UpdateMapCanvasSize(reset); }) |
-| 1433 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Exchange(ref _mapCanvasUpdatePending, 0) |
-| 1434 | if | 조건에 따라 분기합니다: if (!IsLoaded) |
-| 1434 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 1435 | local-declaration | 지역 변수를 선언합니다: var reset = _resetMapScrollPending; |
-| 1435 | variable-initializer | 변수의 초기값을 지정합니다: reset = _resetMapScrollPending |
-| 1436 | assignment | 값을 대상에 대입합니다: _resetMapScrollPending = false |
-| 1437 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: UpdateMapCanvasSize(reset) |
+| 1431 | assignment | 값을 대상에 대입합니다: _resetMapScrollPending &#124;= resetScroll |
+| 1432 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Exchange(ref _mapCanvasUpdatePending, 1) |
+| 1432 | if | 조건에 따라 분기합니다: if (!IsLoaded &#124;&#124; Interlocked.Exchange(ref _mapCanvasUpdatePending, 1) != 0) |
+| 1432 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 1433 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.BeginInvoke(DispatcherPriority.Loaded, new Action(() => { Interlocked.Exchange(ref _mapCanvasUpdatePending, 0); if (!IsLoaded) return; var reset = _resetMapScrollPending; _resetMapScrollPending = false; Update… |
+| 1433 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Action(() => { Interlocked.Exchange(ref _mapCanvasUpdatePending, 0); if (!IsLoaded) return; var reset = _resetMapScrollPending; _resetMapScrollPending = false; UpdateMapCanvasSize(reset); }) |
+| 1435 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Exchange(ref _mapCanvasUpdatePending, 0) |
+| 1436 | if | 조건에 따라 분기합니다: if (!IsLoaded) |
+| 1436 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 1437 | local-declaration | 지역 변수를 선언합니다: var reset = _resetMapScrollPending; |
+| 1437 | variable-initializer | 변수의 초기값을 지정합니다: reset = _resetMapScrollPending |
+| 1438 | assignment | 값을 대상에 대입합니다: _resetMapScrollPending = false |
+| 1439 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: UpdateMapCanvasSize(reset) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["QueueMapCanvasUpdate"]
- N0["L1430 if"]
+ N0["L1432 if"]
  M -->|포함| N0
- N1["L1434 if"]
+ N1["L1436 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `UpdateMapCanvasSize` · L1441–1502
+### MethodDeclaration `UpdateMapCanvasSize` · L1443–1504
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1441–1502](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1441-L1502)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1443–1504](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1443-L1504)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7567,143 +7571,143 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1437–1437](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1437-L1437) | UpdateMapCanvasSize | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1439–1439](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1439-L1439) | UpdateMapCanvasSize | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1445 | ViewportSize | candidate | OverloadResolutionFailure |
-| 1446 | ViewportSize | candidate | OverloadResolutionFailure |
-| 1447 | TryGetHeadCellGrid | resolved | bool Drilling.UI.Views.CManualInspectionSampleView.TryGetHeadCellGrid(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, out int, out int) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1528 |
-| 1448 | TryGetHeadCellGrid | resolved | bool Drilling.UI.Views.CManualInspectionSampleView.TryGetHeadCellGrid(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, out int, out int) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1528 |
-| 1449 | TryGetAllCellCardGrid | resolved | bool Drilling.UI.Views.CManualInspectionSampleView.TryGetAllCellCardGrid(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, out int, out int) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1536 |
-| 1453 | IsAllCellScope | resolved | bool Drilling.UI.Views.CManualInspectionSampleView.IsAllCellScope() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:771 |
-| 1462 | SetMapCanvasSize | candidate | OverloadResolutionFailure |
-| 1466 | HeadCardHeight | resolved | double Drilling.UI.Views.CManualInspectionSampleView.HeadCardHeight(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1504 |
-| 1467 | Math.Max | candidate | OverloadResolutionFailure |
-| 1468 | Math.Max | resolved | int System.Math.Max(int, int) |
-| 1469 | SetMapCanvasSize | candidate | OverloadResolutionFailure |
-| 1472 | SetMapCanvasSize | candidate | OverloadResolutionFailure |
-| 1478 | SetMapCanvasSize | candidate | OverloadResolutionFailure |
-| 1482 | HeadCardHeight | resolved | double Drilling.UI.Views.CManualInspectionSampleView.HeadCardHeight(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1504 |
-| 1483 | Math.Max | candidate | OverloadResolutionFailure |
-| 1484 | Math.Max | resolved | int System.Math.Max(int, int) |
-| 1485 | SetMapCanvasSize | candidate | OverloadResolutionFailure |
-| 1488 | SetMapCanvasSize | candidate | OverloadResolutionFailure |
-| 1490 | ResultMapScrollViewer.UpdateLayout | unresolved | None |
-| 1491 | OffsetMapScrollViewer.UpdateLayout | unresolved | None |
-| 1496 | ResultMapScrollViewer.ScrollToHorizontalOffset | unresolved | None |
-| 1497 | ResultMapScrollViewer.ScrollToVerticalOffset | unresolved | None |
-| 1498 | OffsetMapScrollViewer.ScrollToHorizontalOffset | unresolved | None |
-| 1499 | OffsetMapScrollViewer.ScrollToVerticalOffset | unresolved | None |
+| 1447 | ViewportSize | candidate | OverloadResolutionFailure |
+| 1448 | ViewportSize | candidate | OverloadResolutionFailure |
+| 1449 | TryGetHeadCellGrid | resolved | bool Drilling.UI.Views.CManualInspectionSampleView.TryGetHeadCellGrid(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, out int, out int) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1530 |
+| 1450 | TryGetHeadCellGrid | resolved | bool Drilling.UI.Views.CManualInspectionSampleView.TryGetHeadCellGrid(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, out int, out int) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1530 |
+| 1451 | TryGetAllCellCardGrid | resolved | bool Drilling.UI.Views.CManualInspectionSampleView.TryGetAllCellCardGrid(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, out int, out int) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1538 |
+| 1455 | IsAllCellScope | resolved | bool Drilling.UI.Views.CManualInspectionSampleView.IsAllCellScope() · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:771 |
+| 1464 | SetMapCanvasSize | candidate | OverloadResolutionFailure |
+| 1468 | HeadCardHeight | resolved | double Drilling.UI.Views.CManualInspectionSampleView.HeadCardHeight(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1506 |
+| 1469 | Math.Max | candidate | OverloadResolutionFailure |
+| 1470 | Math.Max | resolved | int System.Math.Max(int, int) |
+| 1471 | SetMapCanvasSize | candidate | OverloadResolutionFailure |
+| 1474 | SetMapCanvasSize | candidate | OverloadResolutionFailure |
+| 1480 | SetMapCanvasSize | candidate | OverloadResolutionFailure |
+| 1484 | HeadCardHeight | resolved | double Drilling.UI.Views.CManualInspectionSampleView.HeadCardHeight(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1506 |
+| 1485 | Math.Max | candidate | OverloadResolutionFailure |
+| 1486 | Math.Max | resolved | int System.Math.Max(int, int) |
+| 1487 | SetMapCanvasSize | candidate | OverloadResolutionFailure |
+| 1490 | SetMapCanvasSize | candidate | OverloadResolutionFailure |
+| 1492 | ResultMapScrollViewer.UpdateLayout | unresolved | None |
+| 1493 | OffsetMapScrollViewer.UpdateLayout | unresolved | None |
+| 1498 | ResultMapScrollViewer.ScrollToHorizontalOffset | unresolved | None |
+| 1499 | ResultMapScrollViewer.ScrollToVerticalOffset | unresolved | None |
+| 1500 | OffsetMapScrollViewer.ScrollToHorizontalOffset | unresolved | None |
+| 1501 | OffsetMapScrollViewer.ScrollToVerticalOffset | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1443 | local-declaration | 지역 변수를 선언합니다: var resultLayoutPoints = _renderedResultPoints; |
-| 1443 | variable-initializer | 변수의 초기값을 지정합니다: resultLayoutPoints = _renderedResultPoints |
-| 1444 | local-declaration | 지역 변수를 선언합니다: var offsetPoints = _renderedOffsetPoints; |
-| 1444 | variable-initializer | 변수의 초기값을 지정합니다: offsetPoints = _renderedOffsetPoints |
-| 1445 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ViewportSize(ResultMapScrollViewer) |
-| 1445 | local-declaration | 지역 변수를 선언합니다: var resultViewport = ViewportSize(ResultMapScrollViewer); |
-| 1445 | variable-initializer | 변수의 초기값을 지정합니다: resultViewport = ViewportSize(ResultMapScrollViewer) |
-| 1446 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ViewportSize(OffsetMapScrollViewer) |
-| 1446 | local-declaration | 지역 변수를 선언합니다: var offsetViewport = ViewportSize(OffsetMapScrollViewer); |
-| 1446 | variable-initializer | 변수의 초기값을 지정합니다: offsetViewport = ViewportSize(OffsetMapScrollViewer) |
-| 1447 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetHeadCellGrid(resultLayoutPoints, out _, out var resultRows) |
-| 1447 | local-declaration | 지역 변수를 선언합니다: var resultCompact = TryGetHeadCellGrid(resultLayoutPoints, out _, out var resultRows); |
-| 1447 | variable-initializer | 변수의 초기값을 지정합니다: resultCompact = TryGetHeadCellGrid(resultLayoutPoints, out _, out var resultRows) |
-| 1448 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetHeadCellGrid(offsetPoints, out _, out var offsetRows) |
-| 1448 | local-declaration | 지역 변수를 선언합니다: var offsetCompact = TryGetHeadCellGrid(offsetPoints, out _, out var offsetRows); |
-| 1448 | variable-initializer | 변수의 초기값을 지정합니다: offsetCompact = TryGetHeadCellGrid(offsetPoints, out _, out var offsetRows) |
-| 1449 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetAllCellCardGrid(offsetPoints, out _, out _) |
-| 1449 | local-declaration | 지역 변수를 선언합니다: var offsetPhysical = TryGetAllCellCardGrid(offsetPoints, out _, out _); |
-| 1449 | variable-initializer | 변수의 초기값을 지정합니다: offsetPhysical = TryGetAllCellCardGrid(offsetPoints, out _, out _) |
-| 1450 | assignment | 값을 대상에 대입합니다: OffsetMapScrollViewer.VerticalScrollBarVisibility = offsetPhysical ? ScrollBarVisibility.Disabled : ScrollBarVisibility.Auto |
-| 1450 | conditional-expression | 조건에 따라 결과식을 선택합니다: offsetPhysical ? ScrollBarVisibility.Disabled : ScrollBarVisibility.Auto |
-| 1453 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsAllCellScope() |
-| 1453 | local-declaration | 지역 변수를 선언합니다: var allInspectionMap = IsAllCellScope() && HasResultViewFilter; |
-| 1453 | variable-initializer | 변수의 초기값을 지정합니다: allInspectionMap = IsAllCellScope() && HasResultViewFilter |
-| 1454 | assignment | 값을 대상에 대입합니다: ResultMapScrollViewer.HorizontalScrollBarVisibility = ScrollBarVisibility.Disabled |
-| 1455 | assignment | 값을 대상에 대입합니다: ResultMapScrollViewer.VerticalScrollBarVisibility = allInspectionMap ? ScrollBarVisibility.Disabled : ScrollBarVisibility.Auto |
-| 1455 | conditional-expression | 조건에 따라 결과식을 선택합니다: allInspectionMap ? ScrollBarVisibility.Disabled : ScrollBarVisibility.Auto |
-| 1458 | if | 조건에 따라 분기합니다: if (allInspectionMap) |
-| 1462 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(ResultMap, resultViewport.Width, resultViewport.Height) |
-| 1464 | else | 앞 조건이 거짓인 경로입니다: else |
-| 1464 | if | 조건에 따라 분기합니다: if (resultCompact) |
-| 1466 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: HeadCardHeight(resultLayoutPoints) |
-| 1466 | local-declaration | 지역 변수를 선언합니다: var cardHeight = HeadCardHeight(resultLayoutPoints); |
-| 1466 | variable-initializer | 변수의 초기값을 지정합니다: cardHeight = HeadCardHeight(resultLayoutPoints) |
-| 1467 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(resultViewport.Height, resultRows * cardHeight + Math.Max(0, resultRows - 1) * 17 + 16) |
-| 1467 | local-declaration | 지역 변수를 선언합니다: var height = Math.Max(resultViewport.Height, resultRows * cardHeight + Math.Max(0, resultRows - 1) * 17 + 16); |
-| 1467 | variable-initializer | 변수의 초기값을 지정합니다: height = Math.Max(resultViewport.Height, resultRows * cardHeight + Math.Max(0, resultRows - 1) * 17 + 16) |
-| 1468 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, resultRows - 1) |
-| 1469 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(ResultMap, resultViewport.Width, height) |
-| 1471 | else | 앞 조건이 거짓인 경로입니다: else |
-| 1472 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(ResultMap, resultViewport.Width, resultViewport.Height) |
-| 1474 | if | 조건에 따라 분기합니다: if (offsetPhysical) |
-| 1478 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(OffsetMap, offsetViewport.Width, offsetViewport.Height) |
-| 1480 | else | 앞 조건이 거짓인 경로입니다: else |
-| 1480 | if | 조건에 따라 분기합니다: if (offsetCompact) |
-| 1482 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: HeadCardHeight(offsetPoints) |
-| 1482 | local-declaration | 지역 변수를 선언합니다: var cardHeight = HeadCardHeight(offsetPoints); |
-| 1482 | variable-initializer | 변수의 초기값을 지정합니다: cardHeight = HeadCardHeight(offsetPoints) |
-| 1483 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(offsetViewport.Height, offsetRows * cardHeight + Math.Max(0, offsetRows - 1) * 17 + 16) |
-| 1483 | local-declaration | 지역 변수를 선언합니다: var height = Math.Max(offsetViewport.Height, offsetRows * cardHeight + Math.Max(0, offsetRows - 1) * 17 + 16); |
-| 1483 | variable-initializer | 변수의 초기값을 지정합니다: height = Math.Max(offsetViewport.Height, offsetRows * cardHeight + Math.Max(0, offsetRows - 1) * 17 + 16) |
-| 1484 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, offsetRows - 1) |
-| 1485 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(OffsetMap, offsetViewport.Width, height) |
-| 1487 | else | 앞 조건이 거짓인 경로입니다: else |
-| 1488 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(OffsetMap, offsetViewport.Width, offsetViewport.Height) |
-| 1490 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultMapScrollViewer.UpdateLayout() |
-| 1491 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetMapScrollViewer.UpdateLayout() |
-| 1492 | if | 조건에 따라 분기합니다: if (!resetScroll) |
-| 1492 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 1493 | try | 예외 처리 범위입니다: try |
-| 1495 | assignment | 값을 대상에 대입합니다: _syncingMapScroll = true |
-| 1496 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultMapScrollViewer.ScrollToHorizontalOffset(0) |
-| 1497 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultMapScrollViewer.ScrollToVerticalOffset(0) |
-| 1498 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetMapScrollViewer.ScrollToHorizontalOffset(0) |
-| 1499 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetMapScrollViewer.ScrollToVerticalOffset(0) |
-| 1501 | assignment | 값을 대상에 대입합니다: _syncingMapScroll = false |
-| 1501 | finally | 종료 정리 구간입니다: finally |
+| 1445 | local-declaration | 지역 변수를 선언합니다: var resultLayoutPoints = _renderedResultPoints; |
+| 1445 | variable-initializer | 변수의 초기값을 지정합니다: resultLayoutPoints = _renderedResultPoints |
+| 1446 | local-declaration | 지역 변수를 선언합니다: var offsetPoints = _renderedOffsetPoints; |
+| 1446 | variable-initializer | 변수의 초기값을 지정합니다: offsetPoints = _renderedOffsetPoints |
+| 1447 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ViewportSize(ResultMapScrollViewer) |
+| 1447 | local-declaration | 지역 변수를 선언합니다: var resultViewport = ViewportSize(ResultMapScrollViewer); |
+| 1447 | variable-initializer | 변수의 초기값을 지정합니다: resultViewport = ViewportSize(ResultMapScrollViewer) |
+| 1448 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ViewportSize(OffsetMapScrollViewer) |
+| 1448 | local-declaration | 지역 변수를 선언합니다: var offsetViewport = ViewportSize(OffsetMapScrollViewer); |
+| 1448 | variable-initializer | 변수의 초기값을 지정합니다: offsetViewport = ViewportSize(OffsetMapScrollViewer) |
+| 1449 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetHeadCellGrid(resultLayoutPoints, out _, out var resultRows) |
+| 1449 | local-declaration | 지역 변수를 선언합니다: var resultCompact = TryGetHeadCellGrid(resultLayoutPoints, out _, out var resultRows); |
+| 1449 | variable-initializer | 변수의 초기값을 지정합니다: resultCompact = TryGetHeadCellGrid(resultLayoutPoints, out _, out var resultRows) |
+| 1450 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetHeadCellGrid(offsetPoints, out _, out var offsetRows) |
+| 1450 | local-declaration | 지역 변수를 선언합니다: var offsetCompact = TryGetHeadCellGrid(offsetPoints, out _, out var offsetRows); |
+| 1450 | variable-initializer | 변수의 초기값을 지정합니다: offsetCompact = TryGetHeadCellGrid(offsetPoints, out _, out var offsetRows) |
+| 1451 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetAllCellCardGrid(offsetPoints, out _, out _) |
+| 1451 | local-declaration | 지역 변수를 선언합니다: var offsetPhysical = TryGetAllCellCardGrid(offsetPoints, out _, out _); |
+| 1451 | variable-initializer | 변수의 초기값을 지정합니다: offsetPhysical = TryGetAllCellCardGrid(offsetPoints, out _, out _) |
+| 1452 | assignment | 값을 대상에 대입합니다: OffsetMapScrollViewer.VerticalScrollBarVisibility = offsetPhysical ? ScrollBarVisibility.Disabled : ScrollBarVisibility.Auto |
+| 1452 | conditional-expression | 조건에 따라 결과식을 선택합니다: offsetPhysical ? ScrollBarVisibility.Disabled : ScrollBarVisibility.Auto |
+| 1455 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsAllCellScope() |
+| 1455 | local-declaration | 지역 변수를 선언합니다: var allInspectionMap = IsAllCellScope() && HasResultViewFilter; |
+| 1455 | variable-initializer | 변수의 초기값을 지정합니다: allInspectionMap = IsAllCellScope() && HasResultViewFilter |
+| 1456 | assignment | 값을 대상에 대입합니다: ResultMapScrollViewer.HorizontalScrollBarVisibility = ScrollBarVisibility.Disabled |
+| 1457 | assignment | 값을 대상에 대입합니다: ResultMapScrollViewer.VerticalScrollBarVisibility = allInspectionMap ? ScrollBarVisibility.Disabled : ScrollBarVisibility.Auto |
+| 1457 | conditional-expression | 조건에 따라 결과식을 선택합니다: allInspectionMap ? ScrollBarVisibility.Disabled : ScrollBarVisibility.Auto |
+| 1460 | if | 조건에 따라 분기합니다: if (allInspectionMap) |
+| 1464 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(ResultMap, resultViewport.Width, resultViewport.Height) |
+| 1466 | else | 앞 조건이 거짓인 경로입니다: else |
+| 1466 | if | 조건에 따라 분기합니다: if (resultCompact) |
+| 1468 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: HeadCardHeight(resultLayoutPoints) |
+| 1468 | local-declaration | 지역 변수를 선언합니다: var cardHeight = HeadCardHeight(resultLayoutPoints); |
+| 1468 | variable-initializer | 변수의 초기값을 지정합니다: cardHeight = HeadCardHeight(resultLayoutPoints) |
+| 1469 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(resultViewport.Height, resultRows * cardHeight + Math.Max(0, resultRows - 1) * 17 + 16) |
+| 1469 | local-declaration | 지역 변수를 선언합니다: var height = Math.Max(resultViewport.Height, resultRows * cardHeight + Math.Max(0, resultRows - 1) * 17 + 16); |
+| 1469 | variable-initializer | 변수의 초기값을 지정합니다: height = Math.Max(resultViewport.Height, resultRows * cardHeight + Math.Max(0, resultRows - 1) * 17 + 16) |
+| 1470 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, resultRows - 1) |
+| 1471 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(ResultMap, resultViewport.Width, height) |
+| 1473 | else | 앞 조건이 거짓인 경로입니다: else |
+| 1474 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(ResultMap, resultViewport.Width, resultViewport.Height) |
+| 1476 | if | 조건에 따라 분기합니다: if (offsetPhysical) |
+| 1480 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(OffsetMap, offsetViewport.Width, offsetViewport.Height) |
+| 1482 | else | 앞 조건이 거짓인 경로입니다: else |
+| 1482 | if | 조건에 따라 분기합니다: if (offsetCompact) |
+| 1484 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: HeadCardHeight(offsetPoints) |
+| 1484 | local-declaration | 지역 변수를 선언합니다: var cardHeight = HeadCardHeight(offsetPoints); |
+| 1484 | variable-initializer | 변수의 초기값을 지정합니다: cardHeight = HeadCardHeight(offsetPoints) |
+| 1485 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(offsetViewport.Height, offsetRows * cardHeight + Math.Max(0, offsetRows - 1) * 17 + 16) |
+| 1485 | local-declaration | 지역 변수를 선언합니다: var height = Math.Max(offsetViewport.Height, offsetRows * cardHeight + Math.Max(0, offsetRows - 1) * 17 + 16); |
+| 1485 | variable-initializer | 변수의 초기값을 지정합니다: height = Math.Max(offsetViewport.Height, offsetRows * cardHeight + Math.Max(0, offsetRows - 1) * 17 + 16) |
+| 1486 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, offsetRows - 1) |
+| 1487 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(OffsetMap, offsetViewport.Width, height) |
+| 1489 | else | 앞 조건이 거짓인 경로입니다: else |
+| 1490 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(OffsetMap, offsetViewport.Width, offsetViewport.Height) |
+| 1492 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultMapScrollViewer.UpdateLayout() |
+| 1493 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetMapScrollViewer.UpdateLayout() |
+| 1494 | if | 조건에 따라 분기합니다: if (!resetScroll) |
+| 1494 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 1495 | try | 예외 처리 범위입니다: try |
+| 1497 | assignment | 값을 대상에 대입합니다: _syncingMapScroll = true |
+| 1498 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultMapScrollViewer.ScrollToHorizontalOffset(0) |
+| 1499 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultMapScrollViewer.ScrollToVerticalOffset(0) |
+| 1500 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetMapScrollViewer.ScrollToHorizontalOffset(0) |
+| 1501 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetMapScrollViewer.ScrollToVerticalOffset(0) |
+| 1503 | assignment | 값을 대상에 대입합니다: _syncingMapScroll = false |
+| 1503 | finally | 종료 정리 구간입니다: finally |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["UpdateMapCanvasSize"]
- N0["L1458 if"]
+ N0["L1460 if"]
  M -->|포함| N0
- N1["L1464 else"]
+ N1["L1466 else"]
  N0 -->|포함| N1
- N2["L1464 if"]
+ N2["L1466 if"]
  N0 -->|포함| N2
- N3["L1471 else"]
+ N3["L1473 else"]
  N1 -->|포함| N3
- N4["L1474 if"]
+ N4["L1476 if"]
  M -->|포함| N4
- N5["L1480 else"]
+ N5["L1482 else"]
  N4 -->|포함| N5
- N6["L1480 if"]
+ N6["L1482 if"]
  N4 -->|포함| N6
- N7["L1487 else"]
+ N7["L1489 else"]
  N5 -->|포함| N7
- N8["L1492 if"]
+ N8["L1494 if"]
  M -->|포함| N8
- N9["L1493 try"]
+ N9["L1495 try"]
  M -->|포함| N9
- N10["L1501 finally"]
+ N10["L1503 finally"]
  N9 -->|포함| N10
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `HeadCardHeight` · L1504–1511
+### MethodDeclaration `HeadCardHeight` · L1506–1513
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1504–1511](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1504-L1511)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1506–1513](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1506-L1513)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7722,43 +7726,43 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1466–1466](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1466-L1466) | HeadCardHeight | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1482–1482](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1482-L1482) | HeadCardHeight | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1468–1468](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1468-L1468) | HeadCardHeight | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1484–1484](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1484-L1484) | HeadCardHeight | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1506 | points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) .DefaultIfEmpty(1) .Max | resolved | int System.Collections.Generic.IEnumerable<int>.Max() |
-| 1506 | points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) .DefaultIfEmpty | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.DefaultIfEmpty<int>(int) |
-| 1506 | points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<System.Linq.IGrouping<(int CellNo, int HeadNo), Drilling.UI.Views.CManualInspectionUiPoint>>.Select<System.Linq.IGrouping<(int CellNo, int HeadNo), Drilling.UI.Views.CManualInspectionUiPoint>, int>(System.Func<System.Linq.IGrouping<(int CellNo, int HeadNo), Drilling.UI.Views.CManualInspectionUiPoint>, int>) |
-| 1506 | points.GroupBy | resolved | System.Collections.Generic.IEnumerable<System.Linq.IGrouping<(int CellNo, int HeadNo), Drilling.UI.Views.CManualInspectionUiPoint>> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.GroupBy<Drilling.UI.Views.CManualInspectionUiPoint, (int CellNo, int HeadNo)>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, (int CellNo, int HeadNo)>) |
-| 1507 | group.Select(point => point.Row).Distinct().Count | resolved | int System.Collections.Generic.IEnumerable<int>.Count<int>() |
-| 1507 | group.Select(point => point.Row).Distinct | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Distinct<int>() |
-| 1507 | group.Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, int>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, int>) |
-| 1510 | Math.Max | resolved | int System.Math.Max(int, int) |
+| 1508 | points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) .DefaultIfEmpty(1) .Max | resolved | int System.Collections.Generic.IEnumerable<int>.Max() |
+| 1508 | points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) .DefaultIfEmpty | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.DefaultIfEmpty<int>(int) |
+| 1508 | points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<System.Linq.IGrouping<(int CellNo, int HeadNo), Drilling.UI.Views.CManualInspectionUiPoint>>.Select<System.Linq.IGrouping<(int CellNo, int HeadNo), Drilling.UI.Views.CManualInspectionUiPoint>, int>(System.Func<System.Linq.IGrouping<(int CellNo, int HeadNo), Drilling.UI.Views.CManualInspectionUiPoint>, int>) |
+| 1508 | points.GroupBy | resolved | System.Collections.Generic.IEnumerable<System.Linq.IGrouping<(int CellNo, int HeadNo), Drilling.UI.Views.CManualInspectionUiPoint>> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.GroupBy<Drilling.UI.Views.CManualInspectionUiPoint, (int CellNo, int HeadNo)>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, (int CellNo, int HeadNo)>) |
+| 1509 | group.Select(point => point.Row).Distinct().Count | resolved | int System.Collections.Generic.IEnumerable<int>.Count<int>() |
+| 1509 | group.Select(point => point.Row).Distinct | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Distinct<int>() |
+| 1509 | group.Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, int>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, int>) |
+| 1512 | Math.Max | resolved | int System.Math.Max(int, int) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1506 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.GroupBy(point => (point.CellNo, point.HeadNo)) |
-| 1506 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) |
-| 1506 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) .DefaultIfEmpty(1) |
-| 1506 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) .DefaultIfEmpty(1) .Max() |
-| 1506 | local-declaration | 지역 변수를 선언합니다: var maximumShotRows = points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) .DefaultIfEmpty(1) .Max(); |
-| 1506 | variable-initializer | 변수의 초기값을 지정합니다: maximumShotRows = points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) .DefaultIfEmpty(1) .Max() |
-| 1507 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Select(point => point.Row).Distinct().Count() |
-| 1507 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Select(point => point.Row).Distinct() |
-| 1507 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Select(point => point.Row) |
-| 1510 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(280, 24 + maximumShotRows * 20) |
-| 1510 | return | 호출자에게 값 또는 제어를 반환합니다: return Math.Max(280, 24 + maximumShotRows * 20); |
+| 1508 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.GroupBy(point => (point.CellNo, point.HeadNo)) |
+| 1508 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) |
+| 1508 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) .DefaultIfEmpty(1) |
+| 1508 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) .DefaultIfEmpty(1) .Max() |
+| 1508 | local-declaration | 지역 변수를 선언합니다: var maximumShotRows = points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) .DefaultIfEmpty(1) .Max(); |
+| 1508 | variable-initializer | 변수의 초기값을 지정합니다: maximumShotRows = points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) .DefaultIfEmpty(1) .Max() |
+| 1509 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Select(point => point.Row).Distinct().Count() |
+| 1509 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Select(point => point.Row).Distinct() |
+| 1509 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Select(point => point.Row) |
+| 1512 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(280, 24 + maximumShotRows * 20) |
+| 1512 | return | 호출자에게 값 또는 제어를 반환합니다: return Math.Max(280, 24 + maximumShotRows * 20); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ViewportSize` · L1513–1518
+### MethodDeclaration `ViewportSize` · L1515–1520
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1513–1518](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1513-L1518)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1515–1520](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1515-L1520)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7779,30 +7783,30 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1517 | new Size | unresolved | None |
-| 1517 | Math.Max | candidate | OverloadResolutionFailure |
-| 1517 | Math.Max | candidate | OverloadResolutionFailure |
+| 1519 | new Size | unresolved | None |
+| 1519 | Math.Max | candidate | OverloadResolutionFailure |
+| 1519 | Math.Max | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1515 | conditional-expression | 조건에 따라 결과식을 선택합니다: viewer.ViewportWidth > 1 ? viewer.ViewportWidth : viewer.ActualWidth |
-| 1515 | local-declaration | 지역 변수를 선언합니다: var width = viewer.ViewportWidth > 1 ? viewer.ViewportWidth : viewer.ActualWidth; |
-| 1515 | variable-initializer | 변수의 초기값을 지정합니다: width = viewer.ViewportWidth > 1 ? viewer.ViewportWidth : viewer.ActualWidth |
-| 1516 | conditional-expression | 조건에 따라 결과식을 선택합니다: viewer.ViewportHeight > 1 ? viewer.ViewportHeight : viewer.ActualHeight |
-| 1516 | local-declaration | 지역 변수를 선언합니다: var height = viewer.ViewportHeight > 1 ? viewer.ViewportHeight : viewer.ActualHeight; |
-| 1516 | variable-initializer | 변수의 초기값을 지정합니다: height = viewer.ViewportHeight > 1 ? viewer.ViewportHeight : viewer.ActualHeight |
-| 1517 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Size(Math.Max(80, width), Math.Max(160, height)) |
-| 1517 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(80, width) |
-| 1517 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(160, height) |
-| 1517 | return | 호출자에게 값 또는 제어를 반환합니다: return new Size(Math.Max(80, width), Math.Max(160, height)); |
+| 1517 | conditional-expression | 조건에 따라 결과식을 선택합니다: viewer.ViewportWidth > 1 ? viewer.ViewportWidth : viewer.ActualWidth |
+| 1517 | local-declaration | 지역 변수를 선언합니다: var width = viewer.ViewportWidth > 1 ? viewer.ViewportWidth : viewer.ActualWidth; |
+| 1517 | variable-initializer | 변수의 초기값을 지정합니다: width = viewer.ViewportWidth > 1 ? viewer.ViewportWidth : viewer.ActualWidth |
+| 1518 | conditional-expression | 조건에 따라 결과식을 선택합니다: viewer.ViewportHeight > 1 ? viewer.ViewportHeight : viewer.ActualHeight |
+| 1518 | local-declaration | 지역 변수를 선언합니다: var height = viewer.ViewportHeight > 1 ? viewer.ViewportHeight : viewer.ActualHeight; |
+| 1518 | variable-initializer | 변수의 초기값을 지정합니다: height = viewer.ViewportHeight > 1 ? viewer.ViewportHeight : viewer.ActualHeight |
+| 1519 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Size(Math.Max(80, width), Math.Max(160, height)) |
+| 1519 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(80, width) |
+| 1519 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(160, height) |
+| 1519 | return | 호출자에게 값 또는 제어를 반환합니다: return new Size(Math.Max(80, width), Math.Max(160, height)); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SetMapCanvasSize` · L1520–1526
+### MethodDeclaration `SetMapCanvasSize` · L1522–1528
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1520–1526](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1520-L1526)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1522–1528](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1522-L1528)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7825,50 +7829,50 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1522 | Math.Max | resolved | double System.Math.Max(double, double) |
-| 1522 | Math.Ceiling | resolved | double System.Math.Ceiling(double) |
-| 1523 | Math.Max | resolved | double System.Math.Max(double, double) |
-| 1523 | Math.Ceiling | resolved | double System.Math.Ceiling(double) |
-| 1524 | Math.Abs | candidate | OverloadResolutionFailure |
-| 1524 | double.IsNaN | candidate | OverloadResolutionFailure |
-| 1525 | Math.Abs | candidate | OverloadResolutionFailure |
-| 1525 | double.IsNaN | candidate | OverloadResolutionFailure |
+| 1524 | Math.Max | resolved | double System.Math.Max(double, double) |
+| 1524 | Math.Ceiling | resolved | double System.Math.Ceiling(double) |
+| 1525 | Math.Max | resolved | double System.Math.Max(double, double) |
+| 1525 | Math.Ceiling | resolved | double System.Math.Ceiling(double) |
+| 1526 | Math.Abs | candidate | OverloadResolutionFailure |
+| 1526 | double.IsNaN | candidate | OverloadResolutionFailure |
+| 1527 | Math.Abs | candidate | OverloadResolutionFailure |
+| 1527 | double.IsNaN | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1522 | assignment | 값을 대상에 대입합니다: width = Math.Max(80, Math.Ceiling(width)) |
-| 1522 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(80, Math.Ceiling(width)) |
-| 1522 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Ceiling(width) |
-| 1523 | assignment | 값을 대상에 대입합니다: height = Math.Max(160, Math.Ceiling(height)) |
-| 1523 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(160, Math.Ceiling(height)) |
-| 1523 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Ceiling(height) |
-| 1524 | assignment | 값을 대상에 대입합니다: map.Width = width |
-| 1524 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(map.Width - width) |
-| 1524 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsNaN(map.Width) |
-| 1524 | if | 조건에 따라 분기합니다: if (Math.Abs(map.Width - width) > .5 &#124;&#124; double.IsNaN(map.Width)) |
-| 1525 | assignment | 값을 대상에 대입합니다: map.Height = height |
-| 1525 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(map.Height - height) |
-| 1525 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsNaN(map.Height) |
-| 1525 | if | 조건에 따라 분기합니다: if (Math.Abs(map.Height - height) > .5 &#124;&#124; double.IsNaN(map.Height)) |
+| 1524 | assignment | 값을 대상에 대입합니다: width = Math.Max(80, Math.Ceiling(width)) |
+| 1524 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(80, Math.Ceiling(width)) |
+| 1524 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Ceiling(width) |
+| 1525 | assignment | 값을 대상에 대입합니다: height = Math.Max(160, Math.Ceiling(height)) |
+| 1525 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(160, Math.Ceiling(height)) |
+| 1525 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Ceiling(height) |
+| 1526 | assignment | 값을 대상에 대입합니다: map.Width = width |
+| 1526 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(map.Width - width) |
+| 1526 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsNaN(map.Width) |
+| 1526 | if | 조건에 따라 분기합니다: if (Math.Abs(map.Width - width) > .5 &#124;&#124; double.IsNaN(map.Width)) |
+| 1527 | assignment | 값을 대상에 대입합니다: map.Height = height |
+| 1527 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(map.Height - height) |
+| 1527 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsNaN(map.Height) |
+| 1527 | if | 조건에 따라 분기합니다: if (Math.Abs(map.Height - height) > .5 &#124;&#124; double.IsNaN(map.Height)) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["SetMapCanvasSize"]
- N0["L1524 if"]
+ N0["L1526 if"]
  M -->|포함| N0
- N1["L1525 if"]
+ N1["L1527 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `TryGetHeadCellGrid` · L1528–1534
+### MethodDeclaration `TryGetHeadCellGrid` · L1530–1536
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1528–1534](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1528-L1534)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1530–1536](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1530-L1536)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7889,50 +7893,50 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1184–1184](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1184-L1184) | TryGetHeadCellGrid | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1185–1185](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1185-L1185) | TryGetHeadCellGrid | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1447–1447](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1447-L1447) | TryGetHeadCellGrid | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1448–1448](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1448-L1448) | TryGetHeadCellGrid | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1184–1184](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1184-L1184) | TryGetHeadCellGrid | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1185–1185](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1185-L1185) | TryGetHeadCellGrid | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1449–1449](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1449-L1449) | TryGetHeadCellGrid | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1450–1450](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1450-L1450) | TryGetHeadCellGrid | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1532 | points.Select(point => point.CellNo).Where(cell => cell > 0).ToHashSet | resolved | System.Collections.Generic.HashSet<int> System.Collections.Generic.IEnumerable<int>.ToHashSet<int>() |
-| 1532 | points.Select(point => point.CellNo).Where | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Where<int>(System.Func<int, bool>) |
-| 1532 | points.Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, int>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, int>) |
-| 1533 | CManualInspectionMapControl.TryGetCompactCellGrid | resolved | bool Drilling.UI.Views.CManualInspectionMapControl.TryGetCompactCellGrid(Drilling.UI.Views.CManualInspectionUiSnapshot, System.Collections.Generic.IEnumerable<int>, out System.Collections.Generic.Dictionary<int, (int Column, int Row)>, out int, out int) · Drilling.UI/Views/CManualInspectionMapControl.cs:612 |
+| 1534 | points.Select(point => point.CellNo).Where(cell => cell > 0).ToHashSet | resolved | System.Collections.Generic.HashSet<int> System.Collections.Generic.IEnumerable<int>.ToHashSet<int>() |
+| 1534 | points.Select(point => point.CellNo).Where | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Where<int>(System.Func<int, bool>) |
+| 1534 | points.Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, int>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, int>) |
+| 1535 | CManualInspectionMapControl.TryGetCompactCellGrid | resolved | bool Drilling.UI.Views.CManualInspectionMapControl.TryGetCompactCellGrid(Drilling.UI.Views.CManualInspectionUiSnapshot, System.Collections.Generic.IEnumerable<int>, out System.Collections.Generic.Dictionary<int, (int Column, int Row)>, out int, out int) · Drilling.UI/Views/CManualInspectionMapControl.cs:612 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1530 | assignment | 값을 대상에 대입합니다: columns = rows = 0 |
-| 1530 | assignment | 값을 대상에 대입합니다: rows = 0 |
-| 1531 | if | 조건에 따라 분기합니다: if (_viewBasis != "HEAD" &#124;&#124; points.Count == 0 &#124;&#124; _snapshot.CellLayouts.Count == 0) |
-| 1531 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 1532 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Where(cell => cell > 0).ToHashSet() |
-| 1532 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Where(cell => cell > 0) |
-| 1532 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo) |
-| 1532 | local-declaration | 지역 변수를 선언합니다: var cellNumbers = points.Select(point => point.CellNo).Where(cell => cell > 0).ToHashSet(); |
-| 1532 | variable-initializer | 변수의 초기값을 지정합니다: cellNumbers = points.Select(point => point.CellNo).Where(cell => cell > 0).ToHashSet() |
-| 1533 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionMapControl.TryGetCompactCellGrid(_snapshot, cellNumbers, out _, out columns, out rows) |
-| 1533 | return | 호출자에게 값 또는 제어를 반환합니다: return CManualInspectionMapControl.TryGetCompactCellGrid(_snapshot, cellNumbers, out _, out columns, out rows); |
+| 1532 | assignment | 값을 대상에 대입합니다: columns = rows = 0 |
+| 1532 | assignment | 값을 대상에 대입합니다: rows = 0 |
+| 1533 | if | 조건에 따라 분기합니다: if (_viewBasis != "HEAD" &#124;&#124; points.Count == 0 &#124;&#124; _snapshot.CellLayouts.Count == 0) |
+| 1533 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 1534 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Where(cell => cell > 0).ToHashSet() |
+| 1534 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Where(cell => cell > 0) |
+| 1534 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo) |
+| 1534 | local-declaration | 지역 변수를 선언합니다: var cellNumbers = points.Select(point => point.CellNo).Where(cell => cell > 0).ToHashSet(); |
+| 1534 | variable-initializer | 변수의 초기값을 지정합니다: cellNumbers = points.Select(point => point.CellNo).Where(cell => cell > 0).ToHashSet() |
+| 1535 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionMapControl.TryGetCompactCellGrid(_snapshot, cellNumbers, out _, out columns, out rows) |
+| 1535 | return | 호출자에게 값 또는 제어를 반환합니다: return CManualInspectionMapControl.TryGetCompactCellGrid(_snapshot, cellNumbers, out _, out columns, out rows); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["TryGetHeadCellGrid"]
- N0["L1531 if"]
+ N0["L1533 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `TryGetAllCellCardGrid` · L1536–1543
+### MethodDeclaration `TryGetAllCellCardGrid` · L1538–1545
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1536–1543](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1536-L1543)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1538–1545](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1538-L1545)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7953,45 +7957,45 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1449–1449](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1449-L1449) | TryGetAllCellCardGrid | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1451–1451](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1451-L1451) | TryGetAllCellCardGrid | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1541 | points.Select(point => (point.CellNo, point.HeadNo)).Distinct | resolved | System.Collections.Generic.IEnumerable<(int CellNo, int HeadNo)> System.Collections.Generic.IEnumerable<(int CellNo, int HeadNo)>.Distinct<(int CellNo, int HeadNo)>() |
-| 1541 | points.Select | resolved | System.Collections.Generic.IEnumerable<(int CellNo, int HeadNo)> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, (int CellNo, int HeadNo)>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, (int CellNo, int HeadNo)>) |
-| 1542 | CManualInspectionMapControl.TryGetPhysicalCellGroupGrid | resolved | bool Drilling.UI.Views.CManualInspectionMapControl.TryGetPhysicalCellGroupGrid(Drilling.UI.Views.CManualInspectionUiSnapshot, System.Collections.Generic.IEnumerable<(int CellNo, int HeadNo)>, out System.Collections.Generic.Dictionary<(int CellNo, int HeadNo), (int Column, int Row)>, out int, out int) · Drilling.UI/Views/CManualInspectionMapControl.cs:647 |
+| 1543 | points.Select(point => (point.CellNo, point.HeadNo)).Distinct | resolved | System.Collections.Generic.IEnumerable<(int CellNo, int HeadNo)> System.Collections.Generic.IEnumerable<(int CellNo, int HeadNo)>.Distinct<(int CellNo, int HeadNo)>() |
+| 1543 | points.Select | resolved | System.Collections.Generic.IEnumerable<(int CellNo, int HeadNo)> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, (int CellNo, int HeadNo)>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, (int CellNo, int HeadNo)>) |
+| 1544 | CManualInspectionMapControl.TryGetPhysicalCellGroupGrid | resolved | bool Drilling.UI.Views.CManualInspectionMapControl.TryGetPhysicalCellGroupGrid(Drilling.UI.Views.CManualInspectionUiSnapshot, System.Collections.Generic.IEnumerable<(int CellNo, int HeadNo)>, out System.Collections.Generic.Dictionary<(int CellNo, int HeadNo), (int Column, int Row)>, out int, out int) · Drilling.UI/Views/CManualInspectionMapControl.cs:647 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1538 | assignment | 값을 대상에 대입합니다: columns = rows = 0 |
-| 1538 | assignment | 값을 대상에 대입합니다: rows = 0 |
-| 1539 | if | 조건에 따라 분기합니다: if (_viewBasis != "CELL" &#124;&#124; _selectedCell != 0 &#124;&#124; points.Count == 0 &#124;&#124; _snapshot.CellLayouts.Count == 0) |
-| 1540 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 1541 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => (point.CellNo, point.HeadNo)).Distinct() |
-| 1541 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => (point.CellNo, point.HeadNo)) |
-| 1541 | local-declaration | 지역 변수를 선언합니다: var groups = points.Select(point => (point.CellNo, point.HeadNo)).Distinct(); |
-| 1541 | variable-initializer | 변수의 초기값을 지정합니다: groups = points.Select(point => (point.CellNo, point.HeadNo)).Distinct() |
-| 1542 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionMapControl.TryGetPhysicalCellGroupGrid(_snapshot, groups, out _, out columns, out rows) |
-| 1542 | return | 호출자에게 값 또는 제어를 반환합니다: return CManualInspectionMapControl.TryGetPhysicalCellGroupGrid(_snapshot, groups, out _, out columns, out rows); |
+| 1540 | assignment | 값을 대상에 대입합니다: columns = rows = 0 |
+| 1540 | assignment | 값을 대상에 대입합니다: rows = 0 |
+| 1541 | if | 조건에 따라 분기합니다: if (_viewBasis != "CELL" &#124;&#124; _selectedCell != 0 &#124;&#124; points.Count == 0 &#124;&#124; _snapshot.CellLayouts.Count == 0) |
+| 1542 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 1543 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => (point.CellNo, point.HeadNo)).Distinct() |
+| 1543 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => (point.CellNo, point.HeadNo)) |
+| 1543 | local-declaration | 지역 변수를 선언합니다: var groups = points.Select(point => (point.CellNo, point.HeadNo)).Distinct(); |
+| 1543 | variable-initializer | 변수의 초기값을 지정합니다: groups = points.Select(point => (point.CellNo, point.HeadNo)).Distinct() |
+| 1544 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionMapControl.TryGetPhysicalCellGroupGrid(_snapshot, groups, out _, out columns, out rows) |
+| 1544 | return | 호출자에게 값 또는 제어를 반환합니다: return CManualInspectionMapControl.TryGetPhysicalCellGroupGrid(_snapshot, groups, out _, out columns, out rows); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["TryGetAllCellCardGrid"]
- N0["L1539 if"]
+ N0["L1541 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `OffsetScatterPoints` · L1545–1566
+### MethodDeclaration `OffsetScatterPoints` · L1547–1568
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1545–1566](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1545-L1566)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1547–1568](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1547-L1568)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8011,57 +8015,57 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1227–1227](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1227-L1227) | OffsetScatterPoints | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1227–1227](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1227-L1227) | OffsetScatterPoints | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1547 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
-| 1551 | points.Select(point => { var hasValue = point.HasAppliedOffset &#124;&#124; point.IsMeasurementOffsetInitialized; return point with { WorkingJudge = hasValue ? "OK" : "UNMEASURED", WorkingXUm = hasValue ? point.BaseXUm : null, WorkingYUm = hasValue ? point.BaseYUm : null, IsMeasurementOffsetInitialized = false, IsMeasurementStateCleared = false, IsOperatorRe… | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.ToArray<Drilling.UI.Views.CManualInspectionUiPoint>() |
-| 1551 | points.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint>) |
+| 1549 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
+| 1553 | points.Select(point => { var hasValue = point.HasAppliedOffset &#124;&#124; point.IsMeasurementOffsetInitialized; return point with { WorkingJudge = hasValue ? "OK" : "UNMEASURED", WorkingXUm = hasValue ? point.BaseXUm : null, WorkingYUm = hasValue ? point.BaseYUm : null, IsMeasurementOffsetInitialized = false, IsMeasurementStateCleared = false, IsOperatorRe… | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.ToArray<Drilling.UI.Views.CManualInspectionUiPoint>() |
+| 1553 | points.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1547 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_offsetScatterSource, points) |
-| 1547 | if | 조건에 따라 분기합니다: if (ReferenceEquals(_offsetScatterSource, points) && _offsetScatterScope == scope) |
-| 1548 | return | 호출자에게 값 또는 제어를 반환합니다: return _offsetScatterPoints; |
-| 1549 | assignment | 값을 대상에 대입합니다: _offsetScatterSource = points |
-| 1550 | assignment | 값을 대상에 대입합니다: _offsetScatterScope = scope |
-| 1551 | assignment | 값을 대상에 대입합니다: _offsetScatterPoints = points.Select(point => { var hasValue = point.HasAppliedOffset &#124;&#124; point.IsMeasurementOffsetInitialized; return point with { WorkingJudge = hasValue ? "OK" : "UNMEASURED", WorkingXUm = hasValue ? point.BaseXU |
-| 1551 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => { var hasValue = point.HasAppliedOffset &#124;&#124; point.IsMeasurementOffsetInitialized; return point with { WorkingJudge = hasValue ? "OK" : "UNMEASURED", WorkingXUm = hasValue ? point.BaseXUm : null, Wor… |
-| 1551 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => { var hasValue = point.HasAppliedOffset &#124;&#124; point.IsMeasurementOffsetInitialized; return point with { WorkingJudge = hasValue ? "OK" : "UNMEASURED", WorkingXUm = hasValue ? point.BaseXUm : null, Wor… |
-| 1553 | local-declaration | 지역 변수를 선언합니다: var hasValue = point.HasAppliedOffset &#124;&#124; point.IsMeasurementOffsetInitialized; |
-| 1553 | variable-initializer | 변수의 초기값을 지정합니다: hasValue = point.HasAppliedOffset &#124;&#124; point.IsMeasurementOffsetInitialized |
-| 1554 | return | 호출자에게 값 또는 제어를 반환합니다: return point with { WorkingJudge = hasValue ? "OK" : "UNMEASURED", WorkingXUm = hasValue ? point.BaseXUm : null, WorkingYUm = hasValue ? point.BaseYUm : null, IsMeasurementOffsetInitialized = false, IsMeasurementStateCleared = fal |
-| 1556 | assignment | 값을 대상에 대입합니다: WorkingJudge = hasValue ? "OK" : "UNMEASURED" |
-| 1556 | conditional-expression | 조건에 따라 결과식을 선택합니다: hasValue ? "OK" : "UNMEASURED" |
-| 1557 | assignment | 값을 대상에 대입합니다: WorkingXUm = hasValue ? point.BaseXUm : null |
-| 1557 | conditional-expression | 조건에 따라 결과식을 선택합니다: hasValue ? point.BaseXUm : null |
-| 1558 | assignment | 값을 대상에 대입합니다: WorkingYUm = hasValue ? point.BaseYUm : null |
-| 1558 | conditional-expression | 조건에 따라 결과식을 선택합니다: hasValue ? point.BaseYUm : null |
-| 1559 | assignment | 값을 대상에 대입합니다: IsMeasurementOffsetInitialized = false |
-| 1560 | assignment | 값을 대상에 대입합니다: IsMeasurementStateCleared = false |
-| 1561 | assignment | 값을 대상에 대입합니다: IsOperatorResult = false |
-| 1562 | assignment | 값을 대상에 대입합니다: IsProxy = false |
-| 1565 | return | 호출자에게 값 또는 제어를 반환합니다: return _offsetScatterPoints; |
+| 1549 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_offsetScatterSource, points) |
+| 1549 | if | 조건에 따라 분기합니다: if (ReferenceEquals(_offsetScatterSource, points) && _offsetScatterScope == scope) |
+| 1550 | return | 호출자에게 값 또는 제어를 반환합니다: return _offsetScatterPoints; |
+| 1551 | assignment | 값을 대상에 대입합니다: _offsetScatterSource = points |
+| 1552 | assignment | 값을 대상에 대입합니다: _offsetScatterScope = scope |
+| 1553 | assignment | 값을 대상에 대입합니다: _offsetScatterPoints = points.Select(point => { var hasValue = point.HasAppliedOffset &#124;&#124; point.IsMeasurementOffsetInitialized; return point with { WorkingJudge = hasValue ? "OK" : "UNMEASURED", WorkingXUm = hasValue ? point.BaseXU |
+| 1553 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => { var hasValue = point.HasAppliedOffset &#124;&#124; point.IsMeasurementOffsetInitialized; return point with { WorkingJudge = hasValue ? "OK" : "UNMEASURED", WorkingXUm = hasValue ? point.BaseXUm : null, Wor… |
+| 1553 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => { var hasValue = point.HasAppliedOffset &#124;&#124; point.IsMeasurementOffsetInitialized; return point with { WorkingJudge = hasValue ? "OK" : "UNMEASURED", WorkingXUm = hasValue ? point.BaseXUm : null, Wor… |
+| 1555 | local-declaration | 지역 변수를 선언합니다: var hasValue = point.HasAppliedOffset &#124;&#124; point.IsMeasurementOffsetInitialized; |
+| 1555 | variable-initializer | 변수의 초기값을 지정합니다: hasValue = point.HasAppliedOffset &#124;&#124; point.IsMeasurementOffsetInitialized |
+| 1556 | return | 호출자에게 값 또는 제어를 반환합니다: return point with { WorkingJudge = hasValue ? "OK" : "UNMEASURED", WorkingXUm = hasValue ? point.BaseXUm : null, WorkingYUm = hasValue ? point.BaseYUm : null, IsMeasurementOffsetInitialized = false, IsMeasurementStateCleared = fal |
+| 1558 | assignment | 값을 대상에 대입합니다: WorkingJudge = hasValue ? "OK" : "UNMEASURED" |
+| 1558 | conditional-expression | 조건에 따라 결과식을 선택합니다: hasValue ? "OK" : "UNMEASURED" |
+| 1559 | assignment | 값을 대상에 대입합니다: WorkingXUm = hasValue ? point.BaseXUm : null |
+| 1559 | conditional-expression | 조건에 따라 결과식을 선택합니다: hasValue ? point.BaseXUm : null |
+| 1560 | assignment | 값을 대상에 대입합니다: WorkingYUm = hasValue ? point.BaseYUm : null |
+| 1560 | conditional-expression | 조건에 따라 결과식을 선택합니다: hasValue ? point.BaseYUm : null |
+| 1561 | assignment | 값을 대상에 대입합니다: IsMeasurementOffsetInitialized = false |
+| 1562 | assignment | 값을 대상에 대입합니다: IsMeasurementStateCleared = false |
+| 1563 | assignment | 값을 대상에 대입합니다: IsOperatorResult = false |
+| 1564 | assignment | 값을 대상에 대입합니다: IsProxy = false |
+| 1567 | return | 호출자에게 값 또는 제어를 반환합니다: return _offsetScatterPoints; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["OffsetScatterPoints"]
- N0["L1547 if"]
+ N0["L1549 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `RefreshLevelLegend` · L1568–1621
+### MethodDeclaration `RefreshLevelLegend` · L1570–1623
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1568–1621](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1568-L1621)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1570–1623](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1570-L1623)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8074,113 +8078,113 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1265–1265](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1265-L1265) | RefreshLevelLegend | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1265–1265](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1265-L1265) | RefreshLevelLegend | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1572 | string.Join | resolved | string string.Join(string?, System.Collections.Generic.IEnumerable<string?>) |
-| 1572 | bounds.Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<double>.Select<double, string>(System.Func<double, string>) |
-| 1572 | value.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 1573 | string.Join | resolved | string string.Join(string?, System.Collections.Generic.IEnumerable<string?>) |
-| 1576 | ResultLevelLegend.Children.Clear | unresolved | None |
-| 1587 | new StackPanel | unresolved | None |
-| 1593 | content.Children.Add | unresolved | None |
-| 1593 | new Border | unresolved | None |
-| 1597 | CManualInspectionDrawing.Color | resolved | Brush Drilling.UI.Views.CManualInspectionDrawing.Color(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1874 |
-| 1598 | new Thickness | unresolved | None |
-| 1601 | new TextBlock | unresolved | None |
-| 1608 | text.SetResourceReference | unresolved | None |
-| 1609 | content.Children.Add | unresolved | None |
-| 1610 | new Border | unresolved | None |
-| 1612 | new Thickness | unresolved | None |
-| 1613 | new Thickness | unresolved | None |
+| 1574 | string.Join | resolved | string string.Join(string?, System.Collections.Generic.IEnumerable<string?>) |
+| 1574 | bounds.Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<double>.Select<double, string>(System.Func<double, string>) |
+| 1574 | value.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 1575 | string.Join | resolved | string string.Join(string?, System.Collections.Generic.IEnumerable<string?>) |
+| 1578 | ResultLevelLegend.Children.Clear | unresolved | None |
+| 1589 | new StackPanel | unresolved | None |
+| 1595 | content.Children.Add | unresolved | None |
+| 1595 | new Border | unresolved | None |
+| 1599 | CManualInspectionDrawing.Color | resolved | Brush Drilling.UI.Views.CManualInspectionDrawing.Color(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1874 |
+| 1600 | new Thickness | unresolved | None |
+| 1603 | new TextBlock | unresolved | None |
+| 1610 | text.SetResourceReference | unresolved | None |
+| 1611 | content.Children.Add | unresolved | None |
+| 1612 | new Border | unresolved | None |
 | 1614 | new Thickness | unresolved | None |
-| 1617 | chip.SetResourceReference | unresolved | None |
-| 1618 | chip.SetResourceReference | unresolved | None |
-| 1619 | ResultLevelLegend.Children.Add | unresolved | None |
+| 1615 | new Thickness | unresolved | None |
+| 1616 | new Thickness | unresolved | None |
+| 1619 | chip.SetResourceReference | unresolved | None |
+| 1620 | chip.SetResourceReference | unresolved | None |
+| 1621 | ResultLevelLegend.Children.Add | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1570 | local-declaration | 지역 변수를 선언합니다: var bounds = _snapshot.CommonReviewLevelBoundsUm; |
-| 1570 | variable-initializer | 변수의 초기값을 지정합니다: bounds = _snapshot.CommonReviewLevelBoundsUm |
-| 1571 | local-declaration | 지역 변수를 선언합니다: var colors = _snapshot.CommonReviewLevelColors; |
-| 1571 | variable-initializer | 변수의 초기값을 지정합니다: colors = _snapshot.CommonReviewLevelColors |
-| 1572 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join("&#124;", bounds.Select(value => value.ToString("R", CultureInfo.InvariantCulture))) |
-| 1572 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: bounds.Select(value => value.ToString("R", CultureInfo.InvariantCulture)) |
-| 1572 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString("R", CultureInfo.InvariantCulture) |
-| 1572 | local-declaration | 지역 변수를 선언합니다: var signature = string.Join("&#124;", bounds.Select(value => value.ToString("R", CultureInfo.InvariantCulture))) + "&#124;" + string.Join("&#124;", colors); |
-| 1572 | variable-initializer | 변수의 초기값을 지정합니다: signature = string.Join("&#124;", bounds.Select(value => value.ToString("R", CultureInfo.InvariantCulture))) + "&#124;" + string.Join("&#124;", colors) |
-| 1573 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join("&#124;", colors) |
-| 1574 | if | 조건에 따라 분기합니다: if (_levelLegendSignature == signature) |
-| 1574 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 1575 | assignment | 값을 대상에 대입합니다: _levelLegendSignature = signature |
-| 1576 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultLevelLegend.Children.Clear() |
-| 1577 | if | 조건에 따라 분기합니다: if (bounds.Count < 3 &#124;&#124; colors.Count < 4) |
-| 1577 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 1578 | local-declaration | 지역 변수를 선언합니다: var ranges = new[] { $"0.0000 ~ {bounds[0] / 1000.0:0.0000} mm", $"> {bounds[0] / 1000.0:0.0000} ~ {bounds[1] / 1000.0:0.0000} mm", $"> {bounds[1] / 1000.0:0.0000} ~ {bounds[2] / 1000.0:0.0000} mm", $"> {bounds[2] / 1000.0:0.0000} |
-| 1578 | variable-initializer | 변수의 초기값을 지정합니다: ranges = new[] { $"0.0000 ~ {bounds[0] / 1000.0:0.0000} mm", $"> {bounds[0] / 1000.0:0.0000} ~ {bounds[1] / 1000.0:0.0000} mm", $"> {bounds[1] / 1000.0:0.0000} ~ {bounds[2] / 1000.0:0.0000} mm", $"> {bounds[2] / 1000.0:0.0000} mm" |
-| 1585 | variable-initializer | 변수의 초기값을 지정합니다: i = 0 |
-| 1585 | for | 초기화·조건·증감이 있는 반복입니다: for (var i = 0; i < 4; i++) |
-| 1587 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center } |
-| 1587 | local-declaration | 지역 변수를 선언합니다: var content = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center }; |
-| 1587 | variable-initializer | 변수의 초기값을 지정합니다: content = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center } |
-| 1589 | assignment | 값을 대상에 대입합니다: Orientation = Orientation.Horizontal |
-| 1590 | assignment | 값을 대상에 대입합니다: HorizontalAlignment = HorizontalAlignment.Center |
-| 1591 | assignment | 값을 대상에 대입합니다: VerticalAlignment = VerticalAlignment.Center |
-| 1593 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: content.Children.Add(new Border { Width = 9, Height = 9, Background = CManualInspectionDrawing.Color(colors[i]), Margin = new Thickness(0, 0, 5, 0), VerticalAlignment = VerticalAlignment.Center }) |
-| 1593 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Border { Width = 9, Height = 9, Background = CManualInspectionDrawing.Color(colors[i]), Margin = new Thickness(0, 0, 5, 0), VerticalAlignment = VerticalAlignment.Center } |
-| 1595 | assignment | 값을 대상에 대입합니다: Width = 9 |
-| 1596 | assignment | 값을 대상에 대입합니다: Height = 9 |
-| 1597 | assignment | 값을 대상에 대입합니다: Background = CManualInspectionDrawing.Color(colors[i]) |
-| 1597 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionDrawing.Color(colors[i]) |
-| 1598 | assignment | 값을 대상에 대입합니다: Margin = new Thickness(0, 0, 5, 0) |
-| 1598 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(0, 0, 5, 0) |
-| 1599 | assignment | 값을 대상에 대입합니다: VerticalAlignment = VerticalAlignment.Center |
-| 1601 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new TextBlock { Text = $"L{i + 1} {ranges[i]}", FontSize = 9, FontWeight = FontWeights.SemiBold, VerticalAlignment = VerticalAlignment.Center } |
-| 1601 | local-declaration | 지역 변수를 선언합니다: var text = new TextBlock { Text = $"L{i + 1} {ranges[i]}", FontSize = 9, FontWeight = FontWeights.SemiBold, VerticalAlignment = VerticalAlignment.Center }; |
-| 1601 | variable-initializer | 변수의 초기값을 지정합니다: text = new TextBlock { Text = $"L{i + 1} {ranges[i]}", FontSize = 9, FontWeight = FontWeights.SemiBold, VerticalAlignment = VerticalAlignment.Center } |
-| 1603 | assignment | 값을 대상에 대입합니다: Text = $"L{i + 1} {ranges[i]}" |
-| 1604 | assignment | 값을 대상에 대입합니다: FontSize = 9 |
-| 1605 | assignment | 값을 대상에 대입합니다: FontWeight = FontWeights.SemiBold |
-| 1606 | assignment | 값을 대상에 대입합니다: VerticalAlignment = VerticalAlignment.Center |
-| 1608 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: text.SetResourceReference(TextBlock.ForegroundProperty, "TextMutedBrush") |
-| 1609 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: content.Children.Add(text) |
-| 1610 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Border { Margin = new Thickness(2, 0, 2, 0), Padding = new Thickness(5, 2, 5, 2), BorderThickness = new Thickness(1), Child = content } |
-| 1610 | local-declaration | 지역 변수를 선언합니다: var chip = new Border { Margin = new Thickness(2, 0, 2, 0), Padding = new Thickness(5, 2, 5, 2), BorderThickness = new Thickness(1), Child = content }; |
-| 1610 | variable-initializer | 변수의 초기값을 지정합니다: chip = new Border { Margin = new Thickness(2, 0, 2, 0), Padding = new Thickness(5, 2, 5, 2), BorderThickness = new Thickness(1), Child = content } |
-| 1612 | assignment | 값을 대상에 대입합니다: Margin = new Thickness(2, 0, 2, 0) |
-| 1612 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(2, 0, 2, 0) |
-| 1613 | assignment | 값을 대상에 대입합니다: Padding = new Thickness(5, 2, 5, 2) |
-| 1613 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(5, 2, 5, 2) |
-| 1614 | assignment | 값을 대상에 대입합니다: BorderThickness = new Thickness(1) |
-| 1614 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(1) |
-| 1615 | assignment | 값을 대상에 대입합니다: Child = content |
-| 1617 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: chip.SetResourceReference(Border.BorderBrushProperty, "PanelBorderBrush") |
-| 1618 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: chip.SetResourceReference(Border.BackgroundProperty, "GridBackgroundBrush") |
-| 1619 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultLevelLegend.Children.Add(chip) |
+| 1572 | local-declaration | 지역 변수를 선언합니다: var bounds = _snapshot.CommonReviewLevelBoundsUm; |
+| 1572 | variable-initializer | 변수의 초기값을 지정합니다: bounds = _snapshot.CommonReviewLevelBoundsUm |
+| 1573 | local-declaration | 지역 변수를 선언합니다: var colors = _snapshot.CommonReviewLevelColors; |
+| 1573 | variable-initializer | 변수의 초기값을 지정합니다: colors = _snapshot.CommonReviewLevelColors |
+| 1574 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join("&#124;", bounds.Select(value => value.ToString("R", CultureInfo.InvariantCulture))) |
+| 1574 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: bounds.Select(value => value.ToString("R", CultureInfo.InvariantCulture)) |
+| 1574 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString("R", CultureInfo.InvariantCulture) |
+| 1574 | local-declaration | 지역 변수를 선언합니다: var signature = string.Join("&#124;", bounds.Select(value => value.ToString("R", CultureInfo.InvariantCulture))) + "&#124;" + string.Join("&#124;", colors); |
+| 1574 | variable-initializer | 변수의 초기값을 지정합니다: signature = string.Join("&#124;", bounds.Select(value => value.ToString("R", CultureInfo.InvariantCulture))) + "&#124;" + string.Join("&#124;", colors) |
+| 1575 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join("&#124;", colors) |
+| 1576 | if | 조건에 따라 분기합니다: if (_levelLegendSignature == signature) |
+| 1576 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 1577 | assignment | 값을 대상에 대입합니다: _levelLegendSignature = signature |
+| 1578 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultLevelLegend.Children.Clear() |
+| 1579 | if | 조건에 따라 분기합니다: if (bounds.Count < 3 &#124;&#124; colors.Count < 4) |
+| 1579 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 1580 | local-declaration | 지역 변수를 선언합니다: var ranges = new[] { $"0.0000 ~ {bounds[0] / 1000.0:0.0000} mm", $"> {bounds[0] / 1000.0:0.0000} ~ {bounds[1] / 1000.0:0.0000} mm", $"> {bounds[1] / 1000.0:0.0000} ~ {bounds[2] / 1000.0:0.0000} mm", $"> {bounds[2] / 1000.0:0.0000} |
+| 1580 | variable-initializer | 변수의 초기값을 지정합니다: ranges = new[] { $"0.0000 ~ {bounds[0] / 1000.0:0.0000} mm", $"> {bounds[0] / 1000.0:0.0000} ~ {bounds[1] / 1000.0:0.0000} mm", $"> {bounds[1] / 1000.0:0.0000} ~ {bounds[2] / 1000.0:0.0000} mm", $"> {bounds[2] / 1000.0:0.0000} mm" |
+| 1587 | variable-initializer | 변수의 초기값을 지정합니다: i = 0 |
+| 1587 | for | 초기화·조건·증감이 있는 반복입니다: for (var i = 0; i < 4; i++) |
+| 1589 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center } |
+| 1589 | local-declaration | 지역 변수를 선언합니다: var content = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center }; |
+| 1589 | variable-initializer | 변수의 초기값을 지정합니다: content = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center } |
+| 1591 | assignment | 값을 대상에 대입합니다: Orientation = Orientation.Horizontal |
+| 1592 | assignment | 값을 대상에 대입합니다: HorizontalAlignment = HorizontalAlignment.Center |
+| 1593 | assignment | 값을 대상에 대입합니다: VerticalAlignment = VerticalAlignment.Center |
+| 1595 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: content.Children.Add(new Border { Width = 9, Height = 9, Background = CManualInspectionDrawing.Color(colors[i]), Margin = new Thickness(0, 0, 5, 0), VerticalAlignment = VerticalAlignment.Center }) |
+| 1595 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Border { Width = 9, Height = 9, Background = CManualInspectionDrawing.Color(colors[i]), Margin = new Thickness(0, 0, 5, 0), VerticalAlignment = VerticalAlignment.Center } |
+| 1597 | assignment | 값을 대상에 대입합니다: Width = 9 |
+| 1598 | assignment | 값을 대상에 대입합니다: Height = 9 |
+| 1599 | assignment | 값을 대상에 대입합니다: Background = CManualInspectionDrawing.Color(colors[i]) |
+| 1599 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionDrawing.Color(colors[i]) |
+| 1600 | assignment | 값을 대상에 대입합니다: Margin = new Thickness(0, 0, 5, 0) |
+| 1600 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(0, 0, 5, 0) |
+| 1601 | assignment | 값을 대상에 대입합니다: VerticalAlignment = VerticalAlignment.Center |
+| 1603 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new TextBlock { Text = $"L{i + 1} {ranges[i]}", FontSize = 9, FontWeight = FontWeights.SemiBold, VerticalAlignment = VerticalAlignment.Center } |
+| 1603 | local-declaration | 지역 변수를 선언합니다: var text = new TextBlock { Text = $"L{i + 1} {ranges[i]}", FontSize = 9, FontWeight = FontWeights.SemiBold, VerticalAlignment = VerticalAlignment.Center }; |
+| 1603 | variable-initializer | 변수의 초기값을 지정합니다: text = new TextBlock { Text = $"L{i + 1} {ranges[i]}", FontSize = 9, FontWeight = FontWeights.SemiBold, VerticalAlignment = VerticalAlignment.Center } |
+| 1605 | assignment | 값을 대상에 대입합니다: Text = $"L{i + 1} {ranges[i]}" |
+| 1606 | assignment | 값을 대상에 대입합니다: FontSize = 9 |
+| 1607 | assignment | 값을 대상에 대입합니다: FontWeight = FontWeights.SemiBold |
+| 1608 | assignment | 값을 대상에 대입합니다: VerticalAlignment = VerticalAlignment.Center |
+| 1610 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: text.SetResourceReference(TextBlock.ForegroundProperty, "TextMutedBrush") |
+| 1611 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: content.Children.Add(text) |
+| 1612 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Border { Margin = new Thickness(2, 0, 2, 0), Padding = new Thickness(5, 2, 5, 2), BorderThickness = new Thickness(1), Child = content } |
+| 1612 | local-declaration | 지역 변수를 선언합니다: var chip = new Border { Margin = new Thickness(2, 0, 2, 0), Padding = new Thickness(5, 2, 5, 2), BorderThickness = new Thickness(1), Child = content }; |
+| 1612 | variable-initializer | 변수의 초기값을 지정합니다: chip = new Border { Margin = new Thickness(2, 0, 2, 0), Padding = new Thickness(5, 2, 5, 2), BorderThickness = new Thickness(1), Child = content } |
+| 1614 | assignment | 값을 대상에 대입합니다: Margin = new Thickness(2, 0, 2, 0) |
+| 1614 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(2, 0, 2, 0) |
+| 1615 | assignment | 값을 대상에 대입합니다: Padding = new Thickness(5, 2, 5, 2) |
+| 1615 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(5, 2, 5, 2) |
+| 1616 | assignment | 값을 대상에 대입합니다: BorderThickness = new Thickness(1) |
+| 1616 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(1) |
+| 1617 | assignment | 값을 대상에 대입합니다: Child = content |
+| 1619 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: chip.SetResourceReference(Border.BorderBrushProperty, "PanelBorderBrush") |
+| 1620 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: chip.SetResourceReference(Border.BackgroundProperty, "GridBackgroundBrush") |
+| 1621 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultLevelLegend.Children.Add(chip) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["RefreshLevelLegend"]
- N0["L1574 if"]
+ N0["L1576 if"]
  M -->|포함| N0
- N1["L1577 if"]
+ N1["L1579 if"]
  M -->|포함| N1
- N2["L1585 for"]
+ N2["L1587 for"]
  M -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SeedScatterAxis` · L1623–1632
+### MethodDeclaration `SeedScatterAxis` · L1625–1634
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1623–1632](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1623-L1632)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1625–1634](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1625-L1634)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8204,42 +8208,42 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1626 | Math.Min | resolved | double System.Math.Min(double, double) |
-| 1627 | Math.Max | resolved | double System.Math.Max(double, double) |
-| 1629 | AxisText | resolved | string Drilling.UI.Views.CManualInspectionSampleView.AxisText(double) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1657 |
-| 1630 | AxisText | resolved | string Drilling.UI.Views.CManualInspectionSampleView.AxisText(double) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1657 |
-| 1631 | AxisText | resolved | string Drilling.UI.Views.CManualInspectionSampleView.AxisText(double) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1657 |
-| 1631 | double.IsFinite | resolved | bool double.IsFinite(double) |
+| 1628 | Math.Min | resolved | double System.Math.Min(double, double) |
+| 1629 | Math.Max | resolved | double System.Math.Max(double, double) |
+| 1631 | AxisText | resolved | string Drilling.UI.Views.CManualInspectionSampleView.AxisText(double) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1659 |
+| 1632 | AxisText | resolved | string Drilling.UI.Views.CManualInspectionSampleView.AxisText(double) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1659 |
+| 1633 | AxisText | resolved | string Drilling.UI.Views.CManualInspectionSampleView.AxisText(double) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1659 |
+| 1633 | double.IsFinite | resolved | bool double.IsFinite(double) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1625 | conditional-expression | 조건에 따라 결과식을 선택합니다: scatter.DisplayValuesInMm ? 0.001 : 1.0 |
-| 1625 | local-declaration | 지역 변수를 선언합니다: var displayScale = scatter.DisplayValuesInMm ? 0.001 : 1.0; |
-| 1625 | variable-initializer | 변수의 초기값을 지정합니다: displayScale = scatter.DisplayValuesInMm ? 0.001 : 1.0 |
-| 1626 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(scatter.MinXUm, scatter.MinYUm) |
-| 1626 | local-declaration | 지역 변수를 선언합니다: var min = Math.Min(scatter.MinXUm, scatter.MinYUm) * displayScale; |
-| 1626 | variable-initializer | 변수의 초기값을 지정합니다: min = Math.Min(scatter.MinXUm, scatter.MinYUm) * displayScale |
-| 1627 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(scatter.MaxXUm, scatter.MaxYUm) |
-| 1627 | local-declaration | 지역 변수를 선언합니다: var max = Math.Max(scatter.MaxXUm, scatter.MaxYUm) * displayScale; |
-| 1627 | variable-initializer | 변수의 초기값을 지정합니다: max = Math.Max(scatter.MaxXUm, scatter.MaxYUm) * displayScale |
-| 1628 | local-declaration | 지역 변수를 선언합니다: var step = (max - min) / 4; |
-| 1628 | variable-initializer | 변수의 초기값을 지정합니다: step = (max - min) / 4 |
-| 1629 | assignment | 값을 대상에 대입합니다: minimum.Text = AxisText(min) |
-| 1629 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(min) |
-| 1630 | assignment | 값을 대상에 대입합니다: maximum.Text = AxisText(max) |
-| 1630 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(max) |
-| 1631 | assignment | 값을 대상에 대입합니다: unit.Text = AxisText(step > 0 && double.IsFinite(step) ? step : 1) |
-| 1631 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(step > 0 && double.IsFinite(step) ? step : 1) |
-| 1631 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(step) |
-| 1631 | conditional-expression | 조건에 따라 결과식을 선택합니다: step > 0 && double.IsFinite(step) ? step : 1 |
+| 1627 | conditional-expression | 조건에 따라 결과식을 선택합니다: scatter.DisplayValuesInMm ? 0.001 : 1.0 |
+| 1627 | local-declaration | 지역 변수를 선언합니다: var displayScale = scatter.DisplayValuesInMm ? 0.001 : 1.0; |
+| 1627 | variable-initializer | 변수의 초기값을 지정합니다: displayScale = scatter.DisplayValuesInMm ? 0.001 : 1.0 |
+| 1628 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(scatter.MinXUm, scatter.MinYUm) |
+| 1628 | local-declaration | 지역 변수를 선언합니다: var min = Math.Min(scatter.MinXUm, scatter.MinYUm) * displayScale; |
+| 1628 | variable-initializer | 변수의 초기값을 지정합니다: min = Math.Min(scatter.MinXUm, scatter.MinYUm) * displayScale |
+| 1629 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(scatter.MaxXUm, scatter.MaxYUm) |
+| 1629 | local-declaration | 지역 변수를 선언합니다: var max = Math.Max(scatter.MaxXUm, scatter.MaxYUm) * displayScale; |
+| 1629 | variable-initializer | 변수의 초기값을 지정합니다: max = Math.Max(scatter.MaxXUm, scatter.MaxYUm) * displayScale |
+| 1630 | local-declaration | 지역 변수를 선언합니다: var step = (max - min) / 4; |
+| 1630 | variable-initializer | 변수의 초기값을 지정합니다: step = (max - min) / 4 |
+| 1631 | assignment | 값을 대상에 대입합니다: minimum.Text = AxisText(min) |
+| 1631 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(min) |
+| 1632 | assignment | 값을 대상에 대입합니다: maximum.Text = AxisText(max) |
+| 1632 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(max) |
+| 1633 | assignment | 값을 대상에 대입합니다: unit.Text = AxisText(step > 0 && double.IsFinite(step) ? step : 1) |
+| 1633 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(step > 0 && double.IsFinite(step) ? step : 1) |
+| 1633 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(step) |
+| 1633 | conditional-expression | 조건에 따라 결과식을 선택합니다: step > 0 && double.IsFinite(step) ? step : 1 |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ApplyScatterAxis` · L1634–1649
+### MethodDeclaration `ApplyScatterAxis` · L1636–1651
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1634–1649](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1634-L1649)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1636–1651](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1636-L1651)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8263,52 +8267,52 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1636 | TryAxisValue | candidate | OverloadResolutionFailure |
-| 1636 | TryAxisValue | candidate | OverloadResolutionFailure |
-| 1637 | TryAxisValue | candidate | OverloadResolutionFailure |
-| 1640 | ShowAxisError | resolved | void Drilling.UI.Views.CManualInspectionSampleView.ShowAxisError(string) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1659 |
-| 1644 | scatter.SetFixedRange | resolved | void Drilling.UI.Views.CManualInspectionScatterControl.SetFixedRange(double, double, double, double, double) · Drilling.UI/Views/CManualInspectionScatterControl.cs:192 |
-| 1645 | scatter.SetGridUnit | resolved | void Drilling.UI.Views.CManualInspectionScatterControl.SetGridUnit(double) · Drilling.UI/Views/CManualInspectionScatterControl.cs:205 |
-| 1646 | AxisText | resolved | string Drilling.UI.Views.CManualInspectionSampleView.AxisText(double) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1657 |
-| 1647 | AxisText | resolved | string Drilling.UI.Views.CManualInspectionSampleView.AxisText(double) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1657 |
-| 1648 | AxisText | resolved | string Drilling.UI.Views.CManualInspectionSampleView.AxisText(double) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1657 |
+| 1638 | TryAxisValue | candidate | OverloadResolutionFailure |
+| 1638 | TryAxisValue | candidate | OverloadResolutionFailure |
+| 1639 | TryAxisValue | candidate | OverloadResolutionFailure |
+| 1642 | ShowAxisError | resolved | void Drilling.UI.Views.CManualInspectionSampleView.ShowAxisError(string) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1661 |
+| 1646 | scatter.SetFixedRange | resolved | void Drilling.UI.Views.CManualInspectionScatterControl.SetFixedRange(double, double, double, double, double) · Drilling.UI/Views/CManualInspectionScatterControl.cs:192 |
+| 1647 | scatter.SetGridUnit | resolved | void Drilling.UI.Views.CManualInspectionScatterControl.SetGridUnit(double) · Drilling.UI/Views/CManualInspectionScatterControl.cs:205 |
+| 1648 | AxisText | resolved | string Drilling.UI.Views.CManualInspectionSampleView.AxisText(double) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1659 |
+| 1649 | AxisText | resolved | string Drilling.UI.Views.CManualInspectionSampleView.AxisText(double) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1659 |
+| 1650 | AxisText | resolved | string Drilling.UI.Views.CManualInspectionSampleView.AxisText(double) · Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1659 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1636 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryAxisValue(minimumBox.Text, out var minimum) |
-| 1636 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryAxisValue(maximumBox.Text, out var maximum) |
-| 1636 | if | 조건에 따라 분기합니다: if (!TryAxisValue(minimumBox.Text, out var minimum) &#124;&#124; !TryAxisValue(maximumBox.Text, out var maximum) &#124;&#124; !TryAxisValue(unitBox.Text, out var unit) &#124;&#124; minimum >= maximum &#124;&#124; unit <= 0 &#124;&#124; (maximum - minimum) / unit > 40) |
-| 1637 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryAxisValue(unitBox.Text, out var unit) |
-| 1640 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowAxisError("최소값은 최대값보다 작아야 하고, 한 칸 간격은 0보다 커야 합니다. 격자 수는 최대 40칸입니다. (단위: mm)") |
-| 1641 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 1643 | conditional-expression | 조건에 따라 결과식을 선택합니다: scatter.DisplayValuesInMm ? 1000.0 : 1.0 |
-| 1643 | local-declaration | 지역 변수를 선언합니다: var internalScale = scatter.DisplayValuesInMm ? 1000.0 : 1.0; |
-| 1643 | variable-initializer | 변수의 초기값을 지정합니다: internalScale = scatter.DisplayValuesInMm ? 1000.0 : 1.0 |
-| 1644 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: scatter.SetFixedRange(minimum * internalScale, maximum * internalScale, minimum * internalScale, maximum * internalScale) |
-| 1645 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: scatter.SetGridUnit(unit * internalScale) |
-| 1646 | assignment | 값을 대상에 대입합니다: minimumBox.Text = AxisText(minimum) |
-| 1646 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(minimum) |
-| 1647 | assignment | 값을 대상에 대입합니다: maximumBox.Text = AxisText(maximum) |
-| 1647 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(maximum) |
-| 1648 | assignment | 값을 대상에 대입합니다: unitBox.Text = AxisText(unit) |
-| 1648 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(unit) |
+| 1638 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryAxisValue(minimumBox.Text, out var minimum) |
+| 1638 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryAxisValue(maximumBox.Text, out var maximum) |
+| 1638 | if | 조건에 따라 분기합니다: if (!TryAxisValue(minimumBox.Text, out var minimum) &#124;&#124; !TryAxisValue(maximumBox.Text, out var maximum) &#124;&#124; !TryAxisValue(unitBox.Text, out var unit) &#124;&#124; minimum >= maximum &#124;&#124; unit <= 0 &#124;&#124; (maximum - minimum) / unit > 40) |
+| 1639 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryAxisValue(unitBox.Text, out var unit) |
+| 1642 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowAxisError("최소값은 최대값보다 작아야 하고, 한 칸 간격은 0보다 커야 합니다. 격자 수는 최대 40칸입니다. (단위: mm)") |
+| 1643 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 1645 | conditional-expression | 조건에 따라 결과식을 선택합니다: scatter.DisplayValuesInMm ? 1000.0 : 1.0 |
+| 1645 | local-declaration | 지역 변수를 선언합니다: var internalScale = scatter.DisplayValuesInMm ? 1000.0 : 1.0; |
+| 1645 | variable-initializer | 변수의 초기값을 지정합니다: internalScale = scatter.DisplayValuesInMm ? 1000.0 : 1.0 |
+| 1646 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: scatter.SetFixedRange(minimum * internalScale, maximum * internalScale, minimum * internalScale, maximum * internalScale) |
+| 1647 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: scatter.SetGridUnit(unit * internalScale) |
+| 1648 | assignment | 값을 대상에 대입합니다: minimumBox.Text = AxisText(minimum) |
+| 1648 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(minimum) |
+| 1649 | assignment | 값을 대상에 대입합니다: maximumBox.Text = AxisText(maximum) |
+| 1649 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(maximum) |
+| 1650 | assignment | 값을 대상에 대입합니다: unitBox.Text = AxisText(unit) |
+| 1650 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(unit) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ApplyScatterAxis"]
- N0["L1636 if"]
+ N0["L1638 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `TryAxisValue` · L1651–1655
+### MethodDeclaration `TryAxisValue` · L1653–1657
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1651–1655](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1651-L1655)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1653–1657](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1653-L1657)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8330,37 +8334,37 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1653 | double.TryParse | resolved | bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
-| 1653 | double.IsFinite | resolved | bool double.IsFinite(double) |
-| 1654 | double.TryParse | resolved | bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
-| 1654 | double.IsFinite | resolved | bool double.IsFinite(double) |
+| 1655 | double.TryParse | resolved | bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
+| 1655 | double.IsFinite | resolved | bool double.IsFinite(double) |
+| 1656 | double.TryParse | resolved | bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
+| 1656 | double.IsFinite | resolved | bool double.IsFinite(double) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1653 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(text, NumberStyles.Float, CultureInfo.CurrentCulture, out value) |
-| 1653 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) |
-| 1653 | if | 조건에 따라 분기합니다: if (double.TryParse(text, NumberStyles.Float, CultureInfo.CurrentCulture, out value) && double.IsFinite(value)) |
-| 1653 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
-| 1654 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out value) |
-| 1654 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) |
-| 1654 | return | 호출자에게 값 또는 제어를 반환합니다: return double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out value) && double.IsFinite(value); |
+| 1655 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(text, NumberStyles.Float, CultureInfo.CurrentCulture, out value) |
+| 1655 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) |
+| 1655 | if | 조건에 따라 분기합니다: if (double.TryParse(text, NumberStyles.Float, CultureInfo.CurrentCulture, out value) && double.IsFinite(value)) |
+| 1655 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 1656 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out value) |
+| 1656 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) |
+| 1656 | return | 호출자에게 값 또는 제어를 반환합니다: return double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out value) && double.IsFinite(value); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["TryAxisValue"]
- N0["L1653 if"]
+ N0["L1655 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `AxisText` · L1657–1657
+### MethodDeclaration `AxisText` · L1659–1659
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1657–1657](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1657-L1657)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1659–1659](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1659-L1659)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8379,30 +8383,30 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1629–1629](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1629-L1629) | AxisText | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1630–1630](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1630-L1630) | AxisText | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1631–1631](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1631-L1631) | AxisText | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1646–1646](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1646-L1646) | AxisText | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1647–1647](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1647-L1647) | AxisText | False |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1648–1648](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1648-L1648) | AxisText | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1631–1631](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1631-L1631) | AxisText | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1632–1632](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1632-L1632) | AxisText | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1633–1633](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1633-L1633) | AxisText | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1648–1648](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1648-L1648) | AxisText | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1649–1649](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1649-L1649) | AxisText | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1650–1650](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1650-L1650) | AxisText | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1657 | value.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 1659 | value.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1657 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString("0.######", CultureInfo.InvariantCulture) |
+| 1659 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString("0.######", CultureInfo.InvariantCulture) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ShowAxisError` · L1659–1664
+### MethodDeclaration `ShowAxisError` · L1661–1666
 
-[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1659–1664](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1659-L1664)
+[Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1661–1666](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1661-L1666)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8421,34 +8425,34 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1640–1640](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1640-L1640) | ShowAxisError | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1642–1642](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1642-L1642) | ShowAxisError | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1661 | Window.GetWindow | unresolved | None |
-| 1662 | MessageBox.Show | unresolved | None |
-| 1663 | MessageBox.Show | unresolved | None |
+| 1663 | Window.GetWindow | unresolved | None |
+| 1664 | MessageBox.Show | unresolved | None |
+| 1665 | MessageBox.Show | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1661 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this) |
-| 1661 | if | 조건에 따라 분기합니다: if (Window.GetWindow(this) is { } owner) |
-| 1662 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: MessageBox.Show(owner, message, "산포도 축 설정", MessageBoxButton.OK, MessageBoxImage.Warning) |
-| 1663 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: MessageBox.Show(message, "산포도 축 설정", MessageBoxButton.OK, MessageBoxImage.Warning) |
-| 1663 | else | 앞 조건이 거짓인 경로입니다: else |
+| 1663 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this) |
+| 1663 | if | 조건에 따라 분기합니다: if (Window.GetWindow(this) is { } owner) |
+| 1664 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: MessageBox.Show(owner, message, "산포도 축 설정", MessageBoxButton.OK, MessageBoxImage.Warning) |
+| 1665 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: MessageBox.Show(message, "산포도 축 설정", MessageBoxButton.OK, MessageBoxImage.Warning) |
+| 1665 | else | 앞 조건이 거짓인 경로입니다: else |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ShowAxisError"]
- N0["L1661 if"]
+ N0["L1663 if"]
  M -->|포함| N0
- N1["L1663 else"]
+ N1["L1665 else"]
  N0 -->|포함| N1
 ```
 

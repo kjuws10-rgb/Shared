@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | c9aac7fdc17c51a2c45ebd937772477eba91ff91f4c29105bd52a01b795df3a9 |
 | 파일 분류 | code |
 | 원본 크기/행 | 6,297 bytes / 80 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -38,7 +38,7 @@
 
 ### MethodDeclaration `MasterCompatibilityCases` · L11–79
 
-[tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:11–79](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L11-L79)
+[tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:11–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L11-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -278,7 +278,7 @@ flowchart TD
 
 ### LocalFunctionStatement `StageFields` · L13–18
 
-[tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:13–18](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L13-L18)
+[tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:13–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L13-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -319,7 +319,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Info` · L21–23
 
-[tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:21–23](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L21-L23)
+[tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:21–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L21-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -356,7 +356,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Product` · L24–28
 
-[tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:24–28](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L24-L28)
+[tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:24–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L24-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -403,7 +403,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Store` · L29–33
 
-[tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:29–33](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L29-L33)
+[tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:29–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L29-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -443,7 +443,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Run` · L70–71
 
-[tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:70–71](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L70-L71)
+[tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:70–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L70-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.Common/Interface/Melsec/CMelsec.cs
-Commit: 1ae1e0ec14397888be6f3d084c575f7c210c34af
+Commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Interface
@@ -5512,847 +5512,857 @@ L002911 |             try ⟦EOL⟧
 L002912 |             { ⟦EOL⟧
 // 해설 L2913: 지역 변수를 선언합니다: var first = selected.Items[0].Data; / 변수의 초기값을 지정합니다: first = selected.Items[0].Data
 L002913 |                 var first = selected.Items[0].Data; ⟦EOL⟧
-// 해설 L2914: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetInterfaceData(first) / 지역 변수를 선언합니다: var connection = GetInterfaceData(first); / 변수의 초기값을 지정합니다: connection = GetInterfaceData(first)
-L002914 |                 var connection = GetInterfaceData(first); ⟦EOL⟧
-// 해설 L2915: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSimulation(connection) / 조건에 따라 분기합니다: if (!IsSimulation(connection))
-L002915 |                 if (!IsSimulation(connection)) ⟦EOL⟧
+// 해설 L2914: 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaceManager.GetInterfaceData(EN_EQP_MODULE.Melsec, first.DeviceNo) / 지역 변수를 선언합니다: var connection = _interfaceManager.GetInterfaceData(EN_EQP_MODULE.Melsec, first.DeviceNo); / 변수의 초기값을 지정합니다: connection = _interfaceManager.GetInterfaceData(EN_EQP_MODULE.Melsec, first.DeviceNo)
+L002914 |                 var connection = _interfaceManager.GetInterfaceData(EN_EQP_MODULE.Melsec, first.DeviceNo); ⟦EOL⟧
+// 해설 L2915: 조건에 따라 분기합니다: if (connection is null)
+L002915 |                 if (connection is null) ⟦EOL⟧
 // 해설 L2916: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
 L002916 |                 { ⟦EOL⟧
-// 해설 L2917: 지역 변수를 선언합니다: bool open;
-L002917 |                     bool open; ⟦EOL⟧
-// 해설 L2918: 공유 상태의 임계 구역에 진입합니다: lock (_ioLock)
-L002918 |                     lock (_ioLock) ⟦EOL⟧
-// 해설 L2919: 값을 대상에 대입합니다: open = _melsecNetPaths.ContainsKey(selected.DeviceNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _melsecNetPaths.ContainsKey(selected.DeviceNo)
-L002919 |                         open = _melsecNetPaths.ContainsKey(selected.DeviceNo); ⟦EOL⟧
-// 해설 L2920: 조건에 따라 분기합니다: if (!open)
-L002920 |                     if (!open) ⟦EOL⟧
+// 해설 L2917: 함수·델리게이트 또는 객체 생성자를 호출합니다: CompletePollingFailure(selected, generation, EN_MELSEC_CACHE_STATE.Offline, $"MELSEC_{first.DeviceNo} is not registered.")
+L002917 |                     CompletePollingFailure(selected, generation, EN_MELSEC_CACHE_STATE.Offline, $"MELSEC_{first.DeviceNo} is not registered."); ⟦EOL⟧
+// 해설 L2918: 호출자에게 값 또는 제어를 반환합니다: return true;
+L002918 |                     return true; ⟦EOL⟧
+// 해설 L2919: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
+L002919 |                 } ⟦EOL⟧
+// 해설 L2920: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSimulation(connection) / 조건에 따라 분기합니다: if (!IsSimulation(connection))
+L002920 |                 if (!IsSimulation(connection)) ⟦EOL⟧
 // 해설 L2921: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
-L002921 |                     { ⟦EOL⟧
-// 해설 L2922: 함수·델리게이트 또는 객체 생성자를 호출합니다: CompletePollingFailure(selected, generation, EN_MELSEC_CACHE_STATE.Offline, "MELSEC communication line is not open.")
-L002922 |                         CompletePollingFailure(selected, generation, EN_MELSEC_CACHE_STATE.Offline, "MELSEC communication line is not open."); ⟦EOL⟧
-// 해설 L2923: 호출자에게 값 또는 제어를 반환합니다: return true;
-L002923 |                         return true; ⟦EOL⟧
-// 해설 L2924: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
-L002924 |                     } ⟦EOL⟧
-// 해설 L2925: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
-L002925 |                 } ⟦EOL⟧
-L002926 |  ⟦EOL⟧
-// 해설 L2927: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadWords(first, selected.Address, selected.WordCount, CancellationToken.None, suppressLog: true) / 지역 변수를 선언합니다: var words = ReadWords(first, selected.Address, selected.WordCount, CancellationToken.None, suppressLog: true); / 변수의 초기값을 지정합니다: words = ReadWords(first, selected.Address, selected.WordCount, CancellationToken.None, suppressLog: true)
-L002927 |                 var words = ReadWords(first, selected.Address, selected.WordCount, CancellationToken.None, suppressLog: true); ⟦EOL⟧
-// 해설 L2928: 지역 변수를 선언합니다: var updatedAt = DateTimeOffset.UtcNow; / 변수의 초기값을 지정합니다: updatedAt = DateTimeOffset.UtcNow
-L002928 |                 var updatedAt = DateTimeOffset.UtcNow; ⟦EOL⟧
-// 해설 L2929: 지역 변수를 선언합니다: var cycle = ReadCycleNo; / 변수의 초기값을 지정합니다: cycle = ReadCycleNo
-L002929 |                 var cycle = ReadCycleNo; ⟦EOL⟧
-// 해설 L2930: 함수·델리게이트 또는 객체 생성자를 호출합니다: selected.Items.Select(item => (Item: item, Value: DecodePollingValue(item, words, selected.Start))).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: selected.Items.Select(item => (Item: item, Value: DecodePollingValue(item, words, selected.Start))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: DecodePollingValue(item, words, selected.Start) / 지역 변수를 선언합니다: var values = selected.Items.Select(item => (Item: item, Value: DecodePollingValue(item, words, selected.Start))).ToArray(); / 변수의 초기값을 지정합니다: values = selected.Items.Select(item =>
-L002930 |                 var values = selected.Items.Select(item => (Item: item, Value: DecodePollingValue(item, words, selected.Start))).ToArray(); ⟦EOL⟧
-// 해설 L2931: 공유 상태의 임계 구역에 진입합니다: lock (_pollLock)
-L002931 |                 lock (_pollLock) ⟦EOL⟧
-// 해설 L2932: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
-L002932 |                 { ⟦EOL⟧
-// 해설 L2933: 조건에 따라 분기합니다: if (generation != _pollGeneration || !_acceptRequests)
-L002933 |                     if (generation != _pollGeneration || !_acceptRequests) ⟦EOL⟧
-// 해설 L2934: 호출자에게 값 또는 제어를 반환합니다: return true;
-L002934 |                         return true; ⟦EOL⟧
-// 해설 L2935: 컬렉션 요소를 순회합니다: foreach (var pair in values)
-L002935 |                     foreach (var pair in values) ⟦EOL⟧
-// 해설 L2936: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
-L002936 |                     { ⟦EOL⟧
-// 해설 L2937: 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeId(pair.Item.Data.Id) / 지역 변수를 선언합니다: var id = NormalizeId(pair.Item.Data.Id); / 변수의 초기값을 지정합니다: id = NormalizeId(pair.Item.Data.Id)
-L002937 |                         var id = NormalizeId(pair.Item.Data.Id); ⟦EOL⟧
-// 해설 L2938: 함수·델리게이트 또는 객체 생성자를 호출합니다: _cachedValues.TryGetValue(id, out var previous) / 조건에 따라 결과식을 선택합니다: _cachedValues.TryGetValue(id, out var previous) ? WithCacheFreshness(id, previous, updatedAt).State : EN_MELSEC_CACHE_STATE.Pending / 지역 변수를 선언합니다: var previousQuality = _cachedValues.TryGetValue(id, out var previous) ? WithCacheFreshness(id, previous, updatedAt).State : EN_MELSEC_CACHE_STATE.Pending; / 변수의 초기값을 지정합니다: previousQuality = _cachedValues.TryGetValue(id, out var previous) ? WithCacheFreshness(id, previous, updatedAt).State : EN_
-L002938 |                         var previousQuality = _cachedValues.TryGetValue(id, out var previous) ⟦EOL⟧
-// 해설 L2939: 함수·델리게이트 또는 객체 생성자를 호출합니다: WithCacheFreshness(id, previous, updatedAt)
-L002939 |                             ? WithCacheFreshness(id, previous, updatedAt).State : EN_MELSEC_CACHE_STATE.Pending; ⟦EOL⟧
-// 해설 L2940: 함수·델리게이트 또는 객체 생성자를 호출합니다: QueuePollReadLog(pair.Item, words, selected.Start, previousQuality, updatedAt)
-L002940 |                         QueuePollReadLog(pair.Item, words, selected.Start, previousQuality, updatedAt); ⟦EOL⟧
-// 해설 L2941: 값을 대상에 대입합니다: _cachedValues[id] = new(id, pair.Value, EN_MELSEC_CACHE_STATE.Valid, updatedAt, cycle, "") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(id, pair.Value, EN_MELSEC_CACHE_STATE.Valid, updatedAt, cycle, "")
-L002941 |                         _cachedValues[id] = new(id, pair.Value, EN_MELSEC_CACHE_STATE.Valid, updatedAt, cycle, ""); ⟦EOL⟧
-// 해설 L2942: 함수·델리게이트 또는 객체 생성자를 호출합니다: SaveReadSnapshot(id, pair.Value)
-L002942 |                         SaveReadSnapshot(id, pair.Value); ⟦EOL⟧
-// 해설 L2943: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
-L002943 |                     } ⟦EOL⟧
-L002944 |  ⟦EOL⟧
-// 해설 L2945: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.CMelsec.TryPollNextCacheBlock()
-L002945 |                     selected.AttemptNo++; ⟦EOL⟧
-// 해설 L2946: 값을 대상에 대입합니다: selected.LastReadAt = updatedAt
-L002946 |                     selected.LastReadAt = updatedAt; ⟦EOL⟧
-// 해설 L2947: 값을 대상에 대입합니다: selected.NextReadAt = updatedAt.AddMilliseconds(selected.IntervalMs) / 함수·델리게이트 또는 객체 생성자를 호출합니다: updatedAt.AddMilliseconds(selected.IntervalMs)
-L002947 |                     selected.NextReadAt = updatedAt.AddMilliseconds(selected.IntervalMs); ⟦EOL⟧
-// 해설 L2948: 함수·델리게이트 또는 객체 생성자를 호출합니다: _pollDeviceBackoff.Remove(selected.DeviceNo)
-L002948 |                     _pollDeviceBackoff.Remove(selected.DeviceNo); ⟦EOL⟧
-// 해설 L2949: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
-L002949 |                 } ⟦EOL⟧
-// 해설 L2950: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
-L002950 |             } ⟦EOL⟧
-// 해설 L2951: 지정 예외를 처리합니다: catch (Exception exception)
-L002951 |             catch (Exception exception) ⟦EOL⟧
-// 해설 L2952: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
-L002952 |             { ⟦EOL⟧
-// 해설 L2953: 함수·델리게이트 또는 객체 생성자를 호출합니다: CompletePollingFailure(selected, generation, EN_MELSEC_CACHE_STATE.Error, exception.Message)
-L002953 |                 CompletePollingFailure(selected, generation, EN_MELSEC_CACHE_STATE.Error, exception.Message); ⟦EOL⟧
+L002921 |                 { ⟦EOL⟧
+// 해설 L2922: 지역 변수를 선언합니다: bool open;
+L002922 |                     bool open; ⟦EOL⟧
+// 해설 L2923: 공유 상태의 임계 구역에 진입합니다: lock (_ioLock)
+L002923 |                     lock (_ioLock) ⟦EOL⟧
+// 해설 L2924: 값을 대상에 대입합니다: open = _melsecNetPaths.ContainsKey(selected.DeviceNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _melsecNetPaths.ContainsKey(selected.DeviceNo)
+L002924 |                         open = _melsecNetPaths.ContainsKey(selected.DeviceNo); ⟦EOL⟧
+// 해설 L2925: 조건에 따라 분기합니다: if (!open)
+L002925 |                     if (!open) ⟦EOL⟧
+// 해설 L2926: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
+L002926 |                     { ⟦EOL⟧
+// 해설 L2927: 함수·델리게이트 또는 객체 생성자를 호출합니다: CompletePollingFailure(selected, generation, EN_MELSEC_CACHE_STATE.Offline, "MELSEC communication line is not open.")
+L002927 |                         CompletePollingFailure(selected, generation, EN_MELSEC_CACHE_STATE.Offline, "MELSEC communication line is not open."); ⟦EOL⟧
+// 해설 L2928: 호출자에게 값 또는 제어를 반환합니다: return true;
+L002928 |                         return true; ⟦EOL⟧
+// 해설 L2929: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
+L002929 |                     } ⟦EOL⟧
+// 해설 L2930: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
+L002930 |                 } ⟦EOL⟧
+L002931 |  ⟦EOL⟧
+// 해설 L2932: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadWords(first, selected.Address, selected.WordCount, CancellationToken.None, suppressLog: true) / 지역 변수를 선언합니다: var words = ReadWords(first, selected.Address, selected.WordCount, CancellationToken.None, suppressLog: true); / 변수의 초기값을 지정합니다: words = ReadWords(first, selected.Address, selected.WordCount, CancellationToken.None, suppressLog: true)
+L002932 |                 var words = ReadWords(first, selected.Address, selected.WordCount, CancellationToken.None, suppressLog: true); ⟦EOL⟧
+// 해설 L2933: 지역 변수를 선언합니다: var updatedAt = DateTimeOffset.UtcNow; / 변수의 초기값을 지정합니다: updatedAt = DateTimeOffset.UtcNow
+L002933 |                 var updatedAt = DateTimeOffset.UtcNow; ⟦EOL⟧
+// 해설 L2934: 지역 변수를 선언합니다: var cycle = ReadCycleNo; / 변수의 초기값을 지정합니다: cycle = ReadCycleNo
+L002934 |                 var cycle = ReadCycleNo; ⟦EOL⟧
+// 해설 L2935: 함수·델리게이트 또는 객체 생성자를 호출합니다: selected.Items.Select(item => (Item: item, Value: DecodePollingValue(item, words, selected.Start))).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: selected.Items.Select(item => (Item: item, Value: DecodePollingValue(item, words, selected.Start))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: DecodePollingValue(item, words, selected.Start) / 지역 변수를 선언합니다: var values = selected.Items.Select(item => (Item: item, Value: DecodePollingValue(item, words, selected.Start))).ToArray(); / 변수의 초기값을 지정합니다: values = selected.Items.Select(item =>
+L002935 |                 var values = selected.Items.Select(item => (Item: item, Value: DecodePollingValue(item, words, selected.Start))).ToArray(); ⟦EOL⟧
+// 해설 L2936: 공유 상태의 임계 구역에 진입합니다: lock (_pollLock)
+L002936 |                 lock (_pollLock) ⟦EOL⟧
+// 해설 L2937: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
+L002937 |                 { ⟦EOL⟧
+// 해설 L2938: 조건에 따라 분기합니다: if (generation != _pollGeneration || !_acceptRequests)
+L002938 |                     if (generation != _pollGeneration || !_acceptRequests) ⟦EOL⟧
+// 해설 L2939: 호출자에게 값 또는 제어를 반환합니다: return true;
+L002939 |                         return true; ⟦EOL⟧
+// 해설 L2940: 컬렉션 요소를 순회합니다: foreach (var pair in values)
+L002940 |                     foreach (var pair in values) ⟦EOL⟧
+// 해설 L2941: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
+L002941 |                     { ⟦EOL⟧
+// 해설 L2942: 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeId(pair.Item.Data.Id) / 지역 변수를 선언합니다: var id = NormalizeId(pair.Item.Data.Id); / 변수의 초기값을 지정합니다: id = NormalizeId(pair.Item.Data.Id)
+L002942 |                         var id = NormalizeId(pair.Item.Data.Id); ⟦EOL⟧
+// 해설 L2943: 함수·델리게이트 또는 객체 생성자를 호출합니다: _cachedValues.TryGetValue(id, out var previous) / 조건에 따라 결과식을 선택합니다: _cachedValues.TryGetValue(id, out var previous) ? WithCacheFreshness(id, previous, updatedAt).State : EN_MELSEC_CACHE_STATE.Pending / 지역 변수를 선언합니다: var previousQuality = _cachedValues.TryGetValue(id, out var previous) ? WithCacheFreshness(id, previous, updatedAt).State : EN_MELSEC_CACHE_STATE.Pending; / 변수의 초기값을 지정합니다: previousQuality = _cachedValues.TryGetValue(id, out var previous) ? WithCacheFreshness(id, previous, updatedAt).State : EN_
+L002943 |                         var previousQuality = _cachedValues.TryGetValue(id, out var previous) ⟦EOL⟧
+// 해설 L2944: 함수·델리게이트 또는 객체 생성자를 호출합니다: WithCacheFreshness(id, previous, updatedAt)
+L002944 |                             ? WithCacheFreshness(id, previous, updatedAt).State : EN_MELSEC_CACHE_STATE.Pending; ⟦EOL⟧
+// 해설 L2945: 함수·델리게이트 또는 객체 생성자를 호출합니다: QueuePollReadLog(pair.Item, words, selected.Start, previousQuality, updatedAt)
+L002945 |                         QueuePollReadLog(pair.Item, words, selected.Start, previousQuality, updatedAt); ⟦EOL⟧
+// 해설 L2946: 값을 대상에 대입합니다: _cachedValues[id] = new(id, pair.Value, EN_MELSEC_CACHE_STATE.Valid, updatedAt, cycle, "") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(id, pair.Value, EN_MELSEC_CACHE_STATE.Valid, updatedAt, cycle, "")
+L002946 |                         _cachedValues[id] = new(id, pair.Value, EN_MELSEC_CACHE_STATE.Valid, updatedAt, cycle, ""); ⟦EOL⟧
+// 해설 L2947: 함수·델리게이트 또는 객체 생성자를 호출합니다: SaveReadSnapshot(id, pair.Value)
+L002947 |                         SaveReadSnapshot(id, pair.Value); ⟦EOL⟧
+// 해설 L2948: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
+L002948 |                     } ⟦EOL⟧
+L002949 |  ⟦EOL⟧
+// 해설 L2950: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.CMelsec.TryPollNextCacheBlock()
+L002950 |                     selected.AttemptNo++; ⟦EOL⟧
+// 해설 L2951: 값을 대상에 대입합니다: selected.LastReadAt = updatedAt
+L002951 |                     selected.LastReadAt = updatedAt; ⟦EOL⟧
+// 해설 L2952: 값을 대상에 대입합니다: selected.NextReadAt = updatedAt.AddMilliseconds(selected.IntervalMs) / 함수·델리게이트 또는 객체 생성자를 호출합니다: updatedAt.AddMilliseconds(selected.IntervalMs)
+L002952 |                     selected.NextReadAt = updatedAt.AddMilliseconds(selected.IntervalMs); ⟦EOL⟧
+// 해설 L2953: 함수·델리게이트 또는 객체 생성자를 호출합니다: _pollDeviceBackoff.Remove(selected.DeviceNo)
+L002953 |                     _pollDeviceBackoff.Remove(selected.DeviceNo); ⟦EOL⟧
 // 해설 L2954: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
-L002954 |             } ⟦EOL⟧
-// 해설 L2955: 종료 정리 구간입니다: finally
-L002955 |             finally ⟦EOL⟧
-// 해설 L2956: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
-L002956 |             { ⟦EOL⟧
-// 해설 L2957: 공유 상태의 임계 구역에 진입합니다: lock (_pollLock)
-L002957 |                 lock (_pollLock) ⟦EOL⟧
-// 해설 L2958: 값을 대상에 대입합니다: selected.IsReading = false
-L002958 |                     selected.IsReading = false; ⟦EOL⟧
+L002954 |                 } ⟦EOL⟧
+// 해설 L2955: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
+L002955 |             } ⟦EOL⟧
+// 해설 L2956: 지정 예외를 처리합니다: catch (Exception exception)
+L002956 |             catch (Exception exception) ⟦EOL⟧
+// 해설 L2957: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
+L002957 |             { ⟦EOL⟧
+// 해설 L2958: 함수·델리게이트 또는 객체 생성자를 호출합니다: CompletePollingFailure(selected, generation, EN_MELSEC_CACHE_STATE.Error, exception.Message)
+L002958 |                 CompletePollingFailure(selected, generation, EN_MELSEC_CACHE_STATE.Error, exception.Message); ⟦EOL⟧
 // 해설 L2959: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
 L002959 |             } ⟦EOL⟧
-// 해설 L2960: 호출자에게 값 또는 제어를 반환합니다: return true;
-L002960 |             return true; ⟦EOL⟧
+// 해설 L2960: 종료 정리 구간입니다: finally
+L002960 |             finally ⟦EOL⟧
 // 해설 L2961: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
-L002961 |         } ⟦EOL⟧
-L002962 |  ⟦EOL⟧
-// 해설 L2963: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.CompletePollingFailure(Drilling.Common.Interface.CMelsec.PollBlock, int, Drilling.Common.Interface.EN_MELSEC_CACHE_STATE, string)
-L002963 |         private void CompletePollingFailure(PollBlock block, int generation, EN_MELSEC_CACHE_STATE state, string message) ⟦EOL⟧
-// 해설 L2964: 구문 블록 경계입니다 · 소속 CompletePollingFailure.
-L002964 |         { ⟦EOL⟧
-// 해설 L2965: 공유 상태의 임계 구역에 진입합니다: lock (_pollLock)
-L002965 |             lock (_pollLock) ⟦EOL⟧
-// 해설 L2966: 구문 블록 경계입니다 · 소속 CompletePollingFailure.
-L002966 |             { ⟦EOL⟧
-// 해설 L2967: 조건에 따라 분기합니다: if (generation != _pollGeneration || !_acceptRequests)
-L002967 |                 if (generation != _pollGeneration || !_acceptRequests) ⟦EOL⟧
-// 해설 L2968: 호출자에게 값 또는 제어를 반환합니다: return;
-L002968 |                     return; ⟦EOL⟧
-// 해설 L2969: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.CompletePollingFailure(Drilling.Common.Interface.CMelsec.PollBlock, int, Drilling.Common.Interface.EN_MELSEC_CACHE_STATE, string)
-L002969 |                 block.AttemptNo++; ⟦EOL⟧
-// 해설 L2970: 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.UtcNow.AddMilliseconds(PollingFailureBackoffMs) / 지역 변수를 선언합니다: var retryAt = DateTimeOffset.UtcNow.AddMilliseconds(PollingFailureBackoffMs); / 변수의 초기값을 지정합니다: retryAt = DateTimeOffset.UtcNow.AddMilliseconds(PollingFailureBackoffMs)
-L002970 |                 var retryAt = DateTimeOffset.UtcNow.AddMilliseconds(PollingFailureBackoffMs); ⟦EOL⟧
-// 해설 L2971: 값을 대상에 대입합니다: block.NextReadAt = retryAt
-L002971 |                 block.NextReadAt = retryAt; ⟦EOL⟧
-// 해설 L2972: 값을 대상에 대입합니다: _pollDeviceBackoff[block.DeviceNo] = retryAt
-L002972 |                 _pollDeviceBackoff[block.DeviceNo] = retryAt; ⟦EOL⟧
-// 해설 L2973: 함수·델리게이트 또는 객체 생성자를 호출합니다: _pollBlocks.Where(candidate => candidate.DeviceNo == block.DeviceNo) / 컬렉션 요소를 순회합니다: foreach (var affected in _pollBlocks.Where(candidate => candidate.DeviceNo == block.DeviceNo))
-L002973 |                 foreach (var affected in _pollBlocks.Where(candidate => candidate.DeviceNo == block.DeviceNo)) ⟦EOL⟧
-// 해설 L2974: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetBlockState(affected, state, message)
-L002974 |                     SetBlockState(affected, state, message); ⟦EOL⟧
-// 해설 L2975: 구문 블록 경계입니다 · 소속 CompletePollingFailure.
-L002975 |             } ⟦EOL⟧
-// 해설 L2976: 구문 블록 경계입니다 · 소속 CompletePollingFailure.
-L002976 |         } ⟦EOL⟧
-L002977 |  ⟦EOL⟧
-// 해설 L2978: 선언·서명/매개변수·접근 조건입니다 · object Drilling.Common.Interface.CMelsec.DecodePollingValue(Drilling.Common.Interface.CMelsec.PollItem, ushort[], int)
-L002978 |         private static object DecodePollingValue(PollItem item, ushort[] blockWords, int start) ⟦EOL⟧
-// 해설 L2979: 구문 블록 경계입니다 · 소속 DecodePollingValue.
-L002979 |         { ⟦EOL⟧
-// 해설 L2980: 함수·델리게이트 또는 객체 생성자를 호출합니다: blockWords.AsSpan(item.Address.Number - start, item.WordCount).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: blockWords.AsSpan(item.Address.Number - start, item.WordCount) / 지역 변수를 선언합니다: var words = blockWords.AsSpan(item.Address.Number - start, item.WordCount).ToArray(); / 변수의 초기값을 지정합니다: words = blockWords.AsSpan(item.Address.Number - start, item.WordCount).ToArray()
-L002980 |             var words = blockWords.AsSpan(item.Address.Number - start, item.WordCount).ToArray(); ⟦EOL⟧
-// 해설 L2981: 값에 따라 분기합니다: switch (item.Data.DataType)
-L002981 |             switch (item.Data.DataType) ⟦EOL⟧
-// 해설 L2982: 구문 블록 경계입니다 · 소속 DecodePollingValue.
-L002982 |             { ⟦EOL⟧
-// 해설 L2983: 분기값/패턴의 구간입니다: case EN_MELSEC_DATA_TYPE.Bit:
-L002983 |                 case EN_MELSEC_DATA_TYPE.Bit: ⟦EOL⟧
-// 해설 L2984: 호출자에게 값 또는 제어를 반환합니다: return (words[0] & (1 << item.Address.BitIndex!.Value)) != 0;
-L002984 |                     return (words[0] & (1 << item.Address.BitIndex!.Value)) != 0; ⟦EOL⟧
-// 해설 L2985: 분기값/패턴의 구간입니다: case EN_MELSEC_DATA_TYPE.Word:
-L002985 |                 case EN_MELSEC_DATA_TYPE.Word: ⟦EOL⟧
-// 해설 L2986: 함수·델리게이트 또는 객체 생성자를 호출합니다: ScaleInteger(words[0], item.Data.ReadScale) / 호출자에게 값 또는 제어를 반환합니다: return ScaleInteger(words[0], item.Data.ReadScale);
-L002986 |                     return ScaleInteger(words[0], item.Data.ReadScale); ⟦EOL⟧
-// 해설 L2987: 분기값/패턴의 구간입니다: case EN_MELSEC_DATA_TYPE.DWord:
-L002987 |                 case EN_MELSEC_DATA_TYPE.DWord: ⟦EOL⟧
-// 해설 L2988: 함수·델리게이트 또는 객체 생성자를 호출합니다: ScaleInteger(WordsToInt32(words), item.Data.ReadScale) / 함수·델리게이트 또는 객체 생성자를 호출합니다: WordsToInt32(words) / 호출자에게 값 또는 제어를 반환합니다: return ScaleInteger(WordsToInt32(words), item.Data.ReadScale);
-L002988 |                     return ScaleInteger(WordsToInt32(words), item.Data.ReadScale); ⟦EOL⟧
-// 해설 L2989: 분기값/패턴의 구간입니다: case EN_MELSEC_DATA_TYPE.Double:
-L002989 |                 case EN_MELSEC_DATA_TYPE.Double: ⟦EOL⟧
-// 해설 L2990: 함수·델리게이트 또는 객체 생성자를 호출합니다: WordsToInt32(words) / 호출자에게 값 또는 제어를 반환합니다: return WordsToInt32(words) * item.Data.ReadScale;
-L002990 |                     return WordsToInt32(words) * item.Data.ReadScale; ⟦EOL⟧
-// 해설 L2991: 분기값/패턴의 구간입니다: case EN_MELSEC_DATA_TYPE.Float:
-L002991 |                 case EN_MELSEC_DATA_TYPE.Float: ⟦EOL⟧
-// 해설 L2992: 함수·델리게이트 또는 객체 생성자를 호출합니다: WordsToFloat(words) / 호출자에게 값 또는 제어를 반환합니다: return WordsToFloat(words) * item.Data.ReadScale;
-L002992 |                     return WordsToFloat(words) * item.Data.ReadScale; ⟦EOL⟧
-// 해설 L2993: 분기값/패턴의 구간입니다: case EN_MELSEC_DATA_TYPE.String:
-L002993 |                 case EN_MELSEC_DATA_TYPE.String: ⟦EOL⟧
-// 해설 L2994: 지역 변수를 선언합니다: var bytes = new byte[words.Length * 2]; / 변수의 초기값을 지정합니다: bytes = new byte[words.Length * 2]
-L002994 |                     var bytes = new byte[words.Length * 2]; ⟦EOL⟧
-// 해설 L2995: 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < words.Length; index++) / 변수의 초기값을 지정합니다: index = 0
-L002995 |                     for (var index = 0; index < words.Length; index++) ⟦EOL⟧
-// 해설 L2996: 구문 블록 경계입니다 · 소속 DecodePollingValue.
-L002996 |                     { ⟦EOL⟧
-// 해설 L2997: 값을 대상에 대입합니다: bytes[index * 2] = (byte)words[index]
-L002997 |                         bytes[index * 2] = (byte)words[index]; ⟦EOL⟧
-// 해설 L2998: 값을 대상에 대입합니다: bytes[index * 2 + 1] = (byte)(words[index] >> 8)
-L002998 |                         bytes[index * 2 + 1] = (byte)(words[index] >> 8); ⟦EOL⟧
-// 해설 L2999: 구문 블록 경계입니다 · 소속 DecodePollingValue.
-L002999 |                     } ⟦EOL⟧
-L003000 |  ⟦EOL⟧
-// 해설 L3001: 함수·델리게이트 또는 객체 생성자를 호출합니다: Encoding.ASCII.GetString(bytes).TrimEnd('\0', ' ') / 함수·델리게이트 또는 객체 생성자를 호출합니다: Encoding.ASCII.GetString(bytes) / 호출자에게 값 또는 제어를 반환합니다: return Encoding.ASCII.GetString(bytes).TrimEnd('\0', ' ');
-L003001 |                     return Encoding.ASCII.GetString(bytes).TrimEnd('\0', ' '); ⟦EOL⟧
-// 해설 L3002: 분기값/패턴의 구간입니다: default:
-L003002 |                 default: ⟦EOL⟧
-// 해설 L3003: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Unsupported MELSEC cache type: {item.Data.DataType}.") / 예외를 발생/전달합니다: throw new InvalidDataException($"Unsupported MELSEC cache type: {item.Data.DataType}.");
-L003003 |                     throw new InvalidDataException($"Unsupported MELSEC cache type: {item.Data.DataType}."); ⟦EOL⟧
+L002961 |             { ⟦EOL⟧
+// 해설 L2962: 공유 상태의 임계 구역에 진입합니다: lock (_pollLock)
+L002962 |                 lock (_pollLock) ⟦EOL⟧
+// 해설 L2963: 값을 대상에 대입합니다: selected.IsReading = false
+L002963 |                     selected.IsReading = false; ⟦EOL⟧
+// 해설 L2964: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
+L002964 |             } ⟦EOL⟧
+// 해설 L2965: 호출자에게 값 또는 제어를 반환합니다: return true;
+L002965 |             return true; ⟦EOL⟧
+// 해설 L2966: 구문 블록 경계입니다 · 소속 TryPollNextCacheBlock.
+L002966 |         } ⟦EOL⟧
+L002967 |  ⟦EOL⟧
+// 해설 L2968: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.CompletePollingFailure(Drilling.Common.Interface.CMelsec.PollBlock, int, Drilling.Common.Interface.EN_MELSEC_CACHE_STATE, string)
+L002968 |         private void CompletePollingFailure(PollBlock block, int generation, EN_MELSEC_CACHE_STATE state, string message) ⟦EOL⟧
+// 해설 L2969: 구문 블록 경계입니다 · 소속 CompletePollingFailure.
+L002969 |         { ⟦EOL⟧
+// 해설 L2970: 공유 상태의 임계 구역에 진입합니다: lock (_pollLock)
+L002970 |             lock (_pollLock) ⟦EOL⟧
+// 해설 L2971: 구문 블록 경계입니다 · 소속 CompletePollingFailure.
+L002971 |             { ⟦EOL⟧
+// 해설 L2972: 조건에 따라 분기합니다: if (generation != _pollGeneration || !_acceptRequests)
+L002972 |                 if (generation != _pollGeneration || !_acceptRequests) ⟦EOL⟧
+// 해설 L2973: 호출자에게 값 또는 제어를 반환합니다: return;
+L002973 |                     return; ⟦EOL⟧
+// 해설 L2974: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.CompletePollingFailure(Drilling.Common.Interface.CMelsec.PollBlock, int, Drilling.Common.Interface.EN_MELSEC_CACHE_STATE, string)
+L002974 |                 block.AttemptNo++; ⟦EOL⟧
+// 해설 L2975: 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.UtcNow.AddMilliseconds(PollingFailureBackoffMs) / 지역 변수를 선언합니다: var retryAt = DateTimeOffset.UtcNow.AddMilliseconds(PollingFailureBackoffMs); / 변수의 초기값을 지정합니다: retryAt = DateTimeOffset.UtcNow.AddMilliseconds(PollingFailureBackoffMs)
+L002975 |                 var retryAt = DateTimeOffset.UtcNow.AddMilliseconds(PollingFailureBackoffMs); ⟦EOL⟧
+// 해설 L2976: 값을 대상에 대입합니다: block.NextReadAt = retryAt
+L002976 |                 block.NextReadAt = retryAt; ⟦EOL⟧
+// 해설 L2977: 값을 대상에 대입합니다: _pollDeviceBackoff[block.DeviceNo] = retryAt
+L002977 |                 _pollDeviceBackoff[block.DeviceNo] = retryAt; ⟦EOL⟧
+// 해설 L2978: 함수·델리게이트 또는 객체 생성자를 호출합니다: _pollBlocks.Where(candidate => candidate.DeviceNo == block.DeviceNo) / 컬렉션 요소를 순회합니다: foreach (var affected in _pollBlocks.Where(candidate => candidate.DeviceNo == block.DeviceNo))
+L002978 |                 foreach (var affected in _pollBlocks.Where(candidate => candidate.DeviceNo == block.DeviceNo)) ⟦EOL⟧
+// 해설 L2979: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetBlockState(affected, state, message)
+L002979 |                     SetBlockState(affected, state, message); ⟦EOL⟧
+// 해설 L2980: 구문 블록 경계입니다 · 소속 CompletePollingFailure.
+L002980 |             } ⟦EOL⟧
+// 해설 L2981: 구문 블록 경계입니다 · 소속 CompletePollingFailure.
+L002981 |         } ⟦EOL⟧
+L002982 |  ⟦EOL⟧
+// 해설 L2983: 선언·서명/매개변수·접근 조건입니다 · object Drilling.Common.Interface.CMelsec.DecodePollingValue(Drilling.Common.Interface.CMelsec.PollItem, ushort[], int)
+L002983 |         private static object DecodePollingValue(PollItem item, ushort[] blockWords, int start) ⟦EOL⟧
+// 해설 L2984: 구문 블록 경계입니다 · 소속 DecodePollingValue.
+L002984 |         { ⟦EOL⟧
+// 해설 L2985: 함수·델리게이트 또는 객체 생성자를 호출합니다: blockWords.AsSpan(item.Address.Number - start, item.WordCount).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: blockWords.AsSpan(item.Address.Number - start, item.WordCount) / 지역 변수를 선언합니다: var words = blockWords.AsSpan(item.Address.Number - start, item.WordCount).ToArray(); / 변수의 초기값을 지정합니다: words = blockWords.AsSpan(item.Address.Number - start, item.WordCount).ToArray()
+L002985 |             var words = blockWords.AsSpan(item.Address.Number - start, item.WordCount).ToArray(); ⟦EOL⟧
+// 해설 L2986: 값에 따라 분기합니다: switch (item.Data.DataType)
+L002986 |             switch (item.Data.DataType) ⟦EOL⟧
+// 해설 L2987: 구문 블록 경계입니다 · 소속 DecodePollingValue.
+L002987 |             { ⟦EOL⟧
+// 해설 L2988: 분기값/패턴의 구간입니다: case EN_MELSEC_DATA_TYPE.Bit:
+L002988 |                 case EN_MELSEC_DATA_TYPE.Bit: ⟦EOL⟧
+// 해설 L2989: 호출자에게 값 또는 제어를 반환합니다: return (words[0] & (1 << item.Address.BitIndex!.Value)) != 0;
+L002989 |                     return (words[0] & (1 << item.Address.BitIndex!.Value)) != 0; ⟦EOL⟧
+// 해설 L2990: 분기값/패턴의 구간입니다: case EN_MELSEC_DATA_TYPE.Word:
+L002990 |                 case EN_MELSEC_DATA_TYPE.Word: ⟦EOL⟧
+// 해설 L2991: 함수·델리게이트 또는 객체 생성자를 호출합니다: ScaleInteger(words[0], item.Data.ReadScale) / 호출자에게 값 또는 제어를 반환합니다: return ScaleInteger(words[0], item.Data.ReadScale);
+L002991 |                     return ScaleInteger(words[0], item.Data.ReadScale); ⟦EOL⟧
+// 해설 L2992: 분기값/패턴의 구간입니다: case EN_MELSEC_DATA_TYPE.DWord:
+L002992 |                 case EN_MELSEC_DATA_TYPE.DWord: ⟦EOL⟧
+// 해설 L2993: 함수·델리게이트 또는 객체 생성자를 호출합니다: ScaleInteger(WordsToInt32(words), item.Data.ReadScale) / 함수·델리게이트 또는 객체 생성자를 호출합니다: WordsToInt32(words) / 호출자에게 값 또는 제어를 반환합니다: return ScaleInteger(WordsToInt32(words), item.Data.ReadScale);
+L002993 |                     return ScaleInteger(WordsToInt32(words), item.Data.ReadScale); ⟦EOL⟧
+// 해설 L2994: 분기값/패턴의 구간입니다: case EN_MELSEC_DATA_TYPE.Double:
+L002994 |                 case EN_MELSEC_DATA_TYPE.Double: ⟦EOL⟧
+// 해설 L2995: 함수·델리게이트 또는 객체 생성자를 호출합니다: WordsToInt32(words) / 호출자에게 값 또는 제어를 반환합니다: return WordsToInt32(words) * item.Data.ReadScale;
+L002995 |                     return WordsToInt32(words) * item.Data.ReadScale; ⟦EOL⟧
+// 해설 L2996: 분기값/패턴의 구간입니다: case EN_MELSEC_DATA_TYPE.Float:
+L002996 |                 case EN_MELSEC_DATA_TYPE.Float: ⟦EOL⟧
+// 해설 L2997: 함수·델리게이트 또는 객체 생성자를 호출합니다: WordsToFloat(words) / 호출자에게 값 또는 제어를 반환합니다: return WordsToFloat(words) * item.Data.ReadScale;
+L002997 |                     return WordsToFloat(words) * item.Data.ReadScale; ⟦EOL⟧
+// 해설 L2998: 분기값/패턴의 구간입니다: case EN_MELSEC_DATA_TYPE.String:
+L002998 |                 case EN_MELSEC_DATA_TYPE.String: ⟦EOL⟧
+// 해설 L2999: 지역 변수를 선언합니다: var bytes = new byte[words.Length * 2]; / 변수의 초기값을 지정합니다: bytes = new byte[words.Length * 2]
+L002999 |                     var bytes = new byte[words.Length * 2]; ⟦EOL⟧
+// 해설 L3000: 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < words.Length; index++) / 변수의 초기값을 지정합니다: index = 0
+L003000 |                     for (var index = 0; index < words.Length; index++) ⟦EOL⟧
+// 해설 L3001: 구문 블록 경계입니다 · 소속 DecodePollingValue.
+L003001 |                     { ⟦EOL⟧
+// 해설 L3002: 값을 대상에 대입합니다: bytes[index * 2] = (byte)words[index]
+L003002 |                         bytes[index * 2] = (byte)words[index]; ⟦EOL⟧
+// 해설 L3003: 값을 대상에 대입합니다: bytes[index * 2 + 1] = (byte)(words[index] >> 8)
+L003003 |                         bytes[index * 2 + 1] = (byte)(words[index] >> 8); ⟦EOL⟧
 // 해설 L3004: 구문 블록 경계입니다 · 소속 DecodePollingValue.
-L003004 |             } ⟦EOL⟧
-// 해설 L3005: 구문 블록 경계입니다 · 소속 DecodePollingValue.
-L003005 |         } ⟦EOL⟧
-L003006 |  ⟦EOL⟧
-// 해설 L3007: 조건에 따라 결과식을 선택합니다: readScale == 1 ? (object)rawValue : rawValue * readScale
-L003007 |         private static object ScaleInteger(int rawValue, double readScale) => readScale == 1 ? (object)rawValue : rawValue * readScale; ⟦EOL⟧
-// 해설 L3008: 타입의 구조/상속 선언입니다: private sealed record PollItem(ST_MELSEC_MAP_DATA Data, ST_MELSEC_ADDRESS Address, int WordCount, int IntervalMs);
-L003008 |         private sealed record PollItem(ST_MELSEC_MAP_DATA Data, ST_MELSEC_ADDRESS Address, int WordCount, int IntervalMs); ⟦EOL⟧
-// 해설 L3009: 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Data.Id.StartsWith("HANDSHAKE_", StringComparison.OrdinalIgnoreCase)
-L003009 |         private static bool IsControlPollItem(PollItem item) => item.Data.Id.StartsWith("HANDSHAKE_", StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
-// 해설 L3010: 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Data.Id.StartsWith("MOTOR_STAGE_", StringComparison.OrdinalIgnoreCase)
-L003010 |             || item.Data.Id.StartsWith("MOTOR_STAGE_", StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
-// 해설 L3011: 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Data.Id.StartsWith("MOTOR_CAMERA_", StringComparison.OrdinalIgnoreCase)
-L003011 |             || item.Data.Id.StartsWith("MOTOR_CAMERA_", StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
-// 해설 L3012: 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Data.Id.Equals(StageAlignBusyWordId, StringComparison.OrdinalIgnoreCase)
-L003012 |             || item.Data.Id.Equals(StageAlignBusyWordId, StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
-// 해설 L3013: 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Data.Id.Equals(StageProtectWindowCompleteId, StringComparison.OrdinalIgnoreCase)
-L003013 |             || item.Data.Id.Equals(StageProtectWindowCompleteId, StringComparison.OrdinalIgnoreCase); ⟦EOL⟧
-// 해설 L3014: 타입의 구조/상속 선언입니다: private sealed class PollBlock(PollItem first)
-L003014 |         private sealed class PollBlock(PollItem first) ⟦EOL⟧
-// 해설 L3015: 구문 블록 경계입니다.
-L003015 |         { ⟦EOL⟧
-// 해설 L3016: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.List<Drilling.Common.Interface.CMelsec.PollItem> Drilling.Common.Interface.CMelsec.PollBlock.Items
-L003016 |             public List<PollItem> Items { get; } = [first]; ⟦EOL⟧
-// 해설 L3017: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsec.PollBlock.DeviceNo
-L003017 |             public int DeviceNo => Items[0].Data.DeviceNo; ⟦EOL⟧
-// 해설 L3018: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.CMelsec.ST_MELSEC_ADDRESS Drilling.Common.Interface.CMelsec.PollBlock.Address
-L003018 |             public ST_MELSEC_ADDRESS Address => first.Address with ⟦EOL⟧
-// 해설 L3019: 구문 블록 경계입니다 · 소속 Address.
-L003019 |             { ⟦EOL⟧
-// 해설 L3020: 값을 대상에 대입합니다: BitIndex = null
-L003020 |                 BitIndex = null ⟦EOL⟧
-// 해설 L3021: 구문 블록 경계입니다 · 소속 Address.
-L003021 |             }; ⟦EOL⟧
-// 해설 L3022: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsec.PollBlock.Start
-L003022 |             public int Start => first.Address.Number; ⟦EOL⟧
-// 해설 L3023: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsec.PollBlock.End
-L003023 |             public int End { get; set; } = first.Address.Number + first.WordCount - 1; ⟦EOL⟧
-// 해설 L3024: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsec.PollBlock.WordCount
-L003024 |             public int WordCount => End - Start + 1; ⟦EOL⟧
-// 해설 L3025: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsec.PollBlock.IntervalMs
-L003025 |             public int IntervalMs { get; set; } = first.IntervalMs; ⟦EOL⟧
-// 해설 L3026: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset Drilling.Common.Interface.CMelsec.PollBlock.NextReadAt
-L003026 |             public DateTimeOffset NextReadAt { get; set; } = DateTimeOffset.MinValue; ⟦EOL⟧
-// 해설 L3027: 선언·서명/매개변수·접근 조건입니다 · long Drilling.Common.Interface.CMelsec.PollBlock.AttemptNo
-L003027 |             public long AttemptNo { get; set; } ⟦EOL⟧
-// 해설 L3028: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.CMelsec.PollBlock.IsReading
-L003028 |             public bool IsReading { get; set; } ⟦EOL⟧
-// 해설 L3029: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.Common.Interface.CMelsec.PollBlock.LastReadAt
-L003029 |             public DateTimeOffset? LastReadAt { get; set; } ⟦EOL⟧
-// 해설 L3030: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsControlPollItem(first)
-L003030 |             public bool IsControl { get; set; } = IsControlPollItem(first); ⟦EOL⟧
-// 해설 L3031: 구문 블록 경계입니다.
-L003031 |         } ⟦EOL⟧
-// 해설 L3032: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endregion
-L003032 | #endregion ⟦EOL⟧
-L003033 |  ⟦EOL⟧
-// 해설 L3034: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #region StageMotionSimulation
-L003034 | #region StageMotionSimulation ⟦EOL⟧
-// 해설 L3035: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003035 |         // Called only by the normal simulation read path. Read-only motor feedback is ⟦EOL⟧
-// 해설 L3036: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003036 |         // encoded into the same simulated PLC memory used by the common polling cache. ⟦EOL⟧
-// 해설 L3037: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.UpdateStageMotionSimulationWords(int, Drilling.Common.Interface.CMelsec.ST_MELSEC_ADDRESS, int)
-L003037 |         private void UpdateStageMotionSimulationWords(int deviceNo, ST_MELSEC_ADDRESS start, int wordCount) ⟦EOL⟧
-// 해설 L3038: 구문 블록 경계입니다 · 소속 UpdateStageMotionSimulationWords.
-L003038 |         { ⟦EOL⟧
-// 해설 L3039: 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaceManager.GetStageMotionSimulationFeedback(deviceNo) / 지역 변수를 선언합니다: var feedback = _interfaceManager.GetStageMotionSimulationFeedback(deviceNo); / 변수의 초기값을 지정합니다: feedback = _interfaceManager.GetStageMotionSimulationFeedback(deviceNo)
-L003039 |             var feedback = _interfaceManager.GetStageMotionSimulationFeedback(deviceNo); ⟦EOL⟧
-// 해설 L3040: 함수·델리게이트 또는 객체 생성자를 호출합니다: Map.Where(row => row.DeviceNo == deviceNo && row.Access == EN_MELSEC_ACCESS.Read && feedback.ContainsKey(row.Id)).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Map.Where(row => row.DeviceNo == deviceNo && row.Access == EN_MELSEC_ACCESS.Read && feedback.ContainsKey(row.Id)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: feedback.ContainsKey(row.Id) / 지역 변수를 선언합니다: var rows = Map.Where(row => row.DeviceNo == deviceNo && row.Access == EN_MELSEC_ACCESS.Read && feedback.ContainsKey(row.Id)).ToArray(); / 변수의 초기값을 지정합니다: rows = Map.Where(r
-L003040 |             var rows = Map.Where(row => row.DeviceNo == deviceNo && row.Access == EN_MELSEC_ACCESS.Read && feedback.ContainsKey(row.Id)).ToArray(); ⟦EOL⟧
-// 해설 L3041: 컬렉션 요소를 순회합니다: foreach (var row in rows)
-L003041 |             foreach (var row in rows) ⟦EOL⟧
-// 해설 L3042: 구문 블록 경계입니다 · 소속 UpdateStageMotionSimulationWords.
-L003042 |             { ⟦EOL⟧
-// 해설 L3043: 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseAddress(row.Address) / 지역 변수를 선언합니다: var address = ParseAddress(row.Address); / 변수의 초기값을 지정합니다: address = ParseAddress(row.Address)
-L003043 |                 var address = ParseAddress(row.Address); ⟦EOL⟧
-// 해설 L3044: 조건에 따라 분기합니다: if (address.Device != start.Device || address.Number < start.Number || (long)address.Number + row.Length > (long)start.Number + wordCount)
-L003044 |                 if (address.Device != start.Device || address.Number < start.Number || (long)address.Number + row.Length > (long)start.Number + wordCount) ⟦EOL⟧
-// 해설 L3045: 다음 반복으로 진행합니다: continue;
-L003045 |                     continue; ⟦EOL⟧
-// 해설 L3046: 지역 변수를 선언합니다: var value = feedback[row.Id]; / 변수의 초기값을 지정합니다: value = feedback[row.Id]
-L003046 |                 var value = feedback[row.Id]; ⟦EOL⟧
-// 해설 L3047: 조건에 따라 분기합니다: if (row.DataType is EN_MELSEC_DATA_TYPE.Word or EN_MELSEC_DATA_TYPE.DWord or EN_MELSEC_DATA_TYPE.Double or EN_MELSEC_DATA_TYPE.Float)
-L003047 |                 if (row.DataType is EN_MELSEC_DATA_TYPE.Word or EN_MELSEC_DATA_TYPE.DWord or EN_MELSEC_DATA_TYPE.Double or EN_MELSEC_DATA_TYPE.Float) ⟦EOL⟧
-// 해설 L3048: 함수·델리게이트 또는 객체 생성자를 호출합니다: WriteSimulationValue(row, value)
-L003048 |                     WriteSimulationValue(row, value); ⟦EOL⟧
-// 해설 L3049: 구문 블록 경계입니다 · 소속 UpdateStageMotionSimulationWords.
-L003049 |             } ⟦EOL⟧
-// 해설 L3050: 구문 블록 경계입니다 · 소속 UpdateStageMotionSimulationWords.
-L003050 |         } ⟦EOL⟧
-// 해설 L3051: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endregion
-L003051 | #endregion ⟦EOL⟧
-L003052 |  ⟦EOL⟧
-// 해설 L3053: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #region StageSimulation
-L003053 | #region StageSimulation ⟦EOL⟧
-// 해설 L3054: 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Address.StartsWith("SIM_DISTORTION_", StringComparison.OrdinalIgnoreCase)
-L003054 |         public static bool IsSimulationOnlyRoute(ST_MELSEC_MAP_DATA row) => row.Address.StartsWith("SIM_DISTORTION_", StringComparison.OrdinalIgnoreCase); ⟦EOL⟧
-// 해설 L3055: 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(1, 4) .SelectMany(camera => new[] { $"DISTORTION_POS0_CAM{camera}X", $"DISTORTION_POS0_CAM{camera}Y" }) .Concat(Enumerable.Range(1, 3).SelectMany(position => new[] { $"DISTORTION_POS{position}_CAM2X", $"… / 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(1, 4) .SelectMany(camera => new[] { $"DISTORTION_POS0_CAM{camera}X", $"DISTORTION_POS0_CAM{camera}Y" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(1, 4) / 변수의 초기값을 지정합니다: DistortionMeasurementIds = Enumerable.Range(1, 4) .SelectMany(camera =>
-L003055 |         private static readonly HashSet<string> DistortionMeasurementIds = Enumerable.Range(1, 4) ⟦EOL⟧
-// 해설 L3056: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.HashSet<string> Drilling.Common.Interface.CMelsec.DistortionMeasurementIds
-L003056 |             .SelectMany(camera => new[] { $"DISTORTION_POS0_CAM{camera}X", $"DISTORTION_POS0_CAM{camera}Y" }) ⟦EOL⟧
-// 해설 L3057: 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(1, 3).SelectMany(position => new[] { $"DISTORTION_POS{position}_CAM2X", $"DISTORTION_POS{position}_CAM2Y", $"DISTORTION_POS{position}_CAM4X", $"DISTORTION_POS{position}_CAM4Y" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(1, 3)
-L003057 |             .Concat(Enumerable.Range(1, 3).SelectMany(position => new[] { $"DISTORTION_POS{position}_CAM2X", $"DISTORTION_POS{position}_CAM2Y", $"DISTORTION_POS{position}_CAM4X", $"DISTORTION_POS{position}_CAM4Y" })).ToHashSet(StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
-// 해설 L3058: 함수·델리게이트 또는 객체 생성자를 호출합니다: DistortionMeasurementIds.Contains(row.Id)
-L003058 |         public static bool IsDistortionMeasurementSimulationValue(ST_MELSEC_MAP_DATA row) => row.Use && DistortionMeasurementIds.Contains(row.Id) ⟦EOL⟧
-// 해설 L3059: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.CMelsec.IsDistortionMeasurementSimulationValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA)
-L003059 |             && row.Direction == EN_MELSEC_DIRECTION.In && row.Access != EN_MELSEC_ACCESS.Write && row.DataType == EN_MELSEC_DATA_TYPE.Double && row.Length == 2; ⟦EOL⟧
-// 해설 L3060: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.CMelsec.IsStageGlassDataSimulationValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA)
-L003060 |         public static bool IsStageGlassDataSimulationValue(ST_MELSEC_MAP_DATA row) => row.Use ⟦EOL⟧
-// 해설 L3061: 함수·델리게이트 또는 객체 생성자를 호출합니다: CStageGlassDataMap.IsMapRow(row)
-L003061 |             && CStageGlassDataMap.IsMapRow(row) ⟦EOL⟧
-// 해설 L3062: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.CMelsec.IsStageGlassDataSimulationValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA)
-L003062 |             && row.Direction == EN_MELSEC_DIRECTION.In ⟦EOL⟧
-// 해설 L3063: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.CMelsec.IsStageGlassDataSimulationValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA)
-L003063 |             && row.Access != EN_MELSEC_ACCESS.Write ⟦EOL⟧
-// 해설 L3064: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.CMelsec.IsStageGlassDataSimulationValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA)
-L003064 |             && row.DataType is EN_MELSEC_DATA_TYPE.String or EN_MELSEC_DATA_TYPE.Word; ⟦EOL⟧
-// 해설 L3065: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.SetStageGlassDataSimulationValue(string, string)
-L003065 |         public void SetStageGlassDataSimulationValue(string id, string value) ⟦EOL⟧
-// 해설 L3066: 구문 블록 경계입니다 · 소속 SetStageGlassDataSimulationValue.
-L003066 |         { ⟦EOL⟧
-// 해설 L3067: 공유 상태의 임계 구역에 진입합니다: lock (_pollLock)
-L003067 |             lock (_pollLock) ⟦EOL⟧
-// 해설 L3068: 구문 블록 경계입니다 · 소속 SetStageGlassDataSimulationValue.
-L003068 |             { ⟦EOL⟧
-// 해설 L3069: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMapData(id) / 지역 변수를 선언합니다: var data = GetMapData(id); / 변수의 초기값을 지정합니다: data = GetMapData(id)
-L003069 |                 var data = GetMapData(id); ⟦EOL⟧
-// 해설 L3070: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsStageGlassDataSimulationValue(data) / 조건에 따라 분기합니다: if (!IsStageGlassDataSimulationValue(data))
-L003070 |                 if (!IsStageGlassDataSimulationValue(data)) ⟦EOL⟧
-// 해설 L3071: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Stage Glass Data 수신 항목이 아닙니다: {id}") / 예외를 발생/전달합니다: throw new InvalidOperationException($"Stage Glass Data 수신 항목이 아닙니다: {id}");
-L003071 |                     throw new InvalidOperationException($"Stage Glass Data 수신 항목이 아닙니다: {id}"); ⟦EOL⟧
-// 해설 L3072: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSimulation(GetInterfaceData(data)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetInterfaceData(data) / 조건에 따라 분기합니다: if (!IsSimulation(GetInterfaceData(data)))
-L003072 |                 if (!IsSimulation(GetInterfaceData(data))) ⟦EOL⟧
-// 해설 L3073: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다.");
-L003073 |                     throw new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다."); ⟦EOL⟧
-L003074 |  ⟦EOL⟧
-// 해설 L3075: 지역 변수를 선언합니다: object parsed;
-L003075 |                 object parsed; ⟦EOL⟧
-// 해설 L3076: 조건에 따라 분기합니다: if (data.DataType == EN_MELSEC_DATA_TYPE.String)
-L003076 |                 if (data.DataType == EN_MELSEC_DATA_TYPE.String) ⟦EOL⟧
-// 해설 L3077: 구문 블록 경계입니다 · 소속 SetStageGlassDataSimulationValue.
-L003077 |                 { ⟦EOL⟧
-// 해설 L3078: 값을 대상에 대입합니다: value ??= ""
-L003078 |                     value ??= ""; ⟦EOL⟧
-// 해설 L3079: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Any(character => character > sbyte.MaxValue) / 조건에 따라 분기합니다: if (value.Any(character => character > sbyte.MaxValue))
-L003079 |                     if (value.Any(character => character > sbyte.MaxValue)) ⟦EOL⟧
-// 해설 L3080: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Stage Glass Data 문자열은 ASCII 문자만 입력할 수 있습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("Stage Glass Data 문자열은 ASCII 문자만 입력할 수 있습니다.");
-L003080 |                         throw new InvalidOperationException("Stage Glass Data 문자열은 ASCII 문자만 입력할 수 있습니다."); ⟦EOL⟧
-// 해설 L3081: 함수·델리게이트 또는 객체 생성자를 호출합니다: Encoding.ASCII.GetByteCount(value) / 조건에 따라 분기합니다: if (Encoding.ASCII.GetByteCount(value) > data.Length * 2)
-L003081 |                     if (Encoding.ASCII.GetByteCount(value) > data.Length * 2) ⟦EOL⟧
-// 해설 L3082: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"{data.Name}은 최대 {data.Length * 2}자까지 입력할 수 있습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"{data.Name}은 최대 {data.Length * 2}자까지 입력할 수 있습니다.");
-L003082 |                         throw new InvalidOperationException($"{data.Name}은 최대 {data.Length * 2}자까지 입력할 수 있습니다."); ⟦EOL⟧
-// 해설 L3083: 값을 대상에 대입합니다: parsed = value
-L003083 |                     parsed = value; ⟦EOL⟧
-// 해설 L3084: 구문 블록 경계입니다 · 소속 SetStageGlassDataSimulationValue.
-L003084 |                 } ⟦EOL⟧
-// 해설 L3085: 앞 조건이 거짓인 경로입니다: else
-L003085 |                 else ⟦EOL⟧
-// 해설 L3086: 구문 블록 경계입니다 · 소속 SetStageGlassDataSimulationValue.
-L003086 |                 { ⟦EOL⟧
-// 해설 L3087: 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var number) / 조건에 따라 분기합니다: if (!int.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var number) || number is < 0 or > ushort.MaxValue)
-L003087 |                     if (!int.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var number) || number is < 0 or > ushort.MaxValue) ⟦EOL⟧
-// 해설 L3088: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"{data.Name}은 0~65535의 정수를 입력하세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"{data.Name}은 0~65535의 정수를 입력하세요.");
-L003088 |                         throw new InvalidOperationException($"{data.Name}은 0~65535의 정수를 입력하세요."); ⟦EOL⟧
-// 해설 L3089: 값을 대상에 대입합니다: parsed = number
-L003089 |                     parsed = number; ⟦EOL⟧
-// 해설 L3090: 구문 블록 경계입니다 · 소속 SetStageGlassDataSimulationValue.
-L003090 |                 } ⟦EOL⟧
-L003091 |  ⟦EOL⟧
-// 해설 L3092: 함수·델리게이트 또는 객체 생성자를 호출합니다: WriteSimulationValue(data, parsed)
-L003092 |                 WriteSimulationValue(data, parsed); ⟦EOL⟧
-// 해설 L3093: 함수·델리게이트 또는 객체 생성자를 호출합니다: _pollBlockById.TryGetValue(NormalizeId(id), out var block) / 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeId(id) / 조건에 따라 분기합니다: if (_pollBlockById.TryGetValue(NormalizeId(id), out var block))
-L003093 |                 if (_pollBlockById.TryGetValue(NormalizeId(id), out var block)) ⟦EOL⟧
-// 해설 L3094: 값을 대상에 대입합니다: block.NextReadAt = DateTimeOffset.MinValue
-L003094 |                     block.NextReadAt = DateTimeOffset.MinValue; ⟦EOL⟧
+L003004 |                     } ⟦EOL⟧
+L003005 |  ⟦EOL⟧
+// 해설 L3006: 함수·델리게이트 또는 객체 생성자를 호출합니다: Encoding.ASCII.GetString(bytes).TrimEnd('\0', ' ') / 함수·델리게이트 또는 객체 생성자를 호출합니다: Encoding.ASCII.GetString(bytes) / 호출자에게 값 또는 제어를 반환합니다: return Encoding.ASCII.GetString(bytes).TrimEnd('\0', ' ');
+L003006 |                     return Encoding.ASCII.GetString(bytes).TrimEnd('\0', ' '); ⟦EOL⟧
+// 해설 L3007: 분기값/패턴의 구간입니다: default:
+L003007 |                 default: ⟦EOL⟧
+// 해설 L3008: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Unsupported MELSEC cache type: {item.Data.DataType}.") / 예외를 발생/전달합니다: throw new InvalidDataException($"Unsupported MELSEC cache type: {item.Data.DataType}.");
+L003008 |                     throw new InvalidDataException($"Unsupported MELSEC cache type: {item.Data.DataType}."); ⟦EOL⟧
+// 해설 L3009: 구문 블록 경계입니다 · 소속 DecodePollingValue.
+L003009 |             } ⟦EOL⟧
+// 해설 L3010: 구문 블록 경계입니다 · 소속 DecodePollingValue.
+L003010 |         } ⟦EOL⟧
+L003011 |  ⟦EOL⟧
+// 해설 L3012: 조건에 따라 결과식을 선택합니다: readScale == 1 ? (object)rawValue : rawValue * readScale
+L003012 |         private static object ScaleInteger(int rawValue, double readScale) => readScale == 1 ? (object)rawValue : rawValue * readScale; ⟦EOL⟧
+// 해설 L3013: 타입의 구조/상속 선언입니다: private sealed record PollItem(ST_MELSEC_MAP_DATA Data, ST_MELSEC_ADDRESS Address, int WordCount, int IntervalMs);
+L003013 |         private sealed record PollItem(ST_MELSEC_MAP_DATA Data, ST_MELSEC_ADDRESS Address, int WordCount, int IntervalMs); ⟦EOL⟧
+// 해설 L3014: 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Data.Id.StartsWith("HANDSHAKE_", StringComparison.OrdinalIgnoreCase)
+L003014 |         private static bool IsControlPollItem(PollItem item) => item.Data.Id.StartsWith("HANDSHAKE_", StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L3015: 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Data.Id.StartsWith("MOTOR_STAGE_", StringComparison.OrdinalIgnoreCase)
+L003015 |             || item.Data.Id.StartsWith("MOTOR_STAGE_", StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L3016: 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Data.Id.StartsWith("MOTOR_CAMERA_", StringComparison.OrdinalIgnoreCase)
+L003016 |             || item.Data.Id.StartsWith("MOTOR_CAMERA_", StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L3017: 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Data.Id.Equals(StageAlignBusyWordId, StringComparison.OrdinalIgnoreCase)
+L003017 |             || item.Data.Id.Equals(StageAlignBusyWordId, StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L3018: 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Data.Id.Equals(StageProtectWindowCompleteId, StringComparison.OrdinalIgnoreCase)
+L003018 |             || item.Data.Id.Equals(StageProtectWindowCompleteId, StringComparison.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L3019: 타입의 구조/상속 선언입니다: private sealed class PollBlock(PollItem first)
+L003019 |         private sealed class PollBlock(PollItem first) ⟦EOL⟧
+// 해설 L3020: 구문 블록 경계입니다.
+L003020 |         { ⟦EOL⟧
+// 해설 L3021: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.List<Drilling.Common.Interface.CMelsec.PollItem> Drilling.Common.Interface.CMelsec.PollBlock.Items
+L003021 |             public List<PollItem> Items { get; } = [first]; ⟦EOL⟧
+// 해설 L3022: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsec.PollBlock.DeviceNo
+L003022 |             public int DeviceNo => Items[0].Data.DeviceNo; ⟦EOL⟧
+// 해설 L3023: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.CMelsec.ST_MELSEC_ADDRESS Drilling.Common.Interface.CMelsec.PollBlock.Address
+L003023 |             public ST_MELSEC_ADDRESS Address => first.Address with ⟦EOL⟧
+// 해설 L3024: 구문 블록 경계입니다 · 소속 Address.
+L003024 |             { ⟦EOL⟧
+// 해설 L3025: 값을 대상에 대입합니다: BitIndex = null
+L003025 |                 BitIndex = null ⟦EOL⟧
+// 해설 L3026: 구문 블록 경계입니다 · 소속 Address.
+L003026 |             }; ⟦EOL⟧
+// 해설 L3027: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsec.PollBlock.Start
+L003027 |             public int Start => first.Address.Number; ⟦EOL⟧
+// 해설 L3028: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsec.PollBlock.End
+L003028 |             public int End { get; set; } = first.Address.Number + first.WordCount - 1; ⟦EOL⟧
+// 해설 L3029: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsec.PollBlock.WordCount
+L003029 |             public int WordCount => End - Start + 1; ⟦EOL⟧
+// 해설 L3030: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsec.PollBlock.IntervalMs
+L003030 |             public int IntervalMs { get; set; } = first.IntervalMs; ⟦EOL⟧
+// 해설 L3031: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset Drilling.Common.Interface.CMelsec.PollBlock.NextReadAt
+L003031 |             public DateTimeOffset NextReadAt { get; set; } = DateTimeOffset.MinValue; ⟦EOL⟧
+// 해설 L3032: 선언·서명/매개변수·접근 조건입니다 · long Drilling.Common.Interface.CMelsec.PollBlock.AttemptNo
+L003032 |             public long AttemptNo { get; set; } ⟦EOL⟧
+// 해설 L3033: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.CMelsec.PollBlock.IsReading
+L003033 |             public bool IsReading { get; set; } ⟦EOL⟧
+// 해설 L3034: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.Common.Interface.CMelsec.PollBlock.LastReadAt
+L003034 |             public DateTimeOffset? LastReadAt { get; set; } ⟦EOL⟧
+// 해설 L3035: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsControlPollItem(first)
+L003035 |             public bool IsControl { get; set; } = IsControlPollItem(first); ⟦EOL⟧
+// 해설 L3036: 구문 블록 경계입니다.
+L003036 |         } ⟦EOL⟧
+// 해설 L3037: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endregion
+L003037 | #endregion ⟦EOL⟧
+L003038 |  ⟦EOL⟧
+// 해설 L3039: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #region StageMotionSimulation
+L003039 | #region StageMotionSimulation ⟦EOL⟧
+// 해설 L3040: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003040 |         // Called only by the normal simulation read path. Read-only motor feedback is ⟦EOL⟧
+// 해설 L3041: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003041 |         // encoded into the same simulated PLC memory used by the common polling cache. ⟦EOL⟧
+// 해설 L3042: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.UpdateStageMotionSimulationWords(int, Drilling.Common.Interface.CMelsec.ST_MELSEC_ADDRESS, int)
+L003042 |         private void UpdateStageMotionSimulationWords(int deviceNo, ST_MELSEC_ADDRESS start, int wordCount) ⟦EOL⟧
+// 해설 L3043: 구문 블록 경계입니다 · 소속 UpdateStageMotionSimulationWords.
+L003043 |         { ⟦EOL⟧
+// 해설 L3044: 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaceManager.GetStageMotionSimulationFeedback(deviceNo) / 지역 변수를 선언합니다: var feedback = _interfaceManager.GetStageMotionSimulationFeedback(deviceNo); / 변수의 초기값을 지정합니다: feedback = _interfaceManager.GetStageMotionSimulationFeedback(deviceNo)
+L003044 |             var feedback = _interfaceManager.GetStageMotionSimulationFeedback(deviceNo); ⟦EOL⟧
+// 해설 L3045: 함수·델리게이트 또는 객체 생성자를 호출합니다: Map.Where(row => row.DeviceNo == deviceNo && row.Access == EN_MELSEC_ACCESS.Read && feedback.ContainsKey(row.Id)).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Map.Where(row => row.DeviceNo == deviceNo && row.Access == EN_MELSEC_ACCESS.Read && feedback.ContainsKey(row.Id)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: feedback.ContainsKey(row.Id) / 지역 변수를 선언합니다: var rows = Map.Where(row => row.DeviceNo == deviceNo && row.Access == EN_MELSEC_ACCESS.Read && feedback.ContainsKey(row.Id)).ToArray(); / 변수의 초기값을 지정합니다: rows = Map.Where(r
+L003045 |             var rows = Map.Where(row => row.DeviceNo == deviceNo && row.Access == EN_MELSEC_ACCESS.Read && feedback.ContainsKey(row.Id)).ToArray(); ⟦EOL⟧
+// 해설 L3046: 컬렉션 요소를 순회합니다: foreach (var row in rows)
+L003046 |             foreach (var row in rows) ⟦EOL⟧
+// 해설 L3047: 구문 블록 경계입니다 · 소속 UpdateStageMotionSimulationWords.
+L003047 |             { ⟦EOL⟧
+// 해설 L3048: 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseAddress(row.Address) / 지역 변수를 선언합니다: var address = ParseAddress(row.Address); / 변수의 초기값을 지정합니다: address = ParseAddress(row.Address)
+L003048 |                 var address = ParseAddress(row.Address); ⟦EOL⟧
+// 해설 L3049: 조건에 따라 분기합니다: if (address.Device != start.Device || address.Number < start.Number || (long)address.Number + row.Length > (long)start.Number + wordCount)
+L003049 |                 if (address.Device != start.Device || address.Number < start.Number || (long)address.Number + row.Length > (long)start.Number + wordCount) ⟦EOL⟧
+// 해설 L3050: 다음 반복으로 진행합니다: continue;
+L003050 |                     continue; ⟦EOL⟧
+// 해설 L3051: 지역 변수를 선언합니다: var value = feedback[row.Id]; / 변수의 초기값을 지정합니다: value = feedback[row.Id]
+L003051 |                 var value = feedback[row.Id]; ⟦EOL⟧
+// 해설 L3052: 조건에 따라 분기합니다: if (row.DataType is EN_MELSEC_DATA_TYPE.Word or EN_MELSEC_DATA_TYPE.DWord or EN_MELSEC_DATA_TYPE.Double or EN_MELSEC_DATA_TYPE.Float)
+L003052 |                 if (row.DataType is EN_MELSEC_DATA_TYPE.Word or EN_MELSEC_DATA_TYPE.DWord or EN_MELSEC_DATA_TYPE.Double or EN_MELSEC_DATA_TYPE.Float) ⟦EOL⟧
+// 해설 L3053: 함수·델리게이트 또는 객체 생성자를 호출합니다: WriteSimulationValue(row, value)
+L003053 |                     WriteSimulationValue(row, value); ⟦EOL⟧
+// 해설 L3054: 구문 블록 경계입니다 · 소속 UpdateStageMotionSimulationWords.
+L003054 |             } ⟦EOL⟧
+// 해설 L3055: 구문 블록 경계입니다 · 소속 UpdateStageMotionSimulationWords.
+L003055 |         } ⟦EOL⟧
+// 해설 L3056: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endregion
+L003056 | #endregion ⟦EOL⟧
+L003057 |  ⟦EOL⟧
+// 해설 L3058: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #region StageSimulation
+L003058 | #region StageSimulation ⟦EOL⟧
+// 해설 L3059: 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Address.StartsWith("SIM_DISTORTION_", StringComparison.OrdinalIgnoreCase)
+L003059 |         public static bool IsSimulationOnlyRoute(ST_MELSEC_MAP_DATA row) => row.Address.StartsWith("SIM_DISTORTION_", StringComparison.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L3060: 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(1, 4) .SelectMany(camera => new[] { $"DISTORTION_POS0_CAM{camera}X", $"DISTORTION_POS0_CAM{camera}Y" }) .Concat(Enumerable.Range(1, 3).SelectMany(position => new[] { $"DISTORTION_POS{position}_CAM2X", $"… / 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(1, 4) .SelectMany(camera => new[] { $"DISTORTION_POS0_CAM{camera}X", $"DISTORTION_POS0_CAM{camera}Y" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(1, 4) / 변수의 초기값을 지정합니다: DistortionMeasurementIds = Enumerable.Range(1, 4) .SelectMany(camera =>
+L003060 |         private static readonly HashSet<string> DistortionMeasurementIds = Enumerable.Range(1, 4) ⟦EOL⟧
+// 해설 L3061: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.HashSet<string> Drilling.Common.Interface.CMelsec.DistortionMeasurementIds
+L003061 |             .SelectMany(camera => new[] { $"DISTORTION_POS0_CAM{camera}X", $"DISTORTION_POS0_CAM{camera}Y" }) ⟦EOL⟧
+// 해설 L3062: 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(1, 3).SelectMany(position => new[] { $"DISTORTION_POS{position}_CAM2X", $"DISTORTION_POS{position}_CAM2Y", $"DISTORTION_POS{position}_CAM4X", $"DISTORTION_POS{position}_CAM4Y" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(1, 3)
+L003062 |             .Concat(Enumerable.Range(1, 3).SelectMany(position => new[] { $"DISTORTION_POS{position}_CAM2X", $"DISTORTION_POS{position}_CAM2Y", $"DISTORTION_POS{position}_CAM4X", $"DISTORTION_POS{position}_CAM4Y" })).ToHashSet(StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L3063: 함수·델리게이트 또는 객체 생성자를 호출합니다: DistortionMeasurementIds.Contains(row.Id)
+L003063 |         public static bool IsDistortionMeasurementSimulationValue(ST_MELSEC_MAP_DATA row) => row.Use && DistortionMeasurementIds.Contains(row.Id) ⟦EOL⟧
+// 해설 L3064: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.CMelsec.IsDistortionMeasurementSimulationValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA)
+L003064 |             && row.Direction == EN_MELSEC_DIRECTION.In && row.Access != EN_MELSEC_ACCESS.Write && row.DataType == EN_MELSEC_DATA_TYPE.Double && row.Length == 2; ⟦EOL⟧
+// 해설 L3065: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.CMelsec.IsStageGlassDataSimulationValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA)
+L003065 |         public static bool IsStageGlassDataSimulationValue(ST_MELSEC_MAP_DATA row) => row.Use ⟦EOL⟧
+// 해설 L3066: 함수·델리게이트 또는 객체 생성자를 호출합니다: CStageGlassDataMap.IsMapRow(row)
+L003066 |             && CStageGlassDataMap.IsMapRow(row) ⟦EOL⟧
+// 해설 L3067: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.CMelsec.IsStageGlassDataSimulationValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA)
+L003067 |             && row.Direction == EN_MELSEC_DIRECTION.In ⟦EOL⟧
+// 해설 L3068: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.CMelsec.IsStageGlassDataSimulationValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA)
+L003068 |             && row.Access != EN_MELSEC_ACCESS.Write ⟦EOL⟧
+// 해설 L3069: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.CMelsec.IsStageGlassDataSimulationValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA)
+L003069 |             && row.DataType is EN_MELSEC_DATA_TYPE.String or EN_MELSEC_DATA_TYPE.Word; ⟦EOL⟧
+// 해설 L3070: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.SetStageGlassDataSimulationValue(string, string)
+L003070 |         public void SetStageGlassDataSimulationValue(string id, string value) ⟦EOL⟧
+// 해설 L3071: 구문 블록 경계입니다 · 소속 SetStageGlassDataSimulationValue.
+L003071 |         { ⟦EOL⟧
+// 해설 L3072: 공유 상태의 임계 구역에 진입합니다: lock (_pollLock)
+L003072 |             lock (_pollLock) ⟦EOL⟧
+// 해설 L3073: 구문 블록 경계입니다 · 소속 SetStageGlassDataSimulationValue.
+L003073 |             { ⟦EOL⟧
+// 해설 L3074: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMapData(id) / 지역 변수를 선언합니다: var data = GetMapData(id); / 변수의 초기값을 지정합니다: data = GetMapData(id)
+L003074 |                 var data = GetMapData(id); ⟦EOL⟧
+// 해설 L3075: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsStageGlassDataSimulationValue(data) / 조건에 따라 분기합니다: if (!IsStageGlassDataSimulationValue(data))
+L003075 |                 if (!IsStageGlassDataSimulationValue(data)) ⟦EOL⟧
+// 해설 L3076: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Stage Glass Data 수신 항목이 아닙니다: {id}") / 예외를 발생/전달합니다: throw new InvalidOperationException($"Stage Glass Data 수신 항목이 아닙니다: {id}");
+L003076 |                     throw new InvalidOperationException($"Stage Glass Data 수신 항목이 아닙니다: {id}"); ⟦EOL⟧
+// 해설 L3077: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSimulation(GetInterfaceData(data)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetInterfaceData(data) / 조건에 따라 분기합니다: if (!IsSimulation(GetInterfaceData(data)))
+L003077 |                 if (!IsSimulation(GetInterfaceData(data))) ⟦EOL⟧
+// 해설 L3078: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다.");
+L003078 |                     throw new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다."); ⟦EOL⟧
+L003079 |  ⟦EOL⟧
+// 해설 L3080: 지역 변수를 선언합니다: object parsed;
+L003080 |                 object parsed; ⟦EOL⟧
+// 해설 L3081: 조건에 따라 분기합니다: if (data.DataType == EN_MELSEC_DATA_TYPE.String)
+L003081 |                 if (data.DataType == EN_MELSEC_DATA_TYPE.String) ⟦EOL⟧
+// 해설 L3082: 구문 블록 경계입니다 · 소속 SetStageGlassDataSimulationValue.
+L003082 |                 { ⟦EOL⟧
+// 해설 L3083: 값을 대상에 대입합니다: value ??= ""
+L003083 |                     value ??= ""; ⟦EOL⟧
+// 해설 L3084: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Any(character => character > sbyte.MaxValue) / 조건에 따라 분기합니다: if (value.Any(character => character > sbyte.MaxValue))
+L003084 |                     if (value.Any(character => character > sbyte.MaxValue)) ⟦EOL⟧
+// 해설 L3085: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Stage Glass Data 문자열은 ASCII 문자만 입력할 수 있습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("Stage Glass Data 문자열은 ASCII 문자만 입력할 수 있습니다.");
+L003085 |                         throw new InvalidOperationException("Stage Glass Data 문자열은 ASCII 문자만 입력할 수 있습니다."); ⟦EOL⟧
+// 해설 L3086: 함수·델리게이트 또는 객체 생성자를 호출합니다: Encoding.ASCII.GetByteCount(value) / 조건에 따라 분기합니다: if (Encoding.ASCII.GetByteCount(value) > data.Length * 2)
+L003086 |                     if (Encoding.ASCII.GetByteCount(value) > data.Length * 2) ⟦EOL⟧
+// 해설 L3087: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"{data.Name}은 최대 {data.Length * 2}자까지 입력할 수 있습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"{data.Name}은 최대 {data.Length * 2}자까지 입력할 수 있습니다.");
+L003087 |                         throw new InvalidOperationException($"{data.Name}은 최대 {data.Length * 2}자까지 입력할 수 있습니다."); ⟦EOL⟧
+// 해설 L3088: 값을 대상에 대입합니다: parsed = value
+L003088 |                     parsed = value; ⟦EOL⟧
+// 해설 L3089: 구문 블록 경계입니다 · 소속 SetStageGlassDataSimulationValue.
+L003089 |                 } ⟦EOL⟧
+// 해설 L3090: 앞 조건이 거짓인 경로입니다: else
+L003090 |                 else ⟦EOL⟧
+// 해설 L3091: 구문 블록 경계입니다 · 소속 SetStageGlassDataSimulationValue.
+L003091 |                 { ⟦EOL⟧
+// 해설 L3092: 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var number) / 조건에 따라 분기합니다: if (!int.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var number) || number is < 0 or > ushort.MaxValue)
+L003092 |                     if (!int.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var number) || number is < 0 or > ushort.MaxValue) ⟦EOL⟧
+// 해설 L3093: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"{data.Name}은 0~65535의 정수를 입력하세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"{data.Name}은 0~65535의 정수를 입력하세요.");
+L003093 |                         throw new InvalidOperationException($"{data.Name}은 0~65535의 정수를 입력하세요."); ⟦EOL⟧
+// 해설 L3094: 값을 대상에 대입합니다: parsed = number
+L003094 |                     parsed = number; ⟦EOL⟧
 // 해설 L3095: 구문 블록 경계입니다 · 소속 SetStageGlassDataSimulationValue.
-L003095 |             } ⟦EOL⟧
-// 해설 L3096: 구문 블록 경계입니다 · 소속 SetStageGlassDataSimulationValue.
-L003096 |         } ⟦EOL⟧
-// 해설 L3097: 값을 대상에 대입합니다: [id] = mm / 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDistortionMeasurementSimulationValues(new Dictionary<string, double> { [id] = mm }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, double> { [id] = mm }
-L003097 |         public void SetDistortionMeasurementSimulationValue(string id, double mm) => SetDistortionMeasurementSimulationValues(new Dictionary<string, double> { [id] = mm }); ⟦EOL⟧
-// 해설 L3098: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.SetDistortionMeasurementSimulationValues(System.Collections.Generic.IReadOnlyDictionary<string, double>)
-L003098 |         public void SetDistortionMeasurementSimulationValues(IReadOnlyDictionary<string, double> values) ⟦EOL⟧
-// 해설 L3099: 구문 블록 경계입니다 · 소속 SetDistortionMeasurementSimulationValues.
-L003099 |         { ⟦EOL⟧
-// 해설 L3100: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException("입력할 Distortion 측정값이 없습니다.") / 조건에 따라 분기합니다: if (values.Count == 0) / 예외를 발생/전달합니다: throw new ArgumentException("입력할 Distortion 측정값이 없습니다.");
-L003100 |             if (values.Count == 0) throw new ArgumentException("입력할 Distortion 측정값이 없습니다."); ⟦EOL⟧
-// 해설 L3101: 공유 상태의 임계 구역에 진입합니다: lock (_pollLock)
-L003101 |             lock (_pollLock) ⟦EOL⟧
-// 해설 L3102: 구문 블록 경계입니다 · 소속 SetDistortionMeasurementSimulationValues.
-L003102 |             { ⟦EOL⟧
-// 해설 L3103: 함수·델리게이트 또는 객체 생성자를 호출합니다: values.Select(item => (Row: GetMapData(item.Key), item.Value)).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: values.Select(item => (Row: GetMapData(item.Key), item.Value)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMapData(item.Key) / 지역 변수를 선언합니다: var rows = values.Select(item => (Row: GetMapData(item.Key), item.Value)).ToArray(); / 변수의 초기값을 지정합니다: rows = values.Select(item => (Row: GetMapData(item.Key), item.Value)).ToArray()
-L003103 |                 var rows = values.Select(item => (Row: GetMapData(item.Key), item.Value)).ToArray(); ⟦EOL⟧
-// 해설 L3104: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003104 |                 // Check the entire set before changing any simulation memory. No native I/O is issued here. ⟦EOL⟧
-// 해설 L3105: 컬렉션 요소를 순회합니다: foreach (var item in rows)
-L003105 |                 foreach (var item in rows) ⟦EOL⟧
-// 해설 L3106: 구문 블록 경계입니다 · 소속 SetDistortionMeasurementSimulationValues.
-L003106 |                 { ⟦EOL⟧
-// 해설 L3107: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsDistortionMeasurementSimulationValue(item.Row) / 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSimulation(GetInterfaceData(item.Row)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetInterfaceData(item.Row) / 조건에 따라 분기합니다: if (!IsDistortionMeasurementSimulationValue(item.Row) || !IsSimulation(GetInterfaceData(item.Row)))
-L003107 |                     if (!IsDistortionMeasurementSimulationValue(item.Row) || !IsSimulation(GetInterfaceData(item.Row))) ⟦EOL⟧
-// 해설 L3108: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("MELSEC SIMULATION의 Distortion 측정값만 변경할 수 있습니다: " + item.Row.Id) / 예외를 발생/전달합니다: throw new InvalidOperationException("MELSEC SIMULATION의 Distortion 측정값만 변경할 수 있습니다: " + item.Row.Id);
-L003108 |                         throw new InvalidOperationException("MELSEC SIMULATION의 Distortion 측정값만 변경할 수 있습니다: " + item.Row.Id); ⟦EOL⟧
-// 해설 L3109: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(item.Value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(values), "유효한 mm 숫자를 입력하세요.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(values) / 조건에 따라 분기합니다: if (!double.IsFinite(item.Value)) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(values), "유효한 mm 숫자를 입력하세요.");
-L003109 |                     if (!double.IsFinite(item.Value)) throw new ArgumentOutOfRangeException(nameof(values), "유효한 mm 숫자를 입력하세요."); ⟦EOL⟧
-// 해설 L3110: 값을 대상에 대입합니다: _ = EncodeIntegerValue(item.Row, item.Value / item.Row.ReadScale) / 함수·델리게이트 또는 객체 생성자를 호출합니다: EncodeIntegerValue(item.Row, item.Value / item.Row.ReadScale)
-L003110 |                     _ = EncodeIntegerValue(item.Row, item.Value / item.Row.ReadScale); ⟦EOL⟧
+L003095 |                 } ⟦EOL⟧
+L003096 |  ⟦EOL⟧
+// 해설 L3097: 함수·델리게이트 또는 객체 생성자를 호출합니다: WriteSimulationValue(data, parsed)
+L003097 |                 WriteSimulationValue(data, parsed); ⟦EOL⟧
+// 해설 L3098: 함수·델리게이트 또는 객체 생성자를 호출합니다: _pollBlockById.TryGetValue(NormalizeId(id), out var block) / 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeId(id) / 조건에 따라 분기합니다: if (_pollBlockById.TryGetValue(NormalizeId(id), out var block))
+L003098 |                 if (_pollBlockById.TryGetValue(NormalizeId(id), out var block)) ⟦EOL⟧
+// 해설 L3099: 값을 대상에 대입합니다: block.NextReadAt = DateTimeOffset.MinValue
+L003099 |                     block.NextReadAt = DateTimeOffset.MinValue; ⟦EOL⟧
+// 해설 L3100: 구문 블록 경계입니다 · 소속 SetStageGlassDataSimulationValue.
+L003100 |             } ⟦EOL⟧
+// 해설 L3101: 구문 블록 경계입니다 · 소속 SetStageGlassDataSimulationValue.
+L003101 |         } ⟦EOL⟧
+// 해설 L3102: 값을 대상에 대입합니다: [id] = mm / 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDistortionMeasurementSimulationValues(new Dictionary<string, double> { [id] = mm }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, double> { [id] = mm }
+L003102 |         public void SetDistortionMeasurementSimulationValue(string id, double mm) => SetDistortionMeasurementSimulationValues(new Dictionary<string, double> { [id] = mm }); ⟦EOL⟧
+// 해설 L3103: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.SetDistortionMeasurementSimulationValues(System.Collections.Generic.IReadOnlyDictionary<string, double>)
+L003103 |         public void SetDistortionMeasurementSimulationValues(IReadOnlyDictionary<string, double> values) ⟦EOL⟧
+// 해설 L3104: 구문 블록 경계입니다 · 소속 SetDistortionMeasurementSimulationValues.
+L003104 |         { ⟦EOL⟧
+// 해설 L3105: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException("입력할 Distortion 측정값이 없습니다.") / 조건에 따라 분기합니다: if (values.Count == 0) / 예외를 발생/전달합니다: throw new ArgumentException("입력할 Distortion 측정값이 없습니다.");
+L003105 |             if (values.Count == 0) throw new ArgumentException("입력할 Distortion 측정값이 없습니다."); ⟦EOL⟧
+// 해설 L3106: 공유 상태의 임계 구역에 진입합니다: lock (_pollLock)
+L003106 |             lock (_pollLock) ⟦EOL⟧
+// 해설 L3107: 구문 블록 경계입니다 · 소속 SetDistortionMeasurementSimulationValues.
+L003107 |             { ⟦EOL⟧
+// 해설 L3108: 함수·델리게이트 또는 객체 생성자를 호출합니다: values.Select(item => (Row: GetMapData(item.Key), item.Value)).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: values.Select(item => (Row: GetMapData(item.Key), item.Value)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMapData(item.Key) / 지역 변수를 선언합니다: var rows = values.Select(item => (Row: GetMapData(item.Key), item.Value)).ToArray(); / 변수의 초기값을 지정합니다: rows = values.Select(item => (Row: GetMapData(item.Key), item.Value)).ToArray()
+L003108 |                 var rows = values.Select(item => (Row: GetMapData(item.Key), item.Value)).ToArray(); ⟦EOL⟧
+// 해설 L3109: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003109 |                 // Check the entire set before changing any simulation memory. No native I/O is issued here. ⟦EOL⟧
+// 해설 L3110: 컬렉션 요소를 순회합니다: foreach (var item in rows)
+L003110 |                 foreach (var item in rows) ⟦EOL⟧
 // 해설 L3111: 구문 블록 경계입니다 · 소속 SetDistortionMeasurementSimulationValues.
-L003111 |                 } ⟦EOL⟧
-// 해설 L3112: 컬렉션 요소를 순회합니다: foreach (var item in rows)
-L003112 |                 foreach (var item in rows) ⟦EOL⟧
-// 해설 L3113: 구문 블록 경계입니다 · 소속 SetDistortionMeasurementSimulationValues.
-L003113 |                 { ⟦EOL⟧
-// 해설 L3114: 함수·델리게이트 또는 객체 생성자를 호출합니다: WriteSimulationValue(item.Row, item.Value)
-L003114 |                     WriteSimulationValue(item.Row, item.Value); ⟦EOL⟧
-// 해설 L3115: 함수·델리게이트 또는 객체 생성자를 호출합니다: PublishSimulationInput(item.Row)
-L003115 |                     PublishSimulationInput(item.Row); ⟦EOL⟧
+L003111 |                 { ⟦EOL⟧
+// 해설 L3112: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsDistortionMeasurementSimulationValue(item.Row) / 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSimulation(GetInterfaceData(item.Row)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetInterfaceData(item.Row) / 조건에 따라 분기합니다: if (!IsDistortionMeasurementSimulationValue(item.Row) || !IsSimulation(GetInterfaceData(item.Row)))
+L003112 |                     if (!IsDistortionMeasurementSimulationValue(item.Row) || !IsSimulation(GetInterfaceData(item.Row))) ⟦EOL⟧
+// 해설 L3113: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("MELSEC SIMULATION의 Distortion 측정값만 변경할 수 있습니다: " + item.Row.Id) / 예외를 발생/전달합니다: throw new InvalidOperationException("MELSEC SIMULATION의 Distortion 측정값만 변경할 수 있습니다: " + item.Row.Id);
+L003113 |                         throw new InvalidOperationException("MELSEC SIMULATION의 Distortion 측정값만 변경할 수 있습니다: " + item.Row.Id); ⟦EOL⟧
+// 해설 L3114: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(item.Value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(values), "유효한 mm 숫자를 입력하세요.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(values) / 조건에 따라 분기합니다: if (!double.IsFinite(item.Value)) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(values), "유효한 mm 숫자를 입력하세요.");
+L003114 |                     if (!double.IsFinite(item.Value)) throw new ArgumentOutOfRangeException(nameof(values), "유효한 mm 숫자를 입력하세요."); ⟦EOL⟧
+// 해설 L3115: 값을 대상에 대입합니다: _ = EncodeIntegerValue(item.Row, item.Value / item.Row.ReadScale) / 함수·델리게이트 또는 객체 생성자를 호출합니다: EncodeIntegerValue(item.Row, item.Value / item.Row.ReadScale)
+L003115 |                     _ = EncodeIntegerValue(item.Row, item.Value / item.Row.ReadScale); ⟦EOL⟧
 // 해설 L3116: 구문 블록 경계입니다 · 소속 SetDistortionMeasurementSimulationValues.
 L003116 |                 } ⟦EOL⟧
-// 해설 L3117: 구문 블록 경계입니다 · 소속 SetDistortionMeasurementSimulationValues.
-L003117 |             } ⟦EOL⟧
+// 해설 L3117: 컬렉션 요소를 순회합니다: foreach (var item in rows)
+L003117 |                 foreach (var item in rows) ⟦EOL⟧
 // 해설 L3118: 구문 블록 경계입니다 · 소속 SetDistortionMeasurementSimulationValues.
-L003118 |         } ⟦EOL⟧
-// 해설 L3119: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.PublishSimulationInput(Drilling.Common.Interface.ST_MELSEC_MAP_DATA)
-L003119 |         private void PublishSimulationInput(ST_MELSEC_MAP_DATA row) ⟦EOL⟧
-// 해설 L3120: 구문 블록 경계입니다 · 소속 PublishSimulationInput.
-L003120 |         { ⟦EOL⟧
-// 해설 L3121: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003121 |             // Called with _pollLock held. This is injected input, not an actual driver read cycle. ⟦EOL⟧
-// 해설 L3122: 함수·델리게이트 또는 객체 생성자를 호출합니다: WordsToInt32(ReadSimulationWords(row.DeviceNo, ParseAddress(row.Address), 2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadSimulationWords(row.DeviceNo, ParseAddress(row.Address), 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseAddress(row.Address) / 지역 변수를 선언합니다: var raw = WordsToInt32(ReadSimulationWords(row.DeviceNo, ParseAddress(row.Address), 2)); / 변수의 초기값을 지정합니다: raw = WordsToInt32(ReadSimulationWords(row.DeviceNo, ParseAddress(row.Address), 2))
-L003122 |             var raw = WordsToInt32(ReadSimulationWords(row.DeviceNo, ParseAddress(row.Address), 2)); ⟦EOL⟧
-// 해설 L3123: 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeId(row.Id) / 지역 변수를 선언합니다: var key = NormalizeId(row.Id); / 변수의 초기값을 지정합니다: key = NormalizeId(row.Id)
-L003123 |             var key = NormalizeId(row.Id); ⟦EOL⟧
-// 해설 L3124: 값을 대상에 대입합니다: _cachedValues[key] = new(key, raw * row.ReadScale, EN_MELSEC_CACHE_STATE.Valid, DateTimeOffset.UtcNow, 0, "") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(key, raw * row.ReadScale, EN_MELSEC_CACHE_STATE.Valid, DateTimeOffset.UtcNow, 0, "")
-L003124 |             _cachedValues[key] = new(key, raw * row.ReadScale, EN_MELSEC_CACHE_STATE.Valid, DateTimeOffset.UtcNow, 0, ""); ⟦EOL⟧
+L003118 |                 { ⟦EOL⟧
+// 해설 L3119: 함수·델리게이트 또는 객체 생성자를 호출합니다: WriteSimulationValue(item.Row, item.Value)
+L003119 |                     WriteSimulationValue(item.Row, item.Value); ⟦EOL⟧
+// 해설 L3120: 함수·델리게이트 또는 객체 생성자를 호출합니다: PublishSimulationInput(item.Row)
+L003120 |                     PublishSimulationInput(item.Row); ⟦EOL⟧
+// 해설 L3121: 구문 블록 경계입니다 · 소속 SetDistortionMeasurementSimulationValues.
+L003121 |                 } ⟦EOL⟧
+// 해설 L3122: 구문 블록 경계입니다 · 소속 SetDistortionMeasurementSimulationValues.
+L003122 |             } ⟦EOL⟧
+// 해설 L3123: 구문 블록 경계입니다 · 소속 SetDistortionMeasurementSimulationValues.
+L003123 |         } ⟦EOL⟧
+// 해설 L3124: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.PublishSimulationInput(Drilling.Common.Interface.ST_MELSEC_MAP_DATA)
+L003124 |         private void PublishSimulationInput(ST_MELSEC_MAP_DATA row) ⟦EOL⟧
 // 해설 L3125: 구문 블록 경계입니다 · 소속 PublishSimulationInput.
-L003125 |         } ⟦EOL⟧
-L003126 |  ⟦EOL⟧
-// 해설 L3127: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsStageSimulationSignal(data)
-L003127 |         public static bool IsStageFlowSimulationSignal(ST_MELSEC_MAP_DATA data) => data.Use && data.Direction == EN_MELSEC_DIRECTION.In && data.Access != EN_MELSEC_ACCESS.Write && data.DataType == EN_MELSEC_DATA_TYPE.DWord && data.Length == 2 && (IsStageSimulationSignal(data) || data.Id is "IPS_REVIEW_CONTROL_MODE_X" or "IPS_REVIEW_CONTROL_MODE_Y" or "IPS_IOF_READ_COMPLETE" or "IPS_IOF_BUFFER_RUN_COMPLETE"); ⟦EOL⟧
-// 해설 L3128: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.SetStageFlowSimulationValue(string, int)
-L003128 |         public void SetStageFlowSimulationValue(string id, int value) ⟦EOL⟧
-// 해설 L3129: 구문 블록 경계입니다 · 소속 SetStageFlowSimulationValue.
-L003129 |         { ⟦EOL⟧
-// 해설 L3130: 공유 상태의 임계 구역에 진입합니다: lock (_pollLock)
-L003130 |             lock (_pollLock) ⟦EOL⟧
-// 해설 L3131: 구문 블록 경계입니다 · 소속 SetStageFlowSimulationValue.
-L003131 |             { ⟦EOL⟧
-// 해설 L3132: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMapData(id) / 지역 변수를 선언합니다: var data = GetMapData(id); / 변수의 초기값을 지정합니다: data = GetMapData(id)
-L003132 |                 var data = GetMapData(id); ⟦EOL⟧
-// 해설 L3133: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsStageFlowSimulationSignal(data) / 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSimulation(GetInterfaceData(data)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetInterfaceData(data) / 조건에 따라 분기합니다: if (!IsStageFlowSimulationSignal(data) || !IsSimulation(GetInterfaceData(data)))
-L003133 |                 if (!IsStageFlowSimulationSignal(data) || !IsSimulation(GetInterfaceData(data))) ⟦EOL⟧
-// 해설 L3134: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("MELSEC Simulation의 Stage Move / IOF 수신 항목만 변경할 수 있습니다: " + id) / 예외를 발생/전달합니다: throw new InvalidOperationException("MELSEC Simulation의 Stage Move / IOF 수신 항목만 변경할 수 있습니다: " + id);
-L003134 |                     throw new InvalidOperationException("MELSEC Simulation의 Stage Move / IOF 수신 항목만 변경할 수 있습니다: " + id); ⟦EOL⟧
-// 해설 L3135: 조건에 따라 분기합니다: if (value is not (0 or 1))
-L003135 |                 if (value is not (0 or 1)) ⟦EOL⟧
-// 해설 L3136: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(value)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(value) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(value));
-L003136 |                     throw new ArgumentOutOfRangeException(nameof(value)); ⟦EOL⟧
-// 해설 L3137: 함수·델리게이트 또는 객체 생성자를 호출합니다: WriteSimulationValue(data, value)
-L003137 |                 WriteSimulationValue(data, value); ⟦EOL⟧
-// 해설 L3138: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSimulationOnlyRoute(data) / 함수·델리게이트 또는 객체 생성자를 호출합니다: PublishSimulationInput(data) / 조건에 따라 분기합니다: if (IsSimulationOnlyRoute(data))
-L003138 |                 if (IsSimulationOnlyRoute(data)) PublishSimulationInput(data); ⟦EOL⟧
-// 해설 L3139: 함수·델리게이트 또는 객체 생성자를 호출합니다: _pollBlockById.TryGetValue(NormalizeId(id), out var block) / 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeId(id) / 조건에 따라 분기합니다: if (_pollBlockById.TryGetValue(NormalizeId(id), out var block))
-L003139 |                 if (_pollBlockById.TryGetValue(NormalizeId(id), out var block)) ⟦EOL⟧
-// 해설 L3140: 값을 대상에 대입합니다: block.NextReadAt = DateTimeOffset.MinValue
-L003140 |                     block.NextReadAt = DateTimeOffset.MinValue; ⟦EOL⟧
-// 해설 L3141: 구문 블록 경계입니다 · 소속 SetStageFlowSimulationValue.
-L003141 |             } ⟦EOL⟧
-// 해설 L3142: 구문 블록 경계입니다 · 소속 SetStageFlowSimulationValue.
-L003142 |         } ⟦EOL⟧
-L003143 |  ⟦EOL⟧
-// 해설 L3144: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(data.ReadScale) / 함수·델리게이트 또는 객체 생성자를 호출합니다: data.Id.Equals(StageProtectWindowCountId, StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: data.Id.Equals(StageProtectWindowCompleteId, StringComparison.OrdinalIgnoreCase)
-L003144 |         public static bool IsStageProtectWindowSimulationSignal(ST_MELSEC_MAP_DATA data) => data.Use && data.Direction == EN_MELSEC_DIRECTION.In && data.Access != EN_MELSEC_ACCESS.Write && double.IsFinite(data.ReadScale) && data.ReadScale > 0 && ((data.Id.Equals(StageProtectWindowCountId, StringComparison.OrdinalIgnoreCase) && data.DataType == EN_MELSEC_DATA_TYPE.Word && data.Length == 1) || (data.Id.Equals(StageProtectWindowCompleteId, StringComparison.OrdinalIgnoreCase) && data.DataType == EN_MELSEC_DATA_TYPE.DWord && data.Length == 2)); ⟦EOL⟧
-// 해설 L3145: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003145 |         /// <summary>Stage-owned Tray Count / completion input in simulation memory only.</summary> ⟦EOL⟧
-// 해설 L3146: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.SetStageProtectWindowSimulationValue(string, int)
-L003146 |         public void SetStageProtectWindowSimulationValue(string id, int value) ⟦EOL⟧
-// 해설 L3147: 구문 블록 경계입니다 · 소속 SetStageProtectWindowSimulationValue.
-L003147 |         { ⟦EOL⟧
-// 해설 L3148: 공유 상태의 임계 구역에 진입합니다: lock (_pollLock)
-L003148 |             lock (_pollLock) ⟦EOL⟧
-// 해설 L3149: 구문 블록 경계입니다 · 소속 SetStageProtectWindowSimulationValue.
-L003149 |             { ⟦EOL⟧
-// 해설 L3150: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMapData(id) / 지역 변수를 선언합니다: var data = GetMapData(id); / 변수의 초기값을 지정합니다: data = GetMapData(id)
-L003150 |                 var data = GetMapData(id); ⟦EOL⟧
-// 해설 L3151: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsStageProtectWindowSimulationSignal(data) / 조건에 따라 분기합니다: if (!IsStageProtectWindowSimulationSignal(data))
-L003151 |                 if (!IsStageProtectWindowSimulationSignal(data)) ⟦EOL⟧
-// 해설 L3152: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Stage 수신용 Protect Window 항목이 아닙니다: {id}") / 예외를 발생/전달합니다: throw new InvalidOperationException($"Stage 수신용 Protect Window 항목이 아닙니다: {id}");
-L003152 |                     throw new InvalidOperationException($"Stage 수신용 Protect Window 항목이 아닙니다: {id}"); ⟦EOL⟧
-// 해설 L3153: 함수·델리게이트 또는 객체 생성자를 호출합니다: data.Id.Equals(StageProtectWindowCountId, StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var isCount = data.Id.Equals(StageProtectWindowCountId, StringComparison.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: isCount = data.Id.Equals(StageProtectWindowCountId, StringComparison.OrdinalIgnoreCase)
-L003153 |                 var isCount = data.Id.Equals(StageProtectWindowCountId, StringComparison.OrdinalIgnoreCase); ⟦EOL⟧
-// 해설 L3154: 조건에 따라 결과식을 선택합니다: isCount ? value is < 0 or > ushort.MaxValue : value is not (0 or 1) / 조건에 따라 분기합니다: if (isCount ? value is < 0 or > ushort.MaxValue : value is not (0 or 1))
-L003154 |                 if (isCount ? value is < 0 or > ushort.MaxValue : value is not (0 or 1)) ⟦EOL⟧
-// 해설 L3155: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(value), isCount ? "Tray Count 원시값은 0~65535의 정수여야 합니다." : "교체완료 신호는 0 또는 1이어야 합니다.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(value) / 조건에 따라 결과식을 선택합니다: isCount ? "Tray Count 원시값은 0~65535의 정수여야 합니다." : "교체완료 신호는 0 또는 1이어야 합니다." / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(value), isCount ? "Tray Count 원시값은 0~65535의 정수여야 합니다." : "교체완료 신호는 0 또는 1이어야 합니다.");
-L003155 |                     throw new ArgumentOutOfRangeException(nameof(value), isCount ? "Tray Count 원시값은 0~65535의 정수여야 합니다." : "교체완료 신호는 0 또는 1이어야 합니다."); ⟦EOL⟧
-// 해설 L3156: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSimulation(GetInterfaceData(data)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetInterfaceData(data) / 조건에 따라 분기합니다: if (!IsSimulation(GetInterfaceData(data)))
-L003156 |                 if (!IsSimulation(GetInterfaceData(data))) ⟦EOL⟧
-// 해설 L3157: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다.");
-L003157 |                     throw new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다."); ⟦EOL⟧
-// 해설 L3158: 함수·델리게이트 또는 객체 생성자를 호출합니다: WriteSimulationValue(data, isCount ? value * data.ReadScale : value) / 조건에 따라 결과식을 선택합니다: isCount ? value * data.ReadScale : value
-L003158 |                 WriteSimulationValue(data, isCount ? value * data.ReadScale : value); ⟦EOL⟧
-// 해설 L3159: 함수·델리게이트 또는 객체 생성자를 호출합니다: _pollBlockById.TryGetValue(NormalizeId(id), out var block) / 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeId(id) / 조건에 따라 분기합니다: if (_pollBlockById.TryGetValue(NormalizeId(id), out var block))
-L003159 |                 if (_pollBlockById.TryGetValue(NormalizeId(id), out var block)) ⟦EOL⟧
-// 해설 L3160: 값을 대상에 대입합니다: block.NextReadAt = DateTimeOffset.MinValue
-L003160 |                     block.NextReadAt = DateTimeOffset.MinValue; ⟦EOL⟧
-// 해설 L3161: 구문 블록 경계입니다 · 소속 SetStageProtectWindowSimulationValue.
-L003161 |             } ⟦EOL⟧
-// 해설 L3162: 구문 블록 경계입니다 · 소속 SetStageProtectWindowSimulationValue.
-L003162 |         } ⟦EOL⟧
-L003163 |  ⟦EOL⟧
-// 해설 L3164: 함수·델리게이트 또는 객체 생성자를 호출합니다: data.Id.StartsWith("HANDSHAKE_STG_", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(data.ReadScale)
-L003164 |         public static bool IsStageSimulationSignal(ST_MELSEC_MAP_DATA data) => data.Use && data.Id.StartsWith("HANDSHAKE_STG_", StringComparison.OrdinalIgnoreCase) && data.Direction == EN_MELSEC_DIRECTION.In && data.Access != EN_MELSEC_ACCESS.Write && data.DataType == EN_MELSEC_DATA_TYPE.DWord && data.Length == 2 && double.IsFinite(data.ReadScale) && data.ReadScale > 0; ⟦EOL⟧
-// 해설 L3165: 함수·델리게이트 또는 객체 생성자를 호출합니다: data.Id.Equals("SDC_DO_ALIGN_STATUS", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: data.Id.Equals("SDC_DO_ALIGN_COMPLETE", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: data.Id.Equals(StageAlignBusyWordId, StringComparison.OrdinalIgnoreCase)
-L003165 |         public static bool IsStageAlignSimulationSignal(ST_MELSEC_MAP_DATA data) => data.Use && (data.Id.Equals("SDC_DO_ALIGN_STATUS", StringComparison.OrdinalIgnoreCase) || data.Id.Equals("SDC_DO_ALIGN_COMPLETE", StringComparison.OrdinalIgnoreCase) || data.Id.Equals(StageAlignBusyWordId, StringComparison.OrdinalIgnoreCase)) && data.Direction == EN_MELSEC_DIRECTION.In && data.Access != EN_MELSEC_ACCESS.Write && data.DataType == EN_MELSEC_DATA_TYPE.Word && data.Length == 1; ⟦EOL⟧
-// 해설 L3166: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003166 |         /// <summary>Writes a Stage-owned Align raw Word into simulation memory, never to a PLC.</summary> ⟦EOL⟧
-// 해설 L3167: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.SetStageAlignSimulationValue(string, int)
-L003167 |         public void SetStageAlignSimulationValue(string id, int rawValue) ⟦EOL⟧
-// 해설 L3168: 구문 블록 경계입니다 · 소속 SetStageAlignSimulationValue.
-L003168 |         { ⟦EOL⟧
-// 해설 L3169: 조건에 따라 분기합니다: if (rawValue is < 0 or > ushort.MaxValue)
-L003169 |             if (rawValue is < 0 or > ushort.MaxValue) ⟦EOL⟧
-// 해설 L3170: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(rawValue), "1 WORD 원시값은 0~65535의 정수여야 합니다.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(rawValue) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(rawValue), "1 WORD 원시값은 0~65535의 정수여야 합니다.");
-L003170 |                 throw new ArgumentOutOfRangeException(nameof(rawValue), "1 WORD 원시값은 0~65535의 정수여야 합니다."); ⟦EOL⟧
-// 해설 L3171: 공유 상태의 임계 구역에 진입합니다: lock (_pollLock)
-L003171 |             lock (_pollLock) ⟦EOL⟧
-// 해설 L3172: 구문 블록 경계입니다 · 소속 SetStageAlignSimulationValue.
-L003172 |             { ⟦EOL⟧
-// 해설 L3173: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMapData(id) / 지역 변수를 선언합니다: var data = GetMapData(id); / 변수의 초기값을 지정합니다: data = GetMapData(id)
-L003173 |                 var data = GetMapData(id); ⟦EOL⟧
-// 해설 L3174: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsStageAlignSimulationSignal(data) / 조건에 따라 분기합니다: if (!IsStageAlignSimulationSignal(data))
-L003174 |                 if (!IsStageAlignSimulationSignal(data)) ⟦EOL⟧
-// 해설 L3175: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Stage 수신용 ALIGN 신호가 아닙니다: {id}") / 예외를 발생/전달합니다: throw new InvalidOperationException($"Stage 수신용 ALIGN 신호가 아닙니다: {id}");
-L003175 |                     throw new InvalidOperationException($"Stage 수신용 ALIGN 신호가 아닙니다: {id}"); ⟦EOL⟧
-// 해설 L3176: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSimulation(GetInterfaceData(data)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetInterfaceData(data) / 조건에 따라 분기합니다: if (!IsSimulation(GetInterfaceData(data)))
-L003176 |                 if (!IsSimulation(GetInterfaceData(data))) ⟦EOL⟧
-// 해설 L3177: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다.");
-L003177 |                     throw new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다."); ⟦EOL⟧
-// 해설 L3178: 함수·델리게이트 또는 객체 생성자를 호출합니다: WriteSimulationValue(data, rawValue * data.ReadScale)
-L003178 |                 WriteSimulationValue(data, rawValue * data.ReadScale); ⟦EOL⟧
-// 해설 L3179: 함수·델리게이트 또는 객체 생성자를 호출합니다: _pollBlockById.TryGetValue(NormalizeId(id), out var block) / 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeId(id) / 조건에 따라 분기합니다: if (_pollBlockById.TryGetValue(NormalizeId(id), out var block))
-L003179 |                 if (_pollBlockById.TryGetValue(NormalizeId(id), out var block)) ⟦EOL⟧
-// 해설 L3180: 값을 대상에 대입합니다: block.NextReadAt = DateTimeOffset.MinValue
-L003180 |                     block.NextReadAt = DateTimeOffset.MinValue; ⟦EOL⟧
-// 해설 L3181: 구문 블록 경계입니다 · 소속 SetStageAlignSimulationValue.
-L003181 |             } ⟦EOL⟧
-// 해설 L3182: 구문 블록 경계입니다 · 소속 SetStageAlignSimulationValue.
-L003182 |         } ⟦EOL⟧
-L003183 |  ⟦EOL⟧
-// 해설 L3184: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003184 |         /// <summary>Stage 소유 입력을 Simulation 메모리에만 주입한다.</summary> ⟦EOL⟧
-// 해설 L3185: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.SetStageSimulationSignal(string, bool)
-L003185 |         public void SetStageSimulationSignal(string id, bool on) ⟦EOL⟧
-// 해설 L3186: 구문 블록 경계입니다 · 소속 SetStageSimulationSignal.
-L003186 |         { ⟦EOL⟧
-// 해설 L3187: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003187 |             // @시뮬 [MELSEC] Stage입력 - Native PLC Write 없이 Simulation 메모리만 바꾸고 공통 Poller가 정상 입력처럼 읽는다. ⟦EOL⟧
-// 해설 L3188: 공유 상태의 임계 구역에 진입합니다: lock (_pollLock)
-L003188 |             lock (_pollLock) ⟦EOL⟧
-// 해설 L3189: 구문 블록 경계입니다 · 소속 SetStageSimulationSignal.
-L003189 |             { ⟦EOL⟧
-// 해설 L3190: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMapData(id) / 지역 변수를 선언합니다: var data = GetMapData(id); / 변수의 초기값을 지정합니다: data = GetMapData(id)
-L003190 |                 var data = GetMapData(id); ⟦EOL⟧
-// 해설 L3191: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsStageSimulationSignal(data) / 조건에 따라 분기합니다: if (!IsStageSimulationSignal(data))
-L003191 |                 if (!IsStageSimulationSignal(data)) ⟦EOL⟧
-// 해설 L3192: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Stage 수신용 핸드셰이크 신호가 아닙니다: {id}") / 예외를 발생/전달합니다: throw new InvalidOperationException($"Stage 수신용 핸드셰이크 신호가 아닙니다: {id}");
-L003192 |                     throw new InvalidOperationException($"Stage 수신용 핸드셰이크 신호가 아닙니다: {id}"); ⟦EOL⟧
-// 해설 L3193: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSimulation(GetInterfaceData(data)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetInterfaceData(data) / 조건에 따라 분기합니다: if (!IsSimulation(GetInterfaceData(data)))
-L003193 |                 if (!IsSimulation(GetInterfaceData(data))) ⟦EOL⟧
-// 해설 L3194: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다.");
-L003194 |                     throw new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다."); ⟦EOL⟧
-// 해설 L3195: 함수·델리게이트 또는 객체 생성자를 호출합니다: WriteSimulationValue(data, on ? 1 : 0) / 조건에 따라 결과식을 선택합니다: on ? 1 : 0
-L003195 |                 WriteSimulationValue(data, on ? 1 : 0); ⟦EOL⟧
-// 해설 L3196: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSimulationOnlyRoute(data) / 함수·델리게이트 또는 객체 생성자를 호출합니다: PublishSimulationInput(data) / 조건에 따라 분기합니다: if (IsSimulationOnlyRoute(data))
-L003196 |                 if (IsSimulationOnlyRoute(data)) PublishSimulationInput(data); ⟦EOL⟧
-// 해설 L3197: 함수·델리게이트 또는 객체 생성자를 호출합니다: _pollBlockById.TryGetValue(NormalizeId(id), out var block) / 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeId(id) / 조건에 따라 분기합니다: if (_pollBlockById.TryGetValue(NormalizeId(id), out var block))
-L003197 |                 if (_pollBlockById.TryGetValue(NormalizeId(id), out var block)) ⟦EOL⟧
-// 해설 L3198: 값을 대상에 대입합니다: block.NextReadAt = DateTimeOffset.MinValue
-L003198 |                     block.NextReadAt = DateTimeOffset.MinValue; ⟦EOL⟧
-// 해설 L3199: 구문 블록 경계입니다 · 소속 SetStageSimulationSignal.
-L003199 |             } ⟦EOL⟧
-// 해설 L3200: 구문 블록 경계입니다 · 소속 SetStageSimulationSignal.
-L003200 |         } ⟦EOL⟧
-// 해설 L3201: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endregion
-L003201 | #endregion ⟦EOL⟧
-// 해설 L3202: 구문 블록 경계입니다.
-L003202 |     } ⟦EOL⟧
-L003203 |  ⟦EOL⟧
-// 해설 L3204: 타입의 구조/상속 선언입니다: public enum EN_MELSEC_DATA_TYPE
-L003204 |     public enum EN_MELSEC_DATA_TYPE ⟦EOL⟧
-// 해설 L3205: 구문 블록 경계입니다.
-L003205 |     { ⟦EOL⟧
-// 해설 L3206: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_DATA_TYPE.Bit
-L003206 |         Bit, ⟦EOL⟧
-// 해설 L3207: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_DATA_TYPE.Word
-L003207 |         Word, ⟦EOL⟧
-// 해설 L3208: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_DATA_TYPE.DWord
-L003208 |         DWord, ⟦EOL⟧
-// 해설 L3209: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003209 |         // DOUBLE is the existing map name for a scaled signed Int32 occupying two words. ⟦EOL⟧
-// 해설 L3210: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003210 |         // All numeric APIs/snapshots expose READ_SCALE-adjusted values and apply WRITE_SCALE on writes. ⟦EOL⟧
-// 해설 L3211: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_DATA_TYPE.Double
-L003211 |         Double, ⟦EOL⟧
-// 해설 L3212: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_DATA_TYPE.Float
-L003212 |         Float, ⟦EOL⟧
-// 해설 L3213: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_DATA_TYPE.String
-L003213 |         String ⟦EOL⟧
-// 해설 L3214: 구문 블록 경계입니다.
-L003214 |     } ⟦EOL⟧
-L003215 |  ⟦EOL⟧
-// 해설 L3216: 타입의 구조/상속 선언입니다: public enum EN_MELSEC_DIRECTION
-L003216 |     public enum EN_MELSEC_DIRECTION ⟦EOL⟧
-// 해설 L3217: 구문 블록 경계입니다.
-L003217 |     { ⟦EOL⟧
-// 해설 L3218: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_DIRECTION.In
-L003218 |         In, ⟦EOL⟧
-// 해설 L3219: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_DIRECTION.Out
-L003219 |         Out, ⟦EOL⟧
-// 해설 L3220: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_DIRECTION.InOut
-L003220 |         InOut ⟦EOL⟧
-// 해설 L3221: 구문 블록 경계입니다.
-L003221 |     } ⟦EOL⟧
-L003222 |  ⟦EOL⟧
-// 해설 L3223: 타입의 구조/상속 선언입니다: public enum EN_MELSEC_ACCESS
-L003223 |     public enum EN_MELSEC_ACCESS ⟦EOL⟧
-// 해설 L3224: 구문 블록 경계입니다.
-L003224 |     { ⟦EOL⟧
-// 해설 L3225: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_ACCESS.Read
-L003225 |         Read, ⟦EOL⟧
-// 해설 L3226: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_ACCESS.Write
-L003226 |         Write, ⟦EOL⟧
-// 해설 L3227: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_ACCESS.ReadWrite
-L003227 |         ReadWrite ⟦EOL⟧
-// 해설 L3228: 구문 블록 경계입니다.
-L003228 |     } ⟦EOL⟧
-L003229 |  ⟦EOL⟧
-// 해설 L3230: 타입의 구조/상속 선언입니다: public enum EN_MELSEC_PROCESS
-L003230 |     public enum EN_MELSEC_PROCESS ⟦EOL⟧
-// 해설 L3231: 구문 블록 경계입니다.
-L003231 |     { ⟦EOL⟧
-// 해설 L3232: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_PROCESS.Ready
-L003232 |         Ready, ⟦EOL⟧
-// 해설 L3233: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_PROCESS.PrepareWrite
-L003233 |         PrepareWrite, ⟦EOL⟧
-// 해설 L3234: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_PROCESS.Write
-L003234 |         Write, ⟦EOL⟧
-// 해설 L3235: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_PROCESS.WaitReadback
-L003235 |         WaitReadback, ⟦EOL⟧
-// 해설 L3236: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_PROCESS.RetryWrite
-L003236 |         RetryWrite, ⟦EOL⟧
-// 해설 L3237: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_PROCESS.CommunicationError
-L003237 |         CommunicationError, ⟦EOL⟧
-// 해설 L3238: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_PROCESS.Close
-L003238 |         Close ⟦EOL⟧
-// 해설 L3239: 구문 블록 경계입니다.
-L003239 |     } ⟦EOL⟧
-L003240 |  ⟦EOL⟧
-// 해설 L3241: 타입의 구조/상속 선언입니다: public enum EN_MELSEC_WRITE_RESULT
-L003241 |     public enum EN_MELSEC_WRITE_RESULT ⟦EOL⟧
-// 해설 L3242: 구문 블록 경계입니다.
-L003242 |     { ⟦EOL⟧
-// 해설 L3243: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.None
-L003243 |         None, ⟦EOL⟧
-// 해설 L3244: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.Queued
-L003244 |         Queued, ⟦EOL⟧
-// 해설 L3245: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.Writing
-L003245 |         Writing, ⟦EOL⟧
-// 해설 L3246: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.WriteSuccess
-L003246 |         WriteSuccess, ⟦EOL⟧
-// 해설 L3247: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.WaitReadback
-L003247 |         WaitReadback, ⟦EOL⟧
-// 해설 L3248: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.Confirmed
-L003248 |         Confirmed, ⟦EOL⟧
-// 해설 L3249: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.Timeout
-L003249 |         Timeout, ⟦EOL⟧
-// 해설 L3250: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.CommunicationError
-L003250 |         CommunicationError, ⟦EOL⟧
-// 해설 L3251: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.InvalidParameter
-L003251 |         InvalidParameter, ⟦EOL⟧
-// 해설 L3252: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.Cancelled
-L003252 |         Cancelled ⟦EOL⟧
-// 해설 L3253: 구문 블록 경계입니다.
-L003253 |     } ⟦EOL⟧
-L003254 |  ⟦EOL⟧
-// 해설 L3255: 타입의 구조/상속 선언입니다: public enum EN_MELSEC_SIMULATION_READBACK
-L003255 |     public enum EN_MELSEC_SIMULATION_READBACK ⟦EOL⟧
-// 해설 L3256: 구문 블록 경계입니다.
-L003256 |     { ⟦EOL⟧
-// 해설 L3257: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK.AutoEcho
-L003257 |         AutoEcho, ⟦EOL⟧
-// 해설 L3258: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK.HoldValue
-L003258 |         HoldValue, ⟦EOL⟧
-// 해설 L3259: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK.FailFirstAttempt
-L003259 |         FailFirstAttempt, ⟦EOL⟧
-// 해설 L3260: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK.CommunicationError
-L003260 |         CommunicationError ⟦EOL⟧
+L003125 |         { ⟦EOL⟧
+// 해설 L3126: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003126 |             // Called with _pollLock held. This is injected input, not an actual driver read cycle. ⟦EOL⟧
+// 해설 L3127: 함수·델리게이트 또는 객체 생성자를 호출합니다: WordsToInt32(ReadSimulationWords(row.DeviceNo, ParseAddress(row.Address), 2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadSimulationWords(row.DeviceNo, ParseAddress(row.Address), 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseAddress(row.Address) / 지역 변수를 선언합니다: var raw = WordsToInt32(ReadSimulationWords(row.DeviceNo, ParseAddress(row.Address), 2)); / 변수의 초기값을 지정합니다: raw = WordsToInt32(ReadSimulationWords(row.DeviceNo, ParseAddress(row.Address), 2))
+L003127 |             var raw = WordsToInt32(ReadSimulationWords(row.DeviceNo, ParseAddress(row.Address), 2)); ⟦EOL⟧
+// 해설 L3128: 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeId(row.Id) / 지역 변수를 선언합니다: var key = NormalizeId(row.Id); / 변수의 초기값을 지정합니다: key = NormalizeId(row.Id)
+L003128 |             var key = NormalizeId(row.Id); ⟦EOL⟧
+// 해설 L3129: 값을 대상에 대입합니다: _cachedValues[key] = new(key, raw * row.ReadScale, EN_MELSEC_CACHE_STATE.Valid, DateTimeOffset.UtcNow, 0, "") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(key, raw * row.ReadScale, EN_MELSEC_CACHE_STATE.Valid, DateTimeOffset.UtcNow, 0, "")
+L003129 |             _cachedValues[key] = new(key, raw * row.ReadScale, EN_MELSEC_CACHE_STATE.Valid, DateTimeOffset.UtcNow, 0, ""); ⟦EOL⟧
+// 해설 L3130: 구문 블록 경계입니다 · 소속 PublishSimulationInput.
+L003130 |         } ⟦EOL⟧
+L003131 |  ⟦EOL⟧
+// 해설 L3132: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsStageSimulationSignal(data)
+L003132 |         public static bool IsStageFlowSimulationSignal(ST_MELSEC_MAP_DATA data) => data.Use && data.Direction == EN_MELSEC_DIRECTION.In && data.Access != EN_MELSEC_ACCESS.Write && data.DataType == EN_MELSEC_DATA_TYPE.DWord && data.Length == 2 && (IsStageSimulationSignal(data) || data.Id is "IPS_REVIEW_CONTROL_MODE_X" or "IPS_REVIEW_CONTROL_MODE_Y" or "IPS_IOF_READ_COMPLETE" or "IPS_IOF_BUFFER_RUN_COMPLETE"); ⟦EOL⟧
+// 해설 L3133: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.SetStageFlowSimulationValue(string, int)
+L003133 |         public void SetStageFlowSimulationValue(string id, int value) ⟦EOL⟧
+// 해설 L3134: 구문 블록 경계입니다 · 소속 SetStageFlowSimulationValue.
+L003134 |         { ⟦EOL⟧
+// 해설 L3135: 공유 상태의 임계 구역에 진입합니다: lock (_pollLock)
+L003135 |             lock (_pollLock) ⟦EOL⟧
+// 해설 L3136: 구문 블록 경계입니다 · 소속 SetStageFlowSimulationValue.
+L003136 |             { ⟦EOL⟧
+// 해설 L3137: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMapData(id) / 지역 변수를 선언합니다: var data = GetMapData(id); / 변수의 초기값을 지정합니다: data = GetMapData(id)
+L003137 |                 var data = GetMapData(id); ⟦EOL⟧
+// 해설 L3138: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsStageFlowSimulationSignal(data) / 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSimulation(GetInterfaceData(data)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetInterfaceData(data) / 조건에 따라 분기합니다: if (!IsStageFlowSimulationSignal(data) || !IsSimulation(GetInterfaceData(data)))
+L003138 |                 if (!IsStageFlowSimulationSignal(data) || !IsSimulation(GetInterfaceData(data))) ⟦EOL⟧
+// 해설 L3139: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("MELSEC Simulation의 Stage Move / IOF 수신 항목만 변경할 수 있습니다: " + id) / 예외를 발생/전달합니다: throw new InvalidOperationException("MELSEC Simulation의 Stage Move / IOF 수신 항목만 변경할 수 있습니다: " + id);
+L003139 |                     throw new InvalidOperationException("MELSEC Simulation의 Stage Move / IOF 수신 항목만 변경할 수 있습니다: " + id); ⟦EOL⟧
+// 해설 L3140: 조건에 따라 분기합니다: if (value is not (0 or 1))
+L003140 |                 if (value is not (0 or 1)) ⟦EOL⟧
+// 해설 L3141: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(value)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(value) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(value));
+L003141 |                     throw new ArgumentOutOfRangeException(nameof(value)); ⟦EOL⟧
+// 해설 L3142: 함수·델리게이트 또는 객체 생성자를 호출합니다: WriteSimulationValue(data, value)
+L003142 |                 WriteSimulationValue(data, value); ⟦EOL⟧
+// 해설 L3143: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSimulationOnlyRoute(data) / 함수·델리게이트 또는 객체 생성자를 호출합니다: PublishSimulationInput(data) / 조건에 따라 분기합니다: if (IsSimulationOnlyRoute(data))
+L003143 |                 if (IsSimulationOnlyRoute(data)) PublishSimulationInput(data); ⟦EOL⟧
+// 해설 L3144: 함수·델리게이트 또는 객체 생성자를 호출합니다: _pollBlockById.TryGetValue(NormalizeId(id), out var block) / 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeId(id) / 조건에 따라 분기합니다: if (_pollBlockById.TryGetValue(NormalizeId(id), out var block))
+L003144 |                 if (_pollBlockById.TryGetValue(NormalizeId(id), out var block)) ⟦EOL⟧
+// 해설 L3145: 값을 대상에 대입합니다: block.NextReadAt = DateTimeOffset.MinValue
+L003145 |                     block.NextReadAt = DateTimeOffset.MinValue; ⟦EOL⟧
+// 해설 L3146: 구문 블록 경계입니다 · 소속 SetStageFlowSimulationValue.
+L003146 |             } ⟦EOL⟧
+// 해설 L3147: 구문 블록 경계입니다 · 소속 SetStageFlowSimulationValue.
+L003147 |         } ⟦EOL⟧
+L003148 |  ⟦EOL⟧
+// 해설 L3149: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(data.ReadScale) / 함수·델리게이트 또는 객체 생성자를 호출합니다: data.Id.Equals(StageProtectWindowCountId, StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: data.Id.Equals(StageProtectWindowCompleteId, StringComparison.OrdinalIgnoreCase)
+L003149 |         public static bool IsStageProtectWindowSimulationSignal(ST_MELSEC_MAP_DATA data) => data.Use && data.Direction == EN_MELSEC_DIRECTION.In && data.Access != EN_MELSEC_ACCESS.Write && double.IsFinite(data.ReadScale) && data.ReadScale > 0 && ((data.Id.Equals(StageProtectWindowCountId, StringComparison.OrdinalIgnoreCase) && data.DataType == EN_MELSEC_DATA_TYPE.Word && data.Length == 1) || (data.Id.Equals(StageProtectWindowCompleteId, StringComparison.OrdinalIgnoreCase) && data.DataType == EN_MELSEC_DATA_TYPE.DWord && data.Length == 2)); ⟦EOL⟧
+// 해설 L3150: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003150 |         /// <summary>Stage-owned Tray Count / completion input in simulation memory only.</summary> ⟦EOL⟧
+// 해설 L3151: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.SetStageProtectWindowSimulationValue(string, int)
+L003151 |         public void SetStageProtectWindowSimulationValue(string id, int value) ⟦EOL⟧
+// 해설 L3152: 구문 블록 경계입니다 · 소속 SetStageProtectWindowSimulationValue.
+L003152 |         { ⟦EOL⟧
+// 해설 L3153: 공유 상태의 임계 구역에 진입합니다: lock (_pollLock)
+L003153 |             lock (_pollLock) ⟦EOL⟧
+// 해설 L3154: 구문 블록 경계입니다 · 소속 SetStageProtectWindowSimulationValue.
+L003154 |             { ⟦EOL⟧
+// 해설 L3155: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMapData(id) / 지역 변수를 선언합니다: var data = GetMapData(id); / 변수의 초기값을 지정합니다: data = GetMapData(id)
+L003155 |                 var data = GetMapData(id); ⟦EOL⟧
+// 해설 L3156: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsStageProtectWindowSimulationSignal(data) / 조건에 따라 분기합니다: if (!IsStageProtectWindowSimulationSignal(data))
+L003156 |                 if (!IsStageProtectWindowSimulationSignal(data)) ⟦EOL⟧
+// 해설 L3157: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Stage 수신용 Protect Window 항목이 아닙니다: {id}") / 예외를 발생/전달합니다: throw new InvalidOperationException($"Stage 수신용 Protect Window 항목이 아닙니다: {id}");
+L003157 |                     throw new InvalidOperationException($"Stage 수신용 Protect Window 항목이 아닙니다: {id}"); ⟦EOL⟧
+// 해설 L3158: 함수·델리게이트 또는 객체 생성자를 호출합니다: data.Id.Equals(StageProtectWindowCountId, StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var isCount = data.Id.Equals(StageProtectWindowCountId, StringComparison.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: isCount = data.Id.Equals(StageProtectWindowCountId, StringComparison.OrdinalIgnoreCase)
+L003158 |                 var isCount = data.Id.Equals(StageProtectWindowCountId, StringComparison.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L3159: 조건에 따라 결과식을 선택합니다: isCount ? value is < 0 or > ushort.MaxValue : value is not (0 or 1) / 조건에 따라 분기합니다: if (isCount ? value is < 0 or > ushort.MaxValue : value is not (0 or 1))
+L003159 |                 if (isCount ? value is < 0 or > ushort.MaxValue : value is not (0 or 1)) ⟦EOL⟧
+// 해설 L3160: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(value), isCount ? "Tray Count 원시값은 0~65535의 정수여야 합니다." : "교체완료 신호는 0 또는 1이어야 합니다.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(value) / 조건에 따라 결과식을 선택합니다: isCount ? "Tray Count 원시값은 0~65535의 정수여야 합니다." : "교체완료 신호는 0 또는 1이어야 합니다." / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(value), isCount ? "Tray Count 원시값은 0~65535의 정수여야 합니다." : "교체완료 신호는 0 또는 1이어야 합니다.");
+L003160 |                     throw new ArgumentOutOfRangeException(nameof(value), isCount ? "Tray Count 원시값은 0~65535의 정수여야 합니다." : "교체완료 신호는 0 또는 1이어야 합니다."); ⟦EOL⟧
+// 해설 L3161: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSimulation(GetInterfaceData(data)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetInterfaceData(data) / 조건에 따라 분기합니다: if (!IsSimulation(GetInterfaceData(data)))
+L003161 |                 if (!IsSimulation(GetInterfaceData(data))) ⟦EOL⟧
+// 해설 L3162: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다.");
+L003162 |                     throw new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다."); ⟦EOL⟧
+// 해설 L3163: 함수·델리게이트 또는 객체 생성자를 호출합니다: WriteSimulationValue(data, isCount ? value * data.ReadScale : value) / 조건에 따라 결과식을 선택합니다: isCount ? value * data.ReadScale : value
+L003163 |                 WriteSimulationValue(data, isCount ? value * data.ReadScale : value); ⟦EOL⟧
+// 해설 L3164: 함수·델리게이트 또는 객체 생성자를 호출합니다: _pollBlockById.TryGetValue(NormalizeId(id), out var block) / 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeId(id) / 조건에 따라 분기합니다: if (_pollBlockById.TryGetValue(NormalizeId(id), out var block))
+L003164 |                 if (_pollBlockById.TryGetValue(NormalizeId(id), out var block)) ⟦EOL⟧
+// 해설 L3165: 값을 대상에 대입합니다: block.NextReadAt = DateTimeOffset.MinValue
+L003165 |                     block.NextReadAt = DateTimeOffset.MinValue; ⟦EOL⟧
+// 해설 L3166: 구문 블록 경계입니다 · 소속 SetStageProtectWindowSimulationValue.
+L003166 |             } ⟦EOL⟧
+// 해설 L3167: 구문 블록 경계입니다 · 소속 SetStageProtectWindowSimulationValue.
+L003167 |         } ⟦EOL⟧
+L003168 |  ⟦EOL⟧
+// 해설 L3169: 함수·델리게이트 또는 객체 생성자를 호출합니다: data.Id.StartsWith("HANDSHAKE_STG_", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(data.ReadScale)
+L003169 |         public static bool IsStageSimulationSignal(ST_MELSEC_MAP_DATA data) => data.Use && data.Id.StartsWith("HANDSHAKE_STG_", StringComparison.OrdinalIgnoreCase) && data.Direction == EN_MELSEC_DIRECTION.In && data.Access != EN_MELSEC_ACCESS.Write && data.DataType == EN_MELSEC_DATA_TYPE.DWord && data.Length == 2 && double.IsFinite(data.ReadScale) && data.ReadScale > 0; ⟦EOL⟧
+// 해설 L3170: 함수·델리게이트 또는 객체 생성자를 호출합니다: data.Id.Equals("SDC_DO_ALIGN_STATUS", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: data.Id.Equals("SDC_DO_ALIGN_COMPLETE", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: data.Id.Equals(StageAlignBusyWordId, StringComparison.OrdinalIgnoreCase)
+L003170 |         public static bool IsStageAlignSimulationSignal(ST_MELSEC_MAP_DATA data) => data.Use && (data.Id.Equals("SDC_DO_ALIGN_STATUS", StringComparison.OrdinalIgnoreCase) || data.Id.Equals("SDC_DO_ALIGN_COMPLETE", StringComparison.OrdinalIgnoreCase) || data.Id.Equals(StageAlignBusyWordId, StringComparison.OrdinalIgnoreCase)) && data.Direction == EN_MELSEC_DIRECTION.In && data.Access != EN_MELSEC_ACCESS.Write && data.DataType == EN_MELSEC_DATA_TYPE.Word && data.Length == 1; ⟦EOL⟧
+// 해설 L3171: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003171 |         /// <summary>Writes a Stage-owned Align raw Word into simulation memory, never to a PLC.</summary> ⟦EOL⟧
+// 해설 L3172: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.SetStageAlignSimulationValue(string, int)
+L003172 |         public void SetStageAlignSimulationValue(string id, int rawValue) ⟦EOL⟧
+// 해설 L3173: 구문 블록 경계입니다 · 소속 SetStageAlignSimulationValue.
+L003173 |         { ⟦EOL⟧
+// 해설 L3174: 조건에 따라 분기합니다: if (rawValue is < 0 or > ushort.MaxValue)
+L003174 |             if (rawValue is < 0 or > ushort.MaxValue) ⟦EOL⟧
+// 해설 L3175: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(rawValue), "1 WORD 원시값은 0~65535의 정수여야 합니다.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(rawValue) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(rawValue), "1 WORD 원시값은 0~65535의 정수여야 합니다.");
+L003175 |                 throw new ArgumentOutOfRangeException(nameof(rawValue), "1 WORD 원시값은 0~65535의 정수여야 합니다."); ⟦EOL⟧
+// 해설 L3176: 공유 상태의 임계 구역에 진입합니다: lock (_pollLock)
+L003176 |             lock (_pollLock) ⟦EOL⟧
+// 해설 L3177: 구문 블록 경계입니다 · 소속 SetStageAlignSimulationValue.
+L003177 |             { ⟦EOL⟧
+// 해설 L3178: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMapData(id) / 지역 변수를 선언합니다: var data = GetMapData(id); / 변수의 초기값을 지정합니다: data = GetMapData(id)
+L003178 |                 var data = GetMapData(id); ⟦EOL⟧
+// 해설 L3179: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsStageAlignSimulationSignal(data) / 조건에 따라 분기합니다: if (!IsStageAlignSimulationSignal(data))
+L003179 |                 if (!IsStageAlignSimulationSignal(data)) ⟦EOL⟧
+// 해설 L3180: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Stage 수신용 ALIGN 신호가 아닙니다: {id}") / 예외를 발생/전달합니다: throw new InvalidOperationException($"Stage 수신용 ALIGN 신호가 아닙니다: {id}");
+L003180 |                     throw new InvalidOperationException($"Stage 수신용 ALIGN 신호가 아닙니다: {id}"); ⟦EOL⟧
+// 해설 L3181: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSimulation(GetInterfaceData(data)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetInterfaceData(data) / 조건에 따라 분기합니다: if (!IsSimulation(GetInterfaceData(data)))
+L003181 |                 if (!IsSimulation(GetInterfaceData(data))) ⟦EOL⟧
+// 해설 L3182: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다.");
+L003182 |                     throw new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다."); ⟦EOL⟧
+// 해설 L3183: 함수·델리게이트 또는 객체 생성자를 호출합니다: WriteSimulationValue(data, rawValue * data.ReadScale)
+L003183 |                 WriteSimulationValue(data, rawValue * data.ReadScale); ⟦EOL⟧
+// 해설 L3184: 함수·델리게이트 또는 객체 생성자를 호출합니다: _pollBlockById.TryGetValue(NormalizeId(id), out var block) / 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeId(id) / 조건에 따라 분기합니다: if (_pollBlockById.TryGetValue(NormalizeId(id), out var block))
+L003184 |                 if (_pollBlockById.TryGetValue(NormalizeId(id), out var block)) ⟦EOL⟧
+// 해설 L3185: 값을 대상에 대입합니다: block.NextReadAt = DateTimeOffset.MinValue
+L003185 |                     block.NextReadAt = DateTimeOffset.MinValue; ⟦EOL⟧
+// 해설 L3186: 구문 블록 경계입니다 · 소속 SetStageAlignSimulationValue.
+L003186 |             } ⟦EOL⟧
+// 해설 L3187: 구문 블록 경계입니다 · 소속 SetStageAlignSimulationValue.
+L003187 |         } ⟦EOL⟧
+L003188 |  ⟦EOL⟧
+// 해설 L3189: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003189 |         /// <summary>Stage 소유 입력을 Simulation 메모리에만 주입한다.</summary> ⟦EOL⟧
+// 해설 L3190: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Interface.CMelsec.SetStageSimulationSignal(string, bool)
+L003190 |         public void SetStageSimulationSignal(string id, bool on) ⟦EOL⟧
+// 해설 L3191: 구문 블록 경계입니다 · 소속 SetStageSimulationSignal.
+L003191 |         { ⟦EOL⟧
+// 해설 L3192: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003192 |             // @시뮬 [MELSEC] Stage입력 - Native PLC Write 없이 Simulation 메모리만 바꾸고 공통 Poller가 정상 입력처럼 읽는다. ⟦EOL⟧
+// 해설 L3193: 공유 상태의 임계 구역에 진입합니다: lock (_pollLock)
+L003193 |             lock (_pollLock) ⟦EOL⟧
+// 해설 L3194: 구문 블록 경계입니다 · 소속 SetStageSimulationSignal.
+L003194 |             { ⟦EOL⟧
+// 해설 L3195: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMapData(id) / 지역 변수를 선언합니다: var data = GetMapData(id); / 변수의 초기값을 지정합니다: data = GetMapData(id)
+L003195 |                 var data = GetMapData(id); ⟦EOL⟧
+// 해설 L3196: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsStageSimulationSignal(data) / 조건에 따라 분기합니다: if (!IsStageSimulationSignal(data))
+L003196 |                 if (!IsStageSimulationSignal(data)) ⟦EOL⟧
+// 해설 L3197: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Stage 수신용 핸드셰이크 신호가 아닙니다: {id}") / 예외를 발생/전달합니다: throw new InvalidOperationException($"Stage 수신용 핸드셰이크 신호가 아닙니다: {id}");
+L003197 |                     throw new InvalidOperationException($"Stage 수신용 핸드셰이크 신호가 아닙니다: {id}"); ⟦EOL⟧
+// 해설 L3198: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSimulation(GetInterfaceData(data)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetInterfaceData(data) / 조건에 따라 분기합니다: if (!IsSimulation(GetInterfaceData(data)))
+L003198 |                 if (!IsSimulation(GetInterfaceData(data))) ⟦EOL⟧
+// 해설 L3199: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다.");
+L003199 |                     throw new InvalidOperationException($"MELSEC_{data.DeviceNo}가 SIMULATION 상태일 때만 변경할 수 있습니다."); ⟦EOL⟧
+// 해설 L3200: 함수·델리게이트 또는 객체 생성자를 호출합니다: WriteSimulationValue(data, on ? 1 : 0) / 조건에 따라 결과식을 선택합니다: on ? 1 : 0
+L003200 |                 WriteSimulationValue(data, on ? 1 : 0); ⟦EOL⟧
+// 해설 L3201: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSimulationOnlyRoute(data) / 함수·델리게이트 또는 객체 생성자를 호출합니다: PublishSimulationInput(data) / 조건에 따라 분기합니다: if (IsSimulationOnlyRoute(data))
+L003201 |                 if (IsSimulationOnlyRoute(data)) PublishSimulationInput(data); ⟦EOL⟧
+// 해설 L3202: 함수·델리게이트 또는 객체 생성자를 호출합니다: _pollBlockById.TryGetValue(NormalizeId(id), out var block) / 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeId(id) / 조건에 따라 분기합니다: if (_pollBlockById.TryGetValue(NormalizeId(id), out var block))
+L003202 |                 if (_pollBlockById.TryGetValue(NormalizeId(id), out var block)) ⟦EOL⟧
+// 해설 L3203: 값을 대상에 대입합니다: block.NextReadAt = DateTimeOffset.MinValue
+L003203 |                     block.NextReadAt = DateTimeOffset.MinValue; ⟦EOL⟧
+// 해설 L3204: 구문 블록 경계입니다 · 소속 SetStageSimulationSignal.
+L003204 |             } ⟦EOL⟧
+// 해설 L3205: 구문 블록 경계입니다 · 소속 SetStageSimulationSignal.
+L003205 |         } ⟦EOL⟧
+// 해설 L3206: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endregion
+L003206 | #endregion ⟦EOL⟧
+// 해설 L3207: 구문 블록 경계입니다.
+L003207 |     } ⟦EOL⟧
+L003208 |  ⟦EOL⟧
+// 해설 L3209: 타입의 구조/상속 선언입니다: public enum EN_MELSEC_DATA_TYPE
+L003209 |     public enum EN_MELSEC_DATA_TYPE ⟦EOL⟧
+// 해설 L3210: 구문 블록 경계입니다.
+L003210 |     { ⟦EOL⟧
+// 해설 L3211: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_DATA_TYPE.Bit
+L003211 |         Bit, ⟦EOL⟧
+// 해설 L3212: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_DATA_TYPE.Word
+L003212 |         Word, ⟦EOL⟧
+// 해설 L3213: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_DATA_TYPE.DWord
+L003213 |         DWord, ⟦EOL⟧
+// 해설 L3214: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003214 |         // DOUBLE is the existing map name for a scaled signed Int32 occupying two words. ⟦EOL⟧
+// 해설 L3215: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003215 |         // All numeric APIs/snapshots expose READ_SCALE-adjusted values and apply WRITE_SCALE on writes. ⟦EOL⟧
+// 해설 L3216: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_DATA_TYPE.Double
+L003216 |         Double, ⟦EOL⟧
+// 해설 L3217: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_DATA_TYPE.Float
+L003217 |         Float, ⟦EOL⟧
+// 해설 L3218: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_DATA_TYPE.String
+L003218 |         String ⟦EOL⟧
+// 해설 L3219: 구문 블록 경계입니다.
+L003219 |     } ⟦EOL⟧
+L003220 |  ⟦EOL⟧
+// 해설 L3221: 타입의 구조/상속 선언입니다: public enum EN_MELSEC_DIRECTION
+L003221 |     public enum EN_MELSEC_DIRECTION ⟦EOL⟧
+// 해설 L3222: 구문 블록 경계입니다.
+L003222 |     { ⟦EOL⟧
+// 해설 L3223: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_DIRECTION.In
+L003223 |         In, ⟦EOL⟧
+// 해설 L3224: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_DIRECTION.Out
+L003224 |         Out, ⟦EOL⟧
+// 해설 L3225: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_DIRECTION.InOut
+L003225 |         InOut ⟦EOL⟧
+// 해설 L3226: 구문 블록 경계입니다.
+L003226 |     } ⟦EOL⟧
+L003227 |  ⟦EOL⟧
+// 해설 L3228: 타입의 구조/상속 선언입니다: public enum EN_MELSEC_ACCESS
+L003228 |     public enum EN_MELSEC_ACCESS ⟦EOL⟧
+// 해설 L3229: 구문 블록 경계입니다.
+L003229 |     { ⟦EOL⟧
+// 해설 L3230: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_ACCESS.Read
+L003230 |         Read, ⟦EOL⟧
+// 해설 L3231: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_ACCESS.Write
+L003231 |         Write, ⟦EOL⟧
+// 해설 L3232: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_ACCESS.ReadWrite
+L003232 |         ReadWrite ⟦EOL⟧
+// 해설 L3233: 구문 블록 경계입니다.
+L003233 |     } ⟦EOL⟧
+L003234 |  ⟦EOL⟧
+// 해설 L3235: 타입의 구조/상속 선언입니다: public enum EN_MELSEC_PROCESS
+L003235 |     public enum EN_MELSEC_PROCESS ⟦EOL⟧
+// 해설 L3236: 구문 블록 경계입니다.
+L003236 |     { ⟦EOL⟧
+// 해설 L3237: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_PROCESS.Ready
+L003237 |         Ready, ⟦EOL⟧
+// 해설 L3238: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_PROCESS.PrepareWrite
+L003238 |         PrepareWrite, ⟦EOL⟧
+// 해설 L3239: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_PROCESS.Write
+L003239 |         Write, ⟦EOL⟧
+// 해설 L3240: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_PROCESS.WaitReadback
+L003240 |         WaitReadback, ⟦EOL⟧
+// 해설 L3241: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_PROCESS.RetryWrite
+L003241 |         RetryWrite, ⟦EOL⟧
+// 해설 L3242: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_PROCESS.CommunicationError
+L003242 |         CommunicationError, ⟦EOL⟧
+// 해설 L3243: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_PROCESS.Close
+L003243 |         Close ⟦EOL⟧
+// 해설 L3244: 구문 블록 경계입니다.
+L003244 |     } ⟦EOL⟧
+L003245 |  ⟦EOL⟧
+// 해설 L3246: 타입의 구조/상속 선언입니다: public enum EN_MELSEC_WRITE_RESULT
+L003246 |     public enum EN_MELSEC_WRITE_RESULT ⟦EOL⟧
+// 해설 L3247: 구문 블록 경계입니다.
+L003247 |     { ⟦EOL⟧
+// 해설 L3248: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.None
+L003248 |         None, ⟦EOL⟧
+// 해설 L3249: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.Queued
+L003249 |         Queued, ⟦EOL⟧
+// 해설 L3250: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.Writing
+L003250 |         Writing, ⟦EOL⟧
+// 해설 L3251: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.WriteSuccess
+L003251 |         WriteSuccess, ⟦EOL⟧
+// 해설 L3252: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.WaitReadback
+L003252 |         WaitReadback, ⟦EOL⟧
+// 해설 L3253: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.Confirmed
+L003253 |         Confirmed, ⟦EOL⟧
+// 해설 L3254: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.Timeout
+L003254 |         Timeout, ⟦EOL⟧
+// 해설 L3255: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.CommunicationError
+L003255 |         CommunicationError, ⟦EOL⟧
+// 해설 L3256: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.InvalidParameter
+L003256 |         InvalidParameter, ⟦EOL⟧
+// 해설 L3257: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.Cancelled
+L003257 |         Cancelled ⟦EOL⟧
+// 해설 L3258: 구문 블록 경계입니다.
+L003258 |     } ⟦EOL⟧
+L003259 |  ⟦EOL⟧
+// 해설 L3260: 타입의 구조/상속 선언입니다: public enum EN_MELSEC_SIMULATION_READBACK
+L003260 |     public enum EN_MELSEC_SIMULATION_READBACK ⟦EOL⟧
 // 해설 L3261: 구문 블록 경계입니다.
-L003261 |     } ⟦EOL⟧
-L003262 |  ⟦EOL⟧
-// 해설 L3263: 타입의 구조/상속 선언입니다: public sealed record ST_MELSEC_WRITE_STATUS(
-L003263 |     public sealed record ST_MELSEC_WRITE_STATUS( ⟦EOL⟧
-// 해설 L3264: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003264 |         int RequestNo,  ⟦EOL⟧
-// 해설 L3265: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003265 |         string WriteId,  ⟦EOL⟧
-// 해설 L3266: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003266 |         string ReadbackId,  ⟦EOL⟧
-// 해설 L3267: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003267 |         string ExpectedValue,  ⟦EOL⟧
-// 해설 L3268: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003268 |         string ActualValue,  ⟦EOL⟧
+L003261 |     { ⟦EOL⟧
+// 해설 L3262: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK.AutoEcho
+L003262 |         AutoEcho, ⟦EOL⟧
+// 해설 L3263: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK.HoldValue
+L003263 |         HoldValue, ⟦EOL⟧
+// 해설 L3264: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK.FailFirstAttempt
+L003264 |         FailFirstAttempt, ⟦EOL⟧
+// 해설 L3265: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK.CommunicationError
+L003265 |         CommunicationError ⟦EOL⟧
+// 해설 L3266: 구문 블록 경계입니다.
+L003266 |     } ⟦EOL⟧
+L003267 |  ⟦EOL⟧
+// 해설 L3268: 타입의 구조/상속 선언입니다: public sealed record ST_MELSEC_WRITE_STATUS(
+L003268 |     public sealed record ST_MELSEC_WRITE_STATUS( ⟦EOL⟧
 // 해설 L3269: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003269 |         EN_MELSEC_WRITE_RESULT Result,  ⟦EOL⟧
+L003269 |         int RequestNo,  ⟦EOL⟧
 // 해설 L3270: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003270 |         int CurrentRetryCount,  ⟦EOL⟧
+L003270 |         string WriteId,  ⟦EOL⟧
 // 해설 L3271: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003271 |         int RetryCount,  ⟦EOL⟧
+L003271 |         string ReadbackId,  ⟦EOL⟧
 // 해설 L3272: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003272 |         int TimeoutMs,  ⟦EOL⟧
+L003272 |         string ExpectedValue,  ⟦EOL⟧
 // 해설 L3273: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003273 |         long WriteBeforeReadCycle,  ⟦EOL⟧
+L003273 |         string ActualValue,  ⟦EOL⟧
 // 해설 L3274: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003274 |         long MinimumReadCycle,  ⟦EOL⟧
+L003274 |         EN_MELSEC_WRITE_RESULT Result,  ⟦EOL⟧
 // 해설 L3275: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003275 |         long ConfirmReadCycle,  ⟦EOL⟧
+L003275 |         int CurrentRetryCount,  ⟦EOL⟧
 // 해설 L3276: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003276 |         string ErrorMessage ⟦EOL⟧
+L003276 |         int RetryCount,  ⟦EOL⟧
 // 해설 L3277: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003277 |     ); ⟦EOL⟧
-// 해설 L3278: 타입의 구조/상속 선언입니다: public sealed record ST_MELSEC_MAP_DATA(
-L003278 |     public sealed record ST_MELSEC_MAP_DATA( ⟦EOL⟧
+L003277 |         int TimeoutMs,  ⟦EOL⟧
+// 해설 L3278: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L003278 |         long WriteBeforeReadCycle,  ⟦EOL⟧
 // 해설 L3279: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003279 |         string Id,  ⟦EOL⟧
+L003279 |         long MinimumReadCycle,  ⟦EOL⟧
 // 해설 L3280: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003280 |         bool Use,  ⟦EOL⟧
+L003280 |         long ConfirmReadCycle,  ⟦EOL⟧
 // 해설 L3281: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003281 |         string Group,  ⟦EOL⟧
+L003281 |         string ErrorMessage ⟦EOL⟧
 // 해설 L3282: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003282 |         string Name,  ⟦EOL⟧
-// 해설 L3283: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003283 |         int DeviceNo,  ⟦EOL⟧
+L003282 |     ); ⟦EOL⟧
+// 해설 L3283: 타입의 구조/상속 선언입니다: public sealed record ST_MELSEC_MAP_DATA(
+L003283 |     public sealed record ST_MELSEC_MAP_DATA( ⟦EOL⟧
 // 해설 L3284: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003284 |         string Address,  ⟦EOL⟧
+L003284 |         string Id,  ⟦EOL⟧
 // 해설 L3285: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003285 |         EN_MELSEC_DATA_TYPE DataType,  ⟦EOL⟧
+L003285 |         bool Use,  ⟦EOL⟧
 // 해설 L3286: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003286 |         EN_MELSEC_DIRECTION Direction,  ⟦EOL⟧
+L003286 |         string Group,  ⟦EOL⟧
 // 해설 L3287: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003287 |         EN_MELSEC_ACCESS Access,  ⟦EOL⟧
+L003287 |         string Name,  ⟦EOL⟧
 // 해설 L3288: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003288 |         double ReadScale,  ⟦EOL⟧
+L003288 |         int DeviceNo,  ⟦EOL⟧
 // 해설 L3289: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003289 |         double WriteScale,  ⟦EOL⟧
+L003289 |         string Address,  ⟦EOL⟧
 // 해설 L3290: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003290 |         int Length,  ⟦EOL⟧
+L003290 |         EN_MELSEC_DATA_TYPE DataType,  ⟦EOL⟧
 // 해설 L3291: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003291 |         int PollMs,  ⟦EOL⟧
+L003291 |         EN_MELSEC_DIRECTION Direction,  ⟦EOL⟧
 // 해설 L3292: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003292 |         string Description ⟦EOL⟧
+L003292 |         EN_MELSEC_ACCESS Access,  ⟦EOL⟧
 // 해설 L3293: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003293 |     ); ⟦EOL⟧
-// 해설 L3294: 타입의 구조/상속 선언입니다: public abstract class CMelsecMapFileBase
-L003294 |     public abstract class CMelsecMapFileBase ⟦EOL⟧
-// 해설 L3295: 구문 블록 경계입니다.
-L003295 |     { ⟦EOL⟧
-// 해설 L3296: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> Drilling.Common.Interface.CMelsecMapFileBase.LoadAll(System.Threading.CancellationToken)
-L003296 |         public abstract IReadOnlyList<ST_MELSEC_MAP_DATA> LoadAll(CancellationToken cancellationToken = default); ⟦EOL⟧
-// 해설 L3297: 구문 블록 경계입니다.
-L003297 |     } ⟦EOL⟧
-L003298 |  ⟦EOL⟧
-// 해설 L3299: 타입의 구조/상속 선언입니다: public enum EN_MELSEC_CACHE_STATE
-L003299 |     public enum EN_MELSEC_CACHE_STATE ⟦EOL⟧
+L003293 |         double ReadScale,  ⟦EOL⟧
+// 해설 L3294: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L003294 |         double WriteScale,  ⟦EOL⟧
+// 해설 L3295: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L003295 |         int Length,  ⟦EOL⟧
+// 해설 L3296: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L003296 |         int PollMs,  ⟦EOL⟧
+// 해설 L3297: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L003297 |         string Description ⟦EOL⟧
+// 해설 L3298: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L003298 |     ); ⟦EOL⟧
+// 해설 L3299: 타입의 구조/상속 선언입니다: public abstract class CMelsecMapFileBase
+L003299 |     public abstract class CMelsecMapFileBase ⟦EOL⟧
 // 해설 L3300: 구문 블록 경계입니다.
 L003300 |     { ⟦EOL⟧
-// 해설 L3301: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_CACHE_STATE.Pending
-L003301 |         Pending, ⟦EOL⟧
-// 해설 L3302: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_CACHE_STATE.Valid
-L003302 |         Valid, ⟦EOL⟧
-// 해설 L3303: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_CACHE_STATE.Stale
-L003303 |         Stale, ⟦EOL⟧
-// 해설 L3304: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_CACHE_STATE.Error
-L003304 |         Error, ⟦EOL⟧
-// 해설 L3305: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_CACHE_STATE.Offline
-L003305 |         Offline ⟦EOL⟧
-// 해설 L3306: 구문 블록 경계입니다.
-L003306 |     } ⟦EOL⟧
-L003307 |  ⟦EOL⟧
-// 해설 L3308: 타입의 구조/상속 선언입니다: public sealed record ST_MELSEC_CACHED_VALUE(string Id, object? Value, EN_MELSEC_CACHE_STATE State, DateTimeOffset? UpdatedAt, long ReadCycleNo, string ErrorMessage)
-L003308 |     public sealed record ST_MELSEC_CACHED_VALUE(string Id, object? Value, EN_MELSEC_CACHE_STATE State, DateTimeOffset? UpdatedAt, long ReadCycleNo, string ErrorMessage) ⟦EOL⟧
-// 해설 L3309: 구문 블록 경계입니다.
-L003309 |     { ⟦EOL⟧
-// 해설 L3310: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE.IsValid
-L003310 |         public bool IsValid => State == EN_MELSEC_CACHE_STATE.Valid; ⟦EOL⟧
+// 해설 L3301: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> Drilling.Common.Interface.CMelsecMapFileBase.LoadAll(System.Threading.CancellationToken)
+L003301 |         public abstract IReadOnlyList<ST_MELSEC_MAP_DATA> LoadAll(CancellationToken cancellationToken = default); ⟦EOL⟧
+// 해설 L3302: 구문 블록 경계입니다.
+L003302 |     } ⟦EOL⟧
+L003303 |  ⟦EOL⟧
+// 해설 L3304: 타입의 구조/상속 선언입니다: public enum EN_MELSEC_CACHE_STATE
+L003304 |     public enum EN_MELSEC_CACHE_STATE ⟦EOL⟧
+// 해설 L3305: 구문 블록 경계입니다.
+L003305 |     { ⟦EOL⟧
+// 해설 L3306: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_CACHE_STATE.Pending
+L003306 |         Pending, ⟦EOL⟧
+// 해설 L3307: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_CACHE_STATE.Valid
+L003307 |         Valid, ⟦EOL⟧
+// 해설 L3308: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_CACHE_STATE.Stale
+L003308 |         Stale, ⟦EOL⟧
+// 해설 L3309: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_CACHE_STATE.Error
+L003309 |         Error, ⟦EOL⟧
+// 해설 L3310: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Interface.EN_MELSEC_CACHE_STATE.Offline
+L003310 |         Offline ⟦EOL⟧
 // 해설 L3311: 구문 블록 경계입니다.
 L003311 |     } ⟦EOL⟧
 L003312 |  ⟦EOL⟧
-// 해설 L3313: 타입의 구조/상속 선언입니다: public class CMelsecNetApi
-L003313 |     public class CMelsecNetApi ⟦EOL⟧
+// 해설 L3313: 타입의 구조/상속 선언입니다: public sealed record ST_MELSEC_CACHED_VALUE(string Id, object? Value, EN_MELSEC_CACHE_STATE State, DateTimeOffset? UpdatedAt, long ReadCycleNo, string ErrorMessage)
+L003313 |     public sealed record ST_MELSEC_CACHED_VALUE(string Id, object? Value, EN_MELSEC_CACHE_STATE State, DateTimeOffset? UpdatedAt, long ReadCycleNo, string ErrorMessage) ⟦EOL⟧
 // 해설 L3314: 구문 블록 경계입니다.
 L003314 |     { ⟦EOL⟧
-// 해설 L3315: 변수의 초기값을 지정합니다: OpenMode = -1
-L003315 |         public const short OpenMode = -1; ⟦EOL⟧
-// 해설 L3316: 변수의 초기값을 지정합니다: NativeLibraryName = "MDFUNC32.dll"
-L003316 |         public const string NativeLibraryName = "MDFUNC32.dll"; ⟦EOL⟧
-// 해설 L3317: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsecNetApi.Open(short, out int)
-L003317 |         public virtual int Open(short channelNo, out int path) ⟦EOL⟧
-// 해설 L3318: 구문 블록 경계입니다 · 소속 Open.
-L003318 |         { ⟦EOL⟧
-// 해설 L3319: 함수·델리게이트 또는 객체 생성자를 호출합니다: CMelsecNetNativeMethods.mdOpen(channelNo, OpenMode, out path) / 호출자에게 값 또는 제어를 반환합니다: return CMelsecNetNativeMethods.mdOpen(channelNo, OpenMode, out path);
-L003319 |             return CMelsecNetNativeMethods.mdOpen(channelNo, OpenMode, out path); ⟦EOL⟧
-// 해설 L3320: 구문 블록 경계입니다 · 소속 Open.
-L003320 |         } ⟦EOL⟧
-L003321 |  ⟦EOL⟧
-// 해설 L3322: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsecNetApi.Close(int)
-L003322 |         public virtual int Close(int path) ⟦EOL⟧
-// 해설 L3323: 구문 블록 경계입니다 · 소속 Close.
+// 해설 L3315: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE.IsValid
+L003315 |         public bool IsValid => State == EN_MELSEC_CACHE_STATE.Valid; ⟦EOL⟧
+// 해설 L3316: 구문 블록 경계입니다.
+L003316 |     } ⟦EOL⟧
+L003317 |  ⟦EOL⟧
+// 해설 L3318: 타입의 구조/상속 선언입니다: public class CMelsecNetApi
+L003318 |     public class CMelsecNetApi ⟦EOL⟧
+// 해설 L3319: 구문 블록 경계입니다.
+L003319 |     { ⟦EOL⟧
+// 해설 L3320: 변수의 초기값을 지정합니다: OpenMode = -1
+L003320 |         public const short OpenMode = -1; ⟦EOL⟧
+// 해설 L3321: 변수의 초기값을 지정합니다: NativeLibraryName = "MDFUNC32.dll"
+L003321 |         public const string NativeLibraryName = "MDFUNC32.dll"; ⟦EOL⟧
+// 해설 L3322: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsecNetApi.Open(short, out int)
+L003322 |         public virtual int Open(short channelNo, out int path) ⟦EOL⟧
+// 해설 L3323: 구문 블록 경계입니다 · 소속 Open.
 L003323 |         { ⟦EOL⟧
-// 해설 L3324: 함수·델리게이트 또는 객체 생성자를 호출합니다: CMelsecNetNativeMethods.mdClose(path) / 호출자에게 값 또는 제어를 반환합니다: return CMelsecNetNativeMethods.mdClose(path);
-L003324 |             return CMelsecNetNativeMethods.mdClose(path); ⟦EOL⟧
-// 해설 L3325: 구문 블록 경계입니다 · 소속 Close.
+// 해설 L3324: 함수·델리게이트 또는 객체 생성자를 호출합니다: CMelsecNetNativeMethods.mdOpen(channelNo, OpenMode, out path) / 호출자에게 값 또는 제어를 반환합니다: return CMelsecNetNativeMethods.mdOpen(channelNo, OpenMode, out path);
+L003324 |             return CMelsecNetNativeMethods.mdOpen(channelNo, OpenMode, out path); ⟦EOL⟧
+// 해설 L3325: 구문 블록 경계입니다 · 소속 Open.
 L003325 |         } ⟦EOL⟧
 L003326 |  ⟦EOL⟧
-// 해설 L3327: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsecNetApi.SendEx(int, int, int, int, int, ref int, short[])
-L003327 |         public virtual int SendEx(int path, int networkNo, int stationNo, int deviceType, int deviceNo, ref int size, short[] data) ⟦EOL⟧
-// 해설 L3328: 구문 블록 경계입니다 · 소속 SendEx.
+// 해설 L3327: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsecNetApi.Close(int)
+L003327 |         public virtual int Close(int path) ⟦EOL⟧
+// 해설 L3328: 구문 블록 경계입니다 · 소속 Close.
 L003328 |         { ⟦EOL⟧
-// 해설 L3329: 함수·델리게이트 또는 객체 생성자를 호출합니다: CMelsecNetNativeMethods.mdSendEx(path, networkNo, stationNo, deviceType, deviceNo, ref size, data) / 호출자에게 값 또는 제어를 반환합니다: return CMelsecNetNativeMethods.mdSendEx(path, networkNo, stationNo, deviceType, deviceNo, ref size, data);
-L003329 |             return CMelsecNetNativeMethods.mdSendEx(path, networkNo, stationNo, deviceType, deviceNo, ref size, data); ⟦EOL⟧
-// 해설 L3330: 구문 블록 경계입니다 · 소속 SendEx.
+// 해설 L3329: 함수·델리게이트 또는 객체 생성자를 호출합니다: CMelsecNetNativeMethods.mdClose(path) / 호출자에게 값 또는 제어를 반환합니다: return CMelsecNetNativeMethods.mdClose(path);
+L003329 |             return CMelsecNetNativeMethods.mdClose(path); ⟦EOL⟧
+// 해설 L3330: 구문 블록 경계입니다 · 소속 Close.
 L003330 |         } ⟦EOL⟧
 L003331 |  ⟦EOL⟧
-// 해설 L3332: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsecNetApi.ReceiveEx(int, int, int, int, int, ref int, short[])
-L003332 |         public virtual int ReceiveEx(int path, int networkNo, int stationNo, int deviceType, int deviceNo, ref int size, short[] data) ⟦EOL⟧
-// 해설 L3333: 구문 블록 경계입니다 · 소속 ReceiveEx.
+// 해설 L3332: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsecNetApi.SendEx(int, int, int, int, int, ref int, short[])
+L003332 |         public virtual int SendEx(int path, int networkNo, int stationNo, int deviceType, int deviceNo, ref int size, short[] data) ⟦EOL⟧
+// 해설 L3333: 구문 블록 경계입니다 · 소속 SendEx.
 L003333 |         { ⟦EOL⟧
-// 해설 L3334: 함수·델리게이트 또는 객체 생성자를 호출합니다: CMelsecNetNativeMethods.mdReceiveEx(path, networkNo, stationNo, deviceType, deviceNo, ref size, data) / 호출자에게 값 또는 제어를 반환합니다: return CMelsecNetNativeMethods.mdReceiveEx(path, networkNo, stationNo, deviceType, deviceNo, ref size, data);
-L003334 |             return CMelsecNetNativeMethods.mdReceiveEx(path, networkNo, stationNo, deviceType, deviceNo, ref size, data); ⟦EOL⟧
-// 해설 L3335: 구문 블록 경계입니다 · 소속 ReceiveEx.
+// 해설 L3334: 함수·델리게이트 또는 객체 생성자를 호출합니다: CMelsecNetNativeMethods.mdSendEx(path, networkNo, stationNo, deviceType, deviceNo, ref size, data) / 호출자에게 값 또는 제어를 반환합니다: return CMelsecNetNativeMethods.mdSendEx(path, networkNo, stationNo, deviceType, deviceNo, ref size, data);
+L003334 |             return CMelsecNetNativeMethods.mdSendEx(path, networkNo, stationNo, deviceType, deviceNo, ref size, data); ⟦EOL⟧
+// 해설 L3335: 구문 블록 경계입니다 · 소속 SendEx.
 L003335 |         } ⟦EOL⟧
-// 해설 L3336: 구문 블록 경계입니다.
-L003336 |     } ⟦EOL⟧
-L003337 |  ⟦EOL⟧
-// 해설 L3338: 타입의 구조/상속 선언입니다: internal static class CMelsecNetNativeMethods
-L003338 |     internal static class CMelsecNetNativeMethods ⟦EOL⟧
-// 해설 L3339: 구문 블록 경계입니다.
-L003339 |     { ⟦EOL⟧
-// 해설 L3340: 선언·서명/매개변수·접근 조건입니다 · short Drilling.Common.Interface.CMelsecNetNativeMethods.mdOpen(short, short, out int)
-L003340 |         [DllImport(CMelsecNetApi.NativeLibraryName, EntryPoint = "mdOpen", CallingConvention = CallingConvention.StdCall)] ⟦EOL⟧
-// 해설 L3341: 선언·서명/매개변수·접근 조건입니다 · short Drilling.Common.Interface.CMelsecNetNativeMethods.mdOpen(short, short, out int)
-L003341 |         internal static extern short mdOpen(short channelNo, short mode, out int path); ⟦EOL⟧
-// 해설 L3342: 선언·서명/매개변수·접근 조건입니다 · short Drilling.Common.Interface.CMelsecNetNativeMethods.mdClose(int)
-L003342 |         [DllImport(CMelsecNetApi.NativeLibraryName, EntryPoint = "mdClose", CallingConvention = CallingConvention.StdCall)] ⟦EOL⟧
-// 해설 L3343: 선언·서명/매개변수·접근 조건입니다 · short Drilling.Common.Interface.CMelsecNetNativeMethods.mdClose(int)
-L003343 |         internal static extern short mdClose(int path); ⟦EOL⟧
-// 해설 L3344: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsecNetNativeMethods.mdSendEx(int, int, int, int, int, ref int, short[])
-L003344 |         [DllImport(CMelsecNetApi.NativeLibraryName, EntryPoint = "mdSendEx", CallingConvention = CallingConvention.StdCall)] ⟦EOL⟧
-// 해설 L3345: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsecNetNativeMethods.mdSendEx(int, int, int, int, int, ref int, short[])
-L003345 |         internal static extern int mdSendEx(int path, int networkNo, int stationNo, int deviceType, int deviceNo, ref int size, [In] short[] data); ⟦EOL⟧
-// 해설 L3346: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsecNetNativeMethods.mdReceiveEx(int, int, int, int, int, ref int, short[])
-L003346 |         [DllImport(CMelsecNetApi.NativeLibraryName, EntryPoint = "mdReceiveEx", CallingConvention = CallingConvention.StdCall)] ⟦EOL⟧
-// 해설 L3347: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsecNetNativeMethods.mdReceiveEx(int, int, int, int, int, ref int, short[])
-L003347 |         internal static extern int mdReceiveEx(int path, int networkNo, int stationNo, int deviceType, int deviceNo, ref int size, [Out] short[] data); ⟦EOL⟧
-// 해설 L3348: 구문 블록 경계입니다.
-L003348 |     } ⟦EOL⟧
-// 해설 L3349: 구문 블록 경계입니다.
-L003349 | } ⟦EOL⟧
+L003336 |  ⟦EOL⟧
+// 해설 L3337: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsecNetApi.ReceiveEx(int, int, int, int, int, ref int, short[])
+L003337 |         public virtual int ReceiveEx(int path, int networkNo, int stationNo, int deviceType, int deviceNo, ref int size, short[] data) ⟦EOL⟧
+// 해설 L3338: 구문 블록 경계입니다 · 소속 ReceiveEx.
+L003338 |         { ⟦EOL⟧
+// 해설 L3339: 함수·델리게이트 또는 객체 생성자를 호출합니다: CMelsecNetNativeMethods.mdReceiveEx(path, networkNo, stationNo, deviceType, deviceNo, ref size, data) / 호출자에게 값 또는 제어를 반환합니다: return CMelsecNetNativeMethods.mdReceiveEx(path, networkNo, stationNo, deviceType, deviceNo, ref size, data);
+L003339 |             return CMelsecNetNativeMethods.mdReceiveEx(path, networkNo, stationNo, deviceType, deviceNo, ref size, data); ⟦EOL⟧
+// 해설 L3340: 구문 블록 경계입니다 · 소속 ReceiveEx.
+L003340 |         } ⟦EOL⟧
+// 해설 L3341: 구문 블록 경계입니다.
+L003341 |     } ⟦EOL⟧
+L003342 |  ⟦EOL⟧
+// 해설 L3343: 타입의 구조/상속 선언입니다: internal static class CMelsecNetNativeMethods
+L003343 |     internal static class CMelsecNetNativeMethods ⟦EOL⟧
+// 해설 L3344: 구문 블록 경계입니다.
+L003344 |     { ⟦EOL⟧
+// 해설 L3345: 선언·서명/매개변수·접근 조건입니다 · short Drilling.Common.Interface.CMelsecNetNativeMethods.mdOpen(short, short, out int)
+L003345 |         [DllImport(CMelsecNetApi.NativeLibraryName, EntryPoint = "mdOpen", CallingConvention = CallingConvention.StdCall)] ⟦EOL⟧
+// 해설 L3346: 선언·서명/매개변수·접근 조건입니다 · short Drilling.Common.Interface.CMelsecNetNativeMethods.mdOpen(short, short, out int)
+L003346 |         internal static extern short mdOpen(short channelNo, short mode, out int path); ⟦EOL⟧
+// 해설 L3347: 선언·서명/매개변수·접근 조건입니다 · short Drilling.Common.Interface.CMelsecNetNativeMethods.mdClose(int)
+L003347 |         [DllImport(CMelsecNetApi.NativeLibraryName, EntryPoint = "mdClose", CallingConvention = CallingConvention.StdCall)] ⟦EOL⟧
+// 해설 L3348: 선언·서명/매개변수·접근 조건입니다 · short Drilling.Common.Interface.CMelsecNetNativeMethods.mdClose(int)
+L003348 |         internal static extern short mdClose(int path); ⟦EOL⟧
+// 해설 L3349: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsecNetNativeMethods.mdSendEx(int, int, int, int, int, ref int, short[])
+L003349 |         [DllImport(CMelsecNetApi.NativeLibraryName, EntryPoint = "mdSendEx", CallingConvention = CallingConvention.StdCall)] ⟦EOL⟧
+// 해설 L3350: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsecNetNativeMethods.mdSendEx(int, int, int, int, int, ref int, short[])
+L003350 |         internal static extern int mdSendEx(int path, int networkNo, int stationNo, int deviceType, int deviceNo, ref int size, [In] short[] data); ⟦EOL⟧
+// 해설 L3351: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsecNetNativeMethods.mdReceiveEx(int, int, int, int, int, ref int, short[])
+L003351 |         [DllImport(CMelsecNetApi.NativeLibraryName, EntryPoint = "mdReceiveEx", CallingConvention = CallingConvention.StdCall)] ⟦EOL⟧
+// 해설 L3352: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Interface.CMelsecNetNativeMethods.mdReceiveEx(int, int, int, int, int, ref int, short[])
+L003352 |         internal static extern int mdReceiveEx(int path, int networkNo, int stationNo, int deviceType, int deviceNo, ref int size, [Out] short[] data); ⟦EOL⟧
+// 해설 L3353: 구문 블록 경계입니다.
+L003353 |     } ⟦EOL⟧
+// 해설 L3354: 구문 블록 경계입니다.
+L003354 | } ⟦EOL⟧

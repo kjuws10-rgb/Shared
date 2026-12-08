@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | 387f4a562f7f2456c33b6ec2c2fcdf0f1b47cca453aebbaf67f986d473d85f1c |
 | 파일 분류 | code |
 | 원본 크기/행 | 4,985 bytes / 131 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CCorrectionView.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CCorrectionView.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -43,7 +43,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastCorrectionReviewTab` · L10–10
 
-[Drilling.UI/Views/CCorrectionView.xaml.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CCorrectionView.xaml.cs#L10-L10)
+[Drilling.UI/Views/CCorrectionView.xaml.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CCorrectionView.xaml.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -58,7 +58,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_restoringCorrectionReviewTab` · L11–11
 
-[Drilling.UI/Views/CCorrectionView.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CCorrectionView.xaml.cs#L11-L11)
+[Drilling.UI/Views/CCorrectionView.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CCorrectionView.xaml.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -73,7 +73,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L13–16
 
-[Drilling.UI/Views/CCorrectionView.xaml.cs:13–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CCorrectionView.xaml.cs#L13-L16)
+[Drilling.UI/Views/CCorrectionView.xaml.cs:13–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CCorrectionView.xaml.cs#L13-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -100,7 +100,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `CorrectionReviewTabControl_SelectionChanged` · L18–44
 
-[Drilling.UI/Views/CCorrectionView.xaml.cs:18–44](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CCorrectionView.xaml.cs#L18-L44)
+[Drilling.UI/Views/CCorrectionView.xaml.cs:18–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CCorrectionView.xaml.cs#L18-L44)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -167,7 +167,7 @@ flowchart TD
 
 ### MethodDeclaration `RestoreCorrectionReviewTab` · L46–54
 
-[Drilling.UI/Views/CCorrectionView.xaml.cs:46–54](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CCorrectionView.xaml.cs#L46-L54)
+[Drilling.UI/Views/CCorrectionView.xaml.cs:46–54](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CCorrectionView.xaml.cs#L46-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -186,7 +186,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CCorrectionView.xaml.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CCorrectionView.xaml.cs#L34-L34) | RestoreCorrectionReviewTab | False |
+| [Drilling.UI/Views/CCorrectionView.xaml.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CCorrectionView.xaml.cs#L34-L34) | RestoreCorrectionReviewTab | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -211,7 +211,7 @@ flowchart TD
 
 ### MethodDeclaration `SelectOutputViewerShotFromMap` · L56–66
 
-[Drilling.UI/Views/CCorrectionView.xaml.cs:56–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CCorrectionView.xaml.cs#L56-L66)
+[Drilling.UI/Views/CCorrectionView.xaml.cs:56–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CCorrectionView.xaml.cs#L56-L66)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -261,7 +261,7 @@ flowchart TD
 
 ### MethodDeclaration `OutputOffsetGrid_SelectionChanged` · L68–83
 
-[Drilling.UI/Views/CCorrectionView.xaml.cs:68–83](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CCorrectionView.xaml.cs#L68-L83)
+[Drilling.UI/Views/CCorrectionView.xaml.cs:68–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CCorrectionView.xaml.cs#L68-L83)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -316,7 +316,7 @@ flowchart TD
 
 ### MethodDeclaration `OutputViewerCellPreviewLabel_MouseMove` · L85–96
 
-[Drilling.UI/Views/CCorrectionView.xaml.cs:85–96](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CCorrectionView.xaml.cs#L85-L96)
+[Drilling.UI/Views/CCorrectionView.xaml.cs:85–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CCorrectionView.xaml.cs#L85-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -369,7 +369,7 @@ flowchart TD
 
 ### MethodDeclaration `OutputViewerCellPreviewLabel_MouseLeave` · L98–101
 
-[Drilling.UI/Views/CCorrectionView.xaml.cs:98–101](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CCorrectionView.xaml.cs#L98-L101)
+[Drilling.UI/Views/CCorrectionView.xaml.cs:98–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CCorrectionView.xaml.cs#L98-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -403,7 +403,7 @@ flowchart TD
 
 ### MethodDeclaration `PositionOutputViewerPreviewHoverTip` · L103–124
 
-[Drilling.UI/Views/CCorrectionView.xaml.cs:103–124](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CCorrectionView.xaml.cs#L103-L124)
+[Drilling.UI/Views/CCorrectionView.xaml.cs:103–124](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CCorrectionView.xaml.cs#L103-L124)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -475,7 +475,7 @@ flowchart TD
 
 ### MethodDeclaration `HideOutputViewerPreviewHoverTip` · L126–130
 
-[Drilling.UI/Views/CCorrectionView.xaml.cs:126–130](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CCorrectionView.xaml.cs#L126-L130)
+[Drilling.UI/Views/CCorrectionView.xaml.cs:126–130](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CCorrectionView.xaml.cs#L126-L130)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -488,8 +488,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CCorrectionView.xaml.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CCorrectionView.xaml.cs#L89-L89) | HideOutputViewerPreviewHoverTip | False |
-| [Drilling.UI/Views/CCorrectionView.xaml.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CCorrectionView.xaml.cs#L100-L100) | HideOutputViewerPreviewHoverTip | False |
+| [Drilling.UI/Views/CCorrectionView.xaml.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CCorrectionView.xaml.cs#L89-L89) | HideOutputViewerPreviewHoverTip | False |
+| [Drilling.UI/Views/CCorrectionView.xaml.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CCorrectionView.xaml.cs#L100-L100) | HideOutputViewerPreviewHoverTip | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 

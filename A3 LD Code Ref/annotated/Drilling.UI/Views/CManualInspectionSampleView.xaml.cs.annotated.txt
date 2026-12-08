@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Views/CManualInspectionSampleView.xaml.cs
-Commit: 1ae1e0ec14397888be6f3d084c575f7c210c34af
+Commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Views;
@@ -2453,748 +2453,752 @@ L001276 |  ⟦EOL⟧
 L001277 |         var inspectionSummary = !editing && _inspectionFilterEnabled ? $" · INSPECTION · {InspectionConditionSummary()}" : ""; ⟦EOL⟧
 // 해설 L1278: 조건에 따라 결과식을 선택합니다: preview is not null ? "계산된 OFFSET MAP" : editing ? "검사 결과 MAP" : "검사 대상 SHOT MAP" / 조건에 따라 결과식을 선택합니다: editing ? "검사 결과 MAP" : "검사 대상 SHOT MAP" / 지역 변수를 선언합니다: var allScopeMapName = preview is not null ? "계산된 OFFSET MAP" : editing ? "검사 결과 MAP" : "검사 대상 SHOT MAP"; / 변수의 초기값을 지정합니다: allScopeMapName = preview is not null ? "계산된 OFFSET MAP" : editing ? "검사 결과 MAP" : "검사 대상 SHOT MAP"
 L001278 |         var allScopeMapName = preview is not null ? "계산된 OFFSET MAP" : editing ? "검사 결과 MAP" : "검사 대상 SHOT MAP"; ⟦EOL⟧
-// 해설 L1279: 값을 대상에 대입합니다: CellBasisText.Text = (_viewBasis == "HEAD" ? $"H{_selectedHead:00} 기준 · {(preserveHeadCellPlacement ? "실제 CELL 행열" : "CELL 배치 정보 없음")} · CELL {points.Select(point => point.CellNo).Distinct().Count():N0}개 · SHOT {shotCount:N0}개" :  / 조건에 따라 결과식을 선택합니다: _viewBasis == "HEAD" ? $"H{_selectedHead:00} 기준 · {(preserveHeadCellPlacement ? "실제 CELL 행열" : "CELL 배치 정보 없음")} · CELL {points.Select(point => point.CellNo).Distinct().Count():N0}개 · SHOT {shotCount:N0}개" : allCellScope ? $"ALL ·
-L001279 |         CellBasisText.Text = (_viewBasis == "HEAD" ⟦EOL⟧
-// 해설 L1280: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Distinct().Count() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo) / 조건에 따라 결과식을 선택합니다: preserveHeadCellPlacement ? "실제 CELL 행열" : "CELL 배치 정보 없음"
-L001280 |             ? $"H{_selectedHead:00} 기준 · {(preserveHeadCellPlacement ? "실제 CELL 행열" : "CELL 배치 정보 없음")} · CELL {points.Select(point => point.CellNo).Distinct().Count():N0}개 · SHOT {shotCount:N0}개" ⟦EOL⟧
-// 해설 L1281: 조건에 따라 결과식을 선택합니다: allCellScope ? $"ALL · {allScopeMapName} · CELL {points.Select(point => point.CellNo).Distinct().Count():N0}개 · SHOT {shotCount:N0}개" : $"CELL {_selectedCell:00} 기준 · HEAD {points.Select(point => point.HeadNo).Distinct().Count():N
-L001281 |             : allCellScope ⟦EOL⟧
-// 해설 L1282: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Distinct().Count() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo)
-L001282 |                 ? $"ALL · {allScopeMapName} · CELL {points.Select(point => point.CellNo).Distinct().Count():N0}개 · SHOT {shotCount:N0}개" ⟦EOL⟧
-// 해설 L1283: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.HeadNo).Distinct().Count() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.HeadNo).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.HeadNo)
-L001283 |                 : $"CELL {_selectedCell:00} 기준 · HEAD {points.Select(point => point.HeadNo).Distinct().Count():N0}개 · SHOT {shotCount:N0}개") ⟦EOL⟧
-// 해설 L1284: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.RefreshMapsCore(bool)
-L001284 |             + inspectionSummary; ⟦EOL⟧
-// 해설 L1285: 값을 대상에 대입합니다: ResultMapTitle.Text = preview is null ? "검사 결과" : "계산된 OFFSET" / 조건에 따라 결과식을 선택합니다: preview is null ? "검사 결과" : "계산된 OFFSET"
-L001285 |         ResultMapTitle.Text = preview is null ? "검사 결과" : "계산된 OFFSET"; ⟦EOL⟧
-// 해설 L1286: 값을 대상에 대입합니다: ResultSummaryText.Text = preview is null ? $"측정 {measured:N0} · OK {ok:N0} · NG {ng:N0} · 미측정 {Math.Max(0, points.Length - measured):N0}" : $"계산 {measured:N0} · 값 없음 {Math.Max(0, points.Length - measured):N0}" / 조건에 따라 결과식을 선택합니다: preview is null ? $"측정 {measured:N0} · OK {ok:N0} · NG {ng:N0} · 미측정 {Math.Max(0, points.Length - measured):N0}" : $"계산 {measured:N0} · 값 없음 {Math.Max(0, points.Length - measured):N0}"
-L001286 |         ResultSummaryText.Text = preview is null ⟦EOL⟧
-// 해설 L1287: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, points.Length - measured)
-L001287 |             ? $"측정 {measured:N0} · OK {ok:N0} · NG {ng:N0} · 미측정 {Math.Max(0, points.Length - measured):N0}" ⟦EOL⟧
-// 해설 L1288: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, points.Length - measured)
-L001288 |             : $"계산 {measured:N0} · 값 없음 {Math.Max(0, points.Length - measured):N0}"; ⟦EOL⟧
-// 해설 L1289: 지역 변수를 선언합니다: var offsetTitle = writePreview?.Mode switch { ENSampleOffsetApplyMode.Replace => "갱신 OFFSET 미리보기", ENSampleOffsetApplyMode.Accumulate => "누적 OFFSET 미리보기", _ => "현재 REVIEW OFFSET" }; / 값별 결과식을 선택합니다: writePreview?.Mode switch { ENSampleOffsetApplyMode.Replace => "갱신 OFFSET 미리보기", ENSampleOffsetApplyMode.Accumulate => "누적 OFFSET 미리보기", _ => "현재 REVIEW OFFSET" } / 변수의 초기값을 지정합니다: offsetTitle = writePreview?.Mode switch { ENSampleOffsetApplyMode.Replace => "갱신 OFFSET 미리보기", ENSampleOffsetApplyMode.Accumulate => "누적 OFFSET 미리
-L001289 |         var offsetTitle = writePreview?.Mode switch ⟦EOL⟧
-// 해설 L1290: 구문 블록 경계입니다 · 소속 RefreshMapsCore.
-L001290 |         { ⟦EOL⟧
-// 해설 L1291: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.RefreshMapsCore(bool)
-L001291 |             ENSampleOffsetApplyMode.Replace => "갱신 OFFSET 미리보기", ⟦EOL⟧
-// 해설 L1292: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.RefreshMapsCore(bool)
-L001292 |             ENSampleOffsetApplyMode.Accumulate => "누적 OFFSET 미리보기", ⟦EOL⟧
+// 해설 L1279: 조건에 따라 결과식을 선택합니다: editing ? null : _inspectionPreview.ValidationMessage / 지역 변수를 선언합니다: var planError = editing ? null : _inspectionPreview.ValidationMessage; / 변수의 초기값을 지정합니다: planError = editing ? null : _inspectionPreview.ValidationMessage
+L001279 |         var planError = editing ? null : _inspectionPreview.ValidationMessage; ⟦EOL⟧
+// 해설 L1280: 값을 대상에 대입합니다: CellBasisText.Text = planError ?? ((_viewBasis == "HEAD" ? $"H{_selectedHead:00} 기준 · {(preserveHeadCellPlacement ? "실제 CELL 행열" : "CELL 배치 정보 없음")} · CELL {points.Select(point => point.CellNo).Distinct().Count():N0}개 · SHOT {shot / 조건에 따라 결과식을 선택합니다: _viewBasis == "HEAD" ? $"H{_selectedHead:00} 기준 · {(preserveHeadCellPlacement ? "실제 CELL 행열" : "CELL 배치 정보 없음")} · CELL {points.Select(point => point.CellNo).Distinct().Count():N0}개 · SHOT {shotCount:N0}개" : allCellScope ? $"ALL ·
+L001280 |         CellBasisText.Text = planError ?? ((_viewBasis == "HEAD" ⟦EOL⟧
+// 해설 L1281: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Distinct().Count() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo) / 조건에 따라 결과식을 선택합니다: preserveHeadCellPlacement ? "실제 CELL 행열" : "CELL 배치 정보 없음"
+L001281 |             ? $"H{_selectedHead:00} 기준 · {(preserveHeadCellPlacement ? "실제 CELL 행열" : "CELL 배치 정보 없음")} · CELL {points.Select(point => point.CellNo).Distinct().Count():N0}개 · SHOT {shotCount:N0}개" ⟦EOL⟧
+// 해설 L1282: 조건에 따라 결과식을 선택합니다: allCellScope ? $"ALL · {allScopeMapName} · CELL {points.Select(point => point.CellNo).Distinct().Count():N0}개 · SHOT {shotCount:N0}개" : $"CELL {_selectedCell:00} 기준 · HEAD {points.Select(point => point.HeadNo).Distinct().Count():N
+L001282 |             : allCellScope ⟦EOL⟧
+// 해설 L1283: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Distinct().Count() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo)
+L001283 |                 ? $"ALL · {allScopeMapName} · CELL {points.Select(point => point.CellNo).Distinct().Count():N0}개 · SHOT {shotCount:N0}개" ⟦EOL⟧
+// 해설 L1284: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.HeadNo).Distinct().Count() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.HeadNo).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.HeadNo)
+L001284 |                 : $"CELL {_selectedCell:00} 기준 · HEAD {points.Select(point => point.HeadNo).Distinct().Count():N0}개 · SHOT {shotCount:N0}개") ⟦EOL⟧
+// 해설 L1285: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.RefreshMapsCore(bool)
+L001285 |             + inspectionSummary); ⟦EOL⟧
+// 해설 L1286: 값을 대상에 대입합니다: CellBasisText.ToolTip = planError
+L001286 |         CellBasisText.ToolTip = planError; ⟦EOL⟧
+// 해설 L1287: 값을 대상에 대입합니다: ResultMapTitle.Text = preview is null ? "검사 결과" : "계산된 OFFSET" / 조건에 따라 결과식을 선택합니다: preview is null ? "검사 결과" : "계산된 OFFSET"
+L001287 |         ResultMapTitle.Text = preview is null ? "검사 결과" : "계산된 OFFSET"; ⟦EOL⟧
+// 해설 L1288: 값을 대상에 대입합니다: ResultSummaryText.Text = preview is null ? $"측정 {measured:N0} · OK {ok:N0} · NG {ng:N0} · 미측정 {Math.Max(0, points.Length - measured):N0}" : $"계산 {measured:N0} · 값 없음 {Math.Max(0, points.Length - measured):N0}" / 조건에 따라 결과식을 선택합니다: preview is null ? $"측정 {measured:N0} · OK {ok:N0} · NG {ng:N0} · 미측정 {Math.Max(0, points.Length - measured):N0}" : $"계산 {measured:N0} · 값 없음 {Math.Max(0, points.Length - measured):N0}"
+L001288 |         ResultSummaryText.Text = preview is null ⟦EOL⟧
+// 해설 L1289: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, points.Length - measured)
+L001289 |             ? $"측정 {measured:N0} · OK {ok:N0} · NG {ng:N0} · 미측정 {Math.Max(0, points.Length - measured):N0}" ⟦EOL⟧
+// 해설 L1290: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, points.Length - measured)
+L001290 |             : $"계산 {measured:N0} · 값 없음 {Math.Max(0, points.Length - measured):N0}"; ⟦EOL⟧
+// 해설 L1291: 지역 변수를 선언합니다: var offsetTitle = writePreview?.Mode switch { ENSampleOffsetApplyMode.Replace => "갱신 OFFSET 미리보기", ENSampleOffsetApplyMode.Accumulate => "누적 OFFSET 미리보기", _ => "현재 REVIEW OFFSET" }; / 값별 결과식을 선택합니다: writePreview?.Mode switch { ENSampleOffsetApplyMode.Replace => "갱신 OFFSET 미리보기", ENSampleOffsetApplyMode.Accumulate => "누적 OFFSET 미리보기", _ => "현재 REVIEW OFFSET" } / 변수의 초기값을 지정합니다: offsetTitle = writePreview?.Mode switch { ENSampleOffsetApplyMode.Replace => "갱신 OFFSET 미리보기", ENSampleOffsetApplyMode.Accumulate => "누적 OFFSET 미리
+L001291 |         var offsetTitle = writePreview?.Mode switch ⟦EOL⟧
+// 해설 L1292: 구문 블록 경계입니다 · 소속 RefreshMapsCore.
+L001292 |         { ⟦EOL⟧
 // 해설 L1293: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.RefreshMapsCore(bool)
-L001293 |             _ => "현재 REVIEW OFFSET" ⟦EOL⟧
-// 해설 L1294: 구문 블록 경계입니다 · 소속 RefreshMapsCore.
-L001294 |         }; ⟦EOL⟧
-// 해설 L1295: 값을 대상에 대입합니다: OffsetMapTitle.Text = OffsetCollapsedTitle.Text = offsetTitle / 값을 대상에 대입합니다: OffsetCollapsedTitle.Text = offsetTitle
-L001295 |         OffsetMapTitle.Text = OffsetCollapsedTitle.Text = offsetTitle; ⟦EOL⟧
-// 해설 L1296: 조건에 따라 결과식을 선택합니다: writePreview is null ? "현재값" : "미리보기" / 지역 변수를 선언합니다: var offsetCountLabel = writePreview is null ? "현재값" : "미리보기"; / 변수의 초기값을 지정합니다: offsetCountLabel = writePreview is null ? "현재값" : "미리보기"
-L001296 |         var offsetCountLabel = writePreview is null ? "현재값" : "미리보기"; ⟦EOL⟧
-// 해설 L1297: 값을 대상에 대입합니다: OffsetSummaryText.Text = $"{offsetCountLabel} {offsets:N0} · 초기화 {initialized:N0} · 값 없음 {Math.Max(0, offsetPoints.Length - offsets - initialized):N0}" / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, offsetPoints.Length - offsets - initialized)
-L001297 |         OffsetSummaryText.Text = $"{offsetCountLabel} {offsets:N0} · 초기화 {initialized:N0} · 값 없음 {Math.Max(0, offsetPoints.Length - offsets - initialized):N0}"; ⟦EOL⟧
-// 해설 L1298: 지역 변수를 선언합니다: var offsetFileName = writePreview?.BasisFileName ?? _snapshot.FinalOffsetFileName; / 변수의 초기값을 지정합니다: offsetFileName = writePreview?.BasisFileName ?? _snapshot.FinalOffsetFileName
-L001298 |         var offsetFileName = writePreview?.BasisFileName ?? _snapshot.FinalOffsetFileName; ⟦EOL⟧
-// 해설 L1299: 값을 대상에 대입합니다: OffsetFileNameText.Text = !string.IsNullOrWhiteSpace(offsetFileName) ? offsetFileName : "Review Offset 파일 없음" / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(offsetFileName) / 조건에 따라 결과식을 선택합니다: !string.IsNullOrWhiteSpace(offsetFileName) ? offsetFileName : "Review Offset 파일 없음"
-L001299 |         OffsetFileNameText.Text = !string.IsNullOrWhiteSpace(offsetFileName) ? offsetFileName : "Review Offset 파일 없음"; ⟦EOL⟧
-// 해설 L1300: 값을 대상에 대입합니다: OffsetFileNameText.ToolTip = writePreview is not null ? OffsetFileNameText.Text : !string.IsNullOrWhiteSpace(_snapshot.FinalOffsetFilePath) ? _snapshot.FinalOffsetFilePath : _snapshot.FinalOffsetStatusText / 조건에 따라 결과식을 선택합니다: writePreview is not null ? OffsetFileNameText.Text : !string.IsNullOrWhiteSpace(_snapshot.FinalOffsetFilePath) ? _snapshot.FinalOffsetFilePath : _snapshot.FinalOffsetStatusText
-L001300 |         OffsetFileNameText.ToolTip = writePreview is not null ? OffsetFileNameText.Text ⟦EOL⟧
-// 해설 L1301: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(_snapshot.FinalOffsetFilePath) / 조건에 따라 결과식을 선택합니다: !string.IsNullOrWhiteSpace(_snapshot.FinalOffsetFilePath) ? _snapshot.FinalOffsetFilePath : _snapshot.FinalOffsetStatusText
-L001301 |             : !string.IsNullOrWhiteSpace(_snapshot.FinalOffsetFilePath) ? _snapshot.FinalOffsetFilePath : _snapshot.FinalOffsetStatusText; ⟦EOL⟧
-// 해설 L1302: 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 조건에 따라 결과식을 선택합니다: editing ? CurrentLoadedSampleResult() : null / 지역 변수를 선언합니다: var loadedResult = editing ? CurrentLoadedSampleResult() : null; / 변수의 초기값을 지정합니다: loadedResult = editing ? CurrentLoadedSampleResult() : null
-L001302 |         var loadedResult = editing ? CurrentLoadedSampleResult() : null; ⟦EOL⟧
-// 해설 L1303: 함수·델리게이트 또는 객체 생성자를 호출합니다: UpdateSampleOffsetControls(loadedResult, preview is not null)
-L001303 |         UpdateSampleOffsetControls(loadedResult, preview is not null); ⟦EOL⟧
-// 해설 L1304: 지역 변수를 선언합니다: var resultPath = loadedResult?.FilePath; / 변수의 초기값을 지정합니다: resultPath = loadedResult?.FilePath
-L001304 |         var resultPath = loadedResult?.FilePath; ⟦EOL⟧
-// 해설 L1305: 값을 대상에 대입합니다: SampleResultInspectionText.Text = string.IsNullOrWhiteSpace(loadedResult?.InspectionSummary) ? "-" : loadedResult.InspectionSummary / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(loadedResult?.InspectionSummary) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(loadedResult?.InspectionSummary) ? "-" : loadedResult.InspectionSummary
-L001305 |         SampleResultInspectionText.Text = string.IsNullOrWhiteSpace(loadedResult?.InspectionSummary) ? "-" : loadedResult.InspectionSummary; ⟦EOL⟧
-// 해설 L1306: 값을 대상에 대입합니다: SampleResultFileText.Text = string.IsNullOrWhiteSpace(resultPath) ? "-" : Path.GetFileName(resultPath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(resultPath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileName(resultPath) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(resultPath) ? "-" : Path.GetFileName(resultPath)
-L001306 |         SampleResultFileText.Text = string.IsNullOrWhiteSpace(resultPath) ? "-" : Path.GetFileName(resultPath); ⟦EOL⟧
-// 해설 L1307: 값을 대상에 대입합니다: SampleResultFileText.ToolTip = resultPath
-L001307 |         SampleResultFileText.ToolTip = resultPath; ⟦EOL⟧
-// 해설 L1308: 조건에 따라 결과식을 선택합니다: loadedResult is not null ? _sampleCopyReference : null / 지역 변수를 선언합니다: var reference = loadedResult is not null ? _sampleCopyReference : null; / 변수의 초기값을 지정합니다: reference = loadedResult is not null ? _sampleCopyReference : null
-L001308 |         var reference = loadedResult is not null ? _sampleCopyReference : null; ⟦EOL⟧
-// 해설 L1309: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Shots.GetValueOrDefault(SamplePointId(reference)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(reference) / 조건에 따라 결과식을 선택합니다: reference is null ? null : loadedResult?.Shots.GetValueOrDefault(SamplePointId(reference)) / 지역 변수를 선언합니다: var referenceResult = reference is null ? null : loadedResult?.Shots.GetValueOrDefault(SamplePointId(reference)); / 변수의 초기값을 지정합니다: referenceResult = reference is null ? null : loadedResult?.Shots.GetValueOrDefault(SamplePointId(reference))
-L001309 |         var referenceResult = reference is null ? null : loadedResult?.Shots.GetValueOrDefault(SamplePointId(reference)); ⟦EOL⟧
-// 해설 L1310: 값을 대상에 대입합니다: SampleCopyReferenceText.Text = reference is null ? "-" : SampleResultShotLabel(reference) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultShotLabel(reference) / 조건에 따라 결과식을 선택합니다: reference is null ? "-" : SampleResultShotLabel(reference)
-L001310 |         SampleCopyReferenceText.Text = reference is null ? "-" : SampleResultShotLabel(reference); ⟦EOL⟧
-// 해설 L1311: 값을 대상에 대입합니다: SampleCopyReferenceXText.Text = FormatReferenceAxis(referenceResult?.XUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatReferenceAxis(referenceResult?.XUm)
-L001311 |         SampleCopyReferenceXText.Text = FormatReferenceAxis(referenceResult?.XUm); ⟦EOL⟧
-// 해설 L1312: 값을 대상에 대입합니다: SampleCopyReferenceYText.Text = FormatReferenceAxis(referenceResult?.YUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatReferenceAxis(referenceResult?.YUm)
-L001312 |         SampleCopyReferenceYText.Text = FormatReferenceAxis(referenceResult?.YUm); ⟦EOL⟧
-// 해설 L1313: 구문 블록 경계입니다 · 소속 RefreshMapsCore.
-L001313 |     } ⟦EOL⟧
-L001314 |  ⟦EOL⟧
-// 해설 L1315: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) / 조건에 따라 결과식을 선택합니다: valueUm is double value && double.IsFinite(value) ? (value / 1000.0).ToString("+0.0000;-0.0000;0.0000", CultureInfo.InvariantCulture) + " mm" : "-"
-L001315 |     private static string FormatReferenceAxis(double? valueUm) => valueUm is double value && double.IsFinite(value) ⟦EOL⟧
-// 해설 L1316: 함수·델리게이트 또는 객체 생성자를 호출합니다: (value / 1000.0).ToString("+0.0000;-0.0000;0.0000", CultureInfo.InvariantCulture)
-L001316 |         ? (value / 1000.0).ToString("+0.0000;-0.0000;0.0000", CultureInfo.InvariantCulture) + " mm" ⟦EOL⟧
-// 해설 L1317: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionSampleView.FormatReferenceAxis(double?)
-L001317 |         : "-"; ⟦EOL⟧
-L001318 |  ⟦EOL⟧
-// 해설 L1319: 변수의 초기값을 지정합니다: SampleReviewMeasurementSource = "SAMPLE_REVIEW"
-L001319 |     private const string SampleReviewMeasurementSource = "SAMPLE_REVIEW"; ⟦EOL⟧
+L001293 |             ENSampleOffsetApplyMode.Replace => "갱신 OFFSET 미리보기", ⟦EOL⟧
+// 해설 L1294: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.RefreshMapsCore(bool)
+L001294 |             ENSampleOffsetApplyMode.Accumulate => "누적 OFFSET 미리보기", ⟦EOL⟧
+// 해설 L1295: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.RefreshMapsCore(bool)
+L001295 |             _ => "현재 REVIEW OFFSET" ⟦EOL⟧
+// 해설 L1296: 구문 블록 경계입니다 · 소속 RefreshMapsCore.
+L001296 |         }; ⟦EOL⟧
+// 해설 L1297: 값을 대상에 대입합니다: OffsetMapTitle.Text = OffsetCollapsedTitle.Text = offsetTitle / 값을 대상에 대입합니다: OffsetCollapsedTitle.Text = offsetTitle
+L001297 |         OffsetMapTitle.Text = OffsetCollapsedTitle.Text = offsetTitle; ⟦EOL⟧
+// 해설 L1298: 조건에 따라 결과식을 선택합니다: writePreview is null ? "현재값" : "미리보기" / 지역 변수를 선언합니다: var offsetCountLabel = writePreview is null ? "현재값" : "미리보기"; / 변수의 초기값을 지정합니다: offsetCountLabel = writePreview is null ? "현재값" : "미리보기"
+L001298 |         var offsetCountLabel = writePreview is null ? "현재값" : "미리보기"; ⟦EOL⟧
+// 해설 L1299: 값을 대상에 대입합니다: OffsetSummaryText.Text = $"{offsetCountLabel} {offsets:N0} · 초기화 {initialized:N0} · 값 없음 {Math.Max(0, offsetPoints.Length - offsets - initialized):N0}" / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, offsetPoints.Length - offsets - initialized)
+L001299 |         OffsetSummaryText.Text = $"{offsetCountLabel} {offsets:N0} · 초기화 {initialized:N0} · 값 없음 {Math.Max(0, offsetPoints.Length - offsets - initialized):N0}"; ⟦EOL⟧
+// 해설 L1300: 지역 변수를 선언합니다: var offsetFileName = writePreview?.BasisFileName ?? _snapshot.FinalOffsetFileName; / 변수의 초기값을 지정합니다: offsetFileName = writePreview?.BasisFileName ?? _snapshot.FinalOffsetFileName
+L001300 |         var offsetFileName = writePreview?.BasisFileName ?? _snapshot.FinalOffsetFileName; ⟦EOL⟧
+// 해설 L1301: 값을 대상에 대입합니다: OffsetFileNameText.Text = !string.IsNullOrWhiteSpace(offsetFileName) ? offsetFileName : "Review Offset 파일 없음" / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(offsetFileName) / 조건에 따라 결과식을 선택합니다: !string.IsNullOrWhiteSpace(offsetFileName) ? offsetFileName : "Review Offset 파일 없음"
+L001301 |         OffsetFileNameText.Text = !string.IsNullOrWhiteSpace(offsetFileName) ? offsetFileName : "Review Offset 파일 없음"; ⟦EOL⟧
+// 해설 L1302: 값을 대상에 대입합니다: OffsetFileNameText.ToolTip = writePreview is not null ? OffsetFileNameText.Text : !string.IsNullOrWhiteSpace(_snapshot.FinalOffsetFilePath) ? _snapshot.FinalOffsetFilePath : _snapshot.FinalOffsetStatusText / 조건에 따라 결과식을 선택합니다: writePreview is not null ? OffsetFileNameText.Text : !string.IsNullOrWhiteSpace(_snapshot.FinalOffsetFilePath) ? _snapshot.FinalOffsetFilePath : _snapshot.FinalOffsetStatusText
+L001302 |         OffsetFileNameText.ToolTip = writePreview is not null ? OffsetFileNameText.Text ⟦EOL⟧
+// 해설 L1303: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(_snapshot.FinalOffsetFilePath) / 조건에 따라 결과식을 선택합니다: !string.IsNullOrWhiteSpace(_snapshot.FinalOffsetFilePath) ? _snapshot.FinalOffsetFilePath : _snapshot.FinalOffsetStatusText
+L001303 |             : !string.IsNullOrWhiteSpace(_snapshot.FinalOffsetFilePath) ? _snapshot.FinalOffsetFilePath : _snapshot.FinalOffsetStatusText; ⟦EOL⟧
+// 해설 L1304: 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 조건에 따라 결과식을 선택합니다: editing ? CurrentLoadedSampleResult() : null / 지역 변수를 선언합니다: var loadedResult = editing ? CurrentLoadedSampleResult() : null; / 변수의 초기값을 지정합니다: loadedResult = editing ? CurrentLoadedSampleResult() : null
+L001304 |         var loadedResult = editing ? CurrentLoadedSampleResult() : null; ⟦EOL⟧
+// 해설 L1305: 함수·델리게이트 또는 객체 생성자를 호출합니다: UpdateSampleOffsetControls(loadedResult, preview is not null)
+L001305 |         UpdateSampleOffsetControls(loadedResult, preview is not null); ⟦EOL⟧
+// 해설 L1306: 지역 변수를 선언합니다: var resultPath = loadedResult?.FilePath; / 변수의 초기값을 지정합니다: resultPath = loadedResult?.FilePath
+L001306 |         var resultPath = loadedResult?.FilePath; ⟦EOL⟧
+// 해설 L1307: 값을 대상에 대입합니다: SampleResultInspectionText.Text = string.IsNullOrWhiteSpace(loadedResult?.InspectionSummary) ? "-" : loadedResult.InspectionSummary / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(loadedResult?.InspectionSummary) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(loadedResult?.InspectionSummary) ? "-" : loadedResult.InspectionSummary
+L001307 |         SampleResultInspectionText.Text = string.IsNullOrWhiteSpace(loadedResult?.InspectionSummary) ? "-" : loadedResult.InspectionSummary; ⟦EOL⟧
+// 해설 L1308: 값을 대상에 대입합니다: SampleResultFileText.Text = string.IsNullOrWhiteSpace(resultPath) ? "-" : Path.GetFileName(resultPath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(resultPath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileName(resultPath) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(resultPath) ? "-" : Path.GetFileName(resultPath)
+L001308 |         SampleResultFileText.Text = string.IsNullOrWhiteSpace(resultPath) ? "-" : Path.GetFileName(resultPath); ⟦EOL⟧
+// 해설 L1309: 값을 대상에 대입합니다: SampleResultFileText.ToolTip = resultPath
+L001309 |         SampleResultFileText.ToolTip = resultPath; ⟦EOL⟧
+// 해설 L1310: 조건에 따라 결과식을 선택합니다: loadedResult is not null ? _sampleCopyReference : null / 지역 변수를 선언합니다: var reference = loadedResult is not null ? _sampleCopyReference : null; / 변수의 초기값을 지정합니다: reference = loadedResult is not null ? _sampleCopyReference : null
+L001310 |         var reference = loadedResult is not null ? _sampleCopyReference : null; ⟦EOL⟧
+// 해설 L1311: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Shots.GetValueOrDefault(SamplePointId(reference)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(reference) / 조건에 따라 결과식을 선택합니다: reference is null ? null : loadedResult?.Shots.GetValueOrDefault(SamplePointId(reference)) / 지역 변수를 선언합니다: var referenceResult = reference is null ? null : loadedResult?.Shots.GetValueOrDefault(SamplePointId(reference)); / 변수의 초기값을 지정합니다: referenceResult = reference is null ? null : loadedResult?.Shots.GetValueOrDefault(SamplePointId(reference))
+L001311 |         var referenceResult = reference is null ? null : loadedResult?.Shots.GetValueOrDefault(SamplePointId(reference)); ⟦EOL⟧
+// 해설 L1312: 값을 대상에 대입합니다: SampleCopyReferenceText.Text = reference is null ? "-" : SampleResultShotLabel(reference) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultShotLabel(reference) / 조건에 따라 결과식을 선택합니다: reference is null ? "-" : SampleResultShotLabel(reference)
+L001312 |         SampleCopyReferenceText.Text = reference is null ? "-" : SampleResultShotLabel(reference); ⟦EOL⟧
+// 해설 L1313: 값을 대상에 대입합니다: SampleCopyReferenceXText.Text = FormatReferenceAxis(referenceResult?.XUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatReferenceAxis(referenceResult?.XUm)
+L001313 |         SampleCopyReferenceXText.Text = FormatReferenceAxis(referenceResult?.XUm); ⟦EOL⟧
+// 해설 L1314: 값을 대상에 대입합니다: SampleCopyReferenceYText.Text = FormatReferenceAxis(referenceResult?.YUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatReferenceAxis(referenceResult?.YUm)
+L001314 |         SampleCopyReferenceYText.Text = FormatReferenceAxis(referenceResult?.YUm); ⟦EOL⟧
+// 해설 L1315: 구문 블록 경계입니다 · 소속 RefreshMapsCore.
+L001315 |     } ⟦EOL⟧
+L001316 |  ⟦EOL⟧
+// 해설 L1317: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) / 조건에 따라 결과식을 선택합니다: valueUm is double value && double.IsFinite(value) ? (value / 1000.0).ToString("+0.0000;-0.0000;0.0000", CultureInfo.InvariantCulture) + " mm" : "-"
+L001317 |     private static string FormatReferenceAxis(double? valueUm) => valueUm is double value && double.IsFinite(value) ⟦EOL⟧
+// 해설 L1318: 함수·델리게이트 또는 객체 생성자를 호출합니다: (value / 1000.0).ToString("+0.0000;-0.0000;0.0000", CultureInfo.InvariantCulture)
+L001318 |         ? (value / 1000.0).ToString("+0.0000;-0.0000;0.0000", CultureInfo.InvariantCulture) + " mm" ⟦EOL⟧
+// 해설 L1319: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionSampleView.FormatReferenceAxis(double?)
+L001319 |         : "-"; ⟦EOL⟧
 L001320 |  ⟦EOL⟧
-// 해설 L1321: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionSampleView.HasDisplayedResult(Drilling.UI.Views.CManualInspectionUiPoint)
-L001321 |     private static bool HasDisplayedResult(CManualInspectionUiPoint point) => ⟦EOL⟧
-// 해설 L1322: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionSampleView.HasDisplayedResult(Drilling.UI.Views.CManualInspectionUiPoint)
-L001322 |         point.HasMeasurementHistory || (point.Source == SampleReviewMeasurementSource && point.WorkingJudge is "OK" or "NG"); ⟦EOL⟧
-L001323 |  ⟦EOL⟧
-// 해설 L1324: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.FilterEditedResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiSnapshot)
-L001324 |     private CManualInspectionUiPoint[] FilterEditedResultPoints(CManualInspectionUiPoint[] basisPoints, ⟦EOL⟧
-// 해설 L1325: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.FilterEditedResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiSnapshot)
-L001325 |         CManualInspectionUiSnapshot displaySnapshot) ⟦EOL⟧
-// 해설 L1326: 구문 블록 경계입니다 · 소속 FilterEditedResultPoints.
-L001326 |     { ⟦EOL⟧
-// 해설 L1327: 조건에 따라 분기합니다: if (!HasResultViewFilter) / 호출자에게 값 또는 제어를 반환합니다: return basisPoints;
-L001327 |         if (!HasResultViewFilter) return basisPoints; ⟦EOL⟧
-// 해설 L1328: 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 조건에 따라 분기합니다: if (CurrentLoadedSampleResult() is not { } frame) / 호출자에게 값 또는 제어를 반환합니다: return [];
-L001328 |         if (CurrentLoadedSampleResult() is not { } frame) return []; ⟦EOL⟧
-// 해설 L1329: 지역 변수를 선언합니다: var onlyNg = ResultEditOnlyNg; / 변수의 초기값을 지정합니다: onlyNg = ResultEditOnlyNg
-L001329 |         var onlyNg = ResultEditOnlyNg; ⟦EOL⟧
-// 해설 L1330: 지역 변수를 선언합니다: var level = ResultEditLevel; / 변수의 초기값을 지정합니다: level = ResultEditLevel
-L001330 |         var level = ResultEditLevel; ⟦EOL⟧
-// 해설 L1331: 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints.Where(point => !point.IsMasked && frame.Shots.GetValueOrDefault(SamplePointId(point)) is { Judge: "OK" or "NG" } result && (!onlyNg || result.Judge == "NG") && (level < 0 || CManualInspectionLevels.Evaluate(r… / 호출자에게 값 또는 제어를 반환합니다: return basisPoints.Where(point => !point.IsMasked && frame.Shots.GetValueOrDefault(SamplePointId(point)) is { Judge: "OK" or "NG" } result && (!onlyNg || result.Judge == "NG") && (level < 0 || CManualInspectionLevels.Evaluate(resu
-L001331 |         return basisPoints.Where(point => !point.IsMasked ⟦EOL⟧
-// 해설 L1332: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.Shots.GetValueOrDefault(SamplePointId(point)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point)
-L001332 |             && frame.Shots.GetValueOrDefault(SamplePointId(point)) is { Judge: "OK" or "NG" } result ⟦EOL⟧
-// 해설 L1333: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.FilterEditedResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiSnapshot)
-L001333 |             && (!onlyNg || result.Judge == "NG") ⟦EOL⟧
-// 해설 L1334: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionLevels.Evaluate(result.XUm, result.YUm, displaySnapshot.LevelMetric, displaySnapshot.LevelBoundsUm)
-L001334 |             && (level < 0 || CManualInspectionLevels.Evaluate(result.XUm, result.YUm, ⟦EOL⟧
+// 해설 L1321: 변수의 초기값을 지정합니다: SampleReviewMeasurementSource = "SAMPLE_REVIEW"
+L001321 |     private const string SampleReviewMeasurementSource = "SAMPLE_REVIEW"; ⟦EOL⟧
+L001322 |  ⟦EOL⟧
+// 해설 L1323: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionSampleView.HasDisplayedResult(Drilling.UI.Views.CManualInspectionUiPoint)
+L001323 |     private static bool HasDisplayedResult(CManualInspectionUiPoint point) => ⟦EOL⟧
+// 해설 L1324: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionSampleView.HasDisplayedResult(Drilling.UI.Views.CManualInspectionUiPoint)
+L001324 |         point.HasMeasurementHistory || (point.Source == SampleReviewMeasurementSource && point.WorkingJudge is "OK" or "NG"); ⟦EOL⟧
+L001325 |  ⟦EOL⟧
+// 해설 L1326: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.FilterEditedResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiSnapshot)
+L001326 |     private CManualInspectionUiPoint[] FilterEditedResultPoints(CManualInspectionUiPoint[] basisPoints, ⟦EOL⟧
+// 해설 L1327: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.FilterEditedResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiSnapshot)
+L001327 |         CManualInspectionUiSnapshot displaySnapshot) ⟦EOL⟧
+// 해설 L1328: 구문 블록 경계입니다 · 소속 FilterEditedResultPoints.
+L001328 |     { ⟦EOL⟧
+// 해설 L1329: 조건에 따라 분기합니다: if (!HasResultViewFilter) / 호출자에게 값 또는 제어를 반환합니다: return basisPoints;
+L001329 |         if (!HasResultViewFilter) return basisPoints; ⟦EOL⟧
+// 해설 L1330: 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 조건에 따라 분기합니다: if (CurrentLoadedSampleResult() is not { } frame) / 호출자에게 값 또는 제어를 반환합니다: return [];
+L001330 |         if (CurrentLoadedSampleResult() is not { } frame) return []; ⟦EOL⟧
+// 해설 L1331: 지역 변수를 선언합니다: var onlyNg = ResultEditOnlyNg; / 변수의 초기값을 지정합니다: onlyNg = ResultEditOnlyNg
+L001331 |         var onlyNg = ResultEditOnlyNg; ⟦EOL⟧
+// 해설 L1332: 지역 변수를 선언합니다: var level = ResultEditLevel; / 변수의 초기값을 지정합니다: level = ResultEditLevel
+L001332 |         var level = ResultEditLevel; ⟦EOL⟧
+// 해설 L1333: 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints.Where(point => !point.IsMasked && frame.Shots.GetValueOrDefault(SamplePointId(point)) is { Judge: "OK" or "NG" } result && (!onlyNg || result.Judge == "NG") && (level < 0 || CManualInspectionLevels.Evaluate(r… / 호출자에게 값 또는 제어를 반환합니다: return basisPoints.Where(point => !point.IsMasked && frame.Shots.GetValueOrDefault(SamplePointId(point)) is { Judge: "OK" or "NG" } result && (!onlyNg || result.Judge == "NG") && (level < 0 || CManualInspectionLevels.Evaluate(resu
+L001333 |         return basisPoints.Where(point => !point.IsMasked ⟦EOL⟧
+// 해설 L1334: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.Shots.GetValueOrDefault(SamplePointId(point)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point)
+L001334 |             && frame.Shots.GetValueOrDefault(SamplePointId(point)) is { Judge: "OK" or "NG" } result ⟦EOL⟧
 // 해설 L1335: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.FilterEditedResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiSnapshot)
-L001335 |                 displaySnapshot.LevelMetric, displaySnapshot.LevelBoundsUm) == level)).ToArray(); ⟦EOL⟧
-// 해설 L1336: 구문 블록 경계입니다 · 소속 FilterEditedResultPoints.
-L001336 |     } ⟦EOL⟧
-L001337 |  ⟦EOL⟧
-// 해설 L1338: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.AddEditedFineLineMasks(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiPoint[])
-L001338 |     private CManualInspectionUiPoint[] AddEditedFineLineMasks(CManualInspectionUiPoint[] basisPoints, ⟦EOL⟧
-// 해설 L1339: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.AddEditedFineLineMasks(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiPoint[])
-L001339 |         CManualInspectionUiPoint[] results) ⟦EOL⟧
-// 해설 L1340: 구문 블록 경계입니다 · 소속 AddEditedFineLineMasks.
-L001340 |     { ⟦EOL⟧
-// 해설 L1341: 조건에 따라 분기합니다: if (!_inspectionFilterEnabled || ResultEditOnlyNg || ResultEditLevel >= 0 || results.Length == 0 || !string.Equals(CurrentLoadedSampleResult()?.Mode, "FINE", StringComparison.OrdinalIgnoreCase))
-L001341 |         if (!_inspectionFilterEnabled || ResultEditOnlyNg || ResultEditLevel >= 0 || results.Length == 0 ⟦EOL⟧
-// 해설 L1342: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Equals(CurrentLoadedSampleResult()?.Mode, "FINE", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 호출자에게 값 또는 제어를 반환합니다: return results;
-L001342 |             || !string.Equals(CurrentLoadedSampleResult()?.Mode, "FINE", StringComparison.OrdinalIgnoreCase)) return results; ⟦EOL⟧
-// 해설 L1343: 함수·델리게이트 또는 객체 생성자를 호출합니다: results.Select(point => (point.CellNo, point.HeadNo, point.Row)).ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: results.Select(point => (point.CellNo, point.HeadNo, point.Row)) / 지역 변수를 선언합니다: var measuredLines = results.Select(point => (point.CellNo, point.HeadNo, point.Row)).ToHashSet(); / 변수의 초기값을 지정합니다: measuredLines = results.Select(point => (point.CellNo, point.HeadNo, point.Row)).ToHashSet()
-L001343 |         var measuredLines = results.Select(point => (point.CellNo, point.HeadNo, point.Row)).ToHashSet(); ⟦EOL⟧
-// 해설 L1344: 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints.Where(point => point.IsMasked && measuredLines.Contains((point.CellNo, point.HeadNo, point.Row))) .Select(point => point with { WorkingJudge = "UNMEASURED", WorkingXUm = null, WorkingYUm = null }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints.Where(point => point.IsMasked && measuredLines.Contains((point.CellNo, point.HeadNo, point.Row))) / 호출자에게 값 또는 제어를 반환합니다: return [..results, ..basisPoints.Where(point => point.IsMasked && measuredLines.Contains((point.CellNo, point.HeadNo, point.Row))) .Select(po
-L001344 |         return [..results, ..basisPoints.Where(point => point.IsMasked ⟦EOL⟧
-// 해설 L1345: 함수·델리게이트 또는 객체 생성자를 호출합니다: measuredLines.Contains((point.CellNo, point.HeadNo, point.Row))
-L001345 |             && measuredLines.Contains((point.CellNo, point.HeadNo, point.Row))) ⟦EOL⟧
-// 해설 L1346: 값을 대상에 대입합니다: WorkingJudge = "UNMEASURED" / 값을 대상에 대입합니다: WorkingXUm = null / 값을 대상에 대입합니다: WorkingYUm = null
-L001346 |             .Select(point => point with { WorkingJudge = "UNMEASURED", WorkingXUm = null, WorkingYUm = null })]; ⟦EOL⟧
-// 해설 L1347: 구문 블록 경계입니다 · 소속 AddEditedFineLineMasks.
-L001347 |     } ⟦EOL⟧
-L001348 |  ⟦EOL⟧
-// 해설 L1349: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleReviewResults(Drilling.UI.Views.CManualInspectionUiPoint[])
-L001349 |     private CManualInspectionUiPoint[] OverlaySampleReviewResults(CManualInspectionUiPoint[] points) ⟦EOL⟧
-// 해설 L1350: 구문 블록 경계입니다 · 소속 OverlaySampleReviewResults.
-L001350 |     { ⟦EOL⟧
-// 해설 L1351: 지역 변수를 선언합니다: var editing = _inspectionMode == ResultEditMode; / 변수의 초기값을 지정합니다: editing = _inspectionMode == ResultEditMode
-L001351 |         var editing = _inspectionMode == ResultEditMode; ⟦EOL⟧
-// 해설 L1352: 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 조건에 따라 결과식을 선택합니다: editing ? CurrentLoadedSampleResult() : InspectionPreviewProvider?.SampleReviewResults / 지역 변수를 선언합니다: var frame = editing ? CurrentLoadedSampleResult() : InspectionPreviewProvider?.SampleReviewResults; / 변수의 초기값을 지정합니다: frame = editing ? CurrentLoadedSampleResult() : InspectionPreviewProvider?.SampleReviewResults
-L001352 |         var frame = editing ? CurrentLoadedSampleResult() : InspectionPreviewProvider?.SampleReviewResults; ⟦EOL⟧
-// 해설 L1353: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, _sampleDisplayFrame) / 조건에 따라 분기합니다: if (!ReferenceEquals(frame, _sampleDisplayFrame))
-L001353 |         if (!ReferenceEquals(frame, _sampleDisplayFrame)) ⟦EOL⟧
-// 해설 L1354: 구문 블록 경계입니다 · 소속 OverlaySampleReviewResults.
-L001354 |         { ⟦EOL⟧
-// 해설 L1355: 값을 대상에 대입합니다: _sampleDisplayFrame = frame
-L001355 |             _sampleDisplayFrame = frame; ⟦EOL⟧
-// 해설 L1356: 함수·델리게이트 또는 객체 생성자를 호출합니다: _sampleDisplayPoints.Clear()
-L001356 |             _sampleDisplayPoints.Clear(); ⟦EOL⟧
-// 해설 L1357: 구문 블록 경계입니다 · 소속 OverlaySampleReviewResults.
-L001357 |         } ⟦EOL⟧
-// 해설 L1358: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.RecipeId.Equals(_snapshot.RecipeId, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (!editing && (frame is null || !frame.RecipeId.Equals(_snapshot.RecipeId, StringComparison.OrdinalIgnoreCase) || frame.RunId != _snapshot.RunId || frame.BeamNo != SelectedBeamNo()))
-L001358 |         if (!editing && (frame is null || !frame.RecipeId.Equals(_snapshot.RecipeId, StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
-// 해설 L1359: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectedBeamNo()
-L001359 |             || frame.RunId != _snapshot.RunId || frame.BeamNo != SelectedBeamNo())) ⟦EOL⟧
-// 해설 L1360: 호출자에게 값 또는 제어를 반환합니다: return points;
-L001360 |             return points; ⟦EOL⟧
-L001361 |  ⟦EOL⟧
-// 해설 L1362: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => { var id = SamplePointId(point); var result = frame?.Shots.GetValueOrDefault(id); if (point.IsMasked || (!editing && frame?.Shots.ContainsKey(id) != true)) return point; if (_sampleDisplayPoints.Tr… / 호출자에게 값 또는 제어를 반환합니다: return points.Select(point => { var id = SamplePointId(point); var result = frame?.Shots.GetValueOrDefault(id); if (point.IsMasked || (!editing && frame?.Shots.ContainsKey(id) != true)) return point; if (_sampleDisplayPoints.TryGe
-L001362 |         return points.Select(point => ⟦EOL⟧
-// 해설 L1363: 구문 블록 경계입니다 · 소속 OverlaySampleReviewResults.
-L001363 |         { ⟦EOL⟧
-// 해설 L1364: 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point) / 지역 변수를 선언합니다: var id = SamplePointId(point); / 변수의 초기값을 지정합니다: id = SamplePointId(point)
-L001364 |             var id = SamplePointId(point); ⟦EOL⟧
-// 해설 L1365: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Shots.GetValueOrDefault(id) / 지역 변수를 선언합니다: var result = frame?.Shots.GetValueOrDefault(id); / 변수의 초기값을 지정합니다: result = frame?.Shots.GetValueOrDefault(id)
-L001365 |             var result = frame?.Shots.GetValueOrDefault(id); ⟦EOL⟧
-// 해설 L1366: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Shots.ContainsKey(id) / 조건에 따라 분기합니다: if (point.IsMasked || (!editing && frame?.Shots.ContainsKey(id) != true)) / 호출자에게 값 또는 제어를 반환합니다: return point;
-L001366 |             if (point.IsMasked || (!editing && frame?.Shots.ContainsKey(id) != true)) return point; ⟦EOL⟧
-// 해설 L1367: 함수·델리게이트 또는 객체 생성자를 호출합니다: _sampleDisplayPoints.TryGetValue(point.Key, out var cached) / 조건에 따라 분기합니다: if (_sampleDisplayPoints.TryGetValue(point.Key, out var cached) && ReferenceEquals(point, cached.Source) && Equals(cached.Result, result))
-L001367 |             if (_sampleDisplayPoints.TryGetValue(point.Key, out var cached) ⟦EOL⟧
-// 해설 L1368: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(point, cached.Source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Equals(cached.Result, result)
-L001368 |                 && ReferenceEquals(point, cached.Source) && Equals(cached.Result, result)) ⟦EOL⟧
-// 해설 L1369: 호출자에게 값 또는 제어를 반환합니다: return cached.Display;
-L001369 |                 return cached.Display; ⟦EOL⟧
-// 해설 L1370: 지역 변수를 선언합니다: var display = point with { WorkingJudge = result?.Judge ?? "UNMEASURED", WorkingXUm = result?.XUm, WorkingYUm = result?.YUm, BeamNo = result is null ? point.BeamNo : frame!.GetShotBeam(id), IsMeasurementOffsetInitialized = false,  / 변수의 초기값을 지정합니다: display = point with { WorkingJudge = result?.Judge ?? "UNMEASURED", WorkingXUm = result?.XUm, WorkingYUm = result?.YUm, BeamNo = result is null ? point.BeamNo : frame!.GetShotBeam(id), IsMeasurementOffsetInitialized = false, IsMe
-L001370 |             var display = point with ⟦EOL⟧
-// 해설 L1371: 구문 블록 경계입니다 · 소속 OverlaySampleReviewResults.
-L001371 |             { ⟦EOL⟧
-// 해설 L1372: 값을 대상에 대입합니다: WorkingJudge = result?.Judge ?? "UNMEASURED"
-L001372 |                 WorkingJudge = result?.Judge ?? "UNMEASURED", ⟦EOL⟧
-// 해설 L1373: 값을 대상에 대입합니다: WorkingXUm = result?.XUm
-L001373 |                 WorkingXUm = result?.XUm, ⟦EOL⟧
-// 해설 L1374: 값을 대상에 대입합니다: WorkingYUm = result?.YUm
-L001374 |                 WorkingYUm = result?.YUm, ⟦EOL⟧
-// 해설 L1375: 값을 대상에 대입합니다: BeamNo = result is null ? point.BeamNo : frame!.GetShotBeam(id) / 함수·델리게이트 또는 객체 생성자를 호출합니다: frame!.GetShotBeam(id) / 조건에 따라 결과식을 선택합니다: result is null ? point.BeamNo : frame!.GetShotBeam(id)
-L001375 |                 BeamNo = result is null ? point.BeamNo : frame!.GetShotBeam(id), ⟦EOL⟧
-// 해설 L1376: 값을 대상에 대입합니다: IsMeasurementOffsetInitialized = false
-L001376 |                 IsMeasurementOffsetInitialized = false, ⟦EOL⟧
-// 해설 L1377: 값을 대상에 대입합니다: IsMeasurementStateCleared = result is { Judge: "NG", XUm: null }
-L001377 |                 IsMeasurementStateCleared = result is { Judge: "NG", XUm: null }, ⟦EOL⟧
-// 해설 L1378: 값을 대상에 대입합니다: Source = SampleReviewMeasurementSource
-L001378 |                 Source = SampleReviewMeasurementSource, ⟦EOL⟧
-// 해설 L1379: 값을 대상에 대입합니다: IsProxy = false
-L001379 |                 IsProxy = false, ⟦EOL⟧
-// 해설 L1380: 값을 대상에 대입합니다: ReferenceKey = ""
-L001380 |                 ReferenceKey = "", ⟦EOL⟧
-// 해설 L1381: 값을 대상에 대입합니다: DisplayedMeasurementOrigin = result is null ? "" : $"SAMPLE {frame!.Mode} · Beam {frame.GetShotBeam(id)}" / 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.GetShotBeam(id) / 조건에 따라 결과식을 선택합니다: result is null ? "" : $"SAMPLE {frame!.Mode} · Beam {frame.GetShotBeam(id)}"
-L001381 |                 DisplayedMeasurementOrigin = result is null ? "" : $"SAMPLE {frame!.Mode} · Beam {frame.GetShotBeam(id)}" ⟦EOL⟧
-// 해설 L1382: 구문 블록 경계입니다 · 소속 OverlaySampleReviewResults.
-L001382 |             }; ⟦EOL⟧
-// 해설 L1383: 값을 대상에 대입합니다: _sampleDisplayPoints[point.Key] = (point, result, display)
-L001383 |             _sampleDisplayPoints[point.Key] = (point, result, display); ⟦EOL⟧
-// 해설 L1384: 호출자에게 값 또는 제어를 반환합니다: return display;
-L001384 |             return display; ⟦EOL⟧
-// 해설 L1385: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleReviewResults(Drilling.UI.Views.CManualInspectionUiPoint[])
-L001385 |         }).ToArray(); ⟦EOL⟧
-// 해설 L1386: 구문 블록 경계입니다 · 소속 OverlaySampleReviewResults.
-L001386 |     } ⟦EOL⟧
-L001387 |  ⟦EOL⟧
-// 해설 L1388: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.GetResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionSampleView.InspectionP
-L001388 |     private CManualInspectionUiPoint[] GetResultPoints( ⟦EOL⟧
-// 해설 L1389: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.GetResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionSampleView.InspectionP
-L001389 |         CManualInspectionUiPoint[] basisPoints, ⟦EOL⟧
+L001335 |             && (!onlyNg || result.Judge == "NG") ⟦EOL⟧
+// 해설 L1336: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionLevels.Evaluate(result.XUm, result.YUm, displaySnapshot.LevelMetric, displaySnapshot.LevelBoundsUm)
+L001336 |             && (level < 0 || CManualInspectionLevels.Evaluate(result.XUm, result.YUm, ⟦EOL⟧
+// 해설 L1337: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.FilterEditedResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiSnapshot)
+L001337 |                 displaySnapshot.LevelMetric, displaySnapshot.LevelBoundsUm) == level)).ToArray(); ⟦EOL⟧
+// 해설 L1338: 구문 블록 경계입니다 · 소속 FilterEditedResultPoints.
+L001338 |     } ⟦EOL⟧
+L001339 |  ⟦EOL⟧
+// 해설 L1340: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.AddEditedFineLineMasks(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiPoint[])
+L001340 |     private CManualInspectionUiPoint[] AddEditedFineLineMasks(CManualInspectionUiPoint[] basisPoints, ⟦EOL⟧
+// 해설 L1341: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.AddEditedFineLineMasks(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionUiPoint[])
+L001341 |         CManualInspectionUiPoint[] results) ⟦EOL⟧
+// 해설 L1342: 구문 블록 경계입니다 · 소속 AddEditedFineLineMasks.
+L001342 |     { ⟦EOL⟧
+// 해설 L1343: 조건에 따라 분기합니다: if (!_inspectionFilterEnabled || ResultEditOnlyNg || ResultEditLevel >= 0 || results.Length == 0 || !string.Equals(CurrentLoadedSampleResult()?.Mode, "FINE", StringComparison.OrdinalIgnoreCase))
+L001343 |         if (!_inspectionFilterEnabled || ResultEditOnlyNg || ResultEditLevel >= 0 || results.Length == 0 ⟦EOL⟧
+// 해설 L1344: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Equals(CurrentLoadedSampleResult()?.Mode, "FINE", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 호출자에게 값 또는 제어를 반환합니다: return results;
+L001344 |             || !string.Equals(CurrentLoadedSampleResult()?.Mode, "FINE", StringComparison.OrdinalIgnoreCase)) return results; ⟦EOL⟧
+// 해설 L1345: 함수·델리게이트 또는 객체 생성자를 호출합니다: results.Select(point => (point.CellNo, point.HeadNo, point.Row)).ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: results.Select(point => (point.CellNo, point.HeadNo, point.Row)) / 지역 변수를 선언합니다: var measuredLines = results.Select(point => (point.CellNo, point.HeadNo, point.Row)).ToHashSet(); / 변수의 초기값을 지정합니다: measuredLines = results.Select(point => (point.CellNo, point.HeadNo, point.Row)).ToHashSet()
+L001345 |         var measuredLines = results.Select(point => (point.CellNo, point.HeadNo, point.Row)).ToHashSet(); ⟦EOL⟧
+// 해설 L1346: 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints.Where(point => point.IsMasked && measuredLines.Contains((point.CellNo, point.HeadNo, point.Row))) .Select(point => point with { WorkingJudge = "UNMEASURED", WorkingXUm = null, WorkingYUm = null }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints.Where(point => point.IsMasked && measuredLines.Contains((point.CellNo, point.HeadNo, point.Row))) / 호출자에게 값 또는 제어를 반환합니다: return [..results, ..basisPoints.Where(point => point.IsMasked && measuredLines.Contains((point.CellNo, point.HeadNo, point.Row))) .Select(po
+L001346 |         return [..results, ..basisPoints.Where(point => point.IsMasked ⟦EOL⟧
+// 해설 L1347: 함수·델리게이트 또는 객체 생성자를 호출합니다: measuredLines.Contains((point.CellNo, point.HeadNo, point.Row))
+L001347 |             && measuredLines.Contains((point.CellNo, point.HeadNo, point.Row))) ⟦EOL⟧
+// 해설 L1348: 값을 대상에 대입합니다: WorkingJudge = "UNMEASURED" / 값을 대상에 대입합니다: WorkingXUm = null / 값을 대상에 대입합니다: WorkingYUm = null
+L001348 |             .Select(point => point with { WorkingJudge = "UNMEASURED", WorkingXUm = null, WorkingYUm = null })]; ⟦EOL⟧
+// 해설 L1349: 구문 블록 경계입니다 · 소속 AddEditedFineLineMasks.
+L001349 |     } ⟦EOL⟧
+L001350 |  ⟦EOL⟧
+// 해설 L1351: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleReviewResults(Drilling.UI.Views.CManualInspectionUiPoint[])
+L001351 |     private CManualInspectionUiPoint[] OverlaySampleReviewResults(CManualInspectionUiPoint[] points) ⟦EOL⟧
+// 해설 L1352: 구문 블록 경계입니다 · 소속 OverlaySampleReviewResults.
+L001352 |     { ⟦EOL⟧
+// 해설 L1353: 지역 변수를 선언합니다: var editing = _inspectionMode == ResultEditMode; / 변수의 초기값을 지정합니다: editing = _inspectionMode == ResultEditMode
+L001353 |         var editing = _inspectionMode == ResultEditMode; ⟦EOL⟧
+// 해설 L1354: 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 조건에 따라 결과식을 선택합니다: editing ? CurrentLoadedSampleResult() : InspectionPreviewProvider?.SampleReviewResults / 지역 변수를 선언합니다: var frame = editing ? CurrentLoadedSampleResult() : InspectionPreviewProvider?.SampleReviewResults; / 변수의 초기값을 지정합니다: frame = editing ? CurrentLoadedSampleResult() : InspectionPreviewProvider?.SampleReviewResults
+L001354 |         var frame = editing ? CurrentLoadedSampleResult() : InspectionPreviewProvider?.SampleReviewResults; ⟦EOL⟧
+// 해설 L1355: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, _sampleDisplayFrame) / 조건에 따라 분기합니다: if (!ReferenceEquals(frame, _sampleDisplayFrame))
+L001355 |         if (!ReferenceEquals(frame, _sampleDisplayFrame)) ⟦EOL⟧
+// 해설 L1356: 구문 블록 경계입니다 · 소속 OverlaySampleReviewResults.
+L001356 |         { ⟦EOL⟧
+// 해설 L1357: 값을 대상에 대입합니다: _sampleDisplayFrame = frame
+L001357 |             _sampleDisplayFrame = frame; ⟦EOL⟧
+// 해설 L1358: 함수·델리게이트 또는 객체 생성자를 호출합니다: _sampleDisplayPoints.Clear()
+L001358 |             _sampleDisplayPoints.Clear(); ⟦EOL⟧
+// 해설 L1359: 구문 블록 경계입니다 · 소속 OverlaySampleReviewResults.
+L001359 |         } ⟦EOL⟧
+// 해설 L1360: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.RecipeId.Equals(_snapshot.RecipeId, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (!editing && (frame is null || !frame.RecipeId.Equals(_snapshot.RecipeId, StringComparison.OrdinalIgnoreCase) || frame.RunId != _snapshot.RunId || frame.BeamNo != SelectedBeamNo()))
+L001360 |         if (!editing && (frame is null || !frame.RecipeId.Equals(_snapshot.RecipeId, StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L1361: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectedBeamNo()
+L001361 |             || frame.RunId != _snapshot.RunId || frame.BeamNo != SelectedBeamNo())) ⟦EOL⟧
+// 해설 L1362: 호출자에게 값 또는 제어를 반환합니다: return points;
+L001362 |             return points; ⟦EOL⟧
+L001363 |  ⟦EOL⟧
+// 해설 L1364: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => { var id = SamplePointId(point); var result = frame?.Shots.GetValueOrDefault(id); if (point.IsMasked || (!editing && frame?.Shots.ContainsKey(id) != true)) return point; if (_sampleDisplayPoints.Tr… / 호출자에게 값 또는 제어를 반환합니다: return points.Select(point => { var id = SamplePointId(point); var result = frame?.Shots.GetValueOrDefault(id); if (point.IsMasked || (!editing && frame?.Shots.ContainsKey(id) != true)) return point; if (_sampleDisplayPoints.TryGe
+L001364 |         return points.Select(point => ⟦EOL⟧
+// 해설 L1365: 구문 블록 경계입니다 · 소속 OverlaySampleReviewResults.
+L001365 |         { ⟦EOL⟧
+// 해설 L1366: 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point) / 지역 변수를 선언합니다: var id = SamplePointId(point); / 변수의 초기값을 지정합니다: id = SamplePointId(point)
+L001366 |             var id = SamplePointId(point); ⟦EOL⟧
+// 해설 L1367: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Shots.GetValueOrDefault(id) / 지역 변수를 선언합니다: var result = frame?.Shots.GetValueOrDefault(id); / 변수의 초기값을 지정합니다: result = frame?.Shots.GetValueOrDefault(id)
+L001367 |             var result = frame?.Shots.GetValueOrDefault(id); ⟦EOL⟧
+// 해설 L1368: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Shots.ContainsKey(id) / 조건에 따라 분기합니다: if (point.IsMasked || (!editing && frame?.Shots.ContainsKey(id) != true)) / 호출자에게 값 또는 제어를 반환합니다: return point;
+L001368 |             if (point.IsMasked || (!editing && frame?.Shots.ContainsKey(id) != true)) return point; ⟦EOL⟧
+// 해설 L1369: 함수·델리게이트 또는 객체 생성자를 호출합니다: _sampleDisplayPoints.TryGetValue(point.Key, out var cached) / 조건에 따라 분기합니다: if (_sampleDisplayPoints.TryGetValue(point.Key, out var cached) && ReferenceEquals(point, cached.Source) && Equals(cached.Result, result))
+L001369 |             if (_sampleDisplayPoints.TryGetValue(point.Key, out var cached) ⟦EOL⟧
+// 해설 L1370: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(point, cached.Source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Equals(cached.Result, result)
+L001370 |                 && ReferenceEquals(point, cached.Source) && Equals(cached.Result, result)) ⟦EOL⟧
+// 해설 L1371: 호출자에게 값 또는 제어를 반환합니다: return cached.Display;
+L001371 |                 return cached.Display; ⟦EOL⟧
+// 해설 L1372: 지역 변수를 선언합니다: var display = point with { WorkingJudge = result?.Judge ?? "UNMEASURED", WorkingXUm = result?.XUm, WorkingYUm = result?.YUm, BeamNo = result is null ? point.BeamNo : frame!.GetShotBeam(id), IsMeasurementOffsetInitialized = false,  / 변수의 초기값을 지정합니다: display = point with { WorkingJudge = result?.Judge ?? "UNMEASURED", WorkingXUm = result?.XUm, WorkingYUm = result?.YUm, BeamNo = result is null ? point.BeamNo : frame!.GetShotBeam(id), IsMeasurementOffsetInitialized = false, IsMe
+L001372 |             var display = point with ⟦EOL⟧
+// 해설 L1373: 구문 블록 경계입니다 · 소속 OverlaySampleReviewResults.
+L001373 |             { ⟦EOL⟧
+// 해설 L1374: 값을 대상에 대입합니다: WorkingJudge = result?.Judge ?? "UNMEASURED"
+L001374 |                 WorkingJudge = result?.Judge ?? "UNMEASURED", ⟦EOL⟧
+// 해설 L1375: 값을 대상에 대입합니다: WorkingXUm = result?.XUm
+L001375 |                 WorkingXUm = result?.XUm, ⟦EOL⟧
+// 해설 L1376: 값을 대상에 대입합니다: WorkingYUm = result?.YUm
+L001376 |                 WorkingYUm = result?.YUm, ⟦EOL⟧
+// 해설 L1377: 값을 대상에 대입합니다: BeamNo = result is null ? point.BeamNo : frame!.GetShotBeam(id) / 함수·델리게이트 또는 객체 생성자를 호출합니다: frame!.GetShotBeam(id) / 조건에 따라 결과식을 선택합니다: result is null ? point.BeamNo : frame!.GetShotBeam(id)
+L001377 |                 BeamNo = result is null ? point.BeamNo : frame!.GetShotBeam(id), ⟦EOL⟧
+// 해설 L1378: 값을 대상에 대입합니다: IsMeasurementOffsetInitialized = false
+L001378 |                 IsMeasurementOffsetInitialized = false, ⟦EOL⟧
+// 해설 L1379: 값을 대상에 대입합니다: IsMeasurementStateCleared = result is { Judge: "NG", XUm: null }
+L001379 |                 IsMeasurementStateCleared = result is { Judge: "NG", XUm: null }, ⟦EOL⟧
+// 해설 L1380: 값을 대상에 대입합니다: Source = SampleReviewMeasurementSource
+L001380 |                 Source = SampleReviewMeasurementSource, ⟦EOL⟧
+// 해설 L1381: 값을 대상에 대입합니다: IsProxy = false
+L001381 |                 IsProxy = false, ⟦EOL⟧
+// 해설 L1382: 값을 대상에 대입합니다: ReferenceKey = ""
+L001382 |                 ReferenceKey = "", ⟦EOL⟧
+// 해설 L1383: 값을 대상에 대입합니다: DisplayedMeasurementOrigin = result is null ? "" : $"SAMPLE {frame!.Mode} · Beam {frame.GetShotBeam(id)}" / 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.GetShotBeam(id) / 조건에 따라 결과식을 선택합니다: result is null ? "" : $"SAMPLE {frame!.Mode} · Beam {frame.GetShotBeam(id)}"
+L001383 |                 DisplayedMeasurementOrigin = result is null ? "" : $"SAMPLE {frame!.Mode} · Beam {frame.GetShotBeam(id)}" ⟦EOL⟧
+// 해설 L1384: 구문 블록 경계입니다 · 소속 OverlaySampleReviewResults.
+L001384 |             }; ⟦EOL⟧
+// 해설 L1385: 값을 대상에 대입합니다: _sampleDisplayPoints[point.Key] = (point, result, display)
+L001385 |             _sampleDisplayPoints[point.Key] = (point, result, display); ⟦EOL⟧
+// 해설 L1386: 호출자에게 값 또는 제어를 반환합니다: return display;
+L001386 |             return display; ⟦EOL⟧
+// 해설 L1387: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.OverlaySampleReviewResults(Drilling.UI.Views.CManualInspectionUiPoint[])
+L001387 |         }).ToArray(); ⟦EOL⟧
+// 해설 L1388: 구문 블록 경계입니다 · 소속 OverlaySampleReviewResults.
+L001388 |     } ⟦EOL⟧
+L001389 |  ⟦EOL⟧
 // 해설 L1390: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.GetResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionSampleView.InspectionP
-L001390 |         InspectionProjection projection) ⟦EOL⟧
-// 해설 L1391: 구문 블록 경계입니다 · 소속 GetResultPoints.
-L001391 |     { ⟦EOL⟧
-// 해설 L1392: 조건에 따라 분기합니다: if (!_inspectionFilterEnabled) / 호출자에게 값 또는 제어를 반환합니다: return basisPoints;
-L001392 |         if (!_inspectionFilterEnabled) return basisPoints; ⟦EOL⟧
-// 해설 L1393: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_resultPointBasisSource, basisPoints) / 조건에 따라 분기합니다: if (ReferenceEquals(_resultPointBasisSource, basisPoints) && ReferenceEquals(_resultPointProjection, projection))
-L001393 |         if (ReferenceEquals(_resultPointBasisSource, basisPoints) ⟦EOL⟧
-// 해설 L1394: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_resultPointProjection, projection)
-L001394 |             && ReferenceEquals(_resultPointProjection, projection)) ⟦EOL⟧
-// 해설 L1395: 구문 블록 경계입니다 · 소속 GetResultPoints.
-L001395 |         { ⟦EOL⟧
-// 해설 L1396: 호출자에게 값 또는 제어를 반환합니다: return _filteredResultPointCache;
-L001396 |             return _filteredResultPointCache; ⟦EOL⟧
+L001390 |     private CManualInspectionUiPoint[] GetResultPoints( ⟦EOL⟧
+// 해설 L1391: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.GetResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionSampleView.InspectionP
+L001391 |         CManualInspectionUiPoint[] basisPoints, ⟦EOL⟧
+// 해설 L1392: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.GetResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionSampleView.InspectionP
+L001392 |         InspectionProjection projection) ⟦EOL⟧
+// 해설 L1393: 구문 블록 경계입니다 · 소속 GetResultPoints.
+L001393 |     { ⟦EOL⟧
+// 해설 L1394: 조건에 따라 분기합니다: if (!_inspectionFilterEnabled) / 호출자에게 값 또는 제어를 반환합니다: return basisPoints;
+L001394 |         if (!_inspectionFilterEnabled) return basisPoints; ⟦EOL⟧
+// 해설 L1395: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_resultPointBasisSource, basisPoints) / 조건에 따라 분기합니다: if (ReferenceEquals(_resultPointBasisSource, basisPoints) && ReferenceEquals(_resultPointProjection, projection))
+L001395 |         if (ReferenceEquals(_resultPointBasisSource, basisPoints) ⟦EOL⟧
+// 해설 L1396: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_resultPointProjection, projection)
+L001396 |             && ReferenceEquals(_resultPointProjection, projection)) ⟦EOL⟧
 // 해설 L1397: 구문 블록 경계입니다 · 소속 GetResultPoints.
-L001397 |         } ⟦EOL⟧
-L001398 |  ⟦EOL⟧
-// 해설 L1399: 값을 대상에 대입합니다: _resultPointBasisSource = basisPoints
-L001399 |         _resultPointBasisSource = basisPoints; ⟦EOL⟧
-// 해설 L1400: 값을 대상에 대입합니다: _resultPointProjection = projection
-L001400 |         _resultPointProjection = projection; ⟦EOL⟧
-// 해설 L1401: 값을 대상에 대입합니다: _filteredResultPointCache = basisPoints .Where(point => projection.PointKeys.Contains(point.Key)) .ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints .Where(point => projection.PointKeys.Contains(point.Key)) .ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints .Where(point => projection.PointKeys.Contains(point.Key))
-L001401 |         _filteredResultPointCache = basisPoints ⟦EOL⟧
-// 해설 L1402: 함수·델리게이트 또는 객체 생성자를 호출합니다: projection.PointKeys.Contains(point.Key)
-L001402 |             .Where(point => projection.PointKeys.Contains(point.Key)) ⟦EOL⟧
-// 해설 L1403: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.GetResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionSampleView.InspectionP
-L001403 |             .ToArray(); ⟦EOL⟧
-// 해설 L1404: 호출자에게 값 또는 제어를 반환합니다: return _filteredResultPointCache;
-L001404 |         return _filteredResultPointCache; ⟦EOL⟧
-// 해설 L1405: 구문 블록 경계입니다 · 소속 GetResultPoints.
-L001405 |     } ⟦EOL⟧
-L001406 |  ⟦EOL⟧
-// 해설 L1407: 함수·델리게이트 또는 객체 생성자를 호출합니다: QueueMapCanvasUpdate(false)
-L001407 |     private void MapViewport_SizeChanged(object sender, SizeChangedEventArgs e) => QueueMapCanvasUpdate(false); ⟦EOL⟧
+L001397 |         { ⟦EOL⟧
+// 해설 L1398: 호출자에게 값 또는 제어를 반환합니다: return _filteredResultPointCache;
+L001398 |             return _filteredResultPointCache; ⟦EOL⟧
+// 해설 L1399: 구문 블록 경계입니다 · 소속 GetResultPoints.
+L001399 |         } ⟦EOL⟧
+L001400 |  ⟦EOL⟧
+// 해설 L1401: 값을 대상에 대입합니다: _resultPointBasisSource = basisPoints
+L001401 |         _resultPointBasisSource = basisPoints; ⟦EOL⟧
+// 해설 L1402: 값을 대상에 대입합니다: _resultPointProjection = projection
+L001402 |         _resultPointProjection = projection; ⟦EOL⟧
+// 해설 L1403: 값을 대상에 대입합니다: _filteredResultPointCache = basisPoints .Where(point => projection.PointKeys.Contains(point.Key)) .ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints .Where(point => projection.PointKeys.Contains(point.Key)) .ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: basisPoints .Where(point => projection.PointKeys.Contains(point.Key))
+L001403 |         _filteredResultPointCache = basisPoints ⟦EOL⟧
+// 해설 L1404: 함수·델리게이트 또는 객체 생성자를 호출합니다: projection.PointKeys.Contains(point.Key)
+L001404 |             .Where(point => projection.PointKeys.Contains(point.Key)) ⟦EOL⟧
+// 해설 L1405: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.GetResultPoints(Drilling.UI.Views.CManualInspectionUiPoint[], Drilling.UI.Views.CManualInspectionSampleView.InspectionP
+L001405 |             .ToArray(); ⟦EOL⟧
+// 해설 L1406: 호출자에게 값 또는 제어를 반환합니다: return _filteredResultPointCache;
+L001406 |         return _filteredResultPointCache; ⟦EOL⟧
+// 해설 L1407: 구문 블록 경계입니다 · 소속 GetResultPoints.
+L001407 |     } ⟦EOL⟧
 L001408 |  ⟦EOL⟧
-// 해설 L1409: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.ResultMapScrollViewer_ScrollChanged(object, ScrollChangedEventArgs)
-L001409 |     private void ResultMapScrollViewer_ScrollChanged(object sender, ScrollChangedEventArgs e) => ⟦EOL⟧
-// 해설 L1410: 함수·델리게이트 또는 객체 생성자를 호출합니다: SynchronizeMapScroll(ResultMapScrollViewer, OffsetMapScrollViewer)
-L001410 |         SynchronizeMapScroll(ResultMapScrollViewer, OffsetMapScrollViewer); ⟦EOL⟧
-L001411 |  ⟦EOL⟧
-// 해설 L1412: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.OffsetMapScrollViewer_ScrollChanged(object, ScrollChangedEventArgs)
-L001412 |     private void OffsetMapScrollViewer_ScrollChanged(object sender, ScrollChangedEventArgs e) => ⟦EOL⟧
-// 해설 L1413: 함수·델리게이트 또는 객체 생성자를 호출합니다: SynchronizeMapScroll(OffsetMapScrollViewer, ResultMapScrollViewer)
-L001413 |         SynchronizeMapScroll(OffsetMapScrollViewer, ResultMapScrollViewer); ⟦EOL⟧
-L001414 |  ⟦EOL⟧
-// 해설 L1415: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.SynchronizeMapScroll(ScrollViewer, ScrollViewer)
-L001415 |     private void SynchronizeMapScroll(ScrollViewer source, ScrollViewer target) ⟦EOL⟧
-// 해설 L1416: 구문 블록 경계입니다 · 소속 SynchronizeMapScroll.
-L001416 |     { ⟦EOL⟧
-// 해설 L1417: 조건에 따라 분기합니다: if (_syncingMapScroll || _viewBasis != "HEAD" || HasResultViewFilter) / 호출자에게 값 또는 제어를 반환합니다: return;
-L001417 |         if (_syncingMapScroll || _viewBasis != "HEAD" || HasResultViewFilter) return; ⟦EOL⟧
-// 해설 L1418: 예외 처리 범위입니다: try
-L001418 |         try ⟦EOL⟧
-// 해설 L1419: 구문 블록 경계입니다 · 소속 SynchronizeMapScroll.
-L001419 |         { ⟦EOL⟧
-// 해설 L1420: 값을 대상에 대입합니다: _syncingMapScroll = true
-L001420 |             _syncingMapScroll = true; ⟦EOL⟧
-// 해설 L1421: 함수·델리게이트 또는 객체 생성자를 호출합니다: target.ScrollToHorizontalOffset(source.HorizontalOffset)
-L001421 |             target.ScrollToHorizontalOffset(source.HorizontalOffset); ⟦EOL⟧
-// 해설 L1422: 함수·델리게이트 또는 객체 생성자를 호출합니다: target.ScrollToVerticalOffset(source.VerticalOffset)
-L001422 |             target.ScrollToVerticalOffset(source.VerticalOffset); ⟦EOL⟧
-// 해설 L1423: 구문 블록 경계입니다 · 소속 SynchronizeMapScroll.
-L001423 |         } ⟦EOL⟧
-// 해설 L1424: 값을 대상에 대입합니다: _syncingMapScroll = false / 종료 정리 구간입니다: finally
-L001424 |         finally { _syncingMapScroll = false; } ⟦EOL⟧
+// 해설 L1409: 함수·델리게이트 또는 객체 생성자를 호출합니다: QueueMapCanvasUpdate(false)
+L001409 |     private void MapViewport_SizeChanged(object sender, SizeChangedEventArgs e) => QueueMapCanvasUpdate(false); ⟦EOL⟧
+L001410 |  ⟦EOL⟧
+// 해설 L1411: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.ResultMapScrollViewer_ScrollChanged(object, ScrollChangedEventArgs)
+L001411 |     private void ResultMapScrollViewer_ScrollChanged(object sender, ScrollChangedEventArgs e) => ⟦EOL⟧
+// 해설 L1412: 함수·델리게이트 또는 객체 생성자를 호출합니다: SynchronizeMapScroll(ResultMapScrollViewer, OffsetMapScrollViewer)
+L001412 |         SynchronizeMapScroll(ResultMapScrollViewer, OffsetMapScrollViewer); ⟦EOL⟧
+L001413 |  ⟦EOL⟧
+// 해설 L1414: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.OffsetMapScrollViewer_ScrollChanged(object, ScrollChangedEventArgs)
+L001414 |     private void OffsetMapScrollViewer_ScrollChanged(object sender, ScrollChangedEventArgs e) => ⟦EOL⟧
+// 해설 L1415: 함수·델리게이트 또는 객체 생성자를 호출합니다: SynchronizeMapScroll(OffsetMapScrollViewer, ResultMapScrollViewer)
+L001415 |         SynchronizeMapScroll(OffsetMapScrollViewer, ResultMapScrollViewer); ⟦EOL⟧
+L001416 |  ⟦EOL⟧
+// 해설 L1417: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.SynchronizeMapScroll(ScrollViewer, ScrollViewer)
+L001417 |     private void SynchronizeMapScroll(ScrollViewer source, ScrollViewer target) ⟦EOL⟧
+// 해설 L1418: 구문 블록 경계입니다 · 소속 SynchronizeMapScroll.
+L001418 |     { ⟦EOL⟧
+// 해설 L1419: 조건에 따라 분기합니다: if (_syncingMapScroll || _viewBasis != "HEAD" || HasResultViewFilter) / 호출자에게 값 또는 제어를 반환합니다: return;
+L001419 |         if (_syncingMapScroll || _viewBasis != "HEAD" || HasResultViewFilter) return; ⟦EOL⟧
+// 해설 L1420: 예외 처리 범위입니다: try
+L001420 |         try ⟦EOL⟧
+// 해설 L1421: 구문 블록 경계입니다 · 소속 SynchronizeMapScroll.
+L001421 |         { ⟦EOL⟧
+// 해설 L1422: 값을 대상에 대입합니다: _syncingMapScroll = true
+L001422 |             _syncingMapScroll = true; ⟦EOL⟧
+// 해설 L1423: 함수·델리게이트 또는 객체 생성자를 호출합니다: target.ScrollToHorizontalOffset(source.HorizontalOffset)
+L001423 |             target.ScrollToHorizontalOffset(source.HorizontalOffset); ⟦EOL⟧
+// 해설 L1424: 함수·델리게이트 또는 객체 생성자를 호출합니다: target.ScrollToVerticalOffset(source.VerticalOffset)
+L001424 |             target.ScrollToVerticalOffset(source.VerticalOffset); ⟦EOL⟧
 // 해설 L1425: 구문 블록 경계입니다 · 소속 SynchronizeMapScroll.
-L001425 |     } ⟦EOL⟧
-L001426 |  ⟦EOL⟧
-// 해설 L1427: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.QueueMapCanvasUpdate(bool)
-L001427 |     private void QueueMapCanvasUpdate(bool resetScroll) ⟦EOL⟧
-// 해설 L1428: 구문 블록 경계입니다 · 소속 QueueMapCanvasUpdate.
-L001428 |     { ⟦EOL⟧
-// 해설 L1429: 값을 대상에 대입합니다: _resetMapScrollPending |= resetScroll
-L001429 |         _resetMapScrollPending |= resetScroll; ⟦EOL⟧
-// 해설 L1430: 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Exchange(ref _mapCanvasUpdatePending, 1) / 조건에 따라 분기합니다: if (!IsLoaded || Interlocked.Exchange(ref _mapCanvasUpdatePending, 1) != 0) / 호출자에게 값 또는 제어를 반환합니다: return;
-L001430 |         if (!IsLoaded || Interlocked.Exchange(ref _mapCanvasUpdatePending, 1) != 0) return; ⟦EOL⟧
-// 해설 L1431: 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.BeginInvoke(DispatcherPriority.Loaded, new Action(() => { Interlocked.Exchange(ref _mapCanvasUpdatePending, 0); if (!IsLoaded) return; var reset = _resetMapScrollPending; _resetMapScrollPending = false; Update… / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Action(() => { Interlocked.Exchange(ref _mapCanvasUpdatePending, 0); if (!IsLoaded) return; var reset = _resetMapScrollPending; _resetMapScrollPending = false; UpdateMapCanvasSize(reset); })
-L001431 |         Dispatcher.BeginInvoke(DispatcherPriority.Loaded, new Action(() => ⟦EOL⟧
-// 해설 L1432: 구문 블록 경계입니다 · 소속 QueueMapCanvasUpdate.
-L001432 |         { ⟦EOL⟧
-// 해설 L1433: 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Exchange(ref _mapCanvasUpdatePending, 0)
-L001433 |             Interlocked.Exchange(ref _mapCanvasUpdatePending, 0); ⟦EOL⟧
-// 해설 L1434: 조건에 따라 분기합니다: if (!IsLoaded) / 호출자에게 값 또는 제어를 반환합니다: return;
-L001434 |             if (!IsLoaded) return; ⟦EOL⟧
-// 해설 L1435: 지역 변수를 선언합니다: var reset = _resetMapScrollPending; / 변수의 초기값을 지정합니다: reset = _resetMapScrollPending
-L001435 |             var reset = _resetMapScrollPending; ⟦EOL⟧
-// 해설 L1436: 값을 대상에 대입합니다: _resetMapScrollPending = false
-L001436 |             _resetMapScrollPending = false; ⟦EOL⟧
-// 해설 L1437: 함수·델리게이트 또는 객체 생성자를 호출합니다: UpdateMapCanvasSize(reset)
-L001437 |             UpdateMapCanvasSize(reset); ⟦EOL⟧
-// 해설 L1438: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.QueueMapCanvasUpdate(bool)
-L001438 |         })); ⟦EOL⟧
-// 해설 L1439: 구문 블록 경계입니다 · 소속 QueueMapCanvasUpdate.
-L001439 |     } ⟦EOL⟧
-L001440 |  ⟦EOL⟧
-// 해설 L1441: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.UpdateMapCanvasSize(bool)
-L001441 |     private void UpdateMapCanvasSize(bool resetScroll) ⟦EOL⟧
-// 해설 L1442: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
-L001442 |     { ⟦EOL⟧
-// 해설 L1443: 지역 변수를 선언합니다: var resultLayoutPoints = _renderedResultPoints; / 변수의 초기값을 지정합니다: resultLayoutPoints = _renderedResultPoints
-L001443 |         var resultLayoutPoints = _renderedResultPoints; ⟦EOL⟧
-// 해설 L1444: 지역 변수를 선언합니다: var offsetPoints = _renderedOffsetPoints; / 변수의 초기값을 지정합니다: offsetPoints = _renderedOffsetPoints
-L001444 |         var offsetPoints = _renderedOffsetPoints; ⟦EOL⟧
-// 해설 L1445: 함수·델리게이트 또는 객체 생성자를 호출합니다: ViewportSize(ResultMapScrollViewer) / 지역 변수를 선언합니다: var resultViewport = ViewportSize(ResultMapScrollViewer); / 변수의 초기값을 지정합니다: resultViewport = ViewportSize(ResultMapScrollViewer)
-L001445 |         var resultViewport = ViewportSize(ResultMapScrollViewer); ⟦EOL⟧
-// 해설 L1446: 함수·델리게이트 또는 객체 생성자를 호출합니다: ViewportSize(OffsetMapScrollViewer) / 지역 변수를 선언합니다: var offsetViewport = ViewportSize(OffsetMapScrollViewer); / 변수의 초기값을 지정합니다: offsetViewport = ViewportSize(OffsetMapScrollViewer)
-L001446 |         var offsetViewport = ViewportSize(OffsetMapScrollViewer); ⟦EOL⟧
-// 해설 L1447: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetHeadCellGrid(resultLayoutPoints, out _, out var resultRows) / 지역 변수를 선언합니다: var resultCompact = TryGetHeadCellGrid(resultLayoutPoints, out _, out var resultRows); / 변수의 초기값을 지정합니다: resultCompact = TryGetHeadCellGrid(resultLayoutPoints, out _, out var resultRows)
-L001447 |         var resultCompact = TryGetHeadCellGrid(resultLayoutPoints, out _, out var resultRows); ⟦EOL⟧
-// 해설 L1448: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetHeadCellGrid(offsetPoints, out _, out var offsetRows) / 지역 변수를 선언합니다: var offsetCompact = TryGetHeadCellGrid(offsetPoints, out _, out var offsetRows); / 변수의 초기값을 지정합니다: offsetCompact = TryGetHeadCellGrid(offsetPoints, out _, out var offsetRows)
-L001448 |         var offsetCompact = TryGetHeadCellGrid(offsetPoints, out _, out var offsetRows); ⟦EOL⟧
-// 해설 L1449: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetAllCellCardGrid(offsetPoints, out _, out _) / 지역 변수를 선언합니다: var offsetPhysical = TryGetAllCellCardGrid(offsetPoints, out _, out _); / 변수의 초기값을 지정합니다: offsetPhysical = TryGetAllCellCardGrid(offsetPoints, out _, out _)
-L001449 |         var offsetPhysical = TryGetAllCellCardGrid(offsetPoints, out _, out _); ⟦EOL⟧
-// 해설 L1450: 값을 대상에 대입합니다: OffsetMapScrollViewer.VerticalScrollBarVisibility = offsetPhysical ? ScrollBarVisibility.Disabled : ScrollBarVisibility.Auto / 조건에 따라 결과식을 선택합니다: offsetPhysical ? ScrollBarVisibility.Disabled : ScrollBarVisibility.Auto
-L001450 |         OffsetMapScrollViewer.VerticalScrollBarVisibility = offsetPhysical ⟦EOL⟧
-// 해설 L1451: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.UpdateMapCanvasSize(bool)
-L001451 |             ? ScrollBarVisibility.Disabled ⟦EOL⟧
-// 해설 L1452: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.UpdateMapCanvasSize(bool)
-L001452 |             : ScrollBarVisibility.Auto; ⟦EOL⟧
-// 해설 L1453: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsAllCellScope() / 지역 변수를 선언합니다: var allInspectionMap = IsAllCellScope() && HasResultViewFilter; / 변수의 초기값을 지정합니다: allInspectionMap = IsAllCellScope() && HasResultViewFilter
-L001453 |         var allInspectionMap = IsAllCellScope() && HasResultViewFilter; ⟦EOL⟧
-// 해설 L1454: 값을 대상에 대입합니다: ResultMapScrollViewer.HorizontalScrollBarVisibility = ScrollBarVisibility.Disabled
-L001454 |         ResultMapScrollViewer.HorizontalScrollBarVisibility = ScrollBarVisibility.Disabled; ⟦EOL⟧
-// 해설 L1455: 값을 대상에 대입합니다: ResultMapScrollViewer.VerticalScrollBarVisibility = allInspectionMap ? ScrollBarVisibility.Disabled : ScrollBarVisibility.Auto / 조건에 따라 결과식을 선택합니다: allInspectionMap ? ScrollBarVisibility.Disabled : ScrollBarVisibility.Auto
-L001455 |         ResultMapScrollViewer.VerticalScrollBarVisibility = allInspectionMap ⟦EOL⟧
-// 해설 L1456: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.UpdateMapCanvasSize(bool)
-L001456 |             ? ScrollBarVisibility.Disabled ⟦EOL⟧
-// 해설 L1457: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.UpdateMapCanvasSize(bool)
-L001457 |             : ScrollBarVisibility.Auto; ⟦EOL⟧
-// 해설 L1458: 조건에 따라 분기합니다: if (allInspectionMap)
-L001458 |         if (allInspectionMap) ⟦EOL⟧
-// 해설 L1459: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
-L001459 |         { ⟦EOL⟧
-// 해설 L1460: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L001460 |             // ALL은 개별 숫자 대신 결과 색 분포를 한눈에 보는 화면이다. ⟦EOL⟧
-// 해설 L1461: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L001461 |             // 실제 Glass Cell 행렬은 유지하되 전체 카드를 현재 뷰포트에 맞춘다. ⟦EOL⟧
-// 해설 L1462: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(ResultMap, resultViewport.Width, resultViewport.Height)
-L001462 |             SetMapCanvasSize(ResultMap, resultViewport.Width, resultViewport.Height); ⟦EOL⟧
-// 해설 L1463: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
-L001463 |         } ⟦EOL⟧
-// 해설 L1464: 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (resultCompact)
-L001464 |         else if (resultCompact) ⟦EOL⟧
+L001425 |         } ⟦EOL⟧
+// 해설 L1426: 값을 대상에 대입합니다: _syncingMapScroll = false / 종료 정리 구간입니다: finally
+L001426 |         finally { _syncingMapScroll = false; } ⟦EOL⟧
+// 해설 L1427: 구문 블록 경계입니다 · 소속 SynchronizeMapScroll.
+L001427 |     } ⟦EOL⟧
+L001428 |  ⟦EOL⟧
+// 해설 L1429: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.QueueMapCanvasUpdate(bool)
+L001429 |     private void QueueMapCanvasUpdate(bool resetScroll) ⟦EOL⟧
+// 해설 L1430: 구문 블록 경계입니다 · 소속 QueueMapCanvasUpdate.
+L001430 |     { ⟦EOL⟧
+// 해설 L1431: 값을 대상에 대입합니다: _resetMapScrollPending |= resetScroll
+L001431 |         _resetMapScrollPending |= resetScroll; ⟦EOL⟧
+// 해설 L1432: 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Exchange(ref _mapCanvasUpdatePending, 1) / 조건에 따라 분기합니다: if (!IsLoaded || Interlocked.Exchange(ref _mapCanvasUpdatePending, 1) != 0) / 호출자에게 값 또는 제어를 반환합니다: return;
+L001432 |         if (!IsLoaded || Interlocked.Exchange(ref _mapCanvasUpdatePending, 1) != 0) return; ⟦EOL⟧
+// 해설 L1433: 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.BeginInvoke(DispatcherPriority.Loaded, new Action(() => { Interlocked.Exchange(ref _mapCanvasUpdatePending, 0); if (!IsLoaded) return; var reset = _resetMapScrollPending; _resetMapScrollPending = false; Update… / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Action(() => { Interlocked.Exchange(ref _mapCanvasUpdatePending, 0); if (!IsLoaded) return; var reset = _resetMapScrollPending; _resetMapScrollPending = false; UpdateMapCanvasSize(reset); })
+L001433 |         Dispatcher.BeginInvoke(DispatcherPriority.Loaded, new Action(() => ⟦EOL⟧
+// 해설 L1434: 구문 블록 경계입니다 · 소속 QueueMapCanvasUpdate.
+L001434 |         { ⟦EOL⟧
+// 해설 L1435: 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Exchange(ref _mapCanvasUpdatePending, 0)
+L001435 |             Interlocked.Exchange(ref _mapCanvasUpdatePending, 0); ⟦EOL⟧
+// 해설 L1436: 조건에 따라 분기합니다: if (!IsLoaded) / 호출자에게 값 또는 제어를 반환합니다: return;
+L001436 |             if (!IsLoaded) return; ⟦EOL⟧
+// 해설 L1437: 지역 변수를 선언합니다: var reset = _resetMapScrollPending; / 변수의 초기값을 지정합니다: reset = _resetMapScrollPending
+L001437 |             var reset = _resetMapScrollPending; ⟦EOL⟧
+// 해설 L1438: 값을 대상에 대입합니다: _resetMapScrollPending = false
+L001438 |             _resetMapScrollPending = false; ⟦EOL⟧
+// 해설 L1439: 함수·델리게이트 또는 객체 생성자를 호출합니다: UpdateMapCanvasSize(reset)
+L001439 |             UpdateMapCanvasSize(reset); ⟦EOL⟧
+// 해설 L1440: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.QueueMapCanvasUpdate(bool)
+L001440 |         })); ⟦EOL⟧
+// 해설 L1441: 구문 블록 경계입니다 · 소속 QueueMapCanvasUpdate.
+L001441 |     } ⟦EOL⟧
+L001442 |  ⟦EOL⟧
+// 해설 L1443: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.UpdateMapCanvasSize(bool)
+L001443 |     private void UpdateMapCanvasSize(bool resetScroll) ⟦EOL⟧
+// 해설 L1444: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
+L001444 |     { ⟦EOL⟧
+// 해설 L1445: 지역 변수를 선언합니다: var resultLayoutPoints = _renderedResultPoints; / 변수의 초기값을 지정합니다: resultLayoutPoints = _renderedResultPoints
+L001445 |         var resultLayoutPoints = _renderedResultPoints; ⟦EOL⟧
+// 해설 L1446: 지역 변수를 선언합니다: var offsetPoints = _renderedOffsetPoints; / 변수의 초기값을 지정합니다: offsetPoints = _renderedOffsetPoints
+L001446 |         var offsetPoints = _renderedOffsetPoints; ⟦EOL⟧
+// 해설 L1447: 함수·델리게이트 또는 객체 생성자를 호출합니다: ViewportSize(ResultMapScrollViewer) / 지역 변수를 선언합니다: var resultViewport = ViewportSize(ResultMapScrollViewer); / 변수의 초기값을 지정합니다: resultViewport = ViewportSize(ResultMapScrollViewer)
+L001447 |         var resultViewport = ViewportSize(ResultMapScrollViewer); ⟦EOL⟧
+// 해설 L1448: 함수·델리게이트 또는 객체 생성자를 호출합니다: ViewportSize(OffsetMapScrollViewer) / 지역 변수를 선언합니다: var offsetViewport = ViewportSize(OffsetMapScrollViewer); / 변수의 초기값을 지정합니다: offsetViewport = ViewportSize(OffsetMapScrollViewer)
+L001448 |         var offsetViewport = ViewportSize(OffsetMapScrollViewer); ⟦EOL⟧
+// 해설 L1449: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetHeadCellGrid(resultLayoutPoints, out _, out var resultRows) / 지역 변수를 선언합니다: var resultCompact = TryGetHeadCellGrid(resultLayoutPoints, out _, out var resultRows); / 변수의 초기값을 지정합니다: resultCompact = TryGetHeadCellGrid(resultLayoutPoints, out _, out var resultRows)
+L001449 |         var resultCompact = TryGetHeadCellGrid(resultLayoutPoints, out _, out var resultRows); ⟦EOL⟧
+// 해설 L1450: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetHeadCellGrid(offsetPoints, out _, out var offsetRows) / 지역 변수를 선언합니다: var offsetCompact = TryGetHeadCellGrid(offsetPoints, out _, out var offsetRows); / 변수의 초기값을 지정합니다: offsetCompact = TryGetHeadCellGrid(offsetPoints, out _, out var offsetRows)
+L001450 |         var offsetCompact = TryGetHeadCellGrid(offsetPoints, out _, out var offsetRows); ⟦EOL⟧
+// 해설 L1451: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetAllCellCardGrid(offsetPoints, out _, out _) / 지역 변수를 선언합니다: var offsetPhysical = TryGetAllCellCardGrid(offsetPoints, out _, out _); / 변수의 초기값을 지정합니다: offsetPhysical = TryGetAllCellCardGrid(offsetPoints, out _, out _)
+L001451 |         var offsetPhysical = TryGetAllCellCardGrid(offsetPoints, out _, out _); ⟦EOL⟧
+// 해설 L1452: 값을 대상에 대입합니다: OffsetMapScrollViewer.VerticalScrollBarVisibility = offsetPhysical ? ScrollBarVisibility.Disabled : ScrollBarVisibility.Auto / 조건에 따라 결과식을 선택합니다: offsetPhysical ? ScrollBarVisibility.Disabled : ScrollBarVisibility.Auto
+L001452 |         OffsetMapScrollViewer.VerticalScrollBarVisibility = offsetPhysical ⟦EOL⟧
+// 해설 L1453: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.UpdateMapCanvasSize(bool)
+L001453 |             ? ScrollBarVisibility.Disabled ⟦EOL⟧
+// 해설 L1454: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.UpdateMapCanvasSize(bool)
+L001454 |             : ScrollBarVisibility.Auto; ⟦EOL⟧
+// 해설 L1455: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsAllCellScope() / 지역 변수를 선언합니다: var allInspectionMap = IsAllCellScope() && HasResultViewFilter; / 변수의 초기값을 지정합니다: allInspectionMap = IsAllCellScope() && HasResultViewFilter
+L001455 |         var allInspectionMap = IsAllCellScope() && HasResultViewFilter; ⟦EOL⟧
+// 해설 L1456: 값을 대상에 대입합니다: ResultMapScrollViewer.HorizontalScrollBarVisibility = ScrollBarVisibility.Disabled
+L001456 |         ResultMapScrollViewer.HorizontalScrollBarVisibility = ScrollBarVisibility.Disabled; ⟦EOL⟧
+// 해설 L1457: 값을 대상에 대입합니다: ResultMapScrollViewer.VerticalScrollBarVisibility = allInspectionMap ? ScrollBarVisibility.Disabled : ScrollBarVisibility.Auto / 조건에 따라 결과식을 선택합니다: allInspectionMap ? ScrollBarVisibility.Disabled : ScrollBarVisibility.Auto
+L001457 |         ResultMapScrollViewer.VerticalScrollBarVisibility = allInspectionMap ⟦EOL⟧
+// 해설 L1458: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.UpdateMapCanvasSize(bool)
+L001458 |             ? ScrollBarVisibility.Disabled ⟦EOL⟧
+// 해설 L1459: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.UpdateMapCanvasSize(bool)
+L001459 |             : ScrollBarVisibility.Auto; ⟦EOL⟧
+// 해설 L1460: 조건에 따라 분기합니다: if (allInspectionMap)
+L001460 |         if (allInspectionMap) ⟦EOL⟧
+// 해설 L1461: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
+L001461 |         { ⟦EOL⟧
+// 해설 L1462: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L001462 |             // ALL은 개별 숫자 대신 결과 색 분포를 한눈에 보는 화면이다. ⟦EOL⟧
+// 해설 L1463: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L001463 |             // 실제 Glass Cell 행렬은 유지하되 전체 카드를 현재 뷰포트에 맞춘다. ⟦EOL⟧
+// 해설 L1464: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(ResultMap, resultViewport.Width, resultViewport.Height)
+L001464 |             SetMapCanvasSize(ResultMap, resultViewport.Width, resultViewport.Height); ⟦EOL⟧
 // 해설 L1465: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
-L001465 |         { ⟦EOL⟧
-// 해설 L1466: 함수·델리게이트 또는 객체 생성자를 호출합니다: HeadCardHeight(resultLayoutPoints) / 지역 변수를 선언합니다: var cardHeight = HeadCardHeight(resultLayoutPoints); / 변수의 초기값을 지정합니다: cardHeight = HeadCardHeight(resultLayoutPoints)
-L001466 |             var cardHeight = HeadCardHeight(resultLayoutPoints); ⟦EOL⟧
-// 해설 L1467: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(resultViewport.Height, resultRows * cardHeight + Math.Max(0, resultRows - 1) * 17 + 16) / 지역 변수를 선언합니다: var height = Math.Max(resultViewport.Height, resultRows * cardHeight + Math.Max(0, resultRows - 1) * 17 + 16); / 변수의 초기값을 지정합니다: height = Math.Max(resultViewport.Height, resultRows * cardHeight + Math.Max(0, resultRows - 1) * 17 + 16)
-L001467 |             var height = Math.Max(resultViewport.Height, ⟦EOL⟧
-// 해설 L1468: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, resultRows - 1)
-L001468 |                 resultRows * cardHeight + Math.Max(0, resultRows - 1) * 17 + 16); ⟦EOL⟧
-// 해설 L1469: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(ResultMap, resultViewport.Width, height)
-L001469 |             SetMapCanvasSize(ResultMap, resultViewport.Width, height); ⟦EOL⟧
-// 해설 L1470: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
-L001470 |         } ⟦EOL⟧
-// 해설 L1471: 앞 조건이 거짓인 경로입니다: else
-L001471 |         else ⟦EOL⟧
-// 해설 L1472: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(ResultMap, resultViewport.Width, resultViewport.Height)
-L001472 |             SetMapCanvasSize(ResultMap, resultViewport.Width, resultViewport.Height); ⟦EOL⟧
-L001473 |  ⟦EOL⟧
-// 해설 L1474: 조건에 따라 분기합니다: if (offsetPhysical)
-L001474 |         if (offsetPhysical) ⟦EOL⟧
-// 해설 L1475: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
-L001475 |         { ⟦EOL⟧
-// 해설 L1476: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L001476 |             // ALL은 실제 Cell 행/좌우 순서만 유지하고 전체 카드를 현재 화면에 맞춘다. ⟦EOL⟧
-// 해설 L1477: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L001477 |             // Shot 행 수에 비례해 Canvas를 늘리면 카드가 불필요하게 길어지고 스크롤이 생긴다. ⟦EOL⟧
-// 해설 L1478: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(OffsetMap, offsetViewport.Width, offsetViewport.Height)
-L001478 |             SetMapCanvasSize(OffsetMap, offsetViewport.Width, offsetViewport.Height); ⟦EOL⟧
-// 해설 L1479: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
-L001479 |         } ⟦EOL⟧
-// 해설 L1480: 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (offsetCompact)
-L001480 |         else if (offsetCompact) ⟦EOL⟧
+L001465 |         } ⟦EOL⟧
+// 해설 L1466: 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (resultCompact)
+L001466 |         else if (resultCompact) ⟦EOL⟧
+// 해설 L1467: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
+L001467 |         { ⟦EOL⟧
+// 해설 L1468: 함수·델리게이트 또는 객체 생성자를 호출합니다: HeadCardHeight(resultLayoutPoints) / 지역 변수를 선언합니다: var cardHeight = HeadCardHeight(resultLayoutPoints); / 변수의 초기값을 지정합니다: cardHeight = HeadCardHeight(resultLayoutPoints)
+L001468 |             var cardHeight = HeadCardHeight(resultLayoutPoints); ⟦EOL⟧
+// 해설 L1469: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(resultViewport.Height, resultRows * cardHeight + Math.Max(0, resultRows - 1) * 17 + 16) / 지역 변수를 선언합니다: var height = Math.Max(resultViewport.Height, resultRows * cardHeight + Math.Max(0, resultRows - 1) * 17 + 16); / 변수의 초기값을 지정합니다: height = Math.Max(resultViewport.Height, resultRows * cardHeight + Math.Max(0, resultRows - 1) * 17 + 16)
+L001469 |             var height = Math.Max(resultViewport.Height, ⟦EOL⟧
+// 해설 L1470: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, resultRows - 1)
+L001470 |                 resultRows * cardHeight + Math.Max(0, resultRows - 1) * 17 + 16); ⟦EOL⟧
+// 해설 L1471: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(ResultMap, resultViewport.Width, height)
+L001471 |             SetMapCanvasSize(ResultMap, resultViewport.Width, height); ⟦EOL⟧
+// 해설 L1472: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
+L001472 |         } ⟦EOL⟧
+// 해설 L1473: 앞 조건이 거짓인 경로입니다: else
+L001473 |         else ⟦EOL⟧
+// 해설 L1474: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(ResultMap, resultViewport.Width, resultViewport.Height)
+L001474 |             SetMapCanvasSize(ResultMap, resultViewport.Width, resultViewport.Height); ⟦EOL⟧
+L001475 |  ⟦EOL⟧
+// 해설 L1476: 조건에 따라 분기합니다: if (offsetPhysical)
+L001476 |         if (offsetPhysical) ⟦EOL⟧
+// 해설 L1477: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
+L001477 |         { ⟦EOL⟧
+// 해설 L1478: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L001478 |             // ALL은 실제 Cell 행/좌우 순서만 유지하고 전체 카드를 현재 화면에 맞춘다. ⟦EOL⟧
+// 해설 L1479: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L001479 |             // Shot 행 수에 비례해 Canvas를 늘리면 카드가 불필요하게 길어지고 스크롤이 생긴다. ⟦EOL⟧
+// 해설 L1480: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(OffsetMap, offsetViewport.Width, offsetViewport.Height)
+L001480 |             SetMapCanvasSize(OffsetMap, offsetViewport.Width, offsetViewport.Height); ⟦EOL⟧
 // 해설 L1481: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
-L001481 |         { ⟦EOL⟧
-// 해설 L1482: 함수·델리게이트 또는 객체 생성자를 호출합니다: HeadCardHeight(offsetPoints) / 지역 변수를 선언합니다: var cardHeight = HeadCardHeight(offsetPoints); / 변수의 초기값을 지정합니다: cardHeight = HeadCardHeight(offsetPoints)
-L001482 |             var cardHeight = HeadCardHeight(offsetPoints); ⟦EOL⟧
-// 해설 L1483: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(offsetViewport.Height, offsetRows * cardHeight + Math.Max(0, offsetRows - 1) * 17 + 16) / 지역 변수를 선언합니다: var height = Math.Max(offsetViewport.Height, offsetRows * cardHeight + Math.Max(0, offsetRows - 1) * 17 + 16); / 변수의 초기값을 지정합니다: height = Math.Max(offsetViewport.Height, offsetRows * cardHeight + Math.Max(0, offsetRows - 1) * 17 + 16)
-L001483 |             var height = Math.Max(offsetViewport.Height, ⟦EOL⟧
-// 해설 L1484: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, offsetRows - 1)
-L001484 |                 offsetRows * cardHeight + Math.Max(0, offsetRows - 1) * 17 + 16); ⟦EOL⟧
-// 해설 L1485: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(OffsetMap, offsetViewport.Width, height)
-L001485 |             SetMapCanvasSize(OffsetMap, offsetViewport.Width, height); ⟦EOL⟧
-// 해설 L1486: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
-L001486 |         } ⟦EOL⟧
-// 해설 L1487: 앞 조건이 거짓인 경로입니다: else
-L001487 |         else ⟦EOL⟧
-// 해설 L1488: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(OffsetMap, offsetViewport.Width, offsetViewport.Height)
-L001488 |             SetMapCanvasSize(OffsetMap, offsetViewport.Width, offsetViewport.Height); ⟦EOL⟧
-L001489 |  ⟦EOL⟧
-// 해설 L1490: 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultMapScrollViewer.UpdateLayout()
-L001490 |         ResultMapScrollViewer.UpdateLayout(); ⟦EOL⟧
-// 해설 L1491: 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetMapScrollViewer.UpdateLayout()
-L001491 |         OffsetMapScrollViewer.UpdateLayout(); ⟦EOL⟧
-// 해설 L1492: 조건에 따라 분기합니다: if (!resetScroll) / 호출자에게 값 또는 제어를 반환합니다: return;
-L001492 |         if (!resetScroll) return; ⟦EOL⟧
-// 해설 L1493: 예외 처리 범위입니다: try
-L001493 |         try ⟦EOL⟧
-// 해설 L1494: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
-L001494 |         { ⟦EOL⟧
-// 해설 L1495: 값을 대상에 대입합니다: _syncingMapScroll = true
-L001495 |             _syncingMapScroll = true; ⟦EOL⟧
-// 해설 L1496: 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultMapScrollViewer.ScrollToHorizontalOffset(0)
-L001496 |             ResultMapScrollViewer.ScrollToHorizontalOffset(0); ⟦EOL⟧
-// 해설 L1497: 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultMapScrollViewer.ScrollToVerticalOffset(0)
-L001497 |             ResultMapScrollViewer.ScrollToVerticalOffset(0); ⟦EOL⟧
-// 해설 L1498: 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetMapScrollViewer.ScrollToHorizontalOffset(0)
-L001498 |             OffsetMapScrollViewer.ScrollToHorizontalOffset(0); ⟦EOL⟧
-// 해설 L1499: 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetMapScrollViewer.ScrollToVerticalOffset(0)
-L001499 |             OffsetMapScrollViewer.ScrollToVerticalOffset(0); ⟦EOL⟧
-// 해설 L1500: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
-L001500 |         } ⟦EOL⟧
-// 해설 L1501: 값을 대상에 대입합니다: _syncingMapScroll = false / 종료 정리 구간입니다: finally
-L001501 |         finally { _syncingMapScroll = false; } ⟦EOL⟧
+L001481 |         } ⟦EOL⟧
+// 해설 L1482: 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (offsetCompact)
+L001482 |         else if (offsetCompact) ⟦EOL⟧
+// 해설 L1483: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
+L001483 |         { ⟦EOL⟧
+// 해설 L1484: 함수·델리게이트 또는 객체 생성자를 호출합니다: HeadCardHeight(offsetPoints) / 지역 변수를 선언합니다: var cardHeight = HeadCardHeight(offsetPoints); / 변수의 초기값을 지정합니다: cardHeight = HeadCardHeight(offsetPoints)
+L001484 |             var cardHeight = HeadCardHeight(offsetPoints); ⟦EOL⟧
+// 해설 L1485: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(offsetViewport.Height, offsetRows * cardHeight + Math.Max(0, offsetRows - 1) * 17 + 16) / 지역 변수를 선언합니다: var height = Math.Max(offsetViewport.Height, offsetRows * cardHeight + Math.Max(0, offsetRows - 1) * 17 + 16); / 변수의 초기값을 지정합니다: height = Math.Max(offsetViewport.Height, offsetRows * cardHeight + Math.Max(0, offsetRows - 1) * 17 + 16)
+L001485 |             var height = Math.Max(offsetViewport.Height, ⟦EOL⟧
+// 해설 L1486: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, offsetRows - 1)
+L001486 |                 offsetRows * cardHeight + Math.Max(0, offsetRows - 1) * 17 + 16); ⟦EOL⟧
+// 해설 L1487: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(OffsetMap, offsetViewport.Width, height)
+L001487 |             SetMapCanvasSize(OffsetMap, offsetViewport.Width, height); ⟦EOL⟧
+// 해설 L1488: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
+L001488 |         } ⟦EOL⟧
+// 해설 L1489: 앞 조건이 거짓인 경로입니다: else
+L001489 |         else ⟦EOL⟧
+// 해설 L1490: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetMapCanvasSize(OffsetMap, offsetViewport.Width, offsetViewport.Height)
+L001490 |             SetMapCanvasSize(OffsetMap, offsetViewport.Width, offsetViewport.Height); ⟦EOL⟧
+L001491 |  ⟦EOL⟧
+// 해설 L1492: 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultMapScrollViewer.UpdateLayout()
+L001492 |         ResultMapScrollViewer.UpdateLayout(); ⟦EOL⟧
+// 해설 L1493: 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetMapScrollViewer.UpdateLayout()
+L001493 |         OffsetMapScrollViewer.UpdateLayout(); ⟦EOL⟧
+// 해설 L1494: 조건에 따라 분기합니다: if (!resetScroll) / 호출자에게 값 또는 제어를 반환합니다: return;
+L001494 |         if (!resetScroll) return; ⟦EOL⟧
+// 해설 L1495: 예외 처리 범위입니다: try
+L001495 |         try ⟦EOL⟧
+// 해설 L1496: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
+L001496 |         { ⟦EOL⟧
+// 해설 L1497: 값을 대상에 대입합니다: _syncingMapScroll = true
+L001497 |             _syncingMapScroll = true; ⟦EOL⟧
+// 해설 L1498: 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultMapScrollViewer.ScrollToHorizontalOffset(0)
+L001498 |             ResultMapScrollViewer.ScrollToHorizontalOffset(0); ⟦EOL⟧
+// 해설 L1499: 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultMapScrollViewer.ScrollToVerticalOffset(0)
+L001499 |             ResultMapScrollViewer.ScrollToVerticalOffset(0); ⟦EOL⟧
+// 해설 L1500: 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetMapScrollViewer.ScrollToHorizontalOffset(0)
+L001500 |             OffsetMapScrollViewer.ScrollToHorizontalOffset(0); ⟦EOL⟧
+// 해설 L1501: 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetMapScrollViewer.ScrollToVerticalOffset(0)
+L001501 |             OffsetMapScrollViewer.ScrollToVerticalOffset(0); ⟦EOL⟧
 // 해설 L1502: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
-L001502 |     } ⟦EOL⟧
-L001503 |  ⟦EOL⟧
-// 해설 L1504: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionSampleView.HeadCardHeight(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>)
-L001504 |     private double HeadCardHeight(IReadOnlyList<CManualInspectionUiPoint> points) ⟦EOL⟧
-// 해설 L1505: 구문 블록 경계입니다 · 소속 HeadCardHeight.
-L001505 |     { ⟦EOL⟧
-// 해설 L1506: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) .DefaultIfEmpty(1) .Max() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) .DefaultIfEmpty(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Gr
-L001506 |         var maximumShotRows = points.GroupBy(point => (point.CellNo, point.HeadNo)) ⟦EOL⟧
-// 해설 L1507: 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Select(point => point.Row).Distinct().Count() / 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Select(point => point.Row).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Select(point => point.Row)
-L001507 |             .Select(group => group.Select(point => point.Row).Distinct().Count()) ⟦EOL⟧
-// 해설 L1508: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionSampleView.HeadCardHeight(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>)
-L001508 |             .DefaultIfEmpty(1) ⟦EOL⟧
-// 해설 L1509: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionSampleView.HeadCardHeight(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>)
-L001509 |             .Max(); ⟦EOL⟧
-// 해설 L1510: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(280, 24 + maximumShotRows * 20) / 호출자에게 값 또는 제어를 반환합니다: return Math.Max(280, 24 + maximumShotRows * 20);
-L001510 |         return Math.Max(280, 24 + maximumShotRows * 20); ⟦EOL⟧
-// 해설 L1511: 구문 블록 경계입니다 · 소속 HeadCardHeight.
-L001511 |     } ⟦EOL⟧
-L001512 |  ⟦EOL⟧
-// 해설 L1513: 선언·서명/매개변수·접근 조건입니다 · Size Drilling.UI.Views.CManualInspectionSampleView.ViewportSize(ScrollViewer)
-L001513 |     private static Size ViewportSize(ScrollViewer viewer) ⟦EOL⟧
-// 해설 L1514: 구문 블록 경계입니다 · 소속 ViewportSize.
-L001514 |     { ⟦EOL⟧
-// 해설 L1515: 조건에 따라 결과식을 선택합니다: viewer.ViewportWidth > 1 ? viewer.ViewportWidth : viewer.ActualWidth / 지역 변수를 선언합니다: var width = viewer.ViewportWidth > 1 ? viewer.ViewportWidth : viewer.ActualWidth; / 변수의 초기값을 지정합니다: width = viewer.ViewportWidth > 1 ? viewer.ViewportWidth : viewer.ActualWidth
-L001515 |         var width = viewer.ViewportWidth > 1 ? viewer.ViewportWidth : viewer.ActualWidth; ⟦EOL⟧
-// 해설 L1516: 조건에 따라 결과식을 선택합니다: viewer.ViewportHeight > 1 ? viewer.ViewportHeight : viewer.ActualHeight / 지역 변수를 선언합니다: var height = viewer.ViewportHeight > 1 ? viewer.ViewportHeight : viewer.ActualHeight; / 변수의 초기값을 지정합니다: height = viewer.ViewportHeight > 1 ? viewer.ViewportHeight : viewer.ActualHeight
-L001516 |         var height = viewer.ViewportHeight > 1 ? viewer.ViewportHeight : viewer.ActualHeight; ⟦EOL⟧
-// 해설 L1517: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Size(Math.Max(80, width), Math.Max(160, height)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(80, width) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(160, height) / 호출자에게 값 또는 제어를 반환합니다: return new Size(Math.Max(80, width), Math.Max(160, height));
-L001517 |         return new Size(Math.Max(80, width), Math.Max(160, height)); ⟦EOL⟧
-// 해설 L1518: 구문 블록 경계입니다 · 소속 ViewportSize.
-L001518 |     } ⟦EOL⟧
-L001519 |  ⟦EOL⟧
-// 해설 L1520: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.SetMapCanvasSize(FrameworkElement, double, double)
-L001520 |     private static void SetMapCanvasSize(FrameworkElement map, double width, double height) ⟦EOL⟧
-// 해설 L1521: 구문 블록 경계입니다 · 소속 SetMapCanvasSize.
-L001521 |     { ⟦EOL⟧
-// 해설 L1522: 값을 대상에 대입합니다: width = Math.Max(80, Math.Ceiling(width)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(80, Math.Ceiling(width)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Ceiling(width)
-L001522 |         width = Math.Max(80, Math.Ceiling(width)); ⟦EOL⟧
-// 해설 L1523: 값을 대상에 대입합니다: height = Math.Max(160, Math.Ceiling(height)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(160, Math.Ceiling(height)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Ceiling(height)
-L001523 |         height = Math.Max(160, Math.Ceiling(height)); ⟦EOL⟧
-// 해설 L1524: 값을 대상에 대입합니다: map.Width = width / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(map.Width - width) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsNaN(map.Width) / 조건에 따라 분기합니다: if (Math.Abs(map.Width - width) > .5 || double.IsNaN(map.Width))
-L001524 |         if (Math.Abs(map.Width - width) > .5 || double.IsNaN(map.Width)) map.Width = width; ⟦EOL⟧
-// 해설 L1525: 값을 대상에 대입합니다: map.Height = height / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(map.Height - height) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsNaN(map.Height) / 조건에 따라 분기합니다: if (Math.Abs(map.Height - height) > .5 || double.IsNaN(map.Height))
-L001525 |         if (Math.Abs(map.Height - height) > .5 || double.IsNaN(map.Height)) map.Height = height; ⟦EOL⟧
-// 해설 L1526: 구문 블록 경계입니다 · 소속 SetMapCanvasSize.
-L001526 |     } ⟦EOL⟧
-L001527 |  ⟦EOL⟧
-// 해설 L1528: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionSampleView.TryGetHeadCellGrid(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, out int, out int)
-L001528 |     private bool TryGetHeadCellGrid(IReadOnlyList<CManualInspectionUiPoint> points, out int columns, out int rows) ⟦EOL⟧
-// 해설 L1529: 구문 블록 경계입니다 · 소속 TryGetHeadCellGrid.
-L001529 |     { ⟦EOL⟧
-// 해설 L1530: 값을 대상에 대입합니다: columns = rows = 0 / 값을 대상에 대입합니다: rows = 0
-L001530 |         columns = rows = 0; ⟦EOL⟧
-// 해설 L1531: 조건에 따라 분기합니다: if (_viewBasis != "HEAD" || points.Count == 0 || _snapshot.CellLayouts.Count == 0) / 호출자에게 값 또는 제어를 반환합니다: return false;
-L001531 |         if (_viewBasis != "HEAD" || points.Count == 0 || _snapshot.CellLayouts.Count == 0) return false; ⟦EOL⟧
-// 해설 L1532: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Where(cell => cell > 0).ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Where(cell => cell > 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo) / 지역 변수를 선언합니다: var cellNumbers = points.Select(point => point.CellNo).Where(cell => cell > 0).ToHashSet(); / 변수의 초기값을 지정합니다: cellNumbers = points.Select(point => point.CellNo).Where(cell => cell > 0).ToHashSet()
-L001532 |         var cellNumbers = points.Select(point => point.CellNo).Where(cell => cell > 0).ToHashSet(); ⟦EOL⟧
-// 해설 L1533: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionMapControl.TryGetCompactCellGrid(_snapshot, cellNumbers, out _, out columns, out rows) / 호출자에게 값 또는 제어를 반환합니다: return CManualInspectionMapControl.TryGetCompactCellGrid(_snapshot, cellNumbers, out _, out columns, out rows);
-L001533 |         return CManualInspectionMapControl.TryGetCompactCellGrid(_snapshot, cellNumbers, out _, out columns, out rows); ⟦EOL⟧
-// 해설 L1534: 구문 블록 경계입니다 · 소속 TryGetHeadCellGrid.
-L001534 |     } ⟦EOL⟧
-L001535 |  ⟦EOL⟧
-// 해설 L1536: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionSampleView.TryGetAllCellCardGrid(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, out int, out int)
-L001536 |     private bool TryGetAllCellCardGrid(IReadOnlyList<CManualInspectionUiPoint> points, out int columns, out int rows) ⟦EOL⟧
-// 해설 L1537: 구문 블록 경계입니다 · 소속 TryGetAllCellCardGrid.
-L001537 |     { ⟦EOL⟧
-// 해설 L1538: 값을 대상에 대입합니다: columns = rows = 0 / 값을 대상에 대입합니다: rows = 0
-L001538 |         columns = rows = 0; ⟦EOL⟧
-// 해설 L1539: 조건에 따라 분기합니다: if (_viewBasis != "CELL" || _selectedCell != 0 || points.Count == 0 || _snapshot.CellLayouts.Count == 0)
-L001539 |         if (_viewBasis != "CELL" || _selectedCell != 0 || points.Count == 0 || _snapshot.CellLayouts.Count == 0) ⟦EOL⟧
-// 해설 L1540: 호출자에게 값 또는 제어를 반환합니다: return false;
-L001540 |             return false; ⟦EOL⟧
-// 해설 L1541: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => (point.CellNo, point.HeadNo)).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => (point.CellNo, point.HeadNo)) / 지역 변수를 선언합니다: var groups = points.Select(point => (point.CellNo, point.HeadNo)).Distinct(); / 변수의 초기값을 지정합니다: groups = points.Select(point => (point.CellNo, point.HeadNo)).Distinct()
-L001541 |         var groups = points.Select(point => (point.CellNo, point.HeadNo)).Distinct(); ⟦EOL⟧
-// 해설 L1542: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionMapControl.TryGetPhysicalCellGroupGrid(_snapshot, groups, out _, out columns, out rows) / 호출자에게 값 또는 제어를 반환합니다: return CManualInspectionMapControl.TryGetPhysicalCellGroupGrid(_snapshot, groups, out _, out columns, out rows);
-L001542 |         return CManualInspectionMapControl.TryGetPhysicalCellGroupGrid(_snapshot, groups, out _, out columns, out rows); ⟦EOL⟧
-// 해설 L1543: 구문 블록 경계입니다 · 소속 TryGetAllCellCardGrid.
-L001543 |     } ⟦EOL⟧
-L001544 |  ⟦EOL⟧
-// 해설 L1545: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint> Drilling.UI.Views.CManualInspectionSampleView.OffsetScatterPoints(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.
-L001545 |     private IReadOnlyList<CManualInspectionUiPoint> OffsetScatterPoints(IReadOnlyList<CManualInspectionUiPoint> points, string scope) ⟦EOL⟧
-// 해설 L1546: 구문 블록 경계입니다 · 소속 OffsetScatterPoints.
-L001546 |     { ⟦EOL⟧
-// 해설 L1547: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_offsetScatterSource, points) / 조건에 따라 분기합니다: if (ReferenceEquals(_offsetScatterSource, points) && _offsetScatterScope == scope)
-L001547 |         if (ReferenceEquals(_offsetScatterSource, points) && _offsetScatterScope == scope) ⟦EOL⟧
-// 해설 L1548: 호출자에게 값 또는 제어를 반환합니다: return _offsetScatterPoints;
-L001548 |             return _offsetScatterPoints; ⟦EOL⟧
-// 해설 L1549: 값을 대상에 대입합니다: _offsetScatterSource = points
-L001549 |         _offsetScatterSource = points; ⟦EOL⟧
-// 해설 L1550: 값을 대상에 대입합니다: _offsetScatterScope = scope
-L001550 |         _offsetScatterScope = scope; ⟦EOL⟧
-// 해설 L1551: 값을 대상에 대입합니다: _offsetScatterPoints = points.Select(point => { var hasValue = point.HasAppliedOffset || point.IsMeasurementOffsetInitialized; return point with { WorkingJudge = hasValue ? "OK" : "UNMEASURED", WorkingXUm = hasValue ? point.BaseXU / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => { var hasValue = point.HasAppliedOffset || point.IsMeasurementOffsetInitialized; return point with { WorkingJudge = hasValue ? "OK" : "UNMEASURED", WorkingXUm = hasValue ? point.BaseXUm : null, Wor…
-L001551 |         _offsetScatterPoints = points.Select(point => ⟦EOL⟧
-// 해설 L1552: 구문 블록 경계입니다 · 소속 OffsetScatterPoints.
-L001552 |         { ⟦EOL⟧
-// 해설 L1553: 지역 변수를 선언합니다: var hasValue = point.HasAppliedOffset || point.IsMeasurementOffsetInitialized; / 변수의 초기값을 지정합니다: hasValue = point.HasAppliedOffset || point.IsMeasurementOffsetInitialized
-L001553 |             var hasValue = point.HasAppliedOffset || point.IsMeasurementOffsetInitialized; ⟦EOL⟧
-// 해설 L1554: 호출자에게 값 또는 제어를 반환합니다: return point with { WorkingJudge = hasValue ? "OK" : "UNMEASURED", WorkingXUm = hasValue ? point.BaseXUm : null, WorkingYUm = hasValue ? point.BaseYUm : null, IsMeasurementOffsetInitialized = false, IsMeasurementStateCleared = fal
-L001554 |             return point with ⟦EOL⟧
-// 해설 L1555: 구문 블록 경계입니다 · 소속 OffsetScatterPoints.
-L001555 |             { ⟦EOL⟧
-// 해설 L1556: 값을 대상에 대입합니다: WorkingJudge = hasValue ? "OK" : "UNMEASURED" / 조건에 따라 결과식을 선택합니다: hasValue ? "OK" : "UNMEASURED"
-L001556 |                 WorkingJudge = hasValue ? "OK" : "UNMEASURED", ⟦EOL⟧
-// 해설 L1557: 값을 대상에 대입합니다: WorkingXUm = hasValue ? point.BaseXUm : null / 조건에 따라 결과식을 선택합니다: hasValue ? point.BaseXUm : null
-L001557 |                 WorkingXUm = hasValue ? point.BaseXUm : null, ⟦EOL⟧
-// 해설 L1558: 값을 대상에 대입합니다: WorkingYUm = hasValue ? point.BaseYUm : null / 조건에 따라 결과식을 선택합니다: hasValue ? point.BaseYUm : null
-L001558 |                 WorkingYUm = hasValue ? point.BaseYUm : null, ⟦EOL⟧
-// 해설 L1559: 값을 대상에 대입합니다: IsMeasurementOffsetInitialized = false
-L001559 |                 IsMeasurementOffsetInitialized = false, ⟦EOL⟧
-// 해설 L1560: 값을 대상에 대입합니다: IsMeasurementStateCleared = false
-L001560 |                 IsMeasurementStateCleared = false, ⟦EOL⟧
-// 해설 L1561: 값을 대상에 대입합니다: IsOperatorResult = false
-L001561 |                 IsOperatorResult = false, ⟦EOL⟧
-// 해설 L1562: 값을 대상에 대입합니다: IsProxy = false
-L001562 |                 IsProxy = false ⟦EOL⟧
-// 해설 L1563: 구문 블록 경계입니다 · 소속 OffsetScatterPoints.
-L001563 |             }; ⟦EOL⟧
-// 해설 L1564: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint> Drilling.UI.Views.CManualInspectionSampleView.OffsetScatterPoints(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.
-L001564 |         }).ToArray(); ⟦EOL⟧
-// 해설 L1565: 호출자에게 값 또는 제어를 반환합니다: return _offsetScatterPoints;
-L001565 |         return _offsetScatterPoints; ⟦EOL⟧
-// 해설 L1566: 구문 블록 경계입니다 · 소속 OffsetScatterPoints.
-L001566 |     } ⟦EOL⟧
-L001567 |  ⟦EOL⟧
-// 해설 L1568: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.RefreshLevelLegend()
-L001568 |     private void RefreshLevelLegend() ⟦EOL⟧
-// 해설 L1569: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
-L001569 |     { ⟦EOL⟧
-// 해설 L1570: 지역 변수를 선언합니다: var bounds = _snapshot.CommonReviewLevelBoundsUm; / 변수의 초기값을 지정합니다: bounds = _snapshot.CommonReviewLevelBoundsUm
-L001570 |         var bounds = _snapshot.CommonReviewLevelBoundsUm; ⟦EOL⟧
-// 해설 L1571: 지역 변수를 선언합니다: var colors = _snapshot.CommonReviewLevelColors; / 변수의 초기값을 지정합니다: colors = _snapshot.CommonReviewLevelColors
-L001571 |         var colors = _snapshot.CommonReviewLevelColors; ⟦EOL⟧
-// 해설 L1572: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join("|", bounds.Select(value => value.ToString("R", CultureInfo.InvariantCulture))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: bounds.Select(value => value.ToString("R", CultureInfo.InvariantCulture)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString("R", CultureInfo.InvariantCulture) / 지역 변수를 선언합니다: var signature = string.Join("|", bounds.Select(value => value.ToString("R", CultureInfo.InvariantCulture))) + "|" + string.Join("|", colors); / 변수의 초기값을 지정합니다: signature = string.Join("|", bounds.Select(value => value.ToStr
-L001572 |         var signature = string.Join("|", bounds.Select(value => value.ToString("R", CultureInfo.InvariantCulture))) ⟦EOL⟧
-// 해설 L1573: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join("|", colors)
-L001573 |             + "|" + string.Join("|", colors); ⟦EOL⟧
-// 해설 L1574: 조건에 따라 분기합니다: if (_levelLegendSignature == signature) / 호출자에게 값 또는 제어를 반환합니다: return;
-L001574 |         if (_levelLegendSignature == signature) return; ⟦EOL⟧
-// 해설 L1575: 값을 대상에 대입합니다: _levelLegendSignature = signature
-L001575 |         _levelLegendSignature = signature; ⟦EOL⟧
-// 해설 L1576: 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultLevelLegend.Children.Clear()
-L001576 |         ResultLevelLegend.Children.Clear(); ⟦EOL⟧
-// 해설 L1577: 조건에 따라 분기합니다: if (bounds.Count < 3 || colors.Count < 4) / 호출자에게 값 또는 제어를 반환합니다: return;
-L001577 |         if (bounds.Count < 3 || colors.Count < 4) return; ⟦EOL⟧
-// 해설 L1578: 지역 변수를 선언합니다: var ranges = new[] { $"0.0000 ~ {bounds[0] / 1000.0:0.0000} mm", $"> {bounds[0] / 1000.0:0.0000} ~ {bounds[1] / 1000.0:0.0000} mm", $"> {bounds[1] / 1000.0:0.0000} ~ {bounds[2] / 1000.0:0.0000} mm", $"> {bounds[2] / 1000.0:0.0000} / 변수의 초기값을 지정합니다: ranges = new[] { $"0.0000 ~ {bounds[0] / 1000.0:0.0000} mm", $"> {bounds[0] / 1000.0:0.0000} ~ {bounds[1] / 1000.0:0.0000} mm", $"> {bounds[1] / 1000.0:0.0000} ~ {bounds[2] / 1000.0:0.0000} mm", $"> {bounds[2] / 1000.0:0.0000} mm"
-L001578 |         var ranges = new[] ⟦EOL⟧
-// 해설 L1579: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
-L001579 |         { ⟦EOL⟧
-// 해설 L1580: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.RefreshLevelLegend()
-L001580 |             $"0.0000 ~ {bounds[0] / 1000.0:0.0000} mm", ⟦EOL⟧
-// 해설 L1581: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.RefreshLevelLegend()
-L001581 |             $"> {bounds[0] / 1000.0:0.0000} ~ {bounds[1] / 1000.0:0.0000} mm", ⟦EOL⟧
+L001502 |         } ⟦EOL⟧
+// 해설 L1503: 값을 대상에 대입합니다: _syncingMapScroll = false / 종료 정리 구간입니다: finally
+L001503 |         finally { _syncingMapScroll = false; } ⟦EOL⟧
+// 해설 L1504: 구문 블록 경계입니다 · 소속 UpdateMapCanvasSize.
+L001504 |     } ⟦EOL⟧
+L001505 |  ⟦EOL⟧
+// 해설 L1506: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionSampleView.HeadCardHeight(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>)
+L001506 |     private double HeadCardHeight(IReadOnlyList<CManualInspectionUiPoint> points) ⟦EOL⟧
+// 해설 L1507: 구문 블록 경계입니다 · 소속 HeadCardHeight.
+L001507 |     { ⟦EOL⟧
+// 해설 L1508: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) .DefaultIfEmpty(1) .Max() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) .DefaultIfEmpty(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.GroupBy(point => (point.CellNo, point.HeadNo)) .Select(group => group.Select(point => point.Row).Distinct().Count()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Gr
+L001508 |         var maximumShotRows = points.GroupBy(point => (point.CellNo, point.HeadNo)) ⟦EOL⟧
+// 해설 L1509: 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Select(point => point.Row).Distinct().Count() / 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Select(point => point.Row).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Select(point => point.Row)
+L001509 |             .Select(group => group.Select(point => point.Row).Distinct().Count()) ⟦EOL⟧
+// 해설 L1510: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionSampleView.HeadCardHeight(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>)
+L001510 |             .DefaultIfEmpty(1) ⟦EOL⟧
+// 해설 L1511: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionSampleView.HeadCardHeight(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>)
+L001511 |             .Max(); ⟦EOL⟧
+// 해설 L1512: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(280, 24 + maximumShotRows * 20) / 호출자에게 값 또는 제어를 반환합니다: return Math.Max(280, 24 + maximumShotRows * 20);
+L001512 |         return Math.Max(280, 24 + maximumShotRows * 20); ⟦EOL⟧
+// 해설 L1513: 구문 블록 경계입니다 · 소속 HeadCardHeight.
+L001513 |     } ⟦EOL⟧
+L001514 |  ⟦EOL⟧
+// 해설 L1515: 선언·서명/매개변수·접근 조건입니다 · Size Drilling.UI.Views.CManualInspectionSampleView.ViewportSize(ScrollViewer)
+L001515 |     private static Size ViewportSize(ScrollViewer viewer) ⟦EOL⟧
+// 해설 L1516: 구문 블록 경계입니다 · 소속 ViewportSize.
+L001516 |     { ⟦EOL⟧
+// 해설 L1517: 조건에 따라 결과식을 선택합니다: viewer.ViewportWidth > 1 ? viewer.ViewportWidth : viewer.ActualWidth / 지역 변수를 선언합니다: var width = viewer.ViewportWidth > 1 ? viewer.ViewportWidth : viewer.ActualWidth; / 변수의 초기값을 지정합니다: width = viewer.ViewportWidth > 1 ? viewer.ViewportWidth : viewer.ActualWidth
+L001517 |         var width = viewer.ViewportWidth > 1 ? viewer.ViewportWidth : viewer.ActualWidth; ⟦EOL⟧
+// 해설 L1518: 조건에 따라 결과식을 선택합니다: viewer.ViewportHeight > 1 ? viewer.ViewportHeight : viewer.ActualHeight / 지역 변수를 선언합니다: var height = viewer.ViewportHeight > 1 ? viewer.ViewportHeight : viewer.ActualHeight; / 변수의 초기값을 지정합니다: height = viewer.ViewportHeight > 1 ? viewer.ViewportHeight : viewer.ActualHeight
+L001518 |         var height = viewer.ViewportHeight > 1 ? viewer.ViewportHeight : viewer.ActualHeight; ⟦EOL⟧
+// 해설 L1519: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Size(Math.Max(80, width), Math.Max(160, height)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(80, width) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(160, height) / 호출자에게 값 또는 제어를 반환합니다: return new Size(Math.Max(80, width), Math.Max(160, height));
+L001519 |         return new Size(Math.Max(80, width), Math.Max(160, height)); ⟦EOL⟧
+// 해설 L1520: 구문 블록 경계입니다 · 소속 ViewportSize.
+L001520 |     } ⟦EOL⟧
+L001521 |  ⟦EOL⟧
+// 해설 L1522: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.SetMapCanvasSize(FrameworkElement, double, double)
+L001522 |     private static void SetMapCanvasSize(FrameworkElement map, double width, double height) ⟦EOL⟧
+// 해설 L1523: 구문 블록 경계입니다 · 소속 SetMapCanvasSize.
+L001523 |     { ⟦EOL⟧
+// 해설 L1524: 값을 대상에 대입합니다: width = Math.Max(80, Math.Ceiling(width)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(80, Math.Ceiling(width)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Ceiling(width)
+L001524 |         width = Math.Max(80, Math.Ceiling(width)); ⟦EOL⟧
+// 해설 L1525: 값을 대상에 대입합니다: height = Math.Max(160, Math.Ceiling(height)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(160, Math.Ceiling(height)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Ceiling(height)
+L001525 |         height = Math.Max(160, Math.Ceiling(height)); ⟦EOL⟧
+// 해설 L1526: 값을 대상에 대입합니다: map.Width = width / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(map.Width - width) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsNaN(map.Width) / 조건에 따라 분기합니다: if (Math.Abs(map.Width - width) > .5 || double.IsNaN(map.Width))
+L001526 |         if (Math.Abs(map.Width - width) > .5 || double.IsNaN(map.Width)) map.Width = width; ⟦EOL⟧
+// 해설 L1527: 값을 대상에 대입합니다: map.Height = height / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(map.Height - height) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsNaN(map.Height) / 조건에 따라 분기합니다: if (Math.Abs(map.Height - height) > .5 || double.IsNaN(map.Height))
+L001527 |         if (Math.Abs(map.Height - height) > .5 || double.IsNaN(map.Height)) map.Height = height; ⟦EOL⟧
+// 해설 L1528: 구문 블록 경계입니다 · 소속 SetMapCanvasSize.
+L001528 |     } ⟦EOL⟧
+L001529 |  ⟦EOL⟧
+// 해설 L1530: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionSampleView.TryGetHeadCellGrid(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, out int, out int)
+L001530 |     private bool TryGetHeadCellGrid(IReadOnlyList<CManualInspectionUiPoint> points, out int columns, out int rows) ⟦EOL⟧
+// 해설 L1531: 구문 블록 경계입니다 · 소속 TryGetHeadCellGrid.
+L001531 |     { ⟦EOL⟧
+// 해설 L1532: 값을 대상에 대입합니다: columns = rows = 0 / 값을 대상에 대입합니다: rows = 0
+L001532 |         columns = rows = 0; ⟦EOL⟧
+// 해설 L1533: 조건에 따라 분기합니다: if (_viewBasis != "HEAD" || points.Count == 0 || _snapshot.CellLayouts.Count == 0) / 호출자에게 값 또는 제어를 반환합니다: return false;
+L001533 |         if (_viewBasis != "HEAD" || points.Count == 0 || _snapshot.CellLayouts.Count == 0) return false; ⟦EOL⟧
+// 해설 L1534: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Where(cell => cell > 0).ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo).Where(cell => cell > 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => point.CellNo) / 지역 변수를 선언합니다: var cellNumbers = points.Select(point => point.CellNo).Where(cell => cell > 0).ToHashSet(); / 변수의 초기값을 지정합니다: cellNumbers = points.Select(point => point.CellNo).Where(cell => cell > 0).ToHashSet()
+L001534 |         var cellNumbers = points.Select(point => point.CellNo).Where(cell => cell > 0).ToHashSet(); ⟦EOL⟧
+// 해설 L1535: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionMapControl.TryGetCompactCellGrid(_snapshot, cellNumbers, out _, out columns, out rows) / 호출자에게 값 또는 제어를 반환합니다: return CManualInspectionMapControl.TryGetCompactCellGrid(_snapshot, cellNumbers, out _, out columns, out rows);
+L001535 |         return CManualInspectionMapControl.TryGetCompactCellGrid(_snapshot, cellNumbers, out _, out columns, out rows); ⟦EOL⟧
+// 해설 L1536: 구문 블록 경계입니다 · 소속 TryGetHeadCellGrid.
+L001536 |     } ⟦EOL⟧
+L001537 |  ⟦EOL⟧
+// 해설 L1538: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionSampleView.TryGetAllCellCardGrid(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, out int, out int)
+L001538 |     private bool TryGetAllCellCardGrid(IReadOnlyList<CManualInspectionUiPoint> points, out int columns, out int rows) ⟦EOL⟧
+// 해설 L1539: 구문 블록 경계입니다 · 소속 TryGetAllCellCardGrid.
+L001539 |     { ⟦EOL⟧
+// 해설 L1540: 값을 대상에 대입합니다: columns = rows = 0 / 값을 대상에 대입합니다: rows = 0
+L001540 |         columns = rows = 0; ⟦EOL⟧
+// 해설 L1541: 조건에 따라 분기합니다: if (_viewBasis != "CELL" || _selectedCell != 0 || points.Count == 0 || _snapshot.CellLayouts.Count == 0)
+L001541 |         if (_viewBasis != "CELL" || _selectedCell != 0 || points.Count == 0 || _snapshot.CellLayouts.Count == 0) ⟦EOL⟧
+// 해설 L1542: 호출자에게 값 또는 제어를 반환합니다: return false;
+L001542 |             return false; ⟦EOL⟧
+// 해설 L1543: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => (point.CellNo, point.HeadNo)).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => (point.CellNo, point.HeadNo)) / 지역 변수를 선언합니다: var groups = points.Select(point => (point.CellNo, point.HeadNo)).Distinct(); / 변수의 초기값을 지정합니다: groups = points.Select(point => (point.CellNo, point.HeadNo)).Distinct()
+L001543 |         var groups = points.Select(point => (point.CellNo, point.HeadNo)).Distinct(); ⟦EOL⟧
+// 해설 L1544: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionMapControl.TryGetPhysicalCellGroupGrid(_snapshot, groups, out _, out columns, out rows) / 호출자에게 값 또는 제어를 반환합니다: return CManualInspectionMapControl.TryGetPhysicalCellGroupGrid(_snapshot, groups, out _, out columns, out rows);
+L001544 |         return CManualInspectionMapControl.TryGetPhysicalCellGroupGrid(_snapshot, groups, out _, out columns, out rows); ⟦EOL⟧
+// 해설 L1545: 구문 블록 경계입니다 · 소속 TryGetAllCellCardGrid.
+L001545 |     } ⟦EOL⟧
+L001546 |  ⟦EOL⟧
+// 해설 L1547: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint> Drilling.UI.Views.CManualInspectionSampleView.OffsetScatterPoints(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.
+L001547 |     private IReadOnlyList<CManualInspectionUiPoint> OffsetScatterPoints(IReadOnlyList<CManualInspectionUiPoint> points, string scope) ⟦EOL⟧
+// 해설 L1548: 구문 블록 경계입니다 · 소속 OffsetScatterPoints.
+L001548 |     { ⟦EOL⟧
+// 해설 L1549: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_offsetScatterSource, points) / 조건에 따라 분기합니다: if (ReferenceEquals(_offsetScatterSource, points) && _offsetScatterScope == scope)
+L001549 |         if (ReferenceEquals(_offsetScatterSource, points) && _offsetScatterScope == scope) ⟦EOL⟧
+// 해설 L1550: 호출자에게 값 또는 제어를 반환합니다: return _offsetScatterPoints;
+L001550 |             return _offsetScatterPoints; ⟦EOL⟧
+// 해설 L1551: 값을 대상에 대입합니다: _offsetScatterSource = points
+L001551 |         _offsetScatterSource = points; ⟦EOL⟧
+// 해설 L1552: 값을 대상에 대입합니다: _offsetScatterScope = scope
+L001552 |         _offsetScatterScope = scope; ⟦EOL⟧
+// 해설 L1553: 값을 대상에 대입합니다: _offsetScatterPoints = points.Select(point => { var hasValue = point.HasAppliedOffset || point.IsMeasurementOffsetInitialized; return point with { WorkingJudge = hasValue ? "OK" : "UNMEASURED", WorkingXUm = hasValue ? point.BaseXU / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => { var hasValue = point.HasAppliedOffset || point.IsMeasurementOffsetInitialized; return point with { WorkingJudge = hasValue ? "OK" : "UNMEASURED", WorkingXUm = hasValue ? point.BaseXUm : null, Wor…
+L001553 |         _offsetScatterPoints = points.Select(point => ⟦EOL⟧
+// 해설 L1554: 구문 블록 경계입니다 · 소속 OffsetScatterPoints.
+L001554 |         { ⟦EOL⟧
+// 해설 L1555: 지역 변수를 선언합니다: var hasValue = point.HasAppliedOffset || point.IsMeasurementOffsetInitialized; / 변수의 초기값을 지정합니다: hasValue = point.HasAppliedOffset || point.IsMeasurementOffsetInitialized
+L001555 |             var hasValue = point.HasAppliedOffset || point.IsMeasurementOffsetInitialized; ⟦EOL⟧
+// 해설 L1556: 호출자에게 값 또는 제어를 반환합니다: return point with { WorkingJudge = hasValue ? "OK" : "UNMEASURED", WorkingXUm = hasValue ? point.BaseXUm : null, WorkingYUm = hasValue ? point.BaseYUm : null, IsMeasurementOffsetInitialized = false, IsMeasurementStateCleared = fal
+L001556 |             return point with ⟦EOL⟧
+// 해설 L1557: 구문 블록 경계입니다 · 소속 OffsetScatterPoints.
+L001557 |             { ⟦EOL⟧
+// 해설 L1558: 값을 대상에 대입합니다: WorkingJudge = hasValue ? "OK" : "UNMEASURED" / 조건에 따라 결과식을 선택합니다: hasValue ? "OK" : "UNMEASURED"
+L001558 |                 WorkingJudge = hasValue ? "OK" : "UNMEASURED", ⟦EOL⟧
+// 해설 L1559: 값을 대상에 대입합니다: WorkingXUm = hasValue ? point.BaseXUm : null / 조건에 따라 결과식을 선택합니다: hasValue ? point.BaseXUm : null
+L001559 |                 WorkingXUm = hasValue ? point.BaseXUm : null, ⟦EOL⟧
+// 해설 L1560: 값을 대상에 대입합니다: WorkingYUm = hasValue ? point.BaseYUm : null / 조건에 따라 결과식을 선택합니다: hasValue ? point.BaseYUm : null
+L001560 |                 WorkingYUm = hasValue ? point.BaseYUm : null, ⟦EOL⟧
+// 해설 L1561: 값을 대상에 대입합니다: IsMeasurementOffsetInitialized = false
+L001561 |                 IsMeasurementOffsetInitialized = false, ⟦EOL⟧
+// 해설 L1562: 값을 대상에 대입합니다: IsMeasurementStateCleared = false
+L001562 |                 IsMeasurementStateCleared = false, ⟦EOL⟧
+// 해설 L1563: 값을 대상에 대입합니다: IsOperatorResult = false
+L001563 |                 IsOperatorResult = false, ⟦EOL⟧
+// 해설 L1564: 값을 대상에 대입합니다: IsProxy = false
+L001564 |                 IsProxy = false ⟦EOL⟧
+// 해설 L1565: 구문 블록 경계입니다 · 소속 OffsetScatterPoints.
+L001565 |             }; ⟦EOL⟧
+// 해설 L1566: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint> Drilling.UI.Views.CManualInspectionSampleView.OffsetScatterPoints(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.
+L001566 |         }).ToArray(); ⟦EOL⟧
+// 해설 L1567: 호출자에게 값 또는 제어를 반환합니다: return _offsetScatterPoints;
+L001567 |         return _offsetScatterPoints; ⟦EOL⟧
+// 해설 L1568: 구문 블록 경계입니다 · 소속 OffsetScatterPoints.
+L001568 |     } ⟦EOL⟧
+L001569 |  ⟦EOL⟧
+// 해설 L1570: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.RefreshLevelLegend()
+L001570 |     private void RefreshLevelLegend() ⟦EOL⟧
+// 해설 L1571: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
+L001571 |     { ⟦EOL⟧
+// 해설 L1572: 지역 변수를 선언합니다: var bounds = _snapshot.CommonReviewLevelBoundsUm; / 변수의 초기값을 지정합니다: bounds = _snapshot.CommonReviewLevelBoundsUm
+L001572 |         var bounds = _snapshot.CommonReviewLevelBoundsUm; ⟦EOL⟧
+// 해설 L1573: 지역 변수를 선언합니다: var colors = _snapshot.CommonReviewLevelColors; / 변수의 초기값을 지정합니다: colors = _snapshot.CommonReviewLevelColors
+L001573 |         var colors = _snapshot.CommonReviewLevelColors; ⟦EOL⟧
+// 해설 L1574: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join("|", bounds.Select(value => value.ToString("R", CultureInfo.InvariantCulture))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: bounds.Select(value => value.ToString("R", CultureInfo.InvariantCulture)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString("R", CultureInfo.InvariantCulture) / 지역 변수를 선언합니다: var signature = string.Join("|", bounds.Select(value => value.ToString("R", CultureInfo.InvariantCulture))) + "|" + string.Join("|", colors); / 변수의 초기값을 지정합니다: signature = string.Join("|", bounds.Select(value => value.ToStr
+L001574 |         var signature = string.Join("|", bounds.Select(value => value.ToString("R", CultureInfo.InvariantCulture))) ⟦EOL⟧
+// 해설 L1575: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join("|", colors)
+L001575 |             + "|" + string.Join("|", colors); ⟦EOL⟧
+// 해설 L1576: 조건에 따라 분기합니다: if (_levelLegendSignature == signature) / 호출자에게 값 또는 제어를 반환합니다: return;
+L001576 |         if (_levelLegendSignature == signature) return; ⟦EOL⟧
+// 해설 L1577: 값을 대상에 대입합니다: _levelLegendSignature = signature
+L001577 |         _levelLegendSignature = signature; ⟦EOL⟧
+// 해설 L1578: 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultLevelLegend.Children.Clear()
+L001578 |         ResultLevelLegend.Children.Clear(); ⟦EOL⟧
+// 해설 L1579: 조건에 따라 분기합니다: if (bounds.Count < 3 || colors.Count < 4) / 호출자에게 값 또는 제어를 반환합니다: return;
+L001579 |         if (bounds.Count < 3 || colors.Count < 4) return; ⟦EOL⟧
+// 해설 L1580: 지역 변수를 선언합니다: var ranges = new[] { $"0.0000 ~ {bounds[0] / 1000.0:0.0000} mm", $"> {bounds[0] / 1000.0:0.0000} ~ {bounds[1] / 1000.0:0.0000} mm", $"> {bounds[1] / 1000.0:0.0000} ~ {bounds[2] / 1000.0:0.0000} mm", $"> {bounds[2] / 1000.0:0.0000} / 변수의 초기값을 지정합니다: ranges = new[] { $"0.0000 ~ {bounds[0] / 1000.0:0.0000} mm", $"> {bounds[0] / 1000.0:0.0000} ~ {bounds[1] / 1000.0:0.0000} mm", $"> {bounds[1] / 1000.0:0.0000} ~ {bounds[2] / 1000.0:0.0000} mm", $"> {bounds[2] / 1000.0:0.0000} mm"
+L001580 |         var ranges = new[] ⟦EOL⟧
+// 해설 L1581: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
+L001581 |         { ⟦EOL⟧
 // 해설 L1582: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.RefreshLevelLegend()
-L001582 |             $"> {bounds[1] / 1000.0:0.0000} ~ {bounds[2] / 1000.0:0.0000} mm", ⟦EOL⟧
+L001582 |             $"0.0000 ~ {bounds[0] / 1000.0:0.0000} mm", ⟦EOL⟧
 // 해설 L1583: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.RefreshLevelLegend()
-L001583 |             $"> {bounds[2] / 1000.0:0.0000} mm" ⟦EOL⟧
-// 해설 L1584: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
-L001584 |         }; ⟦EOL⟧
-// 해설 L1585: 초기화·조건·증감이 있는 반복입니다: for (var i = 0; i < 4; i++) / 변수의 초기값을 지정합니다: i = 0
-L001585 |         for (var i = 0; i < 4; i++) ⟦EOL⟧
+L001583 |             $"> {bounds[0] / 1000.0:0.0000} ~ {bounds[1] / 1000.0:0.0000} mm", ⟦EOL⟧
+// 해설 L1584: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.RefreshLevelLegend()
+L001584 |             $"> {bounds[1] / 1000.0:0.0000} ~ {bounds[2] / 1000.0:0.0000} mm", ⟦EOL⟧
+// 해설 L1585: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.RefreshLevelLegend()
+L001585 |             $"> {bounds[2] / 1000.0:0.0000} mm" ⟦EOL⟧
 // 해설 L1586: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
-L001586 |         { ⟦EOL⟧
-// 해설 L1587: 함수·델리게이트 또는 객체 생성자를 호출합니다: new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center } / 지역 변수를 선언합니다: var content = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center }; / 변수의 초기값을 지정합니다: content = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center
-L001587 |             var content = new StackPanel ⟦EOL⟧
+L001586 |         }; ⟦EOL⟧
+// 해설 L1587: 초기화·조건·증감이 있는 반복입니다: for (var i = 0; i < 4; i++) / 변수의 초기값을 지정합니다: i = 0
+L001587 |         for (var i = 0; i < 4; i++) ⟦EOL⟧
 // 해설 L1588: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
-L001588 |             { ⟦EOL⟧
-// 해설 L1589: 값을 대상에 대입합니다: Orientation = Orientation.Horizontal
-L001589 |                 Orientation = Orientation.Horizontal, ⟦EOL⟧
-// 해설 L1590: 값을 대상에 대입합니다: HorizontalAlignment = HorizontalAlignment.Center
-L001590 |                 HorizontalAlignment = HorizontalAlignment.Center, ⟦EOL⟧
-// 해설 L1591: 값을 대상에 대입합니다: VerticalAlignment = VerticalAlignment.Center
-L001591 |                 VerticalAlignment = VerticalAlignment.Center ⟦EOL⟧
-// 해설 L1592: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
-L001592 |             }; ⟦EOL⟧
-// 해설 L1593: 함수·델리게이트 또는 객체 생성자를 호출합니다: content.Children.Add(new Border { Width = 9, Height = 9, Background = CManualInspectionDrawing.Color(colors[i]), Margin = new Thickness(0, 0, 5, 0), VerticalAlignment = VerticalAlignment.Center }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Border { Width = 9, Height = 9, Background = CManualInspectionDrawing.Color(colors[i]), Margin = new Thickness(0, 0, 5, 0), VerticalAlignment = VerticalAlignment.Center }
-L001593 |             content.Children.Add(new Border ⟦EOL⟧
+L001588 |         { ⟦EOL⟧
+// 해설 L1589: 함수·델리게이트 또는 객체 생성자를 호출합니다: new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center } / 지역 변수를 선언합니다: var content = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center }; / 변수의 초기값을 지정합니다: content = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Center, VerticalAlignment = VerticalAlignment.Center
+L001589 |             var content = new StackPanel ⟦EOL⟧
+// 해설 L1590: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
+L001590 |             { ⟦EOL⟧
+// 해설 L1591: 값을 대상에 대입합니다: Orientation = Orientation.Horizontal
+L001591 |                 Orientation = Orientation.Horizontal, ⟦EOL⟧
+// 해설 L1592: 값을 대상에 대입합니다: HorizontalAlignment = HorizontalAlignment.Center
+L001592 |                 HorizontalAlignment = HorizontalAlignment.Center, ⟦EOL⟧
+// 해설 L1593: 값을 대상에 대입합니다: VerticalAlignment = VerticalAlignment.Center
+L001593 |                 VerticalAlignment = VerticalAlignment.Center ⟦EOL⟧
 // 해설 L1594: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
-L001594 |             { ⟦EOL⟧
-// 해설 L1595: 값을 대상에 대입합니다: Width = 9
-L001595 |                 Width = 9, ⟦EOL⟧
-// 해설 L1596: 값을 대상에 대입합니다: Height = 9
-L001596 |                 Height = 9, ⟦EOL⟧
-// 해설 L1597: 값을 대상에 대입합니다: Background = CManualInspectionDrawing.Color(colors[i]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionDrawing.Color(colors[i])
-L001597 |                 Background = CManualInspectionDrawing.Color(colors[i]), ⟦EOL⟧
-// 해설 L1598: 값을 대상에 대입합니다: Margin = new Thickness(0, 0, 5, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(0, 0, 5, 0)
-L001598 |                 Margin = new Thickness(0, 0, 5, 0), ⟦EOL⟧
-// 해설 L1599: 값을 대상에 대입합니다: VerticalAlignment = VerticalAlignment.Center
-L001599 |                 VerticalAlignment = VerticalAlignment.Center ⟦EOL⟧
-// 해설 L1600: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.RefreshLevelLegend()
-L001600 |             }); ⟦EOL⟧
-// 해설 L1601: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TextBlock { Text = $"L{i + 1} {ranges[i]}", FontSize = 9, FontWeight = FontWeights.SemiBold, VerticalAlignment = VerticalAlignment.Center } / 지역 변수를 선언합니다: var text = new TextBlock { Text = $"L{i + 1} {ranges[i]}", FontSize = 9, FontWeight = FontWeights.SemiBold, VerticalAlignment = VerticalAlignment.Center }; / 변수의 초기값을 지정합니다: text = new TextBlock { Text = $"L{i + 1} {ranges[i]}", FontSize = 9, FontWeight = FontWeights.SemiBold, VerticalAlignment = VerticalAlignment.Center }
-L001601 |             var text = new TextBlock ⟦EOL⟧
-// 해설 L1602: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
-L001602 |             { ⟦EOL⟧
-// 해설 L1603: 값을 대상에 대입합니다: Text = $"L{i + 1} {ranges[i]}"
-L001603 |                 Text = $"L{i + 1}  {ranges[i]}", ⟦EOL⟧
-// 해설 L1604: 값을 대상에 대입합니다: FontSize = 9
-L001604 |                 FontSize = 9, ⟦EOL⟧
-// 해설 L1605: 값을 대상에 대입합니다: FontWeight = FontWeights.SemiBold
-L001605 |                 FontWeight = FontWeights.SemiBold, ⟦EOL⟧
-// 해설 L1606: 값을 대상에 대입합니다: VerticalAlignment = VerticalAlignment.Center
-L001606 |                 VerticalAlignment = VerticalAlignment.Center ⟦EOL⟧
-// 해설 L1607: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
-L001607 |             }; ⟦EOL⟧
-// 해설 L1608: 함수·델리게이트 또는 객체 생성자를 호출합니다: text.SetResourceReference(TextBlock.ForegroundProperty, "TextMutedBrush")
-L001608 |             text.SetResourceReference(TextBlock.ForegroundProperty, "TextMutedBrush"); ⟦EOL⟧
-// 해설 L1609: 함수·델리게이트 또는 객체 생성자를 호출합니다: content.Children.Add(text)
-L001609 |             content.Children.Add(text); ⟦EOL⟧
-// 해설 L1610: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Border { Margin = new Thickness(2, 0, 2, 0), Padding = new Thickness(5, 2, 5, 2), BorderThickness = new Thickness(1), Child = content } / 지역 변수를 선언합니다: var chip = new Border { Margin = new Thickness(2, 0, 2, 0), Padding = new Thickness(5, 2, 5, 2), BorderThickness = new Thickness(1), Child = content }; / 변수의 초기값을 지정합니다: chip = new Border { Margin = new Thickness(2, 0, 2, 0), Padding = new Thickness(5, 2, 5, 2), BorderThickness = new Thickness(1), Child = content }
-L001610 |             var chip = new Border ⟦EOL⟧
-// 해설 L1611: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
-L001611 |             { ⟦EOL⟧
-// 해설 L1612: 값을 대상에 대입합니다: Margin = new Thickness(2, 0, 2, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(2, 0, 2, 0)
-L001612 |                 Margin = new Thickness(2, 0, 2, 0), ⟦EOL⟧
-// 해설 L1613: 값을 대상에 대입합니다: Padding = new Thickness(5, 2, 5, 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(5, 2, 5, 2)
-L001613 |                 Padding = new Thickness(5, 2, 5, 2), ⟦EOL⟧
-// 해설 L1614: 값을 대상에 대입합니다: BorderThickness = new Thickness(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(1)
-L001614 |                 BorderThickness = new Thickness(1), ⟦EOL⟧
-// 해설 L1615: 값을 대상에 대입합니다: Child = content
-L001615 |                 Child = content ⟦EOL⟧
-// 해설 L1616: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
-L001616 |             }; ⟦EOL⟧
-// 해설 L1617: 함수·델리게이트 또는 객체 생성자를 호출합니다: chip.SetResourceReference(Border.BorderBrushProperty, "PanelBorderBrush")
-L001617 |             chip.SetResourceReference(Border.BorderBrushProperty, "PanelBorderBrush"); ⟦EOL⟧
-// 해설 L1618: 함수·델리게이트 또는 객체 생성자를 호출합니다: chip.SetResourceReference(Border.BackgroundProperty, "GridBackgroundBrush")
-L001618 |             chip.SetResourceReference(Border.BackgroundProperty, "GridBackgroundBrush"); ⟦EOL⟧
-// 해설 L1619: 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultLevelLegend.Children.Add(chip)
-L001619 |             ResultLevelLegend.Children.Add(chip); ⟦EOL⟧
-// 해설 L1620: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
-L001620 |         } ⟦EOL⟧
-// 해설 L1621: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
-L001621 |     } ⟦EOL⟧
-L001622 |  ⟦EOL⟧
-// 해설 L1623: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.SeedScatterAxis(Drilling.UI.Views.CManualInspectionScatterControl, TextBox, TextBox, TextBox)
-L001623 |     private static void SeedScatterAxis(CManualInspectionScatterControl scatter, TextBox minimum, TextBox maximum, TextBox unit) ⟦EOL⟧
-// 해설 L1624: 구문 블록 경계입니다 · 소속 SeedScatterAxis.
-L001624 |     { ⟦EOL⟧
-// 해설 L1625: 조건에 따라 결과식을 선택합니다: scatter.DisplayValuesInMm ? 0.001 : 1.0 / 지역 변수를 선언합니다: var displayScale = scatter.DisplayValuesInMm ? 0.001 : 1.0; / 변수의 초기값을 지정합니다: displayScale = scatter.DisplayValuesInMm ? 0.001 : 1.0
-L001625 |         var displayScale = scatter.DisplayValuesInMm ? 0.001 : 1.0; ⟦EOL⟧
-// 해설 L1626: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(scatter.MinXUm, scatter.MinYUm) / 지역 변수를 선언합니다: var min = Math.Min(scatter.MinXUm, scatter.MinYUm) * displayScale; / 변수의 초기값을 지정합니다: min = Math.Min(scatter.MinXUm, scatter.MinYUm) * displayScale
-L001626 |         var min = Math.Min(scatter.MinXUm, scatter.MinYUm) * displayScale; ⟦EOL⟧
-// 해설 L1627: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(scatter.MaxXUm, scatter.MaxYUm) / 지역 변수를 선언합니다: var max = Math.Max(scatter.MaxXUm, scatter.MaxYUm) * displayScale; / 변수의 초기값을 지정합니다: max = Math.Max(scatter.MaxXUm, scatter.MaxYUm) * displayScale
-L001627 |         var max = Math.Max(scatter.MaxXUm, scatter.MaxYUm) * displayScale; ⟦EOL⟧
-// 해설 L1628: 지역 변수를 선언합니다: var step = (max - min) / 4; / 변수의 초기값을 지정합니다: step = (max - min) / 4
-L001628 |         var step = (max - min) / 4; ⟦EOL⟧
-// 해설 L1629: 값을 대상에 대입합니다: minimum.Text = AxisText(min) / 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(min)
-L001629 |         minimum.Text = AxisText(min); ⟦EOL⟧
-// 해설 L1630: 값을 대상에 대입합니다: maximum.Text = AxisText(max) / 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(max)
-L001630 |         maximum.Text = AxisText(max); ⟦EOL⟧
-// 해설 L1631: 값을 대상에 대입합니다: unit.Text = AxisText(step > 0 && double.IsFinite(step) ? step : 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(step > 0 && double.IsFinite(step) ? step : 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(step) / 조건에 따라 결과식을 선택합니다: step > 0 && double.IsFinite(step) ? step : 1
-L001631 |         unit.Text = AxisText(step > 0 && double.IsFinite(step) ? step : 1); ⟦EOL⟧
-// 해설 L1632: 구문 블록 경계입니다 · 소속 SeedScatterAxis.
-L001632 |     } ⟦EOL⟧
-L001633 |  ⟦EOL⟧
-// 해설 L1634: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.ApplyScatterAxis(Drilling.UI.Views.CManualInspectionScatterControl, TextBox, TextBox, TextBox)
-L001634 |     private void ApplyScatterAxis(CManualInspectionScatterControl scatter, TextBox minimumBox, TextBox maximumBox, TextBox unitBox) ⟦EOL⟧
-// 해설 L1635: 구문 블록 경계입니다 · 소속 ApplyScatterAxis.
-L001635 |     { ⟦EOL⟧
-// 해설 L1636: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryAxisValue(minimumBox.Text, out var minimum) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TryAxisValue(maximumBox.Text, out var maximum) / 조건에 따라 분기합니다: if (!TryAxisValue(minimumBox.Text, out var minimum) || !TryAxisValue(maximumBox.Text, out var maximum) || !TryAxisValue(unitBox.Text, out var unit) || minimum >= maximum || unit <= 0 || (maximum - minimum) / unit > 40)
-L001636 |         if (!TryAxisValue(minimumBox.Text, out var minimum) || !TryAxisValue(maximumBox.Text, out var maximum) ⟦EOL⟧
-// 해설 L1637: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryAxisValue(unitBox.Text, out var unit)
-L001637 |             || !TryAxisValue(unitBox.Text, out var unit) || minimum >= maximum || unit <= 0 ⟦EOL⟧
-// 해설 L1638: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.ApplyScatterAxis(Drilling.UI.Views.CManualInspectionScatterControl, TextBox, TextBox, TextBox)
-L001638 |             || (maximum - minimum) / unit > 40) ⟦EOL⟧
-// 해설 L1639: 구문 블록 경계입니다 · 소속 ApplyScatterAxis.
-L001639 |         { ⟦EOL⟧
-// 해설 L1640: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowAxisError("최소값은 최대값보다 작아야 하고, 한 칸 간격은 0보다 커야 합니다. 격자 수는 최대 40칸입니다. (단위: mm)")
-L001640 |             ShowAxisError("최소값은 최대값보다 작아야 하고, 한 칸 간격은 0보다 커야 합니다. 격자 수는 최대 40칸입니다. (단위: mm)"); ⟦EOL⟧
-// 해설 L1641: 호출자에게 값 또는 제어를 반환합니다: return;
-L001641 |             return; ⟦EOL⟧
-// 해설 L1642: 구문 블록 경계입니다 · 소속 ApplyScatterAxis.
-L001642 |         } ⟦EOL⟧
-// 해설 L1643: 조건에 따라 결과식을 선택합니다: scatter.DisplayValuesInMm ? 1000.0 : 1.0 / 지역 변수를 선언합니다: var internalScale = scatter.DisplayValuesInMm ? 1000.0 : 1.0; / 변수의 초기값을 지정합니다: internalScale = scatter.DisplayValuesInMm ? 1000.0 : 1.0
-L001643 |         var internalScale = scatter.DisplayValuesInMm ? 1000.0 : 1.0; ⟦EOL⟧
-// 해설 L1644: 함수·델리게이트 또는 객체 생성자를 호출합니다: scatter.SetFixedRange(minimum * internalScale, maximum * internalScale, minimum * internalScale, maximum * internalScale)
-L001644 |         scatter.SetFixedRange(minimum * internalScale, maximum * internalScale, minimum * internalScale, maximum * internalScale); ⟦EOL⟧
-// 해설 L1645: 함수·델리게이트 또는 객체 생성자를 호출합니다: scatter.SetGridUnit(unit * internalScale)
-L001645 |         scatter.SetGridUnit(unit * internalScale); ⟦EOL⟧
-// 해설 L1646: 값을 대상에 대입합니다: minimumBox.Text = AxisText(minimum) / 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(minimum)
-L001646 |         minimumBox.Text = AxisText(minimum); ⟦EOL⟧
-// 해설 L1647: 값을 대상에 대입합니다: maximumBox.Text = AxisText(maximum) / 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(maximum)
-L001647 |         maximumBox.Text = AxisText(maximum); ⟦EOL⟧
-// 해설 L1648: 값을 대상에 대입합니다: unitBox.Text = AxisText(unit) / 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(unit)
-L001648 |         unitBox.Text = AxisText(unit); ⟦EOL⟧
-// 해설 L1649: 구문 블록 경계입니다 · 소속 ApplyScatterAxis.
-L001649 |     } ⟦EOL⟧
-L001650 |  ⟦EOL⟧
-// 해설 L1651: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionSampleView.TryAxisValue(string, out double)
-L001651 |     private static bool TryAxisValue(string text, out double value) ⟦EOL⟧
-// 해설 L1652: 구문 블록 경계입니다 · 소속 TryAxisValue.
-L001652 |     { ⟦EOL⟧
-// 해설 L1653: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(text, NumberStyles.Float, CultureInfo.CurrentCulture, out value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) / 조건에 따라 분기합니다: if (double.TryParse(text, NumberStyles.Float, CultureInfo.CurrentCulture, out value) && double.IsFinite(value)) / 호출자에게 값 또는 제어를 반환합니다: return true;
-L001653 |         if (double.TryParse(text, NumberStyles.Float, CultureInfo.CurrentCulture, out value) && double.IsFinite(value)) return true; ⟦EOL⟧
-// 해설 L1654: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) / 호출자에게 값 또는 제어를 반환합니다: return double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out value) && double.IsFinite(value);
-L001654 |         return double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out value) && double.IsFinite(value); ⟦EOL⟧
-// 해설 L1655: 구문 블록 경계입니다 · 소속 TryAxisValue.
-L001655 |     } ⟦EOL⟧
-L001656 |  ⟦EOL⟧
-// 해설 L1657: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString("0.######", CultureInfo.InvariantCulture)
-L001657 |     private static string AxisText(double value) => value.ToString("0.######", CultureInfo.InvariantCulture); ⟦EOL⟧
+L001594 |             }; ⟦EOL⟧
+// 해설 L1595: 함수·델리게이트 또는 객체 생성자를 호출합니다: content.Children.Add(new Border { Width = 9, Height = 9, Background = CManualInspectionDrawing.Color(colors[i]), Margin = new Thickness(0, 0, 5, 0), VerticalAlignment = VerticalAlignment.Center }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Border { Width = 9, Height = 9, Background = CManualInspectionDrawing.Color(colors[i]), Margin = new Thickness(0, 0, 5, 0), VerticalAlignment = VerticalAlignment.Center }
+L001595 |             content.Children.Add(new Border ⟦EOL⟧
+// 해설 L1596: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
+L001596 |             { ⟦EOL⟧
+// 해설 L1597: 값을 대상에 대입합니다: Width = 9
+L001597 |                 Width = 9, ⟦EOL⟧
+// 해설 L1598: 값을 대상에 대입합니다: Height = 9
+L001598 |                 Height = 9, ⟦EOL⟧
+// 해설 L1599: 값을 대상에 대입합니다: Background = CManualInspectionDrawing.Color(colors[i]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionDrawing.Color(colors[i])
+L001599 |                 Background = CManualInspectionDrawing.Color(colors[i]), ⟦EOL⟧
+// 해설 L1600: 값을 대상에 대입합니다: Margin = new Thickness(0, 0, 5, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(0, 0, 5, 0)
+L001600 |                 Margin = new Thickness(0, 0, 5, 0), ⟦EOL⟧
+// 해설 L1601: 값을 대상에 대입합니다: VerticalAlignment = VerticalAlignment.Center
+L001601 |                 VerticalAlignment = VerticalAlignment.Center ⟦EOL⟧
+// 해설 L1602: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.RefreshLevelLegend()
+L001602 |             }); ⟦EOL⟧
+// 해설 L1603: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TextBlock { Text = $"L{i + 1} {ranges[i]}", FontSize = 9, FontWeight = FontWeights.SemiBold, VerticalAlignment = VerticalAlignment.Center } / 지역 변수를 선언합니다: var text = new TextBlock { Text = $"L{i + 1} {ranges[i]}", FontSize = 9, FontWeight = FontWeights.SemiBold, VerticalAlignment = VerticalAlignment.Center }; / 변수의 초기값을 지정합니다: text = new TextBlock { Text = $"L{i + 1} {ranges[i]}", FontSize = 9, FontWeight = FontWeights.SemiBold, VerticalAlignment = VerticalAlignment.Center }
+L001603 |             var text = new TextBlock ⟦EOL⟧
+// 해설 L1604: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
+L001604 |             { ⟦EOL⟧
+// 해설 L1605: 값을 대상에 대입합니다: Text = $"L{i + 1} {ranges[i]}"
+L001605 |                 Text = $"L{i + 1}  {ranges[i]}", ⟦EOL⟧
+// 해설 L1606: 값을 대상에 대입합니다: FontSize = 9
+L001606 |                 FontSize = 9, ⟦EOL⟧
+// 해설 L1607: 값을 대상에 대입합니다: FontWeight = FontWeights.SemiBold
+L001607 |                 FontWeight = FontWeights.SemiBold, ⟦EOL⟧
+// 해설 L1608: 값을 대상에 대입합니다: VerticalAlignment = VerticalAlignment.Center
+L001608 |                 VerticalAlignment = VerticalAlignment.Center ⟦EOL⟧
+// 해설 L1609: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
+L001609 |             }; ⟦EOL⟧
+// 해설 L1610: 함수·델리게이트 또는 객체 생성자를 호출합니다: text.SetResourceReference(TextBlock.ForegroundProperty, "TextMutedBrush")
+L001610 |             text.SetResourceReference(TextBlock.ForegroundProperty, "TextMutedBrush"); ⟦EOL⟧
+// 해설 L1611: 함수·델리게이트 또는 객체 생성자를 호출합니다: content.Children.Add(text)
+L001611 |             content.Children.Add(text); ⟦EOL⟧
+// 해설 L1612: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Border { Margin = new Thickness(2, 0, 2, 0), Padding = new Thickness(5, 2, 5, 2), BorderThickness = new Thickness(1), Child = content } / 지역 변수를 선언합니다: var chip = new Border { Margin = new Thickness(2, 0, 2, 0), Padding = new Thickness(5, 2, 5, 2), BorderThickness = new Thickness(1), Child = content }; / 변수의 초기값을 지정합니다: chip = new Border { Margin = new Thickness(2, 0, 2, 0), Padding = new Thickness(5, 2, 5, 2), BorderThickness = new Thickness(1), Child = content }
+L001612 |             var chip = new Border ⟦EOL⟧
+// 해설 L1613: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
+L001613 |             { ⟦EOL⟧
+// 해설 L1614: 값을 대상에 대입합니다: Margin = new Thickness(2, 0, 2, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(2, 0, 2, 0)
+L001614 |                 Margin = new Thickness(2, 0, 2, 0), ⟦EOL⟧
+// 해설 L1615: 값을 대상에 대입합니다: Padding = new Thickness(5, 2, 5, 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(5, 2, 5, 2)
+L001615 |                 Padding = new Thickness(5, 2, 5, 2), ⟦EOL⟧
+// 해설 L1616: 값을 대상에 대입합니다: BorderThickness = new Thickness(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(1)
+L001616 |                 BorderThickness = new Thickness(1), ⟦EOL⟧
+// 해설 L1617: 값을 대상에 대입합니다: Child = content
+L001617 |                 Child = content ⟦EOL⟧
+// 해설 L1618: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
+L001618 |             }; ⟦EOL⟧
+// 해설 L1619: 함수·델리게이트 또는 객체 생성자를 호출합니다: chip.SetResourceReference(Border.BorderBrushProperty, "PanelBorderBrush")
+L001619 |             chip.SetResourceReference(Border.BorderBrushProperty, "PanelBorderBrush"); ⟦EOL⟧
+// 해설 L1620: 함수·델리게이트 또는 객체 생성자를 호출합니다: chip.SetResourceReference(Border.BackgroundProperty, "GridBackgroundBrush")
+L001620 |             chip.SetResourceReference(Border.BackgroundProperty, "GridBackgroundBrush"); ⟦EOL⟧
+// 해설 L1621: 함수·델리게이트 또는 객체 생성자를 호출합니다: ResultLevelLegend.Children.Add(chip)
+L001621 |             ResultLevelLegend.Children.Add(chip); ⟦EOL⟧
+// 해설 L1622: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
+L001622 |         } ⟦EOL⟧
+// 해설 L1623: 구문 블록 경계입니다 · 소속 RefreshLevelLegend.
+L001623 |     } ⟦EOL⟧
+L001624 |  ⟦EOL⟧
+// 해설 L1625: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.SeedScatterAxis(Drilling.UI.Views.CManualInspectionScatterControl, TextBox, TextBox, TextBox)
+L001625 |     private static void SeedScatterAxis(CManualInspectionScatterControl scatter, TextBox minimum, TextBox maximum, TextBox unit) ⟦EOL⟧
+// 해설 L1626: 구문 블록 경계입니다 · 소속 SeedScatterAxis.
+L001626 |     { ⟦EOL⟧
+// 해설 L1627: 조건에 따라 결과식을 선택합니다: scatter.DisplayValuesInMm ? 0.001 : 1.0 / 지역 변수를 선언합니다: var displayScale = scatter.DisplayValuesInMm ? 0.001 : 1.0; / 변수의 초기값을 지정합니다: displayScale = scatter.DisplayValuesInMm ? 0.001 : 1.0
+L001627 |         var displayScale = scatter.DisplayValuesInMm ? 0.001 : 1.0; ⟦EOL⟧
+// 해설 L1628: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(scatter.MinXUm, scatter.MinYUm) / 지역 변수를 선언합니다: var min = Math.Min(scatter.MinXUm, scatter.MinYUm) * displayScale; / 변수의 초기값을 지정합니다: min = Math.Min(scatter.MinXUm, scatter.MinYUm) * displayScale
+L001628 |         var min = Math.Min(scatter.MinXUm, scatter.MinYUm) * displayScale; ⟦EOL⟧
+// 해설 L1629: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(scatter.MaxXUm, scatter.MaxYUm) / 지역 변수를 선언합니다: var max = Math.Max(scatter.MaxXUm, scatter.MaxYUm) * displayScale; / 변수의 초기값을 지정합니다: max = Math.Max(scatter.MaxXUm, scatter.MaxYUm) * displayScale
+L001629 |         var max = Math.Max(scatter.MaxXUm, scatter.MaxYUm) * displayScale; ⟦EOL⟧
+// 해설 L1630: 지역 변수를 선언합니다: var step = (max - min) / 4; / 변수의 초기값을 지정합니다: step = (max - min) / 4
+L001630 |         var step = (max - min) / 4; ⟦EOL⟧
+// 해설 L1631: 값을 대상에 대입합니다: minimum.Text = AxisText(min) / 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(min)
+L001631 |         minimum.Text = AxisText(min); ⟦EOL⟧
+// 해설 L1632: 값을 대상에 대입합니다: maximum.Text = AxisText(max) / 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(max)
+L001632 |         maximum.Text = AxisText(max); ⟦EOL⟧
+// 해설 L1633: 값을 대상에 대입합니다: unit.Text = AxisText(step > 0 && double.IsFinite(step) ? step : 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(step > 0 && double.IsFinite(step) ? step : 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(step) / 조건에 따라 결과식을 선택합니다: step > 0 && double.IsFinite(step) ? step : 1
+L001633 |         unit.Text = AxisText(step > 0 && double.IsFinite(step) ? step : 1); ⟦EOL⟧
+// 해설 L1634: 구문 블록 경계입니다 · 소속 SeedScatterAxis.
+L001634 |     } ⟦EOL⟧
+L001635 |  ⟦EOL⟧
+// 해설 L1636: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.ApplyScatterAxis(Drilling.UI.Views.CManualInspectionScatterControl, TextBox, TextBox, TextBox)
+L001636 |     private void ApplyScatterAxis(CManualInspectionScatterControl scatter, TextBox minimumBox, TextBox maximumBox, TextBox unitBox) ⟦EOL⟧
+// 해설 L1637: 구문 블록 경계입니다 · 소속 ApplyScatterAxis.
+L001637 |     { ⟦EOL⟧
+// 해설 L1638: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryAxisValue(minimumBox.Text, out var minimum) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TryAxisValue(maximumBox.Text, out var maximum) / 조건에 따라 분기합니다: if (!TryAxisValue(minimumBox.Text, out var minimum) || !TryAxisValue(maximumBox.Text, out var maximum) || !TryAxisValue(unitBox.Text, out var unit) || minimum >= maximum || unit <= 0 || (maximum - minimum) / unit > 40)
+L001638 |         if (!TryAxisValue(minimumBox.Text, out var minimum) || !TryAxisValue(maximumBox.Text, out var maximum) ⟦EOL⟧
+// 해설 L1639: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryAxisValue(unitBox.Text, out var unit)
+L001639 |             || !TryAxisValue(unitBox.Text, out var unit) || minimum >= maximum || unit <= 0 ⟦EOL⟧
+// 해설 L1640: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.ApplyScatterAxis(Drilling.UI.Views.CManualInspectionScatterControl, TextBox, TextBox, TextBox)
+L001640 |             || (maximum - minimum) / unit > 40) ⟦EOL⟧
+// 해설 L1641: 구문 블록 경계입니다 · 소속 ApplyScatterAxis.
+L001641 |         { ⟦EOL⟧
+// 해설 L1642: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowAxisError("최소값은 최대값보다 작아야 하고, 한 칸 간격은 0보다 커야 합니다. 격자 수는 최대 40칸입니다. (단위: mm)")
+L001642 |             ShowAxisError("최소값은 최대값보다 작아야 하고, 한 칸 간격은 0보다 커야 합니다. 격자 수는 최대 40칸입니다. (단위: mm)"); ⟦EOL⟧
+// 해설 L1643: 호출자에게 값 또는 제어를 반환합니다: return;
+L001643 |             return; ⟦EOL⟧
+// 해설 L1644: 구문 블록 경계입니다 · 소속 ApplyScatterAxis.
+L001644 |         } ⟦EOL⟧
+// 해설 L1645: 조건에 따라 결과식을 선택합니다: scatter.DisplayValuesInMm ? 1000.0 : 1.0 / 지역 변수를 선언합니다: var internalScale = scatter.DisplayValuesInMm ? 1000.0 : 1.0; / 변수의 초기값을 지정합니다: internalScale = scatter.DisplayValuesInMm ? 1000.0 : 1.0
+L001645 |         var internalScale = scatter.DisplayValuesInMm ? 1000.0 : 1.0; ⟦EOL⟧
+// 해설 L1646: 함수·델리게이트 또는 객체 생성자를 호출합니다: scatter.SetFixedRange(minimum * internalScale, maximum * internalScale, minimum * internalScale, maximum * internalScale)
+L001646 |         scatter.SetFixedRange(minimum * internalScale, maximum * internalScale, minimum * internalScale, maximum * internalScale); ⟦EOL⟧
+// 해설 L1647: 함수·델리게이트 또는 객체 생성자를 호출합니다: scatter.SetGridUnit(unit * internalScale)
+L001647 |         scatter.SetGridUnit(unit * internalScale); ⟦EOL⟧
+// 해설 L1648: 값을 대상에 대입합니다: minimumBox.Text = AxisText(minimum) / 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(minimum)
+L001648 |         minimumBox.Text = AxisText(minimum); ⟦EOL⟧
+// 해설 L1649: 값을 대상에 대입합니다: maximumBox.Text = AxisText(maximum) / 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(maximum)
+L001649 |         maximumBox.Text = AxisText(maximum); ⟦EOL⟧
+// 해설 L1650: 값을 대상에 대입합니다: unitBox.Text = AxisText(unit) / 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisText(unit)
+L001650 |         unitBox.Text = AxisText(unit); ⟦EOL⟧
+// 해설 L1651: 구문 블록 경계입니다 · 소속 ApplyScatterAxis.
+L001651 |     } ⟦EOL⟧
+L001652 |  ⟦EOL⟧
+// 해설 L1653: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionSampleView.TryAxisValue(string, out double)
+L001653 |     private static bool TryAxisValue(string text, out double value) ⟦EOL⟧
+// 해설 L1654: 구문 블록 경계입니다 · 소속 TryAxisValue.
+L001654 |     { ⟦EOL⟧
+// 해설 L1655: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(text, NumberStyles.Float, CultureInfo.CurrentCulture, out value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) / 조건에 따라 분기합니다: if (double.TryParse(text, NumberStyles.Float, CultureInfo.CurrentCulture, out value) && double.IsFinite(value)) / 호출자에게 값 또는 제어를 반환합니다: return true;
+L001655 |         if (double.TryParse(text, NumberStyles.Float, CultureInfo.CurrentCulture, out value) && double.IsFinite(value)) return true; ⟦EOL⟧
+// 해설 L1656: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) / 호출자에게 값 또는 제어를 반환합니다: return double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out value) && double.IsFinite(value);
+L001656 |         return double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out value) && double.IsFinite(value); ⟦EOL⟧
+// 해설 L1657: 구문 블록 경계입니다 · 소속 TryAxisValue.
+L001657 |     } ⟦EOL⟧
 L001658 |  ⟦EOL⟧
-// 해설 L1659: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.ShowAxisError(string)
-L001659 |     private void ShowAxisError(string message) ⟦EOL⟧
-// 해설 L1660: 구문 블록 경계입니다 · 소속 ShowAxisError.
-L001660 |     { ⟦EOL⟧
-// 해설 L1661: 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this) / 조건에 따라 분기합니다: if (Window.GetWindow(this) is { } owner)
-L001661 |         if (Window.GetWindow(this) is { } owner) ⟦EOL⟧
-// 해설 L1662: 함수·델리게이트 또는 객체 생성자를 호출합니다: MessageBox.Show(owner, message, "산포도 축 설정", MessageBoxButton.OK, MessageBoxImage.Warning)
-L001662 |             MessageBox.Show(owner, message, "산포도 축 설정", MessageBoxButton.OK, MessageBoxImage.Warning); ⟦EOL⟧
-// 해설 L1663: 함수·델리게이트 또는 객체 생성자를 호출합니다: MessageBox.Show(message, "산포도 축 설정", MessageBoxButton.OK, MessageBoxImage.Warning) / 앞 조건이 거짓인 경로입니다: else
-L001663 |         else MessageBox.Show(message, "산포도 축 설정", MessageBoxButton.OK, MessageBoxImage.Warning); ⟦EOL⟧
-// 해설 L1664: 구문 블록 경계입니다 · 소속 ShowAxisError.
-L001664 |     } ⟦EOL⟧
-// 해설 L1665: 구문 블록 경계입니다.
-L001665 | } ⟦EOL⟧
+// 해설 L1659: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString("0.######", CultureInfo.InvariantCulture)
+L001659 |     private static string AxisText(double value) => value.ToString("0.######", CultureInfo.InvariantCulture); ⟦EOL⟧
+L001660 |  ⟦EOL⟧
+// 해설 L1661: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.ShowAxisError(string)
+L001661 |     private void ShowAxisError(string message) ⟦EOL⟧
+// 해설 L1662: 구문 블록 경계입니다 · 소속 ShowAxisError.
+L001662 |     { ⟦EOL⟧
+// 해설 L1663: 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this) / 조건에 따라 분기합니다: if (Window.GetWindow(this) is { } owner)
+L001663 |         if (Window.GetWindow(this) is { } owner) ⟦EOL⟧
+// 해설 L1664: 함수·델리게이트 또는 객체 생성자를 호출합니다: MessageBox.Show(owner, message, "산포도 축 설정", MessageBoxButton.OK, MessageBoxImage.Warning)
+L001664 |             MessageBox.Show(owner, message, "산포도 축 설정", MessageBoxButton.OK, MessageBoxImage.Warning); ⟦EOL⟧
+// 해설 L1665: 함수·델리게이트 또는 객체 생성자를 호출합니다: MessageBox.Show(message, "산포도 축 설정", MessageBoxButton.OK, MessageBoxImage.Warning) / 앞 조건이 거짓인 경로입니다: else
+L001665 |         else MessageBox.Show(message, "산포도 축 설정", MessageBoxButton.OK, MessageBoxImage.Warning); ⟦EOL⟧
+// 해설 L1666: 구문 블록 경계입니다 · 소속 ShowAxisError.
+L001666 |     } ⟦EOL⟧
+// 해설 L1667: 구문 블록 경계입니다.
+L001667 | } ⟦EOL⟧

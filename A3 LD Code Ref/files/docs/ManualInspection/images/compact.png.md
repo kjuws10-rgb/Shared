@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | 10c2503c9f94ad1138de5f6f3ff2cb95a79b5919bc3afa4ff7b7b88f0e8ebf2f |
 | 파일 분류 | binary_reference |
 | 원본 크기/행 | 80,116 bytes / 0 physical lines |
 | 인코딩 | binary |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/docs/ManualInspection/images/compact.png) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/docs/ManualInspection/images/compact.png) |
 
 ## 파일의 역할과 읽는 순서
 

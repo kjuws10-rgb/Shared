@@ -1,0 +1,231 @@
+{
+  "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+  "sourceBranch": "master",
+  "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+  "comparisonCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
+  "status": "complete_manual_frozen_mutual_crosscheck_passed",
+  "scope": "Review manuals and current display-cache/read/write consumer tracing. No source mutation, equipment, SDK or script execution.",
+  "displayCache": {
+    "implementation": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs:78-108",
+    "key": [
+      "RecipeId",
+      "latestPath",
+      "length",
+      "LastWriteTimeUtc",
+      "CreationTimeUtc"
+    ],
+    "hit": [
+      "same FileData object",
+      "no SHA recomputation",
+      "no process lease",
+      "in-process store semaphore held"
+    ],
+    "miss": [
+      "process lease",
+      "reselect newest path",
+      "stable-read Load and SHA"
+    ],
+    "absent": "cache cleared and Empty",
+    "baseFallback": "Drilling.Common/Review/CReviewManager.cs:4401-4403 delegates to LoadLatest"
+  },
+  "displayConsumers": [
+    "CMenuMonitor.cs:1091,3243",
+    "CMenuRecipe.cs:608,741"
+  ],
+  "actualReadConsumersUnchanged": [
+    "CMenuReview.SampleOffsetApply.cs:34",
+    "CManualInspectionBackend.cs:638,776",
+    "CAutoFineReviewCoordinator.cs:124",
+    "CStationProcess.cs:1560,1595"
+  ],
+  "savedBasisVerification": "CReviewOffsetFile.cs:364-388 validates real path+SHA",
+  "formulasChanged": false,
+  "csvWriterSchemaChanged": false,
+  "findings": [
+    {
+      "id": "D01",
+      "risk": "conditional_display_staleness",
+      "new": true,
+      "description": "Same-path same-length same-modified/creation timestamps external content change may not invalidate display cache. Actual LoadLatest and basis SHA checks remain separate.",
+      "evidence": [
+        "CReviewOffsetFile.cs:78-108",
+        "CReviewOffsetDisplaySnapshot.cs:26-42",
+        "CReviewOffsetFile.cs:364-388"
+      ]
+    },
+    {
+      "id": "D02",
+      "risk": "integration_scenario_required",
+      "new": true,
+      "description": "Sample skips hidden and inactive map/scatter drawing; reentry/expand/mode switch must refresh current snapshot. No proof of dropped measurements and no performance percentage measured.",
+      "evidence": [
+        "CManualInspectionSampleView.xaml.cs:123-135,222-235,527-533,697-722,1216-1263"
+      ]
+    },
+    {
+      "id": "D03",
+      "risk": "data_configuration_change",
+      "new": true,
+      "description": "Coordinate equations unchanged, but deployment Recipe AlignOffset numeric coefficients changed in aggregate; resulting coordinates may change. Actual coefficients excluded."
+    },
+    {
+      "id": "D04",
+      "risk": "inherited_not_fixed_here",
+      "new": false,
+      "description": "Sample30/200um/Field validation gap, Init post-save invalidation ordering and rotated Fine global-column assumption are inherited; this display-only diff does not resolve them."
+    }
+  ],
+  "recipeAggregate": {
+    "format": "headerless TAB/NAME/VALUE records",
+    "rowsBefore": 43375,
+    "rowsAfter": 43375,
+    "keysBefore": 43375,
+    "keysAfter": 43375,
+    "addedKeys": 0,
+    "removedKeys": 0,
+    "duplicateKeysBefore": 0,
+    "duplicateKeysAfter": 0,
+    "numericValueChanges": 42802,
+    "formatOnlyChanges": 0,
+    "changedByFamily": {
+      "AlignOffset": 42802,
+      "ReviewOffset": 0,
+      "Other": 0
+    },
+    "rowValuesIncluded": false
+  },
+  "operatingCSVHeaderOnlyAudit": {
+    "snapshotFiles": {
+      "new": 32,
+      "columns": 7,
+      "matchesBaselineHeader": true
+    },
+    "applyHistoryFiles": {
+      "checked": 2,
+      "columns": 3,
+      "matchesBaselineHeader": true
+    },
+    "activeProduct": {
+      "checked": 1,
+      "columns": 3,
+      "matchesBaselineHeader": true
+    },
+    "reviewResultFiles": {
+      "new": 184,
+      "variants": [
+        {
+          "columns": 46,
+          "files": 82
+        },
+        {
+          "columns": 37,
+          "files": 21
+        },
+        {
+          "columns": 30,
+          "files": 81
+        }
+      ],
+      "allVariantsObservedInBaseline": true
+    },
+    "actualRecordValuesRead": false,
+    "actualRowValueTypeValidation": "not_performed"
+  },
+  "privacyHeuristicAudit": {
+    "recipeActualHeader": false,
+    "knownHeaderAnyBefore": false,
+    "knownHeaderAnyAfter": false,
+    "firstRecordCandidateExposureForThisRecipe": false,
+    "firstRowValuesIncludedInArtifacts": false,
+    "scope": "Exact current any-token rule only; not proof heuristic is universally correct."
+  },
+  "verificationScenarios": [
+    "unchanged file display identity reuse",
+    "new SaveNew path refreshes display",
+    "same stamps external bytes: display stale vs authoritative new SHA",
+    "recipe switch",
+    "delete and rollback",
+    "cancellation while waiting for lock",
+    "hidden Sample gets new result then visible",
+    "Offset collapsed during save then expand",
+    "map/scatter toggle with multiple cells"
+  ],
+  "currentRuntimeTests": {
+    "core300": "not rerun; prior20f12/02 history only, current pass contribution0",
+    "controllerHarness": "not rerun; prior20f12/02 CS0246 history only",
+    "equipmentBuild": "not_run",
+    "equipmentExecution": "not_run",
+    "vendorSDK": "not_loaded"
+  },
+  "validation": {
+    "passed": true,
+    "markdownFiles": 8,
+    "svgFiles": 9,
+    "sourceCitations": 534,
+    "internalLinks": 38,
+    "errors": [],
+    "newSVGDirectVisualQA": true,
+    "newSVGScreenshotRetained": false
+  },
+  "sourceReadOnly": {
+    "HEAD": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+    "status": "",
+    "pushURL": "DISABLED"
+  },
+  "manualFileSHA256": {
+    "manual/review/01_Review_계획과_좌표계.md": "cc2b04bdca977e0fe4720a55e666de8588f152ea37dff8cbd2197b420c56abad",
+    "manual/review/02_Masking_Sampling_IOF.md": "5d182df83697a7c2597b6a3baa1fa7dde98b628abd38393840d31f7ed4e61784",
+    "manual/review/03_Vision_패킷과_단위.md": "8e5f06757d5efeda48d9c83d6f94897d66ac1810ce417cb4cf253a73e4965992",
+    "manual/review/04_ReviewOffset_적용과_롤백.md": "d10b0b4fd9b58fc2bc6ec2534dba824c3d39a67484157340d910f4424e1a4ac2",
+    "manual/review/05_결과_Revision_Product_연결.md": "2dd1a5ca038f86a9ba409a772c36e5ffe42665c04c9f602f3731bfd435dbc8f1",
+    "manual/review/06_DefaultOffset_ZeroOrder_FirstBeam.md": "2422196475c60ceccdcb33ac2ff1464a13fbc6683e9f9cbcaccbae62fce1c977",
+    "manual/review/07_Align_Distortion_윈도우_복구.md": "1612b6f24cf3522f49fb684e7a166ee484a5b2c5c8abb3ed29c52d434e8fb788",
+    "manual/review/08_ManualInspection_최종보정_연결.md": "d9a78562d013b6bf91b87524516696282b0b10da1947ad3ed692b0a4b521e7c8",
+    "manual/review/diagram-spec.json": "1a3be7a49136b1d803a57bd328a886186a3d67ed0378be4083f2b11e3edb1fcf",
+    "manual/review/diagrams/review-01.svg": "9a5c53590d03f075db725545e4472d51fd5cdbbefa029a7b00bcbae70fe96520",
+    "manual/review/diagrams/review-02.svg": "7ac8b0f89a6a91a50820c4af1ad7cb03355551d180efa790c69120cff5fc1ad7",
+    "manual/review/diagrams/review-03.svg": "bf045a8ff05c7cb655d32d2eac8b8ff715500d99acceb8ec926416ae64337e8f",
+    "manual/review/diagrams/review-04.svg": "1f1f7dc76a38255d6b42479f7921e16ef1108726e3fd660119f80f7708486614",
+    "manual/review/diagrams/review-05.svg": "0683fcf873284a6542a218ee3ce5a3d9ef024d771ffda5a52c3f2566cedb61e5",
+    "manual/review/diagrams/review-06.svg": "7084eb991ede32fc17122f157142229fbe555725541a61a9c89422cc7b1322e5",
+    "manual/review/diagrams/review-07.svg": "663d7638fb5e1a729922ce59f4bd32c91ab622eb2af99a945953df2f86749c9d",
+    "manual/review/diagrams/review-08.svg": "44c7f97855795e3131c0d521a72626585b2aebd6105810a5d59c2b92faa08dc8",
+    "manual/review/diagrams/review-09.svg": "7bb2291eb22701d3a090338f083badc32cf2b5eee87ea9b70e186b5768230135"
+  },
+  "architectureCrossReview": {
+    "passed": true,
+    "scope": "New12/04 sections and relevant activeSample/cache/selection-layer claims; not a reread of all historical architecture prose.",
+    "filesSHA256": {
+      "02-recipe-settings-and-csv.md": "27cc11d4fc2e386281dfb74b173269e21457778c5e2ac879c198bb74ea22e6e7",
+      "03-coordinate-script-and-mof.md": "e4cf0866b6c97d071a798f7c6a6b4f53002ed19a98013941f8a03b5e59c9225d",
+      "06-threading-snapshots-and-logs.md": "31e2f1262db0f211e264109774fa9aee21610fafaeb5d60c2642520edb1b752f",
+      "07-change-impact-and-offline-reference.md": "f8df5e3511452aaa65655fb9327638c918e931e6808bef254dd77b420dd62538",
+      "11-manual-inspection-ui-and-offset-flow.md": "e40f83be9ffd0f08a4b058cc20f49f78fa0f0d45e9ec9fa053e07d29c1278082"
+    },
+    "verifiedClaims": [
+      "Monitor/Recipe display cache distinct from actual LoadLatest and saveSHA",
+      "Sample writes via provider and uses Controller snapshot for display",
+      "Hidden Sample and selected map/scatter drawing does not cancel measurements",
+      "Monitor selection IsSelected warning explicitly static/unreproduced"
+    ],
+    "selectionEvidence": [
+      "Drilling.UI/Menu/Menus/CMenuMonitor.cs:2884-2913",
+      "Drilling.UI/Menu/Menus/CMenuMonitor.cs:7042-7049",
+      "Drilling.UI/Views/CMonitorView.xaml:3798-3801"
+    ],
+    "requiredCorrections": [],
+    "optionalClarity": "06Mermaid provider/Controller wording resolved by architecture owner before freeze."
+  },
+  "manualFrozen": true,
+  "mutualManualCrossReview": {
+    "passed": true,
+    "reviewer": "/root/a3_baseline_check_1117",
+    "scope": [
+      "review04 display4callers metadata cache cachedSHA vs actual read/save",
+      "review08 visible surfaces and prior20f12/02 test history with current pass0",
+      "review05 header-only aggregate and actual coefficient changes vs unchanged equations"
+    ],
+    "requiredCorrections": [],
+    "runtimeRecordsReadByPeer": false
+  }
+}

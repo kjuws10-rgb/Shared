@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "a3-independent-model-source-audit/1",
+  "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+  "generatorVersion": "12.02.0",
+  "passed": true,
+  "assertions": 381990,
+  "assertionGroups": {
+    "all_tracked_csharp_files_exactly_once": 1,
+    "original_csharp_byte_sha": 273,
+    "independent_source_line_count": 273,
+    "unique_types_declaration_id": 1217,
+    "declaration_id_actual_git_origin": 21483,
+    "declaration_span_matches_original_utf16_line": 21483,
+    "unique_members_declaration_id": 20266,
+    "lexical_container_in_same_source": 21483,
+    "operation_owner_is_source_member": 155707,
+    "caller_is_same_file_member": 72834,
+    "conflicting_project_type_not_claimed_resolved": 22615,
+    "resolved_target_has_declaration": 19672,
+    "candidate_has_exact_declaration": 24682,
+    "metadata_ast_declaration_validation": 1
+  },
+  "csharpFiles": 273,
+  "typeDeclarations": 1217,
+  "memberDeclarations": 20266,
+  "conflictingContainerDeclarations": 176,
+  "errors": [],
+  "scope": "Independent original byte SHA, UTF-16 span/line and source-index relation checks. Source AST count checks are cross-checked by extractor validation; this does not reconstruct or execute project assemblies."
+}

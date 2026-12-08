@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | 1850e661dee5cfd950d4b0e0a7ac0109f1f7c2ee31c019fc7b1c94fa22fe49d4 |
 | 파일 분류 | code |
 | 원본 크기/행 | 12,409 bytes / 103 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -52,7 +52,7 @@
 
 ### FieldDeclaration `BulkFinalTrace` · L11–11
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L11-L11)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -73,7 +73,7 @@
 
 ### MethodDeclaration `RunBulkFinalConsistencyCsvChecks` · L12–86
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:12–86](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L12-L86)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:12–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L12-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -527,7 +527,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Dispatch` · L14–16
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:14–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L14-L16)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:14–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L14-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -573,7 +573,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Matrix` · L17–18
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:17–18](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L17-L18)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:17–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L17-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -614,7 +614,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Scaled` · L19–19
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L19-L19)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -644,7 +644,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MonitorReview` · L20–25
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:20–25](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L20-L25)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:20–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L20-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -700,7 +700,7 @@ flowchart TD
 
 ### FieldDeclaration `FailAfterSave` · L89–89
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L89-L89)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L89-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -715,7 +715,7 @@ flowchart TD
 
 ### FieldDeclaration `AfterSave` · L90–90
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L90-L90)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L90-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -730,7 +730,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsSimulation` · L91–91
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L91-L91)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -745,7 +745,7 @@ flowchart TD
 
 ### PropertyDeclaration `StateDirectory` · L91–91
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L91-L91)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -760,7 +760,7 @@ flowchart TD
 
 ### PropertyDeclaration `LastSavedValues` · L92–92
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L92-L92)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -775,7 +775,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadAsync` · L93–93
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L93-L93)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -810,7 +810,7 @@ flowchart TD
 
 ### MethodDeclaration `EnsureCurrentAsync` · L94–94
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L94-L94)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -844,7 +844,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadSavedOffsetSnapshotAsync` · L95–96
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:95–96](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L95-L96)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:95–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L95-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -882,7 +882,7 @@ flowchart TD
 
 ### MethodDeclaration `GuardOperation` · L97–97
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L97-L97)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L97-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -909,7 +909,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L97–97
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L97-L97)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L97-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -936,7 +936,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecutePointAsync` · L98–98
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L98-L98)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L98-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -973,7 +973,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFlyingAsync` · L99–99
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L99-L99)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L99-L99)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1010,7 +1010,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveAsync` · L100–101
 
-[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:100–101](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L100-L101)
+[tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:100–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L100-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

@@ -1,0 +1,260 @@
+{
+  "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+  "sourceBranch": "master",
+  "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+  "baselineCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
+  "documentVersion": "12.04.0",
+  "reviewer": "/root/a3_baseline_check_1117",
+  "status": "final_report_passed_after_coverage_metadata_only_update",
+  "scope": "보고서 7 Markdown과 통합 SVG 전체 내용·분기, source 인용 실제 파일/줄, manual 핵심 경계의 독립 교차검토. 운영 CSV 실제 레코드·수치는 이 담당이 열람하지 않음. 정적 source 확인이며 WPF/장비 실행 결과 아님.",
+  "reviewedReports": [
+    {
+      "path": "report/00_Commit_변경요약.md",
+      "sha256": "668d9405698645b55c31443c8d96c959ee0223277117833bc5052c4b7fdb4fad"
+    },
+    {
+      "path": "report/01_데이터구조와흐름.md",
+      "sha256": "ea327c3301b755dc4d3711e45fabc2d2967056667b78a11e7b4d6a0781ae2504"
+    },
+    {
+      "path": "report/02_가공_Review_영향.md",
+      "sha256": "aa7266a07f5f6c37ed20e936e19763449e0b94fb7e4d4ca47372ef810b7ed147"
+    },
+    {
+      "path": "report/03_통합흐름도.md",
+      "sha256": "7eecd9fa7cd7c55003aba58512317b604cef76ac411c700ef0bca2b563676e67"
+    },
+    {
+      "path": "report/04_위험도별발견사항.md",
+      "sha256": "75a1d65ccfdf796113000b49e99ab52899acc6cfb9d9abf3b1e705a56dcc77b9"
+    },
+    {
+      "path": "report/05_근거와검증.md",
+      "sha256": "aa28adb282da5e63fcc8f363f8e11b9b7e5889ef23e7808784070d319f115875"
+    },
+    {
+      "path": "report/README.md",
+      "sha256": "15c8a9f347e75979c0032f55707d23ca085f6298506bf659c42e3eb91c6d4357"
+    },
+    {
+      "path": "report/diagrams/integrated.svg",
+      "sha256": "152b18de0ba92ea645bbda9bbc82b9c3c540f05a0bf21b9046c893b856641c65"
+    }
+  ],
+  "requiredFindings": [
+    {
+      "id": "REPORT-1204-01",
+      "status": "resolved_by_parent_writer",
+      "location": "report/00_Commit_변경요약.md 구현 표·정밀화 단락; report/02_가공_Review_영향.md",
+      "issue": "Recipe Cell 지도 변경을 선택 overlay 분리로 설명하면 별도 Monitor drawing 변경과 혼동한다.",
+      "verifiedResolution": "점·선택/제외 마커·Hit의 고정 논리격자 통일과 Corrected−Base 화면 변위 제거, 물리 보정 산포도와의 구분으로 정정됨.",
+      "evidence": [
+        {
+          "sourcePath": "Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs",
+          "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+          "lines": [
+            127,
+            146
+          ],
+          "sha256": "643ca42558d183c75bd9650b427ea7942ff5456048314e6a05b8b126227da990",
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L127-L146"
+        },
+        {
+          "sourcePath": "Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs",
+          "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+          "lines": [
+            405,
+            443
+          ],
+          "sha256": "643ca42558d183c75bd9650b427ea7942ff5456048314e6a05b8b126227da990",
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L405-L443"
+        },
+        {
+          "sourcePath": "Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs",
+          "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+          "lines": [
+            115,
+            136
+          ],
+          "sha256": "c315e6675ba7269a8ecc6f8440a19c652af89dfce7bb694f87ecc12c46d2b4ec",
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L115-L136"
+        }
+      ]
+    },
+    {
+      "id": "REPORT-1204-02",
+      "status": "resolved_by_parent_writer",
+      "location": "report/00_Commit_변경요약.md 구현 표·정밀화 단락",
+      "issue": "Monitor 선택 이벤트 객체 비교는 Scroll 판별 변경이 아니다.",
+      "verifiedResolution": "ScrollIntoView는 비교 전에 계속 실행되며, SelectedItem 객체 비교로 선택명령의 재진입/중복 전달을 차단한다고 정정됨.",
+      "evidence": [
+        {
+          "sourcePath": "Drilling.UI/Views/CMonitorView.xaml.cs",
+          "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+          "lines": [
+            169,
+            186
+          ],
+          "sha256": "3d30db4b5ffd9fcaa554a84e2c0c7b6cb47fc823ac952e45e01a95392036a045",
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CMonitorView.xaml.cs#L169-L186"
+        }
+      ]
+    }
+  ],
+  "confirmedBoundaries": [
+    {
+      "topic": "표시 캐시와 실제 적용 읽기",
+      "result": "Monitor/Recipe 4개 표시 호출만 새 API로 전환; Manual/Sample·Backend·AUTO Fine·Station의 실제 기준 읽기는 기존 LoadLatest. 통합 SVG ③ 최종파일은 ④ 실제 적용과 ⑤ 표시캐시로 분기하며 ⑧ Manual은 ② 측정에서 별도 연결된다.",
+      "evidence": [
+        {
+          "sourcePath": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+          "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+          "lines": [
+            77,
+            151
+          ],
+          "sha256": "1c5b66dc144caf6d0f5fca8cf7d8610c8cd3a5ca9a51ba3e2612eb8a19dd67c2",
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L77-L151"
+        },
+        {
+          "sourcePath": "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs",
+          "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+          "lines": [
+            30,
+            53
+          ],
+          "sha256": "a1ec3bd1ad5ec3a0cfe25e54c0e5b7f81497450d50594487ed06b22988cb99c6",
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs#L30-L53"
+        }
+      ]
+    },
+    {
+      "topic": "행 강조 위험",
+      "result": "Monitor fast path는 SelectedItem·상세·지도 selection을 바꾸고 immutable row 목록을 다시 만들지 않는다. XAML은 row.IsSelected로 노란 배경/Bold를 주므로 정적 불일치 후보가 맞으며 실제 WPF 재현은 미실행으로 유지됨.",
+      "evidence": [
+        {
+          "sourcePath": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
+          "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+          "lines": [
+            2884,
+            2915
+          ],
+          "sha256": "32f6b2bd67dfcba51adede2b6314bf4f3f9464ee1f31746cbc7a939297d7f875",
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2884-L2915"
+        },
+        {
+          "sourcePath": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
+          "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+          "lines": [
+            7042,
+            7049
+          ],
+          "sha256": "32f6b2bd67dfcba51adede2b6314bf4f3f9464ee1f31746cbc7a939297d7f875",
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L7042-L7049"
+        },
+        {
+          "sourcePath": "Drilling.UI/Views/CMonitorView.xaml",
+          "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+          "lines": [
+            3794,
+            3805
+          ],
+          "sha256": "b635bb6a97f1f0f3afaf5518ff86bb23ec3d562a997ec640ddc940f921011d0c",
+          "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CMonitorView.xaml#L3794-L3805"
+        }
+      ]
+    },
+    {
+      "topic": "운영 설정과 계산식",
+      "result": "운영 Align 수치 변경 개수는 익명 집계로 출처 담당이 확인했다. 개수로 위험·수치 크기·실장비 결함을 판정하지 않으며, 산식 불변과 최종 좌표 불변을 구분하는 현행 서술은 적정. 본 담당은 실제 레코드 값을 읽지 않았다."
+    },
+    {
+      "topic": "시험 범위",
+      "result": "과거 12/02 source20f Core300/Controller stub CS0246를 이번 source1ae 실행에 합산하지 않는 본문과 일치. 본 담당은 새 Core/Controller/WPF/장비 시험·빌드·AeroScript·벤더 DLL 실행을 하지 않았다."
+    }
+  ],
+  "validation": {
+    "sourceCitations": 19,
+    "uniqueCitedSourceFiles": 8,
+    "sourceShaAndLineRangesPassed": true,
+    "codeFencesPassed": true,
+    "replacementCharacterCheckPassed": true,
+    "svgXmlPassed": true,
+    "diagramTopologyManuallyRead": true,
+    "svgRenderedByThisReviewer": false,
+    "runtimeOrEquipmentExecution": false,
+    "remainingRequiredCorrections": 0
+  },
+  "nonblockingNote": "통합 SVG ⑥ 제목은 Monitor/Recipe를 함께 묶으나 Plan/selection cache의 구체 구현은 Monitor에 있다. 본문 01/02와 manual03은 이 범위를 분리하므로 필수 정정으로 판정하지 않았다.",
+  "coverageMetadataFinalized": true,
+  "remainingRequiredCorrections": 0,
+  "finalCoverageComparison": {
+    "baselineReports": [
+      {
+        "path": "report/00_Commit_변경요약.md",
+        "sha256": "668d9405698645b55c31443c8d96c959ee0223277117833bc5052c4b7fdb4fad"
+      },
+      {
+        "path": "report/01_데이터구조와흐름.md",
+        "sha256": "ea327c3301b755dc4d3711e45fabc2d2967056667b78a11e7b4d6a0781ae2504"
+      },
+      {
+        "path": "report/02_가공_Review_영향.md",
+        "sha256": "aa7266a07f5f6c37ed20e936e19763449e0b94fb7e4d4ca47372ef810b7ed147"
+      },
+      {
+        "path": "report/03_통합흐름도.md",
+        "sha256": "7eecd9fa7cd7c55003aba58512317b604cef76ac411c700ef0bca2b563676e67"
+      },
+      {
+        "path": "report/04_위험도별발견사항.md",
+        "sha256": "75a1d65ccfdf796113000b49e99ab52899acc6cfb9d9abf3b1e705a56dcc77b9"
+      },
+      {
+        "path": "report/05_근거와검증.md",
+        "sha256": "703d57586f0b0784e46db871971a0db2ef9e710eb04a0877922e42ee1ac617d5"
+      },
+      {
+        "path": "report/README.md",
+        "sha256": "15c8a9f347e75979c0032f55707d23ca085f6298506bf659c42e3eb91c6d4357"
+      },
+      {
+        "path": "report/diagrams/integrated.svg",
+        "sha256": "152b18de0ba92ea645bbda9bbc82b9c3c540f05a0bf21b9046c893b856641c65"
+      }
+    ],
+    "unchangedShaFiles": 7,
+    "changedFiles": [
+      "report/05_근거와검증.md"
+    ],
+    "onlyChange": "05 최종 커버리지 JSON payload를 기존 임시 trackedFiles/csharpFiles 2필드에서 생성 완료 manifest.coverage 전체 수치로 보완. 그 외 바이트 동일.",
+    "previousCoverage": {
+      "trackedFiles": 3863,
+      "csharpFiles": 273
+    },
+    "finalCoverage": {
+      "trackedFiles": 3863,
+      "filePages": 3863,
+      "byKind": {
+        "build_or_reference": 170,
+        "data_schema": 1852,
+        "code": 1769,
+        "binary_reference": 72
+      },
+      "csharpFiles": 273,
+      "typeCount": 1217,
+      "memberCount": 20266,
+      "callSites": 72834,
+      "sourceLines": 41658568,
+      "annotatedFiles": 1939,
+      "ragRecords": 384364
+    },
+    "manifestSourceCommitMatches": true,
+    "manifestCoverageExactlyMatchesReport": true,
+    "reconstructedPrevious05Sha256": "703d57586f0b0784e46db871971a0db2ef9e710eb04a0877922e42ee1ac617d5",
+    "reconstructedPrevious05MatchesReviewedHash": true,
+    "method": "현재05의 최종 커버리지 JSON만 이전 fallback JSON으로 역치환한 UTF-8 전체 바이트 SHA가 최초 독립 검토본 SHA와 정확히 일치함. 나머지6MD+SVG는 원래 SHA와 직접 동일 비교.",
+    "manualStillFrozen": true,
+    "reportOrStagingFilesModifiedByReviewer": false
+  }
+}

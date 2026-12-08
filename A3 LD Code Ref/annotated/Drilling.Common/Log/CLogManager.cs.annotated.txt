@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.Common/Log/CLogManager.cs
-Commit: 1ae1e0ec14397888be6f3d084c575f7c210c34af
+Commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Log
@@ -2887,99 +2887,101 @@ L001509 |  ⟦EOL⟧
 L001510 |     public static class CProgramOpenLog ⟦EOL⟧
 // 해설 L1511: 구문 블록 경계입니다.
 L001511 |     { ⟦EOL⟧
-// 해설 L1512: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Log.CProgramOpenLog.LogDirectory
-L001512 |         private static string LogDirectory ⟦EOL⟧
-// 해설 L1513: 구문 블록 경계입니다 · 소속 LogDirectory.
-L001513 |         { ⟦EOL⟧
-// 해설 L1514: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Log.CProgramOpenLog.LogDirectory.get
-L001514 |             get ⟦EOL⟧
-// 해설 L1515: 구문 블록 경계입니다 · 소속 get_LogDirectory.
-L001515 |             { ⟦EOL⟧
-// 해설 L1516: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(FindProjectRoot(), "Log", "ProgramOpen") / 함수·델리게이트 또는 객체 생성자를 호출합니다: FindProjectRoot() / 호출자에게 값 또는 제어를 반환합니다: return Path.Combine(FindProjectRoot(), "Log", "ProgramOpen");
-L001516 |                 return Path.Combine(FindProjectRoot(), "Log", "ProgramOpen"); ⟦EOL⟧
-// 해설 L1517: 구문 블록 경계입니다 · 소속 get_LogDirectory.
-L001517 |             } ⟦EOL⟧
-// 해설 L1518: 구문 블록 경계입니다 · 소속 LogDirectory.
-L001518 |         } ⟦EOL⟧
-L001519 |  ⟦EOL⟧
-// 해설 L1520: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Log.CProgramOpenLog.LogPath
-L001520 |         public static string LogPath ⟦EOL⟧
-// 해설 L1521: 구문 블록 경계입니다 · 소속 LogPath.
-L001521 |         { ⟦EOL⟧
-// 해설 L1522: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Log.CProgramOpenLog.LogPath.get
-L001522 |             get ⟦EOL⟧
-// 해설 L1523: 구문 블록 경계입니다 · 소속 get_LogPath.
-L001523 |             { ⟦EOL⟧
-// 해설 L1524: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(LogDirectory, $"ProgramOpen_{DateTime.Now:yyyyMMdd}.log") / 호출자에게 값 또는 제어를 반환합니다: return Path.Combine(LogDirectory, $"ProgramOpen_{DateTime.Now:yyyyMMdd}.log");
-L001524 |                 return Path.Combine(LogDirectory, $"ProgramOpen_{DateTime.Now:yyyyMMdd}.log"); ⟦EOL⟧
+// 해설 L1512: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.Common.Log.CProgramOpenLog._logDirectory
+L001512 |         private static string? _logDirectory; ⟦EOL⟧
+L001513 |  ⟦EOL⟧
+// 해설 L1514: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(FindProjectRoot(), "Log", "ProgramOpen") / 함수·델리게이트 또는 객체 생성자를 호출합니다: FindProjectRoot()
+L001514 |         private static string LogDirectory => _logDirectory ?? Path.Combine(FindProjectRoot(), "Log", "ProgramOpen"); ⟦EOL⟧
+L001515 |  ⟦EOL⟧
+// 해설 L1516: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Log.CProgramOpenLog.UseConfigRoot(string)
+L001516 |         public static void UseConfigRoot(string configRoot) ⟦EOL⟧
+// 해설 L1517: 구문 블록 경계입니다 · 소속 UseConfigRoot.
+L001517 |         { ⟦EOL⟧
+// 해설 L1518: 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetParent(configRoot) / 지역 변수를 선언합니다: var root = Directory.GetParent(configRoot)?.FullName ?? configRoot; / 변수의 초기값을 지정합니다: root = Directory.GetParent(configRoot)?.FullName ?? configRoot
+L001518 |             var root = Directory.GetParent(configRoot)?.FullName ?? configRoot; ⟦EOL⟧
+// 해설 L1519: 값을 대상에 대입합니다: _logDirectory = Path.Combine(root, "Log", "ProgramOpen") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(root, "Log", "ProgramOpen")
+L001519 |             _logDirectory = Path.Combine(root, "Log", "ProgramOpen"); ⟦EOL⟧
+// 해설 L1520: 구문 블록 경계입니다 · 소속 UseConfigRoot.
+L001520 |         } ⟦EOL⟧
+L001521 |  ⟦EOL⟧
+// 해설 L1522: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Log.CProgramOpenLog.LogPath
+L001522 |         public static string LogPath ⟦EOL⟧
+// 해설 L1523: 구문 블록 경계입니다 · 소속 LogPath.
+L001523 |         { ⟦EOL⟧
+// 해설 L1524: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Log.CProgramOpenLog.LogPath.get
+L001524 |             get ⟦EOL⟧
 // 해설 L1525: 구문 블록 경계입니다 · 소속 get_LogPath.
-L001525 |             } ⟦EOL⟧
-// 해설 L1526: 구문 블록 경계입니다 · 소속 LogPath.
-L001526 |         } ⟦EOL⟧
-L001527 |  ⟦EOL⟧
-// 해설 L1528: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Log.CProgramOpenLog.Write(string, System.Exception)
-L001528 |         public static void Write(string title, Exception exception) ⟦EOL⟧
-// 해설 L1529: 구문 블록 경계입니다 · 소속 Write.
-L001529 |         { ⟦EOL⟧
-// 해설 L1530: 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(title, exception.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: exception.ToString()
-L001530 |             Write(title, exception.ToString()); ⟦EOL⟧
+L001525 |             { ⟦EOL⟧
+// 해설 L1526: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(LogDirectory, $"ProgramOpen_{DateTime.Now:yyyyMMdd}.log") / 호출자에게 값 또는 제어를 반환합니다: return Path.Combine(LogDirectory, $"ProgramOpen_{DateTime.Now:yyyyMMdd}.log");
+L001526 |                 return Path.Combine(LogDirectory, $"ProgramOpen_{DateTime.Now:yyyyMMdd}.log"); ⟦EOL⟧
+// 해설 L1527: 구문 블록 경계입니다 · 소속 get_LogPath.
+L001527 |             } ⟦EOL⟧
+// 해설 L1528: 구문 블록 경계입니다 · 소속 LogPath.
+L001528 |         } ⟦EOL⟧
+L001529 |  ⟦EOL⟧
+// 해설 L1530: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Log.CProgramOpenLog.Write(string, System.Exception)
+L001530 |         public static void Write(string title, Exception exception) ⟦EOL⟧
 // 해설 L1531: 구문 블록 경계입니다 · 소속 Write.
-L001531 |         } ⟦EOL⟧
-L001532 |  ⟦EOL⟧
-// 해설 L1533: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Log.CProgramOpenLog.Write(string, string)
-L001533 |         public static void Write(string title, string message) ⟦EOL⟧
-// 해설 L1534: 구문 블록 경계입니다 · 소속 Write.
-L001534 |         { ⟦EOL⟧
-// 해설 L1535: 예외 처리 범위입니다: try
-L001535 |             try ⟦EOL⟧
+L001531 |         { ⟦EOL⟧
+// 해설 L1532: 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(title, exception.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: exception.ToString()
+L001532 |             Write(title, exception.ToString()); ⟦EOL⟧
+// 해설 L1533: 구문 블록 경계입니다 · 소속 Write.
+L001533 |         } ⟦EOL⟧
+L001534 |  ⟦EOL⟧
+// 해설 L1535: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Log.CProgramOpenLog.Write(string, string)
+L001535 |         public static void Write(string title, string message) ⟦EOL⟧
 // 해설 L1536: 구문 블록 경계입니다 · 소속 Write.
-L001536 |             { ⟦EOL⟧
-// 해설 L1537: 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(LogDirectory)
-L001537 |                 Directory.CreateDirectory(LogDirectory); ⟦EOL⟧
-// 해설 L1538: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.AppendAllText(LogPath, $"{DateTime.Now:yyyy-MM-dd HH:mm:ss.fff} [{title}]{Environment.NewLine}{message}{Environment.NewLine}{Environment.NewLine}")
-L001538 |                 System.IO.File.AppendAllText(LogPath, $"{DateTime.Now:yyyy-MM-dd HH:mm:ss.fff} [{title}]{Environment.NewLine}{message}{Environment.NewLine}{Environment.NewLine}"); ⟦EOL⟧
-// 해설 L1539: 구문 블록 경계입니다 · 소속 Write.
-L001539 |             } ⟦EOL⟧
-// 해설 L1540: 지정 예외를 처리합니다: catch
-L001540 |             catch ⟦EOL⟧
+L001536 |         { ⟦EOL⟧
+// 해설 L1537: 예외 처리 범위입니다: try
+L001537 |             try ⟦EOL⟧
+// 해설 L1538: 구문 블록 경계입니다 · 소속 Write.
+L001538 |             { ⟦EOL⟧
+// 해설 L1539: 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(LogDirectory)
+L001539 |                 Directory.CreateDirectory(LogDirectory); ⟦EOL⟧
+// 해설 L1540: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.AppendAllText(LogPath, $"{DateTime.Now:yyyy-MM-dd HH:mm:ss.fff} [{title}]{Environment.NewLine}{message}{Environment.NewLine}{Environment.NewLine}")
+L001540 |                 System.IO.File.AppendAllText(LogPath, $"{DateTime.Now:yyyy-MM-dd HH:mm:ss.fff} [{title}]{Environment.NewLine}{message}{Environment.NewLine}{Environment.NewLine}"); ⟦EOL⟧
 // 해설 L1541: 구문 블록 경계입니다 · 소속 Write.
-L001541 |             { ⟦EOL⟧
-// 해설 L1542: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L001542 |             // Startup logging must never become another startup failure. ⟦EOL⟧
+L001541 |             } ⟦EOL⟧
+// 해설 L1542: 지정 예외를 처리합니다: catch
+L001542 |             catch ⟦EOL⟧
 // 해설 L1543: 구문 블록 경계입니다 · 소속 Write.
-L001543 |             } ⟦EOL⟧
-// 해설 L1544: 구문 블록 경계입니다 · 소속 Write.
-L001544 |         } ⟦EOL⟧
-L001545 |  ⟦EOL⟧
-// 해설 L1546: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Log.CProgramOpenLog.FindProjectRoot()
-L001546 |         private static string FindProjectRoot() ⟦EOL⟧
-// 해설 L1547: 구문 블록 경계입니다 · 소속 FindProjectRoot.
-L001547 |         { ⟦EOL⟧
-// 해설 L1548: 함수·델리게이트 또는 객체 생성자를 호출합니다: new DirectoryInfo(AppContext.BaseDirectory) / 지역 변수를 선언합니다: var directory = new DirectoryInfo(AppContext.BaseDirectory); / 변수의 초기값을 지정합니다: directory = new DirectoryInfo(AppContext.BaseDirectory)
-L001548 |             var directory = new DirectoryInfo(AppContext.BaseDirectory); ⟦EOL⟧
-// 해설 L1549: 조건을 먼저 확인하며 반복합니다: while (directory is not null)
-L001549 |             while (directory is not null) ⟦EOL⟧
-// 해설 L1550: 구문 블록 경계입니다 · 소속 FindProjectRoot.
-L001550 |             { ⟦EOL⟧
-// 해설 L1551: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.Exists(Path.Combine(directory.FullName, "Drilling.sln")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(directory.FullName, "Drilling.sln") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.Exists(Path.Combine(directory.FullName, "Config")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(directory.FullName, "Config") / 조건에 따라 분기합니다: if (System.IO.File.Exists(Path.Combine(directory.FullName, "Drilling.sln")) || Directory.Exists(Path.Combine(directory.FullName, "Config")))
-L001551 |                 if (System.IO.File.Exists(Path.Combine(directory.FullName, "Drilling.sln")) || Directory.Exists(Path.Combine(directory.FullName, "Config"))) ⟦EOL⟧
+L001543 |             { ⟦EOL⟧
+// 해설 L1544: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L001544 |             // Startup logging must never become another startup failure. ⟦EOL⟧
+// 해설 L1545: 구문 블록 경계입니다 · 소속 Write.
+L001545 |             } ⟦EOL⟧
+// 해설 L1546: 구문 블록 경계입니다 · 소속 Write.
+L001546 |         } ⟦EOL⟧
+L001547 |  ⟦EOL⟧
+// 해설 L1548: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Log.CProgramOpenLog.FindProjectRoot()
+L001548 |         private static string FindProjectRoot() ⟦EOL⟧
+// 해설 L1549: 구문 블록 경계입니다 · 소속 FindProjectRoot.
+L001549 |         { ⟦EOL⟧
+// 해설 L1550: 함수·델리게이트 또는 객체 생성자를 호출합니다: new DirectoryInfo(AppContext.BaseDirectory) / 지역 변수를 선언합니다: var directory = new DirectoryInfo(AppContext.BaseDirectory); / 변수의 초기값을 지정합니다: directory = new DirectoryInfo(AppContext.BaseDirectory)
+L001550 |             var directory = new DirectoryInfo(AppContext.BaseDirectory); ⟦EOL⟧
+// 해설 L1551: 조건을 먼저 확인하며 반복합니다: while (directory is not null)
+L001551 |             while (directory is not null) ⟦EOL⟧
 // 해설 L1552: 구문 블록 경계입니다 · 소속 FindProjectRoot.
-L001552 |                 { ⟦EOL⟧
-// 해설 L1553: 호출자에게 값 또는 제어를 반환합니다: return directory.FullName;
-L001553 |                     return directory.FullName; ⟦EOL⟧
+L001552 |             { ⟦EOL⟧
+// 해설 L1553: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.Exists(Path.Combine(directory.FullName, "Drilling.sln")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(directory.FullName, "Drilling.sln") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.Exists(Path.Combine(directory.FullName, "Config")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(directory.FullName, "Config") / 조건에 따라 분기합니다: if (System.IO.File.Exists(Path.Combine(directory.FullName, "Drilling.sln")) || Directory.Exists(Path.Combine(directory.FullName, "Config")))
+L001553 |                 if (System.IO.File.Exists(Path.Combine(directory.FullName, "Drilling.sln")) || Directory.Exists(Path.Combine(directory.FullName, "Config"))) ⟦EOL⟧
 // 해설 L1554: 구문 블록 경계입니다 · 소속 FindProjectRoot.
-L001554 |                 } ⟦EOL⟧
-L001555 |  ⟦EOL⟧
-// 해설 L1556: 값을 대상에 대입합니다: directory = directory.Parent
-L001556 |                 directory = directory.Parent; ⟦EOL⟧
-// 해설 L1557: 구문 블록 경계입니다 · 소속 FindProjectRoot.
-L001557 |             } ⟦EOL⟧
-L001558 |  ⟦EOL⟧
-// 해설 L1559: 호출자에게 값 또는 제어를 반환합니다: return AppContext.BaseDirectory;
-L001559 |             return AppContext.BaseDirectory; ⟦EOL⟧
-// 해설 L1560: 구문 블록 경계입니다 · 소속 FindProjectRoot.
-L001560 |         } ⟦EOL⟧
-// 해설 L1561: 구문 블록 경계입니다.
-L001561 |     } ⟦EOL⟧
-// 해설 L1562: 구문 블록 경계입니다.
-L001562 | } ⟦EOL⟧
+L001554 |                 { ⟦EOL⟧
+// 해설 L1555: 호출자에게 값 또는 제어를 반환합니다: return directory.FullName;
+L001555 |                     return directory.FullName; ⟦EOL⟧
+// 해설 L1556: 구문 블록 경계입니다 · 소속 FindProjectRoot.
+L001556 |                 } ⟦EOL⟧
+L001557 |  ⟦EOL⟧
+// 해설 L1558: 값을 대상에 대입합니다: directory = directory.Parent
+L001558 |                 directory = directory.Parent; ⟦EOL⟧
+// 해설 L1559: 구문 블록 경계입니다 · 소속 FindProjectRoot.
+L001559 |             } ⟦EOL⟧
+L001560 |  ⟦EOL⟧
+// 해설 L1561: 호출자에게 값 또는 제어를 반환합니다: return AppContext.BaseDirectory;
+L001561 |             return AppContext.BaseDirectory; ⟦EOL⟧
+// 해설 L1562: 구문 블록 경계입니다 · 소속 FindProjectRoot.
+L001562 |         } ⟦EOL⟧
+// 해설 L1563: 구문 블록 경계입니다.
+L001563 |     } ⟦EOL⟧
+// 해설 L1564: 구문 블록 경계입니다.
+L001564 | } ⟦EOL⟧

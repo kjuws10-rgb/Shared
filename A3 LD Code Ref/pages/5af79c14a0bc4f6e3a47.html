@@ -1,135 +1,150 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/CAppStartup.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/CAppStartup.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CAppStartup.cs">Git 원본</a></p><h1>Drilling.UI/CAppStartup.cs</h1>
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/CAppStartup.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/CAppStartup.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs">Git 원본</a></p><h1>Drilling.UI/CAppStartup.cs</h1>
 <table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
-<tr><td>원본 Commit</td><td>1ae1e0ec14397888be6f3d084c575f7c210c34af</td></tr>
-<tr><td>원본 SHA256</td><td>98e8716b093e6970d73233f8488d538acf7fa02f5d140ab1baebd9e8abdcd9b9</td></tr>
+<tr><td>원본 Commit</td><td>c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9</td></tr>
+<tr><td>원본 SHA256</td><td>02172ecb456cba4324855551e35a47299667f971fed2890ed2c84382a1e90fd3</td></tr>
 <tr><td>파일 분류</td><td>code</td></tr>
-<tr><td>원본 크기/행</td><td>5,813 bytes / 153 physical lines</td></tr>
+<tr><td>원본 크기/행</td><td>6,691 bytes / 172 physical lines</td></tr>
 <tr><td>인코딩</td><td>utf-8-sig</td></tr>
 <tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
-<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CAppStartup.cs">고정 Commit 원본</a></td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs">고정 Commit 원본</a></td></tr>
 </tbody></table>
 <h2>파일의 역할과 읽는 순서</h2>
 <p>WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트와 코드 비하인드, RootView의 조립 경로를 함께 추적합니다.</p>
 <p><img alt="파일 관계도" src="../diagrams/files/5af79c14a0bc4f6e3a47.svg"></p>
 <h2>네임스페이스·타입·상속</h2>
 <table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
-<tr><td>CAppStartup</td><td>ClassDeclaration</td><td>12–153</td><td>CAppStartup</td></tr>
+<tr><td>CAppStartup</td><td>ClassDeclaration</td><td>12–172</td><td>CAppStartup</td></tr>
 </tbody></table>
 <h2>멤버 빠른 목록</h2>
 <table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
-<tr><td>CreateMainViewModel</td><td>MethodDeclaration</td><td>L14–69</td><td>Drilling.UI.CRootView Drilling.UI.CAppStartup.CreateMainViewModel()</td></tr>
-<tr><td>SelectValue</td><td>LocalFunctionStatement</td><td>L38–50</td><td>System.Threading.Tasks.Task SelectValue()</td></tr>
-<tr><td>WriteManagerStartupStatus</td><td>MethodDeclaration</td><td>L71–119</td><td>int Drilling.UI.CAppStartup.WriteManagerStartupStatus(Drilling.Common.Managers.CManager, string, int)</td></tr>
-<tr><td>ShouldIncludeItem</td><td>LocalFunctionStatement</td><td>L74–77</td><td>bool ShouldIncludeItem(Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP)</td></tr>
-<tr><td>SelectOrder</td><td>LocalFunctionStatement</td><td>L79–82</td><td>int SelectOrder(Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP)</td></tr>
-<tr><td>SelectOrder2</td><td>LocalFunctionStatement</td><td>L113–116</td><td>int SelectOrder2(Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP)</td></tr>
-<tr><td>GetConfigRoot</td><td>MethodDeclaration</td><td>L121–135</td><td>string Drilling.UI.CAppStartup.GetConfigRoot()</td></tr>
-<tr><td>GetScriptDirectory</td><td>MethodDeclaration</td><td>L137–152</td><td>string Drilling.UI.CAppStartup.GetScriptDirectory(string, Drilling.File.JHMI.CSettingFile)</td></tr>
-<tr><td>MatchesItem</td><td>LocalFunctionStatement</td><td>L140–143</td><td>bool MatchesItem(Drilling.Common.Managers.ST_SYSTEM_PARAMETER)</td></tr>
+<tr><td>EnvironmentRootVariable</td><td>FieldDeclaration</td><td>L14–14</td><td>string Drilling.UI.CAppStartup.EnvironmentRootVariable</td></tr>
+<tr><td>CreateMainViewModel</td><td>MethodDeclaration</td><td>L16–70</td><td>Drilling.UI.CRootView Drilling.UI.CAppStartup.CreateMainViewModel(string)</td></tr>
+<tr><td>SelectValue</td><td>LocalFunctionStatement</td><td>L39–51</td><td>System.Threading.Tasks.Task SelectValue()</td></tr>
+<tr><td>WriteManagerStartupStatus</td><td>MethodDeclaration</td><td>L72–120</td><td>int Drilling.UI.CAppStartup.WriteManagerStartupStatus(Drilling.Common.Managers.CManager, string, int)</td></tr>
+<tr><td>ShouldIncludeItem</td><td>LocalFunctionStatement</td><td>L75–78</td><td>bool ShouldIncludeItem(Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP)</td></tr>
+<tr><td>SelectOrder</td><td>LocalFunctionStatement</td><td>L80–83</td><td>int SelectOrder(Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP)</td></tr>
+<tr><td>SelectOrder2</td><td>LocalFunctionStatement</td><td>L114–117</td><td>int SelectOrder2(Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP)</td></tr>
+<tr><td>GetConfigRoot</td><td>MethodDeclaration</td><td>L122–154</td><td>string Drilling.UI.CAppStartup.GetConfigRoot()</td></tr>
+<tr><td>GetScriptDirectory</td><td>MethodDeclaration</td><td>L156–171</td><td>string Drilling.UI.CAppStartup.GetScriptDirectory(string, Drilling.File.JHMI.CSettingFile)</td></tr>
+<tr><td>MatchesItem</td><td>LocalFunctionStatement</td><td>L159–162</td><td>bool MatchesItem(Drilling.Common.Managers.ST_SYSTEM_PARAMETER)</td></tr>
 </tbody></table>
 <h2>멤버별 상세 계약·호출·처리 해설</h2>
-<h3 id="L14">MethodDeclaration <code>CreateMainViewModel</code> · L14–69</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CAppStartup.cs#L14-L69">Drilling.UI/CAppStartup.cs:14–69</a></p>
+<h3 id="L14">FieldDeclaration <code>EnvironmentRootVariable</code> · L14–14</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs#L14-L14">Drilling.UI/CAppStartup.cs:14–14</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
-<tr><td>서명</td><td>Drilling.UI.CRootView Drilling.UI.CAppStartup.CreateMainViewModel()</td></tr>
-<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>서명</td><td>string Drilling.UI.CAppStartup.EnvironmentRootVariable</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, const</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/CAppStartup.cs:281:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>14</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: EnvironmentRootVariable = &quot;A3_LD_ENV_ROOT&quot;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L16">MethodDeclaration <code>CreateMainViewModel</code> · L16–70</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs#L16-L70">Drilling.UI/CAppStartup.cs:16–70</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.UI.CRootView Drilling.UI.CAppStartup.CreateMainViewModel(string)</td></tr>
+<tr><td>접근/수식자</td><td>Internal / internal, static</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.UI.CRootView</td></tr>
 <tr><td>소속 타입</td><td>source:Drilling.UI/CAppStartup.cs:281:ClassDeclaration</td></tr>
 </tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>configRoot</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CApp.xaml.cs#L31-L31">Drilling.UI/CApp.xaml.cs:31–31</a></td><td>CAppStartup.CreateMainViewModel</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L36-L36">Drilling.UI/CApp.xaml.cs:36–36</a></td><td>CAppStartup.CreateMainViewModel</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>16</td><td>GetConfigRoot</td><td>resolved</td><td>string Drilling.UI.CAppStartup.GetConfigRoot() · Drilling.UI/CAppStartup.cs:121</td></tr>
-<tr><td>17</td><td>new CSettingFile</td><td>resolved</td><td>Drilling.File.JHMI.CSettingFile.CSettingFile(string) · Drilling.File/JHMI/CSettingFile.cs:14</td></tr>
-<tr><td>18</td><td>new CAutomation1ScriptFile</td><td>resolved</td><td>Drilling.File.Script.CAutomation1ScriptFile.CAutomation1ScriptFile(string?) · Drilling.File/Script/CAutomation1ScriptFile.cs:27</td></tr>
-<tr><td>18</td><td>GetScriptDirectory</td><td>resolved</td><td>string Drilling.UI.CAppStartup.GetScriptDirectory(string, Drilling.File.JHMI.CSettingFile) · Drilling.UI/CAppStartup.cs:137</td></tr>
-<tr><td>19</td><td>new CManager</td><td>resolved</td><td>Drilling.Common.Managers.CManager.CManager(string, Drilling.Common.Managers.CRecipeFileBase, Drilling.Common.Managers.CSettingFileBase, Drilling.Common.Managers.CManualScanFileBase, Drilling.Common.Managers.CInterfaceFileBase, Drilling.Common.Interface.CBETFileBase, Drilling.Common.Motion.CMotorFileBase, Drilling.Common.Interface.CMelsecMapFileBase, Drilling.Common.Product.CProductFileBase, Drilling.Common.Review.CReviewResultFileBase, Drilling.Common.Review.CReviewOffsetFileBase, Drilling.Common.Log.CLogManager, Drilling.Common.Station.CAutomationScriptFileBase, bool?, Drilling.Common.Managers.CConfigStructureFileBase?, Drilling.Common.Alarm.CAlarmListFileBase?) · Drilling.Common/Managers/CManager.cs:52</td></tr>
-<tr><td>21</td><td>new CJhmiRecipeFile</td><td>resolved</td><td>Drilling.File.JHMI.CJhmiRecipeFile.CJhmiRecipeFile(string) · Drilling.File/JHMI/CJhmiRecipeFile.cs:16</td></tr>
-<tr><td>23</td><td>new CManualScanFile</td><td>resolved</td><td>Drilling.File.JHMI.CManualScanFile.CManualScanFile(string) · Drilling.File/JHMI/CManualScanFile.cs:11</td></tr>
-<tr><td>24</td><td>new CInterfaceFile</td><td>resolved</td><td>Drilling.File.JHMI.CInterfaceFile.CInterfaceFile(string) · Drilling.File/JHMI/CInterfaceFile.cs:12</td></tr>
-<tr><td>25</td><td>new CBETFile</td><td>resolved</td><td>Drilling.File.JHMI.CBETFile.CBETFile(string) · Drilling.File/JHMI/CBETFile.cs:11</td></tr>
-<tr><td>26</td><td>new CMotorFile</td><td>resolved</td><td>Drilling.File.JHMI.CMotorFile.CMotorFile(string) · Drilling.File/JHMI/CMotorFile.cs:11</td></tr>
-<tr><td>27</td><td>new CMelsecMapFile</td><td>resolved</td><td>Drilling.File.JHMI.CMelsecMapFile.CMelsecMapFile(string) · Drilling.File/JHMI/CMelsecMapFile.cs:7</td></tr>
-<tr><td>28</td><td>new CProductFile</td><td>resolved</td><td>Drilling.File.Product.CProductFile.CProductFile(string) · Drilling.File/Product/CProductFile.cs:6</td></tr>
-<tr><td>29</td><td>new CReviewResultFile</td><td>resolved</td><td>Drilling.File.ReviewResult.CReviewResultFile.CReviewResultFile(string) · Drilling.File/ReviewResult/CReviewResultFile.cs:9</td></tr>
-<tr><td>30</td><td>new CReviewOffsetFile</td><td>resolved</td><td>Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func&lt;System.DateTimeOffset&gt;?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:67</td></tr>
-<tr><td>31</td><td>new CLogManager</td><td>resolved</td><td>Drilling.Common.Log.CLogManager.CLogManager(string) · Drilling.Common/Log/CLogManager.cs:54</td></tr>
-<tr><td>33</td><td>new CConfigStructureFile</td><td>resolved</td><td>Drilling.File.JHMI.CConfigStructureFile.CConfigStructureFile(string) · Drilling.File/JHMI/CConfigStructureFile.cs:5</td></tr>
-<tr><td>34</td><td>new CAlarmListFile</td><td>resolved</td><td>Drilling.File.JHMI.CAlarmListFile.CAlarmListFile(string) · Drilling.File/JHMI/CAlarmListFile.cs:6</td></tr>
-<tr><td>36</td><td>CUiLogService.Configure</td><td>resolved</td><td>void Drilling.UI.CUiLogService.Configure(Drilling.Common.Log.CLogManager) · Drilling.UI/CUiLogService.cs:17</td></tr>
-<tr><td>36</td><td>manager.Log</td><td>resolved</td><td>Drilling.Common.Log.CLogManager Drilling.Common.Managers.CManager.Log() · Drilling.Common/Managers/CManager.cs:388</td></tr>
-<tr><td>37</td><td>WriteManagerStartupStatus</td><td>resolved</td><td>int Drilling.UI.CAppStartup.WriteManagerStartupStatus(Drilling.Common.Managers.CManager, string, int) · Drilling.UI/CAppStartup.cs:71</td></tr>
-<tr><td>52</td><td>Task.Run</td><td>resolved</td><td>System.Threading.Tasks.Task System.Threading.Tasks.Task.Run(System.Func&lt;System.Threading.Tasks.Task?&gt;)</td></tr>
-<tr><td>53</td><td>new CRootView</td><td>resolved</td><td>Drilling.UI.CRootView.CRootView(Drilling.Common.Managers.CManager, Drilling.Common.Station.CStationManager, Drilling.Common.Interface.CInterfaceManager, Drilling.Common.Motion.CMotionManager, Drilling.Common.Alarm.CAlarmManager, Drilling.Common.InterLock.CInterLockManager, Drilling.Common.Managers.CManualScanFileBase, Drilling.Common.Managers.CRecipeManager, Drilling.Common.Managers.CSettingManager, Drilling.Common.Product.CProductManager, Drilling.Common.Review.CReviewManager, Drilling.Common.Station.CAutomationScriptFileBase) · Drilling.UI/CRootView.cs:141</td></tr>
-<tr><td>55</td><td>manager.Station</td><td>resolved</td><td>Drilling.Common.Station.CStationManager Drilling.Common.Managers.CManager.Station() · Drilling.Common/Managers/CManager.cs:330</td></tr>
-<tr><td>56</td><td>manager.Interface</td><td>resolved</td><td>Drilling.Common.Interface.CInterfaceManager Drilling.Common.Managers.CManager.Interface() · Drilling.Common/Managers/CManager.cs:355</td></tr>
-<tr><td>57</td><td>manager.Motion</td><td>resolved</td><td>Drilling.Common.Motion.CMotionManager Drilling.Common.Managers.CManager.Motion() · Drilling.Common/Managers/CManager.cs:373</td></tr>
-<tr><td>58</td><td>manager.Alarm</td><td>resolved</td><td>Drilling.Common.Alarm.CAlarmManager Drilling.Common.Managers.CManager.Alarm() · Drilling.Common/Managers/CManager.cs:378</td></tr>
-<tr><td>59</td><td>manager.InterLock</td><td>resolved</td><td>Drilling.Common.InterLock.CInterLockManager Drilling.Common.Managers.CManager.InterLock() · Drilling.Common/Managers/CManager.cs:383</td></tr>
-<tr><td>60</td><td>manager.ManualScanFile</td><td>resolved</td><td>Drilling.Common.Managers.CManualScanFileBase Drilling.Common.Managers.CManager.ManualScanFile() · Drilling.Common/Managers/CManager.cs:403</td></tr>
-<tr><td>61</td><td>manager.Recipe</td><td>resolved</td><td>Drilling.Common.Managers.CRecipeManager Drilling.Common.Managers.CManager.Recipe() · Drilling.Common/Managers/CManager.cs:335</td></tr>
-<tr><td>62</td><td>manager.Setting</td><td>resolved</td><td>Drilling.Common.Managers.CSettingManager Drilling.Common.Managers.CManager.Setting() · Drilling.Common/Managers/CManager.cs:340</td></tr>
-<tr><td>63</td><td>manager.Product</td><td>resolved</td><td>Drilling.Common.Product.CProductManager Drilling.Common.Managers.CManager.Product() · Drilling.Common/Managers/CManager.cs:345</td></tr>
-<tr><td>64</td><td>manager.Review</td><td>resolved</td><td>Drilling.Common.Review.CReviewManager Drilling.Common.Managers.CManager.Review() · Drilling.Common/Managers/CManager.cs:350</td></tr>
-<tr><td>67</td><td>manager.StartBackgroundMonitoring</td><td>resolved</td><td>void Drilling.Common.Managers.CManager.StartBackgroundMonitoring() · Drilling.Common/Managers/CManager.cs:267</td></tr>
+<tr><td>18</td><td>new CSettingFile</td><td>resolved</td><td>Drilling.File.JHMI.CSettingFile.CSettingFile(string) · Drilling.File/JHMI/CSettingFile.cs:14</td></tr>
+<tr><td>19</td><td>new CAutomation1ScriptFile</td><td>resolved</td><td>Drilling.File.Script.CAutomation1ScriptFile.CAutomation1ScriptFile(string?) · Drilling.File/Script/CAutomation1ScriptFile.cs:27</td></tr>
+<tr><td>19</td><td>GetScriptDirectory</td><td>resolved</td><td>string Drilling.UI.CAppStartup.GetScriptDirectory(string, Drilling.File.JHMI.CSettingFile) · Drilling.UI/CAppStartup.cs:156</td></tr>
+<tr><td>20</td><td>new CManager</td><td>resolved</td><td>Drilling.Common.Managers.CManager.CManager(string, Drilling.Common.Managers.CRecipeFileBase, Drilling.Common.Managers.CSettingFileBase, Drilling.Common.Managers.CManualScanFileBase, Drilling.Common.Managers.CInterfaceFileBase, Drilling.Common.Interface.CBETFileBase, Drilling.Common.Motion.CMotorFileBase, Drilling.Common.Interface.CMelsecMapFileBase, Drilling.Common.Product.CProductFileBase, Drilling.Common.Review.CReviewResultFileBase, Drilling.Common.Review.CReviewOffsetFileBase, Drilling.Common.Log.CLogManager, Drilling.Common.Station.CAutomationScriptFileBase, bool?, Drilling.Common.Managers.CConfigStructureFileBase?, Drilling.Common.Alarm.CAlarmListFileBase?) · Drilling.Common/Managers/CManager.cs:50</td></tr>
+<tr><td>22</td><td>new CJhmiRecipeFile</td><td>resolved</td><td>Drilling.File.JHMI.CJhmiRecipeFile.CJhmiRecipeFile(string) · Drilling.File/JHMI/CJhmiRecipeFile.cs:16</td></tr>
+<tr><td>24</td><td>new CManualScanFile</td><td>resolved</td><td>Drilling.File.JHMI.CManualScanFile.CManualScanFile(string) · Drilling.File/JHMI/CManualScanFile.cs:11</td></tr>
+<tr><td>25</td><td>new CInterfaceFile</td><td>resolved</td><td>Drilling.File.JHMI.CInterfaceFile.CInterfaceFile(string) · Drilling.File/JHMI/CInterfaceFile.cs:12</td></tr>
+<tr><td>26</td><td>new CBETFile</td><td>resolved</td><td>Drilling.File.JHMI.CBETFile.CBETFile(string) · Drilling.File/JHMI/CBETFile.cs:11</td></tr>
+<tr><td>27</td><td>new CMotorFile</td><td>resolved</td><td>Drilling.File.JHMI.CMotorFile.CMotorFile(string) · Drilling.File/JHMI/CMotorFile.cs:11</td></tr>
+<tr><td>28</td><td>new CMelsecMapFile</td><td>resolved</td><td>Drilling.File.JHMI.CMelsecMapFile.CMelsecMapFile(string) · Drilling.File/JHMI/CMelsecMapFile.cs:7</td></tr>
+<tr><td>29</td><td>new CProductFile</td><td>resolved</td><td>Drilling.File.Product.CProductFile.CProductFile(string) · Drilling.File/Product/CProductFile.cs:6</td></tr>
+<tr><td>30</td><td>new CReviewResultFile</td><td>resolved</td><td>Drilling.File.ReviewResult.CReviewResultFile.CReviewResultFile(string) · Drilling.File/ReviewResult/CReviewResultFile.cs:9</td></tr>
+<tr><td>31</td><td>new CReviewOffsetFile</td><td>resolved</td><td>Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func&lt;System.DateTimeOffset&gt;?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:67</td></tr>
+<tr><td>32</td><td>new CLogManager</td><td>resolved</td><td>Drilling.Common.Log.CLogManager.CLogManager(string) · Drilling.Common/Log/CLogManager.cs:54</td></tr>
+<tr><td>34</td><td>new CConfigStructureFile</td><td>resolved</td><td>Drilling.File.JHMI.CConfigStructureFile.CConfigStructureFile(string) · Drilling.File/JHMI/CConfigStructureFile.cs:5</td></tr>
+<tr><td>35</td><td>new CAlarmListFile</td><td>resolved</td><td>Drilling.File.JHMI.CAlarmListFile.CAlarmListFile(string) · Drilling.File/JHMI/CAlarmListFile.cs:6</td></tr>
+<tr><td>37</td><td>CUiLogService.Configure</td><td>resolved</td><td>void Drilling.UI.CUiLogService.Configure(Drilling.Common.Log.CLogManager) · Drilling.UI/CUiLogService.cs:17</td></tr>
+<tr><td>37</td><td>manager.Log</td><td>resolved</td><td>Drilling.Common.Log.CLogManager Drilling.Common.Managers.CManager.Log() · Drilling.Common/Managers/CManager.cs:382</td></tr>
+<tr><td>38</td><td>WriteManagerStartupStatus</td><td>resolved</td><td>int Drilling.UI.CAppStartup.WriteManagerStartupStatus(Drilling.Common.Managers.CManager, string, int) · Drilling.UI/CAppStartup.cs:72</td></tr>
+<tr><td>53</td><td>Task.Run</td><td>resolved</td><td>System.Threading.Tasks.Task System.Threading.Tasks.Task.Run(System.Func&lt;System.Threading.Tasks.Task?&gt;)</td></tr>
+<tr><td>54</td><td>new CRootView</td><td>resolved</td><td>Drilling.UI.CRootView.CRootView(Drilling.Common.Managers.CManager, Drilling.Common.Station.CStationManager, Drilling.Common.Interface.CInterfaceManager, Drilling.Common.Motion.CMotionManager, Drilling.Common.Alarm.CAlarmManager, Drilling.Common.InterLock.CInterLockManager, Drilling.Common.Managers.CManualScanFileBase, Drilling.Common.Managers.CRecipeManager, Drilling.Common.Managers.CSettingManager, Drilling.Common.Product.CProductManager, Drilling.Common.Review.CReviewManager, Drilling.Common.Station.CAutomationScriptFileBase) · Drilling.UI/CRootView.cs:141</td></tr>
+<tr><td>56</td><td>manager.Station</td><td>resolved</td><td>Drilling.Common.Station.CStationManager Drilling.Common.Managers.CManager.Station() · Drilling.Common/Managers/CManager.cs:324</td></tr>
+<tr><td>57</td><td>manager.Interface</td><td>resolved</td><td>Drilling.Common.Interface.CInterfaceManager Drilling.Common.Managers.CManager.Interface() · Drilling.Common/Managers/CManager.cs:349</td></tr>
+<tr><td>58</td><td>manager.Motion</td><td>resolved</td><td>Drilling.Common.Motion.CMotionManager Drilling.Common.Managers.CManager.Motion() · Drilling.Common/Managers/CManager.cs:367</td></tr>
+<tr><td>59</td><td>manager.Alarm</td><td>resolved</td><td>Drilling.Common.Alarm.CAlarmManager Drilling.Common.Managers.CManager.Alarm() · Drilling.Common/Managers/CManager.cs:372</td></tr>
+<tr><td>60</td><td>manager.InterLock</td><td>resolved</td><td>Drilling.Common.InterLock.CInterLockManager Drilling.Common.Managers.CManager.InterLock() · Drilling.Common/Managers/CManager.cs:377</td></tr>
+<tr><td>61</td><td>manager.ManualScanFile</td><td>resolved</td><td>Drilling.Common.Managers.CManualScanFileBase Drilling.Common.Managers.CManager.ManualScanFile() · Drilling.Common/Managers/CManager.cs:397</td></tr>
+<tr><td>62</td><td>manager.Recipe</td><td>resolved</td><td>Drilling.Common.Managers.CRecipeManager Drilling.Common.Managers.CManager.Recipe() · Drilling.Common/Managers/CManager.cs:329</td></tr>
+<tr><td>63</td><td>manager.Setting</td><td>resolved</td><td>Drilling.Common.Managers.CSettingManager Drilling.Common.Managers.CManager.Setting() · Drilling.Common/Managers/CManager.cs:334</td></tr>
+<tr><td>64</td><td>manager.Product</td><td>resolved</td><td>Drilling.Common.Product.CProductManager Drilling.Common.Managers.CManager.Product() · Drilling.Common/Managers/CManager.cs:339</td></tr>
+<tr><td>65</td><td>manager.Review</td><td>resolved</td><td>Drilling.Common.Review.CReviewManager Drilling.Common.Managers.CManager.Review() · Drilling.Common/Managers/CManager.cs:344</td></tr>
+<tr><td>68</td><td>manager.StartBackgroundMonitoring</td><td>resolved</td><td>void Drilling.Common.Managers.CManager.StartBackgroundMonitoring() · Drilling.Common/Managers/CManager.cs:263</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>16</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetConfigRoot()</td></tr>
-<tr><td>16</td><td>local-declaration</td><td>지역 변수를 선언합니다: var configRoot = GetConfigRoot();</td></tr>
-<tr><td>16</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: configRoot = GetConfigRoot()</td></tr>
-<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CSettingFile(configRoot)</td></tr>
-<tr><td>17</td><td>local-declaration</td><td>지역 변수를 선언합니다: var settingFile = new CSettingFile(configRoot);</td></tr>
-<tr><td>17</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: settingFile = new CSettingFile(configRoot)</td></tr>
-<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CAutomation1ScriptFile(GetScriptDirectory(configRoot, settingFile))</td></tr>
-<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetScriptDirectory(configRoot, settingFile)</td></tr>
-<tr><td>18</td><td>local-declaration</td><td>지역 변수를 선언합니다: var automationScriptFile = new CAutomation1ScriptFile(GetScriptDirectory(configRoot, settingFile));</td></tr>
-<tr><td>18</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: automationScriptFile = new CAutomation1ScriptFile(GetScriptDirectory(configRoot, settingFile))</td></tr>
-<tr><td>19</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CManager( configRoot, new CJhmiRecipeFile(configRoot), settingFile, new CManualScanFile(configRoot), new CInterfaceFile(configRoot), new CBETFile(configRoot), new CMotorFile(configRoot), new CMelsecMapFile(configRoot…</td></tr>
-<tr><td>19</td><td>local-declaration</td><td>지역 변수를 선언합니다: var manager = new CManager( configRoot, new CJhmiRecipeFile(configRoot), settingFile, new CManualScanFile(configRoot), new CInterfaceFile(configRoot), new CBETFile(configRoot), new CMotorFile(configRoot), new CMelsecMapFile(config</td></tr>
-<tr><td>19</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: manager = new CManager( configRoot, new CJhmiRecipeFile(configRoot), settingFile, new CManualScanFile(configRoot), new CInterfaceFile(configRoot), new CBETFile(configRoot), new CMotorFile(configRoot), new CMelsecMapFile(configRoot</td></tr>
-<tr><td>21</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CJhmiRecipeFile(configRoot)</td></tr>
-<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualScanFile(configRoot)</td></tr>
-<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CInterfaceFile(configRoot)</td></tr>
-<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CBETFile(configRoot)</td></tr>
-<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CMotorFile(configRoot)</td></tr>
-<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CMelsecMapFile(configRoot)</td></tr>
-<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CProductFile(configRoot)</td></tr>
-<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewResultFile(configRoot)</td></tr>
-<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(configRoot)</td></tr>
-<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CLogManager(configRoot)</td></tr>
-<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CConfigStructureFile(configRoot)</td></tr>
-<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CAlarmListFile(configRoot)</td></tr>
-<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CUiLogService.Configure(manager.Log())</td></tr>
-<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Log()</td></tr>
-<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: WriteManagerStartupStatus(manager, &quot;MANAGER_STARTUP_SEQUENCE&quot;, 0)</td></tr>
-<tr><td>37</td><td>local-declaration</td><td>지역 변수를 선언합니다: var lastLoggedStartupOrder = WriteManagerStartupStatus(manager, &quot;MANAGER_STARTUP_SEQUENCE&quot;, 0);</td></tr>
-<tr><td>37</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: lastLoggedStartupOrder = WriteManagerStartupStatus(manager, &quot;MANAGER_STARTUP_SEQUENCE&quot;, 0)</td></tr>
-<tr><td>52</td><td>assignment</td><td>값을 대상에 대입합니다: _ = Task.Run(SelectValue)</td></tr>
-<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(SelectValue)</td></tr>
-<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CRootView( manager, manager.Station(), manager.Interface(), manager.Motion(), manager.Alarm(), manager.InterLock(), manager.ManualScanFile(), manager.Recipe(), manager.Setting(), manager.Product(), manager.Review(), …</td></tr>
-<tr><td>53</td><td>local-declaration</td><td>지역 변수를 선언합니다: var rootView = new CRootView( manager, manager.Station(), manager.Interface(), manager.Motion(), manager.Alarm(), manager.InterLock(), manager.ManualScanFile(), manager.Recipe(), manager.Setting(), manager.Product(), manager.Revie</td></tr>
-<tr><td>53</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: rootView = new CRootView( manager, manager.Station(), manager.Interface(), manager.Motion(), manager.Alarm(), manager.InterLock(), manager.ManualScanFile(), manager.Recipe(), manager.Setting(), manager.Product(), manager.Review(),</td></tr>
-<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Station()</td></tr>
-<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Interface()</td></tr>
-<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Motion()</td></tr>
-<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Alarm()</td></tr>
-<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.InterLock()</td></tr>
-<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.ManualScanFile()</td></tr>
-<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Recipe()</td></tr>
-<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Setting()</td></tr>
-<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Product()</td></tr>
-<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Review()</td></tr>
-<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.StartBackgroundMonitoring()</td></tr>
-<tr><td>68</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return rootView;</td></tr>
+<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CSettingFile(configRoot)</td></tr>
+<tr><td>18</td><td>local-declaration</td><td>지역 변수를 선언합니다: var settingFile = new CSettingFile(configRoot);</td></tr>
+<tr><td>18</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: settingFile = new CSettingFile(configRoot)</td></tr>
+<tr><td>19</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CAutomation1ScriptFile(GetScriptDirectory(configRoot, settingFile))</td></tr>
+<tr><td>19</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetScriptDirectory(configRoot, settingFile)</td></tr>
+<tr><td>19</td><td>local-declaration</td><td>지역 변수를 선언합니다: var automationScriptFile = new CAutomation1ScriptFile(GetScriptDirectory(configRoot, settingFile));</td></tr>
+<tr><td>19</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: automationScriptFile = new CAutomation1ScriptFile(GetScriptDirectory(configRoot, settingFile))</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CManager( configRoot, new CJhmiRecipeFile(configRoot), settingFile, new CManualScanFile(configRoot), new CInterfaceFile(configRoot), new CBETFile(configRoot), new CMotorFile(configRoot), new CMelsecMapFile(configRoot…</td></tr>
+<tr><td>20</td><td>local-declaration</td><td>지역 변수를 선언합니다: var manager = new CManager( configRoot, new CJhmiRecipeFile(configRoot), settingFile, new CManualScanFile(configRoot), new CInterfaceFile(configRoot), new CBETFile(configRoot), new CMotorFile(configRoot), new CMelsecMapFile(config</td></tr>
+<tr><td>20</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: manager = new CManager( configRoot, new CJhmiRecipeFile(configRoot), settingFile, new CManualScanFile(configRoot), new CInterfaceFile(configRoot), new CBETFile(configRoot), new CMotorFile(configRoot), new CMelsecMapFile(configRoot</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CJhmiRecipeFile(configRoot)</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualScanFile(configRoot)</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CInterfaceFile(configRoot)</td></tr>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CBETFile(configRoot)</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CMotorFile(configRoot)</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CMelsecMapFile(configRoot)</td></tr>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CProductFile(configRoot)</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewResultFile(configRoot)</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(configRoot)</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CLogManager(configRoot)</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CConfigStructureFile(configRoot)</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CAlarmListFile(configRoot)</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CUiLogService.Configure(manager.Log())</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Log()</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: WriteManagerStartupStatus(manager, &quot;MANAGER_STARTUP_SEQUENCE&quot;, 0)</td></tr>
+<tr><td>38</td><td>local-declaration</td><td>지역 변수를 선언합니다: var lastLoggedStartupOrder = WriteManagerStartupStatus(manager, &quot;MANAGER_STARTUP_SEQUENCE&quot;, 0);</td></tr>
+<tr><td>38</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: lastLoggedStartupOrder = WriteManagerStartupStatus(manager, &quot;MANAGER_STARTUP_SEQUENCE&quot;, 0)</td></tr>
+<tr><td>53</td><td>assignment</td><td>값을 대상에 대입합니다: _ = Task.Run(SelectValue)</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(SelectValue)</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CRootView( manager, manager.Station(), manager.Interface(), manager.Motion(), manager.Alarm(), manager.InterLock(), manager.ManualScanFile(), manager.Recipe(), manager.Setting(), manager.Product(), manager.Review(), …</td></tr>
+<tr><td>54</td><td>local-declaration</td><td>지역 변수를 선언합니다: var rootView = new CRootView( manager, manager.Station(), manager.Interface(), manager.Motion(), manager.Alarm(), manager.InterLock(), manager.ManualScanFile(), manager.Recipe(), manager.Setting(), manager.Product(), manager.Revie</td></tr>
+<tr><td>54</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: rootView = new CRootView( manager, manager.Station(), manager.Interface(), manager.Motion(), manager.Alarm(), manager.InterLock(), manager.ManualScanFile(), manager.Recipe(), manager.Setting(), manager.Product(), manager.Review(),</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Station()</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Interface()</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Motion()</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Alarm()</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.InterLock()</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.ManualScanFile()</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Recipe()</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Setting()</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Product()</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Review()</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.StartBackgroundMonitoring()</td></tr>
+<tr><td>69</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return rootView;</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L38">LocalFunctionStatement <code>SelectValue</code> · L38–50</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CAppStartup.cs#L38-L50">Drilling.UI/CAppStartup.cs:38–50</a></p>
+<h3 id="L39">LocalFunctionStatement <code>SelectValue</code> · L39–51</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs#L39-L51">Drilling.UI/CAppStartup.cs:39–51</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task SelectValue()</td></tr>
 <tr><td>접근/수식자</td><td>Private / async</td></tr>
@@ -139,31 +154,31 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>42</td><td>manager.Initialize</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.Common.Managers.CManager.Initialize(System.Threading.CancellationToken) · Drilling.Common/Managers/CManager.cs:212</td></tr>
-<tr><td>43</td><td>WriteManagerStartupStatus</td><td>resolved</td><td>int Drilling.UI.CAppStartup.WriteManagerStartupStatus(Drilling.Common.Managers.CManager, string, int) · Drilling.UI/CAppStartup.cs:71</td></tr>
-<tr><td>47</td><td>CProgramOpenLog.Write</td><td>resolved</td><td>void Drilling.Common.Log.CProgramOpenLog.Write(string, System.Exception) · Drilling.Common/Log/CLogManager.cs:1528</td></tr>
-<tr><td>48</td><td>WriteManagerStartupStatus</td><td>resolved</td><td>int Drilling.UI.CAppStartup.WriteManagerStartupStatus(Drilling.Common.Managers.CManager, string, int) · Drilling.UI/CAppStartup.cs:71</td></tr>
+<tr><td>43</td><td>manager.Initialize</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.Common.Managers.CManager.Initialize(System.Threading.CancellationToken) · Drilling.Common/Managers/CManager.cs:208</td></tr>
+<tr><td>44</td><td>WriteManagerStartupStatus</td><td>resolved</td><td>int Drilling.UI.CAppStartup.WriteManagerStartupStatus(Drilling.Common.Managers.CManager, string, int) · Drilling.UI/CAppStartup.cs:72</td></tr>
+<tr><td>48</td><td>CProgramOpenLog.Write</td><td>resolved</td><td>void Drilling.Common.Log.CProgramOpenLog.Write(string, System.Exception) · Drilling.Common/Log/CLogManager.cs:1530</td></tr>
+<tr><td>49</td><td>WriteManagerStartupStatus</td><td>resolved</td><td>int Drilling.UI.CAppStartup.WriteManagerStartupStatus(Drilling.Common.Managers.CManager, string, int) · Drilling.UI/CAppStartup.cs:72</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>40</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
-<tr><td>42</td><td>await</td><td>비동기 완료를 기다립니다: await manager.Initialize()</td></tr>
-<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Initialize()</td></tr>
-<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: WriteManagerStartupStatus(manager, &quot;MANAGER_INITIALIZE_SEQUENCE&quot;, lastLoggedStartupOrder)</td></tr>
-<tr><td>45</td><td>catch</td><td>지정 예외를 처리합니다: catch (Exception exception)</td></tr>
-<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write(&quot;MANAGER_INITIALIZE_FAILED&quot;, exception)</td></tr>
-<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: WriteManagerStartupStatus(manager, &quot;MANAGER_INITIALIZE_SEQUENCE&quot;, lastLoggedStartupOrder)</td></tr>
+<tr><td>41</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>43</td><td>await</td><td>비동기 완료를 기다립니다: await manager.Initialize()</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.Initialize()</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: WriteManagerStartupStatus(manager, &quot;MANAGER_INITIALIZE_SEQUENCE&quot;, lastLoggedStartupOrder)</td></tr>
+<tr><td>46</td><td>catch</td><td>지정 예외를 처리합니다: catch (Exception exception)</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write(&quot;MANAGER_INITIALIZE_FAILED&quot;, exception)</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: WriteManagerStartupStatus(manager, &quot;MANAGER_INITIALIZE_SEQUENCE&quot;, lastLoggedStartupOrder)</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;SelectValue&quot;]
- N0[&quot;L40 try&quot;]
+ N0[&quot;L41 try&quot;]
  M --&gt;|포함| N0
- N1[&quot;L45 catch&quot;]
+ N1[&quot;L46 catch&quot;]
  N0 --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L71">MethodDeclaration <code>WriteManagerStartupStatus</code> · L71–119</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CAppStartup.cs#L71-L119">Drilling.UI/CAppStartup.cs:71–119</a></p>
+<h3 id="L72">MethodDeclaration <code>WriteManagerStartupStatus</code> · L72–120</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs#L72-L120">Drilling.UI/CAppStartup.cs:72–120</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.CAppStartup.WriteManagerStartupStatus(Drilling.Common.Managers.CManager, string, int)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -178,81 +193,81 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CAppStartup.cs#L37-L37">Drilling.UI/CAppStartup.cs:37–37</a></td><td>WriteManagerStartupStatus</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CAppStartup.cs#L43-L43">Drilling.UI/CAppStartup.cs:43–43</a></td><td>WriteManagerStartupStatus</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CAppStartup.cs#L48-L48">Drilling.UI/CAppStartup.cs:48–48</a></td><td>WriteManagerStartupStatus</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs#L38-L38">Drilling.UI/CAppStartup.cs:38–38</a></td><td>WriteManagerStartupStatus</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs#L44-L44">Drilling.UI/CAppStartup.cs:44–44</a></td><td>WriteManagerStartupStatus</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs#L49-L49">Drilling.UI/CAppStartup.cs:49–49</a></td><td>WriteManagerStartupStatus</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>73</td><td>manager.ConfigStatus</td><td>resolved</td><td>Drilling.Common.Managers.ST_CONFIG_LOAD_STATUS Drilling.Common.Managers.CManager.ConfigStatus() · Drilling.Common/Managers/CManager.cs:183</td></tr>
-<tr><td>84</td><td>status.StartupSteps.Where(ShouldIncludeItem).OrderBy(SelectOrder).ToArray</td><td>resolved</td><td>Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP[] System.Collections.Generic.IEnumerable&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP&gt;.ToArray&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP&gt;()</td></tr>
-<tr><td>84</td><td>status.StartupSteps.Where(ShouldIncludeItem).OrderBy</td><td>resolved</td><td>System.Linq.IOrderedEnumerable&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP&gt;.OrderBy&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP, int&gt;(System.Func&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP, int&gt;)</td></tr>
-<tr><td>84</td><td>status.StartupSteps.Where</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP&gt;.Where&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP&gt;(System.Func&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP, bool&gt;)</td></tr>
-<tr><td>85</td><td>new StringBuilder</td><td>resolved</td><td>System.Text.StringBuilder.StringBuilder()</td></tr>
-<tr><td>86</td><td>builder.AppendLine</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.AppendLine(ref System.Text.StringBuilder.AppendInterpolatedStringHandler)</td></tr>
+<tr><td>74</td><td>manager.ConfigStatus</td><td>resolved</td><td>Drilling.Common.Managers.ST_CONFIG_LOAD_STATUS Drilling.Common.Managers.CManager.ConfigStatus() · Drilling.Common/Managers/CManager.cs:179</td></tr>
+<tr><td>85</td><td>status.StartupSteps.Where(ShouldIncludeItem).OrderBy(SelectOrder).ToArray</td><td>resolved</td><td>Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP[] System.Collections.Generic.IEnumerable&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP&gt;.ToArray&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP&gt;()</td></tr>
+<tr><td>85</td><td>status.StartupSteps.Where(ShouldIncludeItem).OrderBy</td><td>resolved</td><td>System.Linq.IOrderedEnumerable&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP&gt;.OrderBy&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP, int&gt;(System.Func&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP, int&gt;)</td></tr>
+<tr><td>85</td><td>status.StartupSteps.Where</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP&gt;.Where&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP&gt;(System.Func&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP, bool&gt;)</td></tr>
+<tr><td>86</td><td>new StringBuilder</td><td>resolved</td><td>System.Text.StringBuilder.StringBuilder()</td></tr>
 <tr><td>87</td><td>builder.AppendLine</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.AppendLine(ref System.Text.StringBuilder.AppendInterpolatedStringHandler)</td></tr>
 <tr><td>88</td><td>builder.AppendLine</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.AppendLine(ref System.Text.StringBuilder.AppendInterpolatedStringHandler)</td></tr>
 <tr><td>89</td><td>builder.AppendLine</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.AppendLine(ref System.Text.StringBuilder.AppendInterpolatedStringHandler)</td></tr>
 <tr><td>90</td><td>builder.AppendLine</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.AppendLine(ref System.Text.StringBuilder.AppendInterpolatedStringHandler)</td></tr>
-<tr><td>93</td><td>builder.AppendLine</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.AppendLine(string?)</td></tr>
-<tr><td>99</td><td>builder.AppendLine</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.AppendLine(ref System.Text.StringBuilder.AppendInterpolatedStringHandler)</td></tr>
-<tr><td>105</td><td>builder.AppendLine</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.AppendLine(string?)</td></tr>
-<tr><td>108</td><td>builder.AppendLine</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.AppendLine(ref System.Text.StringBuilder.AppendInterpolatedStringHandler)</td></tr>
-<tr><td>112</td><td>CProgramOpenLog.Write</td><td>resolved</td><td>void Drilling.Common.Log.CProgramOpenLog.Write(string, string) · Drilling.Common/Log/CLogManager.cs:1533</td></tr>
-<tr><td>112</td><td>builder.ToString().TrimEnd</td><td>resolved</td><td>string string.TrimEnd()</td></tr>
-<tr><td>112</td><td>builder.ToString</td><td>resolved · 동적 구현 선택 가능</td><td>string System.Text.StringBuilder.ToString()</td></tr>
-<tr><td>118</td><td>status.StartupSteps.Max</td><td>resolved</td><td>int System.Collections.Generic.IEnumerable&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP&gt;.Max&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP&gt;(System.Func&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP, int&gt;)</td></tr>
+<tr><td>91</td><td>builder.AppendLine</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.AppendLine(ref System.Text.StringBuilder.AppendInterpolatedStringHandler)</td></tr>
+<tr><td>94</td><td>builder.AppendLine</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.AppendLine(string?)</td></tr>
+<tr><td>100</td><td>builder.AppendLine</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.AppendLine(ref System.Text.StringBuilder.AppendInterpolatedStringHandler)</td></tr>
+<tr><td>106</td><td>builder.AppendLine</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.AppendLine(string?)</td></tr>
+<tr><td>109</td><td>builder.AppendLine</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.AppendLine(ref System.Text.StringBuilder.AppendInterpolatedStringHandler)</td></tr>
+<tr><td>113</td><td>CProgramOpenLog.Write</td><td>resolved</td><td>void Drilling.Common.Log.CProgramOpenLog.Write(string, string) · Drilling.Common/Log/CLogManager.cs:1535</td></tr>
+<tr><td>113</td><td>builder.ToString().TrimEnd</td><td>resolved</td><td>string string.TrimEnd()</td></tr>
+<tr><td>113</td><td>builder.ToString</td><td>resolved · 동적 구현 선택 가능</td><td>string System.Text.StringBuilder.ToString()</td></tr>
+<tr><td>119</td><td>status.StartupSteps.Max</td><td>resolved</td><td>int System.Collections.Generic.IEnumerable&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP&gt;.Max&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP&gt;(System.Func&lt;Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP, int&gt;)</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.ConfigStatus()</td></tr>
-<tr><td>73</td><td>local-declaration</td><td>지역 변수를 선언합니다: var status = manager.ConfigStatus();</td></tr>
-<tr><td>73</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: status = manager.ConfigStatus()</td></tr>
-<tr><td>84</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: status.StartupSteps.Where(ShouldIncludeItem).OrderBy(SelectOrder).ToArray()</td></tr>
-<tr><td>84</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: status.StartupSteps.Where(ShouldIncludeItem).OrderBy(SelectOrder)</td></tr>
-<tr><td>84</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: status.StartupSteps.Where(ShouldIncludeItem)</td></tr>
-<tr><td>84</td><td>local-declaration</td><td>지역 변수를 선언합니다: var steps = status.StartupSteps.Where(ShouldIncludeItem).OrderBy(SelectOrder).ToArray();</td></tr>
-<tr><td>84</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: steps = status.StartupSteps.Where(ShouldIncludeItem).OrderBy(SelectOrder).ToArray()</td></tr>
-<tr><td>85</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new StringBuilder()</td></tr>
-<tr><td>85</td><td>local-declaration</td><td>지역 변수를 선언합니다: var builder = new StringBuilder();</td></tr>
-<tr><td>85</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: builder = new StringBuilder()</td></tr>
-<tr><td>86</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.AppendLine($&quot;ConfigRoot={status.ConfigRoot}&quot;)</td></tr>
-<tr><td>87</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.AppendLine($&quot;InterfaceCount={status.InterfaceCount}&quot;)</td></tr>
-<tr><td>88</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.AppendLine($&quot;MotorCount={status.MotorCount}&quot;)</td></tr>
-<tr><td>89</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.AppendLine($&quot;MelsecMapCount={status.MelsecMapCount}&quot;)</td></tr>
-<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.AppendLine($&quot;ActiveProductLoaded={status.ActiveProductLoaded}&quot;)</td></tr>
-<tr><td>91</td><td>if</td><td>조건에 따라 분기합니다: if (steps.Length == 0)</td></tr>
-<tr><td>93</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.AppendLine(&quot;No additional manager startup step.&quot;)</td></tr>
-<tr><td>95</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
-<tr><td>97</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var step in steps)</td></tr>
-<tr><td>99</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.AppendLine($&quot;{step.Order:00} | {step.Result} | {step.StepName} | {step.Message}&quot;)</td></tr>
-<tr><td>103</td><td>if</td><td>조건에 따라 분기합니다: if (status.StartupMessages.Count &gt; 0)</td></tr>
-<tr><td>105</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.AppendLine(&quot;StartupMessages:&quot;)</td></tr>
-<tr><td>106</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var message in status.StartupMessages)</td></tr>
-<tr><td>108</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.AppendLine($&quot;- {message}&quot;)</td></tr>
-<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write(title, builder.ToString().TrimEnd())</td></tr>
-<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.ToString().TrimEnd()</td></tr>
-<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.ToString()</td></tr>
-<tr><td>118</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: status.StartupSteps.Max(SelectOrder2)</td></tr>
-<tr><td>118</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: status.StartupSteps.Count == 0 ? afterOrder : status.StartupSteps.Max(SelectOrder2)</td></tr>
-<tr><td>118</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return status.StartupSteps.Count == 0 ? afterOrder : status.StartupSteps.Max(SelectOrder2);</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: manager.ConfigStatus()</td></tr>
+<tr><td>74</td><td>local-declaration</td><td>지역 변수를 선언합니다: var status = manager.ConfigStatus();</td></tr>
+<tr><td>74</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: status = manager.ConfigStatus()</td></tr>
+<tr><td>85</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: status.StartupSteps.Where(ShouldIncludeItem).OrderBy(SelectOrder).ToArray()</td></tr>
+<tr><td>85</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: status.StartupSteps.Where(ShouldIncludeItem).OrderBy(SelectOrder)</td></tr>
+<tr><td>85</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: status.StartupSteps.Where(ShouldIncludeItem)</td></tr>
+<tr><td>85</td><td>local-declaration</td><td>지역 변수를 선언합니다: var steps = status.StartupSteps.Where(ShouldIncludeItem).OrderBy(SelectOrder).ToArray();</td></tr>
+<tr><td>85</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: steps = status.StartupSteps.Where(ShouldIncludeItem).OrderBy(SelectOrder).ToArray()</td></tr>
+<tr><td>86</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new StringBuilder()</td></tr>
+<tr><td>86</td><td>local-declaration</td><td>지역 변수를 선언합니다: var builder = new StringBuilder();</td></tr>
+<tr><td>86</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: builder = new StringBuilder()</td></tr>
+<tr><td>87</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.AppendLine($&quot;ConfigRoot={status.ConfigRoot}&quot;)</td></tr>
+<tr><td>88</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.AppendLine($&quot;InterfaceCount={status.InterfaceCount}&quot;)</td></tr>
+<tr><td>89</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.AppendLine($&quot;MotorCount={status.MotorCount}&quot;)</td></tr>
+<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.AppendLine($&quot;MelsecMapCount={status.MelsecMapCount}&quot;)</td></tr>
+<tr><td>91</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.AppendLine($&quot;ActiveProductLoaded={status.ActiveProductLoaded}&quot;)</td></tr>
+<tr><td>92</td><td>if</td><td>조건에 따라 분기합니다: if (steps.Length == 0)</td></tr>
+<tr><td>94</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.AppendLine(&quot;No additional manager startup step.&quot;)</td></tr>
+<tr><td>96</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
+<tr><td>98</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var step in steps)</td></tr>
+<tr><td>100</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.AppendLine($&quot;{step.Order:00} | {step.Result} | {step.StepName} | {step.Message}&quot;)</td></tr>
+<tr><td>104</td><td>if</td><td>조건에 따라 분기합니다: if (status.StartupMessages.Count &gt; 0)</td></tr>
+<tr><td>106</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.AppendLine(&quot;StartupMessages:&quot;)</td></tr>
+<tr><td>107</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var message in status.StartupMessages)</td></tr>
+<tr><td>109</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.AppendLine($&quot;- {message}&quot;)</td></tr>
+<tr><td>113</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write(title, builder.ToString().TrimEnd())</td></tr>
+<tr><td>113</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.ToString().TrimEnd()</td></tr>
+<tr><td>113</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: builder.ToString()</td></tr>
+<tr><td>119</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: status.StartupSteps.Max(SelectOrder2)</td></tr>
+<tr><td>119</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: status.StartupSteps.Count == 0 ? afterOrder : status.StartupSteps.Max(SelectOrder2)</td></tr>
+<tr><td>119</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return status.StartupSteps.Count == 0 ? afterOrder : status.StartupSteps.Max(SelectOrder2);</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;WriteManagerStartupStatus&quot;]
- N0[&quot;L91 if&quot;]
+ N0[&quot;L92 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L95 else&quot;]
+ N1[&quot;L96 else&quot;]
  N0 --&gt;|포함| N1
- N2[&quot;L97 foreach&quot;]
+ N2[&quot;L98 foreach&quot;]
  N1 --&gt;|포함| N2
- N3[&quot;L103 if&quot;]
+ N3[&quot;L104 if&quot;]
  M --&gt;|포함| N3
- N4[&quot;L106 foreach&quot;]
+ N4[&quot;L107 foreach&quot;]
  N3 --&gt;|포함| N4</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L74">LocalFunctionStatement <code>ShouldIncludeItem</code> · L74–77</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CAppStartup.cs#L74-L77">Drilling.UI/CAppStartup.cs:74–77</a></p>
+<h3 id="L75">LocalFunctionStatement <code>ShouldIncludeItem</code> · L75–78</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs#L75-L78">Drilling.UI/CAppStartup.cs:75–78</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool ShouldIncludeItem(Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -266,11 +281,11 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>76</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return step.Order &gt; afterOrder;</td></tr>
+<tr><td>77</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return step.Order &gt; afterOrder;</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L79">LocalFunctionStatement <code>SelectOrder</code> · L79–82</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CAppStartup.cs#L79-L82">Drilling.UI/CAppStartup.cs:79–82</a></p>
+<h3 id="L80">LocalFunctionStatement <code>SelectOrder</code> · L80–83</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs#L80-L83">Drilling.UI/CAppStartup.cs:80–83</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int SelectOrder(Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -284,11 +299,11 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>81</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return step.Order;</td></tr>
+<tr><td>82</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return step.Order;</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L113">LocalFunctionStatement <code>SelectOrder2</code> · L113–116</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CAppStartup.cs#L113-L116">Drilling.UI/CAppStartup.cs:113–116</a></p>
+<h3 id="L114">LocalFunctionStatement <code>SelectOrder2</code> · L114–117</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs#L114-L117">Drilling.UI/CAppStartup.cs:114–117</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int SelectOrder2(Drilling.Common.Managers.ST_MANAGER_STARTUP_STEP)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -302,54 +317,92 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>115</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return step.Order;</td></tr>
+<tr><td>116</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return step.Order;</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L121">MethodDeclaration <code>GetConfigRoot</code> · L121–135</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CAppStartup.cs#L121-L135">Drilling.UI/CAppStartup.cs:121–135</a></p>
+<h3 id="L122">MethodDeclaration <code>GetConfigRoot</code> · L122–154</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs#L122-L154">Drilling.UI/CAppStartup.cs:122–154</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.CAppStartup.GetConfigRoot()</td></tr>
-<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>접근/수식자</td><td>Internal / internal, static</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
 <tr><td>소속 타입</td><td>source:Drilling.UI/CAppStartup.cs:281:ClassDeclaration</td></tr>
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CAppStartup.cs#L16-L16">Drilling.UI/CAppStartup.cs:16–16</a></td><td>GetConfigRoot</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L31-L31">Drilling.UI/CApp.xaml.cs:31–31</a></td><td>CAppStartup.GetConfigRoot</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>123</td><td>new DirectoryInfo</td><td>resolved</td><td>System.IO.DirectoryInfo.DirectoryInfo(string)</td></tr>
-<tr><td>126</td><td>System.IO.File.Exists</td><td>resolved</td><td>bool System.IO.File.Exists(string?)</td></tr>
-<tr><td>126</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
-<tr><td>128</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
-<tr><td>134</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>124</td><td>Environment.GetEnvironmentVariable</td><td>resolved</td><td>string? System.Environment.GetEnvironmentVariable(string)</td></tr>
+<tr><td>124</td><td>.Trim</td><td>resolved</td><td>string string.Trim()</td></tr>
+<tr><td>125</td><td>string.IsNullOrEmpty</td><td>resolved</td><td>bool string.IsNullOrEmpty(string?)</td></tr>
+<tr><td>127</td><td>Path.IsPathFullyQualified</td><td>resolved</td><td>bool System.IO.Path.IsPathFullyQualified(string)</td></tr>
+<tr><td>129</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>132</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>132</td><td>Path.GetFullPath</td><td>resolved</td><td>string System.IO.Path.GetFullPath(string)</td></tr>
+<tr><td>133</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>134</td><td>System.IO.File.Exists</td><td>resolved</td><td>bool System.IO.File.Exists(string?)</td></tr>
+<tr><td>136</td><td>new FileNotFoundException</td><td>resolved</td><td>System.IO.FileNotFoundException.FileNotFoundException(string?, string?)</td></tr>
+<tr><td>142</td><td>new DirectoryInfo</td><td>resolved</td><td>System.IO.DirectoryInfo.DirectoryInfo(string)</td></tr>
+<tr><td>145</td><td>System.IO.File.Exists</td><td>resolved</td><td>bool System.IO.File.Exists(string?)</td></tr>
+<tr><td>145</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>147</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>153</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>123</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new DirectoryInfo(AppContext.BaseDirectory)</td></tr>
-<tr><td>123</td><td>local-declaration</td><td>지역 변수를 선언합니다: var directory = new DirectoryInfo(AppContext.BaseDirectory);</td></tr>
-<tr><td>123</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: directory = new DirectoryInfo(AppContext.BaseDirectory)</td></tr>
-<tr><td>124</td><td>while</td><td>조건을 먼저 확인하며 반복합니다: while (directory is not null)</td></tr>
-<tr><td>126</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.Exists(Path.Combine(directory.FullName, &quot;Drilling.sln&quot;))</td></tr>
-<tr><td>126</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(directory.FullName, &quot;Drilling.sln&quot;)</td></tr>
-<tr><td>126</td><td>if</td><td>조건에 따라 분기합니다: if (System.IO.File.Exists(Path.Combine(directory.FullName, &quot;Drilling.sln&quot;)))</td></tr>
-<tr><td>128</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(directory.FullName, &quot;Config&quot;)</td></tr>
-<tr><td>128</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Path.Combine(directory.FullName, &quot;Config&quot;);</td></tr>
-<tr><td>131</td><td>assignment</td><td>값을 대상에 대입합니다: directory = directory.Parent</td></tr>
-<tr><td>134</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(Environment.CurrentDirectory, &quot;Config&quot;)</td></tr>
-<tr><td>134</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Path.Combine(Environment.CurrentDirectory, &quot;Config&quot;);</td></tr>
+<tr><td>124</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Environment.GetEnvironmentVariable(EnvironmentRootVariable)</td></tr>
+<tr><td>124</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .Trim()</td></tr>
+<tr><td>124</td><td>local-declaration</td><td>지역 변수를 선언합니다: var configuredRoot = Environment.GetEnvironmentVariable(EnvironmentRootVariable)?.Trim();</td></tr>
+<tr><td>124</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: configuredRoot = Environment.GetEnvironmentVariable(EnvironmentRootVariable)?.Trim()</td></tr>
+<tr><td>125</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrEmpty(configuredRoot)</td></tr>
+<tr><td>125</td><td>if</td><td>조건에 따라 분기합니다: if (!string.IsNullOrEmpty(configuredRoot))</td></tr>
+<tr><td>127</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.IsPathFullyQualified(configuredRoot)</td></tr>
+<tr><td>127</td><td>if</td><td>조건에 따라 분기합니다: if (!Path.IsPathFullyQualified(configuredRoot))</td></tr>
+<tr><td>129</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($&quot;{EnvironmentRootVariable} must be an absolute path: {configuredRoot}&quot;)</td></tr>
+<tr><td>129</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException($&quot;{EnvironmentRootVariable} must be an absolute path: {configuredRoot}&quot;);</td></tr>
+<tr><td>132</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(Path.GetFullPath(configuredRoot), &quot;Config&quot;)</td></tr>
+<tr><td>132</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFullPath(configuredRoot)</td></tr>
+<tr><td>132</td><td>local-declaration</td><td>지역 변수를 선언합니다: var configRoot = Path.Combine(Path.GetFullPath(configuredRoot), &quot;Config&quot;);</td></tr>
+<tr><td>132</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: configRoot = Path.Combine(Path.GetFullPath(configuredRoot), &quot;Config&quot;)</td></tr>
+<tr><td>133</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(configRoot, &quot;JHMI_SETTING.csv&quot;)</td></tr>
+<tr><td>133</td><td>local-declaration</td><td>지역 변수를 선언합니다: var settingFile = Path.Combine(configRoot, &quot;JHMI_SETTING.csv&quot;);</td></tr>
+<tr><td>133</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: settingFile = Path.Combine(configRoot, &quot;JHMI_SETTING.csv&quot;)</td></tr>
+<tr><td>134</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.Exists(settingFile)</td></tr>
+<tr><td>134</td><td>if</td><td>조건에 따라 분기합니다: if (!System.IO.File.Exists(settingFile))</td></tr>
+<tr><td>136</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new FileNotFoundException($&quot;{EnvironmentRootVariable}: required configuration file was not found: {settingFile}&quot;, settingFile)</td></tr>
+<tr><td>136</td><td>throw</td><td>예외를 발생/전달합니다: throw new FileNotFoundException($&quot;{EnvironmentRootVariable}: required configuration file was not found: {settingFile}&quot;, settingFile);</td></tr>
+<tr><td>139</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return configRoot;</td></tr>
+<tr><td>142</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new DirectoryInfo(AppContext.BaseDirectory)</td></tr>
+<tr><td>142</td><td>local-declaration</td><td>지역 변수를 선언합니다: var directory = new DirectoryInfo(AppContext.BaseDirectory);</td></tr>
+<tr><td>142</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: directory = new DirectoryInfo(AppContext.BaseDirectory)</td></tr>
+<tr><td>143</td><td>while</td><td>조건을 먼저 확인하며 반복합니다: while (directory is not null)</td></tr>
+<tr><td>145</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.Exists(Path.Combine(directory.FullName, &quot;Drilling.sln&quot;))</td></tr>
+<tr><td>145</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(directory.FullName, &quot;Drilling.sln&quot;)</td></tr>
+<tr><td>145</td><td>if</td><td>조건에 따라 분기합니다: if (System.IO.File.Exists(Path.Combine(directory.FullName, &quot;Drilling.sln&quot;)))</td></tr>
+<tr><td>147</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(directory.FullName, &quot;Config&quot;)</td></tr>
+<tr><td>147</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Path.Combine(directory.FullName, &quot;Config&quot;);</td></tr>
+<tr><td>150</td><td>assignment</td><td>값을 대상에 대입합니다: directory = directory.Parent</td></tr>
+<tr><td>153</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(Environment.CurrentDirectory, &quot;Config&quot;)</td></tr>
+<tr><td>153</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Path.Combine(Environment.CurrentDirectory, &quot;Config&quot;);</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;GetConfigRoot&quot;]
- N0[&quot;L124 while&quot;]
+ N0[&quot;L125 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L126 if&quot;]
- N0 --&gt;|포함| N1</code></pre>
+ N1[&quot;L127 if&quot;]
+ N0 --&gt;|포함| N1
+ N2[&quot;L134 if&quot;]
+ N0 --&gt;|포함| N2
+ N3[&quot;L143 while&quot;]
+ M --&gt;|포함| N3
+ N4[&quot;L145 if&quot;]
+ N3 --&gt;|포함| N4</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L137">MethodDeclaration <code>GetScriptDirectory</code> · L137–152</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CAppStartup.cs#L137-L152">Drilling.UI/CAppStartup.cs:137–152</a></p>
+<h3 id="L156">MethodDeclaration <code>GetScriptDirectory</code> · L156–171</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs#L156-L171">Drilling.UI/CAppStartup.cs:156–171</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.CAppStartup.GetScriptDirectory(string, Drilling.File.JHMI.CSettingFile)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -363,48 +416,48 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CAppStartup.cs#L18-L18">Drilling.UI/CAppStartup.cs:18–18</a></td><td>GetScriptDirectory</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs#L19-L19">Drilling.UI/CAppStartup.cs:19–19</a></td><td>GetScriptDirectory</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>139</td><td>Directory.GetParent</td><td>resolved</td><td>System.IO.DirectoryInfo? System.IO.Directory.GetParent(string)</td></tr>
-<tr><td>145</td><td>settingFile.Load(EN_SETTING_TAB.Option).FirstOrDefault</td><td>resolved</td><td>Drilling.Common.Managers.ST_SYSTEM_PARAMETER? System.Collections.Generic.IEnumerable&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;.FirstOrDefault&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;(System.Func&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER, bool&gt;)</td></tr>
-<tr><td>145</td><td>settingFile.Load</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>146</td><td>string.IsNullOrWhiteSpace</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>148</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
-<tr><td>151</td><td>Path.IsPathRooted</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>151</td><td>Path.GetFullPath</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>151</td><td>Path.GetFullPath</td><td>resolved</td><td>string System.IO.Path.GetFullPath(string)</td></tr>
-<tr><td>151</td><td>Path.Combine</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>158</td><td>Directory.GetParent</td><td>resolved</td><td>System.IO.DirectoryInfo? System.IO.Directory.GetParent(string)</td></tr>
+<tr><td>164</td><td>settingFile.Load(EN_SETTING_TAB.Option).FirstOrDefault</td><td>resolved</td><td>Drilling.Common.Managers.ST_SYSTEM_PARAMETER? System.Collections.Generic.IEnumerable&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;.FirstOrDefault&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;(System.Func&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER, bool&gt;)</td></tr>
+<tr><td>164</td><td>settingFile.Load</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>165</td><td>string.IsNullOrWhiteSpace</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>167</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>170</td><td>Path.IsPathRooted</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>170</td><td>Path.GetFullPath</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>170</td><td>Path.GetFullPath</td><td>resolved</td><td>string System.IO.Path.GetFullPath(string)</td></tr>
+<tr><td>170</td><td>Path.Combine</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>139</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetParent(configRoot)</td></tr>
-<tr><td>139</td><td>local-declaration</td><td>지역 변수를 선언합니다: var projectRoot = Directory.GetParent(configRoot)?.FullName ?? configRoot;</td></tr>
-<tr><td>139</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: projectRoot = Directory.GetParent(configRoot)?.FullName ?? configRoot</td></tr>
-<tr><td>145</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: settingFile.Load(EN_SETTING_TAB.Option).FirstOrDefault(MatchesItem)</td></tr>
-<tr><td>145</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: settingFile.Load(EN_SETTING_TAB.Option)</td></tr>
-<tr><td>145</td><td>local-declaration</td><td>지역 변수를 선언합니다: var scriptPath = settingFile.Load(EN_SETTING_TAB.Option).FirstOrDefault(MatchesItem)?.Value;</td></tr>
-<tr><td>145</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: scriptPath = settingFile.Load(EN_SETTING_TAB.Option).FirstOrDefault(MatchesItem)?.Value</td></tr>
-<tr><td>146</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(scriptPath)</td></tr>
-<tr><td>146</td><td>if</td><td>조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(scriptPath))</td></tr>
-<tr><td>148</td><td>assignment</td><td>값을 대상에 대입합니다: scriptPath = Path.Combine(&quot;Data&quot;, &quot;Script&quot;)</td></tr>
-<tr><td>148</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(&quot;Data&quot;, &quot;Script&quot;)</td></tr>
-<tr><td>151</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.IsPathRooted(scriptPath)</td></tr>
-<tr><td>151</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFullPath(scriptPath)</td></tr>
-<tr><td>151</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFullPath(Path.Combine(projectRoot, scriptPath))</td></tr>
-<tr><td>151</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(projectRoot, scriptPath)</td></tr>
-<tr><td>151</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: Path.IsPathRooted(scriptPath) ? Path.GetFullPath(scriptPath) : Path.GetFullPath(Path.Combine(projectRoot, scriptPath))</td></tr>
-<tr><td>151</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Path.IsPathRooted(scriptPath) ? Path.GetFullPath(scriptPath) : Path.GetFullPath(Path.Combine(projectRoot, scriptPath));</td></tr>
+<tr><td>158</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetParent(configRoot)</td></tr>
+<tr><td>158</td><td>local-declaration</td><td>지역 변수를 선언합니다: var projectRoot = Directory.GetParent(configRoot)?.FullName ?? configRoot;</td></tr>
+<tr><td>158</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: projectRoot = Directory.GetParent(configRoot)?.FullName ?? configRoot</td></tr>
+<tr><td>164</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: settingFile.Load(EN_SETTING_TAB.Option).FirstOrDefault(MatchesItem)</td></tr>
+<tr><td>164</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: settingFile.Load(EN_SETTING_TAB.Option)</td></tr>
+<tr><td>164</td><td>local-declaration</td><td>지역 변수를 선언합니다: var scriptPath = settingFile.Load(EN_SETTING_TAB.Option).FirstOrDefault(MatchesItem)?.Value;</td></tr>
+<tr><td>164</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: scriptPath = settingFile.Load(EN_SETTING_TAB.Option).FirstOrDefault(MatchesItem)?.Value</td></tr>
+<tr><td>165</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(scriptPath)</td></tr>
+<tr><td>165</td><td>if</td><td>조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(scriptPath))</td></tr>
+<tr><td>167</td><td>assignment</td><td>값을 대상에 대입합니다: scriptPath = Path.Combine(&quot;Data&quot;, &quot;Script&quot;)</td></tr>
+<tr><td>167</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(&quot;Data&quot;, &quot;Script&quot;)</td></tr>
+<tr><td>170</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.IsPathRooted(scriptPath)</td></tr>
+<tr><td>170</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFullPath(scriptPath)</td></tr>
+<tr><td>170</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFullPath(Path.Combine(projectRoot, scriptPath))</td></tr>
+<tr><td>170</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(projectRoot, scriptPath)</td></tr>
+<tr><td>170</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: Path.IsPathRooted(scriptPath) ? Path.GetFullPath(scriptPath) : Path.GetFullPath(Path.Combine(projectRoot, scriptPath))</td></tr>
+<tr><td>170</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Path.IsPathRooted(scriptPath) ? Path.GetFullPath(scriptPath) : Path.GetFullPath(Path.Combine(projectRoot, scriptPath));</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;GetScriptDirectory&quot;]
- N0[&quot;L146 if&quot;]
+ N0[&quot;L165 if&quot;]
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L140">LocalFunctionStatement <code>MatchesItem</code> · L140–143</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CAppStartup.cs#L140-L143">Drilling.UI/CAppStartup.cs:140–143</a></p>
+<h3 id="L159">LocalFunctionStatement <code>MatchesItem</code> · L159–162</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CAppStartup.cs#L159-L162">Drilling.UI/CAppStartup.cs:159–162</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool MatchesItem(Drilling.Common.Managers.ST_SYSTEM_PARAMETER)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -418,14 +471,14 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>142</td><td>parameter.Key.Equals</td><td>resolved</td><td>bool string.Equals(string?, System.StringComparison)</td></tr>
-<tr><td>142</td><td>parameter.Name.Equals</td><td>resolved</td><td>bool string.Equals(string?, System.StringComparison)</td></tr>
+<tr><td>161</td><td>parameter.Key.Equals</td><td>resolved</td><td>bool string.Equals(string?, System.StringComparison)</td></tr>
+<tr><td>161</td><td>parameter.Name.Equals</td><td>resolved</td><td>bool string.Equals(string?, System.StringComparison)</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>142</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: parameter.Key.Equals(&quot;LocalScriptPath&quot;, StringComparison.OrdinalIgnoreCase)</td></tr>
-<tr><td>142</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: parameter.Name.Equals(&quot;LocalScriptPath&quot;, StringComparison.OrdinalIgnoreCase)</td></tr>
-<tr><td>142</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return parameter.Key.Equals(&quot;LocalScriptPath&quot;, StringComparison.OrdinalIgnoreCase) || parameter.Name.Equals(&quot;LocalScriptPath&quot;, StringComparison.OrdinalIgnoreCase);</td></tr>
+<tr><td>161</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: parameter.Key.Equals(&quot;LocalScriptPath&quot;, StringComparison.OrdinalIgnoreCase)</td></tr>
+<tr><td>161</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: parameter.Name.Equals(&quot;LocalScriptPath&quot;, StringComparison.OrdinalIgnoreCase)</td></tr>
+<tr><td>161</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return parameter.Key.Equals(&quot;LocalScriptPath&quot;, StringComparison.OrdinalIgnoreCase) || parameter.Name.Equals(&quot;LocalScriptPath&quot;, StringComparison.OrdinalIgnoreCase);</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h2>구문·바인딩 한계</h2>

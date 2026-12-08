@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | 58b6266fe53adc7fb022ab61409ccd27c9e9a3726ac8258cf2690afbd3f24cef |
 | 파일 분류 | code |
 | 원본 크기/행 | 15,504 bytes / 122 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -41,7 +41,7 @@
 
 ### MethodDeclaration `MeasurementMapMode` · L12–12
 
-[tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L12-L12)
+[tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -76,7 +76,7 @@
 
 ### MethodDeclaration `ReplacementReport` · L13–20
 
-[tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:13–20](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L13-L20)
+[tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:13–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L13-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -137,7 +137,7 @@
 
 ### MethodDeclaration `ReplacementUiState` · L21–26
 
-[tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:21–26](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L21-L26)
+[tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:21–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L21-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -181,7 +181,7 @@
 
 ### MethodDeclaration `ReplacementWorkflow` · L27–33
 
-[tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:27–33](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L27-L33)
+[tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:27–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L27-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -236,7 +236,7 @@ flowchart TD
 
 ### MethodDeclaration `RunReplacementSurfaceChecks` · L34–79
 
-[tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:34–79](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L34-L79)
+[tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:34–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L34-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -535,7 +535,7 @@ flowchart TD
 
 ### MethodDeclaration `RunReplacementStageChecks` · L80–105
 
-[tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:80–105](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L80-L105)
+[tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:80–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L80-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -766,7 +766,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Click` · L86–86
 
-[tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L86-L86)
+[tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L86-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -805,7 +805,7 @@ flowchart TD
 
 ### MethodDeclaration `RunReplacementLayouts` · L106–121
 
-[tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:106–121](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L106-L121)
+[tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:106–121](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L106-L121)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -921,7 +921,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Fits` · L115–115
 
-[tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L115-L115)
+[tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L115-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

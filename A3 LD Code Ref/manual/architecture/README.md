@@ -1,8 +1,23 @@
 # A3 전체 구조·데이터 흐름 상세 안내
 
-> 최신 원본 기준: **2026-12-04 · master · 프로젝트 Version 2026.12.3.0 · 1ae1e0ec14397888be6f3d084c575f7c210c34af**. 비교 원본 20f78e62955134bfb69f97bca39bf93ccfaaa30f. 현재 변경과 이전 이력, 정적 설명과 실행 검증을 구분합니다.
+## 현재 갱신 · 12.08.0 문서 / 원본 Version2026.12.7.0
 
-## 현재 갱신 · 12.04.0 문서 / 원본 Version2026.12.3.0
+먼저 **코드 저장소**와 **외부 운영 환경**을 나눠 봅니다. 이번 Git에서는 Config/Data가 제거됐지만 필수 JHMI reader가 남아 있습니다. A3_LD_ENV_ROOT는 환경루트를 선택하며 승인된 양식·Recipe·최종 보정/이력 배포를 대신하지 않습니다. 빈 checkout은 Setting 양식 선행 읽기에서 시작 실패할 수 있는 분기가 소스로 확인됐습니다.
+
+| 읽을 장 | 이번 중점 |
+|---|---|
+| [01 시작](01-startup-and-composition.md)·[02 저장](02-recipe-settings-and-csv.md) | 외부 루트·필수 양식·시작 실패·자동 생성의 한계 |
+| [03 좌표/Fine](03-coordinate-script-and-mof.md)·[11 검사 UI](11-manual-inspection-ui-and-offset-flow.md) | clean 행 선정·검사 사유 전파·논리 열·Y 범위 밖 clamp와 남은 회전 제약 |
+| [04 Product/Station](04-product-and-station-lifecycle.md) | 보호윈도우 Offline 보류·환경 Data의 MOF 성공 Shift |
+| [05 장치](05-device-interfaces-and-drivers.md)·[06 동시성](06-threading-snapshots-and-logs.md) | 일괄 연결/중지·저장 후 재접속·PowerMeter frame·Offline 표시/허용·중복 취득 계층 제거 |
+| [08 알람](08-alarm-cause-analysis.md)·[09 로그](09_Log_PM_큐와_이력추적.md) | 진단과 실제 정지의 구분·외부 catalog·환경 Log 경로 |
+| [07 영향](07-change-impact-and-offline-reference.md) | 위험도·분리 검증·Offline 검색자료의 범위 |
+
+수동 소스 추적은 최신 c8 Commit에 고정합니다. 과거 도입 기록과 시험 결과는 보존하되 현재 실행으로 합산하지 않습니다. 이번 작업에서 정식 빌드·UI·장비·vendor DLL·AeroScript를 실행하지 않았고, 외부 사양/운영 CSV 레코드를 복제하지 않았습니다.
+
+> 최신 원본 기준: **2026-12-08 · master Ver12.7.0 · `c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9`**. 아래 수동 소스 추적과 자동 구문 설명을 구분합니다.
+
+## 이전 갱신 · 12.04.0 문서 / 원본 Version2026.12.3.0
 
 이번 원본은 표시 전용 최종 Offset 읽기, Monitor 좌표 계획·선택 문맥 캐시, Recipe 격자/클릭 일치, Sample 비가시·미사용 지도 갱신 생략과 선택·포인터 overlay를 보완합니다. 기존 측정·저장·가공 경로를 UI 캐시와 분리해 읽습니다. 실제 성능 수치·설비 빌드·가공 합격을 뜻하지 않습니다.
 
@@ -24,12 +39,12 @@ Manual Inspection이 master에 포함됐습니다. 작업 편차Δ와기존B·�
 | [11. Manual Inspection UI·최종 보정 공유](11-manual-inspection-ui-and-offset-flow.md) | 현재 SAMPLE/provider와 별도 Controller·Δ/B/F·갱신/누적·모델 Init·Monitor/Recipe/DoReady |
 | [Review 08. 최종 보정 저장 경계](../review/08_ManualInspection_최종보정_연결.md) | 좌표계·writer·출처소비·초기화·Field·정전/재시작확인 |
 
-아래날짜별변경기록은과거검토범위입니다. 이전'feature미병합'설명을현재구현으로읽지않습니다. 최신소스링크는20f에고정하고각소스파일의줄범위를확인합니다.
+아래날짜별변경기록은과거검토범위입니다. 이전'feature미병합'설명을현재구현으로읽지않습니다. 최신 소스 링크는 본문 상단의 c8 Commit에 고정하고각소스파일의줄범위를확인합니다.
 
 
 이 묶음은 프로그램 시작부터 조건 파일·좌표·Script·Product·장치·동시성까지 연결해서 읽는 상세 장입니다. 파일별 전체 레퍼런스와 함께 사용합니다. 원본 코드에 주석을 추가하거나 장비 프로그램을 변경한 산출물이 아닙니다.
 
-> 기준: `A3Drilling/master` · `1ae1e0ec14397888be6f3d084c575f7c210c34af`. 본 장은 해당 Commit의 소스를 정적으로 읽어 설명합니다. 정식 설비 빌드·장비 연결·가공을 실행한 결과가 아닙니다.
+> 기준: `A3Drilling/master` · `c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9`. 본 장은 해당 Commit의 소스를 정적으로 읽어 설명합니다. 정식 설비 빌드·장비 연결·가공을 실행한 결과가 아닙니다.
 
 
 | 장 | 설명 |
@@ -65,4 +80,4 @@ Level은 오차 크기의 표시 등급이고 측정 JUDGE와 다릅니다. 현�
 |---|---|
 | [10. Stage Glass Data·Product 필드 분리](10-stage-glass-data-and-product-fields.md) | WF600 44개 수신 항목·43개 Product 필드·PPID와 Recipe·두 판정·CSV·SIM 경계 |
 
-`334b359` → `0219666` 한 Commit을 추적했다. 기존 가공/Review 구조는 보존하고, Stage 수신→Monitor 생성→Product 사전/CSV→표시의 생산자와 소비자를 갱신했다. 이 문단은 당시 master Ver11.23.0의 검토 이력입니다. 현재20f는 Manual Inspection이 master에 포함되어 있으며 아래 현행 장을 우선합니다.
+`334b359` → `0219666` 한 Commit을 추적했다. 기존 가공/Review 구조는 보존하고, Stage 수신→Monitor 생성→Product 사전/CSV→표시의 생산자와 소비자를 갱신했다. 이 문단은 당시 master Ver11.23.0의 검토 이력입니다. 현재 c8 master에는 Manual Inspection이 포함되어 있으며 아래 현행 장을 우선합니다.

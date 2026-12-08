@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "a3-full-validator-run/1",
+  "exitCode": 0,
+  "passed": true,
+  "elapsedSeconds": 760.27,
+  "fullValidationExecutions": 1,
+  "report": "validation/doc-generator/static-validation.json",
+  "sameByteAlias": "validation/doc-generator/reference-validation.json",
+  "log": "validation/doc-generator/static-validation.log",
+  "equipmentBuild": "not run",
+  "equipmentExecution": "not run"
+}

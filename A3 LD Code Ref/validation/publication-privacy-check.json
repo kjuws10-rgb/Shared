@@ -1,7 +1,7 @@
 {
   "passed": true,
-  "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
-  "scannedSourceFiles": 719,
+  "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+  "scannedSourceFiles": 720,
   "highConfidenceFindings": [],
   "privateWorkspacePathOccurrencesInDocsJson": [],
   "patternScope": [
@@ -11,6 +11,6 @@
     "secret_config_value"
   ],
   "valuesPrinted": false,
-  "operationalData": "CSV/bak and Data JSON schema-only; full output validation and independent current Recipe header checks separate",
+  "operationalData": "Current source Config/Data/CSV/bak tracked counts are zero; external records not imported",
   "scope": "Bounded credential-pattern/source-metadata check; not exhaustive secret certification"
 }

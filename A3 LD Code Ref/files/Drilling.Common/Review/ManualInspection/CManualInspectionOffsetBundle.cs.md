@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
 | 원본 SHA256 | 8d5080ed5b55f6541ee5488e43cb416aee4d3a5da1c62aebb4318ef8fd6933b2 |
 | 파일 분류 | code |
 | 원본 크기/행 | 12,350 bytes / 189 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -120,7 +120,7 @@
 
 ### PropertyDeclaration `SchemaVersion` · L17–17
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L17-L17)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -135,7 +135,7 @@
 
 ### GetAccessorDeclaration `get_SchemaVersion` · L17–17
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L17-L17)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -150,7 +150,7 @@
 
 ### InitAccessorDeclaration `set_SchemaVersion` · L17–17
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L17-L17)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -171,7 +171,7 @@
 
 ### PropertyDeclaration `ProgramVersion` · L18–18
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L18-L18)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -186,7 +186,7 @@
 
 ### GetAccessorDeclaration `get_ProgramVersion` · L18–18
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L18-L18)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -201,7 +201,7 @@
 
 ### InitAccessorDeclaration `set_ProgramVersion` · L18–18
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L18-L18)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -222,7 +222,7 @@
 
 ### PropertyDeclaration `RecipeId` · L19–19
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L19-L19)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -237,7 +237,7 @@
 
 ### GetAccessorDeclaration `get_RecipeId` · L19–19
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L19-L19)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -252,7 +252,7 @@
 
 ### InitAccessorDeclaration `set_RecipeId` · L19–19
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L19-L19)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -273,7 +273,7 @@
 
 ### PropertyDeclaration `CoordinateSignature` · L20–20
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L20-L20)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -288,7 +288,7 @@
 
 ### GetAccessorDeclaration `get_CoordinateSignature` · L20–20
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L20-L20)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -303,7 +303,7 @@
 
 ### InitAccessorDeclaration `set_CoordinateSignature` · L20–20
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L20-L20)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -324,7 +324,7 @@
 
 ### PropertyDeclaration `ActiveOffsetFileName` · L21–21
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L21-L21)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -339,7 +339,7 @@
 
 ### GetAccessorDeclaration `get_ActiveOffsetFileName` · L21–21
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L21-L21)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -354,7 +354,7 @@
 
 ### InitAccessorDeclaration `set_ActiveOffsetFileName` · L21–21
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L21-L21)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -375,7 +375,7 @@
 
 ### PropertyDeclaration `ActiveOffsetContentSha256` · L22–22
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L22-L22)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -390,7 +390,7 @@
 
 ### GetAccessorDeclaration `get_ActiveOffsetContentSha256` · L22–22
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L22-L22)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -405,7 +405,7 @@
 
 ### InitAccessorDeclaration `set_ActiveOffsetContentSha256` · L22–22
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L22-L22)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -426,7 +426,7 @@
 
 ### PropertyDeclaration `ExportedAt` · L23–23
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L23-L23)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -441,7 +441,7 @@
 
 ### GetAccessorDeclaration `get_ExportedAt` · L23–23
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L23-L23)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -456,7 +456,7 @@
 
 ### InitAccessorDeclaration `set_ExportedAt` · L23–23
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L23-L23)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -477,7 +477,7 @@
 
 ### PropertyDeclaration `IsDraft` · L24–24
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L24-L24)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -492,7 +492,7 @@
 
 ### GetAccessorDeclaration `get_IsDraft` · L24–24
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L24-L24)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -507,7 +507,7 @@
 
 ### InitAccessorDeclaration `set_IsDraft` · L24–24
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L24-L24)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -528,7 +528,7 @@
 
 ### PropertyDeclaration `InitializeAllReviewRows` · L25–25
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L25-L25)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -543,7 +543,7 @@
 
 ### GetAccessorDeclaration `get_InitializeAllReviewRows` · L25–25
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L25-L25)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -558,7 +558,7 @@
 
 ### InitAccessorDeclaration `set_InitializeAllReviewRows` · L25–25
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L25-L25)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -579,7 +579,7 @@
 
 ### PropertyDeclaration `ReviewCoordinateSpace` · L26–26
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L26-L26)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -594,7 +594,7 @@
 
 ### GetAccessorDeclaration `get_ReviewCoordinateSpace` · L26–26
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L26-L26)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -609,7 +609,7 @@
 
 ### InitAccessorDeclaration `set_ReviewCoordinateSpace` · L26–26
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L26-L26)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -630,7 +630,7 @@
 
 ### PropertyDeclaration `ReviewUnit` · L27–27
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L27-L27)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -645,7 +645,7 @@
 
 ### GetAccessorDeclaration `get_ReviewUnit` · L27–27
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L27-L27)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -660,7 +660,7 @@
 
 ### InitAccessorDeclaration `set_ReviewUnit` · L27–27
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L27-L27)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -681,7 +681,7 @@
 
 ### PropertyDeclaration `FinalCoordinateSpace` · L28–28
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L28-L28)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -696,7 +696,7 @@
 
 ### GetAccessorDeclaration `get_FinalCoordinateSpace` · L28–28
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L28-L28)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -711,7 +711,7 @@
 
 ### InitAccessorDeclaration `set_FinalCoordinateSpace` · L28–28
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L28-L28)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -732,7 +732,7 @@
 
 ### PropertyDeclaration `FinalCoordinateUnit` · L29–29
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L29-L29)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -747,7 +747,7 @@
 
 ### GetAccessorDeclaration `get_FinalCoordinateUnit` · L29–29
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L29-L29)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -762,7 +762,7 @@
 
 ### InitAccessorDeclaration `set_FinalCoordinateUnit` · L29–29
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L29-L29)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -783,7 +783,7 @@
 
 ### PropertyDeclaration `ProtectedSnapshotPolicy` · L30–30
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L30-L30)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -798,7 +798,7 @@
 
 ### GetAccessorDeclaration `get_ProtectedSnapshotPolicy` · L30–30
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L30-L30)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -813,7 +813,7 @@
 
 ### InitAccessorDeclaration `set_ProtectedSnapshotPolicy` · L30–30
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L30-L30)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -834,7 +834,7 @@
 
 ### PropertyDeclaration `Points` · L31–31
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L31-L31)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -849,7 +849,7 @@
 
 ### GetAccessorDeclaration `get_Points` · L31–31
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L31-L31)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -864,7 +864,7 @@
 
 ### InitAccessorDeclaration `set_Points` · L31–31
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L31-L31)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -885,7 +885,7 @@
 
 ### PropertyDeclaration `ReviewRows` · L32–32
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L32-L32)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -900,7 +900,7 @@
 
 ### GetAccessorDeclaration `get_ReviewRows` · L32–32
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L32-L32)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -915,7 +915,7 @@
 
 ### InitAccessorDeclaration `set_ReviewRows` · L32–32
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L32-L32)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -936,7 +936,7 @@
 
 ### PropertyDeclaration `RetainedHistoricalRows` · L33–33
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L33-L33)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L33-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -951,7 +951,7 @@
 
 ### GetAccessorDeclaration `get_RetainedHistoricalRows` · L33–33
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L33-L33)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L33-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -966,7 +966,7 @@
 
 ### InitAccessorDeclaration `set_RetainedHistoricalRows` · L33–33
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L33-L33)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L33-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -987,7 +987,7 @@
 
 ### PropertyDeclaration `ProtectedParameters` · L34–34
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L34-L34)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1014,7 +1014,7 @@
 
 ### GetAccessorDeclaration `get_ProtectedParameters` · L34–34
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L34-L34)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1029,7 +1029,7 @@
 
 ### InitAccessorDeclaration `set_ProtectedParameters` · L34–34
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L34-L34)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1050,7 +1050,7 @@
 
 ### PropertyDeclaration `FinalCoordinates` · L35–35
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L35-L35)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L35-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1065,7 +1065,7 @@
 
 ### GetAccessorDeclaration `get_FinalCoordinates` · L35–35
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L35-L35)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L35-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1080,7 +1080,7 @@
 
 ### InitAccessorDeclaration `set_FinalCoordinates` · L35–35
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L35-L35)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L35-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1101,7 +1101,7 @@
 
 ### PropertyDeclaration `IsMeasurementOffsetInitialized` · L45–45
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L45-L45)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L45-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1122,7 +1122,7 @@
 
 ### GetAccessorDeclaration `get_IsMeasurementOffsetInitialized` · L45–45
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L45-L45)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L45-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1137,7 +1137,7 @@
 
 ### InitAccessorDeclaration `set_IsMeasurementOffsetInitialized` · L45–45
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L45-L45)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L45-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1158,7 +1158,7 @@
 
 ### PropertyDeclaration `MeasurementInitializedAt` · L46–46
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L46-L46)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L46-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1173,7 +1173,7 @@
 
 ### GetAccessorDeclaration `get_MeasurementInitializedAt` · L46–46
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L46-L46)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L46-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1188,7 +1188,7 @@
 
 ### InitAccessorDeclaration `set_MeasurementInitializedAt` · L46–46
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L46-L46)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L46-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1209,7 +1209,7 @@
 
 ### PropertyDeclaration `IsMeasurementOffsetInitialized` · L53–53
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L53-L53)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L53-L53)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1224,7 +1224,7 @@
 
 ### GetAccessorDeclaration `get_IsMeasurementOffsetInitialized` · L53–53
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L53-L53)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L53-L53)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1239,7 +1239,7 @@
 
 ### InitAccessorDeclaration `set_IsMeasurementOffsetInitialized` · L53–53
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L53-L53)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L53-L53)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1260,7 +1260,7 @@
 
 ### PropertyDeclaration `MeasurementInitializedAt` · L54–54
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L54-L54)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L54-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1275,7 +1275,7 @@
 
 ### GetAccessorDeclaration `get_MeasurementInitializedAt` · L54–54
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L54-L54)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L54-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1290,7 +1290,7 @@
 
 ### InitAccessorDeclaration `set_MeasurementInitializedAt` · L54–54
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L54-L54)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L54-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1311,7 +1311,7 @@
 
 ### FieldDeclaration `Schema` · L76–76
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L76-L76)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1332,7 +1332,7 @@
 
 ### FieldDeclaration `LegacySchema` · L77–77
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L77-L77)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1353,7 +1353,7 @@
 
 ### FieldDeclaration `ProgramVersion` · L78–78
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L78-L78)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1374,7 +1374,7 @@
 
 ### FieldDeclaration `ReferenceOnly` · L79–79
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L79-L79)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1395,7 +1395,7 @@
 
 ### FieldDeclaration `JsonOptions` · L80–84
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:80–84](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L80-L84)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:80–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L80-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1426,7 +1426,7 @@
 
 ### FieldDeclaration `ProtectedGlobalKeys` · L85–92
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:85–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L85-L92)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:85–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L85-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1454,7 +1454,7 @@
 
 ### MethodDeclaration `IsProtectedParameter` · L93–100
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:93–100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L93-L100)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:93–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L93-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1473,8 +1473,8 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L156-L156) | IsProtectedParameter | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1210–1210](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1210-L1210) | CManualInspectionOffsetBundle.IsProtectedParameter | False |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L156-L156) | IsProtectedParameter | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1210–1210](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1210-L1210) | CManualInspectionOffsetBundle.IsProtectedParameter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1514,7 +1514,7 @@ flowchart TD
 
 ### MethodDeclaration `Serialize` · L102–106
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:102–106](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L102-L106)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:102–106](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L102-L106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1533,13 +1533,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1219–1219](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1219-L1219) | CManualInspectionOffsetBundle.Serialize | False |
-| [tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L85-L85) | CManualInspectionOffsetBundle.Serialize | False |
-| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L62-L62) | CManualInspectionOffsetBundle.Serialize | False |
-| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L78-L78) | CManualInspectionOffsetBundle.Serialize | False |
-| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L90-L90) | CManualInspectionOffsetBundle.Serialize | False |
-| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L110-L110) | CManualInspectionOffsetBundle.Serialize | False |
-| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L115-L115) | CManualInspectionOffsetBundle.Serialize | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1219–1219](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1219-L1219) | CManualInspectionOffsetBundle.Serialize | False |
+| [tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L85-L85) | CManualInspectionOffsetBundle.Serialize | False |
+| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L62-L62) | CManualInspectionOffsetBundle.Serialize | False |
+| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L78-L78) | CManualInspectionOffsetBundle.Serialize | False |
+| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L90-L90) | CManualInspectionOffsetBundle.Serialize | False |
+| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L110-L110) | CManualInspectionOffsetBundle.Serialize | False |
+| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L115-L115) | CManualInspectionOffsetBundle.Serialize | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1561,7 +1561,7 @@ flowchart TD
 
 ### MethodDeclaration `Deserialize` · L108–116
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:108–116](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L108-L116)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:108–116](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L108-L116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1580,18 +1580,18 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1237–1237](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1237-L1237) | CManualInspectionOffsetBundle.Deserialize | False |
-| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L70-L70) | CManualInspectionOffsetBundle.Deserialize | False |
-| [tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs#L54-L54) | CManualInspectionOffsetBundle.Deserialize | False |
-| [tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs#L65-L65) | CManualInspectionOffsetBundle.Deserialize | False |
-| [tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L23-L23) | CManualInspectionOffsetBundle.Deserialize | False |
-| [tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L87-L87) | CManualInspectionOffsetBundle.Deserialize | False |
-| [tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L96-L96) | CManualInspectionOffsetBundle.Deserialize | False |
-| [tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L111-L111) | CManualInspectionOffsetBundle.Deserialize | False |
-| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L24-L24) | CManualInspectionOffsetBundle.Deserialize | False |
-| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L30-L30) | CManualInspectionOffsetBundle.Deserialize | False |
-| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L44-L44) | CManualInspectionOffsetBundle.Deserialize | False |
-| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L80-L80) | CManualInspectionOffsetBundle.Deserialize | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1237–1237](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1237-L1237) | CManualInspectionOffsetBundle.Deserialize | False |
+| [tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L70-L70) | CManualInspectionOffsetBundle.Deserialize | False |
+| [tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs#L54-L54) | CManualInspectionOffsetBundle.Deserialize | False |
+| [tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs#L65-L65) | CManualInspectionOffsetBundle.Deserialize | False |
+| [tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L23-L23) | CManualInspectionOffsetBundle.Deserialize | False |
+| [tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L87-L87) | CManualInspectionOffsetBundle.Deserialize | False |
+| [tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L96-L96) | CManualInspectionOffsetBundle.Deserialize | False |
+| [tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L111-L111) | CManualInspectionOffsetBundle.Deserialize | False |
+| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L24-L24) | CManualInspectionOffsetBundle.Deserialize | False |
+| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L30-L30) | CManualInspectionOffsetBundle.Deserialize | False |
+| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L44-L44) | CManualInspectionOffsetBundle.Deserialize | False |
+| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L80-L80) | CManualInspectionOffsetBundle.Deserialize | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1623,7 +1623,7 @@ flowchart TD
 
 ### MethodDeclaration `Validate` · L118–170
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:118–170](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L118-L170)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:118–170](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L118-L170)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1642,10 +1642,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L104-L104) | Validate | False |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L114-L114) | Validate | False |
-| [tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L92-L92) | CManualInspectionOffsetBundle.Validate | False |
-| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L74-L74) | CManualInspectionOffsetBundle.Validate | False |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L104-L104) | Validate | False |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L114-L114) | Validate | False |
+| [tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L92-L92) | CManualInspectionOffsetBundle.Validate | False |
+| [tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L74-L74) | CManualInspectionOffsetBundle.Validate | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1805,7 +1805,7 @@ flowchart TD
 
 ### MethodDeclaration `RowKey` · L172–172
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L172-L172)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L172-L172)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1825,15 +1825,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L136-L136) | RowKey | False |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L143-L143) | RowKey | False |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L145-L145) | RowKey | False |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L153-L153) | RowKey | False |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L153-L153) | RowKey | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1241–1241](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1241-L1241) | CManualInspectionOffsetBundle.RowKey | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1242–1243](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1242-L1243) | CManualInspectionOffsetBundle.RowKey | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1273–1273](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1273-L1273) | CManualInspectionOffsetBundle.RowKey | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1280–1281](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1280-L1281) | CManualInspectionOffsetBundle.RowKey | False |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L136-L136) | RowKey | False |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L143-L143) | RowKey | False |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L145-L145) | RowKey | False |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L153-L153) | RowKey | False |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L153-L153) | RowKey | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1241–1241](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1241-L1241) | CManualInspectionOffsetBundle.RowKey | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1242–1243](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1242-L1243) | CManualInspectionOffsetBundle.RowKey | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1273–1273](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1273-L1273) | CManualInspectionOffsetBundle.RowKey | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1280–1281](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1280-L1281) | CManualInspectionOffsetBundle.RowKey | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1853,7 +1853,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidShot` · L173–174
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:173–174](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L173-L174)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:173–174](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L173-L174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1872,9 +1872,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L133-L133) | ValidShot | False |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L142-L142) | ValidShot | False |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L150-L150) | ValidShot | False |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L133-L133) | ValidShot | False |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L142-L142) | ValidShot | False |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L150-L150) | ValidShot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1900,7 +1900,7 @@ flowchart TD
 
 ### MethodDeclaration `Finite` · L175–175
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L175-L175)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L175-L175)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1919,10 +1919,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L133-L133) | Finite | False |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L142-L142) | Finite | False |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L150-L150) | Finite | False |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:162–167](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L162-L167) | Finite | False |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L133-L133) | Finite | False |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L142-L142) | Finite | False |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L150-L150) | Finite | False |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:162–167](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L162-L167) | Finite | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1940,7 +1940,7 @@ flowchart TD
 
 ### MethodDeclaration `CheckUniqueProperties` · L176–188
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:176–188](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L176-L188)
+[Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:176–188](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L176-L188)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1959,9 +1959,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L111-L111) | CheckUniqueProperties | False |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:184–184](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L184-L184) | CheckUniqueProperties | False |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L187-L187) | CheckUniqueProperties | False |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L111-L111) | CheckUniqueProperties | False |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:184–184](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L184-L184) | CheckUniqueProperties | False |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L187-L187) | CheckUniqueProperties | False |
 
 호출하는 대상과 해석 범위:
 

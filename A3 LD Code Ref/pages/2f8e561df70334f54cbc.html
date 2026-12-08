@@ -1,80 +1,73 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.Common/Interface/Serial/CPowerMeter.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.Common/Interface/Serial/CPowerMeter.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs">Git 원본</a></p><h1>Drilling.Common/Interface/Serial/CPowerMeter.cs</h1>
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.Common/Interface/Serial/CPowerMeter.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.Common/Interface/Serial/CPowerMeter.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs">Git 원본</a></p><h1>Drilling.Common/Interface/Serial/CPowerMeter.cs</h1>
 <table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
-<tr><td>원본 Commit</td><td>1ae1e0ec14397888be6f3d084c575f7c210c34af</td></tr>
-<tr><td>원본 SHA256</td><td>ae319b41165e250d08a037360e203f7d84c6c6912f19c6a72dfb8157356d9077</td></tr>
+<tr><td>원본 Commit</td><td>c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9</td></tr>
+<tr><td>원본 SHA256</td><td>216686ff7781406df15e78760fa99c476b3224135175c866c367b71afbcfab21</td></tr>
 <tr><td>파일 분류</td><td>code</td></tr>
-<tr><td>원본 크기/행</td><td>13,076 bytes / 361 physical lines</td></tr>
+<tr><td>원본 크기/행</td><td>17,474 bytes / 443 physical lines</td></tr>
 <tr><td>인코딩</td><td>utf-8-sig</td></tr>
 <tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
-<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs">고정 Commit 원본</a></td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs">고정 Commit 원본</a></td></tr>
 </tbody></table>
 <h2>파일의 역할과 읽는 순서</h2>
 <p>외부 통신과 장치 인터페이스를 연결합니다. 요청 생성·전송·수신·장치 실행을 같은 의미로 합치지 않습니다.</p>
 <p><img alt="파일 관계도" src="../diagrams/files/2f8e561df70334f54cbc.svg"></p>
 <h2>네임스페이스·타입·상속</h2>
 <table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
-<tr><td>CPowerMeter</td><td>ClassDeclaration</td><td>13–338</td><td>CPowerMeter: CSerialComm(data, option)</td></tr>
-<tr><td>EN_POWER_METER_COMMAND</td><td>EnumDeclaration</td><td>340–352</td><td>EN_POWER_METER_COMMAND</td></tr>
-<tr><td>EN_POWER_METER_ERROR</td><td>EnumDeclaration</td><td>354–361</td><td>EN_POWER_METER_ERROR</td></tr>
+<tr><td>CPowerMeter</td><td>ClassDeclaration</td><td>13–420</td><td>CPowerMeter: CSerialComm(data, option)</td></tr>
+<tr><td>EN_POWER_METER_COMMAND</td><td>EnumDeclaration</td><td>422–434</td><td>EN_POWER_METER_COMMAND</td></tr>
+<tr><td>EN_POWER_METER_ERROR</td><td>EnumDeclaration</td><td>436–443</td><td>EN_POWER_METER_ERROR</td></tr>
 </tbody></table>
 <h2>멤버 빠른 목록</h2>
 <table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
-<tr><td>ResponseTimeoutThreshold</td><td>FieldDeclaration</td><td>L17–17</td><td>int Drilling.Common.Interface.CPowerMeter.ResponseTimeoutThreshold</td></tr>
-<tr><td>ResponsePollIntervalMs</td><td>FieldDeclaration</td><td>L18–18</td><td>int Drilling.Common.Interface.CPowerMeter.ResponsePollIntervalMs</td></tr>
-<tr><td>_consecutiveResponseTimeouts</td><td>FieldDeclaration</td><td>L19–19</td><td>int Drilling.Common.Interface.CPowerMeter._consecutiveResponseTimeouts</td></tr>
-<tr><td>CommandNewLine</td><td>PropertyDeclaration</td><td>L20–26</td><td>string Drilling.Common.Interface.CPowerMeter.CommandNewLine</td></tr>
-<tr><td>get_CommandNewLine</td><td>GetAccessorDeclaration</td><td>L22–25</td><td>string Drilling.Common.Interface.CPowerMeter.CommandNewLine.get</td></tr>
-<tr><td>FormatCommand</td><td>MethodDeclaration</td><td>L28–31</td><td>string Drilling.Common.Interface.CPowerMeter.FormatCommand(string)</td></tr>
-<tr><td>ConfigureSerialPort</td><td>MethodDeclaration</td><td>L33–36</td><td>void Drilling.Common.Interface.CPowerMeter.ConfigureSerialPort(SerialPort)</td></tr>
-<tr><td>Execute</td><td>MethodDeclaration</td><td>L38–130</td><td>System.Threading.Tasks.Task&lt;string&gt; Drilling.Common.Interface.CPowerMeter.Execute(string, System.Threading.CancellationToken)</td></tr>
-<tr><td>ReadResponse</td><td>MethodDeclaration</td><td>L132–172</td><td>string Drilling.Common.Interface.CPowerMeter.ReadResponse()</td></tr>
-<tr><td>IsNoResponseCommand</td><td>MethodDeclaration</td><td>L174–177</td><td>bool Drilling.Common.Interface.CPowerMeter.IsNoResponseCommand(string)</td></tr>
-<tr><td>Build</td><td>MethodDeclaration</td><td>L179–194</td><td>string Drilling.Common.Interface.CPowerMeter.Build(Drilling.Common.Interface.EN_POWER_METER_COMMAND, double)</td></tr>
-<tr><td>IsSuccessResponse</td><td>MethodDeclaration</td><td>L196–199</td><td>bool Drilling.Common.Interface.CPowerMeter.IsSuccessResponse(string)</td></tr>
-<tr><td>Apply</td><td>MethodDeclaration</td><td>L201–255</td><td>Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CPowerMeter.Apply(Drilling.Common.Interface.EN_POWER_METER_COMMAND, double, string, Drilling.Common.Managers.ST_POWER_METER_STATUS, bool, double?)</td></tr>
-<tr><td>ApplyPowerValue</td><td>MethodDeclaration</td><td>L257–272</td><td>Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CPowerMeter.ApplyPowerValue(Drilling.Common.Managers.ST_POWER_METER_STATUS, double)</td></tr>
-<tr><td>ApplyBeamPosition</td><td>MethodDeclaration</td><td>L274–287</td><td>Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CPowerMeter.ApplyBeamPosition(Drilling.Common.Managers.ST_POWER_METER_STATUS, string)</td></tr>
-<tr><td>CreateSimulationResponse</td><td>MethodDeclaration</td><td>L289–302</td><td>string Drilling.Common.Interface.CPowerMeter.CreateSimulationResponse(Drilling.Common.Interface.EN_POWER_METER_COMMAND, double, Drilling.Common.Managers.ST_POWER_METER_STATUS, double?)</td></tr>
-<tr><td>ReadWaveLengthNm</td><td>MethodDeclaration</td><td>L304–308</td><td>double Drilling.Common.Interface.CPowerMeter.ReadWaveLengthNm(string)</td></tr>
-<tr><td>ToMeter</td><td>MethodDeclaration</td><td>L310–313</td><td>double Drilling.Common.Interface.CPowerMeter.ToMeter(double)</td></tr>
-<tr><td>TryReadPower</td><td>MethodDeclaration</td><td>L315–320</td><td>bool Drilling.Common.Interface.CPowerMeter.TryReadPower(string, out double)</td></tr>
-<tr><td>ReadDouble</td><td>MethodDeclaration</td><td>L322–326</td><td>double Drilling.Common.Interface.CPowerMeter.ReadDouble(string)</td></tr>
-<tr><td>ReadLeadingNumber</td><td>MethodDeclaration</td><td>L328–337</td><td>string Drilling.Common.Interface.CPowerMeter.ReadLeadingNumber(string)</td></tr>
-<tr><td>MatchesChar</td><td>LocalFunctionStatement</td><td>L330–333</td><td>bool MatchesChar(char)</td></tr>
-<tr><td>ReadPower</td><td>EnumMemberDeclaration</td><td>L342–342</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.ReadPower</td></tr>
-<tr><td>QueryHardwareDescription</td><td>EnumMemberDeclaration</td><td>L343–343</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.QueryHardwareDescription</td></tr>
-<tr><td>QuerySerialNumber</td><td>EnumMemberDeclaration</td><td>L344–344</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.QuerySerialNumber</td></tr>
-<tr><td>QueryWaveLength</td><td>EnumMemberDeclaration</td><td>L345–345</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.QueryWaveLength</td></tr>
-<tr><td>SetWaveLength</td><td>EnumMemberDeclaration</td><td>L346–346</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.SetWaveLength</td></tr>
-<tr><td>QueryBeamPosition</td><td>EnumMemberDeclaration</td><td>L347–347</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.QueryBeamPosition</td></tr>
-<tr><td>StartStreaming</td><td>EnumMemberDeclaration</td><td>L348–348</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.StartStreaming</td></tr>
-<tr><td>StopStreaming</td><td>EnumMemberDeclaration</td><td>L349–349</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.StopStreaming</td></tr>
-<tr><td>Reset</td><td>EnumMemberDeclaration</td><td>L350–350</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.Reset</td></tr>
-<tr><td>Refresh</td><td>EnumMemberDeclaration</td><td>L351–351</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.Refresh</td></tr>
-<tr><td>Ok</td><td>EnumMemberDeclaration</td><td>L356–356</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.Ok</td></tr>
-<tr><td>Error</td><td>EnumMemberDeclaration</td><td>L357–357</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.Error</td></tr>
-<tr><td>Timeout</td><td>EnumMemberDeclaration</td><td>L358–358</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.Timeout</td></tr>
-<tr><td>InvalidResponse</td><td>EnumMemberDeclaration</td><td>L359–359</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.InvalidResponse</td></tr>
-<tr><td>NotSupported</td><td>EnumMemberDeclaration</td><td>L360–360</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.NotSupported</td></tr>
+<tr><td>ResponsePollIntervalMs</td><td>FieldDeclaration</td><td>L17–17</td><td>int Drilling.Common.Interface.CPowerMeter.ResponsePollIntervalMs</td></tr>
+<tr><td>MaxResponseLength</td><td>FieldDeclaration</td><td>L18–18</td><td>int Drilling.Common.Interface.CPowerMeter.MaxResponseLength</td></tr>
+<tr><td>DiagnosticTailLength</td><td>FieldDeclaration</td><td>L19–19</td><td>int Drilling.Common.Interface.CPowerMeter.DiagnosticTailLength</td></tr>
+<tr><td>MaxReadAttempts</td><td>FieldDeclaration</td><td>L20–20</td><td>int Drilling.Common.Interface.CPowerMeter.MaxReadAttempts</td></tr>
+<tr><td>_responseRecoveryRequired</td><td>FieldDeclaration</td><td>L21–21</td><td>bool Drilling.Common.Interface.CPowerMeter._responseRecoveryRequired</td></tr>
+<tr><td>CommandNewLine</td><td>PropertyDeclaration</td><td>L22–28</td><td>string Drilling.Common.Interface.CPowerMeter.CommandNewLine</td></tr>
+<tr><td>get_CommandNewLine</td><td>GetAccessorDeclaration</td><td>L24–27</td><td>string Drilling.Common.Interface.CPowerMeter.CommandNewLine.get</td></tr>
+<tr><td>FormatCommand</td><td>MethodDeclaration</td><td>L30–33</td><td>string Drilling.Common.Interface.CPowerMeter.FormatCommand(string)</td></tr>
+<tr><td>ConfigureSerialPort</td><td>MethodDeclaration</td><td>L35–38</td><td>void Drilling.Common.Interface.CPowerMeter.ConfigureSerialPort(SerialPort)</td></tr>
+<tr><td>Execute</td><td>MethodDeclaration</td><td>L40–85</td><td>System.Threading.Tasks.Task&lt;string&gt; Drilling.Common.Interface.CPowerMeter.Execute(string, System.Threading.CancellationToken)</td></tr>
+<tr><td>ExecuteWithReceiveRetry</td><td>MethodDeclaration</td><td>L87–137</td><td>System.Threading.Tasks.Task&lt;string&gt; Drilling.Common.Interface.CPowerMeter.ExecuteWithReceiveRetry(string, System.Func&lt;System.Threading.CancellationToken, System.Threading.Tasks.Task&lt;(string Response, string? Error)&gt;&gt;, System.Func&lt;System.Threading.CancellationToken, System.Threading.Tasks.Task&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>ReadResponse</td><td>MethodDeclaration</td><td>L139–165</td><td>(string Response, string? Error) Drilling.Common.Interface.CPowerMeter.ReadResponse(System.Threading.CancellationToken)</td></tr>
+<tr><td>ReadNextByte</td><td>LocalFunctionStatement</td><td>L143–162</td><td>int ReadNextByte()</td></tr>
+<tr><td>ReadResponseFrame</td><td>MethodDeclaration</td><td>L167–257</td><td>(string Response, string? Error) Drilling.Common.Interface.CPowerMeter.ReadResponseFrame(System.Func&lt;int&gt;)</td></tr>
+<tr><td>Fail</td><td>LocalFunctionStatement</td><td>L176–184</td><td>(string Response, string Error) Fail(string)</td></tr>
+<tr><td>IsNoResponseCommand</td><td>MethodDeclaration</td><td>L259–262</td><td>bool Drilling.Common.Interface.CPowerMeter.IsNoResponseCommand(string)</td></tr>
+<tr><td>Build</td><td>MethodDeclaration</td><td>L264–279</td><td>string Drilling.Common.Interface.CPowerMeter.Build(Drilling.Common.Interface.EN_POWER_METER_COMMAND, double)</td></tr>
+<tr><td>IsSuccessResponse</td><td>MethodDeclaration</td><td>L281–284</td><td>bool Drilling.Common.Interface.CPowerMeter.IsSuccessResponse(string)</td></tr>
+<tr><td>Apply</td><td>MethodDeclaration</td><td>L286–334</td><td>Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CPowerMeter.Apply(Drilling.Common.Interface.EN_POWER_METER_COMMAND, double, string, Drilling.Common.Managers.ST_POWER_METER_STATUS, bool, double?)</td></tr>
+<tr><td>ApplyPowerValue</td><td>MethodDeclaration</td><td>L336–352</td><td>Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CPowerMeter.ApplyPowerValue(Drilling.Common.Managers.ST_POWER_METER_STATUS, double)</td></tr>
+<tr><td>IsIdentityReply</td><td>MethodDeclaration</td><td>L354–356</td><td>bool Drilling.Common.Interface.CPowerMeter.IsIdentityReply(string)</td></tr>
+<tr><td>ApplyBeamPosition</td><td>MethodDeclaration</td><td>L358–371</td><td>Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CPowerMeter.ApplyBeamPosition(Drilling.Common.Managers.ST_POWER_METER_STATUS, string)</td></tr>
+<tr><td>CreateSimulationResponse</td><td>MethodDeclaration</td><td>L373–386</td><td>string Drilling.Common.Interface.CPowerMeter.CreateSimulationResponse(Drilling.Common.Interface.EN_POWER_METER_COMMAND, double, Drilling.Common.Managers.ST_POWER_METER_STATUS, double?)</td></tr>
+<tr><td>ReadWaveLengthNm</td><td>MethodDeclaration</td><td>L388–392</td><td>double Drilling.Common.Interface.CPowerMeter.ReadWaveLengthNm(string)</td></tr>
+<tr><td>ToMeter</td><td>MethodDeclaration</td><td>L394–397</td><td>double Drilling.Common.Interface.CPowerMeter.ToMeter(double)</td></tr>
+<tr><td>TryReadPower</td><td>MethodDeclaration</td><td>L399–402</td><td>bool Drilling.Common.Interface.CPowerMeter.TryReadPower(string, out double)</td></tr>
+<tr><td>ReadDouble</td><td>MethodDeclaration</td><td>L404–408</td><td>double Drilling.Common.Interface.CPowerMeter.ReadDouble(string)</td></tr>
+<tr><td>ReadLeadingNumber</td><td>MethodDeclaration</td><td>L410–419</td><td>string Drilling.Common.Interface.CPowerMeter.ReadLeadingNumber(string)</td></tr>
+<tr><td>MatchesChar</td><td>LocalFunctionStatement</td><td>L412–415</td><td>bool MatchesChar(char)</td></tr>
+<tr><td>ReadPower</td><td>EnumMemberDeclaration</td><td>L424–424</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.ReadPower</td></tr>
+<tr><td>QueryHardwareDescription</td><td>EnumMemberDeclaration</td><td>L425–425</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.QueryHardwareDescription</td></tr>
+<tr><td>QuerySerialNumber</td><td>EnumMemberDeclaration</td><td>L426–426</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.QuerySerialNumber</td></tr>
+<tr><td>QueryWaveLength</td><td>EnumMemberDeclaration</td><td>L427–427</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.QueryWaveLength</td></tr>
+<tr><td>SetWaveLength</td><td>EnumMemberDeclaration</td><td>L428–428</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.SetWaveLength</td></tr>
+<tr><td>QueryBeamPosition</td><td>EnumMemberDeclaration</td><td>L429–429</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.QueryBeamPosition</td></tr>
+<tr><td>StartStreaming</td><td>EnumMemberDeclaration</td><td>L430–430</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.StartStreaming</td></tr>
+<tr><td>StopStreaming</td><td>EnumMemberDeclaration</td><td>L431–431</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.StopStreaming</td></tr>
+<tr><td>Reset</td><td>EnumMemberDeclaration</td><td>L432–432</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.Reset</td></tr>
+<tr><td>Refresh</td><td>EnumMemberDeclaration</td><td>L433–433</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.Refresh</td></tr>
+<tr><td>Ok</td><td>EnumMemberDeclaration</td><td>L438–438</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.Ok</td></tr>
+<tr><td>Error</td><td>EnumMemberDeclaration</td><td>L439–439</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.Error</td></tr>
+<tr><td>Timeout</td><td>EnumMemberDeclaration</td><td>L440–440</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.Timeout</td></tr>
+<tr><td>InvalidResponse</td><td>EnumMemberDeclaration</td><td>L441–441</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.InvalidResponse</td></tr>
+<tr><td>NotSupported</td><td>EnumMemberDeclaration</td><td>L442–442</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.NotSupported</td></tr>
 </tbody></table>
 <h2>멤버별 상세 계약·호출·처리 해설</h2>
-<h3 id="L17">FieldDeclaration <code>ResponseTimeoutThreshold</code> · L17–17</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L17-L17">Drilling.Common/Interface/Serial/CPowerMeter.cs:17–17</a></p>
-<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
-<tr><td>서명</td><td>int Drilling.Common.Interface.CPowerMeter.ResponseTimeoutThreshold</td></tr>
-<tr><td>접근/수식자</td><td>Private / private, const</td></tr>
-<tr><td>반환/값 타입</td><td>int</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:325:ClassDeclaration</td></tr>
-</tbody></table>
-<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
-<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
-<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>17</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: ResponseTimeoutThreshold = 3</td></tr>
-</tbody></table>
-<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L18">FieldDeclaration <code>ResponsePollIntervalMs</code> · L18–18</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L18-L18">Drilling.Common/Interface/Serial/CPowerMeter.cs:18–18</a></p>
+<h3 id="L17">FieldDeclaration <code>ResponsePollIntervalMs</code> · L17–17</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L17-L17">Drilling.Common/Interface/Serial/CPowerMeter.cs:17–17</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.Common.Interface.CPowerMeter.ResponsePollIntervalMs</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, const</td></tr>
@@ -84,21 +77,63 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>18</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: ResponsePollIntervalMs = 10</td></tr>
+<tr><td>17</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: ResponsePollIntervalMs = 10</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L19">FieldDeclaration <code>_consecutiveResponseTimeouts</code> · L19–19</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L19-L19">Drilling.Common/Interface/Serial/CPowerMeter.cs:19–19</a></p>
+<h3 id="L18">FieldDeclaration <code>MaxResponseLength</code> · L18–18</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L18-L18">Drilling.Common/Interface/Serial/CPowerMeter.cs:18–18</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
-<tr><td>서명</td><td>int Drilling.Common.Interface.CPowerMeter._consecutiveResponseTimeouts</td></tr>
-<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>서명</td><td>int Drilling.Common.Interface.CPowerMeter.MaxResponseLength</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, const</td></tr>
 <tr><td>반환/값 타입</td><td>int</td></tr>
 <tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:325:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>18</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: MaxResponseLength = 512</td></tr>
+</tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L20">PropertyDeclaration <code>CommandNewLine</code> · L20–26</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L20-L26">Drilling.Common/Interface/Serial/CPowerMeter.cs:20–26</a></p>
+<h3 id="L19">FieldDeclaration <code>DiagnosticTailLength</code> · L19–19</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L19-L19">Drilling.Common/Interface/Serial/CPowerMeter.cs:19–19</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>int Drilling.Common.Interface.CPowerMeter.DiagnosticTailLength</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, const</td></tr>
+<tr><td>반환/값 타입</td><td>int</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:325:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>19</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: DiagnosticTailLength = 32</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L20">FieldDeclaration <code>MaxReadAttempts</code> · L20–20</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L20-L20">Drilling.Common/Interface/Serial/CPowerMeter.cs:20–20</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>int Drilling.Common.Interface.CPowerMeter.MaxReadAttempts</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, const</td></tr>
+<tr><td>반환/값 타입</td><td>int</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:325:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>20</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: MaxReadAttempts = 3</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L21">FieldDeclaration <code>_responseRecoveryRequired</code> · L21–21</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L21-L21">Drilling.Common/Interface/Serial/CPowerMeter.cs:21–21</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Interface.CPowerMeter._responseRecoveryRequired</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:325:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L22">PropertyDeclaration <code>CommandNewLine</code> · L22–28</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L22-L28">Drilling.Common/Interface/Serial/CPowerMeter.cs:22–28</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Interface.CPowerMeter.CommandNewLine</td></tr>
 <tr><td>접근/수식자</td><td>Protected / protected, override</td></tr>
@@ -107,8 +142,8 @@
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L22">GetAccessorDeclaration <code>get_CommandNewLine</code> · L22–25</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L22-L25">Drilling.Common/Interface/Serial/CPowerMeter.cs:22–25</a></p>
+<h3 id="L24">GetAccessorDeclaration <code>get_CommandNewLine</code> · L24–27</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L24-L27">Drilling.Common/Interface/Serial/CPowerMeter.cs:24–27</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Interface.CPowerMeter.CommandNewLine.get</td></tr>
 <tr><td>접근/수식자</td><td>Protected / get</td></tr>
@@ -118,11 +153,11 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>24</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return &quot;\r&quot;;</td></tr>
+<tr><td>26</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return &quot;\r&quot;;</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L28">MethodDeclaration <code>FormatCommand</code> · L28–31</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L28-L31">Drilling.Common/Interface/Serial/CPowerMeter.cs:28–31</a></p>
+<h3 id="L30">MethodDeclaration <code>FormatCommand</code> · L30–33</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L30-L33">Drilling.Common/Interface/Serial/CPowerMeter.cs:30–33</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Interface.CPowerMeter.FormatCommand(string)</td></tr>
 <tr><td>접근/수식자</td><td>Protected / protected, override</td></tr>
@@ -135,20 +170,20 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L53-L53">Drilling.Common/Interface/Serial/CPowerMeter.cs:53–53</a></td><td>FormatCommand</td><td>True</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L55-L55">Drilling.Common/Interface/Serial/CPowerMeter.cs:55–55</a></td><td>FormatCommand</td><td>True</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>30</td><td>function.Trim</td><td>resolved</td><td>string string.Trim()</td></tr>
+<tr><td>32</td><td>function.Trim</td><td>resolved</td><td>string string.Trim()</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: function.Trim()</td></tr>
-<tr><td>30</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return function.Trim();</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: function.Trim()</td></tr>
+<tr><td>32</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return function.Trim();</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L33">MethodDeclaration <code>ConfigureSerialPort</code> · L33–36</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L33-L36">Drilling.Common/Interface/Serial/CPowerMeter.cs:33–36</a></p>
+<h3 id="L35">MethodDeclaration <code>ConfigureSerialPort</code> · L35–38</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L35-L38">Drilling.Common/Interface/Serial/CPowerMeter.cs:35–38</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Interface.CPowerMeter.ConfigureSerialPort(SerialPort)</td></tr>
 <tr><td>접근/수식자</td><td>Protected / protected, override</td></tr>
@@ -162,11 +197,11 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>35</td><td>assignment</td><td>값을 대상에 대입합니다: serialPort.RtsEnable = true</td></tr>
+<tr><td>37</td><td>assignment</td><td>값을 대상에 대입합니다: serialPort.RtsEnable = true</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L38">MethodDeclaration <code>Execute</code> · L38–130</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L38-L130">Drilling.Common/Interface/Serial/CPowerMeter.cs:38–130</a></p>
+<h3 id="L40">MethodDeclaration <code>Execute</code> · L40–85</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L40-L85">Drilling.Common/Interface/Serial/CPowerMeter.cs:40–85</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task&lt;string&gt; Drilling.Common.Interface.CPowerMeter.Execute(string, System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, override, async</td></tr>
@@ -181,204 +216,428 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>40</td><td>SerialLock.WaitAsync</td><td>resolved</td><td>System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken)</td></tr>
-<tr><td>45</td><td>Connect</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task Drilling.Common.Interface.CSerialComm.Connect(System.Threading.CancellationToken) · Drilling.Common/Interface/Serial/CSerialComm.cs:32</td></tr>
-<tr><td>53</td><td>FormatCommand</td><td>resolved · 동적 구현 선택 가능</td><td>string Drilling.Common.Interface.CPowerMeter.FormatCommand(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:28</td></tr>
-<tr><td>56</td><td>SerialPort.DiscardInBuffer</td><td>unresolved</td><td>None</td></tr>
-<tr><td>57</td><td>SerialPort.Write</td><td>unresolved</td><td>None</td></tr>
-<tr><td>58</td><td>IsNoResponseCommand</td><td>resolved</td><td>bool Drilling.Common.Interface.CPowerMeter.IsNoResponseCommand(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:174</td></tr>
-<tr><td>62</td><td>SetState</td><td>resolved</td><td>void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114</td></tr>
-<tr><td>66</td><td>Task.Run</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;string&gt; System.Threading.Tasks.Task.Run&lt;string&gt;(System.Func&lt;string&gt;, System.Threading.CancellationToken)</td></tr>
-<tr><td>67</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
-<tr><td>73</td><td>CloseSerialPort</td><td>resolved</td><td>void Drilling.Common.Interface.CSerialComm.CloseSerialPort() · Drilling.Common/Interface/Serial/CSerialComm.cs:363</td></tr>
-<tr><td>74</td><td>SetError</td><td>resolved</td><td>void Drilling.Common.Interface.CSerialComm.SetError(string) · Drilling.Common/Interface/Serial/CSerialComm.cs:199</td></tr>
-<tr><td>82</td><td>SetState</td><td>resolved</td><td>void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114</td></tr>
-<tr><td>90</td><td>.ReadExisting().Trim</td><td>unresolved</td><td>None</td></tr>
-<tr><td>90</td><td>.ReadExisting</td><td>unresolved</td><td>None</td></tr>
-<tr><td>94</td><td>CloseSerialPort</td><td>resolved</td><td>void Drilling.Common.Interface.CSerialComm.CloseSerialPort() · Drilling.Common/Interface/Serial/CSerialComm.cs:363</td></tr>
-<tr><td>95</td><td>SetError</td><td>resolved</td><td>void Drilling.Common.Interface.CSerialComm.SetError(System.Exception) · Drilling.Common/Interface/Serial/CSerialComm.cs:192</td></tr>
-<tr><td>99</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
-<tr><td>104</td><td>SetState</td><td>resolved</td><td>void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114</td></tr>
-<tr><td>113</td><td>CloseSerialPort</td><td>resolved</td><td>void Drilling.Common.Interface.CSerialComm.CloseSerialPort() · Drilling.Common/Interface/Serial/CSerialComm.cs:363</td></tr>
-<tr><td>114</td><td>SetError</td><td>resolved</td><td>void Drilling.Common.Interface.CSerialComm.SetError(string) · Drilling.Common/Interface/Serial/CSerialComm.cs:199</td></tr>
-<tr><td>121</td><td>CloseSerialPort</td><td>resolved</td><td>void Drilling.Common.Interface.CSerialComm.CloseSerialPort() · Drilling.Common/Interface/Serial/CSerialComm.cs:363</td></tr>
-<tr><td>122</td><td>SetError</td><td>resolved</td><td>void Drilling.Common.Interface.CSerialComm.SetError(System.Exception) · Drilling.Common/Interface/Serial/CSerialComm.cs:192</td></tr>
-<tr><td>128</td><td>SerialLock.Release</td><td>resolved</td><td>int System.Threading.SemaphoreSlim.Release()</td></tr>
+<tr><td>42</td><td>SerialLock.WaitAsync</td><td>resolved</td><td>System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken)</td></tr>
+<tr><td>47</td><td>Connect</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task Drilling.Common.Interface.CSerialComm.Connect(System.Threading.CancellationToken) · Drilling.Common/Interface/Serial/CSerialComm.cs:32</td></tr>
+<tr><td>55</td><td>FormatCommand</td><td>resolved · 동적 구현 선택 가능</td><td>string Drilling.Common.Interface.CPowerMeter.FormatCommand(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:30</td></tr>
+<tr><td>58</td><td>ExecuteWithReceiveRetry</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>60</td><td>SerialPort.DiscardInBuffer</td><td>unresolved</td><td>None</td></tr>
+<tr><td>61</td><td>SerialPort.Write</td><td>unresolved</td><td>None</td></tr>
+<tr><td>62</td><td>IsNoResponseCommand</td><td>resolved</td><td>bool Drilling.Common.Interface.CPowerMeter.IsNoResponseCommand(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:259</td></tr>
+<tr><td>63</td><td>Task.Run</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;(string Response, string? Error)&gt; System.Threading.Tasks.Task.Run&lt;(string Response, string? Error)&gt;(System.Func&lt;(string Response, string? Error)&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>63</td><td>ReadResponse</td><td>resolved</td><td>(string Response, string? Error) Drilling.Common.Interface.CPowerMeter.ReadResponse(System.Threading.CancellationToken) · Drilling.Common/Interface/Serial/CPowerMeter.cs:139</td></tr>
+<tr><td>68</td><td>Task.Delay</td><td>resolved</td><td>System.Threading.Tasks.Task System.Threading.Tasks.Task.Delay(int, System.Threading.CancellationToken)</td></tr>
+<tr><td>68</td><td>Math.Max</td><td>resolved</td><td>int System.Math.Max(int, int)</td></tr>
+<tr><td>69</td><td>SerialPort.DiscardInBuffer</td><td>unresolved</td><td>None</td></tr>
+<tr><td>75</td><td>CloseSerialPort</td><td>resolved</td><td>void Drilling.Common.Interface.CSerialComm.CloseSerialPort() · Drilling.Common/Interface/Serial/CSerialComm.cs:363</td></tr>
+<tr><td>77</td><td>SetError</td><td>resolved</td><td>void Drilling.Common.Interface.CSerialComm.SetError(string) · Drilling.Common/Interface/Serial/CSerialComm.cs:199</td></tr>
+<tr><td>77</td><td>ex.GetType</td><td>resolved</td><td>System.Type System.Exception.GetType()</td></tr>
+<tr><td>83</td><td>SerialLock.Release</td><td>resolved</td><td>int System.Threading.SemaphoreSlim.Release()</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>40</td><td>await</td><td>비동기 완료를 기다립니다: await SerialLock.WaitAsync(cancellationToken)</td></tr>
-<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SerialLock.WaitAsync(cancellationToken)</td></tr>
-<tr><td>41</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
-<tr><td>43</td><td>if</td><td>조건에 따라 분기합니다: if (SerialPort is null || !SerialPort.IsOpen)</td></tr>
-<tr><td>45</td><td>await</td><td>비동기 완료를 기다립니다: await Connect(cancellationToken)</td></tr>
-<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Connect(cancellationToken)</td></tr>
-<tr><td>48</td><td>if</td><td>조건에 따라 분기합니다: if (SerialPort is null || !SerialPort.IsOpen)</td></tr>
-<tr><td>50</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return &quot;&quot;;</td></tr>
-<tr><td>53</td><td>assignment</td><td>값을 대상에 대입합니다: LastSent = FormatCommand(function)</td></tr>
-<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: FormatCommand(function)</td></tr>
-<tr><td>54</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
-<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SerialPort.DiscardInBuffer()</td></tr>
-<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SerialPort.Write(LastSent + CommandNewLine)</td></tr>
-<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: IsNoResponseCommand(LastSent)</td></tr>
-<tr><td>58</td><td>if</td><td>조건에 따라 분기합니다: if (IsNoResponseCommand(LastSent))</td></tr>
-<tr><td>60</td><td>assignment</td><td>값을 대상에 대입합니다: LastReceived = &quot;OK&quot;</td></tr>
-<tr><td>61</td><td>assignment</td><td>값을 대상에 대입합니다: LastError = &quot;&quot;</td></tr>
-<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online)</td></tr>
-<tr><td>63</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return LastReceived;</td></tr>
-<tr><td>66</td><td>assignment</td><td>값을 대상에 대입합니다: LastReceived = await Task.Run(ReadResponse, cancellationToken)</td></tr>
-<tr><td>66</td><td>await</td><td>비동기 완료를 기다립니다: await Task.Run(ReadResponse, cancellationToken)</td></tr>
-<tr><td>66</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(ReadResponse, cancellationToken)</td></tr>
-<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(LastReceived)</td></tr>
-<tr><td>67</td><td>if</td><td>조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(LastReceived))</td></tr>
-<tr><td>70</td><td>assignment</td><td>값을 대상에 대입합니다: LastError = &quot;PowerMeter response timeout.&quot;</td></tr>
-<tr><td>71</td><td>if</td><td>조건에 따라 분기합니다: if (_consecutiveResponseTimeouts &gt;= ResponseTimeoutThreshold)</td></tr>
-<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CloseSerialPort()</td></tr>
-<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetError(LastError)</td></tr>
-<tr><td>77</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return &quot;&quot;;</td></tr>
-<tr><td>80</td><td>assignment</td><td>값을 대상에 대입합니다: _consecutiveResponseTimeouts = 0</td></tr>
-<tr><td>81</td><td>assignment</td><td>값을 대상에 대입합니다: LastError = &quot;&quot;</td></tr>
-<tr><td>82</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online)</td></tr>
-<tr><td>83</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return LastReceived;</td></tr>
-<tr><td>85</td><td>catch</td><td>지정 예외를 처리합니다: catch (TimeoutException)</td></tr>
-<tr><td>87</td><td>local-declaration</td><td>지역 변수를 선언합니다: var remaining = &quot;&quot;;</td></tr>
-<tr><td>87</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: remaining = &quot;&quot;</td></tr>
-<tr><td>88</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
-<tr><td>90</td><td>assignment</td><td>값을 대상에 대입합니다: remaining = SerialPort?.ReadExisting().Trim() ?? &quot;&quot;</td></tr>
-<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .ReadExisting().Trim()</td></tr>
-<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .ReadExisting()</td></tr>
-<tr><td>92</td><td>catch</td><td>지정 예외를 처리합니다: catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or InvalidOperationException or ObjectDisposedException)</td></tr>
-<tr><td>94</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CloseSerialPort()</td></tr>
-<tr><td>95</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetError(ex)</td></tr>
-<tr><td>96</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return &quot;&quot;;</td></tr>
-<tr><td>99</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(remaining)</td></tr>
-<tr><td>99</td><td>if</td><td>조건에 따라 분기합니다: if (!string.IsNullOrWhiteSpace(remaining))</td></tr>
-<tr><td>101</td><td>assignment</td><td>값을 대상에 대입합니다: _consecutiveResponseTimeouts = 0</td></tr>
-<tr><td>102</td><td>assignment</td><td>값을 대상에 대입합니다: LastReceived = remaining</td></tr>
-<tr><td>103</td><td>assignment</td><td>값을 대상에 대입합니다: LastError = &quot;&quot;</td></tr>
-<tr><td>104</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online)</td></tr>
-<tr><td>105</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return LastReceived;</td></tr>
-<tr><td>109</td><td>assignment</td><td>값을 대상에 대입합니다: LastReceived = &quot;&quot;</td></tr>
-<tr><td>110</td><td>assignment</td><td>값을 대상에 대입합니다: LastError = &quot;PowerMeter response timeout.&quot;</td></tr>
-<tr><td>111</td><td>if</td><td>조건에 따라 분기합니다: if (_consecutiveResponseTimeouts &gt;= ResponseTimeoutThreshold)</td></tr>
-<tr><td>113</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CloseSerialPort()</td></tr>
-<tr><td>114</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetError(LastError)</td></tr>
-<tr><td>117</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return &quot;&quot;;</td></tr>
-<tr><td>119</td><td>catch</td><td>지정 예외를 처리합니다: catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or InvalidOperationException or ObjectDisposedException or OperationCanceledException)</td></tr>
-<tr><td>121</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CloseSerialPort()</td></tr>
-<tr><td>122</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetError(ex)</td></tr>
-<tr><td>123</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return &quot;&quot;;</td></tr>
-<tr><td>126</td><td>finally</td><td>종료 정리 구간입니다: finally</td></tr>
-<tr><td>128</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SerialLock.Release()</td></tr>
+<tr><td>42</td><td>await</td><td>비동기 완료를 기다립니다: await SerialLock.WaitAsync(cancellationToken)</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SerialLock.WaitAsync(cancellationToken)</td></tr>
+<tr><td>43</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>45</td><td>if</td><td>조건에 따라 분기합니다: if (SerialPort is null || !SerialPort.IsOpen)</td></tr>
+<tr><td>47</td><td>await</td><td>비동기 완료를 기다립니다: await Connect(cancellationToken)</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Connect(cancellationToken)</td></tr>
+<tr><td>50</td><td>if</td><td>조건에 따라 분기합니다: if (SerialPort is null || !SerialPort.IsOpen)</td></tr>
+<tr><td>52</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return &quot;&quot;;</td></tr>
+<tr><td>55</td><td>assignment</td><td>값을 대상에 대입합니다: LastSent = FormatCommand(function)</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: FormatCommand(function)</td></tr>
+<tr><td>56</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>58</td><td>await</td><td>비동기 완료를 기다립니다: await ExecuteWithReceiveRetry(LastSent, async token =&gt; { SerialPort.DiscardInBuffer(); SerialPort.Write(LastSent + CommandNewLine); if (IsNoResponseCommand(LastSent)) return (&quot;OK&quot;, null); return await Task.Run(() =&gt; ReadResponse(t</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteWithReceiveRetry(LastSent, async token =&gt; { SerialPort.DiscardInBuffer(); SerialPort.Write(LastSent + CommandNewLine); if (IsNoResponseCommand(LastSent)) return (&quot;OK&quot;, null); return await Task.Run(() =&gt; ReadRespon…</td></tr>
+<tr><td>58</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return await ExecuteWithReceiveRetry(LastSent, async token =&gt; { SerialPort.DiscardInBuffer(); SerialPort.Write(LastSent + CommandNewLine); if (IsNoResponseCommand(LastSent)) return (&quot;OK&quot;, null); return await Task.Run(() =&gt; ReadRes</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SerialPort.DiscardInBuffer()</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SerialPort.Write(LastSent + CommandNewLine)</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: IsNoResponseCommand(LastSent)</td></tr>
+<tr><td>62</td><td>if</td><td>조건에 따라 분기합니다: if (IsNoResponseCommand(LastSent))</td></tr>
+<tr><td>62</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return (&quot;OK&quot;, null);</td></tr>
+<tr><td>63</td><td>await</td><td>비동기 완료를 기다립니다: await Task.Run(() =&gt; ReadResponse(token), token)</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() =&gt; ReadResponse(token), token)</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadResponse(token)</td></tr>
+<tr><td>63</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return await Task.Run(() =&gt; ReadResponse(token), token);</td></tr>
+<tr><td>68</td><td>await</td><td>비동기 완료를 기다립니다: await Task.Delay(Math.Max(500, Option.TimeoutMs), token)</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(Math.Max(500, Option.TimeoutMs), token)</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(500, Option.TimeoutMs)</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SerialPort.DiscardInBuffer()</td></tr>
+<tr><td>72</td><td>catch</td><td>지정 예외를 처리합니다: catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or InvalidOperationException)</td></tr>
+<tr><td>75</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CloseSerialPort()</td></tr>
+<tr><td>76</td><td>assignment</td><td>값을 대상에 대입합니다: LastReceived = &quot;&quot;</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetError($&quot;PowerMeter I/O failed on {Option.SerialPort} for {LastSent}: {ex.GetType().Name}: {ex.Message}&quot;)</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ex.GetType()</td></tr>
+<tr><td>78</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return &quot;&quot;;</td></tr>
+<tr><td>81</td><td>finally</td><td>종료 정리 구간입니다: finally</td></tr>
+<tr><td>83</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SerialLock.Release()</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;Execute&quot;]
- N0[&quot;L41 try&quot;]
+ N0[&quot;L43 try&quot;]
  M --&gt;|포함| N0
- N1[&quot;L43 if&quot;]
+ N1[&quot;L45 if&quot;]
  N0 --&gt;|포함| N1
- N2[&quot;L48 if&quot;]
+ N2[&quot;L50 if&quot;]
  N0 --&gt;|포함| N2
- N3[&quot;L54 try&quot;]
+ N3[&quot;L56 try&quot;]
  N0 --&gt;|포함| N3
- N4[&quot;L58 if&quot;]
+ N4[&quot;L62 if&quot;]
  N3 --&gt;|포함| N4
- N5[&quot;L67 if&quot;]
+ N5[&quot;L72 catch&quot;]
  N3 --&gt;|포함| N5
- N6[&quot;L71 if&quot;]
- N5 --&gt;|포함| N6
- N7[&quot;L85 catch&quot;]
- N3 --&gt;|포함| N7
- N8[&quot;L88 try&quot;]
- N7 --&gt;|포함| N8
- N9[&quot;L92 catch&quot;]
- N8 --&gt;|포함| N9
- N10[&quot;L99 if&quot;]
- N7 --&gt;|포함| N10
- N11[&quot;L111 if&quot;]
- N7 --&gt;|포함| N11
- N12[&quot;L119 catch&quot;]
- N3 --&gt;|포함| N12
- N13[&quot;L126 finally&quot;]
- N0 --&gt;|포함| N13</code></pre>
+ N6[&quot;L81 finally&quot;]
+ N0 --&gt;|포함| N6</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L132">MethodDeclaration <code>ReadResponse</code> · L132–172</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L132-L172">Drilling.Common/Interface/Serial/CPowerMeter.cs:132–172</a></p>
+<h3 id="L87">MethodDeclaration <code>ExecuteWithReceiveRetry</code> · L87–137</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L87-L137">Drilling.Common/Interface/Serial/CPowerMeter.cs:87–137</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
-<tr><td>서명</td><td>string Drilling.Common.Interface.CPowerMeter.ReadResponse()</td></tr>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;string&gt; Drilling.Common.Interface.CPowerMeter.ExecuteWithReceiveRetry(string, System.Func&lt;System.Threading.CancellationToken, System.Threading.Tasks.Task&lt;(string Response, string? Error)&gt;&gt;, System.Func&lt;System.Threading.CancellationToken, System.Threading.Tasks.Task&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Internal / internal, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;string&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:325:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>command</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>exchange</td><td>System.Func&lt;System.Threading.CancellationToken, System.Threading.Tasks.Task&lt;(string Response, string? Error)&gt;&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>recover</td><td>System.Func&lt;System.Threading.CancellationToken, System.Threading.Tasks.Task&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>token</td><td>System.Threading.CancellationToken</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>92</td><td>command.Trim().ToLowerInvariant</td><td>resolved</td><td>string string.ToLowerInvariant()</td></tr>
+<tr><td>92</td><td>command.Trim</td><td>resolved</td><td>string string.Trim()</td></tr>
+<tr><td>98</td><td>token.ThrowIfCancellationRequested</td><td>resolved</td><td>void System.Threading.CancellationToken.ThrowIfCancellationRequested()</td></tr>
+<tr><td>104</td><td>recover</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task System.Func&lt;System.Threading.CancellationToken, System.Threading.Tasks.Task&gt;.Invoke(System.Threading.CancellationToken)</td></tr>
+<tr><td>107</td><td>exchange</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task&lt;(string Response, string? Error)&gt; System.Func&lt;System.Threading.CancellationToken, System.Threading.Tasks.Task&lt;(string Response, string? Error)&gt;&gt;.Invoke(System.Threading.CancellationToken)</td></tr>
+<tr><td>115</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
+<tr><td>119</td><td>SetState</td><td>resolved</td><td>void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>92</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: command.Trim().ToLowerInvariant()</td></tr>
+<tr><td>92</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: command.Trim()</td></tr>
+<tr><td>92</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: command.Trim().ToLowerInvariant() is &quot;pw?&quot; or &quot;*ind&quot; or &quot;msn?&quot; or &quot;wv?&quot; or &quot;pos&quot; ? MaxReadAttempts : 1</td></tr>
+<tr><td>92</td><td>local-declaration</td><td>지역 변수를 선언합니다: var attempts = command.Trim().ToLowerInvariant() is &quot;pw?&quot; or &quot;*ind&quot; or &quot;msn?&quot; or &quot;wv?&quot; or &quot;pos&quot; ? MaxReadAttempts : 1;</td></tr>
+<tr><td>92</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: attempts = command.Trim().ToLowerInvariant() is &quot;pw?&quot; or &quot;*ind&quot; or &quot;msn?&quot; or &quot;wv?&quot; or &quot;pos&quot; ? MaxReadAttempts : 1</td></tr>
+<tr><td>94</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>96</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: attempt = 1</td></tr>
+<tr><td>96</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var attempt = 1; attempt &lt;= attempts; attempt++)</td></tr>
+<tr><td>98</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()</td></tr>
+<tr><td>99</td><td>local-declaration</td><td>지역 변수를 선언합니다: (string Response, string? Error) frame;</td></tr>
+<tr><td>100</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>102</td><td>if</td><td>조건에 따라 분기합니다: if (_responseRecoveryRequired)</td></tr>
+<tr><td>104</td><td>await</td><td>비동기 완료를 기다립니다: await recover(token)</td></tr>
+<tr><td>104</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: recover(token)</td></tr>
+<tr><td>105</td><td>assignment</td><td>값을 대상에 대입합니다: _responseRecoveryRequired = false</td></tr>
+<tr><td>107</td><td>assignment</td><td>값을 대상에 대입합니다: frame = await exchange(token)</td></tr>
+<tr><td>107</td><td>await</td><td>비동기 완료를 기다립니다: await exchange(token)</td></tr>
+<tr><td>107</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: exchange(token)</td></tr>
+<tr><td>109</td><td>catch</td><td>지정 예외를 처리합니다: catch (TimeoutException error)</td></tr>
+<tr><td>112</td><td>assignment</td><td>값을 대상에 대입합니다: frame = (&quot;&quot;, error.Message)</td></tr>
+<tr><td>115</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(frame.Response)</td></tr>
+<tr><td>115</td><td>if</td><td>조건에 따라 분기합니다: if (frame.Error is null &amp;&amp; !string.IsNullOrWhiteSpace(frame.Response))</td></tr>
+<tr><td>117</td><td>assignment</td><td>값을 대상에 대입합니다: LastReceived = frame.Response</td></tr>
+<tr><td>118</td><td>assignment</td><td>값을 대상에 대입합니다: LastError = &quot;&quot;</td></tr>
+<tr><td>119</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online)</td></tr>
+<tr><td>120</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return LastReceived;</td></tr>
+<tr><td>123</td><td>assignment</td><td>값을 대상에 대입합니다: _responseRecoveryRequired = true</td></tr>
+<tr><td>124</td><td>assignment</td><td>값을 대상에 대입합니다: LastReceived = &quot;&quot;</td></tr>
+<tr><td>126</td><td>assignment</td><td>값을 대상에 대입합니다: LastError = $&quot;PowerMeter RX failed on {Option.SerialPort} for {command} (attempt {attempt}/{attempts}): {frame.Error ?? &quot;Empty reply&quot;}&quot;</td></tr>
+<tr><td>128</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return &quot;&quot;;</td></tr>
+<tr><td>130</td><td>catch</td><td>지정 예외를 처리합니다: catch (OperationCanceledException) when (token.IsCancellationRequested)</td></tr>
+<tr><td>132</td><td>assignment</td><td>값을 대상에 대입합니다: _responseRecoveryRequired = true</td></tr>
+<tr><td>133</td><td>assignment</td><td>값을 대상에 대입합니다: LastReceived = &quot;&quot;</td></tr>
+<tr><td>134</td><td>assignment</td><td>값을 대상에 대입합니다: LastError = &quot;PowerMeter command canceled.&quot;</td></tr>
+<tr><td>135</td><td>throw</td><td>예외를 발생/전달합니다: throw;</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;ExecuteWithReceiveRetry&quot;]
+ N0[&quot;L94 try&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L96 for&quot;]
+ N0 --&gt;|포함| N1
+ N2[&quot;L100 try&quot;]
+ N1 --&gt;|포함| N2
+ N3[&quot;L102 if&quot;]
+ N2 --&gt;|포함| N3
+ N4[&quot;L109 catch&quot;]
+ N2 --&gt;|포함| N4
+ N5[&quot;L115 if&quot;]
+ N1 --&gt;|포함| N5
+ N6[&quot;L130 catch&quot;]
+ N0 --&gt;|포함| N6</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L139">MethodDeclaration <code>ReadResponse</code> · L139–165</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L139-L165">Drilling.Common/Interface/Serial/CPowerMeter.cs:139–165</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>(string Response, string? Error) Drilling.Common.Interface.CPowerMeter.ReadResponse(System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
-<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>반환/값 타입</td><td>(string Response, string? Error)</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:325:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>cancellationToken</td><td>System.Threading.CancellationToken</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L63-L63">Drilling.Common/Interface/Serial/CPowerMeter.cs:63–63</a></td><td>ReadResponse</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>141</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>142</td><td>Math.Max</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>164</td><td>ReadResponseFrame</td><td>resolved</td><td>(string Response, string? Error) Drilling.Common.Interface.CPowerMeter.ReadResponseFrame(System.Func&lt;int&gt;) · Drilling.Common/Interface/Serial/CPowerMeter.cs:167</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>141</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;Serial port is not open.&quot;)</td></tr>
+<tr><td>141</td><td>local-declaration</td><td>지역 변수를 선언합니다: var port = SerialPort ?? throw new InvalidOperationException(&quot;Serial port is not open.&quot;);</td></tr>
+<tr><td>141</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;Serial port is not open.&quot;)</td></tr>
+<tr><td>141</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: port = SerialPort ?? throw new InvalidOperationException(&quot;Serial port is not open.&quot;)</td></tr>
+<tr><td>142</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(500, port.ReadTimeout)</td></tr>
+<tr><td>142</td><td>local-declaration</td><td>지역 변수를 선언합니다: var deadline = Environment.TickCount64 + Math.Max(500, port.ReadTimeout);</td></tr>
+<tr><td>142</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: deadline = Environment.TickCount64 + Math.Max(500, port.ReadTimeout)</td></tr>
+<tr><td>164</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadResponseFrame(ReadNextByte)</td></tr>
+<tr><td>164</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return ReadResponseFrame(ReadNextByte);</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L143">LocalFunctionStatement <code>ReadNextByte</code> · L143–162</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L143-L162">Drilling.Common/Interface/Serial/CPowerMeter.cs:143–162</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>int ReadNextByte()</td></tr>
+<tr><td>접근/수식자</td><td>Private /</td></tr>
+<tr><td>반환/값 타입</td><td>int</td></tr>
 <tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:325:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>134</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
-<tr><td>135</td><td>new StringBuilder</td><td>resolved</td><td>System.Text.StringBuilder.StringBuilder()</td></tr>
-<tr><td>136</td><td>Math.Max</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
-<tr><td>142</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
-<tr><td>147</td><td>Thread.Sleep</td><td>resolved</td><td>void System.Threading.Thread.Sleep(int)</td></tr>
-<tr><td>151</td><td>port.ReadByte</td><td>unresolved</td><td>None</td></tr>
-<tr><td>168</td><td>response.Append</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.Append(char)</td></tr>
-<tr><td>171</td><td>response.ToString().Trim</td><td>resolved</td><td>string string.Trim()</td></tr>
-<tr><td>171</td><td>response.ToString</td><td>resolved · 동적 구현 선택 가능</td><td>string System.Text.StringBuilder.ToString()</td></tr>
+<tr><td>147</td><td>cancellationToken.ThrowIfCancellationRequested</td><td>resolved</td><td>void System.Threading.CancellationToken.ThrowIfCancellationRequested()</td></tr>
+<tr><td>150</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>155</td><td>port.ReadByte</td><td>unresolved</td><td>None</td></tr>
+<tr><td>158</td><td>Thread.Sleep</td><td>resolved</td><td>void System.Threading.Thread.Sleep(int)</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>134</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;Serial port is not open.&quot;)</td></tr>
-<tr><td>134</td><td>local-declaration</td><td>지역 변수를 선언합니다: var port = SerialPort ?? throw new InvalidOperationException(&quot;Serial port is not open.&quot;);</td></tr>
-<tr><td>134</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;Serial port is not open.&quot;)</td></tr>
-<tr><td>134</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: port = SerialPort ?? throw new InvalidOperationException(&quot;Serial port is not open.&quot;)</td></tr>
-<tr><td>135</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new StringBuilder()</td></tr>
-<tr><td>135</td><td>local-declaration</td><td>지역 변수를 선언합니다: var response = new StringBuilder();</td></tr>
-<tr><td>135</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: response = new StringBuilder()</td></tr>
-<tr><td>136</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(500, port.ReadTimeout)</td></tr>
-<tr><td>136</td><td>local-declaration</td><td>지역 변수를 선언합니다: var timeoutMs = Math.Max(500, port.ReadTimeout);</td></tr>
-<tr><td>136</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: timeoutMs = Math.Max(500, port.ReadTimeout)</td></tr>
-<tr><td>137</td><td>local-declaration</td><td>지역 변수를 선언합니다: var deadline = Environment.TickCount64 + timeoutMs;</td></tr>
-<tr><td>137</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: deadline = Environment.TickCount64 + timeoutMs</td></tr>
-<tr><td>138</td><td>while</td><td>조건을 먼저 확인하며 반복합니다: while (Environment.TickCount64 &lt; deadline)</td></tr>
-<tr><td>140</td><td>if</td><td>조건에 따라 분기합니다: if (!port.IsOpen)</td></tr>
-<tr><td>142</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;Serial port is closed.&quot;)</td></tr>
-<tr><td>142</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;Serial port is closed.&quot;);</td></tr>
-<tr><td>145</td><td>if</td><td>조건에 따라 분기합니다: if (port.BytesToRead &lt;= 0)</td></tr>
-<tr><td>147</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Thread.Sleep(ResponsePollIntervalMs)</td></tr>
-<tr><td>148</td><td>continue</td><td>다음 반복으로 진행합니다: continue;</td></tr>
-<tr><td>151</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: port.ReadByte()</td></tr>
-<tr><td>151</td><td>local-declaration</td><td>지역 변수를 선언합니다: var value = port.ReadByte();</td></tr>
-<tr><td>151</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: value = port.ReadByte()</td></tr>
-<tr><td>152</td><td>if</td><td>조건에 따라 분기합니다: if (value &lt; 0)</td></tr>
-<tr><td>154</td><td>continue</td><td>다음 반복으로 진행합니다: continue;</td></tr>
-<tr><td>157</td><td>local-declaration</td><td>지역 변수를 선언합니다: var character = (char)value;</td></tr>
-<tr><td>157</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: character = (char)value</td></tr>
-<tr><td>158</td><td>if</td><td>조건에 따라 분기합니다: if (character is &#x27;\r&#x27; or &#x27;\n&#x27;)</td></tr>
-<tr><td>160</td><td>if</td><td>조건에 따라 분기합니다: if (response.Length &gt; 0)</td></tr>
-<tr><td>162</td><td>break</td><td>해당 반복/분기 구간을 종료합니다: break;</td></tr>
-<tr><td>165</td><td>continue</td><td>다음 반복으로 진행합니다: continue;</td></tr>
-<tr><td>168</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: response.Append(character)</td></tr>
-<tr><td>171</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: response.ToString().Trim()</td></tr>
-<tr><td>171</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: response.ToString()</td></tr>
-<tr><td>171</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return response.ToString().Trim();</td></tr>
+<tr><td>145</td><td>while</td><td>조건을 먼저 확인하며 반복합니다: while (Environment.TickCount64 &lt; deadline)</td></tr>
+<tr><td>147</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested()</td></tr>
+<tr><td>148</td><td>if</td><td>조건에 따라 분기합니다: if (!port.IsOpen)</td></tr>
+<tr><td>150</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;Serial port is closed.&quot;)</td></tr>
+<tr><td>150</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;Serial port is closed.&quot;);</td></tr>
+<tr><td>153</td><td>if</td><td>조건에 따라 분기합니다: if (port.BytesToRead &gt; 0)</td></tr>
+<tr><td>155</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: port.ReadByte()</td></tr>
+<tr><td>155</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return port.ReadByte();</td></tr>
+<tr><td>158</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Thread.Sleep(ResponsePollIntervalMs)</td></tr>
+<tr><td>161</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return -1;</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
- M[&quot;ReadResponse&quot;]
- N0[&quot;L138 while&quot;]
+ M[&quot;ReadNextByte&quot;]
+ N0[&quot;L145 while&quot;]
  M --&gt;|포함| N0
- N1[&quot;L140 if&quot;]
+ N1[&quot;L148 if&quot;]
  N0 --&gt;|포함| N1
- N2[&quot;L145 if&quot;]
- N0 --&gt;|포함| N2
- N3[&quot;L152 if&quot;]
- N0 --&gt;|포함| N3
- N4[&quot;L158 if&quot;]
- N0 --&gt;|포함| N4
- N5[&quot;L160 if&quot;]
- N4 --&gt;|포함| N5</code></pre>
+ N2[&quot;L153 if&quot;]
+ N0 --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L174">MethodDeclaration <code>IsNoResponseCommand</code> · L174–177</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L174-L177">Drilling.Common/Interface/Serial/CPowerMeter.cs:174–177</a></p>
+<h3 id="L167">MethodDeclaration <code>ReadResponseFrame</code> · L167–257</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L167-L257">Drilling.Common/Interface/Serial/CPowerMeter.cs:167–257</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>(string Response, string? Error) Drilling.Common.Interface.CPowerMeter.ReadResponseFrame(System.Func&lt;int&gt;)</td></tr>
+<tr><td>접근/수식자</td><td>Internal / internal, static</td></tr>
+<tr><td>반환/값 타입</td><td>(string Response, string? Error)</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:325:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>readNextByte</td><td>System.Func&lt;int&gt;</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L164-L164">Drilling.Common/Interface/Serial/CPowerMeter.cs:164–164</a></td><td>ReadResponseFrame</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>169</td><td>new StringBuilder</td><td>resolved</td><td>System.Text.StringBuilder.StringBuilder()</td></tr>
+<tr><td>188</td><td>readNextByte</td><td>resolved · 동적 구현 선택 가능</td><td>int System.Func&lt;int&gt;.Invoke()</td></tr>
+<tr><td>191</td><td>Fail</td><td>resolved</td><td>(string Response, string Error) Fail(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:176</td></tr>
+<tr><td>212</td><td>Fail</td><td>resolved</td><td>(string Response, string Error) Fail(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:176</td></tr>
+<tr><td>220</td><td>Fail</td><td>resolved</td><td>(string Response, string Error) Fail(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:176</td></tr>
+<tr><td>224</td><td>Fail</td><td>resolved</td><td>(string Response, string Error) Fail(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:176</td></tr>
+<tr><td>238</td><td>Fail</td><td>resolved</td><td>(string Response, string Error) Fail(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:176</td></tr>
+<tr><td>239</td><td>response.ToString().Trim</td><td>resolved</td><td>string string.Trim()</td></tr>
+<tr><td>239</td><td>response.ToString</td><td>resolved · 동적 구현 선택 가능</td><td>string System.Text.StringBuilder.ToString()</td></tr>
+<tr><td>251</td><td>Fail</td><td>resolved</td><td>(string Response, string Error) Fail(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:176</td></tr>
+<tr><td>253</td><td>Fail</td><td>resolved</td><td>(string Response, string Error) Fail(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:176</td></tr>
+<tr><td>255</td><td>response.Append</td><td>resolved</td><td>System.Text.StringBuilder System.Text.StringBuilder.Append(char)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>169</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new StringBuilder()</td></tr>
+<tr><td>169</td><td>local-declaration</td><td>지역 변수를 선언합니다: var response = new StringBuilder();</td></tr>
+<tr><td>169</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: response = new StringBuilder()</td></tr>
+<tr><td>170</td><td>local-declaration</td><td>지역 변수를 선언합니다: var rxTail = new byte[DiagnosticTailLength];</td></tr>
+<tr><td>170</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: rxTail = new byte[DiagnosticTailLength]</td></tr>
+<tr><td>171</td><td>local-declaration</td><td>지역 변수를 선언합니다: var rxCount = 0;</td></tr>
+<tr><td>171</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: rxCount = 0</td></tr>
+<tr><td>172</td><td>local-declaration</td><td>지역 변수를 선언합니다: var streamLength = 0;</td></tr>
+<tr><td>172</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: streamLength = 0</td></tr>
+<tr><td>173</td><td>local-declaration</td><td>지역 변수를 선언합니다: var streamSawCr = false;</td></tr>
+<tr><td>173</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: streamSawCr = false</td></tr>
+<tr><td>174</td><td>local-declaration</td><td>지역 변수를 선언합니다: var skippedStreamFrames = 0;</td></tr>
+<tr><td>174</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: skippedStreamFrames = 0</td></tr>
+<tr><td>186</td><td>while</td><td>조건을 먼저 확인하며 반복합니다: while (true)</td></tr>
+<tr><td>188</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: readNextByte()</td></tr>
+<tr><td>188</td><td>local-declaration</td><td>지역 변수를 선언합니다: var value = readNextByte();</td></tr>
+<tr><td>188</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: value = readNextByte()</td></tr>
+<tr><td>189</td><td>if</td><td>조건에 따라 분기합니다: if (value &lt; 0)</td></tr>
+<tr><td>191</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fail(response.Length == 0 ? &quot;Timeout waiting for reply&quot; : &quot;Timeout before reply CR&quot;)</td></tr>
+<tr><td>191</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: response.Length == 0 ? &quot;Timeout waiting for reply&quot; : &quot;Timeout before reply CR&quot;</td></tr>
+<tr><td>191</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Fail(response.Length == 0 ? &quot;Timeout waiting for reply&quot; : &quot;Timeout before reply CR&quot;);</td></tr>
+<tr><td>194</td><td>assignment</td><td>값을 대상에 대입합니다: rxTail[rxCount++ % rxTail.Length] = (byte)value</td></tr>
+<tr><td>197</td><td>if</td><td>조건에 따라 분기합니다: if ((value &amp; 0x80) != 0)</td></tr>
+<tr><td>199</td><td>local-declaration</td><td>지역 변수를 선언합니다: var payload = value &amp; 0x7F;</td></tr>
+<tr><td>199</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: payload = value &amp; 0x7F</td></tr>
+<tr><td>200</td><td>if</td><td>조건에 따라 분기합니다: if (payload == &#x27;\n&#x27; &amp;&amp; streamSawCr)</td></tr>
+<tr><td>202</td><td>assignment</td><td>값을 대상에 대입합니다: streamSawCr = false</td></tr>
+<tr><td>203</td><td>assignment</td><td>값을 대상에 대입합니다: streamLength = 0</td></tr>
+<tr><td>206</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
+<tr><td>206</td><td>if</td><td>조건에 따라 분기합니다: if (payload == &#x27;\n&#x27; &amp;&amp; streamLength == 0 &amp;&amp; response.Length == 0)</td></tr>
+<tr><td>210</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
+<tr><td>210</td><td>if</td><td>조건에 따라 분기합니다: if (streamSawCr)</td></tr>
+<tr><td>212</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fail($&quot;Expected tagged LF after tagged CR, got 0x{value:X2}&quot;)</td></tr>
+<tr><td>212</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Fail($&quot;Expected tagged LF after tagged CR, got 0x{value:X2}&quot;);</td></tr>
+<tr><td>214</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
+<tr><td>214</td><td>if</td><td>조건에 따라 분기합니다: if (payload == &#x27;\r&#x27;)</td></tr>
+<tr><td>216</td><td>assignment</td><td>값을 대상에 대입합니다: streamSawCr = true</td></tr>
+<tr><td>218</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
+<tr><td>218</td><td>if</td><td>조건에 따라 분기합니다: if (payload is &lt; &#x27; &#x27; or &gt; &#x27;~&#x27;)</td></tr>
+<tr><td>220</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fail($&quot;Invalid tagged stream byte 0x{value:X2}&quot;)</td></tr>
+<tr><td>220</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Fail($&quot;Invalid tagged stream byte 0x{value:X2}&quot;);</td></tr>
+<tr><td>222</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
+<tr><td>222</td><td>if</td><td>조건에 따라 분기합니다: if (streamLength &gt;= MaxResponseLength)</td></tr>
+<tr><td>224</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fail($&quot;Tagged stream exceeds {MaxResponseLength} bytes&quot;)</td></tr>
+<tr><td>224</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Fail($&quot;Tagged stream exceeds {MaxResponseLength} bytes&quot;);</td></tr>
+<tr><td>226</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
+<tr><td>230</td><td>continue</td><td>다음 반복으로 진행합니다: continue;</td></tr>
+<tr><td>233</td><td>if</td><td>조건에 따라 분기합니다: if (value == &#x27;\r&#x27;)</td></tr>
+<tr><td>235</td><td>if</td><td>조건에 따라 분기합니다: if (response.Length &gt; 0)</td></tr>
+<tr><td>237</td><td>if</td><td>조건에 따라 분기합니다: if (streamSawCr || streamLength &gt; 0)</td></tr>
+<tr><td>238</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fail(&quot;Incomplete tagged stream at reply CR&quot;)</td></tr>
+<tr><td>238</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Fail(&quot;Incomplete tagged stream at reply CR&quot;);</td></tr>
+<tr><td>239</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: response.ToString().Trim()</td></tr>
+<tr><td>239</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: response.ToString()</td></tr>
+<tr><td>239</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return (response.ToString().Trim(), null);</td></tr>
+<tr><td>242</td><td>continue</td><td>다음 반복으로 진행합니다: continue;</td></tr>
+<tr><td>245</td><td>if</td><td>조건에 따라 분기합니다: if (value == &#x27;\n&#x27; &amp;&amp; response.Length == 0)</td></tr>
+<tr><td>247</td><td>continue</td><td>다음 반복으로 진행합니다: continue;</td></tr>
+<tr><td>250</td><td>if</td><td>조건에 따라 분기합니다: if (value is &lt; &#x27; &#x27; or &gt; &#x27;~&#x27;)</td></tr>
+<tr><td>251</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fail($&quot;Invalid ASCII reply byte 0x{value:X2}&quot;)</td></tr>
+<tr><td>251</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Fail($&quot;Invalid ASCII reply byte 0x{value:X2}&quot;);</td></tr>
+<tr><td>252</td><td>if</td><td>조건에 따라 분기합니다: if (response.Length &gt;= MaxResponseLength)</td></tr>
+<tr><td>253</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fail($&quot;Reply exceeds {MaxResponseLength} bytes&quot;)</td></tr>
+<tr><td>253</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Fail($&quot;Reply exceeds {MaxResponseLength} bytes&quot;);</td></tr>
+<tr><td>255</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: response.Append((char)value)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;ReadResponseFrame&quot;]
+ N0[&quot;L186 while&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L189 if&quot;]
+ N0 --&gt;|포함| N1
+ N2[&quot;L197 if&quot;]
+ N0 --&gt;|포함| N2
+ N3[&quot;L200 if&quot;]
+ N2 --&gt;|포함| N3
+ N4[&quot;L206 else&quot;]
+ N3 --&gt;|포함| N4
+ N5[&quot;L206 if&quot;]
+ N3 --&gt;|포함| N5
+ N6[&quot;L210 else&quot;]
+ N4 --&gt;|포함| N6
+ N7[&quot;L210 if&quot;]
+ N4 --&gt;|포함| N7
+ N8[&quot;L214 else&quot;]
+ N6 --&gt;|포함| N8
+ N9[&quot;L214 if&quot;]
+ N6 --&gt;|포함| N9
+ N10[&quot;L218 else&quot;]
+ N8 --&gt;|포함| N10
+ N11[&quot;L218 if&quot;]
+ N8 --&gt;|포함| N11
+ N12[&quot;L222 else&quot;]
+ N10 --&gt;|포함| N12
+ N13[&quot;L222 if&quot;]
+ N10 --&gt;|포함| N13
+ N14[&quot;L226 else&quot;]
+ N12 --&gt;|포함| N14
+ N15[&quot;L233 if&quot;]
+ N0 --&gt;|포함| N15
+ N16[&quot;L235 if&quot;]
+ N15 --&gt;|포함| N16
+ N17[&quot;L237 if&quot;]
+ N16 --&gt;|포함| N17
+ N18[&quot;L245 if&quot;]
+ N0 --&gt;|포함| N18
+ N19[&quot;L250 if&quot;]
+ N0 --&gt;|포함| N19
+ N20[&quot;L252 if&quot;]
+ N0 --&gt;|포함| N20</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L176">LocalFunctionStatement <code>Fail</code> · L176–184</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L176-L184">Drilling.Common/Interface/Serial/CPowerMeter.cs:176–184</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>(string Response, string Error) Fail(string)</td></tr>
+<tr><td>접근/수식자</td><td>Private /</td></tr>
+<tr><td>반환/값 타입</td><td>(string Response, string Error)</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:325:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>reason</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L191-L191">Drilling.Common/Interface/Serial/CPowerMeter.cs:191–191</a></td><td>Fail</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L212-L212">Drilling.Common/Interface/Serial/CPowerMeter.cs:212–212</a></td><td>Fail</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L220-L220">Drilling.Common/Interface/Serial/CPowerMeter.cs:220–220</a></td><td>Fail</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L224-L224">Drilling.Common/Interface/Serial/CPowerMeter.cs:224–224</a></td><td>Fail</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L238-L238">Drilling.Common/Interface/Serial/CPowerMeter.cs:238–238</a></td><td>Fail</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L251-L251">Drilling.Common/Interface/Serial/CPowerMeter.cs:251–251</a></td><td>Fail</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L253-L253">Drilling.Common/Interface/Serial/CPowerMeter.cs:253–253</a></td><td>Fail</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>178</td><td>Math.Min</td><td>resolved</td><td>int System.Math.Min(int, int)</td></tr>
+<tr><td>183</td><td>Convert.ToHexString</td><td>resolved</td><td>string System.Convert.ToHexString(System.ReadOnlySpan&lt;byte&gt;)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>178</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(rxCount, rxTail.Length)</td></tr>
+<tr><td>178</td><td>local-declaration</td><td>지역 변수를 선언합니다: var length = Math.Min(rxCount, rxTail.Length);</td></tr>
+<tr><td>178</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: length = Math.Min(rxCount, rxTail.Length)</td></tr>
+<tr><td>179</td><td>local-declaration</td><td>지역 변수를 선언합니다: Span&lt;byte&gt; tail = stackalloc byte[length];</td></tr>
+<tr><td>179</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: tail = stackalloc byte[length]</td></tr>
+<tr><td>180</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: i = 0</td></tr>
+<tr><td>180</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var i = 0; i &lt; length; i++)</td></tr>
+<tr><td>181</td><td>assignment</td><td>값을 대상에 대입합니다: tail[i] = rxTail[(rxCount - length + i) % rxTail.Length]</td></tr>
+<tr><td>182</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return (&quot;&quot;, $&quot;{reason}; ReplyBytes={response.Length}; RxBytes={rxCount}; SkippedStreamFrames={skippedStreamFrames}; &quot; + $&quot;PendingStreamBytes={streamLength}; StreamCR={streamSawCr}; RxTailHex={Convert.ToHexString(tail)}&quot;);</td></tr>
+<tr><td>183</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(tail)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;Fail&quot;]
+ N0[&quot;L180 for&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L259">MethodDeclaration <code>IsNoResponseCommand</code> · L259–262</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L259-L262">Drilling.Common/Interface/Serial/CPowerMeter.cs:259–262</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.Common.Interface.CPowerMeter.IsNoResponseCommand(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -391,22 +650,22 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L58-L58">Drilling.Common/Interface/Serial/CPowerMeter.cs:58–58</a></td><td>IsNoResponseCommand</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L62-L62">Drilling.Common/Interface/Serial/CPowerMeter.cs:62–62</a></td><td>IsNoResponseCommand</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>176</td><td>command.Trim().ToLowerInvariant</td><td>resolved</td><td>string string.ToLowerInvariant()</td></tr>
-<tr><td>176</td><td>command.Trim</td><td>resolved</td><td>string string.Trim()</td></tr>
+<tr><td>261</td><td>command.Trim().ToLowerInvariant</td><td>resolved</td><td>string string.ToLowerInvariant()</td></tr>
+<tr><td>261</td><td>command.Trim</td><td>resolved</td><td>string string.Trim()</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>176</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: command.Trim().ToLowerInvariant()</td></tr>
-<tr><td>176</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: command.Trim()</td></tr>
-<tr><td>176</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return command.Trim().ToLowerInvariant()is &quot;*rst&quot; or &quot;dst&quot; or &quot;dsp&quot;;</td></tr>
+<tr><td>261</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: command.Trim().ToLowerInvariant()</td></tr>
+<tr><td>261</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: command.Trim()</td></tr>
+<tr><td>261</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return command.Trim().ToLowerInvariant()is &quot;*rst&quot; or &quot;dst&quot; or &quot;dsp&quot;;</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L179">MethodDeclaration <code>Build</code> · L179–194</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L179-L194">Drilling.Common/Interface/Serial/CPowerMeter.cs:179–194</a></p>
+<h3 id="L264">MethodDeclaration <code>Build</code> · L264–279</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L264-L279">Drilling.Common/Interface/Serial/CPowerMeter.cs:264–279</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Interface.CPowerMeter.Build(Drilling.Common.Interface.EN_POWER_METER_COMMAND, double)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -420,28 +679,28 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/CInterfaceManager.cs#L1431-L1431">Drilling.Common/Interface/CInterfaceManager.cs:1431–1431</a></td><td>CPowerMeter.Build</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L1486-L1486">Drilling.Common/Interface/CInterfaceManager.cs:1486–1486</a></td><td>CPowerMeter.Build</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>187</td><td>ToMeter(parameter).ToString</td><td>resolved</td><td>string double.ToString(string?, System.IFormatProvider?)</td></tr>
-<tr><td>187</td><td>ToMeter</td><td>resolved</td><td>double Drilling.Common.Interface.CPowerMeter.ToMeter(double) · Drilling.Common/Interface/Serial/CPowerMeter.cs:310</td></tr>
+<tr><td>272</td><td>ToMeter(parameter).ToString</td><td>resolved</td><td>string double.ToString(string?, System.IFormatProvider?)</td></tr>
+<tr><td>272</td><td>ToMeter</td><td>resolved</td><td>double Drilling.Common.Interface.CPowerMeter.ToMeter(double) · Drilling.Common/Interface/Serial/CPowerMeter.cs:394</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>181</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return command switch { EN_POWER_METER_COMMAND.ReadPower =&gt; &quot;pw?&quot;, EN_POWER_METER_COMMAND.QueryHardwareDescription =&gt; &quot;*ind&quot;, EN_POWER_METER_COMMAND.QuerySerialNumber =&gt; &quot;msn?&quot;, EN_POWER_METER_COMMAND.QueryWaveLength =&gt; &quot;wv?&quot;, EN_</td></tr>
-<tr><td>181</td><td>switch-expression</td><td>값별 결과식을 선택합니다: command switch { EN_POWER_METER_COMMAND.ReadPower =&gt; &quot;pw?&quot;, EN_POWER_METER_COMMAND.QueryHardwareDescription =&gt; &quot;*ind&quot;, EN_POWER_METER_COMMAND.QuerySerialNumber =&gt; &quot;msn?&quot;, EN_POWER_METER_COMMAND.QueryWaveLength =&gt; &quot;wv?&quot;, EN_POWER_M</td></tr>
-<tr><td>187</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ToMeter(parameter).ToString(&quot;F8&quot;, CultureInfo.InvariantCulture)</td></tr>
-<tr><td>187</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ToMeter(parameter)</td></tr>
+<tr><td>266</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return command switch { EN_POWER_METER_COMMAND.ReadPower =&gt; &quot;pw?&quot;, EN_POWER_METER_COMMAND.QueryHardwareDescription =&gt; &quot;*ind&quot;, EN_POWER_METER_COMMAND.QuerySerialNumber =&gt; &quot;msn?&quot;, EN_POWER_METER_COMMAND.QueryWaveLength =&gt; &quot;wv?&quot;, EN_</td></tr>
+<tr><td>266</td><td>switch-expression</td><td>값별 결과식을 선택합니다: command switch { EN_POWER_METER_COMMAND.ReadPower =&gt; &quot;pw?&quot;, EN_POWER_METER_COMMAND.QueryHardwareDescription =&gt; &quot;*ind&quot;, EN_POWER_METER_COMMAND.QuerySerialNumber =&gt; &quot;msn?&quot;, EN_POWER_METER_COMMAND.QueryWaveLength =&gt; &quot;wv?&quot;, EN_POWER_M</td></tr>
+<tr><td>272</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ToMeter(parameter).ToString(&quot;F8&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>272</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ToMeter(parameter)</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;Build&quot;]
- N0[&quot;L181 switch-expression&quot;]
+ N0[&quot;L266 switch-expression&quot;]
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L196">MethodDeclaration <code>IsSuccessResponse</code> · L196–199</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L196-L199">Drilling.Common/Interface/Serial/CPowerMeter.cs:196–199</a></p>
+<h3 id="L281">MethodDeclaration <code>IsSuccessResponse</code> · L281–284</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L281-L284">Drilling.Common/Interface/Serial/CPowerMeter.cs:281–284</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.Common.Interface.CPowerMeter.IsSuccessResponse(string)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -454,25 +713,24 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/CInterfaceManager.cs#L1467-L1467">Drilling.Common/Interface/CInterfaceManager.cs:1467–1467</a></td><td>CPowerMeter.IsSuccessResponse</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L204-L204">Drilling.Common/Interface/Serial/CPowerMeter.cs:204–204</a></td><td>IsSuccessResponse</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L294-L294">Drilling.Common/Interface/Serial/CPowerMeter.cs:294–294</a></td><td>IsSuccessResponse</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>198</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
-<tr><td>198</td><td>response.Trim().StartsWith</td><td>resolved</td><td>bool string.StartsWith(string, System.StringComparison)</td></tr>
-<tr><td>198</td><td>response.Trim</td><td>resolved</td><td>string string.Trim()</td></tr>
+<tr><td>283</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
+<tr><td>283</td><td>response.Trim().StartsWith</td><td>resolved</td><td>bool string.StartsWith(string, System.StringComparison)</td></tr>
+<tr><td>283</td><td>response.Trim</td><td>resolved</td><td>string string.Trim()</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>198</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(response)</td></tr>
-<tr><td>198</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: response.Trim().StartsWith(&quot;ERR&quot;, StringComparison.OrdinalIgnoreCase)</td></tr>
-<tr><td>198</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: response.Trim()</td></tr>
-<tr><td>198</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return !string.IsNullOrWhiteSpace(response) &amp;&amp; !response.Trim().StartsWith(&quot;ERR&quot;, StringComparison.OrdinalIgnoreCase);</td></tr>
+<tr><td>283</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(response)</td></tr>
+<tr><td>283</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: response.Trim().StartsWith(&quot;ERR&quot;, StringComparison.OrdinalIgnoreCase)</td></tr>
+<tr><td>283</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: response.Trim()</td></tr>
+<tr><td>283</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return !string.IsNullOrWhiteSpace(response) &amp;&amp; !response.Trim().StartsWith(&quot;ERR&quot;, StringComparison.OrdinalIgnoreCase);</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L201">MethodDeclaration <code>Apply</code> · L201–255</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L201-L255">Drilling.Common/Interface/Serial/CPowerMeter.cs:201–255</a></p>
+<h3 id="L286">MethodDeclaration <code>Apply</code> · L286–334</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L286-L334">Drilling.Common/Interface/Serial/CPowerMeter.cs:286–334</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CPowerMeter.Apply(Drilling.Common.Interface.EN_POWER_METER_COMMAND, double, string, Drilling.Common.Managers.ST_POWER_METER_STATUS, bool, double?)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -490,68 +748,82 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/CInterfaceManager.cs#L1446-L1446">Drilling.Common/Interface/CInterfaceManager.cs:1446–1446</a></td><td>CPowerMeter.Apply</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/CInterfaceManager.cs#L1465-L1465">Drilling.Common/Interface/CInterfaceManager.cs:1465–1465</a></td><td>CPowerMeter.Apply</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L1501-L1501">Drilling.Common/Interface/CInterfaceManager.cs:1501–1501</a></td><td>CPowerMeter.Apply</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L1520-L1520">Drilling.Common/Interface/CInterfaceManager.cs:1520–1520</a></td><td>CPowerMeter.Apply</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>203</td><td>CreateSimulationResponse</td><td>resolved</td><td>string Drilling.Common.Interface.CPowerMeter.CreateSimulationResponse(Drilling.Common.Interface.EN_POWER_METER_COMMAND, double, Drilling.Common.Managers.ST_POWER_METER_STATUS, double?) · Drilling.Common/Interface/Serial/CPowerMeter.cs:289</td></tr>
-<tr><td>203</td><td>response.Trim</td><td>resolved</td><td>string string.Trim()</td></tr>
-<tr><td>204</td><td>IsSuccessResponse</td><td>resolved</td><td>bool Drilling.Common.Interface.CPowerMeter.IsSuccessResponse(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:196</td></tr>
-<tr><td>215</td><td>command.ToString().ToUpperInvariant</td><td>resolved</td><td>string string.ToUpperInvariant()</td></tr>
-<tr><td>215</td><td>command.ToString</td><td>resolved · 동적 구현 선택 가능</td><td>string System.Enum.ToString()</td></tr>
-<tr><td>221</td><td>TryReadPower</td><td>resolved</td><td>bool Drilling.Common.Interface.CPowerMeter.TryReadPower(string, out double) · Drilling.Common/Interface/Serial/CPowerMeter.cs:315</td></tr>
-<tr><td>221</td><td>ApplyPowerValue</td><td>resolved</td><td>Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CPowerMeter.ApplyPowerValue(Drilling.Common.Managers.ST_POWER_METER_STATUS, double) · Drilling.Common/Interface/Serial/CPowerMeter.cs:257</td></tr>
-<tr><td>232</td><td>ReadWaveLengthNm</td><td>resolved</td><td>double Drilling.Common.Interface.CPowerMeter.ReadWaveLengthNm(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:304</td></tr>
-<tr><td>238</td><td>ApplyBeamPosition</td><td>resolved</td><td>Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CPowerMeter.ApplyBeamPosition(Drilling.Common.Managers.ST_POWER_METER_STATUS, string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:274</td></tr>
+<tr><td>288</td><td>CreateSimulationResponse</td><td>resolved</td><td>string Drilling.Common.Interface.CPowerMeter.CreateSimulationResponse(Drilling.Common.Interface.EN_POWER_METER_COMMAND, double, Drilling.Common.Managers.ST_POWER_METER_STATUS, double?) · Drilling.Common/Interface/Serial/CPowerMeter.cs:373</td></tr>
+<tr><td>288</td><td>response.Trim</td><td>resolved</td><td>string string.Trim()</td></tr>
+<tr><td>291</td><td>command.ToString().ToUpperInvariant</td><td>resolved</td><td>string string.ToUpperInvariant()</td></tr>
+<tr><td>291</td><td>command.ToString</td><td>resolved · 동적 구현 선택 가능</td><td>string System.Enum.ToString()</td></tr>
+<tr><td>294</td><td>IsSuccessResponse</td><td>resolved</td><td>bool Drilling.Common.Interface.CPowerMeter.IsSuccessResponse(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:281</td></tr>
+<tr><td>301</td><td>TryReadPower</td><td>resolved</td><td>bool Drilling.Common.Interface.CPowerMeter.TryReadPower(string, out double) · Drilling.Common/Interface/Serial/CPowerMeter.cs:399</td></tr>
+<tr><td>301</td><td>ApplyPowerValue</td><td>resolved</td><td>Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CPowerMeter.ApplyPowerValue(Drilling.Common.Managers.ST_POWER_METER_STATUS, double) · Drilling.Common/Interface/Serial/CPowerMeter.cs:336</td></tr>
+<tr><td>302</td><td>IsIdentityReply</td><td>resolved</td><td>bool Drilling.Common.Interface.CPowerMeter.IsIdentityReply(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:354</td></tr>
+<tr><td>302</td><td>char.IsAsciiLetter</td><td>resolved</td><td>bool char.IsAsciiLetter(char)</td></tr>
+<tr><td>305</td><td>IsIdentityReply</td><td>resolved</td><td>bool Drilling.Common.Interface.CPowerMeter.IsIdentityReply(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:354</td></tr>
+<tr><td>305</td><td>value.Any</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;char&gt;.Any&lt;char&gt;(System.Func&lt;char, bool&gt;)</td></tr>
+<tr><td>306</td><td>value.All</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;char&gt;.All&lt;char&gt;(System.Func&lt;char, bool&gt;)</td></tr>
+<tr><td>306</td><td>char.IsAsciiLetterOrDigit</td><td>resolved</td><td>bool char.IsAsciiLetterOrDigit(char)</td></tr>
+<tr><td>311</td><td>ReadWaveLengthNm</td><td>resolved</td><td>double Drilling.Common.Interface.CPowerMeter.ReadWaveLengthNm(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:388</td></tr>
+<tr><td>317</td><td>ApplyBeamPosition</td><td>resolved</td><td>Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CPowerMeter.ApplyBeamPosition(Drilling.Common.Managers.ST_POWER_METER_STATUS, string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:358</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>203</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CreateSimulationResponse(command, parameter, current, simulationPower)</td></tr>
-<tr><td>203</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: response.Trim()</td></tr>
-<tr><td>203</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: simulation ? CreateSimulationResponse(command, parameter, current, simulationPower) : response.Trim()</td></tr>
-<tr><td>203</td><td>local-declaration</td><td>지역 변수를 선언합니다: var value = simulation ? CreateSimulationResponse(command, parameter, current, simulationPower) : response.Trim();</td></tr>
-<tr><td>203</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: value = simulation ? CreateSimulationResponse(command, parameter, current, simulationPower) : response.Trim()</td></tr>
-<tr><td>204</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: IsSuccessResponse(value)</td></tr>
-<tr><td>204</td><td>if</td><td>조건에 따라 분기합니다: if (!simulation &amp;&amp; command != EN_POWER_METER_COMMAND.Reset &amp;&amp; !IsSuccessResponse(value))</td></tr>
-<tr><td>206</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return current with { LastError = EN_POWER_METER_ERROR.InvalidResponse, MeasuredAt = DateTimeOffset.Now };</td></tr>
-<tr><td>208</td><td>assignment</td><td>값을 대상에 대입합니다: LastError = EN_POWER_METER_ERROR.InvalidResponse</td></tr>
-<tr><td>209</td><td>assignment</td><td>값을 대상에 대입합니다: MeasuredAt = DateTimeOffset.Now</td></tr>
-<tr><td>213</td><td>local-declaration</td><td>지역 변수를 선언합니다: var ok = current with { LastCommand = command.ToString().ToUpperInvariant(), LastError = EN_POWER_METER_ERROR.Ok, MeasuredAt = DateTimeOffset.Now };</td></tr>
-<tr><td>213</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: ok = current with { LastCommand = command.ToString().ToUpperInvariant(), LastError = EN_POWER_METER_ERROR.Ok, MeasuredAt = DateTimeOffset.Now }</td></tr>
-<tr><td>215</td><td>assignment</td><td>값을 대상에 대입합니다: LastCommand = command.ToString().ToUpperInvariant()</td></tr>
-<tr><td>215</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: command.ToString().ToUpperInvariant()</td></tr>
-<tr><td>215</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: command.ToString()</td></tr>
-<tr><td>216</td><td>assignment</td><td>값을 대상에 대입합니다: LastError = EN_POWER_METER_ERROR.Ok</td></tr>
-<tr><td>217</td><td>assignment</td><td>값을 대상에 대입합니다: MeasuredAt = DateTimeOffset.Now</td></tr>
-<tr><td>219</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return command switch { EN_POWER_METER_COMMAND.ReadPower =&gt; TryReadPower(value, out var power) ? ApplyPowerValue(ok, power) : ok with { LastError = EN_POWER_METER_ERROR.InvalidResponse }, EN_POWER_METER_COMMAND.QueryHardwareDescri</td></tr>
-<tr><td>219</td><td>switch-expression</td><td>값별 결과식을 선택합니다: command switch { EN_POWER_METER_COMMAND.ReadPower =&gt; TryReadPower(value, out var power) ? ApplyPowerValue(ok, power) : ok with { LastError = EN_POWER_METER_ERROR.InvalidResponse }, EN_POWER_METER_COMMAND.QueryHardwareDescription =</td></tr>
-<tr><td>221</td><td>assignment</td><td>값을 대상에 대입합니다: LastError = EN_POWER_METER_ERROR.InvalidResponse</td></tr>
-<tr><td>221</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadPower(value, out var power)</td></tr>
-<tr><td>221</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ApplyPowerValue(ok, power)</td></tr>
-<tr><td>221</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: TryReadPower(value, out var power) ? ApplyPowerValue(ok, power) : ok with { LastError = EN_POWER_METER_ERROR.InvalidResponse }</td></tr>
-<tr><td>224</td><td>assignment</td><td>값을 대상에 대입합니다: ModelName = value</td></tr>
-<tr><td>228</td><td>assignment</td><td>값을 대상에 대입합니다: SerialNumber = value</td></tr>
-<tr><td>232</td><td>assignment</td><td>값을 대상에 대입합니다: WaveLengthNm = ReadWaveLengthNm(value)</td></tr>
-<tr><td>232</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadWaveLengthNm(value)</td></tr>
-<tr><td>236</td><td>assignment</td><td>값을 대상에 대입합니다: WaveLengthNm = parameter</td></tr>
-<tr><td>238</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ApplyBeamPosition(ok, value)</td></tr>
-<tr><td>241</td><td>assignment</td><td>값을 대상에 대입합니다: IsMeasuring = true</td></tr>
-<tr><td>245</td><td>assignment</td><td>값을 대상에 대입합니다: IsMeasuring = false</td></tr>
-<tr><td>249</td><td>assignment</td><td>값을 대상에 대입합니다: Unit = ok.Unit</td></tr>
-<tr><td>250</td><td>assignment</td><td>값을 대상에 대입합니다: MeasuredAt = DateTimeOffset.Now</td></tr>
-<tr><td>251</td><td>assignment</td><td>값을 대상에 대입합니다: LastCommand = &quot;RESET&quot;</td></tr>
+<tr><td>288</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CreateSimulationResponse(command, parameter, current, simulationPower)</td></tr>
+<tr><td>288</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: response.Trim()</td></tr>
+<tr><td>288</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: simulation ? CreateSimulationResponse(command, parameter, current, simulationPower) : response.Trim()</td></tr>
+<tr><td>288</td><td>local-declaration</td><td>지역 변수를 선언합니다: var value = simulation ? CreateSimulationResponse(command, parameter, current, simulationPower) : response.Trim();</td></tr>
+<tr><td>288</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: value = simulation ? CreateSimulationResponse(command, parameter, current, simulationPower) : response.Trim()</td></tr>
+<tr><td>289</td><td>local-declaration</td><td>지역 변수를 선언합니다: var ok = current with { LastCommand = command.ToString().ToUpperInvariant(), LastError = EN_POWER_METER_ERROR.Ok };</td></tr>
+<tr><td>289</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: ok = current with { LastCommand = command.ToString().ToUpperInvariant(), LastError = EN_POWER_METER_ERROR.Ok }</td></tr>
+<tr><td>291</td><td>assignment</td><td>값을 대상에 대입합니다: LastCommand = command.ToString().ToUpperInvariant()</td></tr>
+<tr><td>291</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: command.ToString().ToUpperInvariant()</td></tr>
+<tr><td>291</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: command.ToString()</td></tr>
+<tr><td>292</td><td>assignment</td><td>값을 대상에 대입합니다: LastError = EN_POWER_METER_ERROR.Ok</td></tr>
+<tr><td>294</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: IsSuccessResponse(value)</td></tr>
+<tr><td>294</td><td>if</td><td>조건에 따라 분기합니다: if (!IsSuccessResponse(value))</td></tr>
+<tr><td>296</td><td>assignment</td><td>값을 대상에 대입합니다: LastError = EN_POWER_METER_ERROR.InvalidResponse</td></tr>
+<tr><td>296</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return ok with { LastError = EN_POWER_METER_ERROR.InvalidResponse };</td></tr>
+<tr><td>299</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return command switch { EN_POWER_METER_COMMAND.ReadPower =&gt; TryReadPower(value, out var power) ? ApplyPowerValue(ok, power) : ok with { LastError = EN_POWER_METER_ERROR.InvalidResponse }, EN_POWER_METER_COMMAND.QueryHardwareDescri</td></tr>
+<tr><td>299</td><td>switch-expression</td><td>값별 결과식을 선택합니다: command switch { EN_POWER_METER_COMMAND.ReadPower =&gt; TryReadPower(value, out var power) ? ApplyPowerValue(ok, power) : ok with { LastError = EN_POWER_METER_ERROR.InvalidResponse }, EN_POWER_METER_COMMAND.QueryHardwareDescription =</td></tr>
+<tr><td>301</td><td>assignment</td><td>값을 대상에 대입합니다: LastError = EN_POWER_METER_ERROR.InvalidResponse</td></tr>
+<tr><td>301</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadPower(value, out var power)</td></tr>
+<tr><td>301</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ApplyPowerValue(ok, power)</td></tr>
+<tr><td>301</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: TryReadPower(value, out var power) ? ApplyPowerValue(ok, power) : ok with { LastError = EN_POWER_METER_ERROR.InvalidResponse }</td></tr>
+<tr><td>302</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: IsIdentityReply(value)</td></tr>
+<tr><td>302</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsAsciiLetter(value[0])</td></tr>
+<tr><td>302</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: IsIdentityReply(value) &amp;&amp; char.IsAsciiLetter(value[0]) ? ok with { ModelName = value } : ok with { LastError = EN_POWER_METER_ERROR.InvalidResponse }</td></tr>
+<tr><td>303</td><td>assignment</td><td>값을 대상에 대입합니다: ModelName = value</td></tr>
+<tr><td>304</td><td>assignment</td><td>값을 대상에 대입합니다: LastError = EN_POWER_METER_ERROR.InvalidResponse</td></tr>
+<tr><td>305</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: IsIdentityReply(value)</td></tr>
+<tr><td>305</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.Any(char.IsAsciiLetterOrDigit)</td></tr>
+<tr><td>305</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: IsIdentityReply(value) &amp;&amp; value.Any(char.IsAsciiLetterOrDigit) &amp;&amp; value.All(c =&gt; char.IsAsciiLetterOrDigit(c) || c is &#x27;-&#x27; or &#x27;_&#x27; or &#x27;.&#x27; or &#x27;/&#x27;) ? ok with { SerialNumber = value } : ok with { LastError = EN_POWER_METER_ERROR.Invali</td></tr>
+<tr><td>306</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.All(c =&gt; char.IsAsciiLetterOrDigit(c) || c is &#x27;-&#x27; or &#x27;_&#x27; or &#x27;.&#x27; or &#x27;/&#x27;)</td></tr>
+<tr><td>306</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsAsciiLetterOrDigit(c)</td></tr>
+<tr><td>307</td><td>assignment</td><td>값을 대상에 대입합니다: SerialNumber = value</td></tr>
+<tr><td>308</td><td>assignment</td><td>값을 대상에 대입합니다: LastError = EN_POWER_METER_ERROR.InvalidResponse</td></tr>
+<tr><td>311</td><td>assignment</td><td>값을 대상에 대입합니다: WaveLengthNm = ReadWaveLengthNm(value)</td></tr>
+<tr><td>311</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadWaveLengthNm(value)</td></tr>
+<tr><td>315</td><td>assignment</td><td>값을 대상에 대입합니다: WaveLengthNm = parameter</td></tr>
+<tr><td>317</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ApplyBeamPosition(ok, value)</td></tr>
+<tr><td>320</td><td>assignment</td><td>값을 대상에 대입합니다: IsMeasuring = true</td></tr>
+<tr><td>324</td><td>assignment</td><td>값을 대상에 대입합니다: IsMeasuring = false</td></tr>
+<tr><td>328</td><td>assignment</td><td>값을 대상에 대입합니다: Unit = ok.Unit</td></tr>
+<tr><td>329</td><td>assignment</td><td>값을 대상에 대입합니다: MeasuredAt = DateTimeOffset.Now</td></tr>
+<tr><td>330</td><td>assignment</td><td>값을 대상에 대입합니다: LastCommand = &quot;RESET&quot;</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;Apply&quot;]
- N0[&quot;L204 if&quot;]
+ N0[&quot;L294 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L219 switch-expression&quot;]
+ N1[&quot;L299 switch-expression&quot;]
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L257">MethodDeclaration <code>ApplyPowerValue</code> · L257–272</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L257-L272">Drilling.Common/Interface/Serial/CPowerMeter.cs:257–272</a></p>
+<h3 id="L336">MethodDeclaration <code>ApplyPowerValue</code> · L336–352</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L336-L352">Drilling.Common/Interface/Serial/CPowerMeter.cs:336–352</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CPowerMeter.ApplyPowerValue(Drilling.Common.Managers.ST_POWER_METER_STATUS, double)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -565,39 +837,68 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L221-L221">Drilling.Common/Interface/Serial/CPowerMeter.cs:221–221</a></td><td>ApplyPowerValue</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L301-L301">Drilling.Common/Interface/Serial/CPowerMeter.cs:301–301</a></td><td>ApplyPowerValue</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>261</td><td>Math.Min</td><td>resolved</td><td>double System.Math.Min(double, double)</td></tr>
-<tr><td>262</td><td>Math.Max</td><td>resolved</td><td>double System.Math.Max(double, double)</td></tr>
+<tr><td>340</td><td>Math.Min</td><td>resolved</td><td>double System.Math.Min(double, double)</td></tr>
+<tr><td>341</td><td>Math.Max</td><td>resolved</td><td>double System.Math.Max(double, double)</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>259</td><td>local-declaration</td><td>지역 변수를 선언합니다: var sampleCount = current.SampleCount + 1;</td></tr>
-<tr><td>259</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: sampleCount = current.SampleCount + 1</td></tr>
-<tr><td>260</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: current.SampleCount &lt;= 0 ? power : ((current.AveragePower * current.SampleCount) + power) / sampleCount</td></tr>
-<tr><td>260</td><td>local-declaration</td><td>지역 변수를 선언합니다: var average = current.SampleCount &lt;= 0 ? power : ((current.AveragePower * current.SampleCount) + power) / sampleCount;</td></tr>
-<tr><td>260</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: average = current.SampleCount &lt;= 0 ? power : ((current.AveragePower * current.SampleCount) + power) / sampleCount</td></tr>
-<tr><td>261</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(current.MinPower, power)</td></tr>
-<tr><td>261</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: current.SampleCount &lt;= 0 ? power : Math.Min(current.MinPower, power)</td></tr>
-<tr><td>261</td><td>local-declaration</td><td>지역 변수를 선언합니다: var min = current.SampleCount &lt;= 0 ? power : Math.Min(current.MinPower, power);</td></tr>
-<tr><td>261</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: min = current.SampleCount &lt;= 0 ? power : Math.Min(current.MinPower, power)</td></tr>
-<tr><td>262</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(current.MaxPower, power)</td></tr>
-<tr><td>262</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: current.SampleCount &lt;= 0 ? power : Math.Max(current.MaxPower, power)</td></tr>
-<tr><td>262</td><td>local-declaration</td><td>지역 변수를 선언합니다: var max = current.SampleCount &lt;= 0 ? power : Math.Max(current.MaxPower, power);</td></tr>
-<tr><td>262</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: max = current.SampleCount &lt;= 0 ? power : Math.Max(current.MaxPower, power)</td></tr>
-<tr><td>263</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return current with { MeasuredPower = power, AveragePower = average, MinPower = min, MaxPower = max, SampleCount = sampleCount, Unit = &quot;W&quot; };</td></tr>
-<tr><td>265</td><td>assignment</td><td>값을 대상에 대입합니다: MeasuredPower = power</td></tr>
-<tr><td>266</td><td>assignment</td><td>값을 대상에 대입합니다: AveragePower = average</td></tr>
-<tr><td>267</td><td>assignment</td><td>값을 대상에 대입합니다: MinPower = min</td></tr>
-<tr><td>268</td><td>assignment</td><td>값을 대상에 대입합니다: MaxPower = max</td></tr>
-<tr><td>269</td><td>assignment</td><td>값을 대상에 대입합니다: SampleCount = sampleCount</td></tr>
-<tr><td>270</td><td>assignment</td><td>값을 대상에 대입합니다: Unit = &quot;W&quot;</td></tr>
+<tr><td>338</td><td>local-declaration</td><td>지역 변수를 선언합니다: var sampleCount = current.SampleCount + 1;</td></tr>
+<tr><td>338</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: sampleCount = current.SampleCount + 1</td></tr>
+<tr><td>339</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: current.SampleCount &lt;= 0 ? power : ((current.AveragePower * current.SampleCount) + power) / sampleCount</td></tr>
+<tr><td>339</td><td>local-declaration</td><td>지역 변수를 선언합니다: var average = current.SampleCount &lt;= 0 ? power : ((current.AveragePower * current.SampleCount) + power) / sampleCount;</td></tr>
+<tr><td>339</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: average = current.SampleCount &lt;= 0 ? power : ((current.AveragePower * current.SampleCount) + power) / sampleCount</td></tr>
+<tr><td>340</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(current.MinPower, power)</td></tr>
+<tr><td>340</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: current.SampleCount &lt;= 0 ? power : Math.Min(current.MinPower, power)</td></tr>
+<tr><td>340</td><td>local-declaration</td><td>지역 변수를 선언합니다: var min = current.SampleCount &lt;= 0 ? power : Math.Min(current.MinPower, power);</td></tr>
+<tr><td>340</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: min = current.SampleCount &lt;= 0 ? power : Math.Min(current.MinPower, power)</td></tr>
+<tr><td>341</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(current.MaxPower, power)</td></tr>
+<tr><td>341</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: current.SampleCount &lt;= 0 ? power : Math.Max(current.MaxPower, power)</td></tr>
+<tr><td>341</td><td>local-declaration</td><td>지역 변수를 선언합니다: var max = current.SampleCount &lt;= 0 ? power : Math.Max(current.MaxPower, power);</td></tr>
+<tr><td>341</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: max = current.SampleCount &lt;= 0 ? power : Math.Max(current.MaxPower, power)</td></tr>
+<tr><td>342</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return current with { MeasuredPower = power, AveragePower = average, MinPower = min, MaxPower = max, SampleCount = sampleCount, MeasuredAt = DateTimeOffset.Now, Unit = &quot;W&quot; };</td></tr>
+<tr><td>344</td><td>assignment</td><td>값을 대상에 대입합니다: MeasuredPower = power</td></tr>
+<tr><td>345</td><td>assignment</td><td>값을 대상에 대입합니다: AveragePower = average</td></tr>
+<tr><td>346</td><td>assignment</td><td>값을 대상에 대입합니다: MinPower = min</td></tr>
+<tr><td>347</td><td>assignment</td><td>값을 대상에 대입합니다: MaxPower = max</td></tr>
+<tr><td>348</td><td>assignment</td><td>값을 대상에 대입합니다: SampleCount = sampleCount</td></tr>
+<tr><td>349</td><td>assignment</td><td>값을 대상에 대입합니다: MeasuredAt = DateTimeOffset.Now</td></tr>
+<tr><td>350</td><td>assignment</td><td>값을 대상에 대입합니다: Unit = &quot;W&quot;</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L274">MethodDeclaration <code>ApplyBeamPosition</code> · L274–287</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L274-L287">Drilling.Common/Interface/Serial/CPowerMeter.cs:274–287</a></p>
+<h3 id="L354">MethodDeclaration <code>IsIdentityReply</code> · L354–356</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L354-L356">Drilling.Common/Interface/Serial/CPowerMeter.cs:354–356</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Interface.CPowerMeter.IsIdentityReply(string)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:325:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L302-L302">Drilling.Common/Interface/Serial/CPowerMeter.cs:302–302</a></td><td>IsIdentityReply</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L305-L305">Drilling.Common/Interface/Serial/CPowerMeter.cs:305–305</a></td><td>IsIdentityReply</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>355</td><td>value.Equals</td><td>resolved</td><td>bool string.Equals(string?, System.StringComparison)</td></tr>
+<tr><td>356</td><td>value.All</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;char&gt;.All&lt;char&gt;(System.Func&lt;char, bool&gt;)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>355</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.Equals(&quot;OK&quot;, StringComparison.OrdinalIgnoreCase)</td></tr>
+<tr><td>356</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.All(c =&gt; c is &gt;= &#x27; &#x27; and &lt;= &#x27;~&#x27; and not &#x27;?&#x27;)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L358">MethodDeclaration <code>ApplyBeamPosition</code> · L358–371</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L358-L371">Drilling.Common/Interface/Serial/CPowerMeter.cs:358–371</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CPowerMeter.ApplyBeamPosition(Drilling.Common.Managers.ST_POWER_METER_STATUS, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -611,35 +912,35 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L238-L238">Drilling.Common/Interface/Serial/CPowerMeter.cs:238–238</a></td><td>ApplyBeamPosition</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L317-L317">Drilling.Common/Interface/Serial/CPowerMeter.cs:317–317</a></td><td>ApplyBeamPosition</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>276</td><td>value.Split</td><td>resolved</td><td>string[] string.Split(char[]?, System.StringSplitOptions)</td></tr>
-<tr><td>284</td><td>ReadDouble</td><td>resolved</td><td>double Drilling.Common.Interface.CPowerMeter.ReadDouble(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:322</td></tr>
-<tr><td>285</td><td>ReadDouble</td><td>resolved</td><td>double Drilling.Common.Interface.CPowerMeter.ReadDouble(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:322</td></tr>
+<tr><td>360</td><td>value.Split</td><td>resolved</td><td>string[] string.Split(char[]?, System.StringSplitOptions)</td></tr>
+<tr><td>368</td><td>ReadDouble</td><td>resolved</td><td>double Drilling.Common.Interface.CPowerMeter.ReadDouble(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:404</td></tr>
+<tr><td>369</td><td>ReadDouble</td><td>resolved</td><td>double Drilling.Common.Interface.CPowerMeter.ReadDouble(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:404</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>276</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.Split([&#x27;,&#x27;, &#x27;;&#x27;, &#x27; &#x27;], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)</td></tr>
-<tr><td>276</td><td>local-declaration</td><td>지역 변수를 선언합니다: var parts = value.Split([&#x27;,&#x27;, &#x27;;&#x27;, &#x27; &#x27;], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);</td></tr>
-<tr><td>276</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: parts = value.Split([&#x27;,&#x27;, &#x27;;&#x27;, &#x27; &#x27;], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)</td></tr>
-<tr><td>277</td><td>if</td><td>조건에 따라 분기합니다: if (parts.Length &lt; 2)</td></tr>
-<tr><td>279</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return current;</td></tr>
-<tr><td>282</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return current with { BeamPositionX = ReadDouble(parts[0]), BeamPositionY = ReadDouble(parts[1]) };</td></tr>
-<tr><td>284</td><td>assignment</td><td>값을 대상에 대입합니다: BeamPositionX = ReadDouble(parts[0])</td></tr>
-<tr><td>284</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(parts[0])</td></tr>
-<tr><td>285</td><td>assignment</td><td>값을 대상에 대입합니다: BeamPositionY = ReadDouble(parts[1])</td></tr>
-<tr><td>285</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(parts[1])</td></tr>
+<tr><td>360</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.Split([&#x27;,&#x27;, &#x27;;&#x27;, &#x27; &#x27;], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)</td></tr>
+<tr><td>360</td><td>local-declaration</td><td>지역 변수를 선언합니다: var parts = value.Split([&#x27;,&#x27;, &#x27;;&#x27;, &#x27; &#x27;], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);</td></tr>
+<tr><td>360</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: parts = value.Split([&#x27;,&#x27;, &#x27;;&#x27;, &#x27; &#x27;], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)</td></tr>
+<tr><td>361</td><td>if</td><td>조건에 따라 분기합니다: if (parts.Length &lt; 2)</td></tr>
+<tr><td>363</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return current;</td></tr>
+<tr><td>366</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return current with { BeamPositionX = ReadDouble(parts[0]), BeamPositionY = ReadDouble(parts[1]) };</td></tr>
+<tr><td>368</td><td>assignment</td><td>값을 대상에 대입합니다: BeamPositionX = ReadDouble(parts[0])</td></tr>
+<tr><td>368</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(parts[0])</td></tr>
+<tr><td>369</td><td>assignment</td><td>값을 대상에 대입합니다: BeamPositionY = ReadDouble(parts[1])</td></tr>
+<tr><td>369</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(parts[1])</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;ApplyBeamPosition&quot;]
- N0[&quot;L277 if&quot;]
+ N0[&quot;L361 if&quot;]
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L289">MethodDeclaration <code>CreateSimulationResponse</code> · L289–302</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L289-L302">Drilling.Common/Interface/Serial/CPowerMeter.cs:289–302</a></p>
+<h3 id="L373">MethodDeclaration <code>CreateSimulationResponse</code> · L373–386</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L373-L386">Drilling.Common/Interface/Serial/CPowerMeter.cs:373–386</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Interface.CPowerMeter.CreateSimulationResponse(Drilling.Common.Interface.EN_POWER_METER_COMMAND, double, Drilling.Common.Managers.ST_POWER_METER_STATUS, double?)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -655,47 +956,47 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L203-L203">Drilling.Common/Interface/Serial/CPowerMeter.cs:203–203</a></td><td>CreateSimulationResponse</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L288-L288">Drilling.Common/Interface/Serial/CPowerMeter.cs:288–288</a></td><td>CreateSimulationResponse</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>294</td><td>power.ToString</td><td>resolved</td><td>string double.ToString(string?, System.IFormatProvider?)</td></tr>
-<tr><td>295</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
-<tr><td>296</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
-<tr><td>297</td><td>ToMeter(current.WaveLengthNm).ToString</td><td>resolved</td><td>string double.ToString(string?, System.IFormatProvider?)</td></tr>
-<tr><td>297</td><td>ToMeter</td><td>resolved</td><td>double Drilling.Common.Interface.CPowerMeter.ToMeter(double) · Drilling.Common/Interface/Serial/CPowerMeter.cs:310</td></tr>
-<tr><td>298</td><td>ToMeter(parameter).ToString</td><td>resolved</td><td>string double.ToString(string?, System.IFormatProvider?)</td></tr>
-<tr><td>298</td><td>ToMeter</td><td>resolved</td><td>double Drilling.Common.Interface.CPowerMeter.ToMeter(double) · Drilling.Common/Interface/Serial/CPowerMeter.cs:310</td></tr>
-<tr><td>299</td><td>current.BeamPositionX.ToString</td><td>resolved</td><td>string double.ToString(string?, System.IFormatProvider?)</td></tr>
-<tr><td>299</td><td>current.BeamPositionY.ToString</td><td>resolved</td><td>string double.ToString(string?, System.IFormatProvider?)</td></tr>
+<tr><td>378</td><td>power.ToString</td><td>resolved</td><td>string double.ToString(string?, System.IFormatProvider?)</td></tr>
+<tr><td>379</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
+<tr><td>380</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
+<tr><td>381</td><td>ToMeter(current.WaveLengthNm).ToString</td><td>resolved</td><td>string double.ToString(string?, System.IFormatProvider?)</td></tr>
+<tr><td>381</td><td>ToMeter</td><td>resolved</td><td>double Drilling.Common.Interface.CPowerMeter.ToMeter(double) · Drilling.Common/Interface/Serial/CPowerMeter.cs:394</td></tr>
+<tr><td>382</td><td>ToMeter(parameter).ToString</td><td>resolved</td><td>string double.ToString(string?, System.IFormatProvider?)</td></tr>
+<tr><td>382</td><td>ToMeter</td><td>resolved</td><td>double Drilling.Common.Interface.CPowerMeter.ToMeter(double) · Drilling.Common/Interface/Serial/CPowerMeter.cs:394</td></tr>
+<tr><td>383</td><td>current.BeamPositionX.ToString</td><td>resolved</td><td>string double.ToString(string?, System.IFormatProvider?)</td></tr>
+<tr><td>383</td><td>current.BeamPositionY.ToString</td><td>resolved</td><td>string double.ToString(string?, System.IFormatProvider?)</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>291</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: current.MeasuredPower &lt;= 0.0 ? 1.204 : current.MeasuredPower + 0.003</td></tr>
-<tr><td>291</td><td>local-declaration</td><td>지역 변수를 선언합니다: var power = simulationPower ?? (current.MeasuredPower &lt;= 0.0 ? 1.204 : current.MeasuredPower + 0.003);</td></tr>
-<tr><td>291</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: power = simulationPower ?? (current.MeasuredPower &lt;= 0.0 ? 1.204 : current.MeasuredPower + 0.003)</td></tr>
-<tr><td>292</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return command switch { EN_POWER_METER_COMMAND.ReadPower =&gt; power.ToString(&quot;F4&quot;, CultureInfo.InvariantCulture), EN_POWER_METER_COMMAND.QueryHardwareDescription =&gt; string.IsNullOrWhiteSpace(current.ModelName) ? &quot;PowerMax&quot; : current</td></tr>
-<tr><td>292</td><td>switch-expression</td><td>값별 결과식을 선택합니다: command switch { EN_POWER_METER_COMMAND.ReadPower =&gt; power.ToString(&quot;F4&quot;, CultureInfo.InvariantCulture), EN_POWER_METER_COMMAND.QueryHardwareDescription =&gt; string.IsNullOrWhiteSpace(current.ModelName) ? &quot;PowerMax&quot; : current.ModelN</td></tr>
-<tr><td>294</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: power.ToString(&quot;F4&quot;, CultureInfo.InvariantCulture)</td></tr>
-<tr><td>295</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(current.ModelName)</td></tr>
-<tr><td>295</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(current.ModelName) ? &quot;PowerMax&quot; : current.ModelName</td></tr>
-<tr><td>296</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(current.SerialNumber)</td></tr>
-<tr><td>296</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(current.SerialNumber) ? &quot;PM_SIM_0000&quot; : current.SerialNumber</td></tr>
-<tr><td>297</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ToMeter(current.WaveLengthNm).ToString(&quot;0.########E+0&quot;, CultureInfo.InvariantCulture)</td></tr>
-<tr><td>297</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ToMeter(current.WaveLengthNm)</td></tr>
-<tr><td>298</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ToMeter(parameter).ToString(&quot;0.########E+0&quot;, CultureInfo.InvariantCulture)</td></tr>
-<tr><td>298</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ToMeter(parameter)</td></tr>
-<tr><td>299</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: current.BeamPositionX.ToString(&quot;F3&quot;, CultureInfo.InvariantCulture)</td></tr>
-<tr><td>299</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: current.BeamPositionY.ToString(&quot;F3&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>375</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: current.MeasuredPower &lt;= 0.0 ? 1.204 : current.MeasuredPower + 0.003</td></tr>
+<tr><td>375</td><td>local-declaration</td><td>지역 변수를 선언합니다: var power = simulationPower ?? (current.MeasuredPower &lt;= 0.0 ? 1.204 : current.MeasuredPower + 0.003);</td></tr>
+<tr><td>375</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: power = simulationPower ?? (current.MeasuredPower &lt;= 0.0 ? 1.204 : current.MeasuredPower + 0.003)</td></tr>
+<tr><td>376</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return command switch { EN_POWER_METER_COMMAND.ReadPower =&gt; power.ToString(&quot;F4&quot;, CultureInfo.InvariantCulture), EN_POWER_METER_COMMAND.QueryHardwareDescription =&gt; string.IsNullOrWhiteSpace(current.ModelName) ? &quot;PowerMax&quot; : current</td></tr>
+<tr><td>376</td><td>switch-expression</td><td>값별 결과식을 선택합니다: command switch { EN_POWER_METER_COMMAND.ReadPower =&gt; power.ToString(&quot;F4&quot;, CultureInfo.InvariantCulture), EN_POWER_METER_COMMAND.QueryHardwareDescription =&gt; string.IsNullOrWhiteSpace(current.ModelName) ? &quot;PowerMax&quot; : current.ModelN</td></tr>
+<tr><td>378</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: power.ToString(&quot;F4&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>379</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(current.ModelName)</td></tr>
+<tr><td>379</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(current.ModelName) ? &quot;PowerMax&quot; : current.ModelName</td></tr>
+<tr><td>380</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(current.SerialNumber)</td></tr>
+<tr><td>380</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(current.SerialNumber) ? &quot;PM_SIM_0000&quot; : current.SerialNumber</td></tr>
+<tr><td>381</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ToMeter(current.WaveLengthNm).ToString(&quot;0.########E+0&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>381</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ToMeter(current.WaveLengthNm)</td></tr>
+<tr><td>382</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ToMeter(parameter).ToString(&quot;0.########E+0&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>382</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ToMeter(parameter)</td></tr>
+<tr><td>383</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: current.BeamPositionX.ToString(&quot;F3&quot;, CultureInfo.InvariantCulture)</td></tr>
+<tr><td>383</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: current.BeamPositionY.ToString(&quot;F3&quot;, CultureInfo.InvariantCulture)</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;CreateSimulationResponse&quot;]
- N0[&quot;L292 switch-expression&quot;]
+ N0[&quot;L376 switch-expression&quot;]
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L304">MethodDeclaration <code>ReadWaveLengthNm</code> · L304–308</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L304-L308">Drilling.Common/Interface/Serial/CPowerMeter.cs:304–308</a></p>
+<h3 id="L388">MethodDeclaration <code>ReadWaveLengthNm</code> · L388–392</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L388-L392">Drilling.Common/Interface/Serial/CPowerMeter.cs:388–392</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.Common.Interface.CPowerMeter.ReadWaveLengthNm(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -708,23 +1009,23 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L232-L232">Drilling.Common/Interface/Serial/CPowerMeter.cs:232–232</a></td><td>ReadWaveLengthNm</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L311-L311">Drilling.Common/Interface/Serial/CPowerMeter.cs:311–311</a></td><td>ReadWaveLengthNm</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>306</td><td>ReadDouble</td><td>resolved</td><td>double Drilling.Common.Interface.CPowerMeter.ReadDouble(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:322</td></tr>
+<tr><td>390</td><td>ReadDouble</td><td>resolved</td><td>double Drilling.Common.Interface.CPowerMeter.ReadDouble(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:404</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>306</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value)</td></tr>
-<tr><td>306</td><td>local-declaration</td><td>지역 변수를 선언합니다: var number = ReadDouble(value);</td></tr>
-<tr><td>306</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: number = ReadDouble(value)</td></tr>
-<tr><td>307</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: number &lt; 0.01 ? number * 1_000_000_000.0 : number</td></tr>
-<tr><td>307</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return number &lt; 0.01 ? number * 1_000_000_000.0 : number;</td></tr>
+<tr><td>390</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(value)</td></tr>
+<tr><td>390</td><td>local-declaration</td><td>지역 변수를 선언합니다: var number = ReadDouble(value);</td></tr>
+<tr><td>390</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: number = ReadDouble(value)</td></tr>
+<tr><td>391</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: number &lt; 0.01 ? number * 1_000_000_000.0 : number</td></tr>
+<tr><td>391</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return number &lt; 0.01 ? number * 1_000_000_000.0 : number;</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L310">MethodDeclaration <code>ToMeter</code> · L310–313</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L310-L313">Drilling.Common/Interface/Serial/CPowerMeter.cs:310–313</a></p>
+<h3 id="L394">MethodDeclaration <code>ToMeter</code> · L394–397</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L394-L397">Drilling.Common/Interface/Serial/CPowerMeter.cs:394–397</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.Common.Interface.CPowerMeter.ToMeter(double)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -737,18 +1038,18 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L187-L187">Drilling.Common/Interface/Serial/CPowerMeter.cs:187–187</a></td><td>ToMeter</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L297-L297">Drilling.Common/Interface/Serial/CPowerMeter.cs:297–297</a></td><td>ToMeter</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L298-L298">Drilling.Common/Interface/Serial/CPowerMeter.cs:298–298</a></td><td>ToMeter</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L272-L272">Drilling.Common/Interface/Serial/CPowerMeter.cs:272–272</a></td><td>ToMeter</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L381-L381">Drilling.Common/Interface/Serial/CPowerMeter.cs:381–381</a></td><td>ToMeter</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L382-L382">Drilling.Common/Interface/Serial/CPowerMeter.cs:382–382</a></td><td>ToMeter</td><td>False</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>312</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: waveLengthNm &lt;= 0.0 ? 355e-9 : waveLengthNm * 1e-9</td></tr>
-<tr><td>312</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return waveLengthNm &lt;= 0.0 ? 355e-9 : waveLengthNm * 1e-9;</td></tr>
+<tr><td>396</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: waveLengthNm &lt;= 0.0 ? 355e-9 : waveLengthNm * 1e-9</td></tr>
+<tr><td>396</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return waveLengthNm &lt;= 0.0 ? 355e-9 : waveLengthNm * 1e-9;</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L315">MethodDeclaration <code>TryReadPower</code> · L315–320</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L315-L320">Drilling.Common/Interface/Serial/CPowerMeter.cs:315–320</a></p>
+<h3 id="L399">MethodDeclaration <code>TryReadPower</code> · L399–402</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L399-L402">Drilling.Common/Interface/Serial/CPowerMeter.cs:399–402</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.Common.Interface.CPowerMeter.TryReadPower(string, out double)</td></tr>
 <tr><td>접근/수식자</td><td>Internal / internal, static</td></tr>
@@ -762,37 +1063,25 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/CPowerMeasureRun.cs#L395-L395">Drilling.Common/Interface/CPowerMeasureRun.cs:395–395</a></td><td>CPowerMeter.TryReadPower</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L221-L221">Drilling.Common/Interface/Serial/CPowerMeter.cs:221–221</a></td><td>TryReadPower</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CPowerMeasureRun.cs#L395-L395">Drilling.Common/Interface/CPowerMeasureRun.cs:395–395</a></td><td>CPowerMeter.TryReadPower</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L301-L301">Drilling.Common/Interface/Serial/CPowerMeter.cs:301–301</a></td><td>TryReadPower</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>317</td><td>value.Trim</td><td>resolved</td><td>string string.Trim()</td></tr>
-<tr><td>318</td><td>new string</td><td>resolved</td><td>string.String(char[]?)</td></tr>
-<tr><td>318</td><td>text.TakeWhile(c =&gt; char.IsAsciiDigit(c) || c is &#x27;-&#x27; or &#x27;+&#x27; or &#x27;.&#x27; or &#x27;E&#x27; or &#x27;e&#x27;).ToArray</td><td>resolved</td><td>char[] System.Collections.Generic.IEnumerable&lt;char&gt;.ToArray&lt;char&gt;()</td></tr>
-<tr><td>318</td><td>text.TakeWhile</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;char&gt; System.Collections.Generic.IEnumerable&lt;char&gt;.TakeWhile&lt;char&gt;(System.Func&lt;char, bool&gt;)</td></tr>
-<tr><td>318</td><td>char.IsAsciiDigit</td><td>resolved</td><td>bool char.IsAsciiDigit(char)</td></tr>
-<tr><td>319</td><td>double.TryParse</td><td>resolved</td><td>bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double)</td></tr>
-<tr><td>319</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>401</td><td>double.TryParse</td><td>resolved</td><td>bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double)</td></tr>
+<tr><td>401</td><td>value.Trim</td><td>resolved</td><td>string string.Trim()</td></tr>
+<tr><td>401</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>317</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim()</td></tr>
-<tr><td>317</td><td>local-declaration</td><td>지역 변수를 선언합니다: var text = value.Trim();</td></tr>
-<tr><td>317</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: text = value.Trim()</td></tr>
-<tr><td>318</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new string(text.TakeWhile(c =&gt; char.IsAsciiDigit(c) || c is &#x27;-&#x27; or &#x27;+&#x27; or &#x27;.&#x27; or &#x27;E&#x27; or &#x27;e&#x27;).ToArray())</td></tr>
-<tr><td>318</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: text.TakeWhile(c =&gt; char.IsAsciiDigit(c) || c is &#x27;-&#x27; or &#x27;+&#x27; or &#x27;.&#x27; or &#x27;E&#x27; or &#x27;e&#x27;).ToArray()</td></tr>
-<tr><td>318</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: text.TakeWhile(c =&gt; char.IsAsciiDigit(c) || c is &#x27;-&#x27; or &#x27;+&#x27; or &#x27;.&#x27; or &#x27;E&#x27; or &#x27;e&#x27;)</td></tr>
-<tr><td>318</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsAsciiDigit(c)</td></tr>
-<tr><td>318</td><td>local-declaration</td><td>지역 변수를 선언합니다: var number = new string(text.TakeWhile(c =&gt; char.IsAsciiDigit(c) || c is &#x27;-&#x27; or &#x27;+&#x27; or &#x27;.&#x27; or &#x27;E&#x27; or &#x27;e&#x27;).ToArray());</td></tr>
-<tr><td>318</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: number = new string(text.TakeWhile(c =&gt; char.IsAsciiDigit(c) || c is &#x27;-&#x27; or &#x27;+&#x27; or &#x27;.&#x27; or &#x27;E&#x27; or &#x27;e&#x27;).ToArray())</td></tr>
-<tr><td>319</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(number, NumberStyles.Float, CultureInfo.InvariantCulture, out power)</td></tr>
-<tr><td>319</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(power)</td></tr>
-<tr><td>319</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return double.TryParse(number, NumberStyles.Float, CultureInfo.InvariantCulture, out power) &amp;&amp; double.IsFinite(power) &amp;&amp; power &gt;= 0;</td></tr>
+<tr><td>401</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(value.Trim(), NumberStyles.Float, CultureInfo.InvariantCulture, out power)</td></tr>
+<tr><td>401</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim()</td></tr>
+<tr><td>401</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(power)</td></tr>
+<tr><td>401</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return double.TryParse(value.Trim(), NumberStyles.Float, CultureInfo.InvariantCulture, out power) &amp;&amp; double.IsFinite(power) &amp;&amp; power &gt;= 0;</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L322">MethodDeclaration <code>ReadDouble</code> · L322–326</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L322-L326">Drilling.Common/Interface/Serial/CPowerMeter.cs:322–326</a></p>
+<h3 id="L404">MethodDeclaration <code>ReadDouble</code> · L404–408</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L404-L408">Drilling.Common/Interface/Serial/CPowerMeter.cs:404–408</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.Common.Interface.CPowerMeter.ReadDouble(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -805,27 +1094,27 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L284-L284">Drilling.Common/Interface/Serial/CPowerMeter.cs:284–284</a></td><td>ReadDouble</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L285-L285">Drilling.Common/Interface/Serial/CPowerMeter.cs:285–285</a></td><td>ReadDouble</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L306-L306">Drilling.Common/Interface/Serial/CPowerMeter.cs:306–306</a></td><td>ReadDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L368-L368">Drilling.Common/Interface/Serial/CPowerMeter.cs:368–368</a></td><td>ReadDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L369-L369">Drilling.Common/Interface/Serial/CPowerMeter.cs:369–369</a></td><td>ReadDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L390-L390">Drilling.Common/Interface/Serial/CPowerMeter.cs:390–390</a></td><td>ReadDouble</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>324</td><td>ReadLeadingNumber</td><td>resolved</td><td>string Drilling.Common.Interface.CPowerMeter.ReadLeadingNumber(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:328</td></tr>
-<tr><td>325</td><td>double.TryParse</td><td>resolved</td><td>bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double)</td></tr>
+<tr><td>406</td><td>ReadLeadingNumber</td><td>resolved</td><td>string Drilling.Common.Interface.CPowerMeter.ReadLeadingNumber(string) · Drilling.Common/Interface/Serial/CPowerMeter.cs:410</td></tr>
+<tr><td>407</td><td>double.TryParse</td><td>resolved</td><td>bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double)</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>324</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadLeadingNumber(value)</td></tr>
-<tr><td>324</td><td>local-declaration</td><td>지역 변수를 선언합니다: var normalized = ReadLeadingNumber(value);</td></tr>
-<tr><td>324</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: normalized = ReadLeadingNumber(value)</td></tr>
-<tr><td>325</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(normalized, NumberStyles.Float, CultureInfo.InvariantCulture, out var result)</td></tr>
-<tr><td>325</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: double.TryParse(normalized, NumberStyles.Float, CultureInfo.InvariantCulture, out var result) ? result : 0.0</td></tr>
-<tr><td>325</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return double.TryParse(normalized, NumberStyles.Float, CultureInfo.InvariantCulture, out var result) ? result : 0.0;</td></tr>
+<tr><td>406</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadLeadingNumber(value)</td></tr>
+<tr><td>406</td><td>local-declaration</td><td>지역 변수를 선언합니다: var normalized = ReadLeadingNumber(value);</td></tr>
+<tr><td>406</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: normalized = ReadLeadingNumber(value)</td></tr>
+<tr><td>407</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(normalized, NumberStyles.Float, CultureInfo.InvariantCulture, out var result)</td></tr>
+<tr><td>407</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: double.TryParse(normalized, NumberStyles.Float, CultureInfo.InvariantCulture, out var result) ? result : 0.0</td></tr>
+<tr><td>407</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return double.TryParse(normalized, NumberStyles.Float, CultureInfo.InvariantCulture, out var result) ? result : 0.0;</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L328">MethodDeclaration <code>ReadLeadingNumber</code> · L328–337</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L328-L337">Drilling.Common/Interface/Serial/CPowerMeter.cs:328–337</a></p>
+<h3 id="L410">MethodDeclaration <code>ReadLeadingNumber</code> · L410–419</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L410-L419">Drilling.Common/Interface/Serial/CPowerMeter.cs:410–419</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Interface.CPowerMeter.ReadLeadingNumber(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -838,29 +1127,29 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L324-L324">Drilling.Common/Interface/Serial/CPowerMeter.cs:324–324</a></td><td>ReadLeadingNumber</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L406-L406">Drilling.Common/Interface/Serial/CPowerMeter.cs:406–406</a></td><td>ReadLeadingNumber</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>335</td><td>value.Trim().TakeWhile(MatchesChar).ToArray</td><td>resolved</td><td>char[] System.Collections.Generic.IEnumerable&lt;char&gt;.ToArray&lt;char&gt;()</td></tr>
-<tr><td>335</td><td>value.Trim().TakeWhile</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;char&gt; System.Collections.Generic.IEnumerable&lt;char&gt;.TakeWhile&lt;char&gt;(System.Func&lt;char, bool&gt;)</td></tr>
-<tr><td>335</td><td>value.Trim</td><td>resolved</td><td>string string.Trim()</td></tr>
-<tr><td>336</td><td>new string</td><td>resolved</td><td>string.String(char[]?)</td></tr>
+<tr><td>417</td><td>value.Trim().TakeWhile(MatchesChar).ToArray</td><td>resolved</td><td>char[] System.Collections.Generic.IEnumerable&lt;char&gt;.ToArray&lt;char&gt;()</td></tr>
+<tr><td>417</td><td>value.Trim().TakeWhile</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;char&gt; System.Collections.Generic.IEnumerable&lt;char&gt;.TakeWhile&lt;char&gt;(System.Func&lt;char, bool&gt;)</td></tr>
+<tr><td>417</td><td>value.Trim</td><td>resolved</td><td>string string.Trim()</td></tr>
+<tr><td>418</td><td>new string</td><td>resolved</td><td>string.String(char[]?)</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>335</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().TakeWhile(MatchesChar).ToArray()</td></tr>
-<tr><td>335</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().TakeWhile(MatchesChar)</td></tr>
-<tr><td>335</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim()</td></tr>
-<tr><td>335</td><td>local-declaration</td><td>지역 변수를 선언합니다: var chars = value.Trim().TakeWhile(MatchesChar).ToArray();</td></tr>
-<tr><td>335</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: chars = value.Trim().TakeWhile(MatchesChar).ToArray()</td></tr>
-<tr><td>336</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new string (chars)</td></tr>
-<tr><td>336</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: chars.Length == 0 ? &quot;0&quot; : new string (chars)</td></tr>
-<tr><td>336</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return chars.Length == 0 ? &quot;0&quot; : new string (chars);</td></tr>
+<tr><td>417</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().TakeWhile(MatchesChar).ToArray()</td></tr>
+<tr><td>417</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().TakeWhile(MatchesChar)</td></tr>
+<tr><td>417</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim()</td></tr>
+<tr><td>417</td><td>local-declaration</td><td>지역 변수를 선언합니다: var chars = value.Trim().TakeWhile(MatchesChar).ToArray();</td></tr>
+<tr><td>417</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: chars = value.Trim().TakeWhile(MatchesChar).ToArray()</td></tr>
+<tr><td>418</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new string (chars)</td></tr>
+<tr><td>418</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: chars.Length == 0 ? &quot;0&quot; : new string (chars)</td></tr>
+<tr><td>418</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return chars.Length == 0 ? &quot;0&quot; : new string (chars);</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L330">LocalFunctionStatement <code>MatchesChar</code> · L330–333</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L330-L333">Drilling.Common/Interface/Serial/CPowerMeter.cs:330–333</a></p>
+<h3 id="L412">LocalFunctionStatement <code>MatchesChar</code> · L412–415</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L412-L415">Drilling.Common/Interface/Serial/CPowerMeter.cs:412–415</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool MatchesChar(char)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -874,161 +1163,161 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>332</td><td>char.IsDigit</td><td>resolved</td><td>bool char.IsDigit(char)</td></tr>
+<tr><td>414</td><td>char.IsDigit</td><td>resolved</td><td>bool char.IsDigit(char)</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>332</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsDigit(character)</td></tr>
-<tr><td>332</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return char.IsDigit(character) || character == &#x27;-&#x27; || character == &#x27;+&#x27; || character == &#x27;.&#x27; || character == &#x27;E&#x27; || character == &#x27;e&#x27;;</td></tr>
+<tr><td>414</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsDigit(character)</td></tr>
+<tr><td>414</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return char.IsDigit(character) || character == &#x27;-&#x27; || character == &#x27;+&#x27; || character == &#x27;.&#x27; || character == &#x27;E&#x27; || character == &#x27;e&#x27;;</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L342">EnumMemberDeclaration <code>ReadPower</code> · L342–342</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L342-L342">Drilling.Common/Interface/Serial/CPowerMeter.cs:342–342</a></p>
+<h3 id="L424">EnumMemberDeclaration <code>ReadPower</code> · L424–424</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L424-L424">Drilling.Common/Interface/Serial/CPowerMeter.cs:424–424</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.ReadPower</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:12687:EnumDeclaration</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:17085:EnumDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L343">EnumMemberDeclaration <code>QueryHardwareDescription</code> · L343–343</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L343-L343">Drilling.Common/Interface/Serial/CPowerMeter.cs:343–343</a></p>
+<h3 id="L425">EnumMemberDeclaration <code>QueryHardwareDescription</code> · L425–425</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L425-L425">Drilling.Common/Interface/Serial/CPowerMeter.cs:425–425</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.QueryHardwareDescription</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:12687:EnumDeclaration</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:17085:EnumDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L344">EnumMemberDeclaration <code>QuerySerialNumber</code> · L344–344</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L344-L344">Drilling.Common/Interface/Serial/CPowerMeter.cs:344–344</a></p>
+<h3 id="L426">EnumMemberDeclaration <code>QuerySerialNumber</code> · L426–426</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L426-L426">Drilling.Common/Interface/Serial/CPowerMeter.cs:426–426</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.QuerySerialNumber</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:12687:EnumDeclaration</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:17085:EnumDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L345">EnumMemberDeclaration <code>QueryWaveLength</code> · L345–345</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L345-L345">Drilling.Common/Interface/Serial/CPowerMeter.cs:345–345</a></p>
+<h3 id="L427">EnumMemberDeclaration <code>QueryWaveLength</code> · L427–427</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L427-L427">Drilling.Common/Interface/Serial/CPowerMeter.cs:427–427</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.QueryWaveLength</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:12687:EnumDeclaration</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:17085:EnumDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L346">EnumMemberDeclaration <code>SetWaveLength</code> · L346–346</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L346-L346">Drilling.Common/Interface/Serial/CPowerMeter.cs:346–346</a></p>
+<h3 id="L428">EnumMemberDeclaration <code>SetWaveLength</code> · L428–428</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L428-L428">Drilling.Common/Interface/Serial/CPowerMeter.cs:428–428</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.SetWaveLength</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:12687:EnumDeclaration</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:17085:EnumDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L347">EnumMemberDeclaration <code>QueryBeamPosition</code> · L347–347</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L347-L347">Drilling.Common/Interface/Serial/CPowerMeter.cs:347–347</a></p>
+<h3 id="L429">EnumMemberDeclaration <code>QueryBeamPosition</code> · L429–429</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L429-L429">Drilling.Common/Interface/Serial/CPowerMeter.cs:429–429</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.QueryBeamPosition</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:12687:EnumDeclaration</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:17085:EnumDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L348">EnumMemberDeclaration <code>StartStreaming</code> · L348–348</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L348-L348">Drilling.Common/Interface/Serial/CPowerMeter.cs:348–348</a></p>
+<h3 id="L430">EnumMemberDeclaration <code>StartStreaming</code> · L430–430</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L430-L430">Drilling.Common/Interface/Serial/CPowerMeter.cs:430–430</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.StartStreaming</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:12687:EnumDeclaration</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:17085:EnumDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L349">EnumMemberDeclaration <code>StopStreaming</code> · L349–349</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L349-L349">Drilling.Common/Interface/Serial/CPowerMeter.cs:349–349</a></p>
+<h3 id="L431">EnumMemberDeclaration <code>StopStreaming</code> · L431–431</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L431-L431">Drilling.Common/Interface/Serial/CPowerMeter.cs:431–431</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.StopStreaming</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:12687:EnumDeclaration</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:17085:EnumDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L350">EnumMemberDeclaration <code>Reset</code> · L350–350</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L350-L350">Drilling.Common/Interface/Serial/CPowerMeter.cs:350–350</a></p>
+<h3 id="L432">EnumMemberDeclaration <code>Reset</code> · L432–432</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L432-L432">Drilling.Common/Interface/Serial/CPowerMeter.cs:432–432</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.Reset</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:12687:EnumDeclaration</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:17085:EnumDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L351">EnumMemberDeclaration <code>Refresh</code> · L351–351</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L351-L351">Drilling.Common/Interface/Serial/CPowerMeter.cs:351–351</a></p>
+<h3 id="L433">EnumMemberDeclaration <code>Refresh</code> · L433–433</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L433-L433">Drilling.Common/Interface/Serial/CPowerMeter.cs:433–433</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.Refresh</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:12687:EnumDeclaration</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:17085:EnumDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L356">EnumMemberDeclaration <code>Ok</code> · L356–356</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L356-L356">Drilling.Common/Interface/Serial/CPowerMeter.cs:356–356</a></p>
+<h3 id="L438">EnumMemberDeclaration <code>Ok</code> · L438–438</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L438-L438">Drilling.Common/Interface/Serial/CPowerMeter.cs:438–438</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.Ok</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:12934:EnumDeclaration</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:17332:EnumDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L357">EnumMemberDeclaration <code>Error</code> · L357–357</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L357-L357">Drilling.Common/Interface/Serial/CPowerMeter.cs:357–357</a></p>
+<h3 id="L439">EnumMemberDeclaration <code>Error</code> · L439–439</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L439-L439">Drilling.Common/Interface/Serial/CPowerMeter.cs:439–439</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.Error</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:12934:EnumDeclaration</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:17332:EnumDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L358">EnumMemberDeclaration <code>Timeout</code> · L358–358</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L358-L358">Drilling.Common/Interface/Serial/CPowerMeter.cs:358–358</a></p>
+<h3 id="L440">EnumMemberDeclaration <code>Timeout</code> · L440–440</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L440-L440">Drilling.Common/Interface/Serial/CPowerMeter.cs:440–440</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.Timeout</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:12934:EnumDeclaration</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:17332:EnumDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L359">EnumMemberDeclaration <code>InvalidResponse</code> · L359–359</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L359-L359">Drilling.Common/Interface/Serial/CPowerMeter.cs:359–359</a></p>
+<h3 id="L441">EnumMemberDeclaration <code>InvalidResponse</code> · L441–441</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L441-L441">Drilling.Common/Interface/Serial/CPowerMeter.cs:441–441</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.InvalidResponse</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:12934:EnumDeclaration</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:17332:EnumDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L360">EnumMemberDeclaration <code>NotSupported</code> · L360–360</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Interface/Serial/CPowerMeter.cs#L360-L360">Drilling.Common/Interface/Serial/CPowerMeter.cs:360–360</a></p>
+<h3 id="L442">EnumMemberDeclaration <code>NotSupported</code> · L442–442</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L442-L442">Drilling.Common/Interface/Serial/CPowerMeter.cs:442–442</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.NotSupported</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR</td></tr>
-<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:12934:EnumDeclaration</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Interface/Serial/CPowerMeter.cs:17332:EnumDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>

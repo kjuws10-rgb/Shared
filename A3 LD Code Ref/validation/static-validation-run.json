@@ -2,7 +2,7 @@
   "schemaVersion": "a3-full-validator-run/1",
   "exitCode": 0,
   "passed": true,
-  "elapsedSeconds": 760.27,
+  "elapsedSeconds": 49.88,
   "fullValidationExecutions": 1,
   "report": "validation/doc-generator/static-validation.json",
   "sameByteAlias": "validation/doc-generator/reference-validation.json",
