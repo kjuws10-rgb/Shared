@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs
-Commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Menu.Menus;
@@ -71,8 +71,8 @@ L000034 |     public Task<IReadOnlyDictionary<CSampleReviewPointId, CManualInspe
 L000035 |         CSampleReviewResultFrame frame, ENSampleOffsetMethod method, CancellationToken token) ⟦EOL⟧
 // 해설 L36: 구문 블록 경계입니다 · 소속 CalculateSampleOffsetPreviewAsync.
 L000036 |     { ⟦EOL⟧
-// 해설 L37: 조건에 따라 분기합니다: if (method != ENSampleOffsetMethod.Direct && method != frame.NativeOffsetMethod)
-L000037 |         if (method != ENSampleOffsetMethod.Direct && method != frame.NativeOffsetMethod) ⟦EOL⟧
+// 해설 L37: 조건에 따라 분기합니다: if (method != frame.NativeOffsetMethod)
+L000037 |         if (method != frame.NativeOffsetMethod) ⟦EOL⟧
 // 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("이 검사 결과에서 사용할 수 없는 계산 방식입니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("이 검사 결과에서 사용할 수 없는 계산 방식입니다.");
 L000038 |             throw new InvalidOperationException("이 검사 결과에서 사용할 수 없는 계산 방식입니다."); ⟦EOL⟧
 // 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.RecipeId.Equals(plan.RecipeId, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (_lastAllPlan is not { } plan || !frame.RecipeId.Equals(plan.RecipeId, StringComparison.OrdinalIgnoreCase) || !frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase))
@@ -109,8 +109,8 @@ L000054 |             } ⟦EOL⟧
 L000055 |  ⟦EOL⟧
 // 해설 L56: 조건에 따라 분기합니다: if (method == ENSampleOffsetMethod.Fine && measured.Count != frame.Shots.Count)
 L000056 |             if (method == ENSampleOffsetMethod.Fine && measured.Count != frame.Shots.Count) ⟦EOL⟧
-// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("FINE 보간은 유효한 OK 결과만 있을 때 가능합니다. 결과를 수정하거나 1:1을 선택해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("FINE 보간은 유효한 OK 결과만 있을 때 가능합니다. 결과를 수정하거나 1:1을 선택해 주세요.");
-L000057 |                 throw new InvalidOperationException("FINE 보간은 유효한 OK 결과만 있을 때 가능합니다. 결과를 수정하거나 1:1을 선택해 주세요."); ⟦EOL⟧
+// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("FINE 보간은 유효한 OK 결과만 있을 때 가능합니다. 검사 결과를 확인하고 수정하거나 재검사해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("FINE 보간은 유효한 OK 결과만 있을 때 가능합니다. 검사 결과를 확인하고 수정하거나 재검사해 주세요.");
+L000057 |                 throw new InvalidOperationException("FINE 보간은 유효한 OK 결과만 있을 때 가능합니다. 검사 결과를 확인하고 수정하거나 재검사해 주세요."); ⟦EOL⟧
 // 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Offset을 계산할 OK SHOT이 없습니다.") / 조건에 따라 분기합니다: if (measured.Count == 0) / 예외를 발생/전달합니다: throw new InvalidOperationException("Offset을 계산할 OK SHOT이 없습니다.");
 L000058 |             if (measured.Count == 0) throw new InvalidOperationException("Offset을 계산할 OK SHOT이 없습니다."); ⟦EOL⟧
 L000059 |  ⟦EOL⟧
@@ -140,8 +140,8 @@ L000070 |                 }; ⟦EOL⟧
 L000071 |                 if (measured.GroupBy(point => (point.HeadNo, scope == EN_REVIEW_CORRECTION_SCOPE.HeadCell ? point.CellNo : 0)) ⟦EOL⟧
 // 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Count()
 L000072 |                     .Any(group => group.Count() > 1)) ⟦EOL⟧
-// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("ROUGH 적용 범위에 기준 SHOT이 여러 개 있습니다. 1:1을 선택해 주세요.") / 예외를 발생/전달합니다: throw new InvalidDataException("ROUGH 적용 범위에 기준 SHOT이 여러 개 있습니다. 1:1을 선택해 주세요.");
-L000073 |                     throw new InvalidDataException("ROUGH 적용 범위에 기준 SHOT이 여러 개 있습니다. 1:1을 선택해 주세요."); ⟦EOL⟧
+// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("ROUGH 적용 범위에 기준 SHOT이 여러 개 있습니다. 검사 결과와 HEAD/CELL 기준을 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidDataException("ROUGH 적용 범위에 기준 SHOT이 여러 개 있습니다. 검사 결과와 HEAD/CELL 기준을 확인해 주세요.");
+L000073 |                     throw new InvalidDataException("ROUGH 적용 범위에 기준 SHOT이 여러 개 있습니다. 검사 결과와 HEAD/CELL 기준을 확인해 주세요."); ⟦EOL⟧
 // 해설 L74: 값을 대상에 대입합니다: CorrectionPlan = new(EN_REVIEW_CORRECTION_RULE.Rough, scope, targets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(EN_REVIEW_CORRECTION_RULE.Rough, scope, targets) / 지역 변수를 선언합니다: var rough = plan with { CorrectionPlan = new(EN_REVIEW_CORRECTION_RULE.Rough, scope, targets) }; / 변수의 초기값을 지정합니다: rough = plan with { CorrectionPlan = new(EN_REVIEW_CORRECTION_RULE.Rough, scope, targets) }
 L000074 |                 var rough = plan with { CorrectionPlan = new(EN_REVIEW_CORRECTION_RULE.Rough, scope, targets) }; ⟦EOL⟧
 // 해설 L75: 값을 대상에 대입합니다: deltas = CReviewManager.ProjectCorrectionRows(rough, measured) .Select(point => new ST_FINE_OFFSET_DELTA(point, point.ErrorX, point.ErrorY)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewManager.ProjectCorrectionRows(rough, measured) .Select(point => new ST_FINE_OFFSET_DELTA(point, point.ErrorX, point.ErrorY)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewManager.ProjectCorrectionRows(rough, measured)
@@ -180,652 +180,800 @@ L000091 |         if (points.Count == 0) ⟦EOL⟧
 L000092 |             throw new ArgumentException("결과값을 수정할 SHOT을 선택해 주세요.", nameof(points)); ⟦EOL⟧
 // 해설 L93: 값을 대상에 대입합니다: var (source, rows, loaded) = await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId) / 비동기 완료를 기다립니다: await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId)
 L000093 |         var (source, rows, loaded) = await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId); ⟦EOL⟧
-// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultCoordinateParameters(_lastRecipe!) / 지역 변수를 선언합니다: var parameters = SampleResultCoordinateParameters(_lastRecipe!); / 변수의 초기값을 지정합니다: parameters = SampleResultCoordinateParameters(_lastRecipe!)
-L000094 |         var parameters = SampleResultCoordinateParameters(_lastRecipe!); ⟦EOL⟧
-// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: CScannerAxisTransform.ReadStageDirection(parameters) / 지역 변수를 선언합니다: var stageY = yMm * CScannerAxisTransform.ReadStageDirection(parameters); / 변수의 초기값을 지정합니다: stageY = yMm * CScannerAxisTransform.ReadStageDirection(parameters)
-L000095 |         var stageY = yMm * CScannerAxisTransform.ReadStageDirection(parameters); ⟦EOL⟧
-// 해설 L96: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Distinct().Select(point => { if (!rows.TryGetValue(point, out var row)) throw new InvalidOperationException("결과 파일에서 선택한 SHOT을 찾을 수 없습니다."); return new ST_REVIEW_RESULT_EDIT_UPDATE(row.CellNo, row.ShotKey, row.Sho… / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Distinct() / 지역 변수를 선언합니다: var updates = points.Distinct().Select(point => { if (!rows.TryGetValue(point, out var row)) throw new InvalidOperationException("결과 파일에서 선택한 SHOT을 찾을 수 없습니다."); return new ST_REVIEW_RESULT_EDIT_UPDATE(row.CellNo, row.ShotKey, r
-L000096 |         var updates = points.Distinct().Select(point => ⟦EOL⟧
-// 해설 L97: 구문 블록 경계입니다 · 소속 EditSampleResultAsync.
-L000097 |         { ⟦EOL⟧
-// 해설 L98: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.TryGetValue(point, out var row) / 조건에 따라 분기합니다: if (!rows.TryGetValue(point, out var row))
-L000098 |             if (!rows.TryGetValue(point, out var row)) ⟦EOL⟧
-// 해설 L99: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("결과 파일에서 선택한 SHOT을 찾을 수 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("결과 파일에서 선택한 SHOT을 찾을 수 없습니다.");
-L000099 |                 throw new InvalidOperationException("결과 파일에서 선택한 SHOT을 찾을 수 없습니다."); ⟦EOL⟧
-// 해설 L100: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_RESULT_EDIT_UPDATE(row.CellNo, row.ShotKey, row.ShotName, loaded.GetShotBeam(point), xMm, stageY, row.Judge) / 호출자에게 값 또는 제어를 반환합니다: return new ST_REVIEW_RESULT_EDIT_UPDATE(row.CellNo, row.ShotKey, row.ShotName, loaded.GetShotBeam(point), xMm, stageY, row.Judge);
-L000100 |             return new ST_REVIEW_RESULT_EDIT_UPDATE(row.CellNo, row.ShotKey, row.ShotName, ⟦EOL⟧
-// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.GetShotBeam(point)
-L000101 |                 loaded.GetShotBeam(point), xMm, stageY, row.Judge); ⟦EOL⟧
-// 해설 L102: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Menu.Menus.CMenuReview.EditSampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IReadOnlyC
-L000102 |         }).ToArray(); ⟦EOL⟧
-// 해설 L103: 지역 변수를 선언합니다: var store = SampleResultFile!; / 변수의 초기값을 지정합니다: store = SampleResultFile!
-L000103 |         var store = SampleResultFile!; ⟦EOL⟧
-// 해설 L104: 비동기 완료를 기다립니다: await Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveEditedRevision(source, updates, DateTimeOffset.Now) / 지역 변수를 선언합니다: var path = await Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now)); / 변수의 초기값을 지정합니다: path = await Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now))
-L000104 |         var path = await Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now)); ⟦EOL⟧
-// 해설 L105: 비동기 완료를 기다립니다: await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: OpenSampleResultAsync(path, frame.RecipeId, frame.RunId) / 호출자에게 값 또는 제어를 반환합니다: return await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId);
-L000105 |         return await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId); ⟦EOL⟧
-// 해설 L106: 구문 블록 경계입니다 · 소속 EditSampleResultAsync.
-L000106 |     } ⟦EOL⟧
-L000107 |  ⟦EOL⟧
-// 해설 L108: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Menu.Menus.CMenuReview.SetSampleResultJudgeAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IReadO
-L000108 |     public async Task<CSampleReviewResultFrame> SetSampleResultJudgeAsync(CSampleReviewResultFrame frame, ⟦EOL⟧
+// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: RequireDirectlyInspectedShots(loaded, points)
+L000094 |         RequireDirectlyInspectedShots(loaded, points); ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultCoordinateParameters(_lastRecipe!) / 지역 변수를 선언합니다: var parameters = SampleResultCoordinateParameters(_lastRecipe!); / 변수의 초기값을 지정합니다: parameters = SampleResultCoordinateParameters(_lastRecipe!)
+L000095 |         var parameters = SampleResultCoordinateParameters(_lastRecipe!); ⟦EOL⟧
+// 해설 L96: 함수·델리게이트 또는 객체 생성자를 호출합니다: CScannerAxisTransform.ReadStageDirection(parameters) / 지역 변수를 선언합니다: var stageY = yMm * CScannerAxisTransform.ReadStageDirection(parameters); / 변수의 초기값을 지정합니다: stageY = yMm * CScannerAxisTransform.ReadStageDirection(parameters)
+L000096 |         var stageY = yMm * CScannerAxisTransform.ReadStageDirection(parameters); ⟦EOL⟧
+// 해설 L97: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Distinct().Select(point => { if (!rows.TryGetValue(point, out var row)) throw new InvalidOperationException("결과 파일에서 선택한 SHOT을 찾을 수 없습니다."); return new ST_REVIEW_RESULT_EDIT_UPDATE(row.CellNo, row.ShotKey, row.Sho… / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Distinct() / 지역 변수를 선언합니다: var updates = points.Distinct().Select(point => { if (!rows.TryGetValue(point, out var row)) throw new InvalidOperationException("결과 파일에서 선택한 SHOT을 찾을 수 없습니다."); return new ST_REVIEW_RESULT_EDIT_UPDATE(row.CellNo, row.ShotKey, r
+L000097 |         var updates = points.Distinct().Select(point => ⟦EOL⟧
+// 해설 L98: 구문 블록 경계입니다 · 소속 EditSampleResultAsync.
+L000098 |         { ⟦EOL⟧
+// 해설 L99: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.TryGetValue(point, out var row) / 조건에 따라 분기합니다: if (!rows.TryGetValue(point, out var row))
+L000099 |             if (!rows.TryGetValue(point, out var row)) ⟦EOL⟧
+// 해설 L100: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("결과 파일에서 선택한 SHOT을 찾을 수 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("결과 파일에서 선택한 SHOT을 찾을 수 없습니다.");
+L000100 |                 throw new InvalidOperationException("결과 파일에서 선택한 SHOT을 찾을 수 없습니다."); ⟦EOL⟧
+// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_RESULT_EDIT_UPDATE(row.CellNo, row.ShotKey, row.ShotName, loaded.GetShotBeam(point), xMm, stageY, row.Judge) / 호출자에게 값 또는 제어를 반환합니다: return new ST_REVIEW_RESULT_EDIT_UPDATE(row.CellNo, row.ShotKey, row.ShotName, loaded.GetShotBeam(point), xMm, stageY, row.Judge);
+L000101 |             return new ST_REVIEW_RESULT_EDIT_UPDATE(row.CellNo, row.ShotKey, row.ShotName, ⟦EOL⟧
+// 해설 L102: 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.GetShotBeam(point)
+L000102 |                 loaded.GetShotBeam(point), xMm, stageY, row.Judge); ⟦EOL⟧
+// 해설 L103: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Menu.Menus.CMenuReview.EditSampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IReadOnlyC
+L000103 |         }).ToArray(); ⟦EOL⟧
+// 해설 L104: 지역 변수를 선언합니다: var store = SampleResultFile!; / 변수의 초기값을 지정합니다: store = SampleResultFile!
+L000104 |         var store = SampleResultFile!; ⟦EOL⟧
+// 해설 L105: 비동기 완료를 기다립니다: await Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveEditedRevision(source, updates, DateTimeOffset.Now) / 지역 변수를 선언합니다: var path = await Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now)); / 변수의 초기값을 지정합니다: path = await Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now))
+L000105 |         var path = await Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now)); ⟦EOL⟧
+// 해설 L106: 비동기 완료를 기다립니다: await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: OpenSampleResultAsync(path, frame.RecipeId, frame.RunId) / 호출자에게 값 또는 제어를 반환합니다: return await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId);
+L000106 |         return await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId); ⟦EOL⟧
+// 해설 L107: 구문 블록 경계입니다 · 소속 EditSampleResultAsync.
+L000107 |     } ⟦EOL⟧
+L000108 |  ⟦EOL⟧
 // 해설 L109: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Menu.Menus.CMenuReview.SetSampleResultJudgeAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IReadO
-L000109 |         IReadOnlyCollection<CSampleReviewPointId> points, string judge) ⟦EOL⟧
-// 해설 L110: 구문 블록 경계입니다 · 소속 SetSampleResultJudgeAsync.
-L000110 |     { ⟦EOL⟧
-// 해설 L111: 조건에 따라 분기합니다: if (judge is not ("OK" or "NG"))
-L000111 |         if (judge is not ("OK" or "NG")) ⟦EOL⟧
-// 해설 L112: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException("OK 또는 NG를 선택해 주세요.", nameof(judge)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(judge) / 예외를 발생/전달합니다: throw new ArgumentException("OK 또는 NG를 선택해 주세요.", nameof(judge));
-L000112 |             throw new ArgumentException("OK 또는 NG를 선택해 주세요.", nameof(judge)); ⟦EOL⟧
-// 해설 L113: 값을 대상에 대입합니다: var (source, rows, loaded) = await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId) / 비동기 완료를 기다립니다: await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId)
-L000113 |         var (source, rows, loaded) = await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId); ⟦EOL⟧
-// 해설 L114: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<ST_REVIEW_RESULT_JUDGE_UPDATE>() / 지역 변수를 선언합니다: var updates = new List<ST_REVIEW_RESULT_JUDGE_UPDATE>(); / 변수의 초기값을 지정합니다: updates = new List<ST_REVIEW_RESULT_JUDGE_UPDATE>()
-L000114 |         var updates = new List<ST_REVIEW_RESULT_JUDGE_UPDATE>(); ⟦EOL⟧
-// 해설 L115: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Distinct() / 컬렉션 요소를 순회합니다: foreach (var point in points.Distinct())
-L000115 |         foreach (var point in points.Distinct()) ⟦EOL⟧
-// 해설 L116: 구문 블록 경계입니다 · 소속 SetSampleResultJudgeAsync.
-L000116 |         { ⟦EOL⟧
-// 해설 L117: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.TryGetValue(point, out var row) / 조건에 따라 분기합니다: if (!rows.TryGetValue(point, out var row))
-L000117 |             if (!rows.TryGetValue(point, out var row)) ⟦EOL⟧
-// 해설 L118: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("판정을 변경할 SHOT을 결과 파일에서 찾을 수 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("판정을 변경할 SHOT을 결과 파일에서 찾을 수 없습니다.");
-L000118 |                 throw new InvalidOperationException("판정을 변경할 SHOT을 결과 파일에서 찾을 수 없습니다."); ⟦EOL⟧
-// 해설 L119: 다음 반복으로 진행합니다: continue; / 조건에 따라 분기합니다: if (row.Judge == judge)
-L000119 |             if (row.Judge == judge) continue; ⟦EOL⟧
-// 해설 L120: 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.Shots.GetValueOrDefault(point) / 지역 변수를 선언합니다: var measurement = loaded.Shots.GetValueOrDefault(point); / 변수의 초기값을 지정합니다: measurement = loaded.Shots.GetValueOrDefault(point)
-L000120 |             var measurement = loaded.Shots.GetValueOrDefault(point); ⟦EOL⟧
-// 해설 L121: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionUiPoint.Finite(measurement?.XUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionUiPoint.Finite(measurement?.YUm) / 조건에 따라 분기합니다: if (judge == "OK" && (!CManualInspectionUiPoint.Finite(measurement?.XUm) || !CManualInspectionUiPoint.Finite(measurement?.YUm)))
-L000121 |             if (judge == "OK" && (!CManualInspectionUiPoint.Finite(measurement?.XUm) || !CManualInspectionUiPoint.Finite(measurement?.YUm))) ⟦EOL⟧
-// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("X/Y 값이 없는 SHOT은 결과값을 먼저 입력해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("X/Y 값이 없는 SHOT은 결과값을 먼저 입력해 주세요.");
-L000122 |                 throw new InvalidOperationException("X/Y 값이 없는 SHOT은 결과값을 먼저 입력해 주세요."); ⟦EOL⟧
-// 해설 L123: 함수·델리게이트 또는 객체 생성자를 호출합니다: updates.Add(new(row.CellNo, row.ShotKey, row.ShotName, loaded.GetShotBeam(point), judge)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(row.CellNo, row.ShotKey, row.ShotName, loaded.GetShotBeam(point), judge) / 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.GetShotBeam(point)
-L000123 |             updates.Add(new(row.CellNo, row.ShotKey, row.ShotName, loaded.GetShotBeam(point), judge)); ⟦EOL⟧
-// 해설 L124: 구문 블록 경계입니다 · 소속 SetSampleResultJudgeAsync.
-L000124 |         } ⟦EOL⟧
-// 해설 L125: 조건에 따라 분기합니다: if (updates.Count == 0) / 호출자에게 값 또는 제어를 반환합니다: return loaded;
-L000125 |         if (updates.Count == 0) return loaded; ⟦EOL⟧
-// 해설 L126: 지역 변수를 선언합니다: var store = SampleResultFile!; / 변수의 초기값을 지정합니다: store = SampleResultFile!
-L000126 |         var store = SampleResultFile!; ⟦EOL⟧
-// 해설 L127: 비동기 완료를 기다립니다: await Task.Run(() => store.SaveJudgeRevision(source, updates, DateTimeOffset.Now)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => store.SaveJudgeRevision(source, updates, DateTimeOffset.Now)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveJudgeRevision(source, updates, DateTimeOffset.Now) / 지역 변수를 선언합니다: var path = await Task.Run(() => store.SaveJudgeRevision(source, updates, DateTimeOffset.Now)); / 변수의 초기값을 지정합니다: path = await Task.Run(() => store.SaveJudgeRevision(source, updates, DateTimeOffset.Now))
-L000127 |         var path = await Task.Run(() => store.SaveJudgeRevision(source, updates, DateTimeOffset.Now)); ⟦EOL⟧
-// 해설 L128: 비동기 완료를 기다립니다: await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: OpenSampleResultAsync(path, frame.RecipeId, frame.RunId) / 호출자에게 값 또는 제어를 반환합니다: return await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId);
-L000128 |         return await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId); ⟦EOL⟧
-// 해설 L129: 구문 블록 경계입니다 · 소속 SetSampleResultJudgeAsync.
-L000129 |     } ⟦EOL⟧
-L000130 |  ⟦EOL⟧
-// 해설 L131: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Menu.Menus.CMenuReview.CopySampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleReviewPointI
-L000131 |     public async Task<CSampleReviewResultFrame> CopySampleResultAsync(CSampleReviewResultFrame frame, ⟦EOL⟧
-// 해설 L132: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Menu.Menus.CMenuReview.CopySampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleReviewPointI
-L000132 |         CSampleReviewPointId reference, IReadOnlyCollection<CSampleReviewPointId> targets, ENSampleResultCopyAxes axes) ⟦EOL⟧
-// 해설 L133: 구문 블록 경계입니다 · 소속 CopySampleResultAsync.
-L000133 |     { ⟦EOL⟧
-// 해설 L134: 함수·델리게이트 또는 객체 생성자를 호출합니다: Enum.IsDefined(axes) / 조건에 따라 분기합니다: if (!Enum.IsDefined(axes))
-L000134 |         if (!Enum.IsDefined(axes)) ⟦EOL⟧
-// 해설 L135: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(axes)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(axes) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(axes));
-L000135 |             throw new ArgumentOutOfRangeException(nameof(axes)); ⟦EOL⟧
-// 해설 L136: 값을 대상에 대입합니다: var (source, rows, loaded) = await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId) / 비동기 완료를 기다립니다: await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId)
-L000136 |         var (source, rows, loaded) = await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId); ⟦EOL⟧
-// 해설 L137: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.TryGetValue(reference, out var referenceRow) / 조건에 따라 분기합니다: if (!rows.TryGetValue(reference, out var referenceRow) || loaded.Shots.GetValueOrDefault(reference) is not { XUm: double x, YUm: double y } || !double.IsFinite(x) || !double.IsFinite(y))
-L000137 |         if (!rows.TryGetValue(reference, out var referenceRow) ⟦EOL⟧
-// 해설 L138: 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.Shots.GetValueOrDefault(reference)
-L000138 |             || loaded.Shots.GetValueOrDefault(reference) is not { XUm: double x, YUm: double y } ⟦EOL⟧
-// 해설 L139: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(x) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(y)
-L000139 |             || !double.IsFinite(x) || !double.IsFinite(y)) ⟦EOL⟧
-// 해설 L140: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("복사 기준 SHOT에 유효한 X/Y 값이 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("복사 기준 SHOT에 유효한 X/Y 값이 없습니다.");
-L000140 |             throw new InvalidOperationException("복사 기준 SHOT에 유효한 X/Y 값이 없습니다."); ⟦EOL⟧
-// 해설 L141: 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Where(target => target != reference).Distinct().Select(target => { if (!rows.TryGetValue(target, out var row)) throw new InvalidOperationException("복사할 SHOT을 결과 파일에서 찾을 수 없습니다."); var measurement = loaded.Shots.G… / 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Where(target => target != reference).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Where(target => target != reference) / 지역 변수를 선언합니다: var updates = targets.Where(target => target != reference).Distinct().Select(target => { if (!rows.TryGetValue(targe
-L000141 |         var updates = targets.Where(target => target != reference).Distinct().Select(target => ⟦EOL⟧
-// 해설 L142: 구문 블록 경계입니다 · 소속 CopySampleResultAsync.
-L000142 |         { ⟦EOL⟧
-// 해설 L143: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.TryGetValue(target, out var row) / 조건에 따라 분기합니다: if (!rows.TryGetValue(target, out var row))
-L000143 |             if (!rows.TryGetValue(target, out var row)) ⟦EOL⟧
-// 해설 L144: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("복사할 SHOT을 결과 파일에서 찾을 수 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("복사할 SHOT을 결과 파일에서 찾을 수 없습니다.");
-L000144 |                 throw new InvalidOperationException("복사할 SHOT을 결과 파일에서 찾을 수 없습니다."); ⟦EOL⟧
-// 해설 L145: 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.Shots.GetValueOrDefault(target) / 지역 변수를 선언합니다: var measurement = loaded.Shots.GetValueOrDefault(target); / 변수의 초기값을 지정합니다: measurement = loaded.Shots.GetValueOrDefault(target)
-L000145 |             var measurement = loaded.Shots.GetValueOrDefault(target); ⟦EOL⟧
-// 해설 L146: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionUiPoint.Finite(measurement?.YUm) / 조건에 따라 분기합니다: if (axes == ENSampleResultCopyAxes.X && !CManualInspectionUiPoint.Finite(measurement?.YUm) || axes == ENSampleResultCopyAxes.Y && !CManualInspectionUiPoint.Finite(measurement?.XUm))
-L000146 |             if (axes == ENSampleResultCopyAxes.X && !CManualInspectionUiPoint.Finite(measurement?.YUm) ⟦EOL⟧
-// 해설 L147: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionUiPoint.Finite(measurement?.XUm)
-L000147 |                 || axes == ENSampleResultCopyAxes.Y && !CManualInspectionUiPoint.Finite(measurement?.XUm)) ⟦EOL⟧
-// 해설 L148: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("유지할 축의 값이 없는 SHOT에는 X/Y값 복사를 사용해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("유지할 축의 값이 없는 SHOT에는 X/Y값 복사를 사용해 주세요.");
-L000148 |                 throw new InvalidOperationException("유지할 축의 값이 없는 SHOT에는 X/Y값 복사를 사용해 주세요."); ⟦EOL⟧
-// 해설 L149: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_RESULT_EDIT_UPDATE(row.CellNo, row.ShotKey, row.ShotName, loaded.GetShotBeam(target), axes == ENSampleResultCopyAxes.Y ? row.ErrorX : referenceRow.ErrorX, axes == ENSampleResultCopyAxes.X ? row.ErrorY : ref… / 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.GetShotBeam(target) / 호출자에게 값 또는 제어를 반환합니다: return new ST_REVIEW_RESULT_EDIT_UPDATE(row.CellNo, row.ShotKey, row.ShotName, loaded.GetShotBeam(target), axes == ENSampleResultCopyAxes.Y ? row.ErrorX : referenceRow.ErrorX, axes == ENSampleResultCopyAxes.X ?
-L000149 |             return new ST_REVIEW_RESULT_EDIT_UPDATE(row.CellNo, row.ShotKey, row.ShotName, loaded.GetShotBeam(target), ⟦EOL⟧
-// 해설 L150: 조건에 따라 결과식을 선택합니다: axes == ENSampleResultCopyAxes.Y ? row.ErrorX : referenceRow.ErrorX
-L000150 |                 axes == ENSampleResultCopyAxes.Y ? row.ErrorX : referenceRow.ErrorX, ⟦EOL⟧
-// 해설 L151: 조건에 따라 결과식을 선택합니다: axes == ENSampleResultCopyAxes.X ? row.ErrorY : referenceRow.ErrorY
-L000151 |                 axes == ENSampleResultCopyAxes.X ? row.ErrorY : referenceRow.ErrorY, ⟦EOL⟧
-// 해설 L152: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Menu.Menus.CMenuReview.CopySampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleReviewPointI
-L000152 |                 row.Judge); ⟦EOL⟧
-// 해설 L153: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Menu.Menus.CMenuReview.CopySampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleReviewPointI
-L000153 |         }).ToArray(); ⟦EOL⟧
-// 해설 L154: 조건에 따라 분기합니다: if (updates.Length == 0)
-L000154 |         if (updates.Length == 0) ⟦EOL⟧
-// 해설 L155: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("기준 SHOT 외에 복사할 SHOT을 선택해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("기준 SHOT 외에 복사할 SHOT을 선택해 주세요.");
-L000155 |             throw new InvalidOperationException("기준 SHOT 외에 복사할 SHOT을 선택해 주세요."); ⟦EOL⟧
-// 해설 L156: 지역 변수를 선언합니다: var store = SampleResultFile!; / 변수의 초기값을 지정합니다: store = SampleResultFile!
-L000156 |         var store = SampleResultFile!; ⟦EOL⟧
-// 해설 L157: 비동기 완료를 기다립니다: await Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveEditedRevision(source, updates, DateTimeOffset.Now) / 지역 변수를 선언합니다: var path = await Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now)); / 변수의 초기값을 지정합니다: path = await Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now))
-L000157 |         var path = await Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now)); ⟦EOL⟧
-// 해설 L158: 비동기 완료를 기다립니다: await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: OpenSampleResultAsync(path, frame.RecipeId, frame.RunId) / 호출자에게 값 또는 제어를 반환합니다: return await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId);
-L000158 |         return await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId); ⟦EOL⟧
-// 해설 L159: 구문 블록 경계입니다 · 소속 CopySampleResultAsync.
-L000159 |     } ⟦EOL⟧
-L000160 |  ⟦EOL⟧
-// 해설 L161: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuReview.MoveSampleResultShotAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleReviewPointId)
-L000161 |     public async Task MoveSampleResultShotAsync(CSampleReviewResultFrame frame, CSampleReviewPointId point) ⟦EOL⟧
-// 해설 L162: 비동기 완료를 기다립니다: await RunSampleResultMotionAsync(frame, [point], moveOnly: true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleResultMotionAsync(frame, [point], moveOnly: true)
-L000162 |         => await RunSampleResultMotionAsync(frame, [point], moveOnly: true); ⟦EOL⟧
+L000109 |     public async Task<CSampleReviewResultFrame> SetSampleResultJudgeAsync(CSampleReviewResultFrame frame, ⟦EOL⟧
+// 해설 L110: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Menu.Menus.CMenuReview.SetSampleResultJudgeAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IReadO
+L000110 |         IReadOnlyCollection<CSampleReviewPointId> points, string judge) ⟦EOL⟧
+// 해설 L111: 구문 블록 경계입니다 · 소속 SetSampleResultJudgeAsync.
+L000111 |     { ⟦EOL⟧
+// 해설 L112: 조건에 따라 분기합니다: if (judge is not ("OK" or "NG"))
+L000112 |         if (judge is not ("OK" or "NG")) ⟦EOL⟧
+// 해설 L113: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException("OK 또는 NG를 선택해 주세요.", nameof(judge)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(judge) / 예외를 발생/전달합니다: throw new ArgumentException("OK 또는 NG를 선택해 주세요.", nameof(judge));
+L000113 |             throw new ArgumentException("OK 또는 NG를 선택해 주세요.", nameof(judge)); ⟦EOL⟧
+// 해설 L114: 값을 대상에 대입합니다: var (source, rows, loaded) = await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId) / 비동기 완료를 기다립니다: await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId)
+L000114 |         var (source, rows, loaded) = await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId); ⟦EOL⟧
+// 해설 L115: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<ST_REVIEW_RESULT_JUDGE_UPDATE>() / 지역 변수를 선언합니다: var updates = new List<ST_REVIEW_RESULT_JUDGE_UPDATE>(); / 변수의 초기값을 지정합니다: updates = new List<ST_REVIEW_RESULT_JUDGE_UPDATE>()
+L000115 |         var updates = new List<ST_REVIEW_RESULT_JUDGE_UPDATE>(); ⟦EOL⟧
+// 해설 L116: 함수·델리게이트 또는 객체 생성자를 호출합니다: RequireDirectlyInspectedShots(loaded, points)
+L000116 |         RequireDirectlyInspectedShots(loaded, points); ⟦EOL⟧
+// 해설 L117: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Distinct() / 컬렉션 요소를 순회합니다: foreach (var point in points.Distinct())
+L000117 |         foreach (var point in points.Distinct()) ⟦EOL⟧
+// 해설 L118: 구문 블록 경계입니다 · 소속 SetSampleResultJudgeAsync.
+L000118 |         { ⟦EOL⟧
+// 해설 L119: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.TryGetValue(point, out var row) / 조건에 따라 분기합니다: if (!rows.TryGetValue(point, out var row))
+L000119 |             if (!rows.TryGetValue(point, out var row)) ⟦EOL⟧
+// 해설 L120: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("판정을 변경할 SHOT을 결과 파일에서 찾을 수 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("판정을 변경할 SHOT을 결과 파일에서 찾을 수 없습니다.");
+L000120 |                 throw new InvalidOperationException("판정을 변경할 SHOT을 결과 파일에서 찾을 수 없습니다."); ⟦EOL⟧
+// 해설 L121: 다음 반복으로 진행합니다: continue; / 조건에 따라 분기합니다: if (row.Judge == judge)
+L000121 |             if (row.Judge == judge) continue; ⟦EOL⟧
+// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.Shots.GetValueOrDefault(point) / 지역 변수를 선언합니다: var measurement = loaded.Shots.GetValueOrDefault(point); / 변수의 초기값을 지정합니다: measurement = loaded.Shots.GetValueOrDefault(point)
+L000122 |             var measurement = loaded.Shots.GetValueOrDefault(point); ⟦EOL⟧
+// 해설 L123: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionUiPoint.Finite(measurement?.XUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionUiPoint.Finite(measurement?.YUm) / 조건에 따라 분기합니다: if (judge == "OK" && (!CManualInspectionUiPoint.Finite(measurement?.XUm) || !CManualInspectionUiPoint.Finite(measurement?.YUm)))
+L000123 |             if (judge == "OK" && (!CManualInspectionUiPoint.Finite(measurement?.XUm) || !CManualInspectionUiPoint.Finite(measurement?.YUm))) ⟦EOL⟧
+// 해설 L124: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("X/Y 값이 없는 SHOT은 결과값을 먼저 입력해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("X/Y 값이 없는 SHOT은 결과값을 먼저 입력해 주세요.");
+L000124 |                 throw new InvalidOperationException("X/Y 값이 없는 SHOT은 결과값을 먼저 입력해 주세요."); ⟦EOL⟧
+// 해설 L125: 함수·델리게이트 또는 객체 생성자를 호출합니다: updates.Add(new(row.CellNo, row.ShotKey, row.ShotName, loaded.GetShotBeam(point), judge)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(row.CellNo, row.ShotKey, row.ShotName, loaded.GetShotBeam(point), judge) / 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.GetShotBeam(point)
+L000125 |             updates.Add(new(row.CellNo, row.ShotKey, row.ShotName, loaded.GetShotBeam(point), judge)); ⟦EOL⟧
+// 해설 L126: 구문 블록 경계입니다 · 소속 SetSampleResultJudgeAsync.
+L000126 |         } ⟦EOL⟧
+// 해설 L127: 조건에 따라 분기합니다: if (updates.Count == 0) / 호출자에게 값 또는 제어를 반환합니다: return loaded;
+L000127 |         if (updates.Count == 0) return loaded; ⟦EOL⟧
+// 해설 L128: 지역 변수를 선언합니다: var store = SampleResultFile!; / 변수의 초기값을 지정합니다: store = SampleResultFile!
+L000128 |         var store = SampleResultFile!; ⟦EOL⟧
+// 해설 L129: 비동기 완료를 기다립니다: await Task.Run(() => store.SaveJudgeRevision(source, updates, DateTimeOffset.Now)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => store.SaveJudgeRevision(source, updates, DateTimeOffset.Now)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveJudgeRevision(source, updates, DateTimeOffset.Now) / 지역 변수를 선언합니다: var path = await Task.Run(() => store.SaveJudgeRevision(source, updates, DateTimeOffset.Now)); / 변수의 초기값을 지정합니다: path = await Task.Run(() => store.SaveJudgeRevision(source, updates, DateTimeOffset.Now))
+L000129 |         var path = await Task.Run(() => store.SaveJudgeRevision(source, updates, DateTimeOffset.Now)); ⟦EOL⟧
+// 해설 L130: 비동기 완료를 기다립니다: await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: OpenSampleResultAsync(path, frame.RecipeId, frame.RunId) / 호출자에게 값 또는 제어를 반환합니다: return await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId);
+L000130 |         return await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId); ⟦EOL⟧
+// 해설 L131: 구문 블록 경계입니다 · 소속 SetSampleResultJudgeAsync.
+L000131 |     } ⟦EOL⟧
+L000132 |  ⟦EOL⟧
+// 해설 L133: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Menu.Menus.CMenuReview.CopySampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleReviewPointI
+L000133 |     public async Task<CSampleReviewResultFrame> CopySampleResultAsync(CSampleReviewResultFrame frame, ⟦EOL⟧
+// 해설 L134: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Menu.Menus.CMenuReview.CopySampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleReviewPointI
+L000134 |         CSampleReviewPointId reference, IReadOnlyCollection<CSampleReviewPointId> targets, ENSampleResultCopyAxes axes) ⟦EOL⟧
+// 해설 L135: 구문 블록 경계입니다 · 소속 CopySampleResultAsync.
+L000135 |     { ⟦EOL⟧
+// 해설 L136: 함수·델리게이트 또는 객체 생성자를 호출합니다: Enum.IsDefined(axes) / 조건에 따라 분기합니다: if (!Enum.IsDefined(axes))
+L000136 |         if (!Enum.IsDefined(axes)) ⟦EOL⟧
+// 해설 L137: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(axes)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(axes) / 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(axes));
+L000137 |             throw new ArgumentOutOfRangeException(nameof(axes)); ⟦EOL⟧
+// 해설 L138: 값을 대상에 대입합니다: var (source, rows, loaded) = await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId) / 비동기 완료를 기다립니다: await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId)
+L000138 |         var (source, rows, loaded) = await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId); ⟦EOL⟧
+// 해설 L139: 함수·델리게이트 또는 객체 생성자를 호출합니다: RequireDirectlyInspectedShots(loaded, targets.Append(reference)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Append(reference)
+L000139 |         RequireDirectlyInspectedShots(loaded, targets.Append(reference)); ⟦EOL⟧
+// 해설 L140: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.TryGetValue(reference, out var referenceRow) / 조건에 따라 분기합니다: if (!rows.TryGetValue(reference, out var referenceRow) || loaded.Shots.GetValueOrDefault(reference) is not { XUm: double x, YUm: double y } || !double.IsFinite(x) || !double.IsFinite(y))
+L000140 |         if (!rows.TryGetValue(reference, out var referenceRow) ⟦EOL⟧
+// 해설 L141: 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.Shots.GetValueOrDefault(reference)
+L000141 |             || loaded.Shots.GetValueOrDefault(reference) is not { XUm: double x, YUm: double y } ⟦EOL⟧
+// 해설 L142: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(x) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(y)
+L000142 |             || !double.IsFinite(x) || !double.IsFinite(y)) ⟦EOL⟧
+// 해설 L143: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("복사 기준 SHOT에 유효한 X/Y 값이 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("복사 기준 SHOT에 유효한 X/Y 값이 없습니다.");
+L000143 |             throw new InvalidOperationException("복사 기준 SHOT에 유효한 X/Y 값이 없습니다."); ⟦EOL⟧
+// 해설 L144: 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Where(target => target != reference).Distinct().Select(target => { if (!rows.TryGetValue(target, out var row)) throw new InvalidOperationException("복사할 SHOT을 결과 파일에서 찾을 수 없습니다."); var measurement = loaded.Shots.G… / 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Where(target => target != reference).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Where(target => target != reference) / 지역 변수를 선언합니다: var updates = targets.Where(target => target != reference).Distinct().Select(target => { if (!rows.TryGetValue(targe
+L000144 |         var updates = targets.Where(target => target != reference).Distinct().Select(target => ⟦EOL⟧
+// 해설 L145: 구문 블록 경계입니다 · 소속 CopySampleResultAsync.
+L000145 |         { ⟦EOL⟧
+// 해설 L146: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.TryGetValue(target, out var row) / 조건에 따라 분기합니다: if (!rows.TryGetValue(target, out var row))
+L000146 |             if (!rows.TryGetValue(target, out var row)) ⟦EOL⟧
+// 해설 L147: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("복사할 SHOT을 결과 파일에서 찾을 수 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("복사할 SHOT을 결과 파일에서 찾을 수 없습니다.");
+L000147 |                 throw new InvalidOperationException("복사할 SHOT을 결과 파일에서 찾을 수 없습니다."); ⟦EOL⟧
+// 해설 L148: 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.Shots.GetValueOrDefault(target) / 지역 변수를 선언합니다: var measurement = loaded.Shots.GetValueOrDefault(target); / 변수의 초기값을 지정합니다: measurement = loaded.Shots.GetValueOrDefault(target)
+L000148 |             var measurement = loaded.Shots.GetValueOrDefault(target); ⟦EOL⟧
+// 해설 L149: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionUiPoint.Finite(measurement?.YUm) / 조건에 따라 분기합니다: if (axes == ENSampleResultCopyAxes.X && !CManualInspectionUiPoint.Finite(measurement?.YUm) || axes == ENSampleResultCopyAxes.Y && !CManualInspectionUiPoint.Finite(measurement?.XUm))
+L000149 |             if (axes == ENSampleResultCopyAxes.X && !CManualInspectionUiPoint.Finite(measurement?.YUm) ⟦EOL⟧
+// 해설 L150: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionUiPoint.Finite(measurement?.XUm)
+L000150 |                 || axes == ENSampleResultCopyAxes.Y && !CManualInspectionUiPoint.Finite(measurement?.XUm)) ⟦EOL⟧
+// 해설 L151: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("유지할 축의 값이 없는 SHOT에는 X/Y/결과값 복사를 사용해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("유지할 축의 값이 없는 SHOT에는 X/Y/결과값 복사를 사용해 주세요.");
+L000151 |                 throw new InvalidOperationException("유지할 축의 값이 없는 SHOT에는 X/Y/결과값 복사를 사용해 주세요."); ⟦EOL⟧
+// 해설 L152: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_RESULT_EDIT_UPDATE(row.CellNo, row.ShotKey, row.ShotName, loaded.GetShotBeam(target), axes == ENSampleResultCopyAxes.Y ? row.ErrorX : referenceRow.ErrorX, axes == ENSampleResultCopyAxes.X ? row.ErrorY : ref… / 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.GetShotBeam(target) / 호출자에게 값 또는 제어를 반환합니다: return new ST_REVIEW_RESULT_EDIT_UPDATE(row.CellNo, row.ShotKey, row.ShotName, loaded.GetShotBeam(target), axes == ENSampleResultCopyAxes.Y ? row.ErrorX : referenceRow.ErrorX, axes == ENSampleResultCopyAxes.X ?
+L000152 |             return new ST_REVIEW_RESULT_EDIT_UPDATE(row.CellNo, row.ShotKey, row.ShotName, loaded.GetShotBeam(target), ⟦EOL⟧
+// 해설 L153: 조건에 따라 결과식을 선택합니다: axes == ENSampleResultCopyAxes.Y ? row.ErrorX : referenceRow.ErrorX
+L000153 |                 axes == ENSampleResultCopyAxes.Y ? row.ErrorX : referenceRow.ErrorX, ⟦EOL⟧
+// 해설 L154: 조건에 따라 결과식을 선택합니다: axes == ENSampleResultCopyAxes.X ? row.ErrorY : referenceRow.ErrorY
+L000154 |                 axes == ENSampleResultCopyAxes.X ? row.ErrorY : referenceRow.ErrorY, ⟦EOL⟧
+// 해설 L155: 조건에 따라 결과식을 선택합니다: axes == ENSampleResultCopyAxes.XY ? referenceRow.Judge : row.Judge
+L000155 |                 axes == ENSampleResultCopyAxes.XY ? referenceRow.Judge : row.Judge); ⟦EOL⟧
+// 해설 L156: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Menu.Menus.CMenuReview.CopySampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleReviewPointI
+L000156 |         }).ToArray(); ⟦EOL⟧
+// 해설 L157: 조건에 따라 분기합니다: if (updates.Length == 0)
+L000157 |         if (updates.Length == 0) ⟦EOL⟧
+// 해설 L158: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("기준 SHOT 외에 복사할 SHOT을 선택해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("기준 SHOT 외에 복사할 SHOT을 선택해 주세요.");
+L000158 |             throw new InvalidOperationException("기준 SHOT 외에 복사할 SHOT을 선택해 주세요."); ⟦EOL⟧
+// 해설 L159: 지역 변수를 선언합니다: var store = SampleResultFile!; / 변수의 초기값을 지정합니다: store = SampleResultFile!
+L000159 |         var store = SampleResultFile!; ⟦EOL⟧
+// 해설 L160: 비동기 완료를 기다립니다: await Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveEditedRevision(source, updates, DateTimeOffset.Now) / 지역 변수를 선언합니다: var path = await Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now)); / 변수의 초기값을 지정합니다: path = await Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now))
+L000160 |         var path = await Task.Run(() => store.SaveEditedRevision(source, updates, DateTimeOffset.Now)); ⟦EOL⟧
+// 해설 L161: 비동기 완료를 기다립니다: await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: OpenSampleResultAsync(path, frame.RecipeId, frame.RunId) / 호출자에게 값 또는 제어를 반환합니다: return await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId);
+L000161 |         return await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId); ⟦EOL⟧
+// 해설 L162: 구문 블록 경계입니다 · 소속 CopySampleResultAsync.
+L000162 |     } ⟦EOL⟧
 L000163 |  ⟦EOL⟧
-// 해설 L164: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.ReinspectSampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IRea
-L000164 |     public Task<CSampleReviewResultFrame?> ReinspectSampleResultAsync( ⟦EOL⟧
-// 해설 L165: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.ReinspectSampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IRea
-L000165 |         CSampleReviewResultFrame frame, IReadOnlyCollection<CSampleReviewPointId> points) ⟦EOL⟧
-// 해설 L166: 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleResultMotionAsync(frame, points, moveOnly: false)
-L000166 |         => RunSampleResultMotionAsync(frame, points, moveOnly: false); ⟦EOL⟧
-L000167 |  ⟦EOL⟧
-// 해설 L168: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultMotionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IRea
-L000168 |     private async Task<CSampleReviewResultFrame?> RunSampleResultMotionAsync( ⟦EOL⟧
-// 해설 L169: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultMotionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IRea
-L000169 |         CSampleReviewResultFrame frame, IReadOnlyCollection<CSampleReviewPointId> points, bool moveOnly, ⟦EOL⟧
-// 해설 L170: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultMotionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IRea
-L000170 |         Func<bool, string, int, int?>? showBeamChoice = null) ⟦EOL⟧
-// 해설 L171: 구문 블록 경계입니다 · 소속 RunSampleResultMotionAsync.
-L000171 |     { ⟦EOL⟧
-// 해설 L172: 조건에 따라 분기합니다: if (points.Count == 0) / 호출자에게 값 또는 제어를 반환합니다: return null;
-L000172 |         if (points.Count == 0) return null; ⟦EOL⟧
-// 해설 L173: 조건에 따라 분기합니다: if (moveOnly && points.Count != 1)
-L000173 |         if (moveOnly && points.Count != 1) ⟦EOL⟧
-// 해설 L174: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("이동만 하려면 SHOT 하나를 선택해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("이동만 하려면 SHOT 하나를 선택해 주세요.");
-L000174 |             throw new InvalidOperationException("이동만 하려면 SHOT 하나를 선택해 주세요."); ⟦EOL⟧
-// 해설 L175: 함수·델리게이트 또는 객체 생성자를 호출합니다: CanStartSampleReview() / 조건에 따라 분기합니다: if (!CanStartSampleReview()) / 호출자에게 값 또는 제어를 반환합니다: return null;
-L000175 |         if (!CanStartSampleReview()) return null; ⟦EOL⟧
-// 해설 L176: 지역 변수를 선언합니다: var currentRecipe = _lastRecipe; / 변수의 초기값을 지정합니다: currentRecipe = _lastRecipe
-L000176 |         var currentRecipe = _lastRecipe; ⟦EOL⟧
-// 해설 L177: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.RecipeId.Equals(currentRecipe.Id, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (currentRecipe is null || !frame.RecipeId.Equals(currentRecipe.Id, StringComparison.OrdinalIgnoreCase))
-L000177 |         if (currentRecipe is null || !frame.RecipeId.Equals(currentRecipe.Id, StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
-// 해설 L178: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("현재 Recipe를 먼저 불러와 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("현재 Recipe를 먼저 불러와 주세요.");
-L000178 |             throw new InvalidOperationException("현재 Recipe를 먼저 불러와 주세요."); ⟦EOL⟧
-// 해설 L179: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSampleResultMaxBeam(currentRecipe) / 지역 변수를 선언합니다: var maxBeamNo = GetSampleResultMaxBeam(currentRecipe); / 변수의 초기값을 지정합니다: maxBeamNo = GetSampleResultMaxBeam(currentRecipe)
-L000179 |         var maxBeamNo = GetSampleResultMaxBeam(currentRecipe); ⟦EOL⟧
-// 해설 L180: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(", ", points.Select(frame.GetShotBeam).Distinct().Order()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(frame.GetShotBeam).Distinct().Order() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(frame.GetShotBeam).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(frame.GetShotBeam) / 지역 변수를 선언합니다: var originalBeams = string.Join(", ", points.Select(frame.GetShotBeam).Distinct().Order()); / 변수의 초기값을 지정합니다: originalBeams = string.Join(", ", points.Select(frame.GetShotBeam).Distinct().Order())
-L000180 |         var originalBeams = string.Join(", ", points.Select(frame.GetShotBeam).Distinct().Order()); ⟦EOL⟧
-// 해설 L181: 조건에 따라 결과식을 선택합니다: moveOnly ? $"선택한 SHOT으로 이동합니다. Beam {originalBeams} 기준이며 검사 결과는 바뀌지 않습니다." : $"선택한 {points.Count:N0}개 SHOT을 PtoP로 재검사합니다. 기존 Beam: {originalBeams}\n원본은 보존하고 재검사한 SHOT만 새 결과에 반영합니다." / 지역 변수를 선언합니다: var message = moveOnly ? $"선택한 SHOT으로 이동합니다. Beam {originalBeams} 기준이며 검사 결과는 바뀌지 않습니다." : $"선택한 {points.Count:N0}개 SHOT을 PtoP로 재검사합니다. 기존 Beam: {originalBeams}\n원본은 보존하고 재검사한 SHOT만 새 결과에 반영합니다."; / 변수의 초기값을 지정합니다: message = moveOnly ? $"선택한 SHOT으로 이동합니다. Beam {originalBeams} 기준이며 검사 결과는 바뀌지 않습니다." : $"선택한 {points.Count:N
-L000181 |         var message = moveOnly ⟦EOL⟧
-// 해설 L182: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultMotionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IRea
-L000182 |             ? $"선택한 SHOT으로 이동합니다. Beam {originalBeams} 기준이며 검사 결과는 바뀌지 않습니다." ⟦EOL⟧
-// 해설 L183: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultMotionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IRea
-L000183 |             : $"선택한 {points.Count:N0}개 SHOT을 PtoP로 재검사합니다. 기존 Beam: {originalBeams}\n원본은 보존하고 재검사한 SHOT만 새 결과에 반영합니다."; ⟦EOL⟧
-// 해설 L184: 값을 대상에 대입합니다: showBeamChoice ??= (move, text, maximum) => move ? CRecipeConfirmDialog.ShowConfirmation("이동만", text, "이동") ? 0 : null : CRecipeConfirmDialog.ShowReinspectionBeamChoice(text, maximum) / 조건에 따라 결과식을 선택합니다: move ? CRecipeConfirmDialog.ShowConfirmation("이동만", text, "이동") ? 0 : null : CRecipeConfirmDialog.ShowReinspectionBeamChoice(text, maximum)
-L000184 |         showBeamChoice ??= (move, text, maximum) => move ⟦EOL⟧
-// 해설 L185: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation("이동만", text, "이동") / 조건에 따라 결과식을 선택합니다: CRecipeConfirmDialog.ShowConfirmation("이동만", text, "이동") ? 0 : null
-L000185 |             ? CRecipeConfirmDialog.ShowConfirmation("이동만", text, "이동") ? 0 : null ⟦EOL⟧
-// 해설 L186: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowReinspectionBeamChoice(text, maximum)
-L000186 |             : CRecipeConfirmDialog.ShowReinspectionBeamChoice(text, maximum); ⟦EOL⟧
-// 해설 L187: 함수·델리게이트 또는 객체 생성자를 호출합니다: showBeamChoice(moveOnly, message, maxBeamNo) / 조건에 따라 분기합니다: if (showBeamChoice(moveOnly, message, maxBeamNo) is not int selectedBeam) / 호출자에게 값 또는 제어를 반환합니다: return null;
-L000187 |         if (showBeamChoice(moveOnly, message, maxBeamNo) is not int selectedBeam) return null; ⟦EOL⟧
-// 해설 L188: 함수·델리게이트 또는 객체 생성자를 호출합니다: CanStartSampleReview() / 조건에 따라 분기합니다: if (!CanStartSampleReview()) / 호출자에게 값 또는 제어를 반환합니다: return null;
-L000188 |         if (!CanStartSampleReview()) return null; ⟦EOL⟧
-L000189 |  ⟦EOL⟧
-// 해설 L190: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource() / 정리할 자원을 선언합니다: using var cancellation = new CancellationTokenSource(); / 변수의 초기값을 지정합니다: cancellation = new CancellationTokenSource()
-L000190 |         using var cancellation = new CancellationTokenSource(); ⟦EOL⟧
-// 해설 L191: 값을 대상에 대입합니다: _sampleReviewCancellation = cancellation
-L000191 |         _sampleReviewCancellation = cancellation; ⟦EOL⟧
-// 해설 L192: 지역 변수를 선언합니다: var token = cancellation.Token; / 변수의 초기값을 지정합니다: token = cancellation.Token
-L000192 |         var token = cancellation.Token; ⟦EOL⟧
-// 해설 L193: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CSampleResultMotionProgress(moveOnly ? "이동만" : "이동 후 검사", "준비 중", points.Select(point => new CSampleInspectionShot(point.CellNo, point.ShotNo)).Distinct().ToArray()) / 조건에 따라 결과식을 선택합니다: moveOnly ? "이동만" : "이동 후 검사" / 지역 변수를 선언합니다: var progress = new CSampleResultMotionProgress(moveOnly ? "이동만" : "이동 후 검사", "준비 중", points.Select(point => new CSampleInspectionShot(point.CellNo, point.ShotNo)).Distinct().ToArray()); / 변수의 초기값을 지정합니다: progress = new CSampleResultMotionProgress(moveOnly ? "이동만" : "이동 후 검사",
-L000193 |         var progress = new CSampleResultMotionProgress(moveOnly ? "이동만" : "이동 후 검사", "준비 중", ⟦EOL⟧
-// 해설 L194: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => new CSampleInspectionShot(point.CellNo, point.ShotNo)).Distinct().ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => new CSampleInspectionShot(point.CellNo, point.ShotNo)).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => new CSampleInspectionShot(point.CellNo, point.ShotNo)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CSampleInspectionShot(point.CellNo, point.ShotNo)
-L000194 |             points.Select(point => new CSampleInspectionShot(point.CellNo, point.ShotNo)).Distinct().ToArray()); ⟦EOL⟧
-// 해설 L195: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _sampleResultMotion, progress)
-L000195 |         Volatile.Write(ref _sampleResultMotion, progress); ⟦EOL⟧
-// 해설 L196: 예외 처리 범위입니다: try
-L000196 |         try ⟦EOL⟧
-// 해설 L197: 구문 블록 경계입니다 · 소속 RunSampleResultMotionAsync.
+// 해설 L164: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuReview.MoveSampleResultShotAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleReviewPointId)
+L000164 |     public async Task MoveSampleResultShotAsync(CSampleReviewResultFrame frame, CSampleReviewPointId point) ⟦EOL⟧
+// 해설 L165: 비동기 완료를 기다립니다: await RunSampleResultMotionAsync(frame, [point], moveOnly: true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleResultMotionAsync(frame, [point], moveOnly: true)
+L000165 |         => await RunSampleResultMotionAsync(frame, [point], moveOnly: true); ⟦EOL⟧
+L000166 |  ⟦EOL⟧
+// 해설 L167: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.ReinspectSampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IRea
+L000167 |     public Task<CSampleReviewResultFrame?> ReinspectSampleResultAsync( ⟦EOL⟧
+// 해설 L168: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.ReinspectSampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IRea
+L000168 |         CSampleReviewResultFrame frame, IReadOnlyCollection<CSampleReviewPointId> points) ⟦EOL⟧
+// 해설 L169: 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleResultMotionAsync(frame, points, moveOnly: false)
+L000169 |         => RunSampleResultMotionAsync(frame, points, moveOnly: false); ⟦EOL⟧
+L000170 |  ⟦EOL⟧
+// 해설 L171: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.FindSampleResultMarkAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleReviewP
+L000171 |     public Task<CSampleReviewResultFrame?> FindSampleResultMarkAsync(CSampleReviewResultFrame frame, CSampleReviewPointId point) ⟦EOL⟧
+// 해설 L172: 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleResultInspectionAsync(frame, [point], EN_ONE_SHOT_ACTION.Inspection)
+L000172 |         => RunSampleResultInspectionAsync(frame, [point], EN_ONE_SHOT_ACTION.Inspection); ⟦EOL⟧
+L000173 |  ⟦EOL⟧
+// 해설 L174: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultMotionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IRea
+L000174 |     private Task<CSampleReviewResultFrame?> RunSampleResultMotionAsync( ⟦EOL⟧
+// 해설 L175: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultMotionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IRea
+L000175 |         CSampleReviewResultFrame frame, IReadOnlyCollection<CSampleReviewPointId> points, bool moveOnly, ⟦EOL⟧
+// 해설 L176: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultMotionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IRea
+L000176 |         Func<bool, string, int, int?>? showBeamChoice = null) ⟦EOL⟧
+// 해설 L177: 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleResultInspectionAsync(frame, points, moveOnly ? EN_ONE_SHOT_ACTION.Move : EN_ONE_SHOT_ACTION.MoveAndInspection, showBeamChoice)
+L000177 |         => RunSampleResultInspectionAsync(frame, points, ⟦EOL⟧
+// 해설 L178: 조건에 따라 결과식을 선택합니다: moveOnly ? EN_ONE_SHOT_ACTION.Move : EN_ONE_SHOT_ACTION.MoveAndInspection
+L000178 |             moveOnly ? EN_ONE_SHOT_ACTION.Move : EN_ONE_SHOT_ACTION.MoveAndInspection, showBeamChoice); ⟦EOL⟧
+L000179 |  ⟦EOL⟧
+// 해설 L180: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultInspectionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.
+L000180 |     private async Task<CSampleReviewResultFrame?> RunSampleResultInspectionAsync( ⟦EOL⟧
+// 해설 L181: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultInspectionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.
+L000181 |         CSampleReviewResultFrame frame, IReadOnlyCollection<CSampleReviewPointId> points, EN_ONE_SHOT_ACTION action, ⟦EOL⟧
+// 해설 L182: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultInspectionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.
+L000182 |         Func<bool, string, int, int?>? showBeamChoice = null) ⟦EOL⟧
+// 해설 L183: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000183 |     { ⟦EOL⟧
+// 해설 L184: 조건에 따라 분기합니다: if (points.Count == 0) / 호출자에게 값 또는 제어를 반환합니다: return null;
+L000184 |         if (points.Count == 0) return null; ⟦EOL⟧
+// 해설 L185: 함수·델리게이트 또는 객체 생성자를 호출합니다: RequireDirectlyInspectedShots(frame, points)
+L000185 |         RequireDirectlyInspectedShots(frame, points); ⟦EOL⟧
+// 해설 L186: 지역 변수를 선언합니다: var moveOnly = action == EN_ONE_SHOT_ACTION.Move; / 변수의 초기값을 지정합니다: moveOnly = action == EN_ONE_SHOT_ACTION.Move
+L000186 |         var moveOnly = action == EN_ONE_SHOT_ACTION.Move; ⟦EOL⟧
+// 해설 L187: 지역 변수를 선언합니다: var findMark = action == EN_ONE_SHOT_ACTION.Inspection; / 변수의 초기값을 지정합니다: findMark = action == EN_ONE_SHOT_ACTION.Inspection
+L000187 |         var findMark = action == EN_ONE_SHOT_ACTION.Inspection; ⟦EOL⟧
+// 해설 L188: 조건에 따라 분기합니다: if (moveOnly && points.Count != 1)
+L000188 |         if (moveOnly && points.Count != 1) ⟦EOL⟧
+// 해설 L189: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("이동만 하려면 SHOT 하나를 선택해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("이동만 하려면 SHOT 하나를 선택해 주세요.");
+L000189 |             throw new InvalidOperationException("이동만 하려면 SHOT 하나를 선택해 주세요."); ⟦EOL⟧
+// 해설 L190: 함수·델리게이트 또는 객체 생성자를 호출합니다: CanStartSampleReview() / 조건에 따라 분기합니다: if (!CanStartSampleReview()) / 호출자에게 값 또는 제어를 반환합니다: return null;
+L000190 |         if (!CanStartSampleReview()) return null; ⟦EOL⟧
+// 해설 L191: 지역 변수를 선언합니다: var currentRecipe = _lastRecipe; / 변수의 초기값을 지정합니다: currentRecipe = _lastRecipe
+L000191 |         var currentRecipe = _lastRecipe; ⟦EOL⟧
+// 해설 L192: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.RecipeId.Equals(currentRecipe.Id, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (currentRecipe is null || !frame.RecipeId.Equals(currentRecipe.Id, StringComparison.OrdinalIgnoreCase))
+L000192 |         if (currentRecipe is null || !frame.RecipeId.Equals(currentRecipe.Id, StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L193: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("현재 Recipe를 먼저 불러와 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("현재 Recipe를 먼저 불러와 주세요.");
+L000193 |             throw new InvalidOperationException("현재 Recipe를 먼저 불러와 주세요."); ⟦EOL⟧
+// 해설 L194: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSampleResultMaxBeam(currentRecipe) / 지역 변수를 선언합니다: var maxBeamNo = GetSampleResultMaxBeam(currentRecipe); / 변수의 초기값을 지정합니다: maxBeamNo = GetSampleResultMaxBeam(currentRecipe)
+L000194 |         var maxBeamNo = GetSampleResultMaxBeam(currentRecipe); ⟦EOL⟧
+// 해설 L195: 지역 변수를 선언합니다: var selectedBeam = 0; / 변수의 초기값을 지정합니다: selectedBeam = 0
+L000195 |         var selectedBeam = 0; ⟦EOL⟧
+// 해설 L196: 조건에 따라 분기합니다: if (!findMark)
+L000196 |         if (!findMark) ⟦EOL⟧
+// 해설 L197: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
 L000197 |         { ⟦EOL⟧
-// 해설 L198: 함수·델리게이트 또는 객체 생성자를 호출합니다: NotifySampleReviewStateChanged()
-L000198 |             NotifySampleReviewStateChanged(); ⟦EOL⟧
-// 해설 L199: 비동기 완료를 기다립니다: await Dispatcher.Yield(DispatcherPriority.Background) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.Yield(DispatcherPriority.Background)
-L000199 |             await Dispatcher.Yield(DispatcherPriority.Background); ⟦EOL⟧
-// 해설 L200: 값을 대상에 대입합니다: var (source, rows, loaded) = await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId, token) / 비동기 완료를 기다립니다: await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId, token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId, token)
-L000200 |             var (source, rows, loaded) = await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId, token); ⟦EOL⟧
-// 해설 L201: 지역 변수를 선언합니다: var store = SampleResultFile!; / 변수의 초기값을 지정합니다: store = SampleResultFile!
-L000201 |             var store = SampleResultFile!; ⟦EOL⟧
-// 해설 L202: 함수·델리게이트 또는 객체 생성자를 호출합니다: _reviewManager.ReadReviewSimulationModes() / 지역 변수를 선언합니다: var modes = _reviewManager.ReadReviewSimulationModes(); / 변수의 초기값을 지정합니다: modes = _reviewManager.ReadReviewSimulationModes()
-L000202 |             var modes = _reviewManager.ReadReviewSimulationModes(); ⟦EOL⟧
-L000203 |  ⟦EOL⟧
-// 해설 L204: 비동기 완료를 기다립니다: await _recipeManager.LoadRecipes(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: (await _recipeManager.LoadRecipes(token)).FirstOrDefault(item => item.Id.Equals(frame.RecipeId, StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.LoadRecipes(token) / 지역 변수를 선언합니다: var recipe = (await _recipeManager.LoadRecipes(token)).FirstOrDefault(item => item.Id.Equals(frame.RecipeId, StringComparison.OrdinalIgnoreCase)) ?? throw new InvalidOperationException("현재 Recipe를 찾을 수 없습니다."); / 변수의 초기값을 지정합니다: recipe = (await
-L000204 |             var recipe = (await _recipeManager.LoadRecipes(token)).FirstOrDefault(item => ⟦EOL⟧
-// 해설 L205: 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Id.Equals(frame.RecipeId, StringComparison.OrdinalIgnoreCase)
-L000205 |                 item.Id.Equals(frame.RecipeId, StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
-// 해설 L206: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("현재 Recipe를 찾을 수 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("현재 Recipe를 찾을 수 없습니다.")
-L000206 |                 ?? throw new InvalidOperationException("현재 Recipe를 찾을 수 없습니다."); ⟦EOL⟧
-// 해설 L207: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSampleResultMaxBeam(recipe) / 지역 변수를 선언합니다: var maxCurrentBeam = GetSampleResultMaxBeam(recipe); / 변수의 초기값을 지정합니다: maxCurrentBeam = GetSampleResultMaxBeam(recipe)
-L000207 |             var maxCurrentBeam = GetSampleResultMaxBeam(recipe); ⟦EOL⟧
-// 해설 L208: 조건에 따라 분기합니다: if (selectedBeam < 0 || selectedBeam > maxCurrentBeam || (moveOnly && selectedBeam != 0))
-L000208 |             if (selectedBeam < 0 || selectedBeam > maxCurrentBeam || (moveOnly && selectedBeam != 0)) ⟦EOL⟧
-// 해설 L209: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("현재 Recipe에서 사용할 수 있는 Beam을 선택해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("현재 Recipe에서 사용할 수 있는 Beam을 선택해 주세요.");
-L000209 |                 throw new InvalidOperationException("현재 Recipe에서 사용할 수 있는 Beam을 선택해 주세요."); ⟦EOL⟧
-// 해설 L210: 비동기 완료를 기다립니다: await Task.Run(() => { var plans = new Dictionary<int, ST_REVIEW_PLAN>(); return points.Distinct().Select(id => { token.ThrowIfCancellationRequested(); var sourceBeam = loaded.GetShotBeam(id); var beam = selectedBeam == 0 ? source / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => { var plans = new Dictionary<int, ST_REVIEW_PLAN>(); return points.Distinct().Select(id => { token.ThrowIfCancellationRequested(); var sourceBeam = loaded.GetShotBeam(id); var beam = selectedBeam == 0 ? so… / 지역 변수를 선언합니다: var targets = await Task.Ru
-L000210 |             var targets = await Task.Run(() => ⟦EOL⟧
-// 해설 L211: 구문 블록 경계입니다 · 소속 RunSampleResultMotionAsync.
-L000211 |             { ⟦EOL⟧
-// 해설 L212: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int, ST_REVIEW_PLAN>() / 지역 변수를 선언합니다: var plans = new Dictionary<int, ST_REVIEW_PLAN>(); / 변수의 초기값을 지정합니다: plans = new Dictionary<int, ST_REVIEW_PLAN>()
-L000212 |                 var plans = new Dictionary<int, ST_REVIEW_PLAN>(); ⟦EOL⟧
-// 해설 L213: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Distinct().Select(id => { token.ThrowIfCancellationRequested(); var sourceBeam = loaded.GetShotBeam(id); var beam = selectedBeam == 0 ? sourceBeam : selectedBeam; if (sourceBeam != frame.GetShotBeam(id) || beam < … / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Distinct() / 호출자에게 값 또는 제어를 반환합니다: return points.Distinct().Select(id => { token.ThrowIfCancellationRequested(); var sourceBeam = loaded.GetShotBeam(id); var beam = selectedBeam == 0 ? sourceBeam : selectedBeam; if (sourceBeam != frame.GetShotBeam(id) ||
-L000213 |                 return points.Distinct().Select(id => ⟦EOL⟧
-// 해설 L214: 구문 블록 경계입니다 · 소속 RunSampleResultMotionAsync.
-L000214 |                 { ⟦EOL⟧
-// 해설 L215: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
-L000215 |                     token.ThrowIfCancellationRequested(); ⟦EOL⟧
-// 해설 L216: 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.GetShotBeam(id) / 지역 변수를 선언합니다: var sourceBeam = loaded.GetShotBeam(id); / 변수의 초기값을 지정합니다: sourceBeam = loaded.GetShotBeam(id)
-L000216 |                     var sourceBeam = loaded.GetShotBeam(id); ⟦EOL⟧
-// 해설 L217: 조건에 따라 결과식을 선택합니다: selectedBeam == 0 ? sourceBeam : selectedBeam / 지역 변수를 선언합니다: var beam = selectedBeam == 0 ? sourceBeam : selectedBeam; / 변수의 초기값을 지정합니다: beam = selectedBeam == 0 ? sourceBeam : selectedBeam
-L000217 |                     var beam = selectedBeam == 0 ? sourceBeam : selectedBeam; ⟦EOL⟧
-// 해설 L218: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.GetShotBeam(id) / 조건에 따라 분기합니다: if (sourceBeam != frame.GetShotBeam(id) || beam < 1 || beam > maxCurrentBeam)
-L000218 |                     if (sourceBeam != frame.GetShotBeam(id) || beam < 1 || beam > maxCurrentBeam) ⟦EOL⟧
-// 해설 L219: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("SHOT의 원본 또는 검사 Beam이 변경됐습니다. 결과를 다시 열어 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("SHOT의 원본 또는 검사 Beam이 변경됐습니다. 결과를 다시 열어 주세요.");
-L000219 |                         throw new InvalidOperationException("SHOT의 원본 또는 검사 Beam이 변경됐습니다. 결과를 다시 열어 주세요."); ⟦EOL⟧
-// 해설 L220: 함수·델리게이트 또는 객체 생성자를 호출합니다: plans.TryGetValue(beam, out var plan) / 조건에 따라 분기합니다: if (!plans.TryGetValue(beam, out var plan))
-L000220 |                     if (!plans.TryGetValue(beam, out var plan)) ⟦EOL⟧
-// 해설 L221: 값을 대상에 대입합니다: plans[beam] = plan = _reviewManager.CreateAllPlan(recipe, beam, source.ShiftOffsetX, source.ShiftOffsetY) / 값을 대상에 대입합니다: plan = _reviewManager.CreateAllPlan(recipe, beam, source.ShiftOffsetX, source.ShiftOffsetY) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _reviewManager.CreateAllPlan(recipe, beam, source.ShiftOffsetX, source.ShiftOffsetY)
-L000221 |                         plans[beam] = plan = _reviewManager.CreateAllPlan(recipe, beam, source.ShiftOffsetX, source.ShiftOffsetY); ⟦EOL⟧
-// 해설 L222: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.FindPoint(id.CellNo, id.ShotNo) / 지역 변수를 선언합니다: var point = plan.FindPoint(id.CellNo, id.ShotNo); / 변수의 초기값을 지정합니다: point = plan.FindPoint(id.CellNo, id.ShotNo)
-L000222 |                     var point = plan.FindPoint(id.CellNo, id.ShotNo); ⟦EOL⟧
-// 해설 L223: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSampleReviewTarget(point) / 조건에 따라 분기합니다: if (point is null || point.BeamNo != beam || !IsSampleReviewTarget(point) || point.HeadNo != id.HeadNo || !rows.TryGetValue(id, out var row) || !MatchesResultGeometry(row, point))
-L000223 |                     if (point is null || point.BeamNo != beam || !IsSampleReviewTarget(point) || point.HeadNo != id.HeadNo ⟦EOL⟧
-// 해설 L224: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.TryGetValue(id, out var row) / 함수·델리게이트 또는 객체 생성자를 호출합니다: MatchesResultGeometry(row, point)
-L000224 |                         || !rows.TryGetValue(id, out var row) || !MatchesResultGeometry(row, point)) ⟦EOL⟧
-// 해설 L225: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("SHOT의 Recipe 배치·마스킹 또는 Beam을 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("SHOT의 Recipe 배치·마스킹 또는 Beam을 확인해 주세요.");
-L000225 |                         throw new InvalidOperationException("SHOT의 Recipe 배치·마스킹 또는 Beam을 확인해 주세요."); ⟦EOL⟧
-// 해설 L226: 호출자에게 값 또는 제어를 반환합니다: return (Plan: plan, Point: point, Row: row, SourceBeam: sourceBeam);
-L000226 |                     return (Plan: plan, Point: point, Row: row, SourceBeam: sourceBeam); ⟦EOL⟧
-// 해설 L227: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultMotionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IRea
-L000227 |                 }).OrderBy(target => target.Point.PointNo).ToArray(); ⟦EOL⟧
-// 해설 L228: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultMotionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IRea
-L000228 |             }, token); ⟦EOL⟧
-// 해설 L229: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedRecipeIdProvider() / 조건에 따라 분기합니다: if (!frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase))
-L000229 |             if (!frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
-// 해설 L230: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Recipe가 변경되었습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("Recipe가 변경되었습니다.");
-L000230 |                 throw new InvalidOperationException("Recipe가 변경되었습니다."); ⟦EOL⟧
-// 해설 L231: 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckOperationAlarm(moveOnly ? "SAMPLE MOVE" : "SAMPLE REINSPECTION") / 조건에 따라 결과식을 선택합니다: moveOnly ? "SAMPLE MOVE" : "SAMPLE REINSPECTION" / 조건에 따라 분기합니다: if (!CheckOperationAlarm(moveOnly ? "SAMPLE MOVE" : "SAMPLE REINSPECTION")) / 호출자에게 값 또는 제어를 반환합니다: return null;
-L000231 |             if (!CheckOperationAlarm(moveOnly ? "SAMPLE MOVE" : "SAMPLE REINSPECTION")) return null; ⟦EOL⟧
-L000232 |  ⟦EOL⟧
-// 해설 L233: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<ST_REVIEW_REINSPECTION_UPDATE>(targets.Length) / 지역 변수를 선언합니다: var updates = new List<ST_REVIEW_REINSPECTION_UPDATE>(targets.Length); / 변수의 초기값을 지정합니다: updates = new List<ST_REVIEW_REINSPECTION_UPDATE>(targets.Length)
-L000233 |             var updates = new List<ST_REVIEW_REINSPECTION_UPDATE>(targets.Length); ⟦EOL⟧
-// 해설 L234: 값을 대상에 대입합니다: _sampleReviewPreviousPlan = _reviewManager.CurrentPlan
-L000234 |             _sampleReviewPreviousPlan = _reviewManager.CurrentPlan; ⟦EOL⟧
-// 해설 L235: 값을 대상에 대입합니다: _sampleReviewSubmitted = true
-L000235 |             _sampleReviewSubmitted = true; ⟦EOL⟧
-// 해설 L236: 컬렉션 요소를 순회합니다: foreach (var (plan, point, row, sourceBeam) in targets) { token.ThrowIfCancellationRequested(); if (!frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) || _reviewManager.ReadReviewSimulationMode
-L000236 |             foreach (var (plan, point, row, sourceBeam) in targets) ⟦EOL⟧
-// 해설 L237: 구문 블록 경계입니다 · 소속 RunSampleResultMotionAsync.
-L000237 |             { ⟦EOL⟧
-// 해설 L238: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
-L000238 |                 token.ThrowIfCancellationRequested(); ⟦EOL⟧
-// 해설 L239: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedRecipeIdProvider() / 조건에 따라 분기합니다: if (!frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) || _reviewManager.ReadReviewSimulationModes() != modes)
-L000239 |                 if (!frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
-// 해설 L240: 함수·델리게이트 또는 객체 생성자를 호출합니다: _reviewManager.ReadReviewSimulationModes()
-L000240 |                     || _reviewManager.ReadReviewSimulationModes() != modes) ⟦EOL⟧
-// 해설 L241: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("이동·검사 중 Recipe 또는 장치 모드가 변경되었습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("이동·검사 중 Recipe 또는 장치 모드가 변경되었습니다.");
-L000241 |                     throw new InvalidOperationException("이동·검사 중 Recipe 또는 장치 모드가 변경되었습니다."); ⟦EOL⟧
-// 해설 L242: 지역 변수를 선언합니다: var shotProgress = progress with { Step = "이동 중", ActiveShot = new(point.CellNo, point.ShotNo), BeamNo = point.BeamNo }; / 변수의 초기값을 지정합니다: shotProgress = progress with { Step = "이동 중", ActiveShot = new(point.CellNo, point.ShotNo), BeamNo = point.BeamNo }
-L000242 |                 var shotProgress = progress with ⟦EOL⟧
-// 해설 L243: 구문 블록 경계입니다 · 소속 RunSampleResultMotionAsync.
-L000243 |                 { ⟦EOL⟧
-// 해설 L244: 값을 대상에 대입합니다: Step = "이동 중"
-L000244 |                     Step = "이동 중", ⟦EOL⟧
-// 해설 L245: 값을 대상에 대입합니다: ActiveShot = new(point.CellNo, point.ShotNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(point.CellNo, point.ShotNo)
-L000245 |                     ActiveShot = new(point.CellNo, point.ShotNo), ⟦EOL⟧
-// 해설 L246: 값을 대상에 대입합니다: BeamNo = point.BeamNo
-L000246 |                     BeamNo = point.BeamNo ⟦EOL⟧
-// 해설 L247: 구문 블록 경계입니다 · 소속 RunSampleResultMotionAsync.
-L000247 |                 }; ⟦EOL⟧
-// 해설 L248: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _sampleResultMotion, shotProgress)
-L000248 |                 Volatile.Write(ref _sampleResultMotion, shotProgress); ⟦EOL⟧
-// 해설 L249: 값을 대상에 대입합니다: Points = [point] / 비동기 완료를 기다립니다: await Task.Run(() => _reviewManager.ExecuteOneShot(plan with { Points = [point] }, point, moveOnly ? EN_ONE_SHOT_ACTION.Move : EN_ONE_SHOT_ACTION.MoveAndInspection, EN_ONE_SHOT_METHOD.MarkFindSingle, step => Volatile.Write(ref _sa / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => _reviewManager.ExecuteOneShot(plan with { Points = [point] }, point, moveOnly ? EN_ONE_SHOT_ACTION.Move : EN_ONE_SHOT_ACTION.MoveAndInspection, EN_ONE_SHOT_METHOD.MarkFindSingle, step => Volatile.Write(ref… / 함수·델리게이트
-L000249 |                 var measured = await Task.Run(() => _reviewManager.ExecuteOneShot(plan with { Points = [point] }, ⟦EOL⟧
-// 해설 L250: 조건에 따라 결과식을 선택합니다: moveOnly ? EN_ONE_SHOT_ACTION.Move : EN_ONE_SHOT_ACTION.MoveAndInspection
-L000250 |                     point, moveOnly ? EN_ONE_SHOT_ACTION.Move : EN_ONE_SHOT_ACTION.MoveAndInspection, ⟦EOL⟧
-// 해설 L251: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultMotionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IRea
-L000251 |                     EN_ONE_SHOT_METHOD.MarkFindSingle, ⟦EOL⟧
-// 해설 L252: 값을 대상에 대입합니다: Step = step / 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _sampleResultMotion, shotProgress with { Step = step })
-L000252 |                     step => Volatile.Write(ref _sampleResultMotion, shotProgress with { Step = step }), ⟦EOL⟧
-// 해설 L253: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultMotionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IRea
-L000253 |                     token, saveResult: false), token); ⟦EOL⟧
-// 해설 L254: 조건에 따라 분기합니다: if ((measured.IsStageSimulation, measured.IsVisionSimulation) != modes || _reviewManager.ReadReviewSimulationModes() != modes)
-L000254 |                 if ((measured.IsStageSimulation, measured.IsVisionSimulation) != modes ⟦EOL⟧
-// 해설 L255: 함수·델리게이트 또는 객체 생성자를 호출합니다: _reviewManager.ReadReviewSimulationModes()
-L000255 |                     || _reviewManager.ReadReviewSimulationModes() != modes) ⟦EOL⟧
-// 해설 L256: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("이동·검사 중 장치 모드가 변경되었습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("이동·검사 중 장치 모드가 변경되었습니다.");
-L000256 |                     throw new InvalidOperationException("이동·검사 중 장치 모드가 변경되었습니다."); ⟦EOL⟧
-// 해설 L257: 조건에 따라 분기합니다: if (moveOnly)
-L000257 |                 if (moveOnly) ⟦EOL⟧
-// 해설 L258: 구문 블록 경계입니다 · 소속 RunSampleResultMotionAsync.
-L000258 |                 { ⟦EOL⟧
-// 해설 L259: 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter($"SAMPLE 이동 완료: CELL {row.CellNo:00} / {row.ShotName}")
-L000259 |                     _statusReporter($"SAMPLE 이동 완료: CELL {row.CellNo:00} / {row.ShotName}"); ⟦EOL⟧
-// 해설 L260: 호출자에게 값 또는 제어를 반환합니다: return null;
-L000260 |                     return null; ⟦EOL⟧
-// 해설 L261: 구문 블록 경계입니다 · 소속 RunSampleResultMotionAsync.
-L000261 |                 } ⟦EOL⟧
-// 해설 L262: 지역 변수를 선언합니다: var result = measured.Point; / 변수의 초기값을 지정합니다: result = measured.Point
-L000262 |                 var result = measured.Point; ⟦EOL⟧
-// 해설 L263: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewManager.VisionErrorToStageOffset(result.ErrorX, result.ErrorY, plan.VisionFlipType) / 지역 변수를 선언합니다: var converted = CReviewManager.VisionErrorToStageOffset(result.ErrorX, result.ErrorY, plan.VisionFlipType); / 변수의 초기값을 지정합니다: converted = CReviewManager.VisionErrorToStageOffset(result.ErrorX, result.ErrorY, plan.VisionFlipType)
-L000263 |                 var converted = CReviewManager.VisionErrorToStageOffset(result.ErrorX, result.ErrorY, plan.VisionFlipType); ⟦EOL⟧
-// 해설 L264: 함수·델리게이트 또는 객체 생성자를 호출합니다: updates.Add(new(row.CellNo, row.ShotKey, row.ShotName, sourceBeam, point.BeamNo, result.ErrorX, result.ErrorY, converted.X, converted.Y, result.Judge) { NgReason = string.IsNullOrWhiteSpace(result.NgReason) ? null : resu… / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(row.CellNo, row.ShotKey, row.ShotName, sourceBeam, point.BeamNo, result.ErrorX, result.ErrorY, converted.X, converted.Y, result.Judge) { NgReason = string.IsNullOrWhiteSpace(result.NgReason) ? null : result.NgReason,…
-L000264 |                 updates.Add(new(row.CellNo, row.ShotKey, row.ShotName, sourceBeam, point.BeamNo, ⟦EOL⟧
-// 해설 L265: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultMotionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IRea
-L000265 |                     result.ErrorX, result.ErrorY, converted.X, converted.Y, result.Judge) ⟦EOL⟧
-// 해설 L266: 구문 블록 경계입니다 · 소속 RunSampleResultMotionAsync.
-L000266 |                 { ⟦EOL⟧
-// 해설 L267: 값을 대상에 대입합니다: NgReason = string.IsNullOrWhiteSpace(result.NgReason) ? null : result.NgReason / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(result.NgReason) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(result.NgReason) ? null : result.NgReason
-L000267 |                     NgReason = string.IsNullOrWhiteSpace(result.NgReason) ? null : result.NgReason, ⟦EOL⟧
-// 해설 L268: 값을 대상에 대입합니다: IsStageSimulation = measured.IsStageSimulation
-L000268 |                     IsStageSimulation = measured.IsStageSimulation, ⟦EOL⟧
-// 해설 L269: 값을 대상에 대입합니다: IsVisionSimulation = measured.IsVisionSimulation
-L000269 |                     IsVisionSimulation = measured.IsVisionSimulation ⟦EOL⟧
-// 해설 L270: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultMotionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IRea
-L000270 |                 }); ⟦EOL⟧
-// 해설 L271: 구문 블록 경계입니다 · 소속 RunSampleResultMotionAsync.
-L000271 |             } ⟦EOL⟧
-// 해설 L272: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
-L000272 |             token.ThrowIfCancellationRequested(); ⟦EOL⟧
-// 해설 L273: 값을 대상에 대입합니다: _sampleReviewFinishing = true
-L000273 |             _sampleReviewFinishing = true; ⟦EOL⟧
-// 해설 L274: 값을 대상에 대입합니다: Step = "결과 저장 중" / 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _sampleResultMotion, (SampleResultMotion ?? progress) with { Step = "결과 저장 중" })
-L000274 |             Volatile.Write(ref _sampleResultMotion, (SampleResultMotion ?? progress) with { Step = "결과 저장 중" }); ⟦EOL⟧
-// 해설 L275: 함수·델리게이트 또는 객체 생성자를 호출합니다: NotifySampleReviewStateChanged()
-L000275 |             NotifySampleReviewStateChanged(); ⟦EOL⟧
-// 해설 L276: 비동기 완료를 기다립니다: await Task.Run(() => store.SaveReinspectionRevision(source, updates, DateTimeOffset.Now)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => store.SaveReinspectionRevision(source, updates, DateTimeOffset.Now)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveReinspectionRevision(source, updates, DateTimeOffset.Now) / 지역 변수를 선언합니다: var path = await Task.Run(() => store.SaveReinspectionRevision(source, updates, DateTimeOffset.Now)); / 변수의 초기값을 지정합니다: path = await Task.Run(() => store.SaveReinspectionRevision(source, updates, DateTimeOffse
-L000276 |             var path = await Task.Run(() => store.SaveReinspectionRevision(source, updates, DateTimeOffset.Now)); ⟦EOL⟧
-// 해설 L277: 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter($"SAMPLE 재검사 결과 저장: {path}")
-L000277 |             _statusReporter($"SAMPLE 재검사 결과 저장: {path}"); ⟦EOL⟧
-// 해설 L278: 비동기 완료를 기다립니다: await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: OpenSampleResultAsync(path, frame.RecipeId, frame.RunId) / 호출자에게 값 또는 제어를 반환합니다: return await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId);
-L000278 |             return await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId); ⟦EOL⟧
-// 해설 L279: 구문 블록 경계입니다 · 소속 RunSampleResultMotionAsync.
-L000279 |         } ⟦EOL⟧
-// 해설 L280: 지정 예외를 처리합니다: catch (OperationCanceledException) when (token.IsCancellationRequested)
-L000280 |         catch (OperationCanceledException) when (token.IsCancellationRequested) ⟦EOL⟧
-// 해설 L281: 구문 블록 경계입니다 · 소속 RunSampleResultMotionAsync.
-L000281 |         { ⟦EOL⟧
-// 해설 L282: 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter(moveOnly ? "SAMPLE 이동을 중지했습니다." : "SAMPLE 재검사를 중지했습니다.") / 조건에 따라 결과식을 선택합니다: moveOnly ? "SAMPLE 이동을 중지했습니다." : "SAMPLE 재검사를 중지했습니다."
-L000282 |             _statusReporter(moveOnly ? "SAMPLE 이동을 중지했습니다." : "SAMPLE 재검사를 중지했습니다."); ⟦EOL⟧
-// 해설 L283: 호출자에게 값 또는 제어를 반환합니다: return null;
-L000283 |             return null; ⟦EOL⟧
-// 해설 L284: 구문 블록 경계입니다 · 소속 RunSampleResultMotionAsync.
-L000284 |         } ⟦EOL⟧
-// 해설 L285: 종료 정리 구간입니다: finally
-L000285 |         finally ⟦EOL⟧
-// 해설 L286: 구문 블록 경계입니다 · 소속 RunSampleResultMotionAsync.
-L000286 |         { ⟦EOL⟧
-// 해설 L287: 값을 대상에 대입합니다: _sampleReviewSubmitted = false
-L000287 |             _sampleReviewSubmitted = false; ⟦EOL⟧
-// 해설 L288: 값을 대상에 대입합니다: _sampleReviewFinishing = false
-L000288 |             _sampleReviewFinishing = false; ⟦EOL⟧
-// 해설 L289: 값을 대상에 대입합니다: _sampleReviewPreviousPlan = null
-L000289 |             _sampleReviewPreviousPlan = null; ⟦EOL⟧
-// 해설 L290: 값을 대상에 대입합니다: _sampleReviewCancellation = null
-L000290 |             _sampleReviewCancellation = null; ⟦EOL⟧
-// 해설 L291: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _sampleResultMotion, null)
-L000291 |             Volatile.Write(ref _sampleResultMotion, null); ⟦EOL⟧
-// 해설 L292: 함수·델리게이트 또는 객체 생성자를 호출합니다: NotifySampleReviewStateChanged()
-L000292 |             NotifySampleReviewStateChanged(); ⟦EOL⟧
-// 해설 L293: 구문 블록 경계입니다 · 소속 RunSampleResultMotionAsync.
-L000293 |         } ⟦EOL⟧
-// 해설 L294: 구문 블록 경계입니다 · 소속 RunSampleResultMotionAsync.
-L000294 |     } ⟦EOL⟧
-L000295 |  ⟦EOL⟧
-// 해설 L296: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Menu.Menus.CMenuReview.GetSampleResultMaxBeam(Drilling.Common.Managers.ST_RECIPE_DEFINITION)
-L000296 |     private static int GetSampleResultMaxBeam(ST_RECIPE_DEFINITION recipe) ⟦EOL⟧
-// 해설 L297: 구문 블록 경계입니다 · 소속 GetSampleResultMaxBeam.
-L000297 |     { ⟦EOL⟧
-// 해설 L298: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadRecipeInt(recipe, 1, "SPLITED_BEAM_COUNT") / 지역 변수를 선언합니다: var split = ReadRecipeInt(recipe, 1, "SPLITED_BEAM_COUNT"); / 변수의 초기값을 지정합니다: split = ReadRecipeInt(recipe, 1, "SPLITED_BEAM_COUNT")
-L000298 |         var split = ReadRecipeInt(recipe, 1, "SPLITED_BEAM_COUNT"); ⟦EOL⟧
-// 해설 L299: 함수·델리게이트 또는 객체 생성자를 호출합니다: CCellPatternCalculator.IsSupportedSplitBeamCount(split) / 조건에 따라 결과식을 선택합니다: CCellPatternCalculator.IsSupportedSplitBeamCount(split) ? split * split : 1 / 호출자에게 값 또는 제어를 반환합니다: return CCellPatternCalculator.IsSupportedSplitBeamCount(split) ? split * split : 1;
-L000299 |         return CCellPatternCalculator.IsSupportedSplitBeamCount(split) ? split * split : 1; ⟦EOL⟧
-// 해설 L300: 구문 블록 경계입니다 · 소속 GetSampleResultMaxBeam.
-L000300 |     } ⟦EOL⟧
-L000301 |  ⟦EOL⟧
-// 해설 L302: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
-L000302 |     private async Task<(ST_REVIEW_RESULT_FILE_DATA Source, ⟦EOL⟧
-// 해설 L303: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
-L000303 |         Dictionary<CSampleReviewPointId, ST_REVIEW_RESULT_FILE_ROW> Rows, CSampleReviewResultFrame Frame)> ⟦EOL⟧
-// 해설 L304: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
-L000304 |         ReadSampleResult(string path, string recipeId, string runId, CancellationToken token = default) ⟦EOL⟧
-// 해설 L305: 구문 블록 경계입니다 · 소속 ReadSampleResult.
-L000305 |     { ⟦EOL⟧
-// 해설 L306: 지역 변수를 선언합니다: var recipe = _lastRecipe; / 변수의 초기값을 지정합니다: recipe = _lastRecipe
-L000306 |         var recipe = _lastRecipe; ⟦EOL⟧
-// 해설 L307: 지역 변수를 선언합니다: var plan = _lastAllPlan; / 변수의 초기값을 지정합니다: plan = _lastAllPlan
-L000307 |         var plan = _lastAllPlan; ⟦EOL⟧
-// 해설 L308: 함수·델리게이트 또는 객체 생성자를 호출합니다: recipe.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (recipe is null || plan is null || !recipe.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase) || !recipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase))
-L000308 |         if (recipe is null || plan is null || !recipe.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
-// 해설 L309: 함수·델리게이트 또는 객체 생성자를 호출합니다: recipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedRecipeIdProvider()
-L000309 |             || !recipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
-// 해설 L310: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("현재 Recipe 도면을 먼저 불러와 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("현재 Recipe 도면을 먼저 불러와 주세요.");
-L000310 |             throw new InvalidOperationException("현재 Recipe 도면을 먼저 불러와 주세요."); ⟦EOL⟧
-// 해설 L311: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("검사 결과 저장소가 연결되지 않았습니다.") / 지역 변수를 선언합니다: var store = SampleResultFile ?? throw new InvalidOperationException("검사 결과 저장소가 연결되지 않았습니다."); / 예외를 발생/전달합니다: throw new InvalidOperationException("검사 결과 저장소가 연결되지 않았습니다.") / 변수의 초기값을 지정합니다: store = SampleResultFile ?? throw new InvalidOperationException("검사 결과 저장소가 연결되지 않았습니다.")
-L000311 |         var store = SampleResultFile ?? throw new InvalidOperationException("검사 결과 저장소가 연결되지 않았습니다."); ⟦EOL⟧
-// 해설 L312: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultCoordinateParameters(recipe) / 지역 변수를 선언합니다: var parameters = SampleResultCoordinateParameters(recipe); / 변수의 초기값을 지정합니다: parameters = SampleResultCoordinateParameters(recipe)
-L000312 |         var parameters = SampleResultCoordinateParameters(recipe); ⟦EOL⟧
-// 해설 L313: 비동기 완료를 기다립니다: await Task.Run(async () => { var source = await store.Load(path, token); if (!source.RecipeId.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) throw new InvalidDataException("현재 Recipe와 다른 검사 결과입니다."); var layout = plan.Point / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(async () => { var source = await store.Load(path, token); if (!source.RecipeId.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) throw new InvalidDataException("현재 Recipe와 다른 검사 결과입니다."); var layout = plan.P… / 호출자에게 값 또는 제어를 반환합니다: return await Task.R
-L000313 |         return await Task.Run(async () => ⟦EOL⟧
-// 해설 L314: 구문 블록 경계입니다 · 소속 ReadSampleResult.
-L000314 |         { ⟦EOL⟧
-// 해설 L315: 비동기 완료를 기다립니다: await store.Load(path, token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.Load(path, token) / 지역 변수를 선언합니다: var source = await store.Load(path, token); / 변수의 초기값을 지정합니다: source = await store.Load(path, token)
-L000315 |             var source = await store.Load(path, token); ⟦EOL⟧
-// 해설 L316: 함수·델리게이트 또는 객체 생성자를 호출합니다: source.RecipeId.Equals(recipeId, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (!source.RecipeId.Equals(recipeId, StringComparison.OrdinalIgnoreCase))
-L000316 |             if (!source.RecipeId.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
-// 해설 L317: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("현재 Recipe와 다른 검사 결과입니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("현재 Recipe와 다른 검사 결과입니다.");
-L000317 |                 throw new InvalidDataException("현재 Recipe와 다른 검사 결과입니다."); ⟦EOL⟧
-// 해설 L318: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points.ToDictionary(point => (point.CellNo, ToMatrixShotName(point))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ToMatrixShotName(point) / 지역 변수를 선언합니다: var layout = plan.Points.ToDictionary(point => (point.CellNo, ToMatrixShotName(point))); / 변수의 초기값을 지정합니다: layout = plan.Points.ToDictionary(point => (point.CellNo, ToMatrixShotName(point)))
-L000318 |             var layout = plan.Points.ToDictionary(point => (point.CellNo, ToMatrixShotName(point))); ⟦EOL⟧
-// 해설 L319: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<CSampleReviewPointId, ST_REVIEW_RESULT_FILE_ROW>() / 지역 변수를 선언합니다: var rows = new Dictionary<CSampleReviewPointId, ST_REVIEW_RESULT_FILE_ROW>(); / 변수의 초기값을 지정합니다: rows = new Dictionary<CSampleReviewPointId, ST_REVIEW_RESULT_FILE_ROW>()
-L000319 |             var rows = new Dictionary<CSampleReviewPointId, ST_REVIEW_RESULT_FILE_ROW>(); ⟦EOL⟧
-// 해설 L320: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<CSampleReviewPointId, CSampleReviewMeasurement?>() / 지역 변수를 선언합니다: var values = new Dictionary<CSampleReviewPointId, CSampleReviewMeasurement?>(); / 변수의 초기값을 지정합니다: values = new Dictionary<CSampleReviewPointId, CSampleReviewMeasurement?>()
-L000320 |             var values = new Dictionary<CSampleReviewPointId, CSampleReviewMeasurement?>(); ⟦EOL⟧
-// 해설 L321: 컬렉션 요소를 순회합니다: foreach (var row in source.Rows)
-L000321 |             foreach (var row in source.Rows) ⟦EOL⟧
-// 해설 L322: 구문 블록 경계입니다 · 소속 ReadSampleResult.
+// 해설 L198: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(", ", points.Select(frame.GetShotBeam).Distinct().Order()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(frame.GetShotBeam).Distinct().Order() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(frame.GetShotBeam).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(frame.GetShotBeam) / 지역 변수를 선언합니다: var originalBeams = string.Join(", ", points.Select(frame.GetShotBeam).Distinct().Order()); / 변수의 초기값을 지정합니다: originalBeams = string.Join(", ", points.Select(frame.GetShotBeam).Distinct().Order())
+L000198 |             var originalBeams = string.Join(", ", points.Select(frame.GetShotBeam).Distinct().Order()); ⟦EOL⟧
+// 해설 L199: 조건에 따라 결과식을 선택합니다: moveOnly ? $"선택한 SHOT으로 이동합니다. Beam {originalBeams} 기준이며 검사 결과는 바뀌지 않습니다." : $"선택한 {points.Count:N0}개 SHOT을 PtoP로 재검사합니다. 기존 Beam: {originalBeams}\n원본은 보존하고 재검사한 SHOT만 새 결과에 반영합니다." / 지역 변수를 선언합니다: var message = moveOnly ? $"선택한 SHOT으로 이동합니다. Beam {originalBeams} 기준이며 검사 결과는 바뀌지 않습니다." : $"선택한 {points.Count:N0}개 SHOT을 PtoP로 재검사합니다. 기존 Beam: {originalBeams}\n원본은 보존하고 재검사한 SHOT만 새 결과에 반영합니다."; / 변수의 초기값을 지정합니다: message = moveOnly ? $"선택한 SHOT으로 이동합니다. Beam {originalBeams} 기준이며 검사 결과는 바뀌지 않습니다." : $"선택한 {points.Count:N
+L000199 |             var message = moveOnly ⟦EOL⟧
+// 해설 L200: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultInspectionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.
+L000200 |                 ? $"선택한 SHOT으로 이동합니다. Beam {originalBeams} 기준이며 검사 결과는 바뀌지 않습니다." ⟦EOL⟧
+// 해설 L201: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultInspectionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.
+L000201 |                 : $"선택한 {points.Count:N0}개 SHOT을 PtoP로 재검사합니다. 기존 Beam: {originalBeams}\n원본은 보존하고 재검사한 SHOT만 새 결과에 반영합니다."; ⟦EOL⟧
+// 해설 L202: 값을 대상에 대입합니다: showBeamChoice ??= (move, text, maximum) => move ? CRecipeConfirmDialog.ShowConfirmation("이동만", text, "이동") ? 0 : null : CRecipeConfirmDialog.ShowReinspectionBeamChoice(text, maximum) / 조건에 따라 결과식을 선택합니다: move ? CRecipeConfirmDialog.ShowConfirmation("이동만", text, "이동") ? 0 : null : CRecipeConfirmDialog.ShowReinspectionBeamChoice(text, maximum)
+L000202 |             showBeamChoice ??= (move, text, maximum) => move ⟦EOL⟧
+// 해설 L203: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation("이동만", text, "이동") / 조건에 따라 결과식을 선택합니다: CRecipeConfirmDialog.ShowConfirmation("이동만", text, "이동") ? 0 : null
+L000203 |                 ? CRecipeConfirmDialog.ShowConfirmation("이동만", text, "이동") ? 0 : null ⟦EOL⟧
+// 해설 L204: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowReinspectionBeamChoice(text, maximum)
+L000204 |                 : CRecipeConfirmDialog.ShowReinspectionBeamChoice(text, maximum); ⟦EOL⟧
+// 해설 L205: 함수·델리게이트 또는 객체 생성자를 호출합니다: showBeamChoice(moveOnly, message, maxBeamNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CanStartSampleReview() / 조건에 따라 분기합니다: if (showBeamChoice(moveOnly, message, maxBeamNo) is not int beam || !CanStartSampleReview()) / 호출자에게 값 또는 제어를 반환합니다: return null;
+L000205 |             if (showBeamChoice(moveOnly, message, maxBeamNo) is not int beam || !CanStartSampleReview()) return null; ⟦EOL⟧
+// 해설 L206: 값을 대상에 대입합니다: selectedBeam = beam
+L000206 |             selectedBeam = beam; ⟦EOL⟧
+// 해설 L207: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000207 |         } ⟦EOL⟧
+// 해설 L208: 조건에 따라 결과식을 선택합니다: findMark ? "Find Mark" : moveOnly ? "이동만" : "이동 후 검사" / 조건에 따라 결과식을 선택합니다: moveOnly ? "이동만" : "이동 후 검사" / 지역 변수를 선언합니다: var operation = findMark ? "Find Mark" : moveOnly ? "이동만" : "이동 후 검사"; / 변수의 초기값을 지정합니다: operation = findMark ? "Find Mark" : moveOnly ? "이동만" : "이동 후 검사"
+L000208 |         var operation = findMark ? "Find Mark" : moveOnly ? "이동만" : "이동 후 검사"; ⟦EOL⟧
+L000209 |  ⟦EOL⟧
+// 해설 L210: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource() / 정리할 자원을 선언합니다: using var cancellation = new CancellationTokenSource(); / 변수의 초기값을 지정합니다: cancellation = new CancellationTokenSource()
+L000210 |         using var cancellation = new CancellationTokenSource(); ⟦EOL⟧
+// 해설 L211: 값을 대상에 대입합니다: _sampleReviewCancellation = cancellation
+L000211 |         _sampleReviewCancellation = cancellation; ⟦EOL⟧
+// 해설 L212: 지역 변수를 선언합니다: var token = cancellation.Token; / 변수의 초기값을 지정합니다: token = cancellation.Token
+L000212 |         var token = cancellation.Token; ⟦EOL⟧
+// 해설 L213: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CSampleResultMotionProgress(operation, "준비 중", points.Select(point => new CSampleInspectionShot(point.CellNo, point.ShotNo)).Distinct().ToArray()) / 지역 변수를 선언합니다: var progress = new CSampleResultMotionProgress(operation, "준비 중", points.Select(point => new CSampleInspectionShot(point.CellNo, point.ShotNo)).Distinct().ToArray()); / 변수의 초기값을 지정합니다: progress = new CSampleResultMotionProgress(operation, "준비 중", points.Select(point => new CSampleInspectionShot(point.CellNo, point.ShotNo)).Distinct().ToArray())
+L000213 |         var progress = new CSampleResultMotionProgress(operation, "준비 중", ⟦EOL⟧
+// 해설 L214: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => new CSampleInspectionShot(point.CellNo, point.ShotNo)).Distinct().ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => new CSampleInspectionShot(point.CellNo, point.ShotNo)).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(point => new CSampleInspectionShot(point.CellNo, point.ShotNo)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CSampleInspectionShot(point.CellNo, point.ShotNo)
+L000214 |             points.Select(point => new CSampleInspectionShot(point.CellNo, point.ShotNo)).Distinct().ToArray()); ⟦EOL⟧
+// 해설 L215: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _sampleResultMotion, progress)
+L000215 |         Volatile.Write(ref _sampleResultMotion, progress); ⟦EOL⟧
+// 해설 L216: 예외 처리 범위입니다: try
+L000216 |         try ⟦EOL⟧
+// 해설 L217: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000217 |         { ⟦EOL⟧
+// 해설 L218: 함수·델리게이트 또는 객체 생성자를 호출합니다: NotifySampleReviewStateChanged()
+L000218 |             NotifySampleReviewStateChanged(); ⟦EOL⟧
+// 해설 L219: 비동기 완료를 기다립니다: await Dispatcher.Yield(DispatcherPriority.Background) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.Yield(DispatcherPriority.Background)
+L000219 |             await Dispatcher.Yield(DispatcherPriority.Background); ⟦EOL⟧
+// 해설 L220: 값을 대상에 대입합니다: var (source, rows, loaded) = await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId, token) / 비동기 완료를 기다립니다: await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId, token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId, token)
+L000220 |             var (source, rows, loaded) = await ReadSampleResult(frame.FilePath, frame.RecipeId, frame.RunId, token); ⟦EOL⟧
+// 해설 L221: 함수·델리게이트 또는 객체 생성자를 호출합니다: RequireDirectlyInspectedShots(loaded, points)
+L000221 |             RequireDirectlyInspectedShots(loaded, points); ⟦EOL⟧
+// 해설 L222: 지역 변수를 선언합니다: var store = SampleResultFile!; / 변수의 초기값을 지정합니다: store = SampleResultFile!
+L000222 |             var store = SampleResultFile!; ⟦EOL⟧
+// 해설 L223: 함수·델리게이트 또는 객체 생성자를 호출합니다: _reviewManager.ReadReviewSimulationModes() / 지역 변수를 선언합니다: var modes = _reviewManager.ReadReviewSimulationModes(); / 변수의 초기값을 지정합니다: modes = _reviewManager.ReadReviewSimulationModes()
+L000223 |             var modes = _reviewManager.ReadReviewSimulationModes(); ⟦EOL⟧
+L000224 |  ⟦EOL⟧
+// 해설 L225: 비동기 완료를 기다립니다: await _recipeManager.LoadRecipes(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: (await _recipeManager.LoadRecipes(token)).FirstOrDefault(item => item.Id.Equals(frame.RecipeId, StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.LoadRecipes(token) / 지역 변수를 선언합니다: var recipe = (await _recipeManager.LoadRecipes(token)).FirstOrDefault(item => item.Id.Equals(frame.RecipeId, StringComparison.OrdinalIgnoreCase)) ?? throw new InvalidOperationException("현재 Recipe를 찾을 수 없습니다."); / 변수의 초기값을 지정합니다: recipe = (await
+L000225 |             var recipe = (await _recipeManager.LoadRecipes(token)).FirstOrDefault(item => ⟦EOL⟧
+// 해설 L226: 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Id.Equals(frame.RecipeId, StringComparison.OrdinalIgnoreCase)
+L000226 |                 item.Id.Equals(frame.RecipeId, StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L227: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("현재 Recipe를 찾을 수 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("현재 Recipe를 찾을 수 없습니다.")
+L000227 |                 ?? throw new InvalidOperationException("현재 Recipe를 찾을 수 없습니다."); ⟦EOL⟧
+// 해설 L228: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSampleResultMaxBeam(recipe) / 지역 변수를 선언합니다: var maxCurrentBeam = GetSampleResultMaxBeam(recipe); / 변수의 초기값을 지정합니다: maxCurrentBeam = GetSampleResultMaxBeam(recipe)
+L000228 |             var maxCurrentBeam = GetSampleResultMaxBeam(recipe); ⟦EOL⟧
+// 해설 L229: 조건에 따라 분기합니다: if (selectedBeam < 0 || selectedBeam > maxCurrentBeam || (moveOnly && selectedBeam != 0))
+L000229 |             if (selectedBeam < 0 || selectedBeam > maxCurrentBeam || (moveOnly && selectedBeam != 0)) ⟦EOL⟧
+// 해설 L230: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("현재 Recipe에서 사용할 수 있는 Beam을 선택해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("현재 Recipe에서 사용할 수 있는 Beam을 선택해 주세요.");
+L000230 |                 throw new InvalidOperationException("현재 Recipe에서 사용할 수 있는 Beam을 선택해 주세요."); ⟦EOL⟧
+// 해설 L231: 비동기 완료를 기다립니다: await Task.Run(() => { var plans = new Dictionary<int, ST_REVIEW_PLAN>(); return points.Distinct().Select(id => { token.ThrowIfCancellationRequested(); var sourceBeam = loaded.GetShotBeam(id); var beam = selectedBeam == 0 ? source / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => { var plans = new Dictionary<int, ST_REVIEW_PLAN>(); return points.Distinct().Select(id => { token.ThrowIfCancellationRequested(); var sourceBeam = loaded.GetShotBeam(id); var beam = selectedBeam == 0 ? so… / 지역 변수를 선언합니다: var targets = await Task.Ru
+L000231 |             var targets = await Task.Run(() => ⟦EOL⟧
+// 해설 L232: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000232 |             { ⟦EOL⟧
+// 해설 L233: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int, ST_REVIEW_PLAN>() / 지역 변수를 선언합니다: var plans = new Dictionary<int, ST_REVIEW_PLAN>(); / 변수의 초기값을 지정합니다: plans = new Dictionary<int, ST_REVIEW_PLAN>()
+L000233 |                 var plans = new Dictionary<int, ST_REVIEW_PLAN>(); ⟦EOL⟧
+// 해설 L234: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Distinct().Select(id => { token.ThrowIfCancellationRequested(); var sourceBeam = loaded.GetShotBeam(id); var beam = selectedBeam == 0 ? sourceBeam : selectedBeam; if (sourceBeam != frame.GetShotBeam(id) || beam < … / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Distinct() / 호출자에게 값 또는 제어를 반환합니다: return points.Distinct().Select(id => { token.ThrowIfCancellationRequested(); var sourceBeam = loaded.GetShotBeam(id); var beam = selectedBeam == 0 ? sourceBeam : selectedBeam; if (sourceBeam != frame.GetShotBeam(id) ||
+L000234 |                 return points.Distinct().Select(id => ⟦EOL⟧
+// 해설 L235: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000235 |                 { ⟦EOL⟧
+// 해설 L236: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
+L000236 |                     token.ThrowIfCancellationRequested(); ⟦EOL⟧
+// 해설 L237: 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.GetShotBeam(id) / 지역 변수를 선언합니다: var sourceBeam = loaded.GetShotBeam(id); / 변수의 초기값을 지정합니다: sourceBeam = loaded.GetShotBeam(id)
+L000237 |                     var sourceBeam = loaded.GetShotBeam(id); ⟦EOL⟧
+// 해설 L238: 조건에 따라 결과식을 선택합니다: selectedBeam == 0 ? sourceBeam : selectedBeam / 지역 변수를 선언합니다: var beam = selectedBeam == 0 ? sourceBeam : selectedBeam; / 변수의 초기값을 지정합니다: beam = selectedBeam == 0 ? sourceBeam : selectedBeam
+L000238 |                     var beam = selectedBeam == 0 ? sourceBeam : selectedBeam; ⟦EOL⟧
+// 해설 L239: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.GetShotBeam(id) / 조건에 따라 분기합니다: if (sourceBeam != frame.GetShotBeam(id) || beam < 1 || beam > maxCurrentBeam)
+L000239 |                     if (sourceBeam != frame.GetShotBeam(id) || beam < 1 || beam > maxCurrentBeam) ⟦EOL⟧
+// 해설 L240: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("SHOT의 원본 또는 검사 Beam이 변경됐습니다. 결과를 다시 열어 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("SHOT의 원본 또는 검사 Beam이 변경됐습니다. 결과를 다시 열어 주세요.");
+L000240 |                         throw new InvalidOperationException("SHOT의 원본 또는 검사 Beam이 변경됐습니다. 결과를 다시 열어 주세요."); ⟦EOL⟧
+// 해설 L241: 함수·델리게이트 또는 객체 생성자를 호출합니다: plans.TryGetValue(beam, out var plan) / 조건에 따라 분기합니다: if (!plans.TryGetValue(beam, out var plan))
+L000241 |                     if (!plans.TryGetValue(beam, out var plan)) ⟦EOL⟧
+// 해설 L242: 값을 대상에 대입합니다: plans[beam] = plan = _reviewManager.CreateAllPlan(recipe, beam, source.ShiftOffsetX, source.ShiftOffsetY) / 값을 대상에 대입합니다: plan = _reviewManager.CreateAllPlan(recipe, beam, source.ShiftOffsetX, source.ShiftOffsetY) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _reviewManager.CreateAllPlan(recipe, beam, source.ShiftOffsetX, source.ShiftOffsetY)
+L000242 |                         plans[beam] = plan = _reviewManager.CreateAllPlan(recipe, beam, source.ShiftOffsetX, source.ShiftOffsetY); ⟦EOL⟧
+// 해설 L243: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.FindPoint(id.CellNo, id.ShotNo) / 지역 변수를 선언합니다: var point = plan.FindPoint(id.CellNo, id.ShotNo); / 변수의 초기값을 지정합니다: point = plan.FindPoint(id.CellNo, id.ShotNo)
+L000243 |                     var point = plan.FindPoint(id.CellNo, id.ShotNo); ⟦EOL⟧
+// 해설 L244: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSampleReviewTarget(point) / 조건에 따라 분기합니다: if (point is null || point.BeamNo != beam || !IsSampleReviewTarget(point) || point.HeadNo != id.HeadNo || !rows.TryGetValue(id, out var row) || !MatchesResultGeometry(row, point))
+L000244 |                     if (point is null || point.BeamNo != beam || !IsSampleReviewTarget(point) || point.HeadNo != id.HeadNo ⟦EOL⟧
+// 해설 L245: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.TryGetValue(id, out var row) / 함수·델리게이트 또는 객체 생성자를 호출합니다: MatchesResultGeometry(row, point)
+L000245 |                         || !rows.TryGetValue(id, out var row) || !MatchesResultGeometry(row, point)) ⟦EOL⟧
+// 해설 L246: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("SHOT의 Recipe 배치·마스킹 또는 Beam을 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("SHOT의 Recipe 배치·마스킹 또는 Beam을 확인해 주세요.");
+L000246 |                         throw new InvalidOperationException("SHOT의 Recipe 배치·마스킹 또는 Beam을 확인해 주세요."); ⟦EOL⟧
+// 해설 L247: 호출자에게 값 또는 제어를 반환합니다: return (Plan: plan, Point: point, Row: row, SourceBeam: sourceBeam);
+L000247 |                     return (Plan: plan, Point: point, Row: row, SourceBeam: sourceBeam); ⟦EOL⟧
+// 해설 L248: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultInspectionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.
+L000248 |                 }).OrderBy(target => target.Point.PointNo).ToArray(); ⟦EOL⟧
+// 해설 L249: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultInspectionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.
+L000249 |             }, token); ⟦EOL⟧
+// 해설 L250: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedRecipeIdProvider() / 조건에 따라 분기합니다: if (!frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase))
+L000250 |             if (!frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L251: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Recipe가 변경되었습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("Recipe가 변경되었습니다.");
+L000251 |                 throw new InvalidOperationException("Recipe가 변경되었습니다."); ⟦EOL⟧
+// 해설 L252: 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckOperationAlarm(findMark ? "FIND MARK SINGLE" : moveOnly ? "SAMPLE MOVE" : "SAMPLE REINSPECTION") / 조건에 따라 결과식을 선택합니다: findMark ? "FIND MARK SINGLE" : moveOnly ? "SAMPLE MOVE" : "SAMPLE REINSPECTION" / 조건에 따라 결과식을 선택합니다: moveOnly ? "SAMPLE MOVE" : "SAMPLE REINSPECTION" / 조건에 따라 분기합니다: if (!CheckOperationAlarm(findMark ? "FIND MARK SINGLE" : moveOnly ? "SAMPLE MOVE" : "SAMPLE REINSPECTION")) / 호출자에게 값 또는 제어를 반환합니다: return null;
+L000252 |             if (!CheckOperationAlarm(findMark ? "FIND MARK SINGLE" : moveOnly ? "SAMPLE MOVE" : "SAMPLE REINSPECTION")) return null; ⟦EOL⟧
+L000253 |  ⟦EOL⟧
+// 해설 L254: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<ST_REVIEW_REINSPECTION_UPDATE>(targets.Length) / 지역 변수를 선언합니다: var updates = new List<ST_REVIEW_REINSPECTION_UPDATE>(targets.Length); / 변수의 초기값을 지정합니다: updates = new List<ST_REVIEW_REINSPECTION_UPDATE>(targets.Length)
+L000254 |             var updates = new List<ST_REVIEW_REINSPECTION_UPDATE>(targets.Length); ⟦EOL⟧
+// 해설 L255: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<CSampleReviewPointId, CSampleReviewMeasurement?>(loaded.Shots) / 지역 변수를 선언합니다: var liveShots = new Dictionary<CSampleReviewPointId, CSampleReviewMeasurement?>(loaded.Shots); / 변수의 초기값을 지정합니다: liveShots = new Dictionary<CSampleReviewPointId, CSampleReviewMeasurement?>(loaded.Shots)
+L000255 |             var liveShots = new Dictionary<CSampleReviewPointId, CSampleReviewMeasurement?>(loaded.Shots); ⟦EOL⟧
+// 해설 L256: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultCoordinateParameters(recipe) / 지역 변수를 선언합니다: var displayParameters = SampleResultCoordinateParameters(recipe); / 변수의 초기값을 지정합니다: displayParameters = SampleResultCoordinateParameters(recipe)
+L000256 |             var displayParameters = SampleResultCoordinateParameters(recipe); ⟦EOL⟧
+// 해설 L257: 값을 대상에 대입합니다: _sampleReviewPreviousPlan = _reviewManager.CurrentPlan
+L000257 |             _sampleReviewPreviousPlan = _reviewManager.CurrentPlan; ⟦EOL⟧
+// 해설 L258: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000258 |             // Inspection-only can be cancelled without issuing a Stage STOP. ⟦EOL⟧
+// 해설 L259: 값을 대상에 대입합니다: _sampleReviewSubmitted = !findMark
+L000259 |             _sampleReviewSubmitted = !findMark; ⟦EOL⟧
+// 해설 L260: 컬렉션 요소를 순회합니다: foreach (var (plan, point, row, sourceBeam) in targets) { token.ThrowIfCancellationRequested(); if (!frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) || _reviewManager.ReadReviewSimulationMode
+L000260 |             foreach (var (plan, point, row, sourceBeam) in targets) ⟦EOL⟧
+// 해설 L261: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000261 |             { ⟦EOL⟧
+// 해설 L262: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
+L000262 |                 token.ThrowIfCancellationRequested(); ⟦EOL⟧
+// 해설 L263: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedRecipeIdProvider() / 조건에 따라 분기합니다: if (!frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) || _reviewManager.ReadReviewSimulationModes() != modes)
+L000263 |                 if (!frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L264: 함수·델리게이트 또는 객체 생성자를 호출합니다: _reviewManager.ReadReviewSimulationModes()
+L000264 |                     || _reviewManager.ReadReviewSimulationModes() != modes) ⟦EOL⟧
+// 해설 L265: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("이동·검사 중 Recipe 또는 장치 모드가 변경되었습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("이동·검사 중 Recipe 또는 장치 모드가 변경되었습니다.");
+L000265 |                     throw new InvalidOperationException("이동·검사 중 Recipe 또는 장치 모드가 변경되었습니다."); ⟦EOL⟧
+// 해설 L266: 지역 변수를 선언합니다: var shotProgress = (SampleResultMotion ?? progress) with { Step = findMark ? "Vision 응답 대기 중" : "이동 중", ActiveShot = new(point.CellNo, point.ShotNo), BeamNo = point.BeamNo }; / 변수의 초기값을 지정합니다: shotProgress = (SampleResultMotion ?? progress) with { Step = findMark ? "Vision 응답 대기 중" : "이동 중", ActiveShot = new(point.CellNo, point.ShotNo), BeamNo = point.BeamNo }
+L000266 |                 var shotProgress = (SampleResultMotion ?? progress) with ⟦EOL⟧
+// 해설 L267: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000267 |                 { ⟦EOL⟧
+// 해설 L268: 값을 대상에 대입합니다: Step = findMark ? "Vision 응답 대기 중" : "이동 중" / 조건에 따라 결과식을 선택합니다: findMark ? "Vision 응답 대기 중" : "이동 중"
+L000268 |                     Step = findMark ? "Vision 응답 대기 중" : "이동 중", ⟦EOL⟧
+// 해설 L269: 값을 대상에 대입합니다: ActiveShot = new(point.CellNo, point.ShotNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(point.CellNo, point.ShotNo)
+L000269 |                     ActiveShot = new(point.CellNo, point.ShotNo), ⟦EOL⟧
+// 해설 L270: 값을 대상에 대입합니다: BeamNo = point.BeamNo
+L000270 |                     BeamNo = point.BeamNo ⟦EOL⟧
+// 해설 L271: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000271 |                 }; ⟦EOL⟧
+// 해설 L272: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _sampleResultMotion, shotProgress)
+L000272 |                 Volatile.Write(ref _sampleResultMotion, shotProgress); ⟦EOL⟧
+// 해설 L273: 값을 대상에 대입합니다: Points = [point] / 비동기 완료를 기다립니다: await Task.Run(() => _reviewManager.ExecuteOneShot(plan with { Points = [point] }, point, action, EN_ONE_SHOT_METHOD.MarkFindSingle, step => Volatile.Write(ref _sampleResultMotion, shotProgress with { Step = step }), token, saveRe / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => _reviewManager.ExecuteOneShot(plan with { Points = [point] }, point, action, EN_ONE_SHOT_METHOD.MarkFindSingle, step => Volatile.Write(ref _sampleResultMotion, shotProgress with { Step = step }), token, sa… / 함수·델리게이트
+L000273 |                 var measured = await Task.Run(() => _reviewManager.ExecuteOneShot(plan with { Points = [point] }, ⟦EOL⟧
+// 해설 L274: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultInspectionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.
+L000274 |                     point, action, ⟦EOL⟧
+// 해설 L275: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultInspectionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.
+L000275 |                     EN_ONE_SHOT_METHOD.MarkFindSingle, ⟦EOL⟧
+// 해설 L276: 값을 대상에 대입합니다: Step = step / 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _sampleResultMotion, shotProgress with { Step = step })
+L000276 |                     step => Volatile.Write(ref _sampleResultMotion, shotProgress with { Step = step }), ⟦EOL⟧
+// 해설 L277: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultInspectionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.
+L000277 |                     token, saveResult: false), token); ⟦EOL⟧
+// 해설 L278: 조건에 따라 분기합니다: if ((measured.IsStageSimulation, measured.IsVisionSimulation) != modes || _reviewManager.ReadReviewSimulationModes() != modes)
+L000278 |                 if ((measured.IsStageSimulation, measured.IsVisionSimulation) != modes ⟦EOL⟧
+// 해설 L279: 함수·델리게이트 또는 객체 생성자를 호출합니다: _reviewManager.ReadReviewSimulationModes()
+L000279 |                     || _reviewManager.ReadReviewSimulationModes() != modes) ⟦EOL⟧
+// 해설 L280: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("이동·검사 중 장치 모드가 변경되었습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("이동·검사 중 장치 모드가 변경되었습니다.");
+L000280 |                     throw new InvalidOperationException("이동·검사 중 장치 모드가 변경되었습니다."); ⟦EOL⟧
+// 해설 L281: 조건에 따라 분기합니다: if (moveOnly)
+L000281 |                 if (moveOnly) ⟦EOL⟧
+// 해설 L282: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000282 |                 { ⟦EOL⟧
+// 해설 L283: 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter($"SAMPLE 이동 완료: CELL {row.CellNo:00} / {row.ShotName}")
+L000283 |                     _statusReporter($"SAMPLE 이동 완료: CELL {row.CellNo:00} / {row.ShotName}"); ⟦EOL⟧
+// 해설 L284: 호출자에게 값 또는 제어를 반환합니다: return null;
+L000284 |                     return null; ⟦EOL⟧
+// 해설 L285: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000285 |                 } ⟦EOL⟧
+// 해설 L286: 지역 변수를 선언합니다: var result = measured.Point; / 변수의 초기값을 지정합니다: result = measured.Point
+L000286 |                 var result = measured.Point; ⟦EOL⟧
+// 해설 L287: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewManager.VisionErrorToStageOffset(result.ErrorX, result.ErrorY, plan.VisionFlipType) / 지역 변수를 선언합니다: var converted = CReviewManager.VisionErrorToStageOffset(result.ErrorX, result.ErrorY, plan.VisionFlipType); / 변수의 초기값을 지정합니다: converted = CReviewManager.VisionErrorToStageOffset(result.ErrorX, result.ErrorY, plan.VisionFlipType)
+L000287 |                 var converted = CReviewManager.VisionErrorToStageOffset(result.ErrorX, result.ErrorY, plan.VisionFlipType); ⟦EOL⟧
+// 해설 L288: 함수·델리게이트 또는 객체 생성자를 호출합니다: updates.Add(new(row.CellNo, row.ShotKey, row.ShotName, sourceBeam, point.BeamNo, result.ErrorX, result.ErrorY, converted.X, converted.Y, result.Judge) { NgReason = string.IsNullOrWhiteSpace(result.NgReason) ? null : resu… / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(row.CellNo, row.ShotKey, row.ShotName, sourceBeam, point.BeamNo, result.ErrorX, result.ErrorY, converted.X, converted.Y, result.Judge) { NgReason = string.IsNullOrWhiteSpace(result.NgReason) ? null : result.NgReason,…
+L000288 |                 updates.Add(new(row.CellNo, row.ShotKey, row.ShotName, sourceBeam, point.BeamNo, ⟦EOL⟧
+// 해설 L289: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultInspectionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.
+L000289 |                     result.ErrorX, result.ErrorY, converted.X, converted.Y, result.Judge) ⟦EOL⟧
+// 해설 L290: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000290 |                 { ⟦EOL⟧
+// 해설 L291: 값을 대상에 대입합니다: NgReason = string.IsNullOrWhiteSpace(result.NgReason) ? null : result.NgReason / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(result.NgReason) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(result.NgReason) ? null : result.NgReason
+L000291 |                     NgReason = string.IsNullOrWhiteSpace(result.NgReason) ? null : result.NgReason, ⟦EOL⟧
+// 해설 L292: 값을 대상에 대입합니다: IsStageSimulation = measured.IsStageSimulation
+L000292 |                     IsStageSimulation = measured.IsStageSimulation, ⟦EOL⟧
+// 해설 L293: 값을 대상에 대입합니다: IsVisionSimulation = measured.IsVisionSimulation
+L000293 |                     IsVisionSimulation = measured.IsVisionSimulation ⟦EOL⟧
+// 해설 L294: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultInspectionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.
+L000294 |                 }); ⟦EOL⟧
+// 해설 L295: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000295 |                 // Reject a single-shot NG before it can reach the live map or interpolation. ⟦EOL⟧
+// 해설 L296: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Equals(result.Judge, "OK", StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (findMark && !string.Equals(result.Judge, "OK", StringComparison.OrdinalIgnoreCase))
+L000296 |                 if (findMark && !string.Equals(result.Judge, "OK", StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L297: 해당 반복/분기 구간을 종료합니다: break;
+L000297 |                     break; ⟦EOL⟧
+L000298 |  ⟦EOL⟧
+// 해설 L299: 지역 변수를 선언합니다: double? x = null, y = null; / 변수의 초기값을 지정합니다: x = null / 변수의 초기값을 지정합니다: y = null
+L000299 |                 double? x = null, y = null; ⟦EOL⟧
+// 해설 L300: 함수·델리게이트 또는 객체 생성자를 호출합니다: HasReviewLevelResult(result) / 조건에 따라 분기합니다: if (HasReviewLevelResult(result))
+L000300 |                 if (HasReviewLevelResult(result)) ⟦EOL⟧
+// 해설 L301: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000301 |                 { ⟦EOL⟧
+// 해설 L302: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.FromStage( converted.X, converted.Y, displayParameters, point.HeadNo) / 지역 변수를 선언합니다: var offset = CManualInspectionCoordinateBridge.FromStage( converted.X, converted.Y, displayParameters, point.HeadNo); / 변수의 초기값을 지정합니다: offset = CManualInspectionCoordinateBridge.FromStage( converted.X, converted.Y, displayParameters, point.HeadNo)
+L000302 |                     var offset = CManualInspectionCoordinateBridge.FromStage( ⟦EOL⟧
+// 해설 L303: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultInspectionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.
+L000303 |                         converted.X, converted.Y, displayParameters, point.HeadNo); ⟦EOL⟧
+// 해설 L304: 값을 대상에 대입합니다: x = offset.XUm / 값을 대상에 대입합니다: y = offset.YUm / 조건에 따라 분기합니다: if (offset.IsFinite)
+L000304 |                     if (offset.IsFinite) { x = offset.XUm; y = offset.YUm; } ⟦EOL⟧
+// 해설 L305: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000305 |                 } ⟦EOL⟧
+// 해설 L306: 값을 대상에 대입합니다: liveShots[new(point.CellNo, point.ShotNo, point.HeadNo)] = new(result.Judge, x, y) { BeamNo = point.BeamNo, IsDirectlyInspected = true } / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(point.CellNo, point.ShotNo, point.HeadNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(result.Judge, x, y) { BeamNo = point.BeamNo, IsDirectlyInspected = true }
+L000306 |                 liveShots[new(point.CellNo, point.ShotNo, point.HeadNo)] = new(result.Judge, x, y) ⟦EOL⟧
+// 해설 L307: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000307 |                 { ⟦EOL⟧
+// 해설 L308: 값을 대상에 대입합니다: BeamNo = point.BeamNo
+L000308 |                     BeamNo = point.BeamNo, ⟦EOL⟧
+// 해설 L309: 값을 대상에 대입합니다: IsDirectlyInspected = true
+L000309 |                     IsDirectlyInspected = true ⟦EOL⟧
+// 해설 L310: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000310 |                 }; ⟦EOL⟧
+// 해설 L311: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _sampleResultMotion, (SampleResultMotion ?? shotProgress) with { DisplayResult = loaded with { Shots = new Dictionary<CSampleReviewPointId, CSampleReviewMeasurement?>(liveShots) } })
+L000311 |                 Volatile.Write(ref _sampleResultMotion, (SampleResultMotion ?? shotProgress) with ⟦EOL⟧
+// 해설 L312: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000312 |                 { ⟦EOL⟧
+// 해설 L313: 값을 대상에 대입합니다: DisplayResult = loaded with { Shots = new Dictionary<CSampleReviewPointId, CSampleReviewMeasurement?>(liveShots) } / 값을 대상에 대입합니다: Shots = new Dictionary<CSampleReviewPointId, CSampleReviewMeasurement?>(liveShots) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<CSampleReviewPointId, CSampleReviewMeasurement?>(liveShots)
+L000313 |                     DisplayResult = loaded with { Shots = new Dictionary<CSampleReviewPointId, CSampleReviewMeasurement?>(liveShots) } ⟦EOL⟧
+// 해설 L314: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultInspectionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.
+L000314 |                 }); ⟦EOL⟧
+// 해설 L315: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, EventArgs.Empty)
+L000315 |                 SampleReviewResultsChanged?.Invoke(this, EventArgs.Empty); ⟦EOL⟧
+// 해설 L316: 비동기 완료를 기다립니다: await Dispatcher.Yield(DispatcherPriority.Background) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.Yield(DispatcherPriority.Background)
+L000316 |                 await Dispatcher.Yield(DispatcherPriority.Background); ⟦EOL⟧
+// 해설 L317: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000317 |             } ⟦EOL⟧
+// 해설 L318: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
+L000318 |             token.ThrowIfCancellationRequested(); ⟦EOL⟧
+// 해설 L319: 값을 대상에 대입합니다: _sampleReviewFinishing = true
+L000319 |             _sampleReviewFinishing = true; ⟦EOL⟧
+// 해설 L320: 함수·델리게이트 또는 객체 생성자를 호출합니다: updates.Where(update => !string.Equals(update.Judge, "OK", StringComparison.OrdinalIgnoreCase)).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: updates.Where(update => !string.Equals(update.Judge, "OK", StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Equals(update.Judge, "OK", StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var rejected = updates.Where(update => !string.Equals(update.Judge, "OK", StringComparison.OrdinalIgnoreCase)).ToArray(); / 변수의 초기값을 지정합니다: rejected = updates.Where(up
+L000320 |             var rejected = updates.Where(update => !string.Equals(update.Judge, "OK", StringComparison.OrdinalIgnoreCase)).ToArray(); ⟦EOL⟧
+// 해설 L321: 조건에 따라 분기합니다: if (rejected.Length > 0)
+L000321 |             if (rejected.Length > 0) ⟦EOL⟧
+// 해설 L322: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
 L000322 |             { ⟦EOL⟧
-// 해설 L323: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
-L000323 |                 token.ThrowIfCancellationRequested(); ⟦EOL⟧
-// 해설 L324: 함수·델리게이트 또는 객체 생성자를 호출합니다: layout.TryGetValue((row.CellNo, row.ShotName.Trim().ToUpperInvariant()), out var point) / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.ShotName.Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.ShotName.Trim() / 조건에 따라 분기합니다: if (!layout.TryGetValue((row.CellNo, row.ShotName.Trim().ToUpperInvariant()), out var point))
-L000324 |                 if (!layout.TryGetValue((row.CellNo, row.ShotName.Trim().ToUpperInvariant()), out var point)) ⟦EOL⟧
-// 해설 L325: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"CELL {row.CellNo} / {row.ShotName}을 현재 Recipe에서 찾을 수 없습니다.") / 예외를 발생/전달합니다: throw new InvalidDataException($"CELL {row.CellNo} / {row.ShotName}을 현재 Recipe에서 찾을 수 없습니다.");
-L000325 |                     throw new InvalidDataException($"CELL {row.CellNo} / {row.ShotName}을 현재 Recipe에서 찾을 수 없습니다."); ⟦EOL⟧
-// 해설 L326: 조건에 따라 분기합니다: if (row.HeadNo != point.HeadNo)
-L000326 |                 if (row.HeadNo != point.HeadNo) ⟦EOL⟧
-// 해설 L327: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"CELL {row.CellNo} / {row.ShotName}의 Head가 다릅니다. (파일 H{row.HeadNo:00} / 현재 H{point.HeadNo:00})") / 예외를 발생/전달합니다: throw new InvalidDataException($"CELL {row.CellNo} / {row.ShotName}의 Head가 다릅니다. (파일 H{row.HeadNo:00} / 현재 H{point.HeadNo:00})");
-L000327 |                     throw new InvalidDataException($"CELL {row.CellNo} / {row.ShotName}의 Head가 다릅니다. (파일 H{row.HeadNo:00} / 현재 H{point.HeadNo:00})"); ⟦EOL⟧
-// 해설 L328: 함수·델리게이트 또는 객체 생성자를 호출합니다: MatchesResultGeometry(row, point) / 조건에 따라 분기합니다: if (!MatchesResultGeometry(row, point))
-L000328 |                 if (!MatchesResultGeometry(row, point)) ⟦EOL⟧
-// 해설 L329: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"CELL {row.CellNo} / {row.ShotName} 위치가 현재 Recipe와 다릅니다.") / 예외를 발생/전달합니다: throw new InvalidDataException($"CELL {row.CellNo} / {row.ShotName} 위치가 현재 Recipe와 다릅니다.");
-L000329 |                     throw new InvalidDataException($"CELL {row.CellNo} / {row.ShotName} 위치가 현재 Recipe와 다릅니다."); ⟦EOL⟧
-// 해설 L330: 다음 반복으로 진행합니다: continue; / 조건에 따라 분기합니다: if (row.Judge is not ("OK" or "NG"))
-L000330 |                 if (row.Judge is not ("OK" or "NG")) continue; ⟦EOL⟧
-// 해설 L331: 지역 변수를 선언합니다: double? x = null, y = null; / 변수의 초기값을 지정합니다: x = null / 변수의 초기값을 지정합니다: y = null
-L000331 |                 double? x = null, y = null; ⟦EOL⟧
-// 해설 L332: 함수·델리게이트 또는 객체 생성자를 호출합니다: row.NgReason.Equals(CReviewNgReasons.VisionFind, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (!row.NgReason.Equals(CReviewNgReasons.VisionFind, StringComparison.OrdinalIgnoreCase) && double.IsFinite(row.ErrorX) && double.IsFinite(row.ErrorY))
-L000332 |                 if (!row.NgReason.Equals(CReviewNgReasons.VisionFind, StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
-// 해설 L333: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(row.ErrorX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(row.ErrorY)
-L000333 |                     && double.IsFinite(row.ErrorX) && double.IsFinite(row.ErrorY)) ⟦EOL⟧
-// 해설 L334: 구문 블록 경계입니다 · 소속 ReadSampleResult.
-L000334 |                 { ⟦EOL⟧
-// 해설 L335: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.FromStage(row.ErrorX, row.ErrorY, parameters, row.HeadNo) / 지역 변수를 선언합니다: var design = CManualInspectionCoordinateBridge.FromStage(row.ErrorX, row.ErrorY, parameters, row.HeadNo); / 변수의 초기값을 지정합니다: design = CManualInspectionCoordinateBridge.FromStage(row.ErrorX, row.ErrorY, parameters, row.HeadNo)
-L000335 |                     var design = CManualInspectionCoordinateBridge.FromStage(row.ErrorX, row.ErrorY, parameters, row.HeadNo); ⟦EOL⟧
-// 해설 L336: 값을 대상에 대입합니다: x = design.XUm
-L000336 |                     x = design.XUm; ⟦EOL⟧
-// 해설 L337: 값을 대상에 대입합니다: y = design.YUm
-L000337 |                     y = design.YUm; ⟦EOL⟧
-// 해설 L338: 구문 블록 경계입니다 · 소속 ReadSampleResult.
-L000338 |                 } ⟦EOL⟧
-// 해설 L339: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CSampleReviewPointId(point.CellNo, point.ShotNo, point.HeadNo) / 지역 변수를 선언합니다: var id = new CSampleReviewPointId(point.CellNo, point.ShotNo, point.HeadNo); / 변수의 초기값을 지정합니다: id = new CSampleReviewPointId(point.CellNo, point.ShotNo, point.HeadNo)
-L000339 |                 var id = new CSampleReviewPointId(point.CellNo, point.ShotNo, point.HeadNo); ⟦EOL⟧
-// 해설 L340: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.TryAdd(id, row) / 조건에 따라 분기합니다: if (!rows.TryAdd(id, row))
-L000340 |                 if (!rows.TryAdd(id, row)) ⟦EOL⟧
-// 해설 L341: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"CELL {row.CellNo} / {row.ShotName} 결과가 중복됩니다. 같은 SHOT의 여러 Beam 결과는 INSPECTION에서 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidDataException($"CELL {row.CellNo} / {row.ShotName} 결과가 중복됩니다. 같은 SHOT의 여러 Beam 결과는 INSPECTION에서 확인해 주세요.");
-L000341 |                     throw new InvalidDataException($"CELL {row.CellNo} / {row.ShotName} 결과가 중복됩니다. 같은 SHOT의 여러 Beam 결과는 INSPECTION에서 확인해 주세요."); ⟦EOL⟧
-// 해설 L342: 값을 대상에 대입합니다: BeamNo = row.BeamNo > 0 ? row.BeamNo : source.BeamNo / 함수·델리게이트 또는 객체 생성자를 호출합니다: values.Add(id, new(row.Judge, x, y) { BeamNo = row.BeamNo > 0 ? row.BeamNo : source.BeamNo }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(row.Judge, x, y) { BeamNo = row.BeamNo > 0 ? row.BeamNo : source.BeamNo } / 조건에 따라 결과식을 선택합니다: row.BeamNo > 0 ? row.BeamNo : source.BeamNo
-L000342 |                 values.Add(id, new(row.Judge, x, y) { BeamNo = row.BeamNo > 0 ? row.BeamNo : source.BeamNo }); ⟦EOL⟧
-// 해설 L343: 구문 블록 경계입니다 · 소속 ReadSampleResult.
-L000343 |             } ⟦EOL⟧
-// 해설 L344: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("표시할 검사 결과가 없습니다.") / 조건에 따라 분기합니다: if (values.Count == 0) / 예외를 발생/전달합니다: throw new InvalidDataException("표시할 검사 결과가 없습니다.");
-L000344 |             if (values.Count == 0) throw new InvalidDataException("표시할 검사 결과가 없습니다."); ⟦EOL⟧
-// 해설 L345: 함수·델리게이트 또는 객체 생성자를 호출합니다: values.Values.OfType<CSampleReviewMeasurement>().Select(value => value.BeamNo).Distinct().Order().ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: values.Values.OfType<CSampleReviewMeasurement>().Select(value => value.BeamNo).Distinct().Order() / 함수·델리게이트 또는 객체 생성자를 호출합니다: values.Values.OfType<CSampleReviewMeasurement>().Select(value => value.BeamNo).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: values.Values.OfType<CSampleReviewMeasurement>().Select(value => value.BeamNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: values.Values.OfType<C
-L000345 |             var beams = values.Values.OfType<CSampleReviewMeasurement>().Select(value => value.BeamNo).Distinct().Order().ToArray(); ⟦EOL⟧
-// 해설 L346: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CSampleReviewResultFrame(recipeId, runId, source.RunType, beams[0], values) { FilePath = source.FilePath, InspectionSummary = DescribeSampleResultInspection(source, beams), FileOffsetMethod = SampleResultType(source)… / 호출자에게 값 또는 제어를 반환합니다: return (source, rows, new CSampleReviewResultFrame(recipeId, runId, source.RunType, beams[0], values) { FilePath = source.FilePath, InspectionSummary = DescribeSampleResultInspection(source, beams), FileOffsetMethod = SampleResult
-L000346 |             return (source, rows, new CSampleReviewResultFrame(recipeId, runId, source.RunType, beams[0], values) ⟦EOL⟧
-// 해설 L347: 구문 블록 경계입니다 · 소속 ReadSampleResult.
-L000347 |             { ⟦EOL⟧
-// 해설 L348: 값을 대상에 대입합니다: FilePath = source.FilePath
-L000348 |                 FilePath = source.FilePath, ⟦EOL⟧
-// 해설 L349: 값을 대상에 대입합니다: InspectionSummary = DescribeSampleResultInspection(source, beams) / 함수·델리게이트 또는 객체 생성자를 호출합니다: DescribeSampleResultInspection(source, beams)
-L000349 |                 InspectionSummary = DescribeSampleResultInspection(source, beams), ⟦EOL⟧
-// 해설 L350: 값을 대상에 대입합니다: FileOffsetMethod = SampleResultType(source) switch { "ROUGH" => ENSampleOffsetMethod.Rough, "FINE" => ENSampleOffsetMethod.Fine, _ => ENSampleOffsetMethod.Direct } / 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultType(source) / 값별 결과식을 선택합니다: SampleResultType(source) switch { "ROUGH" => ENSampleOffsetMethod.Rough, "FINE" => ENSampleOffsetMethod.Fine, _ => ENSampleOffsetMethod.Direct }
-L000350 |                 FileOffsetMethod = SampleResultType(source) switch ⟦EOL⟧
-// 해설 L351: 구문 블록 경계입니다 · 소속 ReadSampleResult.
-L000351 |                 { ⟦EOL⟧
-// 해설 L352: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
-L000352 |                     "ROUGH" => ENSampleOffsetMethod.Rough, ⟦EOL⟧
-// 해설 L353: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
-L000353 |                     "FINE" => ENSampleOffsetMethod.Fine, ⟦EOL⟧
-// 해설 L354: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
-L000354 |                     _ => ENSampleOffsetMethod.Direct ⟦EOL⟧
-// 해설 L355: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
-L000355 |                 }, ⟦EOL⟧
-// 해설 L356: 값을 대상에 대입합니다: RoughScope = CReviewResultCategory.Normalize(source.RuleScope) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewResultCategory.Normalize(source.RuleScope)
-L000356 |                 RoughScope = CReviewResultCategory.Normalize(source.RuleScope), ⟦EOL⟧
-// 해설 L357: 값을 대상에 대입합니다: ResultStatus = source.ResultStatus
-L000357 |                 ResultStatus = source.ResultStatus ⟦EOL⟧
-// 해설 L358: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
-L000358 |             }); ⟦EOL⟧
-// 해설 L359: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
-L000359 |         }, token); ⟦EOL⟧
-// 해설 L360: 구문 블록 경계입니다 · 소속 ReadSampleResult.
-L000360 |     } ⟦EOL⟧
-L000361 |  ⟦EOL⟧
-// 해설 L362: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.SampleResultType(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA)
-L000362 |     private static string SampleResultType(ST_REVIEW_RESULT_FILE_DATA source) ⟦EOL⟧
-// 해설 L363: 구문 블록 경계입니다 · 소속 SampleResultType.
-L000363 |     { ⟦EOL⟧
-// 해설 L364: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewResultCategory.Normalize(source.RunType) / 지역 변수를 선언합니다: var runType = CReviewResultCategory.Normalize(source.RunType); / 변수의 초기값을 지정합니다: runType = CReviewResultCategory.Normalize(source.RunType)
-L000364 |         var runType = CReviewResultCategory.Normalize(source.RunType); ⟦EOL⟧
-// 해설 L365: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewResultCategory.Normalize(source.Rule) / 지역 변수를 선언합니다: var rule = CReviewResultCategory.Normalize(source.Rule); / 변수의 초기값을 지정합니다: rule = CReviewResultCategory.Normalize(source.Rule)
-L000365 |         var rule = CReviewResultCategory.Normalize(source.Rule); ⟦EOL⟧
-// 해설 L366: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewResultCategory.Normalize(source.RuleScope) / 지역 변수를 선언합니다: var scope = CReviewResultCategory.Normalize(source.RuleScope); / 변수의 초기값을 지정합니다: scope = CReviewResultCategory.Normalize(source.RuleScope)
-L000366 |         var scope = CReviewResultCategory.Normalize(source.RuleScope); ⟦EOL⟧
-// 해설 L367: 조건에 따라 결과식을 선택합니다: source.FineLineCount > 0 ? source.FineLineCount : source.LineCount / 지역 변수를 선언합니다: var lines = source.FineLineCount > 0 ? source.FineLineCount : source.LineCount; / 변수의 초기값을 지정합니다: lines = source.FineLineCount > 0 ? source.FineLineCount : source.LineCount
-L000367 |         var lines = source.FineLineCount > 0 ? source.FineLineCount : source.LineCount; ⟦EOL⟧
-// 해설 L368: 호출자에게 값 또는 제어를 반환합니다: return runType switch { "ALL_SHOT" or "SELECT_SHOT" or "SELECT_LINE" or "SELECT" or "ROUGH" or "FINE" or "ONE_SHOT" or "ONE_LINE" or "BEAM_INSPECTION" => runType, _ when source.Origin.StartsWith("AUTO ZERO_LINE_FOLLOWUP", StringCo / 값별 결과식을 선택합니다: runType switch { "ALL_SHOT" or "SELECT_SHOT" or "SELECT_LINE" or "SELECT" or "ROUGH" or "FINE" or "ONE_SHOT" or "ONE_LINE" or "BEAM_INSPECTION" => runType, _ when source.Origin.StartsWith("AUTO ZERO_LINE_FOLLOWUP", StringCompariso
-L000368 |         return runType switch ⟦EOL⟧
-// 해설 L369: 구문 블록 경계입니다 · 소속 SampleResultType.
-L000369 |         { ⟦EOL⟧
-// 해설 L370: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.SampleResultType(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA)
-L000370 |             "ALL_SHOT" or "SELECT_SHOT" or "SELECT_LINE" or "SELECT" or "ROUGH" or "FINE" ⟦EOL⟧
-// 해설 L371: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.SampleResultType(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA)
-L000371 |                 or "ONE_SHOT" or "ONE_LINE" or "BEAM_INSPECTION" => runType, ⟦EOL⟧
-// 해설 L372: 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Origin.StartsWith("AUTO ZERO_LINE_FOLLOWUP", StringComparison.OrdinalIgnoreCase)
-L000372 |             _ when source.Origin.StartsWith("AUTO ZERO_LINE_FOLLOWUP", StringComparison.OrdinalIgnoreCase) => "AUTO 0선 후속", ⟦EOL⟧
-// 해설 L373: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.SampleResultType(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA)
-L000373 |             _ when rule == "FINE" || lines > 0 => "FINE", ⟦EOL⟧
-// 해설 L374: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.SampleResultType(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA)
-L000374 |             _ when rule == "SIMPLE" => "SIMPLE", ⟦EOL⟧
-// 해설 L375: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.SampleResultType(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA)
-L000375 |             _ when rule == "ROUGH" || scope is "HEAD" or "HEAD_CELL" => "ROUGH", ⟦EOL⟧
-// 해설 L376: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewResultCategory.Manual(Path.GetFileName(Path.GetDirectoryName(source.FilePath))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileName(Path.GetDirectoryName(source.FilePath)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(source.FilePath)
-L000376 |             _ => CReviewResultCategory.Manual(Path.GetFileName(Path.GetDirectoryName(source.FilePath))) ?? "종류 미기록" ⟦EOL⟧
-// 해설 L377: 구문 블록 경계입니다 · 소속 SampleResultType.
-L000377 |         }; ⟦EOL⟧
-// 해설 L378: 구문 블록 경계입니다 · 소속 SampleResultType.
-L000378 |     } ⟦EOL⟧
-L000379 |  ⟦EOL⟧
-// 해설 L380: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.DescribeSampleResultInspection(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA, System.Collections.Generic.IReadOnlyList<int>)
-L000380 |     private static string DescribeSampleResultInspection(ST_REVIEW_RESULT_FILE_DATA source, IReadOnlyList<int> beams) ⟦EOL⟧
-// 해설 L381: 구문 블록 경계입니다 · 소속 DescribeSampleResultInspection.
-L000381 |     { ⟦EOL⟧
-// 해설 L382: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultType(source) / 지역 변수를 선언합니다: var mode = SampleResultType(source); / 변수의 초기값을 지정합니다: mode = SampleResultType(source)
-L000382 |         var mode = SampleResultType(source); ⟦EOL⟧
-// 해설 L383: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewResultCategory.Normalize(source.RuleScope) / 지역 변수를 선언합니다: var scope = CReviewResultCategory.Normalize(source.RuleScope); / 변수의 초기값을 지정합니다: scope = CReviewResultCategory.Normalize(source.RuleScope)
-L000383 |         var scope = CReviewResultCategory.Normalize(source.RuleScope); ⟦EOL⟧
-// 해설 L384: 조건에 따라 결과식을 선택합니다: source.FineLineCount > 0 ? source.FineLineCount : source.LineCount / 지역 변수를 선언합니다: var lines = source.FineLineCount > 0 ? source.FineLineCount : source.LineCount; / 변수의 초기값을 지정합니다: lines = source.FineLineCount > 0 ? source.FineLineCount : source.LineCount
-L000384 |         var lines = source.FineLineCount > 0 ? source.FineLineCount : source.LineCount; ⟦EOL⟧
-// 해설 L385: 함수·델리게이트 또는 객체 생성자를 호출합니다: source.InspectionMethod.Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: source.InspectionMethod.Trim() / 지역 변수를 선언합니다: var method = source.InspectionMethod.Trim().ToUpperInvariant() switch { "IOF" or "FLYING" => "FLYING", "P2P" or "PTOP" => "PtoP", "" => "방식 미기록", _ => source.InspectionMethod.Trim() }; / 값별 결과식을 선택합니다: source.InspectionMethod.Trim().ToUpperInvariant() switch { "IOF" or "FLYING" => "FLYING", "P2P" or "PTOP" => "PtoP", "" => "방식 미기록", _ => source.InspectionMethod.Trim() } / 변수의 초기값을 지정합
-L000385 |         var method = source.InspectionMethod.Trim().ToUpperInvariant() switch ⟦EOL⟧
-// 해설 L386: 구문 블록 경계입니다 · 소속 DescribeSampleResultInspection.
-L000386 |         { ⟦EOL⟧
-// 해설 L387: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.DescribeSampleResultInspection(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA, System.Collections.Generic.IReadOnlyList<int>)
-L000387 |             "IOF" or "FLYING" => "FLYING", ⟦EOL⟧
-// 해설 L388: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.DescribeSampleResultInspection(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA, System.Collections.Generic.IReadOnlyList<int>)
-L000388 |             "P2P" or "PTOP" => "PtoP", ⟦EOL⟧
-// 해설 L389: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.DescribeSampleResultInspection(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA, System.Collections.Generic.IReadOnlyList<int>)
-L000389 |             "" => "방식 미기록", ⟦EOL⟧
-// 해설 L390: 함수·델리게이트 또는 객체 생성자를 호출합니다: source.InspectionMethod.Trim()
-L000390 |             _ => source.InspectionMethod.Trim() ⟦EOL⟧
-// 해설 L391: 구문 블록 경계입니다 · 소속 DescribeSampleResultInspection.
-L000391 |         }; ⟦EOL⟧
-// 해설 L392: 함수·델리게이트 또는 객체 생성자를 호출합니다: mode.Replace('_', ' ') / 지역 변수를 선언합니다: var summary = mode.Replace('_', ' '); / 변수의 초기값을 지정합니다: summary = mode.Replace('_', ' ')
-L000392 |         var summary = mode.Replace('_', ' '); ⟦EOL⟧
-// 해설 L393: 조건에 따라 분기합니다: if (mode == "FINE")
-L000393 |         if (mode == "FINE") ⟦EOL⟧
-// 해설 L394: 구문 블록 경계입니다 · 소속 DescribeSampleResultInspection.
-L000394 |         { ⟦EOL⟧
-// 해설 L395: 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Origin.Equals("AUTO", StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (source.Origin.Equals("AUTO", StringComparison.OrdinalIgnoreCase))
-L000395 |             if (source.Origin.Equals("AUTO", StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
-// 해설 L396: 값을 대상에 대입합니다: summary = $"AUTO {summary}"
-L000396 |                 summary = $"AUTO {summary}"; ⟦EOL⟧
-// 해설 L397: 조건에 따라 분기합니다: if (lines > 0)
-L000397 |             if (lines > 0) ⟦EOL⟧
-// 해설 L398: 복합 대입 또는 이벤트 구독/해지 표현입니다: summary += $" {lines} LINE"
-L000398 |                 summary += $" {lines} LINE"; ⟦EOL⟧
-// 해설 L399: 구문 블록 경계입니다 · 소속 DescribeSampleResultInspection.
-L000399 |         } ⟦EOL⟧
-// 해설 L400: 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (mode == "ROUGH")
-L000400 |         else if (mode == "ROUGH") ⟦EOL⟧
-// 해설 L401: 구문 블록 경계입니다 · 소속 DescribeSampleResultInspection.
-L000401 |         { ⟦EOL⟧
-// 해설 L402: 복합 대입 또는 이벤트 구독/해지 표현입니다: summary += scope switch { "HEAD" => " · HEAD", "HEAD_CELL" => " · HEAD + CELL", _ => "" } / 값별 결과식을 선택합니다: scope switch { "HEAD" => " · HEAD", "HEAD_CELL" => " · HEAD + CELL", _ => "" }
-L000402 |             summary += scope switch { "HEAD" => " · HEAD", "HEAD_CELL" => " · HEAD + CELL", _ => "" }; ⟦EOL⟧
-// 해설 L403: 구문 블록 경계입니다 · 소속 DescribeSampleResultInspection.
-L000403 |         } ⟦EOL⟧
-// 해설 L404: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(", ", beams) / 호출자에게 값 또는 제어를 반환합니다: return $"{summary} · {method} · BEAM {string.Join(", ", beams)}";
-L000404 |         return $"{summary} · {method} · BEAM {string.Join(", ", beams)}"; ⟦EOL⟧
-// 해설 L405: 구문 블록 경계입니다 · 소속 DescribeSampleResultInspection.
-L000405 |     } ⟦EOL⟧
-L000406 |  ⟦EOL⟧
-// 해설 L407: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuReview.MatchesResultGeometry(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW, Drilling.Common.Review.ST_REVIEW_PLAN_POINT)
-L000407 |     private static bool MatchesResultGeometry(ST_REVIEW_RESULT_FILE_ROW row, ST_REVIEW_PLAN_POINT point) => ⟦EOL⟧
-// 해설 L408: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuReview.MatchesResultGeometry(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW, Drilling.Common.Review.ST_REVIEW_PLAN_POINT)
-L000408 |         row.HeadNo == point.HeadNo ⟦EOL⟧
-// 해설 L409: 함수·델리게이트 또는 객체 생성자를 호출합니다: MatchesStoredDesignCoordinate(row.DesignX, point.DesignX, row.DesignXStoredAtMicrometerPrecision)
-L000409 |         && MatchesStoredDesignCoordinate(row.DesignX, point.DesignX, row.DesignXStoredAtMicrometerPrecision) ⟦EOL⟧
-// 해설 L410: 함수·델리게이트 또는 객체 생성자를 호출합니다: MatchesStoredDesignCoordinate(row.DesignY, point.DesignY, row.DesignYStoredAtMicrometerPrecision)
-L000410 |         && MatchesStoredDesignCoordinate(row.DesignY, point.DesignY, row.DesignYStoredAtMicrometerPrecision); ⟦EOL⟧
-L000411 |  ⟦EOL⟧
-// 해설 L412: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000412 |     // 소수점 3자리로 저장된 구버전 좌표는 절반 단위(0.5 um)의 반올림 오차만 추가로 허용한다. ⟦EOL⟧
-// 해설 L413: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuReview.MatchesStoredDesignCoordinate(double?, double, bool)
-L000413 |     private static bool MatchesStoredDesignCoordinate(double? stored, double current, bool micrometerPrecision) => ⟦EOL⟧
-// 해설 L414: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(value - current) / 조건에 따라 결과식을 선택합니다: micrometerPrecision ? 0.000500001 : 0.0001
-L000414 |         stored is not { } value || Math.Abs(value - current) <= (micrometerPrecision ? 0.000500001 : 0.0001); ⟦EOL⟧
-L000415 |  ⟦EOL⟧
-// 해설 L416: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.Dictionary<string, string> Drilling.UI.Menu.Menus.CMenuReview.SampleResultCoordinateParameters(Drilling.Common.Managers.ST_RECIPE_DEFINITION)
-L000416 |     private Dictionary<string, string> SampleResultCoordinateParameters(ST_RECIPE_DEFINITION recipe) ⟦EOL⟧
-// 해설 L417: 구문 블록 경계입니다 · 소속 SampleResultCoordinateParameters.
-L000417 |     { ⟦EOL⟧
-// 해설 L418: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var parameters = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: parameters = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
-L000418 |         var parameters = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
-// 해설 L419: 컬렉션 요소를 순회합니다: foreach (var entry in recipe.Parameters)
-L000419 |         foreach (var entry in recipe.Parameters) ⟦EOL⟧
-// 해설 L420: 값을 대상에 대입합니다: parameters[entry.Key] = entry.Value / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(entry.Key) / 조건에 따라 분기합니다: if (!string.IsNullOrWhiteSpace(entry.Key))
-L000420 |             if (!string.IsNullOrWhiteSpace(entry.Key)) parameters[entry.Key] = entry.Value; ⟦EOL⟧
-// 해설 L421: 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadCoordinatePreviewSettings() / 컬렉션 요소를 순회합니다: foreach (var entry in LoadCoordinatePreviewSettings())
-L000421 |         foreach (var entry in LoadCoordinatePreviewSettings()) ⟦EOL⟧
-// 해설 L422: 값을 대상에 대입합니다: parameters[entry.Key] = entry.Value / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(entry.Key) / 조건에 따라 분기합니다: if (!string.IsNullOrWhiteSpace(entry.Key))
-L000422 |             if (!string.IsNullOrWhiteSpace(entry.Key)) parameters[entry.Key] = entry.Value; ⟦EOL⟧
-// 해설 L423: 호출자에게 값 또는 제어를 반환합니다: return parameters;
-L000423 |         return parameters; ⟦EOL⟧
-// 해설 L424: 구문 블록 경계입니다 · 소속 SampleResultCoordinateParameters.
-L000424 |     } ⟦EOL⟧
-// 해설 L425: 구문 블록 경계입니다.
-L000425 | } ⟦EOL⟧
+// 해설 L323: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join("\n", rejected.Select(update => $"CELL {update.CellNo:00} / {update.ShotName} / BEAM {update.BeamNo:00} · {update.Judge}")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: rejected.Select(update => $"CELL {update.CellNo:00} / {update.ShotName} / BEAM {update.BeamNo:00} · {update.Judge}") / 지역 변수를 선언합니다: var shotList = string.Join("\n", rejected.Select(update => $"CELL {update.CellNo:00} / {update.ShotName} / BEAM {update.BeamNo:00} · {update.Judge}")); / 변수의 초기값을 지정합니다: shotList = string.Join("\n", rejected.Select(
+L000323 |                 var shotList = string.Join("\n", rejected.Select(update => ⟦EOL⟧
+// 해설 L324: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultInspectionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.
+L000324 |                     $"CELL {update.CellNo:00} / {update.ShotName} / BEAM {update.BeamNo:00} · {update.Judge}")); ⟦EOL⟧
+// 해설 L325: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException( $"재검사 결과 중 NG 또는 비정상 판정이 {rejected.Length}개 있습니다.\n\n{shotList}\n\n이번 재검사 결과 전체를 반영하지 않습니다.\n정상 SHOT을 포함한 모든 검사 결과와 OFFSET은 재검사 전 상태로 유지됩니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException( $"재검사 결과 중 NG 또는 비정상 판정이 {rejected.Length}개 있습니다.\n\n{shotList}\n\n이번 재검사 결과 전체를 반영하지 않습니다.\n정상 SHOT을 포함한 모든 검사 결과와 OFFSET은 재검사 전 상태로 유지됩니다.");
+L000325 |                 throw new InvalidOperationException( ⟦EOL⟧
+// 해설 L326: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Menu.Menus.CMenuReview.RunSampleResultInspectionAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.
+L000326 |                     $"재검사 결과 중 NG 또는 비정상 판정이 {rejected.Length}개 있습니다.\n\n{shotList}\n\n이번 재검사 결과 전체를 반영하지 않습니다.\n정상 SHOT을 포함한 모든 검사 결과와 OFFSET은 재검사 전 상태로 유지됩니다."); ⟦EOL⟧
+// 해설 L327: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000327 |             } ⟦EOL⟧
+// 해설 L328: 값을 대상에 대입합니다: Step = "결과 저장 중" / 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _sampleResultMotion, (SampleResultMotion ?? progress) with { Step = "결과 저장 중" })
+L000328 |             Volatile.Write(ref _sampleResultMotion, (SampleResultMotion ?? progress) with { Step = "결과 저장 중" }); ⟦EOL⟧
+// 해설 L329: 함수·델리게이트 또는 객체 생성자를 호출합니다: NotifySampleReviewStateChanged()
+L000329 |             NotifySampleReviewStateChanged(); ⟦EOL⟧
+// 해설 L330: 비동기 완료를 기다립니다: await Task.Run(() => store.SaveReinspectionRevision(source, updates, DateTimeOffset.Now)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => store.SaveReinspectionRevision(source, updates, DateTimeOffset.Now)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveReinspectionRevision(source, updates, DateTimeOffset.Now) / 지역 변수를 선언합니다: var path = await Task.Run(() => store.SaveReinspectionRevision(source, updates, DateTimeOffset.Now)); / 변수의 초기값을 지정합니다: path = await Task.Run(() => store.SaveReinspectionRevision(source, updates, DateTimeOffse
+L000330 |             var path = await Task.Run(() => store.SaveReinspectionRevision(source, updates, DateTimeOffset.Now)); ⟦EOL⟧
+// 해설 L331: 지역 변수를 선언합니다: CSampleReviewResultFrame revised;
+L000331 |             CSampleReviewResultFrame revised; ⟦EOL⟧
+// 해설 L332: 예외 처리 범위입니다: try
+L000332 |             try ⟦EOL⟧
+// 해설 L333: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000333 |             { ⟦EOL⟧
+// 해설 L334: 값을 대상에 대입합니다: revised = await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId) / 비동기 완료를 기다립니다: await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: OpenSampleResultAsync(path, frame.RecipeId, frame.RunId)
+L000334 |                 revised = await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId); ⟦EOL⟧
+// 해설 L335: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000335 |             } ⟦EOL⟧
+// 해설 L336: 지정 예외를 처리합니다: catch (Exception error)
+L000336 |             catch (Exception error) ⟦EOL⟧
+// 해설 L337: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000337 |             { ⟦EOL⟧
+// 해설 L338: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CSampleReinspectionReloadException(path, error) / 예외를 발생/전달합니다: throw new CSampleReinspectionReloadException(path, error);
+L000338 |                 throw new CSampleReinspectionReloadException(path, error); ⟦EOL⟧
+// 해설 L339: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000339 |             } ⟦EOL⟧
+// 해설 L340: 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter($"SAMPLE {operation} 결과 저장: {path}")
+L000340 |             _statusReporter($"SAMPLE {operation} 결과 저장: {path}"); ⟦EOL⟧
+// 해설 L341: 호출자에게 값 또는 제어를 반환합니다: return revised;
+L000341 |             return revised; ⟦EOL⟧
+// 해설 L342: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000342 |         } ⟦EOL⟧
+// 해설 L343: 지정 예외를 처리합니다: catch (OperationCanceledException) when (token.IsCancellationRequested)
+L000343 |         catch (OperationCanceledException) when (token.IsCancellationRequested) ⟦EOL⟧
+// 해설 L344: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000344 |         { ⟦EOL⟧
+// 해설 L345: 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter($"SAMPLE {operation} 작업을 중지했습니다.")
+L000345 |             _statusReporter($"SAMPLE {operation} 작업을 중지했습니다."); ⟦EOL⟧
+// 해설 L346: 호출자에게 값 또는 제어를 반환합니다: return null;
+L000346 |             return null; ⟦EOL⟧
+// 해설 L347: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000347 |         } ⟦EOL⟧
+// 해설 L348: 종료 정리 구간입니다: finally
+L000348 |         finally ⟦EOL⟧
+// 해설 L349: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000349 |         { ⟦EOL⟧
+// 해설 L350: 값을 대상에 대입합니다: _sampleReviewSubmitted = false
+L000350 |             _sampleReviewSubmitted = false; ⟦EOL⟧
+// 해설 L351: 값을 대상에 대입합니다: _sampleReviewFinishing = false
+L000351 |             _sampleReviewFinishing = false; ⟦EOL⟧
+// 해설 L352: 값을 대상에 대입합니다: _sampleReviewPreviousPlan = null
+L000352 |             _sampleReviewPreviousPlan = null; ⟦EOL⟧
+// 해설 L353: 값을 대상에 대입합니다: _sampleReviewCancellation = null
+L000353 |             _sampleReviewCancellation = null; ⟦EOL⟧
+// 해설 L354: 지역 변수를 선언합니다: var hadDisplayResult = SampleResultMotion?.DisplayResult is not null; / 변수의 초기값을 지정합니다: hadDisplayResult = SampleResultMotion?.DisplayResult is not null
+L000354 |             var hadDisplayResult = SampleResultMotion?.DisplayResult is not null; ⟦EOL⟧
+// 해설 L355: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _sampleResultMotion, null)
+L000355 |             Volatile.Write(ref _sampleResultMotion, null); ⟦EOL⟧
+// 해설 L356: 함수·델리게이트 또는 객체 생성자를 호출합니다: NotifySampleReviewStateChanged()
+L000356 |             NotifySampleReviewStateChanged(); ⟦EOL⟧
+// 해설 L357: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, EventArgs.Empty) / 조건에 따라 분기합니다: if (hadDisplayResult)
+L000357 |             if (hadDisplayResult) SampleReviewResultsChanged?.Invoke(this, EventArgs.Empty); ⟦EOL⟧
+// 해설 L358: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000358 |         } ⟦EOL⟧
+// 해설 L359: 구문 블록 경계입니다 · 소속 RunSampleResultInspectionAsync.
+L000359 |     } ⟦EOL⟧
+L000360 |  ⟦EOL⟧
+// 해설 L361: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuReview.RequireDirectlyInspectedShots(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Generic.IEnumerable<Drilling.UI.Views.CSampleReviewPointId>)
+L000361 |     private static void RequireDirectlyInspectedShots(CSampleReviewResultFrame frame, IEnumerable<CSampleReviewPointId> points) ⟦EOL⟧
+// 해설 L362: 구문 블록 경계입니다 · 소속 RequireDirectlyInspectedShots.
+L000362 |     { ⟦EOL⟧
+// 해설 L363: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Any(point => frame.Shots.GetValueOrDefault(point) is not { IsDirectlyInspected: true }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.Shots.GetValueOrDefault(point) / 조건에 따라 분기합니다: if (points.Any(point => frame.Shots.GetValueOrDefault(point) is not { IsDirectlyInspected: true }))
+L000363 |         if (points.Any(point => frame.Shots.GetValueOrDefault(point) is not { IsDirectlyInspected: true })) ⟦EOL⟧
+// 해설 L364: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("직접 검사한 SHOT만 결과 작업을 수행할 수 있습니다. 계산으로 산출된 SHOT은 작업할 수 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("직접 검사한 SHOT만 결과 작업을 수행할 수 있습니다. 계산으로 산출된 SHOT은 작업할 수 없습니다.");
+L000364 |             throw new InvalidOperationException("직접 검사한 SHOT만 결과 작업을 수행할 수 있습니다. 계산으로 산출된 SHOT은 작업할 수 없습니다."); ⟦EOL⟧
+// 해설 L365: 구문 블록 경계입니다 · 소속 RequireDirectlyInspectedShots.
+L000365 |     } ⟦EOL⟧
+L000366 |  ⟦EOL⟧
+// 해설 L367: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Menu.Menus.CMenuReview.GetSampleResultMaxBeam(Drilling.Common.Managers.ST_RECIPE_DEFINITION)
+L000367 |     private static int GetSampleResultMaxBeam(ST_RECIPE_DEFINITION recipe) ⟦EOL⟧
+// 해설 L368: 구문 블록 경계입니다 · 소속 GetSampleResultMaxBeam.
+L000368 |     { ⟦EOL⟧
+// 해설 L369: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadRecipeInt(recipe, 1, "SPLITED_BEAM_COUNT") / 지역 변수를 선언합니다: var split = ReadRecipeInt(recipe, 1, "SPLITED_BEAM_COUNT"); / 변수의 초기값을 지정합니다: split = ReadRecipeInt(recipe, 1, "SPLITED_BEAM_COUNT")
+L000369 |         var split = ReadRecipeInt(recipe, 1, "SPLITED_BEAM_COUNT"); ⟦EOL⟧
+// 해설 L370: 함수·델리게이트 또는 객체 생성자를 호출합니다: CCellPatternCalculator.IsSupportedSplitBeamCount(split) / 조건에 따라 결과식을 선택합니다: CCellPatternCalculator.IsSupportedSplitBeamCount(split) ? split * split : 1 / 호출자에게 값 또는 제어를 반환합니다: return CCellPatternCalculator.IsSupportedSplitBeamCount(split) ? split * split : 1;
+L000370 |         return CCellPatternCalculator.IsSupportedSplitBeamCount(split) ? split * split : 1; ⟦EOL⟧
+// 해설 L371: 구문 블록 경계입니다 · 소속 GetSampleResultMaxBeam.
+L000371 |     } ⟦EOL⟧
+L000372 |  ⟦EOL⟧
+// 해설 L373: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
+L000373 |     private async Task<(ST_REVIEW_RESULT_FILE_DATA Source, ⟦EOL⟧
+// 해설 L374: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
+L000374 |         Dictionary<CSampleReviewPointId, ST_REVIEW_RESULT_FILE_ROW> Rows, CSampleReviewResultFrame Frame)> ⟦EOL⟧
+// 해설 L375: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
+L000375 |         ReadSampleResult(string path, string recipeId, string runId, CancellationToken token = default) ⟦EOL⟧
+// 해설 L376: 구문 블록 경계입니다 · 소속 ReadSampleResult.
+L000376 |     { ⟦EOL⟧
+// 해설 L377: 지역 변수를 선언합니다: var recipe = _lastRecipe; / 변수의 초기값을 지정합니다: recipe = _lastRecipe
+L000377 |         var recipe = _lastRecipe; ⟦EOL⟧
+// 해설 L378: 지역 변수를 선언합니다: var plan = _lastAllPlan; / 변수의 초기값을 지정합니다: plan = _lastAllPlan
+L000378 |         var plan = _lastAllPlan; ⟦EOL⟧
+// 해설 L379: 함수·델리게이트 또는 객체 생성자를 호출합니다: recipe.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (recipe is null || plan is null || !recipe.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase) || !recipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase))
+L000379 |         if (recipe is null || plan is null || !recipe.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L380: 함수·델리게이트 또는 객체 생성자를 호출합니다: recipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedRecipeIdProvider()
+L000380 |             || !recipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L381: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("현재 Recipe 도면을 먼저 불러와 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("현재 Recipe 도면을 먼저 불러와 주세요.");
+L000381 |             throw new InvalidOperationException("현재 Recipe 도면을 먼저 불러와 주세요."); ⟦EOL⟧
+// 해설 L382: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("검사 결과 저장소가 연결되지 않았습니다.") / 지역 변수를 선언합니다: var store = SampleResultFile ?? throw new InvalidOperationException("검사 결과 저장소가 연결되지 않았습니다."); / 예외를 발생/전달합니다: throw new InvalidOperationException("검사 결과 저장소가 연결되지 않았습니다.") / 변수의 초기값을 지정합니다: store = SampleResultFile ?? throw new InvalidOperationException("검사 결과 저장소가 연결되지 않았습니다.")
+L000382 |         var store = SampleResultFile ?? throw new InvalidOperationException("검사 결과 저장소가 연결되지 않았습니다."); ⟦EOL⟧
+// 해설 L383: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultCoordinateParameters(recipe) / 지역 변수를 선언합니다: var parameters = SampleResultCoordinateParameters(recipe); / 변수의 초기값을 지정합니다: parameters = SampleResultCoordinateParameters(recipe)
+L000383 |         var parameters = SampleResultCoordinateParameters(recipe); ⟦EOL⟧
+// 해설 L384: 비동기 완료를 기다립니다: await Task.Run(async () => { var source = await store.Load(path, token); if (!source.RecipeId.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) throw new InvalidDataException("현재 Recipe와 다른 검사 결과입니다."); var layout = plan.Point / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(async () => { var source = await store.Load(path, token); if (!source.RecipeId.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) throw new InvalidDataException("현재 Recipe와 다른 검사 결과입니다."); var layout = plan.P… / 호출자에게 값 또는 제어를 반환합니다: return await Task.R
+L000384 |         return await Task.Run(async () => ⟦EOL⟧
+// 해설 L385: 구문 블록 경계입니다 · 소속 ReadSampleResult.
+L000385 |         { ⟦EOL⟧
+// 해설 L386: 비동기 완료를 기다립니다: await store.Load(path, token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.Load(path, token) / 지역 변수를 선언합니다: var source = await store.Load(path, token); / 변수의 초기값을 지정합니다: source = await store.Load(path, token)
+L000386 |             var source = await store.Load(path, token); ⟦EOL⟧
+// 해설 L387: 함수·델리게이트 또는 객체 생성자를 호출합니다: source.RecipeId.Equals(recipeId, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (!source.RecipeId.Equals(recipeId, StringComparison.OrdinalIgnoreCase))
+L000387 |             if (!source.RecipeId.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L388: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("현재 Recipe와 다른 검사 결과입니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("현재 Recipe와 다른 검사 결과입니다.");
+L000388 |                 throw new InvalidDataException("현재 Recipe와 다른 검사 결과입니다."); ⟦EOL⟧
+// 해설 L389: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points.ToDictionary(point => (point.CellNo, ToMatrixShotName(point))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ToMatrixShotName(point) / 지역 변수를 선언합니다: var layout = plan.Points.ToDictionary(point => (point.CellNo, ToMatrixShotName(point))); / 변수의 초기값을 지정합니다: layout = plan.Points.ToDictionary(point => (point.CellNo, ToMatrixShotName(point)))
+L000389 |             var layout = plan.Points.ToDictionary(point => (point.CellNo, ToMatrixShotName(point))); ⟦EOL⟧
+// 해설 L390: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<CSampleReviewPointId, ST_REVIEW_RESULT_FILE_ROW>() / 지역 변수를 선언합니다: var rows = new Dictionary<CSampleReviewPointId, ST_REVIEW_RESULT_FILE_ROW>(); / 변수의 초기값을 지정합니다: rows = new Dictionary<CSampleReviewPointId, ST_REVIEW_RESULT_FILE_ROW>()
+L000390 |             var rows = new Dictionary<CSampleReviewPointId, ST_REVIEW_RESULT_FILE_ROW>(); ⟦EOL⟧
+// 해설 L391: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<CSampleReviewPointId, CSampleReviewMeasurement?>() / 지역 변수를 선언합니다: var values = new Dictionary<CSampleReviewPointId, CSampleReviewMeasurement?>(); / 변수의 초기값을 지정합니다: values = new Dictionary<CSampleReviewPointId, CSampleReviewMeasurement?>()
+L000391 |             var values = new Dictionary<CSampleReviewPointId, CSampleReviewMeasurement?>(); ⟦EOL⟧
+// 해설 L392: 컬렉션 요소를 순회합니다: foreach (var row in source.Rows)
+L000392 |             foreach (var row in source.Rows) ⟦EOL⟧
+// 해설 L393: 구문 블록 경계입니다 · 소속 ReadSampleResult.
+L000393 |             { ⟦EOL⟧
+// 해설 L394: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
+L000394 |                 token.ThrowIfCancellationRequested(); ⟦EOL⟧
+// 해설 L395: 함수·델리게이트 또는 객체 생성자를 호출합니다: layout.TryGetValue((row.CellNo, row.ShotName.Trim().ToUpperInvariant()), out var point) / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.ShotName.Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.ShotName.Trim() / 조건에 따라 분기합니다: if (!layout.TryGetValue((row.CellNo, row.ShotName.Trim().ToUpperInvariant()), out var point))
+L000395 |                 if (!layout.TryGetValue((row.CellNo, row.ShotName.Trim().ToUpperInvariant()), out var point)) ⟦EOL⟧
+// 해설 L396: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"CELL {row.CellNo} / {row.ShotName}을 현재 Recipe에서 찾을 수 없습니다.") / 예외를 발생/전달합니다: throw new InvalidDataException($"CELL {row.CellNo} / {row.ShotName}을 현재 Recipe에서 찾을 수 없습니다.");
+L000396 |                     throw new InvalidDataException($"CELL {row.CellNo} / {row.ShotName}을 현재 Recipe에서 찾을 수 없습니다."); ⟦EOL⟧
+// 해설 L397: 조건에 따라 분기합니다: if (row.HeadNo != point.HeadNo)
+L000397 |                 if (row.HeadNo != point.HeadNo) ⟦EOL⟧
+// 해설 L398: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"CELL {row.CellNo} / {row.ShotName}의 Head가 다릅니다. (파일 H{row.HeadNo:00} / 현재 H{point.HeadNo:00})") / 예외를 발생/전달합니다: throw new InvalidDataException($"CELL {row.CellNo} / {row.ShotName}의 Head가 다릅니다. (파일 H{row.HeadNo:00} / 현재 H{point.HeadNo:00})");
+L000398 |                     throw new InvalidDataException($"CELL {row.CellNo} / {row.ShotName}의 Head가 다릅니다. (파일 H{row.HeadNo:00} / 현재 H{point.HeadNo:00})"); ⟦EOL⟧
+// 해설 L399: 함수·델리게이트 또는 객체 생성자를 호출합니다: MatchesResultGeometry(row, point) / 조건에 따라 분기합니다: if (!MatchesResultGeometry(row, point))
+L000399 |                 if (!MatchesResultGeometry(row, point)) ⟦EOL⟧
+// 해설 L400: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"CELL {row.CellNo} / {row.ShotName} 위치가 현재 Recipe와 다릅니다.") / 예외를 발생/전달합니다: throw new InvalidDataException($"CELL {row.CellNo} / {row.ShotName} 위치가 현재 Recipe와 다릅니다.");
+L000400 |                     throw new InvalidDataException($"CELL {row.CellNo} / {row.ShotName} 위치가 현재 Recipe와 다릅니다."); ⟦EOL⟧
+// 해설 L401: 다음 반복으로 진행합니다: continue; / 조건에 따라 분기합니다: if (row.Judge is not ("OK" or "NG"))
+L000401 |                 if (row.Judge is not ("OK" or "NG")) continue; ⟦EOL⟧
+// 해설 L402: 지역 변수를 선언합니다: double? x = null, y = null; / 변수의 초기값을 지정합니다: x = null / 변수의 초기값을 지정합니다: y = null
+L000402 |                 double? x = null, y = null; ⟦EOL⟧
+// 해설 L403: 함수·델리게이트 또는 객체 생성자를 호출합니다: row.NgReason.Equals(CReviewNgReasons.VisionFind, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (!row.NgReason.Equals(CReviewNgReasons.VisionFind, StringComparison.OrdinalIgnoreCase) && double.IsFinite(row.ErrorX) && double.IsFinite(row.ErrorY))
+L000403 |                 if (!row.NgReason.Equals(CReviewNgReasons.VisionFind, StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L404: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(row.ErrorX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(row.ErrorY)
+L000404 |                     && double.IsFinite(row.ErrorX) && double.IsFinite(row.ErrorY)) ⟦EOL⟧
+// 해설 L405: 구문 블록 경계입니다 · 소속 ReadSampleResult.
+L000405 |                 { ⟦EOL⟧
+// 해설 L406: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.FromStage(row.ErrorX, row.ErrorY, parameters, row.HeadNo) / 지역 변수를 선언합니다: var design = CManualInspectionCoordinateBridge.FromStage(row.ErrorX, row.ErrorY, parameters, row.HeadNo); / 변수의 초기값을 지정합니다: design = CManualInspectionCoordinateBridge.FromStage(row.ErrorX, row.ErrorY, parameters, row.HeadNo)
+L000406 |                     var design = CManualInspectionCoordinateBridge.FromStage(row.ErrorX, row.ErrorY, parameters, row.HeadNo); ⟦EOL⟧
+// 해설 L407: 값을 대상에 대입합니다: x = design.XUm
+L000407 |                     x = design.XUm; ⟦EOL⟧
+// 해설 L408: 값을 대상에 대입합니다: y = design.YUm
+L000408 |                     y = design.YUm; ⟦EOL⟧
+// 해설 L409: 구문 블록 경계입니다 · 소속 ReadSampleResult.
+L000409 |                 } ⟦EOL⟧
+// 해설 L410: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CSampleReviewPointId(point.CellNo, point.ShotNo, point.HeadNo) / 지역 변수를 선언합니다: var id = new CSampleReviewPointId(point.CellNo, point.ShotNo, point.HeadNo); / 변수의 초기값을 지정합니다: id = new CSampleReviewPointId(point.CellNo, point.ShotNo, point.HeadNo)
+L000410 |                 var id = new CSampleReviewPointId(point.CellNo, point.ShotNo, point.HeadNo); ⟦EOL⟧
+// 해설 L411: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.TryAdd(id, row) / 조건에 따라 분기합니다: if (!rows.TryAdd(id, row))
+L000411 |                 if (!rows.TryAdd(id, row)) ⟦EOL⟧
+// 해설 L412: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"CELL {row.CellNo} / {row.ShotName} 결과가 중복됩니다. 같은 SHOT의 여러 Beam 결과는 INSPECTION에서 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidDataException($"CELL {row.CellNo} / {row.ShotName} 결과가 중복됩니다. 같은 SHOT의 여러 Beam 결과는 INSPECTION에서 확인해 주세요.");
+L000412 |                     throw new InvalidDataException($"CELL {row.CellNo} / {row.ShotName} 결과가 중복됩니다. 같은 SHOT의 여러 Beam 결과는 INSPECTION에서 확인해 주세요."); ⟦EOL⟧
+// 해설 L413: 함수·델리게이트 또는 객체 생성자를 호출합니다: values.Add(id, new(row.Judge, x, y) { BeamNo = row.BeamNo > 0 ? row.BeamNo : source.BeamNo, // Legacy result files have no source column; calculated/retained rows are not new inspections. IsDirectlyInspected = row.Result… / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(row.Judge, x, y) { BeamNo = row.BeamNo > 0 ? row.BeamNo : source.BeamNo, // Legacy result files have no source column; calculated/retained rows are not new inspections. IsDirectlyInspected = row.ResultSource is "" or…
+L000413 |                 values.Add(id, new(row.Judge, x, y) ⟦EOL⟧
+// 해설 L414: 구문 블록 경계입니다 · 소속 ReadSampleResult.
+L000414 |                 { ⟦EOL⟧
+// 해설 L415: 값을 대상에 대입합니다: BeamNo = row.BeamNo > 0 ? row.BeamNo : source.BeamNo / 조건에 따라 결과식을 선택합니다: row.BeamNo > 0 ? row.BeamNo : source.BeamNo
+L000415 |                     BeamNo = row.BeamNo > 0 ? row.BeamNo : source.BeamNo, ⟦EOL⟧
+// 해설 L416: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000416 |                     // Legacy result files have no source column; calculated/retained rows are not new inspections. ⟦EOL⟧
+// 해설 L417: 값을 대상에 대입합니다: IsDirectlyInspected = row.ResultSource is "" or "MEASURED" or "EDITED" or "MANUAL" or "ERROR"
+L000417 |                     IsDirectlyInspected = row.ResultSource is "" or "MEASURED" or "EDITED" or "MANUAL" or "ERROR" ⟦EOL⟧
+// 해설 L418: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
+L000418 |                 }); ⟦EOL⟧
+// 해설 L419: 구문 블록 경계입니다 · 소속 ReadSampleResult.
+L000419 |             } ⟦EOL⟧
+// 해설 L420: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("표시할 검사 결과가 없습니다.") / 조건에 따라 분기합니다: if (values.Count == 0) / 예외를 발생/전달합니다: throw new InvalidDataException("표시할 검사 결과가 없습니다.");
+L000420 |             if (values.Count == 0) throw new InvalidDataException("표시할 검사 결과가 없습니다."); ⟦EOL⟧
+// 해설 L421: 함수·델리게이트 또는 객체 생성자를 호출합니다: values.Values.OfType<CSampleReviewMeasurement>().Select(value => value.BeamNo).Distinct().Order().ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: values.Values.OfType<CSampleReviewMeasurement>().Select(value => value.BeamNo).Distinct().Order() / 함수·델리게이트 또는 객체 생성자를 호출합니다: values.Values.OfType<CSampleReviewMeasurement>().Select(value => value.BeamNo).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: values.Values.OfType<CSampleReviewMeasurement>().Select(value => value.BeamNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: values.Values.OfType<C
+L000421 |             var beams = values.Values.OfType<CSampleReviewMeasurement>().Select(value => value.BeamNo).Distinct().Order().ToArray(); ⟦EOL⟧
+// 해설 L422: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CSampleReviewResultFrame(recipeId, runId, source.RunType, beams[0], values) { FilePath = source.FilePath, InspectionSummary = DescribeSampleResultInspection(source, beams), FileOffsetMethod = SampleResultType(source)… / 호출자에게 값 또는 제어를 반환합니다: return (source, rows, new CSampleReviewResultFrame(recipeId, runId, source.RunType, beams[0], values) { FilePath = source.FilePath, InspectionSummary = DescribeSampleResultInspection(source, beams), FileOffsetMethod = SampleResult
+L000422 |             return (source, rows, new CSampleReviewResultFrame(recipeId, runId, source.RunType, beams[0], values) ⟦EOL⟧
+// 해설 L423: 구문 블록 경계입니다 · 소속 ReadSampleResult.
+L000423 |             { ⟦EOL⟧
+// 해설 L424: 값을 대상에 대입합니다: FilePath = source.FilePath
+L000424 |                 FilePath = source.FilePath, ⟦EOL⟧
+// 해설 L425: 값을 대상에 대입합니다: InspectionSummary = DescribeSampleResultInspection(source, beams) / 함수·델리게이트 또는 객체 생성자를 호출합니다: DescribeSampleResultInspection(source, beams)
+L000425 |                 InspectionSummary = DescribeSampleResultInspection(source, beams), ⟦EOL⟧
+// 해설 L426: 값을 대상에 대입합니다: FileOffsetMethod = SampleResultType(source) switch { "ROUGH" => ENSampleOffsetMethod.Rough, "FINE" => ENSampleOffsetMethod.Fine, _ => ENSampleOffsetMethod.Direct } / 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultType(source) / 값별 결과식을 선택합니다: SampleResultType(source) switch { "ROUGH" => ENSampleOffsetMethod.Rough, "FINE" => ENSampleOffsetMethod.Fine, _ => ENSampleOffsetMethod.Direct }
+L000426 |                 FileOffsetMethod = SampleResultType(source) switch ⟦EOL⟧
+// 해설 L427: 구문 블록 경계입니다 · 소속 ReadSampleResult.
+L000427 |                 { ⟦EOL⟧
+// 해설 L428: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
+L000428 |                     "ROUGH" => ENSampleOffsetMethod.Rough, ⟦EOL⟧
+// 해설 L429: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
+L000429 |                     "FINE" => ENSampleOffsetMethod.Fine, ⟦EOL⟧
+// 해설 L430: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
+L000430 |                     _ => ENSampleOffsetMethod.Direct ⟦EOL⟧
+// 해설 L431: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
+L000431 |                 }, ⟦EOL⟧
+// 해설 L432: 값을 대상에 대입합니다: RoughScope = CReviewResultCategory.Normalize(source.RuleScope) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewResultCategory.Normalize(source.RuleScope)
+L000432 |                 RoughScope = CReviewResultCategory.Normalize(source.RuleScope), ⟦EOL⟧
+// 해설 L433: 값을 대상에 대입합니다: ResultStatus = source.ResultStatus
+L000433 |                 ResultStatus = source.ResultStatus ⟦EOL⟧
+// 해설 L434: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
+L000434 |             }); ⟦EOL⟧
+// 해설 L435: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Source, System.Collections.Generic.Dictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_
+L000435 |         }, token); ⟦EOL⟧
+// 해설 L436: 구문 블록 경계입니다 · 소속 ReadSampleResult.
+L000436 |     } ⟦EOL⟧
+L000437 |  ⟦EOL⟧
+// 해설 L438: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.SampleResultType(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA)
+L000438 |     private static string SampleResultType(ST_REVIEW_RESULT_FILE_DATA source) ⟦EOL⟧
+// 해설 L439: 구문 블록 경계입니다 · 소속 SampleResultType.
+L000439 |     { ⟦EOL⟧
+// 해설 L440: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewResultCategory.Normalize(source.RunType) / 지역 변수를 선언합니다: var runType = CReviewResultCategory.Normalize(source.RunType); / 변수의 초기값을 지정합니다: runType = CReviewResultCategory.Normalize(source.RunType)
+L000440 |         var runType = CReviewResultCategory.Normalize(source.RunType); ⟦EOL⟧
+// 해설 L441: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewResultCategory.Normalize(source.Rule) / 지역 변수를 선언합니다: var rule = CReviewResultCategory.Normalize(source.Rule); / 변수의 초기값을 지정합니다: rule = CReviewResultCategory.Normalize(source.Rule)
+L000441 |         var rule = CReviewResultCategory.Normalize(source.Rule); ⟦EOL⟧
+// 해설 L442: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewResultCategory.Normalize(source.RuleScope) / 지역 변수를 선언합니다: var scope = CReviewResultCategory.Normalize(source.RuleScope); / 변수의 초기값을 지정합니다: scope = CReviewResultCategory.Normalize(source.RuleScope)
+L000442 |         var scope = CReviewResultCategory.Normalize(source.RuleScope); ⟦EOL⟧
+// 해설 L443: 조건에 따라 결과식을 선택합니다: source.FineLineCount > 0 ? source.FineLineCount : source.LineCount / 지역 변수를 선언합니다: var lines = source.FineLineCount > 0 ? source.FineLineCount : source.LineCount; / 변수의 초기값을 지정합니다: lines = source.FineLineCount > 0 ? source.FineLineCount : source.LineCount
+L000443 |         var lines = source.FineLineCount > 0 ? source.FineLineCount : source.LineCount; ⟦EOL⟧
+// 해설 L444: 호출자에게 값 또는 제어를 반환합니다: return runType switch { "ALL_SHOT" or "SELECT_SHOT" or "SELECT_LINE" or "SELECT" or "ROUGH" or "FINE" or "ONE_SHOT" or "ONE_LINE" or "BEAM_INSPECTION" => runType, _ when source.Origin.StartsWith("AUTO ZERO_LINE_FOLLOWUP", StringCo / 값별 결과식을 선택합니다: runType switch { "ALL_SHOT" or "SELECT_SHOT" or "SELECT_LINE" or "SELECT" or "ROUGH" or "FINE" or "ONE_SHOT" or "ONE_LINE" or "BEAM_INSPECTION" => runType, _ when source.Origin.StartsWith("AUTO ZERO_LINE_FOLLOWUP", StringCompariso
+L000444 |         return runType switch ⟦EOL⟧
+// 해설 L445: 구문 블록 경계입니다 · 소속 SampleResultType.
+L000445 |         { ⟦EOL⟧
+// 해설 L446: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.SampleResultType(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA)
+L000446 |             "ALL_SHOT" or "SELECT_SHOT" or "SELECT_LINE" or "SELECT" or "ROUGH" or "FINE" ⟦EOL⟧
+// 해설 L447: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.SampleResultType(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA)
+L000447 |                 or "ONE_SHOT" or "ONE_LINE" or "BEAM_INSPECTION" => runType, ⟦EOL⟧
+// 해설 L448: 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Origin.StartsWith("AUTO ZERO_LINE_FOLLOWUP", StringComparison.OrdinalIgnoreCase)
+L000448 |             _ when source.Origin.StartsWith("AUTO ZERO_LINE_FOLLOWUP", StringComparison.OrdinalIgnoreCase) => "AUTO 0선 후속", ⟦EOL⟧
+// 해설 L449: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.SampleResultType(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA)
+L000449 |             _ when rule == "FINE" || lines > 0 => "FINE", ⟦EOL⟧
+// 해설 L450: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.SampleResultType(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA)
+L000450 |             _ when rule == "SIMPLE" => "SIMPLE", ⟦EOL⟧
+// 해설 L451: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.SampleResultType(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA)
+L000451 |             _ when rule == "ROUGH" || scope is "HEAD" or "HEAD_CELL" => "ROUGH", ⟦EOL⟧
+// 해설 L452: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewResultCategory.Manual(Path.GetFileName(Path.GetDirectoryName(source.FilePath))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileName(Path.GetDirectoryName(source.FilePath)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(source.FilePath)
+L000452 |             _ => CReviewResultCategory.Manual(Path.GetFileName(Path.GetDirectoryName(source.FilePath))) ?? "종류 미기록" ⟦EOL⟧
+// 해설 L453: 구문 블록 경계입니다 · 소속 SampleResultType.
+L000453 |         }; ⟦EOL⟧
+// 해설 L454: 구문 블록 경계입니다 · 소속 SampleResultType.
+L000454 |     } ⟦EOL⟧
+L000455 |  ⟦EOL⟧
+// 해설 L456: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.DescribeSampleResultInspection(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA, System.Collections.Generic.IReadOnlyList<int>)
+L000456 |     private static string DescribeSampleResultInspection(ST_REVIEW_RESULT_FILE_DATA source, IReadOnlyList<int> beams) ⟦EOL⟧
+// 해설 L457: 구문 블록 경계입니다 · 소속 DescribeSampleResultInspection.
+L000457 |     { ⟦EOL⟧
+// 해설 L458: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultType(source) / 지역 변수를 선언합니다: var mode = SampleResultType(source); / 변수의 초기값을 지정합니다: mode = SampleResultType(source)
+L000458 |         var mode = SampleResultType(source); ⟦EOL⟧
+// 해설 L459: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewResultCategory.Normalize(source.RuleScope) / 지역 변수를 선언합니다: var scope = CReviewResultCategory.Normalize(source.RuleScope); / 변수의 초기값을 지정합니다: scope = CReviewResultCategory.Normalize(source.RuleScope)
+L000459 |         var scope = CReviewResultCategory.Normalize(source.RuleScope); ⟦EOL⟧
+// 해설 L460: 조건에 따라 결과식을 선택합니다: source.FineLineCount > 0 ? source.FineLineCount : source.LineCount / 지역 변수를 선언합니다: var lines = source.FineLineCount > 0 ? source.FineLineCount : source.LineCount; / 변수의 초기값을 지정합니다: lines = source.FineLineCount > 0 ? source.FineLineCount : source.LineCount
+L000460 |         var lines = source.FineLineCount > 0 ? source.FineLineCount : source.LineCount; ⟦EOL⟧
+// 해설 L461: 함수·델리게이트 또는 객체 생성자를 호출합니다: source.InspectionMethod.Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: source.InspectionMethod.Trim() / 지역 변수를 선언합니다: var method = source.InspectionMethod.Trim().ToUpperInvariant() switch { "IOF" or "FLYING" => "FLYING", "P2P" or "PTOP" => "PtoP", "" => "방식 미기록", _ => source.InspectionMethod.Trim() }; / 값별 결과식을 선택합니다: source.InspectionMethod.Trim().ToUpperInvariant() switch { "IOF" or "FLYING" => "FLYING", "P2P" or "PTOP" => "PtoP", "" => "방식 미기록", _ => source.InspectionMethod.Trim() } / 변수의 초기값을 지정합
+L000461 |         var method = source.InspectionMethod.Trim().ToUpperInvariant() switch ⟦EOL⟧
+// 해설 L462: 구문 블록 경계입니다 · 소속 DescribeSampleResultInspection.
+L000462 |         { ⟦EOL⟧
+// 해설 L463: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.DescribeSampleResultInspection(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA, System.Collections.Generic.IReadOnlyList<int>)
+L000463 |             "IOF" or "FLYING" => "FLYING", ⟦EOL⟧
+// 해설 L464: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.DescribeSampleResultInspection(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA, System.Collections.Generic.IReadOnlyList<int>)
+L000464 |             "P2P" or "PTOP" => "PtoP", ⟦EOL⟧
+// 해설 L465: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.DescribeSampleResultInspection(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA, System.Collections.Generic.IReadOnlyList<int>)
+L000465 |             "" => "방식 미기록", ⟦EOL⟧
+// 해설 L466: 함수·델리게이트 또는 객체 생성자를 호출합니다: source.InspectionMethod.Trim()
+L000466 |             _ => source.InspectionMethod.Trim() ⟦EOL⟧
+// 해설 L467: 구문 블록 경계입니다 · 소속 DescribeSampleResultInspection.
+L000467 |         }; ⟦EOL⟧
+// 해설 L468: 함수·델리게이트 또는 객체 생성자를 호출합니다: mode.Replace('_', ' ') / 지역 변수를 선언합니다: var summary = mode.Replace('_', ' '); / 변수의 초기값을 지정합니다: summary = mode.Replace('_', ' ')
+L000468 |         var summary = mode.Replace('_', ' '); ⟦EOL⟧
+// 해설 L469: 조건에 따라 분기합니다: if (mode == "FINE")
+L000469 |         if (mode == "FINE") ⟦EOL⟧
+// 해설 L470: 구문 블록 경계입니다 · 소속 DescribeSampleResultInspection.
+L000470 |         { ⟦EOL⟧
+// 해설 L471: 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Origin.Equals("AUTO", StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (source.Origin.Equals("AUTO", StringComparison.OrdinalIgnoreCase))
+L000471 |             if (source.Origin.Equals("AUTO", StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L472: 값을 대상에 대입합니다: summary = $"AUTO {summary}"
+L000472 |                 summary = $"AUTO {summary}"; ⟦EOL⟧
+// 해설 L473: 조건에 따라 분기합니다: if (lines > 0)
+L000473 |             if (lines > 0) ⟦EOL⟧
+// 해설 L474: 복합 대입 또는 이벤트 구독/해지 표현입니다: summary += $" {lines} LINE"
+L000474 |                 summary += $" {lines} LINE"; ⟦EOL⟧
+// 해설 L475: 구문 블록 경계입니다 · 소속 DescribeSampleResultInspection.
+L000475 |         } ⟦EOL⟧
+// 해설 L476: 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (mode == "ROUGH")
+L000476 |         else if (mode == "ROUGH") ⟦EOL⟧
+// 해설 L477: 구문 블록 경계입니다 · 소속 DescribeSampleResultInspection.
+L000477 |         { ⟦EOL⟧
+// 해설 L478: 복합 대입 또는 이벤트 구독/해지 표현입니다: summary += scope switch { "HEAD" => " · HEAD", "HEAD_CELL" => " · HEAD + CELL", _ => "" } / 값별 결과식을 선택합니다: scope switch { "HEAD" => " · HEAD", "HEAD_CELL" => " · HEAD + CELL", _ => "" }
+L000478 |             summary += scope switch { "HEAD" => " · HEAD", "HEAD_CELL" => " · HEAD + CELL", _ => "" }; ⟦EOL⟧
+// 해설 L479: 구문 블록 경계입니다 · 소속 DescribeSampleResultInspection.
+L000479 |         } ⟦EOL⟧
+// 해설 L480: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(", ", beams) / 호출자에게 값 또는 제어를 반환합니다: return $"{summary} · {method} · BEAM {string.Join(", ", beams)}";
+L000480 |         return $"{summary} · {method} · BEAM {string.Join(", ", beams)}"; ⟦EOL⟧
+// 해설 L481: 구문 블록 경계입니다 · 소속 DescribeSampleResultInspection.
+L000481 |     } ⟦EOL⟧
+L000482 |  ⟦EOL⟧
+// 해설 L483: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuReview.MatchesResultGeometry(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW, Drilling.Common.Review.ST_REVIEW_PLAN_POINT)
+L000483 |     private static bool MatchesResultGeometry(ST_REVIEW_RESULT_FILE_ROW row, ST_REVIEW_PLAN_POINT point) => ⟦EOL⟧
+// 해설 L484: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuReview.MatchesResultGeometry(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW, Drilling.Common.Review.ST_REVIEW_PLAN_POINT)
+L000484 |         row.HeadNo == point.HeadNo ⟦EOL⟧
+// 해설 L485: 함수·델리게이트 또는 객체 생성자를 호출합니다: MatchesStoredDesignCoordinate(row.DesignX, point.DesignX, row.DesignXStoredAtMicrometerPrecision)
+L000485 |         && MatchesStoredDesignCoordinate(row.DesignX, point.DesignX, row.DesignXStoredAtMicrometerPrecision) ⟦EOL⟧
+// 해설 L486: 함수·델리게이트 또는 객체 생성자를 호출합니다: MatchesStoredDesignCoordinate(row.DesignY, point.DesignY, row.DesignYStoredAtMicrometerPrecision)
+L000486 |         && MatchesStoredDesignCoordinate(row.DesignY, point.DesignY, row.DesignYStoredAtMicrometerPrecision); ⟦EOL⟧
+L000487 |  ⟦EOL⟧
+// 해설 L488: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000488 |     // 소수점 3자리로 저장된 구버전 좌표는 절반 단위(0.5 um)의 반올림 오차만 추가로 허용한다. ⟦EOL⟧
+// 해설 L489: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuReview.MatchesStoredDesignCoordinate(double?, double, bool)
+L000489 |     private static bool MatchesStoredDesignCoordinate(double? stored, double current, bool micrometerPrecision) => ⟦EOL⟧
+// 해설 L490: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(value - current) / 조건에 따라 결과식을 선택합니다: micrometerPrecision ? 0.000500001 : 0.0001
+L000490 |         stored is not { } value || Math.Abs(value - current) <= (micrometerPrecision ? 0.000500001 : 0.0001); ⟦EOL⟧
+L000491 |  ⟦EOL⟧
+// 해설 L492: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.Dictionary<string, string> Drilling.UI.Menu.Menus.CMenuReview.SampleResultCoordinateParameters(Drilling.Common.Managers.ST_RECIPE_DEFINITION)
+L000492 |     private Dictionary<string, string> SampleResultCoordinateParameters(ST_RECIPE_DEFINITION recipe) ⟦EOL⟧
+// 해설 L493: 구문 블록 경계입니다 · 소속 SampleResultCoordinateParameters.
+L000493 |     { ⟦EOL⟧
+// 해설 L494: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var parameters = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: parameters = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+L000494 |         var parameters = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L495: 컬렉션 요소를 순회합니다: foreach (var entry in recipe.Parameters)
+L000495 |         foreach (var entry in recipe.Parameters) ⟦EOL⟧
+// 해설 L496: 값을 대상에 대입합니다: parameters[entry.Key] = entry.Value / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(entry.Key) / 조건에 따라 분기합니다: if (!string.IsNullOrWhiteSpace(entry.Key))
+L000496 |             if (!string.IsNullOrWhiteSpace(entry.Key)) parameters[entry.Key] = entry.Value; ⟦EOL⟧
+// 해설 L497: 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadCoordinatePreviewSettings() / 컬렉션 요소를 순회합니다: foreach (var entry in LoadCoordinatePreviewSettings())
+L000497 |         foreach (var entry in LoadCoordinatePreviewSettings()) ⟦EOL⟧
+// 해설 L498: 값을 대상에 대입합니다: parameters[entry.Key] = entry.Value / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(entry.Key) / 조건에 따라 분기합니다: if (!string.IsNullOrWhiteSpace(entry.Key))
+L000498 |             if (!string.IsNullOrWhiteSpace(entry.Key)) parameters[entry.Key] = entry.Value; ⟦EOL⟧
+// 해설 L499: 호출자에게 값 또는 제어를 반환합니다: return parameters;
+L000499 |         return parameters; ⟦EOL⟧
+// 해설 L500: 구문 블록 경계입니다 · 소속 SampleResultCoordinateParameters.
+L000500 |     } ⟦EOL⟧
+// 해설 L501: 구문 블록 경계입니다.
+L000501 | } ⟦EOL⟧

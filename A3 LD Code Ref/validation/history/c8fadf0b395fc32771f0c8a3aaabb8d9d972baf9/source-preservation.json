@@ -1,0 +1,4318 @@
+{
+  "passed": true,
+  "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+  "beforeHead": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+  "afterHead": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+  "beforeStatus": "",
+  "afterStatus": "",
+  "sourcePushUrl": "DISABLED",
+  "trackedFiles": 860,
+  "allTrackedByteHashesIdentical": true,
+  "sourceWrites": false,
+  "equipmentBuild": "not_run",
+  "equipmentExecution": "not_run",
+  "vendorBinariesLoaded": false,
+  "equipmentScriptsExecuted": false,
+  "tracked": [
+    {
+      "path": ".gitattributes",
+      "size": 2581,
+      "sha256": "462475ee5301e77d2a54a64757d95c3f21fc3a79e92e6ec94bdfcc8b36e48964"
+    },
+    {
+      "path": ".gitignore",
+      "size": 6585,
+      "sha256": "cecdcf578be42a04a093cf13b289090a5108e0ba6413a08fd5beec9ee482cc47"
+    },
+    {
+      "path": "DEBUG_COMMENT_RULES.txt",
+      "size": 12006,
+      "sha256": "634116f3b07f9519bb0a86b435e8261726df6045ebb17490254f626d37cde14c"
+    },
+    {
+      "path": "Drilling.Common/Alarm/CAlarmManager.cs",
+      "size": 35300,
+      "sha256": "176e1373de0aff179e0eab7ffbacec521b44a214f7b7dfca46f6fb3a17981200"
+    },
+    {
+      "path": "Drilling.Common/Automation/CAutomationManager.cs",
+      "size": 93455,
+      "sha256": "5c7cfe44322a363450d005c89c67859d143e0a6fd8aa944d64b932529ef1df72"
+    },
+    {
+      "path": "Drilling.Common/Automation/CAutomationStatusSnapshotService.cs",
+      "size": 23929,
+      "sha256": "33d676df36e26685063a422be9b62c51da89cfd13d2be9fc489f6dad3dc2cfe2"
+    },
+    {
+      "path": "Drilling.Common/Automation/CScannerAxisConfiguration.cs",
+      "size": 11959,
+      "sha256": "46241bee261b984aa7c9999db2414c5f0b92c128bfbae34733ac0aceb59b04b4"
+    },
+    {
+      "path": "Drilling.Common/Correction/CAlignInterpolation.cs",
+      "size": 36208,
+      "sha256": "52be19d632488f70435f9c08a0b0ae82c36635c914161a731333839df3aaa94b"
+    },
+    {
+      "path": "Drilling.Common/Correction/CDefaultOffsetCalibration.cs",
+      "size": 24068,
+      "sha256": "806ffafa140d6f0baa1d791225aec09a033f799f8a440b1aa07effeb3602a641"
+    },
+    {
+      "path": "Drilling.Common/Drilling.Common.csproj",
+      "size": 1830,
+      "sha256": "ab342673559ca1997b4dfdd797c33d99226d6ccf01ac85cad022cc09319e7e75"
+    },
+    {
+      "path": "Drilling.Common/InterLock/CInterLockManager.cs",
+      "size": 17366,
+      "sha256": "512ee059f9fa60a591dba527e3bd9abda75c60a027440832a74d5c522d578eba"
+    },
+    {
+      "path": "Drilling.Common/Interface/Automation1/CAutomation1Comm.cs",
+      "size": 87606,
+      "sha256": "d2a75a6585fbb0315c9c2611d912e1b958ff6e9629e5fe8c05d1ebf2fb33ddc8"
+    },
+    {
+      "path": "Drilling.Common/Interface/Automation1/Sdk/Aerotech.Automation1.Communication.dll",
+      "size": 2464768,
+      "sha256": "af56cb87cd3d8592c12a5b682dd84f48a10631fd615c7933b706ab37ddbfe9f8"
+    },
+    {
+      "path": "Drilling.Common/Interface/Automation1/Sdk/Aerotech.Automation1.DotNet.dll",
+      "size": 1450496,
+      "sha256": "49c64a178047209cf573807541d20207db27b4842ef8bd6a761fed2372ba497a"
+    },
+    {
+      "path": "Drilling.Common/Interface/Automation1/Sdk/Aerotech.Automation1.DotNet.xml",
+      "size": 2945115,
+      "sha256": "8db838e7549d1716f5bbad238645b5f0cd2f9c61436bda42d6e122f0cfb55872"
+    },
+    {
+      "path": "Drilling.Common/Interface/Automation1/Sdk/Automation1Compiler.dll",
+      "size": 1196544,
+      "sha256": "527138c2ceadff98cafe529e66e9e3eef8e58ccdc80bf04486faec6757cb15df"
+    },
+    {
+      "path": "Drilling.Common/Interface/Automation1/Sdk/Automation1Compiler64.dll",
+      "size": 1420800,
+      "sha256": "aec39830156ceb224c8701eefcf44f786595e7349ffbdfc356b1ef3496569583"
+    },
+    {
+      "path": "Drilling.Common/Interface/CComm.cs",
+      "size": 6165,
+      "sha256": "6e793d154d708b514ef2940d287181a6e6a49473e2501e3f8981c0ed9095c46e"
+    },
+    {
+      "path": "Drilling.Common/Interface/CInterfaceManager.cs",
+      "size": 177240,
+      "sha256": "3ed4ab44f53950394ac41fcc2c4428640a07f51b045535a7eadcfcd317f919d2"
+    },
+    {
+      "path": "Drilling.Common/Interface/CPowerMeasureRun.cs",
+      "size": 28336,
+      "sha256": "e493b1e8caa9a16e8c7edf1939703c9f13b9c0032c7a5a8968bbe7bb231d9cf7"
+    },
+    {
+      "path": "Drilling.Common/Interface/CPowerMeasureService.cs",
+      "size": 18436,
+      "sha256": "fd1a44a492d7ace7af5cfcd31bd66022e4c8879bcfbd728537f55e48f8308ab0"
+    },
+    {
+      "path": "Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs",
+      "size": 21089,
+      "sha256": "a0beca33de55d4620ea1348d73298aa74274add332d51cad6c7907e6e559a103"
+    },
+    {
+      "path": "Drilling.Common/Interface/Melsec/CMelsec.cs",
+      "size": 155322,
+      "sha256": "6fbc135f5b8bae21ff5b07da068f8ead08c62024e80d014bf8081cb48b7d4ebd"
+    },
+    {
+      "path": "Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs",
+      "size": 7456,
+      "sha256": "ae42e0681f9e8510476ad367eb29714feae95abc2dc1b4fb9e1af2129fc01eb3"
+    },
+    {
+      "path": "Drilling.Common/Interface/PicoMotor/CPicoMotor.cs",
+      "size": 40375,
+      "sha256": "cff22f9b7ad427dacbcc1dbcab57d0c66020abbf43c91740975b2d0a423e28e8"
+    },
+    {
+      "path": "Drilling.Common/Interface/PicoMotor/Sdk/CmdLib.dll",
+      "size": 88576,
+      "sha256": "f23c2e2ecb93efc4bb722595d36a882ab96958d7a772614a1263a215d59e7a6d"
+    },
+    {
+      "path": "Drilling.Common/Interface/PicoMotor/Sdk/CmdLib8742.dll",
+      "size": 83968,
+      "sha256": "ebe65a5b8c12252665b6df7391cf9ad0c8c10e0cec19adb04928b8211c4137eb"
+    },
+    {
+      "path": "Drilling.Common/Interface/PicoMotor/Sdk/DeviceIOLib.dll",
+      "size": 79872,
+      "sha256": "72df5040237bf68c369fad26620f288dec9d6591fb77811f83faccc152d6ce8f"
+    },
+    {
+      "path": "Drilling.Common/Interface/PicoMotor/Sdk/NpEthernet.dll",
+      "size": 58880,
+      "sha256": "9466b933287a9734a9ad61be5c4bbb0fd01e08b74d5ff72fc19f97c88b302e42"
+    },
+    {
+      "path": "Drilling.Common/Interface/PicoMotor/Sdk/NpSerial.dll",
+      "size": 52224,
+      "sha256": "e3bf5850c8e24b9e358050b329517de6090839e11e9b8f49c328d3fd5842b374"
+    },
+    {
+      "path": "Drilling.Common/Interface/PicoMotor/Sdk/UsbDllWrap.dll",
+      "size": 63488,
+      "sha256": "b0ae9ccbc275b7642adcce3d8e9abf015e41793763575e9662d286e8ffe8b7cf"
+    },
+    {
+      "path": "Drilling.Common/Interface/Serial/CBeamExpander.cs",
+      "size": 16548,
+      "sha256": "03863c21ee7090c376d28f5692562f60e13eaf9efa617f9f5964a87158246346"
+    },
+    {
+      "path": "Drilling.Common/Interface/Serial/CConex_AGP.cs",
+      "size": 22383,
+      "sha256": "045680b42136d9b770c33450031297751351d54ddbafad8efd8955080cb13c37"
+    },
+    {
+      "path": "Drilling.Common/Interface/Serial/CPowerMeter.cs",
+      "size": 17474,
+      "sha256": "216686ff7781406df15e78760fa99c476b3224135175c866c367b71afbcfab21"
+    },
+    {
+      "path": "Drilling.Common/Interface/Serial/CSerialComm.cs",
+      "size": 12959,
+      "sha256": "a578af2d52c06c9a5318a31279edee8d52b3000efafc1e76ec12d22f5a44d37b"
+    },
+    {
+      "path": "Drilling.Common/Interface/Serial/CTalonLaser.cs",
+      "size": 14445,
+      "sha256": "73f3a2de798fff48de0f67ee34d85c2d2e068b13c8b9d797ce3d2b75ebce48db"
+    },
+    {
+      "path": "Drilling.Common/Interface/Socket/CSocketComm.cs",
+      "size": 4770,
+      "sha256": "c130d9f8306ea43776fa309ec60cdbe64a11f2ee12342a69dcd960b2460fe392"
+    },
+    {
+      "path": "Drilling.Common/Interface/Socket/CSocketServerComm.cs",
+      "size": 14569,
+      "sha256": "a4fb2aed1e2a9fdcc155d77b0664232b070e40418cbbe896b9e8d03688dc923c"
+    },
+    {
+      "path": "Drilling.Common/Interface/Vision/CVisionComm.cs",
+      "size": 50229,
+      "sha256": "5534448198c3a9db2dd6342cd0e3f2fdc2c30e0cb86326d4ade8d5ed8e09123f"
+    },
+    {
+      "path": "Drilling.Common/Log/CLogManager.cs",
+      "size": 81424,
+      "sha256": "0f2ab3013295ff273541fbf5b8dc3ef8c5904db88c041d952b21e3f17ac7239d"
+    },
+    {
+      "path": "Drilling.Common/Managers/CAlignKeyMarginSettings.cs",
+      "size": 2098,
+      "sha256": "1d5a5568cadfa7d9c22efe92232696811c540a7535f971bc50cdeb845f216f37"
+    },
+    {
+      "path": "Drilling.Common/Managers/CManager.cs",
+      "size": 28970,
+      "sha256": "991753e6d40114ec8bcde0c53e457f0a6c14fbea0e4744cbf2634bc1f14d8c76"
+    },
+    {
+      "path": "Drilling.Common/Managers/CRecipeManager.cs",
+      "size": 25688,
+      "sha256": "b8d208d8945081e6a6d500f40d51e3f4fca414124329325c36c7fffedb86c9b9"
+    },
+    {
+      "path": "Drilling.Common/Managers/CSettingManager.cs",
+      "size": 16295,
+      "sha256": "9eb0989a881e5e1a8a9d35c17326583f983fb49f30f7391f2d867c4c776a34e2"
+    },
+    {
+      "path": "Drilling.Common/Motion/A3200/CA3200Motion.cs",
+      "size": 540,
+      "sha256": "e16429310a91c038f58c371a93e2d2ead2055f417bae4e84c65461f786be7e3c"
+    },
+    {
+      "path": "Drilling.Common/Motion/ACS/ACS.SPiiPlusNET7.dll",
+      "size": 453136,
+      "sha256": "c62f8a6bbbf191f53e578e3b44c7984a5ed0474de5c7cdbe7d5a56e0e8fe4498"
+    },
+    {
+      "path": "Drilling.Common/Motion/ACS/CACSComm.cs",
+      "size": 8419,
+      "sha256": "570d3fa9657629d320c56f68be2638a7f6bb43a9ed539b22b9c9dd9ddaaf62d9"
+    },
+    {
+      "path": "Drilling.Common/Motion/ACS/CACSMotion.cs",
+      "size": 555,
+      "sha256": "1d8c299e54110d0628d1742d551a6ad17718986033e8f89240769216279bf484"
+    },
+    {
+      "path": "Drilling.Common/Motion/AJIN/CAjinMotion.cs",
+      "size": 536,
+      "sha256": "bc371142e0e1becee83487a41d362c025c88f6d2f29da6e28315aacfd6450e8f"
+    },
+    {
+      "path": "Drilling.Common/Motion/CMotionManager.cs",
+      "size": 80646,
+      "sha256": "ac8c60ee4133a69466ddba22813489d76b9456cabcb5bb2e99015d94ad9e770c"
+    },
+    {
+      "path": "Drilling.Common/Motion/PMAC/CPmacMotion.cs",
+      "size": 536,
+      "sha256": "c86eaea23488269858f5f7ab77c38948fc5a547cd5903e2c0ee8dabb50076480"
+    },
+    {
+      "path": "Drilling.Common/Motion/UMAC/CUmacMotion.cs",
+      "size": 536,
+      "sha256": "d5fc79f620de589d1c5613bf64313e20ff87a62362313f0352131400f6d03e55"
+    },
+    {
+      "path": "Drilling.Common/Motion/XPS/CXpsComm.cs",
+      "size": 24496,
+      "sha256": "2547fa677b62759bf61624c4dc2fdde006655b9b56079b894b432b3d899ee1f2"
+    },
+    {
+      "path": "Drilling.Common/Motion/XPS/CXpsMotion.cs",
+      "size": 5847,
+      "sha256": "12ab7c97f0ebda44599e20f36ca37bf9e24d8c8eaf7c5d6f9cde0d7865b69c5d"
+    },
+    {
+      "path": "Drilling.Common/Motion/XPS/Newport.XPS.CommandInterface.dll",
+      "size": 430080,
+      "sha256": "f3b12d6e5f96120aa0fd88bfb67c6e57b8b69a279be726b14ea033f456897ba7"
+    },
+    {
+      "path": "Drilling.Common/Product/CProductManager.cs",
+      "size": 42309,
+      "sha256": "2bf74d7b1467df2ed769d1c20caa241b871981c39407b1e261f9c7009bff4869"
+    },
+    {
+      "path": "Drilling.Common/Recipe/CCellPatternCalculator.cs",
+      "size": 23539,
+      "sha256": "2d09557b69d8cf7e03b380e9adf01f5938a8d0b9f7bdf79dff397778013431fd"
+    },
+    {
+      "path": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
+      "size": 73086,
+      "sha256": "142fd432b5de1af2fc70c6e1ecccd3b4d42b85253ecda3e3c0342ae6fec6fa5a"
+    },
+    {
+      "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "size": 29792,
+      "sha256": "daee09cfe08d2d6b220aa76c59dfe0b96296ba63f8502e8c53abb525b1bbb605"
+    },
+    {
+      "path": "Drilling.Common/Review/CManualInspectionCoordinateBridge.cs",
+      "size": 5792,
+      "sha256": "4d1753b71ff3fb62b022b362e94f95c9832452841d3c81f21b38ee3b1c21640c"
+    },
+    {
+      "path": "Drilling.Common/Review/CManualInspectionResultProjection.cs",
+      "size": 5803,
+      "sha256": "da154b91bd124476ac7e3d06d2fa35ae4275249b1e814f0a55d61239822cb8de"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "size": 249920,
+      "sha256": "5b28c5c46abed98cb2537439809a4f41b88cabed0c7eaddb668784da5746e1e0"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewMeasurementOffset.cs",
+      "size": 1066,
+      "sha256": "24233f0c7c233a1bbc70ff0306056e5582d509abe10756786fbd7c03bd29de61"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewResultCategory.cs",
+      "size": 728,
+      "sha256": "0f1c8779d89b63830a1164f8d7a2848a1ebf0ef9bc18d7819ac3c90a59f47e20"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewResultLevelSettings.cs",
+      "size": 6044,
+      "sha256": "2e2d5efacbed39982d3eb49b8137ee70d1a18546f11dae358822584ee0e95c39"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewRulePlanBuilder.cs",
+      "size": 26279,
+      "sha256": "d4c481c952d7c4c873497d61445fcb6d577aed14fa9a83277a5e0b4d1e3e62e0"
+    },
+    {
+      "path": "Drilling.Common/Review/CZeroDefenceRecipePlan.cs",
+      "size": 19683,
+      "sha256": "2e2845eaeefb78debf2e3eae3e71ae7a8dab3a2001a77c93678fa69dc5662008"
+    },
+    {
+      "path": "Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs",
+      "size": 4557,
+      "sha256": "ec4e9d5bd7ad1129c23e2f1c83b1351ff81095c321d6224d40eb3e362c10792c"
+    },
+    {
+      "path": "Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs",
+      "size": 19202,
+      "sha256": "534ec2c0cadcd95d147dcd1a63d7db897aadaf8e7f67928c7fa2b6a9c310838b"
+    },
+    {
+      "path": "Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs",
+      "size": 12350,
+      "sha256": "8d5080ed5b55f6541ee5488e43cb416aee4d3a5da1c62aebb4318ef8fd6933b2"
+    },
+    {
+      "path": "Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs",
+      "size": 170911,
+      "sha256": "94f40eb616176d45736459d2cd00970e06db13b4757ba29a4b377b64e9175f2b"
+    },
+    {
+      "path": "Drilling.Common/Station/CStageReviewSequences.cs",
+      "size": 59688,
+      "sha256": "49e1a43341978bc8ae28013cebce4827cb99e933b04df32aab4ad74d5a9402a7"
+    },
+    {
+      "path": "Drilling.Common/Station/CStationManager.cs",
+      "size": 27822,
+      "sha256": "28f6fe6332cb39901bd4138e5ffe596fb997392305555fdc3898678925c6c160"
+    },
+    {
+      "path": "Drilling.Common/Station/CStationProcess.cs",
+      "size": 354840,
+      "sha256": "9d6bf6b68757cdd90dd7620de3075b78e47096f647ce80ebc2fc8963c47f0ca1"
+    },
+    {
+      "path": "Drilling.Common/Threading/CtrlThread.cs",
+      "size": 7048,
+      "sha256": "072b00b00719220875cbf64c016f85320d0262f45f10e5f599a4abb7e673a5a3"
+    },
+    {
+      "path": "Drilling.File/Correction/CAlignOffsetLogFile.cs",
+      "size": 10398,
+      "sha256": "d54f0d5549ef3e6e1e267335827bed9c80245464d87c9d23091f7bb76b39330d"
+    },
+    {
+      "path": "Drilling.File/Drilling.File.csproj",
+      "size": 326,
+      "sha256": "0da8fcca8cb81f0c9d9c69b9e5b40ca65cd70c77d2b65d02ecf49d5032f9230a"
+    },
+    {
+      "path": "Drilling.File/JHMI/CAlarmListFile.cs",
+      "size": 1857,
+      "sha256": "e1ab39a913b23d45f32c7fcb783f38814d5c289dbf7e5eafbb827877d8cbef3d"
+    },
+    {
+      "path": "Drilling.File/JHMI/CBETFile.cs",
+      "size": 4228,
+      "sha256": "b44f86162fa4efb0ad73a858a5d29f19cc0776602e15b77f12a7b6e4aa4d3268"
+    },
+    {
+      "path": "Drilling.File/JHMI/CConfigStructureFile.cs",
+      "size": 18185,
+      "sha256": "6703e663836345c24527cde64ebec2994fa59443f19285374abff3f62ac379be"
+    },
+    {
+      "path": "Drilling.File/JHMI/CInterfaceFile.cs",
+      "size": 20534,
+      "sha256": "3046cea2bed6865cf48591ecedf5b5806bdb0add4df1414a37247b8d6f9e9419"
+    },
+    {
+      "path": "Drilling.File/JHMI/CJhmiRecipeFile.cs",
+      "size": 70080,
+      "sha256": "83965473a623f54f27fccf5d963e476d696721927341629e26b0a525581bada4"
+    },
+    {
+      "path": "Drilling.File/JHMI/CManualScanFile.cs",
+      "size": 24559,
+      "sha256": "3cf04c34acd3b3296ef02e6be2df05f48aed3b244d5a4ac467d9bcd9445bda91"
+    },
+    {
+      "path": "Drilling.File/JHMI/CMelsecMapFile.cs",
+      "size": 70446,
+      "sha256": "af5bdafc70abcd66e7a8b1490a535eab6d841bcc487154c1efb4292773fd9e56"
+    },
+    {
+      "path": "Drilling.File/JHMI/CMotorFile.cs",
+      "size": 11004,
+      "sha256": "6c15069ce8ffb94f3ff897f253f0859745cca339e66847a2f046c55fa7a50887"
+    },
+    {
+      "path": "Drilling.File/JHMI/CSettingFile.cs",
+      "size": 29992,
+      "sha256": "c049c9c77518b5df70fe76f234c4c5d952c9ef880aed3cd8cdd8845be89c0ab4"
+    },
+    {
+      "path": "Drilling.File/Parser/CCsvParser.cs",
+      "size": 16362,
+      "sha256": "8d9850f57f3552310d7aec82c11c7a08ab13b30c9a0e6daf8ee9e649077fb644"
+    },
+    {
+      "path": "Drilling.File/PowerTable/CPowerTableFile.cs",
+      "size": 15391,
+      "sha256": "464dfb6cb7f8623591fba5bcda068159015f1f9181ff3bb02be7c3fd82365646"
+    },
+    {
+      "path": "Drilling.File/Product/CProductFile.cs",
+      "size": 21739,
+      "sha256": "450b06158f48549c563ec41a8ef58a22614382b29effa8361879af0bcf1d2900"
+    },
+    {
+      "path": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+      "size": 52311,
+      "sha256": "1c5b66dc144caf6d0f5fca8cf7d8610c8cd3a5ca9a51ba3e2612eb8a19dd67c2"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.Catalog.cs",
+      "size": 9824,
+      "sha256": "083032f929985a38f3c5b0fdfb6bf1c92d7566eefc52e7902c49180d3572f94b"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "size": 80165,
+      "sha256": "b2bc317ae39709f9ed8d8f1367555569d6f5ac1ee1d7b37efda89449353f25c4"
+    },
+    {
+      "path": "Drilling.File/Script/CAutomation1ScriptFile.cs",
+      "size": 100935,
+      "sha256": "1681351dcfa412fcae7313a2ff470b23be816cad1047ee586e3fb79f35850ac4"
+    },
+    {
+      "path": "Drilling.UI/App.xaml",
+      "size": 12352,
+      "sha256": "34b55a666684d02ffc18dcb66313415e72629a7f027e5a5d42ecb0357df82357"
+    },
+    {
+      "path": "Drilling.UI/AssemblyInfo.cs",
+      "size": 428,
+      "sha256": "a16ce13dff7d5acc5639df94e84d59811f2e53547fc5a324a1febbb082abf2b0"
+    },
+    {
+      "path": "Drilling.UI/CApp.xaml.cs",
+      "size": 9343,
+      "sha256": "7bddab5e400732566cf292292e43bd33cd2317d9c744772e52d79b990e8b82a4"
+    },
+    {
+      "path": "Drilling.UI/CAppStartup.cs",
+      "size": 6691,
+      "sha256": "02172ecb456cba4324855551e35a47299667f971fed2890ed2c84382a1e90fd3"
+    },
+    {
+      "path": "Drilling.UI/CPreviewCoordinateBehavior.cs",
+      "size": 6336,
+      "sha256": "766dbce15e8dd64b80d342370294b0a2c29c27a5aa3e538ba51b6814d8b85b13"
+    },
+    {
+      "path": "Drilling.UI/CRootView.cs",
+      "size": 148972,
+      "sha256": "b66807296ef14991ea459e1278d68b9d0d1b3a5237e8527d52a872022d64efec"
+    },
+    {
+      "path": "Drilling.UI/CRootView.xaml",
+      "size": 27038,
+      "sha256": "462e4eb58f76bf8d1eb08d4ab6cb2a6971b0dd629c20fac8e8b19f73066e8b0b"
+    },
+    {
+      "path": "Drilling.UI/CSignalBlink.cs",
+      "size": 2333,
+      "sha256": "ef65f7a39d9a9b3b61ec94acf6d473c4a53b6a86e10302d4d5c85b81d03aa325"
+    },
+    {
+      "path": "Drilling.UI/CThemeManager.cs",
+      "size": 1503,
+      "sha256": "62cfa74dec098d8e3ce6ead2d3fc803b88fa20ede22e2871cd394e70f66c1931"
+    },
+    {
+      "path": "Drilling.UI/CUiLogService.cs",
+      "size": 5904,
+      "sha256": "e26730fb54b010598ad048992b59d5537b05e268bf8f8b7e3a478a0e8d633cf7"
+    },
+    {
+      "path": "Drilling.UI/Drilling.UI.csproj",
+      "size": 1389,
+      "sha256": "50e1f454ff71a9fb4dcf59efae5c3346a7b151f8a1621cc525ac6e029e725201"
+    },
+    {
+      "path": "Drilling.UI/Menu/CBindingBase.cs",
+      "size": 152344,
+      "sha256": "b9c0ffc03ca6a9a6fd30c727658d011da4facdd5f4ff432a30147522002c72e0"
+    },
+    {
+      "path": "Drilling.UI/Menu/CButtonCommand.cs",
+      "size": 8209,
+      "sha256": "0670811aea72aaf0eec286af14a298c5308ded85f4c7677e4953c85f46ecc856"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CAlarmCauseAnalysis.cs",
+      "size": 65954,
+      "sha256": "fb9a8f1f07a8aa9c53c455b2db44e2dd39ace8b00cc33f5efab5736239555dd9"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CCellPreviewDrawing.cs",
+      "size": 8502,
+      "sha256": "e8d1e770ca290e624ac07f1b8a323d7fa8f49ee5081261953a633331679f2962"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CCoordinateOffsetPreviewDrawing.cs",
+      "size": 20344,
+      "sha256": "8d2a3f1e2aa8de3a7f87950633058eb294c7145af6ddfcbceb2b0904dde75439"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs",
+      "size": 10588,
+      "sha256": "c315e6675ba7269a8ecc6f8440a19c652af89dfce7bb694f87ecc12c46d2b4ec"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs",
+      "size": 27372,
+      "sha256": "ef3282c96c44f07071d06b6f9a2cfed5da7c3867bafed66a79c680df8f72df6f"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CManualInspectionBackend.cs",
+      "size": 111088,
+      "sha256": "875c6e3d86fe2e86d2311efdc82aab829c76fb95406ee2c4b376795adf9f0cd5"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CManualInspectionController.cs",
+      "size": 138998,
+      "sha256": "88ed7cc137b5a82067211fa10479f5ec33aea74b6f8717f84e47901d8944b5da"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs",
+      "size": 10061,
+      "sha256": "2ded8102126e083b3493ba33ef71b9a91d0e34874e05ac8de11dd1d65d610e78"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs",
+      "size": 3670,
+      "sha256": "2f237b8efa8ee47de8aa6af04f4d934474bea4e3bcb759217dfbad1591bb9b8b"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs",
+      "size": 19471,
+      "sha256": "7d6454fd95114d882d16a1e517b791bf2abb8cc8f7d0469db433271f4127246b"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs",
+      "size": 15344,
+      "sha256": "efec9cad32b02c68f4007a4491772b41960b0e3fbf4856c0aa2bdb373be73e55"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuAlarm.cs",
+      "size": 26581,
+      "sha256": "07a42cddff502aa5fbbfd6307875e5166b943dc369cbb4b00d5a0536b842d694"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuBase.cs",
+      "size": 17673,
+      "sha256": "31fc7fd5d1bc8a106d960e109ec096c8b31569f20f8cefb2480daf82d4302047"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs",
+      "size": 1485,
+      "sha256": "eca5d22d7496210c5ad853cc010059a070eefce716da33227c5c4d8c43293047"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs",
+      "size": 76236,
+      "sha256": "d8d2bcf72b26adb6ef00ec04f3dc0b1e4cae885c706852e0f9cc98eaf219f6a5"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs",
+      "size": 34064,
+      "sha256": "2b07373e13aa12a83477f7ef7708a6a5c790b19e45ec55a0938b8701526be6b3"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "size": 41793,
+      "sha256": "eb683b9e1ea227978741c88708c5820444b468ac0576876746c447f64743b46e"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs",
+      "size": 43511,
+      "sha256": "f5ba162be1fb07f05954469f04a5cb959a3f47734f6ec0babd36e170762b91ff"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs",
+      "size": 31606,
+      "sha256": "59ee3b9fb88cfc694ca28819427f46a93c97f7391a4088f7d2d98c7fe9d7e292"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs",
+      "size": 2782,
+      "sha256": "a782dc8bf8302a9b44f3b7bfeda2878dc3e9f3972945864ca3e774f4790e7861"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.cs",
+      "size": 499871,
+      "sha256": "f64c83c4b890be8bb565948bff0f5ae7d1a8b26c3d94ea99173218ff2cd3cb59"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuMain.cs",
+      "size": 207251,
+      "sha256": "4963b1c86b7eb686c3b052817af716e7e07ad45a5ad4a0008760f5f568352992"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuManual.cs",
+      "size": 408672,
+      "sha256": "5388b0e131f67c29c83cc2c5e8c5695226a1cc7764080a5e92b0510afdcc49f7"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
+      "size": 377428,
+      "sha256": "5054f6d11831c7e41a94c8798c234625f693954b79e53a8e71ce569e7b73a6f5"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuPm.cs",
+      "size": 8226,
+      "sha256": "1393394dca1a9500052acf8e9238a1ce0db7006515a36cc5c68d3d88fccb3258"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuRecipe.cs",
+      "size": 222806,
+      "sha256": "85d09f507f801c4332fb2b03058715ff9c0348b9df44fd779482ff10cadc38bb"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs",
+      "size": 12932,
+      "sha256": "e369a722820ebc7eebc9a29f0ecc7485e09082739599d9e5c1555f5229892010"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs",
+      "size": 17812,
+      "sha256": "6ec563944cc364acacfb482f10f008c0e4464fa4a72568582166367070f35c06"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs",
+      "size": 6500,
+      "sha256": "a1ec3bd1ad5ec3a0cfe25e54c0e5b7f81497450d50594487ed06b22988cb99c6"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs",
+      "size": 27231,
+      "sha256": "40ff0fb85e2fb81d27a98b4980bf7ff243100c1a3430dc7e3f675d3aaa688623"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.cs",
+      "size": 302236,
+      "sha256": "9128ad790d56ebf24319dd08cffc82930f3df4bfc5ffbb007a6677e60369a422"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuSetting.cs",
+      "size": 57471,
+      "sha256": "f496abc5a77cbecea7d12be0802b14ee58efa7ba21644cb2b2da3186415734c9"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMonitorLogViewerPanel.cs",
+      "size": 11031,
+      "sha256": "5d06e93a3ba16a27c93f45c6825f5ef8324b118a9c80bb7ef241987423a8c303"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs",
+      "size": 18824,
+      "sha256": "df2f56699fefbfcb893d0658024a8ba05def8db9c2051e06bc7b5b724e6bc8f0"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs",
+      "size": 32123,
+      "sha256": "643ca42558d183c75bd9650b427ea7942ff5456048314e6a05b8b126227da990"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs",
+      "size": 66669,
+      "sha256": "141e3b12b439092785cb9f41f3565aa688d69bac23e5bd4bb884893d9c6b4992"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs",
+      "size": 2393,
+      "sha256": "7ddb55f332e36f7ce3b3b597f9ba3bba5415cd19e538b2dc958e9a6fe1f27b83"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs",
+      "size": 9527,
+      "sha256": "973c837fe9fa3cc3b209e09522b760012ec8382b04a71f7cd158aa566e86bb30"
+    },
+    {
+      "path": "Drilling.UI/Popup/CAlarmCauseAnalysisDialog.xaml",
+      "size": 29079,
+      "sha256": "918e769f0c8073fe41738a8fc8a19382c84d159a8e538e22791df2048c7d5bb1"
+    },
+    {
+      "path": "Drilling.UI/Popup/CAlarmCauseAnalysisDialog.xaml.cs",
+      "size": 4458,
+      "sha256": "71a00f66738e1f87fbb411a2657b4a1c61ce145703a47e03c3a70d971511f288"
+    },
+    {
+      "path": "Drilling.UI/Popup/CAlarmPopupDialog.xaml",
+      "size": 5887,
+      "sha256": "8003162339d9a2b9f372ebfb7bcac0063bc85c352def5f4cc8171e8638f69729"
+    },
+    {
+      "path": "Drilling.UI/Popup/CAlarmPopupDialog.xaml.cs",
+      "size": 4395,
+      "sha256": "e1ffed980afb9a56e23d8f6ebbe252a93a7eeaed75e9276537dddd3773fc62f9"
+    },
+    {
+      "path": "Drilling.UI/Popup/CAlignBaseEditDialog.xaml",
+      "size": 11234,
+      "sha256": "1bfd1c7297e1d7ec29c5d14f981a27f19f6750406248042061df04396bd6aef6"
+    },
+    {
+      "path": "Drilling.UI/Popup/CAlignBaseEditDialog.xaml.cs",
+      "size": 2621,
+      "sha256": "2f5f3957d5333f8bda9392bb9df84a0be03e512cc7a7cf5f249ec07c955d9d3f"
+    },
+    {
+      "path": "Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml",
+      "size": 3185,
+      "sha256": "b2af863a958f9b2676aa11776962ecd7766663268bfab80446188d1f58d7fd50"
+    },
+    {
+      "path": "Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs",
+      "size": 653,
+      "sha256": "4ac3b11f95de998c5e16193cfb2ea6e4086d8babac6d32fc94857218cc72c049"
+    },
+    {
+      "path": "Drilling.UI/Popup/CAlignOffsetViewerDialog.xaml",
+      "size": 26222,
+      "sha256": "1c8c49e33729584a244fc635fcb170dece2268e4fa288f51f27df2e2764df711"
+    },
+    {
+      "path": "Drilling.UI/Popup/CAlignOffsetViewerDialog.xaml.cs",
+      "size": 1550,
+      "sha256": "b8cdd252f3ef53e97d90b864b65703f45217b454dc59a437d2ef26317f7ff3af"
+    },
+    {
+      "path": "Drilling.UI/Popup/CAutoReviewMonitorDialog.xaml",
+      "size": 10744,
+      "sha256": "ef6044d463c19a14d800f6e3690bc0851bb8a4e9eb761c6d3100543d4d0a98ce"
+    },
+    {
+      "path": "Drilling.UI/Popup/CAutoReviewMonitorDialog.xaml.cs",
+      "size": 1806,
+      "sha256": "29f6b45cf9d2ac3f7e5054dda47233a941d2ca4d00d5fba61ea30fd01a61c8ca"
+    },
+    {
+      "path": "Drilling.UI/Popup/CCellPlacementWizardDialog.xaml",
+      "size": 15491,
+      "sha256": "4acc26710bfce902504f7fcee38e39d5b8239871b9a6cb7f7d362905e28768ce"
+    },
+    {
+      "path": "Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs",
+      "size": 16349,
+      "sha256": "9bb8fc8be490c371c1a9ac95f52c4de752d58cd48c9f7f903d197b3e0186e595"
+    },
+    {
+      "path": "Drilling.UI/Popup/CColorPickerDialog.xaml",
+      "size": 7045,
+      "sha256": "714ae8b17abfcfbcdff85afb9c2d731328c52143ae2d69fe441cedad74cbe10b"
+    },
+    {
+      "path": "Drilling.UI/Popup/CColorPickerDialog.xaml.cs",
+      "size": 2669,
+      "sha256": "208deb9d594a450aecd78fe90dfd57632bb00b6efad605e65c78c0b6d976bd9e"
+    },
+    {
+      "path": "Drilling.UI/Popup/CControllerResetSequenceDialog.xaml",
+      "size": 17518,
+      "sha256": "4400d0f6c4eb8d59ea35d09db817ce8e7e5e79d1600615c78056f4d8ca11cfa5"
+    },
+    {
+      "path": "Drilling.UI/Popup/CControllerResetSequenceDialog.xaml.cs",
+      "size": 9160,
+      "sha256": "cc146b6aaeadced9e271f13f370eb4d120ece8b9b948570b6e009c83c5dedcb9"
+    },
+    {
+      "path": "Drilling.UI/Popup/CFineLineDetailsDialog.xaml",
+      "size": 4263,
+      "sha256": "6d5eb9454b6dcfa95fd52e07c9b354c013e5507583b42ef2d70cfde9f7f09783"
+    },
+    {
+      "path": "Drilling.UI/Popup/CFineLineDetailsDialog.xaml.cs",
+      "size": 761,
+      "sha256": "d7e937843f35c4c2564b40485fecae44f968cf7f84d59337807737768a37d510"
+    },
+    {
+      "path": "Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml",
+      "size": 1868,
+      "sha256": "e3ca0e09477a10780c809dd4cc44fdbf948affbd00ea8c24ad4d9579388ab958"
+    },
+    {
+      "path": "Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs",
+      "size": 3273,
+      "sha256": "c162a9b2ac08309eda8ec1bf53330fdfd1eff8444e22f2f75d5870a0e2a3fd1e"
+    },
+    {
+      "path": "Drilling.UI/Popup/CInterfaceStatusDialog.xaml",
+      "size": 9197,
+      "sha256": "16e2fffa729a149cbddafd9eb36188ec53564e8b70df6209e645b165f5d71840"
+    },
+    {
+      "path": "Drilling.UI/Popup/CInterfaceStatusDialog.xaml.cs",
+      "size": 2597,
+      "sha256": "0bc80bb0e523800765696d6ba42266ec811ac3406ac211aba5a6dec104a7e1b4"
+    },
+    {
+      "path": "Drilling.UI/Popup/CInterlockDetailsDialog.xaml",
+      "size": 3469,
+      "sha256": "931ff30471a5103cecbc33d6b46da018c686a8acd9d88bd5c32d9bb9098bb911"
+    },
+    {
+      "path": "Drilling.UI/Popup/CInterlockDetailsDialog.xaml.cs",
+      "size": 423,
+      "sha256": "67d1fcd11cf57ceb4b6f2b9bf458a8d537a5a1e903930bdcdfe534d9ae62183a"
+    },
+    {
+      "path": "Drilling.UI/Popup/CManualHomeSpeedDialog.xaml",
+      "size": 6458,
+      "sha256": "5e93871e942db3639a5354c2556e422accb7d129d80e8225167e6dda355a9774"
+    },
+    {
+      "path": "Drilling.UI/Popup/CManualHomeSpeedDialog.xaml.cs",
+      "size": 1171,
+      "sha256": "6ae2caa86af2587ec98e39d758af9f18225694a257933e35a8d13d069aa300ec"
+    },
+    {
+      "path": "Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml",
+      "size": 14288,
+      "sha256": "68f36dbbe28388719eb05cb762dccc9f8bc418944cf2168c12c4c44dba7352b8"
+    },
+    {
+      "path": "Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs",
+      "size": 5083,
+      "sha256": "a3e3a7a295205869a86c8c43a42481b62a7ed8a8b073434b5bc46cd4797e8d01"
+    },
+    {
+      "path": "Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml",
+      "size": 9035,
+      "sha256": "a334c0d89d733bf7fa5e87f398a7039e6e0a1afa80af82b4d6509a0f38451a58"
+    },
+    {
+      "path": "Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs",
+      "size": 22116,
+      "sha256": "4d63ccb44f16c33e57672fa63f88dd46a9ab26a9a27f490d41048f26bec8e712"
+    },
+    {
+      "path": "Drilling.UI/Popup/CMofDisableDialog.xaml",
+      "size": 2935,
+      "sha256": "c811b4c78d32769dc85e92b0bff6aaacedac81fb2dd4c3af4b26562f8d6aa267"
+    },
+    {
+      "path": "Drilling.UI/Popup/CMofDisableDialog.xaml.cs",
+      "size": 1733,
+      "sha256": "5ca1c0079a53dde13cdc4bbc7d920d0d3d82d1f9d6842fadfa64c389ecd93db6"
+    },
+    {
+      "path": "Drilling.UI/Popup/CPasswordInputDialog.xaml",
+      "size": 4276,
+      "sha256": "95d9ead6a17308d80af0aacc3afd9ec5bb384404811081903a68353052fb70ed"
+    },
+    {
+      "path": "Drilling.UI/Popup/CPasswordInputDialog.xaml.cs",
+      "size": 2730,
+      "sha256": "605f668c0559885fd5eeff71c6db76017f29a2b8ed3aadc0175ebeb4c3b0576b"
+    },
+    {
+      "path": "Drilling.UI/Popup/CProtectWindowRequestDialog.xaml",
+      "size": 3365,
+      "sha256": "0150e5be80ae15679d2d0a69c5e0f27eb691789bd234b3abc23e4be3c04fc91b"
+    },
+    {
+      "path": "Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs",
+      "size": 4685,
+      "sha256": "01b6fb02245335c153d26ac244fda71d7d2b56e74ffde769294ca6d5f435719d"
+    },
+    {
+      "path": "Drilling.UI/Popup/CRecipeConfirmDialog.xaml",
+      "size": 5389,
+      "sha256": "ef376500107a2e48f76d181ad280ba256457651d62ae8816dcb0400f8ba05585"
+    },
+    {
+      "path": "Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs",
+      "size": 9925,
+      "sha256": "a4ba68c4e89cc5f72344cba384aea016d5a8da3d0d45556c22d65164ec96e2b6"
+    },
+    {
+      "path": "Drilling.UI/Popup/CRecipeNameDialog.xaml",
+      "size": 5398,
+      "sha256": "a79490cb778bdda195db4367f6c3941e6a4a140c580ad0795292885dba1c44c0"
+    },
+    {
+      "path": "Drilling.UI/Popup/CRecipeNameDialog.xaml.cs",
+      "size": 2381,
+      "sha256": "07e9020cb1b26dcf10c4d0cb82ab83adfe413dc34237bd8668e954e2ed1d025b"
+    },
+    {
+      "path": "Drilling.UI/Popup/CReviewBeamPositionsDialog.xaml",
+      "size": 3902,
+      "sha256": "d62fc3dfb1ba5c8b5abb3113612e5d048dd1d94cad63cb1ed87c301e3772d292"
+    },
+    {
+      "path": "Drilling.UI/Popup/CReviewBeamPositionsDialog.xaml.cs",
+      "size": 1261,
+      "sha256": "025172aa31a59f231db8dfa4b13a88f8bc31075b8683c145a8784a2471839c97"
+    },
+    {
+      "path": "Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml",
+      "size": 25028,
+      "sha256": "2c7fe317bf108c2ea5d9e3cbc89132690a183d78c070a2bbdd9bc26a30bd1faa"
+    },
+    {
+      "path": "Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs",
+      "size": 2204,
+      "sha256": "3742c6502d2bb6239b48667075e9888516f95b2effce223b8cd48e4130a40303"
+    },
+    {
+      "path": "Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml",
+      "size": 5681,
+      "sha256": "cde91bd4847b3308c3fb3b3846d38287d6dfc1acda0b5cbc42a4a991badc70be"
+    },
+    {
+      "path": "Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs",
+      "size": 1708,
+      "sha256": "6f961d1de43a787ad7de42be1b0f4d0e0347b2f0a8c1b44bbda57c9a57f65a2d"
+    },
+    {
+      "path": "Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml",
+      "size": 7039,
+      "sha256": "ec015dca7dc96ce026d9723e727edaebbbdd102e054b58a0b9cf6455ac02f909"
+    },
+    {
+      "path": "Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs",
+      "size": 1585,
+      "sha256": "ab5577450474404f94f346ec8745af3cb5e4df29128302c486e0a6de450d2298"
+    },
+    {
+      "path": "Drilling.UI/Popup/CShiftOffsetDialog.xaml",
+      "size": 12731,
+      "sha256": "3791f671d1bc83a935b0beea53b351b6dc57047fb5ec32f168bad22b811fd222"
+    },
+    {
+      "path": "Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs",
+      "size": 10784,
+      "sha256": "6da348dcf0687c8c85b5e241eb570146077fd861f7f80f92d77b596ffcc59a53"
+    },
+    {
+      "path": "Drilling.UI/Popup/CValueInputDialog.xaml",
+      "size": 6365,
+      "sha256": "2d558d89f86782889c9a70eca535ec28695430225ae77fa4d2e68e9fe716d8de"
+    },
+    {
+      "path": "Drilling.UI/Popup/CValueInputDialog.xaml.cs",
+      "size": 9191,
+      "sha256": "e1b2795f94c03a68a562aef8512a76b23cea6de951bac69f605695c2fa3353b2"
+    },
+    {
+      "path": "Drilling.UI/Popup/CZeroLineResultsDialog.xaml",
+      "size": 8678,
+      "sha256": "971f46239c618e0c716cca79c4989107ce4763ec51706f962bf0d5e8b408f69a"
+    },
+    {
+      "path": "Drilling.UI/Popup/CZeroLineResultsDialog.xaml.cs",
+      "size": 1089,
+      "sha256": "2d5de5f7fdf4d970ab6ff9496dbeadc5f6a6c6f2a5563075b7038a588f2987e0"
+    },
+    {
+      "path": "Drilling.UI/Themes/ThemeDark.xaml",
+      "size": 3468,
+      "sha256": "08bc81877f8766d2198e515f869e6b06f74f4b4c6eb7a1a9d8093234f11b2e4c"
+    },
+    {
+      "path": "Drilling.UI/Themes/ThemeLight.xaml",
+      "size": 3462,
+      "sha256": "2a3d9bc68816fd0c25360ae10c3d344354ac494c5ec03fc7f7077adaff99ea87"
+    },
+    {
+      "path": "Drilling.UI/Views/CAlarmView.xaml",
+      "size": 26516,
+      "sha256": "fc2c79f4b3e504ec268426d9adf0807085310073582ed7f752fe94216b9e64bd"
+    },
+    {
+      "path": "Drilling.UI/Views/CAlarmView.xaml.cs",
+      "size": 186,
+      "sha256": "c223923c38672cb36f2b15c3ce09f37f79d51ea6a1815e297d311eb248efb05b"
+    },
+    {
+      "path": "Drilling.UI/Views/CAlignDistortionView.xaml",
+      "size": 29999,
+      "sha256": "de45e4e36fe1c7eec80467af8808139345203351aebb110509599571249023a9"
+    },
+    {
+      "path": "Drilling.UI/Views/CAlignDistortionView.xaml.cs",
+      "size": 507,
+      "sha256": "274e999463ceecd888056c6e05ac0a2f693fc443828d811a875a1001a7c66c8e"
+    },
+    {
+      "path": "Drilling.UI/Views/CAutomationControllerStatusView.xaml",
+      "size": 10419,
+      "sha256": "90ab6c96e79714cd4c03ad1c22f9aab5fa558d70c47f028dca4fc88d67c4dc6f"
+    },
+    {
+      "path": "Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs",
+      "size": 999,
+      "sha256": "396a81dad5902e8a497f64839e93903191ef5624b4a3cb63bd7c067ea644a8f0"
+    },
+    {
+      "path": "Drilling.UI/Views/CCorrectionView.xaml",
+      "size": 59048,
+      "sha256": "54c490a602711dce21828e7e19d67701dbcc6b8c30091eceefe40273f5e67466"
+    },
+    {
+      "path": "Drilling.UI/Views/CCorrectionView.xaml.cs",
+      "size": 4985,
+      "sha256": "387f4a562f7f2456c33b6ec2c2fcdf0f1b47cca453aebbaf67f986d473d85f1c"
+    },
+    {
+      "path": "Drilling.UI/Views/CDefaultOffsetView.xaml",
+      "size": 27264,
+      "sha256": "0a2a3ccf2862b0207f857502f6c6945a6f36c1ab4260c7f241a90a625448ac19"
+    },
+    {
+      "path": "Drilling.UI/Views/CDefaultOffsetView.xaml.cs",
+      "size": 16774,
+      "sha256": "c9bbf573db3ad2daf7010f437df04fd305f212a3b0960e8ffad05d986239f2a7"
+    },
+    {
+      "path": "Drilling.UI/Views/CExitView.xaml",
+      "size": 1894,
+      "sha256": "4dbf93721be16c65bc16e3f185fa4f2a183105d5f0dd2a2f880730e2d64b4221"
+    },
+    {
+      "path": "Drilling.UI/Views/CExitView.xaml.cs",
+      "size": 184,
+      "sha256": "5ddcffafd2c5bdcb9b0d53f78a6f7424402ce24fbf73b766b4ddefeff0b93753"
+    },
+    {
+      "path": "Drilling.UI/Views/CFineCorrectionView.xaml",
+      "size": 17660,
+      "sha256": "5f0f25219a4f37ebc3db57b7f4d7542a2064a39b7ea7c15c42848ece8270c093"
+    },
+    {
+      "path": "Drilling.UI/Views/CFineCorrectionView.xaml.cs",
+      "size": 682,
+      "sha256": "5a42b4eec6c61eec684511980cd891ee95f6e2ff5431226e9c4604d2ab42ed81"
+    },
+    {
+      "path": "Drilling.UI/Views/CFineGlassPreviewView.xaml",
+      "size": 8750,
+      "sha256": "3886d8af4edc1bb05aa89a2904b4a184ef5dc2e8bf7d36a95cc4edf9d595d56c"
+    },
+    {
+      "path": "Drilling.UI/Views/CFineGlassPreviewView.xaml.cs",
+      "size": 1163,
+      "sha256": "82308283f0f7fbab5bd9ac3c5aa54f0b4ce2966a9655eeaf85bc87dbf4805a41"
+    },
+    {
+      "path": "Drilling.UI/Views/CMainProtectWindowView.xaml",
+      "size": 6631,
+      "sha256": "3a14609e7354804555f3d4b0f318a4d4bcd3309bdaf10759b04b0b412a7cac8d"
+    },
+    {
+      "path": "Drilling.UI/Views/CMainProtectWindowView.xaml.cs",
+      "size": 194,
+      "sha256": "afd0a73e645c8b45d24346b86ab2aad6d9ac4e7a6e822dfa826df4b8bab94eed"
+    },
+    {
+      "path": "Drilling.UI/Views/CMainRunOptionView.xaml",
+      "size": 11108,
+      "sha256": "5cef5a4e1591211b8dbef4df476f83b5bf5a0c4dcbd3c6c69fe278db3541fe1e"
+    },
+    {
+      "path": "Drilling.UI/Views/CMainRunOptionView.xaml.cs",
+      "size": 186,
+      "sha256": "5920b403940f4627678ebe83678f2bb4fb8fd2225197591f2984d2d1e7eb4ae9"
+    },
+    {
+      "path": "Drilling.UI/Views/CMainSequenceStatusView.xaml",
+      "size": 16580,
+      "sha256": "8bb8e78b35047b9190eda18c56a569881270b44cffbad013577a1cc7098ac32c"
+    },
+    {
+      "path": "Drilling.UI/Views/CMainSequenceStatusView.xaml.cs",
+      "size": 1122,
+      "sha256": "24738e16d0d32d1742dd269fc659bf5a3890141c727a4f05caf060613315419e"
+    },
+    {
+      "path": "Drilling.UI/Views/CMainView.xaml",
+      "size": 62357,
+      "sha256": "749e4866c0056a9983885b339fe19dfd8d4d18a5392bf8a32d353bbc62cbb7df"
+    },
+    {
+      "path": "Drilling.UI/Views/CMainView.xaml.cs",
+      "size": 574,
+      "sha256": "07820c2ab6d3b94b466c68f2ee3561100ce5af1be2c67fc32fabeb589ec39b00"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionMapControl.cs",
+      "size": 115533,
+      "sha256": "8a5cea4e92bd6cc71938ea4c58adecc4af3fb29eac7e9421a3c27e96200025bf"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionResultBrowser.xaml",
+      "size": 7141,
+      "sha256": "af29ce1ba53c75669ecf263309931ead855b57c33c839b4ab193aa40c3cc1d7c"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs",
+      "size": 8251,
+      "sha256": "b30fb3fa634ac0a2829492c175b8703d61245ba4147875cf3776471f6a3d10e7"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs",
+      "size": 6284,
+      "sha256": "385a1329ff6eacacc96ed81527d73b4cd25c20eff0c454b6611ce5f6320b9c44"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs",
+      "size": 11884,
+      "sha256": "9be342a4cabded390f606296f3d04efbd0c733e9e8e951af115c9ff43f647e33"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs",
+      "size": 8036,
+      "sha256": "de0fd0342db865573caf5bc39715404dba8e667a95d769961a9fb279dfd39d5b"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionSampleView.xaml",
+      "size": 65563,
+      "sha256": "62c64bfcc68ce19c3f952505a74d96b91f455ddc5c1330d4f1a0ebef548c052c"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "size": 82020,
+      "sha256": "5619eea2e9a9dcbdec98ed95efa516e3a32857408dc22fe81251b1ab7ccc05b0"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionScatterControl.cs",
+      "size": 31920,
+      "sha256": "b235410900c61e3361ecd10ca5804c636a2a4a1c2aef270980c10c72630b4655"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionUiContract.cs",
+      "size": 20387,
+      "sha256": "83b406cdd865e14cc841844129a097f7860533d53c0c7f6dfd264108f456b34b"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionView.xaml",
+      "size": 58654,
+      "sha256": "9cd7fb588f73b61e05d1a00b5a69c4bb9aaab161198fc1b419b38893656b71a6"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionView.xaml.cs",
+      "size": 101245,
+      "sha256": "52be416cb1f654c0cb1957a73e584282166f11d230e5ae98baab2a210c065509"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualMofStageView.xaml",
+      "size": 11567,
+      "sha256": "2574cdc6a4a11ddbd836b57bedb126d2d4c4873e1656108c08378aaa6da5953c"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualMofStageView.xaml.cs",
+      "size": 188,
+      "sha256": "a0ddb6f18fc139638e1f9d2feb4d4b7ed07bdf12af68a834e6f123b8aa91d9b8"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualMofView.xaml",
+      "size": 14367,
+      "sha256": "3ce1d7a4d3281ddf5c8ddfa08ec963db4290071a52dd74af6c321098d25c2fc5"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualMofView.xaml.cs",
+      "size": 5646,
+      "sha256": "8dca38d642205125b987195e1b7797628ad8406001ce494af68bf55f743d69e1"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualPowerMeasureView.xaml",
+      "size": 23387,
+      "sha256": "166fe76a3ae11df7e528e56d7aab66e56cdc745a0224350e7c8f72b40947dd22"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualPowerMeasureView.xaml.cs",
+      "size": 2302,
+      "sha256": "df6f5ea261a763f08f0b7ad8e614a52a38d078be2ec4e93404c38082c96ca7b5"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualPowerStageView.xaml",
+      "size": 14324,
+      "sha256": "5aa3f6b52d2641f21ed1116201833ad91216c30e4f74f9eb2fbe41bb82c2060b"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualPowerStageView.xaml.cs",
+      "size": 4272,
+      "sha256": "9e448e7e3ffacf4ad1ef776fae61f375601b38828f1c4e59694386aa0aa2e452"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualView.xaml",
+      "size": 138062,
+      "sha256": "ce237a0716f513dee533310abdaf2a7cedec9a58e286e7a10c261bef8267f8c0"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualView.xaml.cs",
+      "size": 6181,
+      "sha256": "ab605fcdeeab4496960f7bad74eec9a3fe5c5dc60dcd24b36a6cb262d6ad2636"
+    },
+    {
+      "path": "Drilling.UI/Views/CMonitorLogViewerView.xaml",
+      "size": 8554,
+      "sha256": "10498162e6480c878e2b8a0969170faabfdc6b6fc5419bde8b73276ed66f5581"
+    },
+    {
+      "path": "Drilling.UI/Views/CMonitorLogViewerView.xaml.cs",
+      "size": 1489,
+      "sha256": "e1096238698282a8761bea6faa05dce66d1728abe81ffbb1573c716730538094"
+    },
+    {
+      "path": "Drilling.UI/Views/CMonitorView.xaml",
+      "size": 287249,
+      "sha256": "b635bb6a97f1f0f3afaf5518ff86bb23ec3d562a997ec640ddc940f921011d0c"
+    },
+    {
+      "path": "Drilling.UI/Views/CMonitorView.xaml.cs",
+      "size": 19006,
+      "sha256": "3d30db4b5ffd9fcaa554a84e2c0c7b6cb47fc823ac952e45e01a95392036a045"
+    },
+    {
+      "path": "Drilling.UI/Views/CPicoMotorMonitorView.xaml",
+      "size": 58158,
+      "sha256": "1d757532f556e72828c082d869aa3231926671bebe787342c5796c4b4e4a968d"
+    },
+    {
+      "path": "Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs",
+      "size": 4880,
+      "sha256": "71b53c57cc61b41bc390045668d7c3d12d15ea7db282c75749b741836d516ca0"
+    },
+    {
+      "path": "Drilling.UI/Views/CPmView.xaml",
+      "size": 28296,
+      "sha256": "b7f5b808e06c03a319f3cb68003227d75d450a7342dc56af28bcd0a826db8183"
+    },
+    {
+      "path": "Drilling.UI/Views/CPmView.xaml.cs",
+      "size": 1925,
+      "sha256": "2bc4898263b350dd75b8a7510b2377d23112ee311aab33838794268788959dbd"
+    },
+    {
+      "path": "Drilling.UI/Views/CRecipeView.xaml",
+      "size": 141094,
+      "sha256": "4720ea0f6ed74638db8b01f3ed5e35b575fb748dbb92809436c4fe76a13fbded"
+    },
+    {
+      "path": "Drilling.UI/Views/CRecipeView.xaml.cs",
+      "size": 20953,
+      "sha256": "c3d27bc81b7f9cdd0b8dd2bad10ef87e51ba22c93e2f192c6897b746e8fe704d"
+    },
+    {
+      "path": "Drilling.UI/Views/CRecipeZeroDefenceView.xaml",
+      "size": 15948,
+      "sha256": "b84943075a7eacf71b08226cc94113c216b79999d94646ac1e6aa29c80408a64"
+    },
+    {
+      "path": "Drilling.UI/Views/CRecipeZeroDefenceView.xaml.cs",
+      "size": 194,
+      "sha256": "aeeb1c060a89e8d5c90c7e951ad4bb85dd15e856075bcb9e1a95648caa8ee0fe"
+    },
+    {
+      "path": "Drilling.UI/Views/CReviewCameraOverlay.xaml",
+      "size": 1117,
+      "sha256": "5c5902728de0b9e738bd8a9e61302eec2eaa5b8787a15e682035de42913348dd"
+    },
+    {
+      "path": "Drilling.UI/Views/CReviewCameraOverlay.xaml.cs",
+      "size": 2676,
+      "sha256": "fdcc6ef6ce98cd9baef58348be383b0567a0bb398d911cc4383f342184ac7c26"
+    },
+    {
+      "path": "Drilling.UI/Views/CReviewDataView.xaml",
+      "size": 116418,
+      "sha256": "f8e18084f8df71fcbaac42026fcd20249576eaee7bcbfe4791bedd663f5b6b57"
+    },
+    {
+      "path": "Drilling.UI/Views/CReviewDataView.xaml.cs",
+      "size": 13846,
+      "sha256": "cda913ec08362b88f72e77af2cf827694ff81e3c0de244ab4ef70b87e457653a"
+    },
+    {
+      "path": "Drilling.UI/Views/CReviewShotMapControl.cs",
+      "size": 13031,
+      "sha256": "4b948d74cec87fc29244a8bbec94452a92aa3b70e04a1f1ea6b59876d3bd1223"
+    },
+    {
+      "path": "Drilling.UI/Views/CReviewView.xaml",
+      "size": 156775,
+      "sha256": "e70b6e2185f541ed47c0bef7926c2103936469ab6c41a475399e76b4b0880ded"
+    },
+    {
+      "path": "Drilling.UI/Views/CReviewView.xaml.cs",
+      "size": 4849,
+      "sha256": "0ab06bd9f08351e557d249886da47b070add6ee80358b08fb7ef3da76da0268d"
+    },
+    {
+      "path": "Drilling.UI/Views/CSettingView.xaml",
+      "size": 67613,
+      "sha256": "3aff95b275242a3eb9d9ad6ddc13ae722dece972ec5c14a094f2bfcca80fb2a1"
+    },
+    {
+      "path": "Drilling.UI/Views/CSettingView.xaml.cs",
+      "size": 4594,
+      "sha256": "41315a13e21fdd45679d75223bb422d2aff28a4eee55c2dfa7b21f617d5cbf91"
+    },
+    {
+      "path": "Drilling.UI/Views/CSimpleCorrectionView.xaml",
+      "size": 41600,
+      "sha256": "5425655e3db541303168239d60bba5ccd9536438b10d2687c731600d3231700a"
+    },
+    {
+      "path": "Drilling.UI/Views/CSimpleCorrectionView.xaml.cs",
+      "size": 2910,
+      "sha256": "629ffaf17c54a3f3da2799dae7fb55b0777a5f289b473105d7146dc062b7da86"
+    },
+    {
+      "path": "Drilling.sln",
+      "size": 1996,
+      "sha256": "a79624000a1bd9dc4ecda455a34113e614892c277dc962d42a6c212ea2a7b79e"
+    },
+    {
+      "path": "NuGet.config",
+      "size": 198,
+      "sha256": "f32d4e86d4b93bea9949bff6f47095a25796bcd622019f83bf88fbe5648347fa"
+    },
+    {
+      "path": "docs/ManualInspection/BULK_FINAL_CONSISTENCY_11.24.6.md",
+      "size": 6061,
+      "sha256": "57f3374e3ecf44c27b8a54cd574b4590ee4e4be945bb7c397261df1c0bbf04f3"
+    },
+    {
+      "path": "docs/ManualInspection/BULK_HISTORY_11.23.0.md",
+      "size": 7520,
+      "sha256": "4a3f5e1f148a6a83407f9eaadaa3802dbb32f4993b6912d7b0a1113c3a3e48e7"
+    },
+    {
+      "path": "docs/ManualInspection/CELL_CLICK_OFFSET_SYNC_11.23.1.md",
+      "size": 4718,
+      "sha256": "a2c1addae62fa6c751d9270b2e917cdc287f9a7254e5261f4ad585ced94dec1b"
+    },
+    {
+      "path": "docs/ManualInspection/CELL_CSV_WORKFLOW_11.24.7.md",
+      "size": 6395,
+      "sha256": "8661681a0ffcccaf3f6adde13ba801a68bf5cbbcea830039bcb05267f1d5b45f"
+    },
+    {
+      "path": "docs/ManualInspection/EXISTING_FINAL_CSV_11.24.4.md",
+      "size": 7032,
+      "sha256": "06a25828710e27ce23cec45e401753df2e240f7c790075a8bd6fe117ace62776"
+    },
+    {
+      "path": "docs/ManualInspection/FINAL_REVIEW_OFFSET_11.24.3.md",
+      "size": 11159,
+      "sha256": "70a800f0c0fa0001fc8ab6c4a9edea20e0f36e2ad9eb8601c4a115fd9a7867a6"
+    },
+    {
+      "path": "docs/ManualInspection/FIRST_LOAD_PANELS_11.24.1.md",
+      "size": 6851,
+      "sha256": "adaf16f7b216fc225a1e7af7faa1b6219551627775cfb0bd320796870cdfe9ea"
+    },
+    {
+      "path": "docs/ManualInspection/INCREMENTAL_OVERWRITE_FIX_11.24.10.md",
+      "size": 2868,
+      "sha256": "5034395ce15e3221a39fc7f7f0ee03b4fb3769963056165252ef4cf72f49524c"
+    },
+    {
+      "path": "docs/ManualInspection/MASTER_INTEGRATION_11.24.2.md",
+      "size": 6820,
+      "sha256": "4349f5585cc393ebe009d5f8e1fe4747488e24a2fe2c0338f111623d6f81a0c4"
+    },
+    {
+      "path": "docs/ManualInspection/MEASUREMENT_WORKFLOW_11.21.2.md",
+      "size": 7338,
+      "sha256": "798b8a647375936bf4e54f8e196aaf76fcd08ffdb541f09c810bd26d3ef666a9"
+    },
+    {
+      "path": "docs/ManualInspection/OFFSET_WORKFLOW_11.21.1.md",
+      "size": 6272,
+      "sha256": "32e48d81109f8004deff30d4ccf4733ba971b5d109ef779f749f8ef5d9508808"
+    },
+    {
+      "path": "docs/ManualInspection/PERFORMANCE_11.25.0.md",
+      "size": 5280,
+      "sha256": "84c3db1bc0fd6cb1e2aad89e3fff05b1ac2d01cddf4316fc4318205831697d55"
+    },
+    {
+      "path": "docs/ManualInspection/README.md",
+      "size": 4216,
+      "sha256": "1cb093095d72790f7bd5e3eaf0fb653c51c60539505bb462cb9708e858635768"
+    },
+    {
+      "path": "docs/ManualInspection/REFRESH_LOCATE_CELLS_11.25.1.md",
+      "size": 6535,
+      "sha256": "1073e94617e54b56b65417618712def8ed66ac153bb41ab7e48ec3c6afbe13b5"
+    },
+    {
+      "path": "docs/ManualInspection/REPLACEMENT_WORKFLOW_11.24.8.md",
+      "size": 10551,
+      "sha256": "c68cbed55e4670672ee919a7d0bb5c213696d2cc7eb95d821f8f962900468d24"
+    },
+    {
+      "path": "docs/ManualInspection/REPRESENTATIVE_APPLY_11.24.5.md",
+      "size": 5574,
+      "sha256": "7dcc9c0255a51d44ae9ad33320a1ad71aa978ef059e88ff402cff7af3ca8d348"
+    },
+    {
+      "path": "docs/ManualInspection/RETRY_VISIBILITY_11.24.0.md",
+      "size": 6650,
+      "sha256": "c34da7ffdda79d54b7a781a8804c01ee567c8ac384b038c84b0068067b76d9bf"
+    },
+    {
+      "path": "docs/ManualInspection/Reference/A3_Review_Workspace.html",
+      "size": 183823,
+      "sha256": "cd894c17941fb6340ae97eb85f438aa0592073d8666f06c247562cc37bfd6e91"
+    },
+    {
+      "path": "docs/ManualInspection/STANDARD_SELECTION_REFERENCE_11.23.2.md",
+      "size": 5383,
+      "sha256": "9bf75b9767c1612d9750308b5206c4e53ee2118a0bbde3cb6be945c6b61c9a19"
+    },
+    {
+      "path": "docs/ManualInspection/history/validation-301ff17.json",
+      "size": 10357,
+      "sha256": "303c99381969b29b09f2a4ada817d97b4a72e2137185bfecad4fd01834d11c5d"
+    },
+    {
+      "path": "docs/ManualInspection/history/validation-367a727.json",
+      "size": 27681,
+      "sha256": "37ae64e8270250535789190a099abf970d59cfc6b73da657e14d028b77709998"
+    },
+    {
+      "path": "docs/ManualInspection/history/validation-3a2526d.json",
+      "size": 10179,
+      "sha256": "75cf30b116504d77f7b5c737378bdc24e662ea056b5b6d684080e4408ede90fb"
+    },
+    {
+      "path": "docs/ManualInspection/history/validation-50f02b0.json",
+      "size": 22167,
+      "sha256": "6060307e8e31e8264709ebfc9a417880351a97fe7b61eab01db76f4b5679dad0"
+    },
+    {
+      "path": "docs/ManualInspection/history/validation-61578db.json",
+      "size": 24837,
+      "sha256": "4f4676391e44afe7f381caccc2d79776d640e8c63d7b8f79e41c7929555d52c4"
+    },
+    {
+      "path": "docs/ManualInspection/history/validation-7de760c.json",
+      "size": 11908,
+      "sha256": "803c6f160ad5a63461fe2a0eb67938dd227731e25d32641ee7352cd804f8853d"
+    },
+    {
+      "path": "docs/ManualInspection/history/validation-89e92a0.json",
+      "size": 8668,
+      "sha256": "77bf781f2a4b52b9c63a0e456d67bc1667567bb9a0d6dcde840da889bda2e490"
+    },
+    {
+      "path": "docs/ManualInspection/history/validation-b9659de.json",
+      "size": 11794,
+      "sha256": "22152672e0e8145ee53539b578f290469f02636da816841605f7a5f477bafa76"
+    },
+    {
+      "path": "docs/ManualInspection/history/validation-c0a1695.json",
+      "size": 10799,
+      "sha256": "0feb9b46fa2c149293b293f6dc13d8e1138b509f5fd9210fcae2ae513f2486f0"
+    },
+    {
+      "path": "docs/ManualInspection/history/validation-d9c2779.json",
+      "size": 24982,
+      "sha256": "06f80585ab9992a30187643e3fe6a5cf02f374b119519839b033aaa35b4c1977"
+    },
+    {
+      "path": "docs/ManualInspection/history/validation-fb869de.json",
+      "size": 11273,
+      "sha256": "90543d4a15883ad1f546ef14d60403db5275e4f538ace31a3cbb5a3b84415f5f"
+    },
+    {
+      "path": "docs/ManualInspection/images/bulk-11.23.0-dark.png",
+      "size": 126126,
+      "sha256": "7ce46831900d758b6f06491924e5894d78905f9e46ad8539e04b18c1e76a93b7"
+    },
+    {
+      "path": "docs/ManualInspection/images/bulk-11.23.0-empty-light.png",
+      "size": 144169,
+      "sha256": "e5838d2b2eb6f53ae5f0357f966f4577eccae479d7cc99f1f7d2e6fb846200bc"
+    },
+    {
+      "path": "docs/ManualInspection/images/bulk-11.23.0-history-dark.png",
+      "size": 147480,
+      "sha256": "26fc37be2a69f2bd9935d3168e85bb7a41f050a048fed54bd9ad39bbc5b7fdcd"
+    },
+    {
+      "path": "docs/ManualInspection/images/bulk-11.23.0-light.png",
+      "size": 115455,
+      "sha256": "2deaa6b2d6d8379237d25a4a46254ba9fae72752a3f95593b51d4a1c77594030"
+    },
+    {
+      "path": "docs/ManualInspection/images/cell-overview-dark.png",
+      "size": 78220,
+      "sha256": "529d1b9fc4a895287bd4fc753e78454a92205b58077fcc82e1d949f513ffbe13"
+    },
+    {
+      "path": "docs/ManualInspection/images/cell-overview-light.png",
+      "size": 42615,
+      "sha256": "92030cddcbf6622140e361bbf10def438dfc33f48dc692a73e4aee5b8c1e7ca2"
+    },
+    {
+      "path": "docs/ManualInspection/images/cell-scatter-light.png",
+      "size": 78733,
+      "sha256": "b710eb163d03ea7af1fe045fc4f11e18420533d39bdb71f478cf32c05cca73b3"
+    },
+    {
+      "path": "docs/ManualInspection/images/compact.png",
+      "size": 80116,
+      "sha256": "10c2503c9f94ad1138de5f6f3ff2cb95a79b5919bc3afa4ff7b7b88f0e8ebf2f"
+    },
+    {
+      "path": "docs/ManualInspection/images/dark.png",
+      "size": 153513,
+      "sha256": "ee512904874db97831ee36b881b63e8944f13eb4b387fd2eb98e1d476a1e1ccc"
+    },
+    {
+      "path": "docs/ManualInspection/images/light.png",
+      "size": 147791,
+      "sha256": "4b2188696243d9b728645023be433f6fa3ef8f79b65701a7bf70c2ecaf02f234"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.23.1-overview-dark.png",
+      "size": 44530,
+      "sha256": "55168f4c3fada219e2e63d77bfca3961511b74c409bc5e5f8e5f103a004461f1"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.23.1-selected-light.png",
+      "size": 116572,
+      "sha256": "7400a59d0eeb27425d429e2a37f5d71af664e2e674cd9607dd60971add8887bb"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.23.2-48cells-light.png",
+      "size": 36590,
+      "sha256": "8d7e61145a1d2463d978fd3e7d5b145cd34ac29b9527c9f0b9a2b3fe6da9e819"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.23.2-overview-dark.png",
+      "size": 45043,
+      "sha256": "66074ebbd0963d071d3a211031293ec7c7cf0efe9c23c1e01fcaec4c273cdae2"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.23.2-reference-dark.png",
+      "size": 101794,
+      "sha256": "f374a51f59bb54d0d3250a3fed8507e18609356aa97e3ed5dd181aafe6071f88"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.0-48cells-light.png",
+      "size": 29644,
+      "sha256": "a17274ded11a4dfdf889e1352abea87631efb226e27814d16e8cf9ee9233acf0"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.0-blink-off-dark.png",
+      "size": 12746,
+      "sha256": "ccc673a3fa282eed853e9d2c93dc4b96d71e4cd7a90752f0433f10ee2c5e63c7"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.0-blink-on-dark.png",
+      "size": 12734,
+      "sha256": "b44720276e2a46cafdbd8e4c8d4bc2529004a1f649ccc534496680dc480c853e"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.1-level-settings-dark.png",
+      "size": 90537,
+      "sha256": "01531e031b60a0f0a75ba3e289125935b5e1dbc3b0e1b697768f261d63d5c864"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.1-notebook-dark.png",
+      "size": 95765,
+      "sha256": "2ea56b7a4b88b41acf9c01fdf14b16501dd769fdd63e261dba1717c758f51e0e"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.1-scatter-correction-dark.png",
+      "size": 99243,
+      "sha256": "9d3b31380f86f66b9d57ea8fe5c0b66942e843abdbd41a1d4c82ecc2ffb66708"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.2-notebook-dark.png",
+      "size": 95765,
+      "sha256": "2ea56b7a4b88b41acf9c01fdf14b16501dd769fdd63e261dba1717c758f51e0e"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.2-wide-light.png",
+      "size": 101607,
+      "sha256": "398b12e9c7fe5d1a09f31bed98f0ea33e7c9efb57947ddeb6efa78584f43560a"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.3-final-dark.png",
+      "size": 80723,
+      "sha256": "56db80cf28190960530f6675268f1c016651be312b9cba592b08bc5760700715"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.3-final-light.png",
+      "size": 88713,
+      "sha256": "1d7d5fc7097e0592714887e1e032d1995ec1c6cca39d93d01fd1f4cb4c74733d"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.4-existing-csv-notebook-dark.png",
+      "size": 76834,
+      "sha256": "27209288d4d0d759f0e5642c7002e9df72166dfcd3e5c00fbd4db10c3284e5fb"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.4-existing-csv-wide-light.png",
+      "size": 85680,
+      "sha256": "0f726c0645f775877766f3d286a206c996d894ddbe30c30913cb85fc95fb1862"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.5-manual-final-only-light.png",
+      "size": 76209,
+      "sha256": "6f9553ec57c604fb7d2a5b9f59ac8ab2019bc9a25d409c6c282face2ddfda816"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.5-manual-keypad-light.png",
+      "size": 18588,
+      "sha256": "1f49f50373c617fafbd812da700b832a1427ffd79de933bfdff8fce2ad27da2f"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.5-representative-confirm-dark.png",
+      "size": 22198,
+      "sha256": "5ded34e1357d6ec6d6e8b959cf06037e379f3b950e387ca7e69adc6cbd92267f"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.6-bulk-final-notebook-dark.png",
+      "size": 57122,
+      "sha256": "58a726da05220a581a665082c2aede97b0f6bfde68ce1a9af9cfde192c1b5b92"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.6-bulk-final-wide-light.png",
+      "size": 57362,
+      "sha256": "ab124c151310e04fc8e04f260d046ff5f32ba0f686be774f1dfa089826f9547d"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.7-file-menu-dark.png",
+      "size": 4308,
+      "sha256": "087a71c594d18d5f6307ab5c9f6fc8a42c5ca74967547b237c4c7ae7f3118a19"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.7-file-menu-light.png",
+      "size": 3849,
+      "sha256": "6a21374ae10dc46aa470ba2a253f3e5b3134d64b28a8f8270c1c2ec588302ea3"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.8-replacement-dark.png",
+      "size": 66404,
+      "sha256": "92ac6d0620771f103380be574c14f18c46a5fbe6de45e88555d76263125ef20f"
+    },
+    {
+      "path": "docs/ManualInspection/images/manual-11.24.8-replacement-light.png",
+      "size": 63986,
+      "sha256": "caabe03efaa8ca161cf837d7271e1c23414aac6fd0da27b14fa0b806e1b24588"
+    },
+    {
+      "path": "docs/ManualInspection/images/map-first-dark.png",
+      "size": 93145,
+      "sha256": "d39130f7c50a39c02b7f2078d4aea95779895017a820e3df41e1c90ab75eac05"
+    },
+    {
+      "path": "docs/ManualInspection/images/map-first-inspector.png",
+      "size": 123361,
+      "sha256": "59c768892e9795f081d073b6e8f8e3b1cf6c03d81b7ac0dbac59cd77c80deb64"
+    },
+    {
+      "path": "docs/ManualInspection/images/map-first-light.png",
+      "size": 68622,
+      "sha256": "f81d14bd5f9b20ae30b0a725e529a74c52d4880bafa497ade816f878259b50fd"
+    },
+    {
+      "path": "docs/ManualInspection/images/map-first-work-info.png",
+      "size": 112562,
+      "sha256": "8a48b1d92e6fac45ce63743d763e3a824684c49eb11addb0cd79b1988a98138e"
+    },
+    {
+      "path": "docs/ManualInspection/images/measurement-11.21.2-dark.png",
+      "size": 90598,
+      "sha256": "3c77359fcdf900afe946e056f77912ef4e2037b5c4b7a3480a6853ae7518b3da"
+    },
+    {
+      "path": "docs/ManualInspection/images/measurement-11.21.2-expanded-dark.png",
+      "size": 158260,
+      "sha256": "09f763a7ac06a33bedb61d520e6e32e88404310c459a9e997176daa4bd9ed84f"
+    },
+    {
+      "path": "docs/ManualInspection/images/measurement-11.21.2-init-dark.png",
+      "size": 117809,
+      "sha256": "6a87d2115dd69b483f2bf7b93d807623579665e90d21326088b21a5cc7a9607d"
+    },
+    {
+      "path": "docs/ManualInspection/images/measurement-11.21.2-init-light.png",
+      "size": 115426,
+      "sha256": "e7a0481f2f83ba3ab80396d66a28d7fb7461041944fad1e5085b07334210aa51"
+    },
+    {
+      "path": "docs/ManualInspection/images/measurement-11.21.2-light.png",
+      "size": 64986,
+      "sha256": "cf6b6fd31876c9f04c41bd3193970ffd75bbaa850d19399f1e790af0fa9eb86d"
+    },
+    {
+      "path": "docs/ManualInspection/images/offset-11.21.1-init-dark.png",
+      "size": 119897,
+      "sha256": "449dfe01974da958f6a10de37895e7280a562c95941ae30bbc286ba8b3192fb1"
+    },
+    {
+      "path": "docs/ManualInspection/images/offset-11.21.1-init-light.png",
+      "size": 109909,
+      "sha256": "e528427679e6fa4378942f7f1c4d234c27fe59d87ca14cf769c01c1bcc7ad3af"
+    },
+    {
+      "path": "docs/ManualInspection/images/offset-11.21.1-scatter-dark.png",
+      "size": 94812,
+      "sha256": "876c672eb9714e46b66b40f0f0ddbce99b7c44563b85416bf5314aee31554a3e"
+    },
+    {
+      "path": "docs/ManualInspection/images/offset-11.21.1-scatter-light.png",
+      "size": 89378,
+      "sha256": "d0da07f0e852eacd839a066a6c6c5e57a0f2c401818231c172624244871db4db"
+    },
+    {
+      "path": "docs/ManualInspection/images/scatter-auto-small.png",
+      "size": 15110,
+      "sha256": "8910be03c7d998419069c06ce7f529fc1dc6a537497c1314d72004010b63fee3"
+    },
+    {
+      "path": "docs/ManualInspection/images/visual-compact-dark.png",
+      "size": 84928,
+      "sha256": "983a72b2ce84cc8cbfb98ade98b727f6fa03a360dd7723e83c659dd0a10ed6d3"
+    },
+    {
+      "path": "docs/ManualInspection/images/visual-context-dark.png",
+      "size": 7543,
+      "sha256": "b1a966ab426203633a90575588c221ebaf2f8a2f5051a223853ae640ceed28c3"
+    },
+    {
+      "path": "docs/ManualInspection/images/visual-dark.png",
+      "size": 160643,
+      "sha256": "febe41d803ff1264edc5b19684d8ebe4213c72a1cba73b533714bafb21d7c35b"
+    },
+    {
+      "path": "docs/ManualInspection/images/visual-light-scatter.png",
+      "size": 111026,
+      "sha256": "cd379e7a68bb9731d824b0fdc083f2894f02c1c88602d5a55dded82675f86172"
+    },
+    {
+      "path": "docs/ManualInspection/validation.json",
+      "size": 16781,
+      "sha256": "82d1bb12ee574865861cfcc22e2868e1856d64df53a273113ad2036c3f12cce4"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.1/backend-read.json",
+      "size": 12498,
+      "sha256": "f0fcd15b353878b5816a56f2d4ba3e900052eac4332b763df6125df4491fbd51"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.1/controller-production.json",
+      "size": 22423,
+      "sha256": "26b9e84811fb8bacc3987bafbbd804b60a721b3db899af1957d8b8110d10efe5"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.1/core-results.json",
+      "size": 20785,
+      "sha256": "2de8db3f6ef828b867395a01519e6c80779e24c641ab0a50f6735526cbd45e00"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.1/independent-review.json",
+      "size": 44138,
+      "sha256": "463f045de29e3a40f7376795754d594b8ab222aba26c702d7eb9fb0d0bd67e88"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.1/scope-results.json",
+      "size": 6911,
+      "sha256": "77fdbe1e842e1864e13ae7cbcc96492e5c0075fa89e3bc52da34cb8a144efbdf"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.1/ui-bulk-history-results.json",
+      "size": 7064,
+      "sha256": "66d1751b3dda596b4617f2900d5f195d3fd566d3e59f06ebcb670920a4cafdb7"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.1/ui-cell-overview-results.json",
+      "size": 21294,
+      "sha256": "a1aad2bf6ee958c6a06ffa09f6ce64b757d513da5ba6cbe33c8eced978f9025f"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.1/ui-coverage-compact-results.json",
+      "size": 11876,
+      "sha256": "6db925124c28fa24c712748a327e75c5061f9d7dd0beebbde1599fb861eeade0"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.1/ui-hardening-results.json",
+      "size": 4180,
+      "sha256": "f9e3a7e863253e2930e491a57e34dd062da5cc96098927171e70672065b40eda"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.1/ui-integration-impact-results.json",
+      "size": 2991,
+      "sha256": "8a746bd3016bbf7dc5c8ad9b5184be27b974d0386eaf5a23c8768a99d6186a13"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.1/ui-map-first-results.json",
+      "size": 14490,
+      "sha256": "431c37714a51b2d96631bd580082c5682a3bf64187ee8d182cd7fb856ff64e87"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.1/ui-measurement-workflow-results.json",
+      "size": 7832,
+      "sha256": "d66b68ce64eaf4728f73cdb59b4574bf11671383f66e7ce56bad6c345f48dc4a"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.1/ui-offset-init-results.json",
+      "size": 6093,
+      "sha256": "b75f5d854f8c489e87de6c3c25b30bebe76d46ddab688a0b4a57d003efa64c16"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.1/ui-results.json",
+      "size": 5652,
+      "sha256": "06cb3dee04c65e420e4ec757a0b58cda39a4d05f1c0eebd9b6e0edd1776a8c85"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.1/ui-sync-levels-results.json",
+      "size": 4564,
+      "sha256": "302f5b36b833b78b52a43f33799054e353f0f37dfaf9392e6766e3b3c817d79e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.1/ui-visual-usability-results.json",
+      "size": 17625,
+      "sha256": "a8d39a5251fef8ca2b076e3c4acfc3f263387b6402490c0333391069c8b2c26d"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/backend-read.json",
+      "size": 13159,
+      "sha256": "399395112392753608b48e242eae985e2723b3e67b2914113b7f09ffce4779b0"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/controller-production.json",
+      "size": 23381,
+      "sha256": "94021fd4c36d0a305de9d226aaeaba56ba23650aea1f0424cfd518a75d75ad39"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/core-results.json",
+      "size": 22977,
+      "sha256": "9377a083c5b050d7c4f55a02f07c3c89533b9c8d87fa019a3d05f086a3882311"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/peer-reference-review.json",
+      "size": 6178,
+      "sha256": "c056ff061dddb18271357f27bc6163388b1b95ad972f47ebf981f2c37b86a218"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/qa-round-1.json",
+      "size": 8803,
+      "sha256": "9cadeb2948aa60c5b032ea435c71fcb7050b24f88cac1a90b59376c779093371"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/qa-round-2.json",
+      "size": 10835,
+      "sha256": "bf959930aa9826cc0a0a0ba7ab1c3d1eef76d54df929161d8773231ab9db5b80"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/qa-round-3.json",
+      "size": 39423,
+      "sha256": "8cc7b18ce4ffd8e5ab3d34af4bc4f91433620e1ecffa886a63fcafed5fd7b726"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/scope-results.json",
+      "size": 7361,
+      "sha256": "f2a6d595ec4d0fa2ebed8e63c377c69ad097dd9c6e28aa737d5d9a219b2e040f"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/ui-bulk-history-results.json",
+      "size": 7064,
+      "sha256": "1bc76cd4d044e8ee698c7c5c4eea043f6f67977c5087d86bfd6c75d0ea796282"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/ui-cell-overview-results.json",
+      "size": 24852,
+      "sha256": "16482b83217278099c14b30dc3fdce590b6c09343507616fc2ec3338dd44fddb"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/ui-coverage-compact-results.json",
+      "size": 11898,
+      "sha256": "30cfe590c9acb8a3b140bf82445d45ecec38471e413bfa50a2973736dfbbb27c"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/ui-hardening-results.json",
+      "size": 4214,
+      "sha256": "86a90388a3b98a45807f732e481ff43faf3d6e23dd4c52ab53e2c3032b06e9ad"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/ui-integration-impact-results.json",
+      "size": 3013,
+      "sha256": "e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/ui-map-first-results.json",
+      "size": 14490,
+      "sha256": "a17fd7b18a2a5aa65ba7fe081751d88199ae39804d932f78e65d15a7dfaac87c"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/ui-measurement-workflow-results.json",
+      "size": 7832,
+      "sha256": "f2e8f5e68114adc58cf7fd5d641c797ef563aaeed4a85497194fea7fffc9a261"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/ui-offset-init-results.json",
+      "size": 6093,
+      "sha256": "e19ba554a9634b1d5a5209f58e190c110f7af86176e2cb9dc95fde40cd6259b2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/ui-representative-results.json",
+      "size": 7363,
+      "sha256": "6d5822d625cf79d39bce6f42ebf260bb94aabfce5b9ae37966b45fdc83ccd371"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/ui-results.json",
+      "size": 5682,
+      "sha256": "7e719327ffdfe96ed824a75bbcbf2a5c75a68610e3aa0294d11bb376f35e8f25"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/ui-sync-levels-results.json",
+      "size": 4564,
+      "sha256": "302f5b36b833b78b52a43f33799054e353f0f37dfaf9392e6766e3b3c817d79e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.23.2/ui-visual-usability-results.json",
+      "size": 17626,
+      "sha256": "d6b87dde62915a95890aa19698cd9a4611d47d5cb7bcd29cc9953bb9567baaa7"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/backend-read.json",
+      "size": 14347,
+      "sha256": "bdd457855f0fd89a44fe04f919dec15f50872cb86163f45c550dacb7bcc32238"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/controller-production.json",
+      "size": 25345,
+      "sha256": "85adcced925c42667bf55f9bdaed76114d48f56d0003f2ec43843a51e395928d"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/core-results.json",
+      "size": 24198,
+      "sha256": "1ddcc9295aee283e17427d70a4806d47d34a676fa98e5a9e33b4857c04d89f3f"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/map-rounds.md",
+      "size": 4308,
+      "sha256": "3ea4c1e80fc1fd9ba57770c48408fab35a6ac559e82bac7cc41e5a372d76203f"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/qa-round-1.json",
+      "size": 8399,
+      "sha256": "484c7e28a1305a0acee408a971e4edf0488281a9051d229c97d510d416ca127b"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/qa-round-2.json",
+      "size": 10000,
+      "sha256": "3cf97ddafaac6c1018c4fb1c708f565f4e89c8f7032509675efcdf9ffdad851b"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/qa-round-3.json",
+      "size": 44696,
+      "sha256": "2933e94680875e57884751a822ae54ba383a3faea1ae0f166f642bf6b95e7bb2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/retry-rounds.md",
+      "size": 3456,
+      "sha256": "5711b003821d203104d9282902c5a27bf715798acbae604a8f01ea9ae0b4bb24"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/scope-results.json",
+      "size": 7239,
+      "sha256": "1153fce3d1f19e16f0f8c37fb50dd6e10a0bccbc3d8ca9f2b0969cd455a73257"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/ui-bulk-history-results.json",
+      "size": 7064,
+      "sha256": "9996b680783510ee39c8d0ad82ffe8ebbd05f6560d141425aeb68b112e09f6bb"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/ui-cell-overview-results.json",
+      "size": 28533,
+      "sha256": "c902d6a18a71bfc0e2398aebbddc64428675eeaaabb5b01337c3d664f70e4ee2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/ui-coverage-compact-results.json",
+      "size": 11898,
+      "sha256": "30cfe590c9acb8a3b140bf82445d45ecec38471e413bfa50a2973736dfbbb27c"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/ui-hardening-results.json",
+      "size": 4214,
+      "sha256": "86a90388a3b98a45807f732e481ff43faf3d6e23dd4c52ab53e2c3032b06e9ad"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/ui-integration-impact-results.json",
+      "size": 3013,
+      "sha256": "e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/ui-map-first-results.json",
+      "size": 14489,
+      "sha256": "07368789aea5833811b3d3134e591c4720fca0084252ef0d02d25e6d0689da39"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/ui-measurement-workflow-results.json",
+      "size": 8575,
+      "sha256": "3302ac88f033f4c5a12aa0e62caa132938aa0e931115a7b45504e493c3b64ec6"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/ui-offset-init-results.json",
+      "size": 6093,
+      "sha256": "1c12d496b51fefa19243735683946d2fdd4ea7d984d6dac169a60137eab197ee"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/ui-representative-results.json",
+      "size": 7363,
+      "sha256": "9cf77df8f388a774fe49adf9faccac3c2c620be13e1d230a7a80f7e082135295"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/ui-results.json",
+      "size": 5681,
+      "sha256": "0b8e0c8f8f8725f0359bf9be3517039ec0e3bc9f46126d7f68a20c4135ec9455"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/ui-sync-levels-results.json",
+      "size": 4564,
+      "sha256": "302f5b36b833b78b52a43f33799054e353f0f37dfaf9392e6766e3b3c817d79e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.0/ui-visual-usability-results.json",
+      "size": 17625,
+      "sha256": "62dfe8e2a81f086ba7427cee7c198983137b87fd501125d44482de7d8d1d8ae8"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/backend-read.json",
+      "size": 14632,
+      "sha256": "d66fca933fca083b6535534ba7f34c17d682affe683bc84d773e36477052502a"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/controller-production.json",
+      "size": 27194,
+      "sha256": "807bd69717ffd2f69158fb6193984688253e5166a3a71368b642e4c064ca1dfd"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/core-results.json",
+      "size": 26169,
+      "sha256": "7b47f2a7b09014745451e46343c22462839ecffe18ab18b61a4cdaba7810d4f8"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/qa-round-1.json",
+      "size": 7994,
+      "sha256": "a995dc53f1f2e2eff1e129ccdacff42a49335eda9fa78571683b938a5c08d47e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/qa-round-2.json",
+      "size": 9621,
+      "sha256": "9da6964ef5981b3d091b22a76ff285e0f89747a3172c4071eed9aa4f8206644e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/qa-round-3.json",
+      "size": 46146,
+      "sha256": "9798c695794a3ea43d1afb82484f5d6c3360d24aa98158ef15744a012c3edc7b"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/scope-results.json",
+      "size": 7357,
+      "sha256": "984204bf6569444e23fef6c5b66ff4895798660e498ab73b525e688412b49e23"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/side-panel-rounds.md",
+      "size": 5105,
+      "sha256": "b35d17d97d270c04b9335337651c4009a3d0d3cf25ac44e33a5f452cda4ccde7"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/state-copy-rounds.md",
+      "size": 4257,
+      "sha256": "9c799c577ffab20b47d8abf3475912ca4119605f600de56330440528d044c2ef"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/ui-bulk-history-results.json",
+      "size": 7221,
+      "sha256": "4629acd58178632dbc514e97451bce7120bb992eeb56beb151022c89b524be0d"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/ui-cell-overview-results.json",
+      "size": 28524,
+      "sha256": "9f419a6e571bee5b7fcc1c7541b9b9df7f64790a2eff8bfa88561832e3201616"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/ui-coverage-compact-results.json",
+      "size": 11898,
+      "sha256": "4c223dfc7a1a34192625083d406310554cf33d71e3f215d58c4a8350cbc68a66"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/ui-hardening-results.json",
+      "size": 4214,
+      "sha256": "86a90388a3b98a45807f732e481ff43faf3d6e23dd4c52ab53e2c3032b06e9ad"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/ui-integration-impact-results.json",
+      "size": 3013,
+      "sha256": "e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/ui-map-first-results.json",
+      "size": 14533,
+      "sha256": "fc10ae0035213328fbc7de0f7b847f3017546ce12ac866a364f26a62b0a9373f"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/ui-measurement-workflow-results.json",
+      "size": 8478,
+      "sha256": "6d6e1486ea17e032127a5b1df31e5e4b0e73fd47fe4e5b250e06f30410e720f3"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/ui-offset-init-results.json",
+      "size": 6110,
+      "sha256": "0ff03ef1946d2fdbca078db7c49ba8c46c0c0df1d567d43686cfad7db72ffe27"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/ui-representative-results.json",
+      "size": 7914,
+      "sha256": "53b08adb7a7229c8f7febd9035406ab59a0ab3a67171de350700346cc66404c2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/ui-results.json",
+      "size": 5683,
+      "sha256": "7c9650b5a446f023fff21b9d61634c9f82c18b32a20410394ec6e91e866ec306"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/ui-side-panels-results.json",
+      "size": 14922,
+      "sha256": "d8520c4c659dbf095984f77853f69b71ed3238945461f01996272644f5cf7792"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/ui-sync-levels-results.json",
+      "size": 4564,
+      "sha256": "302f5b36b833b78b52a43f33799054e353f0f37dfaf9392e6766e3b3c817d79e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.1/ui-visual-usability-results.json",
+      "size": 17647,
+      "sha256": "b6649ebee0d2806536c6112b65b50af7810de3005738ec7b9387d7e2a472d406"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.10/backend-controller-review.json",
+      "size": 7495,
+      "sha256": "461dd41307874132d5b3d12451240163eac3fd40fb7403ab6698ec0e22c34505"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.10/backend-read.json",
+      "size": 25191,
+      "sha256": "8729e16b5b7de7e75c19963166d9bb6f28720bcfad28a185556e9075d1dc8ee9"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.10/controller-production.json",
+      "size": 37867,
+      "sha256": "7d9716c05bf614dcc99765eaea825d6fe165e1d5b0885bfc85f16f4b06009f0b"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.10/core-peer-review.json",
+      "size": 7246,
+      "sha256": "7e667b9c46cd3d9fbb0b87fd34c19dd013a5aaeeb25cf3c79c8bb0ce8b2e6623"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.10/core-results.json",
+      "size": 34822,
+      "sha256": "0acf80c77eab348f64510e43c7896c8309dabd02f41267a2731f12ed77717dcb"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.10/incremental-loop.json",
+      "size": 2227,
+      "sha256": "7b4e551e3c792b2254f56c42da58ac1debcdfdf0413e000ed5c922734dfdd600"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.10/legacy-serialization.json",
+      "size": 5934,
+      "sha256": "921961b1309d2e28b7fb36b428939ac67c13ecc8dbe8df1ee25dfb979e4225e0"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.10/root-integration-review.json",
+      "size": 9233,
+      "sha256": "2ff6304f687049b834e20262d3843d7734f9932454503c6f5de94cced6b5892b"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.10/scope-results.json",
+      "size": 11906,
+      "sha256": "acde95c2d37e64dcc6728fd4610e2a9eb8d2a80be6f188e3749567af4d7ae76b"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.10/ui-bulk-final-consistency-results.json",
+      "size": 10577,
+      "sha256": "5ea827c552c2cbe391b42efe6ff550ae400b7d33e4ba496188a32c62a11e15c7"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.10/ui-cell-csv-workflow-results.json",
+      "size": 5622,
+      "sha256": "9dc171f3a28fccc1d64b134722c2b08902f0aabcad1c372415e0b4424c4d0f06"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.10/ui-cross-review.json",
+      "size": 4510,
+      "sha256": "f809821c492dcac0a8e63ea7855539d9ca615b426cff63bbc49a0c1ce5df5412"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.10/ui-preservation-review.json",
+      "size": 58056,
+      "sha256": "5f47da14689bf3ee5bc9a41896cd9c1db4013c2dc4fbd67f9e9c4790bdc20a85"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.10/ui-replacement-workflow-results.json",
+      "size": 8326,
+      "sha256": "24fde8457c2b1b4ad19c03a0599d943cc7820dc879129b5eba0077c247fd4798"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.10/ui-summary.json",
+      "size": 9365,
+      "sha256": "4a6beae5dca2061dc01d7b02ab570b4c5de752b85272419b9d401499bad6bfa8"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/backend-read-before-master-smoke.json",
+      "size": 14632,
+      "sha256": "220bf3b632751c4ce7af16d1e311b791ff1c993756c546ddfd8b0d97a697db20"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/backend-read.json",
+      "size": 15188,
+      "sha256": "d93023128807d52ee71474685a5e318fcfa7454e61c53cbf3facacc31fd01041"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/bridge-writer.json",
+      "size": 4124,
+      "sha256": "f8c343ec6c890b66c14d779a32dff80ee9719abf5e959e584375e585a1302e1e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/controller-production.json",
+      "size": 27194,
+      "sha256": "84f49b199815f0f55518f42431c75eaaa7ea3d161ce4984a159246aa13d1acea"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/core-results.json",
+      "size": 26169,
+      "sha256": "38dafcbd9e27258874cedcf13d0b340824f77a8504d6d0a010a0eebae226e49f"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/external-results.json",
+      "size": 5660,
+      "sha256": "d79c7da39928c429c7fd5c59f15b5feb1c1f34cfc26abe9080d8e038a8250ecd"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/qa-round-1.json",
+      "size": 10058,
+      "sha256": "02848066e884dfa38f3a8305bfb793f62bba5a9bb7870d99e12e4fe24160be55"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/qa-round-2.json",
+      "size": 20678,
+      "sha256": "e7a89fd58b19c84eef323f83d1de73f6cbe437c9bbd3f238c8fa89eb30f265b9"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/qa-round-3.json",
+      "size": 55508,
+      "sha256": "9274136e4a1d4b873a992a8c0c45a3a29e13018f63022dbee1ef47a5ec91fa9a"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/scope-results.json",
+      "size": 27107,
+      "sha256": "3e91376a86a04fa0b31c5b89fff762c7fc9ee12b8933015d26e6333f2982d93f"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/ui-bulk-history-results.json",
+      "size": 7221,
+      "sha256": "af5cc5e3dc60459765249c92785498a3b0f4a6d657c1c69268c6ad3abcd14505"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/ui-cell-overview-results.json",
+      "size": 28524,
+      "sha256": "3a7da68e880b5c611f089f969a6d551a5f7eec0a1624fb39111df60383fb8cb2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/ui-coverage-compact-results.json",
+      "size": 11898,
+      "sha256": "4c223dfc7a1a34192625083d406310554cf33d71e3f215d58c4a8350cbc68a66"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/ui-hardening-results.json",
+      "size": 4214,
+      "sha256": "86a90388a3b98a45807f732e481ff43faf3d6e23dd4c52ab53e2c3032b06e9ad"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/ui-integration-impact-results.json",
+      "size": 3013,
+      "sha256": "e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/ui-integration-summary.json",
+      "size": 8855,
+      "sha256": "5f6533ffd359d5628b1849bb579718ae30aee279c232803b6202bfd9ee43688d"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/ui-map-first-results.json",
+      "size": 14533,
+      "sha256": "3fd2305d743ec43ab2142d8fbdcbe81a437bef153cd9076686e5fabe1b1d703a"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/ui-measurement-workflow-results.json",
+      "size": 8478,
+      "sha256": "ea0fffc725ea019b90514b63ccd2cadf0133a5898ab11d7504d1d35dd86de231"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/ui-offset-init-results.json",
+      "size": 6110,
+      "sha256": "2046576798bc4ca8ec8e14fc7dab7e671926ab2819f250cad3fb17d70f54fddf"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/ui-representative-results.json",
+      "size": 7914,
+      "sha256": "5e34764b5386b9155d0f1522c7b5b9fe6d787d48c9a0bb63f2687122018933a8"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/ui-results.json",
+      "size": 5682,
+      "sha256": "241a90f8c627ce1677e56e113a4bd25a6f714c3804be6f2727ac66bb42b88d24"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/ui-side-panels-results.json",
+      "size": 14922,
+      "sha256": "04e2e822a73b5e15906ff64c4689aa9ffa4277160980a943c972d3173c07612c"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/ui-sync-levels-results.json",
+      "size": 4564,
+      "sha256": "302f5b36b833b78b52a43f33799054e353f0f37dfaf9392e6766e3b3c817d79e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.2/ui-visual-usability-results.json",
+      "size": 17647,
+      "sha256": "4e762a2b63364239506cc958e5446e6ad2f24f0571aca972de821f50beba27bb"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/backend-read.json",
+      "size": 17716,
+      "sha256": "9290d5053f1c86ccc8060a09f1aa3f48fa29a839f4d57c8af0794533cbeb92df"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/bridge-writer.json",
+      "size": 4124,
+      "sha256": "f8c343ec6c890b66c14d779a32dff80ee9719abf5e959e584375e585a1302e1e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/controller-production.json",
+      "size": 29757,
+      "sha256": "863878321d35908cb6734efc08ef321c13d0f8ce004b7d7a1da8735de4026f5a"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/core-results.json",
+      "size": 26169,
+      "sha256": "f8572a4c3365aa9b213420a86f6896478afcea4868e2ad5258ad5f052b7d64d2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/external-results.json",
+      "size": 5660,
+      "sha256": "4bdd9618450b70819e89dc54edef589faf3434b7b1cda4ed4329989546508806"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/parity-baseline-diagnostic.json",
+      "size": 175687,
+      "sha256": "fb62e129b2a389c82dd4bb9ffb335d4215e467ea9859fa91402d20915332b41e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/parity-fixed-diagnostic.json",
+      "size": 175648,
+      "sha256": "c1051cc5db5549f7942c421ad2e7d73c238924e9ccb6c579020aa4e4c0807302"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/qa-round-1.json",
+      "size": 6269,
+      "sha256": "7f02bf2e223a385b7cb62f5263e93c90dfa784ff682f3fd13ca200bdbbe5c69c"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/qa-round-2.json",
+      "size": 23580,
+      "sha256": "ac4b9d202c2ece353caedfcf06b6adcd2debecf49807f721ec5199f828331612"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/qa-round-3.json",
+      "size": 48227,
+      "sha256": "bf5b15601939220fcc46fbfe0cb32183b2b4e273f5771427c4c4af9d31ce94a2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/scope-results.json",
+      "size": 9846,
+      "sha256": "8e4668ffe5895c541d41d50f49bd8767046c120feb135f6c992a2a9601afe78c"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/ui-bulk-history-results.json",
+      "size": 7221,
+      "sha256": "10c9341094dd947b1166c6adb413161f4ed7e545e4888164861f0a356e37b703"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/ui-cell-overview-results.json",
+      "size": 28524,
+      "sha256": "f81e876455573d47b0cf7046ffa61f33ba1cda85a105a6fd020539e4f5cd38a8"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/ui-coverage-compact-results.json",
+      "size": 11898,
+      "sha256": "4c223dfc7a1a34192625083d406310554cf33d71e3f215d58c4a8350cbc68a66"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/ui-final-offsets-results.json",
+      "size": 6245,
+      "sha256": "9b0e03e1a1dce8bf19630cd4b5e07ca0e45403990ba9f7d92fc5367d8d90478d"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/ui-hardening-results.json",
+      "size": 4214,
+      "sha256": "86a90388a3b98a45807f732e481ff43faf3d6e23dd4c52ab53e2c3032b06e9ad"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/ui-integration-impact-results.json",
+      "size": 3013,
+      "sha256": "e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/ui-map-first-results.json",
+      "size": 14533,
+      "sha256": "547c1b45dfbeca203f2af9bd9be074dafe3d4a8c5e1c37755056b51934aab058"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/ui-measurement-workflow-results.json",
+      "size": 8478,
+      "sha256": "08b206815b67164596f47adf80aadc2b7b7fee2cd9355211bf81849d33f296b0"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/ui-offset-init-results.json",
+      "size": 6110,
+      "sha256": "2f9e476a78bc9b7308e087f2f64c017ed026b07d15380f0213b0f6529955bf7f"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/ui-representative-results.json",
+      "size": 7914,
+      "sha256": "a496f8f448ece94eb0b8d41a488c8a99e58f5a25643b64de5d88009f137404be"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/ui-results.json",
+      "size": 5682,
+      "sha256": "b8e8303515c691a2c39050c3984674a509c1394f7e6f81f4c31f8b2af16c19ca"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/ui-side-panels-results.json",
+      "size": 14922,
+      "sha256": "388666c1188a495336963637b824eff198c87868595e90a9ed8f376cfa8c129d"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/ui-summary.json",
+      "size": 8424,
+      "sha256": "72b081b8e38a1e6f44deaca800b2746fabf490ee0e9f7a8f1e3fdda872dafbd6"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/ui-sync-levels-results.json",
+      "size": 4577,
+      "sha256": "dae3b9ea8a640ce09471585d653ae62460904acd71af78c8786df14d5ed53771"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.3/ui-visual-usability-results.json",
+      "size": 17647,
+      "sha256": "b7c970e82df168d3a8fe6a4dbb77ae9c269ff64712498d39d49ee114551d77f3"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/backend-read.json",
+      "size": 17716,
+      "sha256": "be1dcf85622a273e18b6eb6e1d84100f24ccf75c95998a058fa6c4f52061a234"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/bridge-writer.json",
+      "size": 4124,
+      "sha256": "f8c343ec6c890b66c14d779a32dff80ee9719abf5e959e584375e585a1302e1e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/controller-production.json",
+      "size": 31720,
+      "sha256": "f26a087fb1376ce58097a8e36c22ad033ccc725bb7d497549e008891e91fc7b0"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/core-results.json",
+      "size": 27747,
+      "sha256": "b011cb5d129fd49f3bc5d7447cc22dd745a6442d69ad2d939153ea1c84e95d7e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/existing-csv-summary.json",
+      "size": 938,
+      "sha256": "b7e97a340c87dcfd8c0ec67d4c6ae353ac7459879c851c5b3ba63bd741167350"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/external-results.json",
+      "size": 5660,
+      "sha256": "c6d57880901e979376b7d035c1f50fdf6bf2ff46857500c0df3fb0ff5e2d30f9"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/qa-round-1.json",
+      "size": 6997,
+      "sha256": "86198459ca25b9bf7c33691c5f0ddef6b80e194da99f4c0c1f9ff15387924065"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/qa-round-2.json",
+      "size": 7509,
+      "sha256": "62bc712a571ee296adc107255d73a9c6f1a2598887d1d1f7bd3fa3878233b9d5"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/qa-round-3.json",
+      "size": 33275,
+      "sha256": "91adb426ec1a17295a391bf6f9b48fe936ad2243c2229078ad4283633771e16a"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/scope-results.json",
+      "size": 8272,
+      "sha256": "0d5906a235f243dafe5263d1e0d611183ae0bb14c215222f69ed97158e35051a"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/ui-bulk-history-results.json",
+      "size": 7221,
+      "sha256": "08a3056961600f6d05a64839713d527b203c12b4ab5dbf3766db0df211416481"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/ui-cell-overview-results.json",
+      "size": 28524,
+      "sha256": "ccb7fb6335cf416adaaebd5cf0179ca0fb7a4b86a1899214a291c1a3132d2821"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/ui-coverage-compact-results.json",
+      "size": 11898,
+      "sha256": "4c223dfc7a1a34192625083d406310554cf33d71e3f215d58c4a8350cbc68a66"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/ui-existing-final-csv-results.json",
+      "size": 7397,
+      "sha256": "3d64213433e7daf391627972690a3145ebac8dc0d5478f4af627f08c3c0861c5"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/ui-final-offsets-results.json",
+      "size": 6245,
+      "sha256": "3b834815136234d24f5e367d46308c52035d196e2ac3171348c5bb27830165dd"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/ui-hardening-results.json",
+      "size": 4214,
+      "sha256": "86a90388a3b98a45807f732e481ff43faf3d6e23dd4c52ab53e2c3032b06e9ad"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/ui-integration-impact-results.json",
+      "size": 3013,
+      "sha256": "e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/ui-map-first-results.json",
+      "size": 14532,
+      "sha256": "2be6d313807dd67468ccc04f65297de4428fff9f9d40a181f872dcc2ecae1dab"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/ui-measurement-workflow-results.json",
+      "size": 8462,
+      "sha256": "cf2951511354bdfe64bf518117e3ca99220b92888f5f3818be35c228a41369f9"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/ui-offset-init-results.json",
+      "size": 6107,
+      "sha256": "47d5f20ebcb299c212f6a66799ce613263a011ed11c08446d30088fc3b4d6faf"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/ui-representative-results.json",
+      "size": 7914,
+      "sha256": "37a9e75317b8e8d30a166722328f90848f9ae323ec2ec209dd3d03ed3e51941f"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/ui-results.json",
+      "size": 5688,
+      "sha256": "5749b96dceb26666d4c30514213d09ae3061305db3cf352f31add8f7d204e96f"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/ui-side-panels-results.json",
+      "size": 14922,
+      "sha256": "86ddcf781c39cd1edd5371012676508882dccde920298e8d42f0aa13a9df516b"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/ui-summary.json",
+      "size": 8482,
+      "sha256": "072b20ae39e2ff6194faeb3b263faffc7020e38a3658317451d89de69963e013"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/ui-sync-levels-results.json",
+      "size": 4577,
+      "sha256": "dcded26814ce42fbc920e5ae8017c6460879fd725810049e92c2c9a302f457db"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.4/ui-visual-usability-results.json",
+      "size": 17646,
+      "sha256": "92f697dfec47e5d07219b124d5b0793bfe4fa19c74a8039ada516e56ccbc0a79"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/backend-read.json",
+      "size": 18163,
+      "sha256": "f51aea67b8c986062e95e1f0c729b46f7d474bae694fca69cb930e923f816525"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/bridge-writer.json",
+      "size": 4124,
+      "sha256": "f8c343ec6c890b66c14d779a32dff80ee9719abf5e959e584375e585a1302e1e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/controller-production.json",
+      "size": 33436,
+      "sha256": "ec17438518ba6c0737deff888f48c8afa97da69d70217b90ac0a5bddbafe70ab"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/core-results.json",
+      "size": 29810,
+      "sha256": "01dbccb92da900086cfa4e918f8be66a3486c763595376d66ca81d4cf7ccf43e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/external-results.json",
+      "size": 5660,
+      "sha256": "b0d381f2f4cbc598f70f7833a2355cc64e71779d36ce78f410ff2f5c587ddba2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/qa-round-1.json",
+      "size": 3107,
+      "sha256": "315d4d002ee3de14cc3871a6e7a7e4ea9c733f759df1220354e6f0690c5459d2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/qa-round-2.json",
+      "size": 8377,
+      "sha256": "27ed8204b4d174dda43f55010870b97d1810077b4b93fd0ffda315b315bbd17d"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/qa-round-3.json",
+      "size": 40852,
+      "sha256": "213bdbd1a5daa52f89fdc8ea97af99edb6e1398c1e20b42c24773fd5c708928d"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/scope-results.json",
+      "size": 8806,
+      "sha256": "0c7b39d3b37f709f97d53662e81150e24dcf8d6d7edf7c4bc58d2f2444cd9b65"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/ui-bulk-history-results.json",
+      "size": 7234,
+      "sha256": "941c418870a4146916f2b66e2ef7e8cce489bc5cfe5e6aeab5308ddf58da1688"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/ui-cell-overview-results.json",
+      "size": 28523,
+      "sha256": "a464ad06f57d2a5f0aeece2efcbedf3490755e73aabee19d5571e8ac8b66070d"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/ui-coverage-compact-results.json",
+      "size": 11928,
+      "sha256": "c3b5bbd7b147375e3758fa22c184a97c525c018b875877e7b00c4505dfba08a5"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/ui-existing-final-csv-results.json",
+      "size": 7397,
+      "sha256": "e030c762b9e0ab43eefe5d03583f6e3a2ab80ae7988e55270690dd4de738386b"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/ui-final-offsets-results.json",
+      "size": 6245,
+      "sha256": "c1b1aae27e8d2d9cfbd0b89367185ab9c08521ee1df9c7cdde6df9ab74a96210"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/ui-hardening-results.json",
+      "size": 4214,
+      "sha256": "86a90388a3b98a45807f732e481ff43faf3d6e23dd4c52ab53e2c3032b06e9ad"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/ui-integration-impact-results.json",
+      "size": 3013,
+      "sha256": "e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/ui-map-first-results.json",
+      "size": 14533,
+      "sha256": "307c4030275aba812772ffc4c6a8317c6fca47c61317a4d99fdab87282e00b6b"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/ui-measurement-workflow-results.json",
+      "size": 8462,
+      "sha256": "834ccfacfa7f2f684c1b22774f71327b29f4237a2e9be9d070bc41476a2742fd"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/ui-offset-init-results.json",
+      "size": 6107,
+      "sha256": "c28c0389e7d6bc92705c58e8577383e7117e1d529f7aa880bb466a68ef0c5ecc"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/ui-representative-apply-results.json",
+      "size": 9869,
+      "sha256": "d71cc0ae9012b463241a1aa2ce4c26fa51851d0aaedee6f00a016d1c2f2af968"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/ui-representative-results.json",
+      "size": 7914,
+      "sha256": "9d11234e636e151c4d1b1636b1bbeb129c03c8050d74bc8df847dbb186344df4"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/ui-results.json",
+      "size": 5687,
+      "sha256": "3e05e8f7b3d9bc6aed6458ec6339dff0b53d57d1df7dcb72800e25ec806c1a93"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/ui-side-panels-results.json",
+      "size": 15072,
+      "sha256": "7bfcaf78ad598d36bbadb94601d7b450d235ba28746ecee46ea3e40884e3b936"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/ui-summary.json",
+      "size": 10453,
+      "sha256": "1f251187975c5c5761793205849c89ea52f08c305d3df98ed4a29f23a5751633"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/ui-sync-levels-results.json",
+      "size": 4577,
+      "sha256": "dcded26814ce42fbc920e5ae8017c6460879fd725810049e92c2c9a302f457db"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.5/ui-visual-usability-results.json",
+      "size": 17647,
+      "sha256": "3354e2e84b6ca4f56042d365773248cdac31f1c7293c0b612a24d90ba7bb2ccc"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/backend-read.json",
+      "size": 20558,
+      "sha256": "2ff0014620df621ab51bec89097582957c445222e44f079ab4e663a0dc9746ac"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/bridge-writer.json",
+      "size": 4124,
+      "sha256": "f8c343ec6c890b66c14d779a32dff80ee9719abf5e959e584375e585a1302e1e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/bulk-csv-trace.json",
+      "size": 1664,
+      "sha256": "239a355bff0453dcdc25139575ab5b79132bdc0f6dc694a1fb6deed2e4c3555e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/controller-production.json",
+      "size": 34520,
+      "sha256": "4fc04d4155cfae113e476f4dba18dfa5390b1ecc21b6515984b7f6f61f43153e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/core-results.json",
+      "size": 29810,
+      "sha256": "9003ff08583f47abbbe174fc80b529d4da32e85a465750c7372342e81266228a"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/external-results.json",
+      "size": 5660,
+      "sha256": "304f2ef26da3c96c68e5b8675e22d91ab9eb6f3bf9fde0b1830975757313ff9f"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/qa-monitor-analysis.json",
+      "size": 9358,
+      "sha256": "dc6f423074d8d083b791b8b35992d1fba3c8ba42b72281d39dfcd8955450e33a"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/qa-round-2.json",
+      "size": 10350,
+      "sha256": "d564b3e15a9b848fd2d337f2c6d3e5b2986cbed3bd67bb784138c5d5384306c5"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/round1-integration-review.json",
+      "size": 5650,
+      "sha256": "a153dc9ac9b6b8b07c4ceb3d5b2dd324d9482a171fb7400827f31414e1bd39a9"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/round3-independent-review.json",
+      "size": 5049,
+      "sha256": "e5f2dbe1f69cb035cdf1648ebdc5e4adf819979942e4493521cb72ef8679c43f"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/scope-results.json",
+      "size": 10450,
+      "sha256": "e6ebe8369a54f4826a4eb8f43a4e4442e9349874ef9a255f9559c036830425d1"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/ui-bulk-final-consistency-results.json",
+      "size": 10623,
+      "sha256": "40455efc67ce661187f9dc96af7ef2228b12f981d25f8192cd329b544ba553c4"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/ui-bulk-history-results.json",
+      "size": 7234,
+      "sha256": "0302d257dec464d06333698dd2e0bd9f37e2bc0a7e452f4b12d51e3bd0e43508"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/ui-cell-overview-results.json",
+      "size": 28523,
+      "sha256": "5dded7c27169954775342c91031bb4e807620675de4c0d064bb927d8d6d56faf"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/ui-coverage-compact-results.json",
+      "size": 11928,
+      "sha256": "c3b5bbd7b147375e3758fa22c184a97c525c018b875877e7b00c4505dfba08a5"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/ui-existing-final-csv-results.json",
+      "size": 7397,
+      "sha256": "bea4d74d7dacd2b8b9711623001fc72415e773e055c177c24d38b2b75aa0bc25"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/ui-final-offsets-results.json",
+      "size": 6245,
+      "sha256": "d7e4d345e8f79bf59b9f2009fc33259e2f7b5beb058cc9491c09d552ec9f0f71"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/ui-hardening-results.json",
+      "size": 4214,
+      "sha256": "86a90388a3b98a45807f732e481ff43faf3d6e23dd4c52ab53e2c3032b06e9ad"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/ui-integration-impact-results.json",
+      "size": 3013,
+      "sha256": "e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/ui-map-first-results.json",
+      "size": 14533,
+      "sha256": "a0822fb465f46dce7e3ce60a08a6a99a8743c1ebe1df3e3a2174bb613e5686ed"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/ui-measurement-workflow-results.json",
+      "size": 8462,
+      "sha256": "aa39be7504a0cfda3a537b144ae95890c2af60b673f21662a5a78eb9af951d07"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/ui-offset-init-results.json",
+      "size": 6107,
+      "sha256": "59bb34e39e7fb2ca933b316a5125616235fa031c5856f580c69dab2984f9673a"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/ui-representative-apply-results.json",
+      "size": 9869,
+      "sha256": "e5ceef141a5531ffc33a93ca6043fbb2a1dc1893b359c8a0c1495796f1def8ce"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/ui-representative-results.json",
+      "size": 7914,
+      "sha256": "d45bf4f073efd3427c649839e588a31c6c3710fe0b9cda07975b0598f6c9838d"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/ui-results.json",
+      "size": 5688,
+      "sha256": "60a73c6b3e33bc02f1741b7a4c88c8602f6162ff3d1e2102e19161fe6d19d85b"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/ui-side-panels-results.json",
+      "size": 15072,
+      "sha256": "37779de027338aa3be5b64eb68b6e65edac0cb3945257c35bd9aa827f298392c"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/ui-summary.json",
+      "size": 10452,
+      "sha256": "218ffbb49c702f51c73f164df30c72a4f34bdc81dc75a155379ab33c8a439f3d"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/ui-sync-levels-results.json",
+      "size": 4577,
+      "sha256": "dcded26814ce42fbc920e5ae8017c6460879fd725810049e92c2c9a302f457db"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.6/ui-visual-usability-results.json",
+      "size": 17647,
+      "sha256": "79d9e7bf4f16f3c782e66fdac159c41c6953eb25ae87739cb60a0737d8598b81"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/backend-read.json",
+      "size": 23628,
+      "sha256": "ee12146e041ab553cefef1d3441700490565c2c0c26703ba36a28c52c9a71f83"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/bridge-writer.json",
+      "size": 4124,
+      "sha256": "f8c343ec6c890b66c14d779a32dff80ee9719abf5e959e584375e585a1302e1e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/cell-csv-trace.json",
+      "size": 1579,
+      "sha256": "33fbb6c8b91d6964d5a2458a8ee33c3d71f14f46ad3d4d8071b4c102b075394b"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/controller-production.json",
+      "size": 35660,
+      "sha256": "058371f6415cb650d1f775e9b94a28c741518bc4588713255f5c8b03f1c462ab"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/core-controller-round2.json",
+      "size": 1802,
+      "sha256": "8480f56414e433af5cda66f5762524983fa5d7f6b0177a57e75658058624fd9a"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/core-controller-round3.json",
+      "size": 4921,
+      "sha256": "af13dd9fa4b4e52f38f53199fc6be4052b668709b9266c9ec0930f86b85da9a6"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/core-results.json",
+      "size": 30581,
+      "sha256": "d457c18d6571604d781238ee22ae7664dec16f9cb851c8225fef396ae22fe276"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/csv-transfer-design.json",
+      "size": 5757,
+      "sha256": "77311199f4670910f98f3fb74ddf28de7742068654fb47552d8eb2dc464d9871"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/qa-round-2.json",
+      "size": 6845,
+      "sha256": "87faec0214748b5c39ce688eb2c1b6b165d368853ebd32436fef7515733b6e91"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/root-integration-review.json",
+      "size": 4396,
+      "sha256": "273d9024500b7673eb9994dc018938f030736c479c0ab5ab8f2d1aec4702eaed"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/scope-results.json",
+      "size": 9585,
+      "sha256": "9c37a999439eb956ec816daff547f139c69daad49ca68df7b9f5be82e2236624"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-backend-independent-review.json",
+      "size": 2716,
+      "sha256": "80b5d20279b2087ffc89af8c285912898c29dd09464f6c0dc6d3149afda46785"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-bulk-final-consistency-results.json",
+      "size": 10627,
+      "sha256": "9dc0ee3a84d9329a2d3351682640af4c577206665168b20e4ae34b662aa90f60"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-bulk-history-results.json",
+      "size": 7243,
+      "sha256": "5c4532138dfeccf4de3bc4c4a9b81910ae9ce5467827d857e2aee0af6ced8fea"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-cell-csv-workflow-results.json",
+      "size": 5616,
+      "sha256": "5e90db0e335f89b787d19875c6d92408dbb892c684d427f63784e0ef0fffdbeb"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-cell-overview-results.json",
+      "size": 28493,
+      "sha256": "8b271ea72cb4e82bd9d27d09b5b68d76510cfedd89f484ef7e81bae83faa8b5e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-coverage-compact-results.json",
+      "size": 11928,
+      "sha256": "c3b5bbd7b147375e3758fa22c184a97c525c018b875877e7b00c4505dfba08a5"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-existing-final-csv-results.json",
+      "size": 7397,
+      "sha256": "60784403edfc2393973b25a2d652d5bc3b31ff04e67145c7f8f35233486dab83"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-final-offsets-results.json",
+      "size": 6282,
+      "sha256": "a83c7d84bf8d3702d5812a04a9f1a545287c2374742cbdb3fe4ed55c36f0f2b2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-hardening-results.json",
+      "size": 4214,
+      "sha256": "86a90388a3b98a45807f732e481ff43faf3d6e23dd4c52ab53e2c3032b06e9ad"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-integration-impact-results.json",
+      "size": 3013,
+      "sha256": "e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-map-first-results.json",
+      "size": 14533,
+      "sha256": "498824bbc9d2e121acc5a9e33eca3151cca28799b95d13896b1d5701e97dba7c"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-measurement-workflow-results.json",
+      "size": 8462,
+      "sha256": "c1b321b25bf47812d74d05e86ed6ad7340d51f314388bee7ceb1411905e1a30d"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-offset-init-results.json",
+      "size": 6131,
+      "sha256": "b831d534731ce22d584039ce102deb25a2352891a7804156d33f347922f4bee4"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-representative-apply-results.json",
+      "size": 9869,
+      "sha256": "2f6972996b04e22a2658681099b7eff27beb8d556eb9f09e18fa5a4ec9636390"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-representative-results.json",
+      "size": 7914,
+      "sha256": "b1209c9293cbe995d680f4a3cab3092cc29d50554d496fd68748b46181183cc5"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-results.json",
+      "size": 5688,
+      "sha256": "428ae0c53cef8b1ee7c3ea4ae888fd4b422e49b0ad26b903ba7b8cf8c9cd9507"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-side-panels-results.json",
+      "size": 15072,
+      "sha256": "b6e6c274996ca62b8eac9274fef821c8bc55eb2a2aa4219f1597db64bfd302ac"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-summary.json",
+      "size": 10800,
+      "sha256": "0f7a607d8fad68304ab6c55172c2252edad6470d9df6245c09ecb0e11ad9313a"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-sync-levels-results.json",
+      "size": 4601,
+      "sha256": "cdb9ee29d3537672816c949709b14fba5fb5a060752a7c1aa8d02374f16bf1a6"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.7/ui-visual-usability-results.json",
+      "size": 17648,
+      "sha256": "7a2d2a424c228995ffe3869574a490c5951205af9868ba75b1da849cf52835ce"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/backend-read.json",
+      "size": 25050,
+      "sha256": "140b8f083e03dd7f71bad06f63ba9849948c761f152c1252065d537da4c968cc"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/bridge-writer.json",
+      "size": 4124,
+      "sha256": "f8c343ec6c890b66c14d779a32dff80ee9719abf5e959e584375e585a1302e1e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/controller-production.json",
+      "size": 36828,
+      "sha256": "6d263ff6cd84342e960b1d8a7d06f0375f2102c7bc6239fac8387d8b01f86df5"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/core-controller-round2.json",
+      "size": 1943,
+      "sha256": "ca228d0b7ca0ac88d9dd3b68c86b4119b4ace742a3374ce2233659c7aca6fbd2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/core-controller-round3.json",
+      "size": 5289,
+      "sha256": "1d894f308775cdfd5c51d3e461c0368ad5e09688e0ce9318187d71e6763721f2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/core-results.json",
+      "size": 32818,
+      "sha256": "9273f68aa908fff99afe48faf3ddfab8bfd98e1c409892e76e91285fc8f12ac3"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/legacy-serialization.json",
+      "size": 5193,
+      "sha256": "a5a1e18b32c2759bfc061c3ee3087031dd23ded65b82e777f089f5b8b008eec5"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/qa-round-1.json",
+      "size": 4435,
+      "sha256": "568c78e18db629a81e117a985d625131a3c8fe7444df544a808b6ffeece1eceb"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/qa-round-2.json",
+      "size": 15035,
+      "sha256": "b789b2e508592f1ef51ef0be21239cc059d79eb34f846a240824ce3db09c1500"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/qa-round-3.json",
+      "size": 19030,
+      "sha256": "f1c7a7f71cd1a1bf74e66fa5423b75ae67cf6d8509231cb2de60264531b91a57"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/root-integration-review.json",
+      "size": 9433,
+      "sha256": "f751def295f36b3dbb9893c1aad61cd9bd25cce1eb72764d48521caed6b4bc3c"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/scope-results.json",
+      "size": 12581,
+      "sha256": "58769ebf9200998aa1df38068991ebbbcb22f9987deae061029a66706cdf2ecf"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-bulk-final-consistency-results.json",
+      "size": 10563,
+      "sha256": "f44cc0d596a49bdacb42659442fa60c22ed074fa4e5eb62bd2994bfb2cda01d2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-bulk-history-results.json",
+      "size": 5555,
+      "sha256": "3a004ea9c71679f20645247b351f572c492a8ee875f11c11074dd8d391fdf9ae"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-cell-csv-workflow-results.json",
+      "size": 5613,
+      "sha256": "a8a280e2cff752cbeab68c92607439aa7f2809cbb60151b5f8dcb2a8b768daad"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-cell-overview-results.json",
+      "size": 28493,
+      "sha256": "60f8a532860898e18d27d763f56f1b20940d2af0a2b9f04ddb86e4962f200a7c"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-coverage-compact-results.json",
+      "size": 11911,
+      "sha256": "9eca9189749cef2a966d1d01b59c32096c81b2c61e826c36a5efb48c6ff2efa1"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-cross-review.json",
+      "size": 4136,
+      "sha256": "f07b89e1ce3291d01898b7c614dd861846202981b1088e916db575a9dc6e0f7c"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-existing-final-csv-results.json",
+      "size": 4284,
+      "sha256": "b254e737c1bae5162d002492ec61977f302e7aafc98ce0a8a94da81d84f77242"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-final-offsets-results.json",
+      "size": 3808,
+      "sha256": "2b76c78698dfccb47eeabaf5aabaa4077361140897a2b02d8ee0182caae60467"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-hardening-results.json",
+      "size": 4256,
+      "sha256": "e9d5eb815c775ae4f806faf63b3a1dbfe685a11f2372869bed8a2d082325b048"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-integration-impact-results.json",
+      "size": 3013,
+      "sha256": "e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-map-first-results.json",
+      "size": 14533,
+      "sha256": "835d45495bf7c43e4aea7184687e4b442e7c35c6e78ba8c1022e19f498dc23f4"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-measurement-workflow-results.json",
+      "size": 8170,
+      "sha256": "bb9fc9669c3847e410e2a4584f281672240bf9aa93f88c2e1abeed205faa8bb1"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-offset-init-results.json",
+      "size": 3641,
+      "sha256": "f0c70c6bde19b968a2eba766777e096ac40b54f2a4281e90f0de7618e6fafd5e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-replacement-workflow-results.json",
+      "size": 8300,
+      "sha256": "3efe20bdedd47db96d10ffa655c7f536eb7eb39f6f5625f5c2656eae2c964c47"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-representative-apply-results.json",
+      "size": 9842,
+      "sha256": "742c1091f5aa220a5381aadcef550b08427f15962d5e95fdd6fe06bc27e45394"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-representative-results.json",
+      "size": 8058,
+      "sha256": "fab1c140b081e726c27cec042e339ae6e6a55ad1654e0e7a8775e4ec0452bd8a"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-results.json",
+      "size": 5688,
+      "sha256": "602164d76b51aeaefaf39ebe1c0b680e7c556e605d31028b09247d8ac0031639"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-side-panels-results.json",
+      "size": 15072,
+      "sha256": "6fa6c331d3fb5388020dfbf61b05fff032df5e0062437c7a2242c4f68ed4a472"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-summary.json",
+      "size": 10158,
+      "sha256": "ec2725ab691fe2c50271bb41c6554e6ffceda9c278ac1a13d3c3741a550a90db"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-sync-levels-results.json",
+      "size": 4599,
+      "sha256": "4ab280e0f9f412eb7e0f495abb759f908e57fe7f0c8ff9280a10e6e19d761ffa"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json",
+      "size": 17647,
+      "sha256": "99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/.gitattributes",
+      "size": 115,
+      "sha256": "de257d8942a83ed933e227adb1cd24309617a6565bac0e6eeebd6ef3068b1b74"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/backend-read.json",
+      "size": 25876,
+      "sha256": "67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/baseline-compile-documents.json",
+      "size": 3002,
+      "sha256": "fa0311c260bf4fb984aa24b556ffdf3683b7ed6e5a51cf364fc5af2b60ac2eb0"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json",
+      "size": 97851,
+      "sha256": "02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/benchmark-baseline-byte-policy.json",
+      "size": 6725,
+      "sha256": "61fc01401583f569039966a2aed674b077c29d721a77904d29983286f2afc9e1"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/controller-checkpoint-due-after.json",
+      "size": 4502,
+      "sha256": "da1bfa52347de4a736c059aea268d956a5051647fc800e0df2a7da402e297464"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/controller-checkpoint-due-before.json",
+      "size": 4525,
+      "sha256": "7ce98953e63a3e3d08c68c670da140de79db30a076189cb0e0f1ed23175d797b"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/controller-performance-after.json",
+      "size": 11420,
+      "sha256": "0656ea9c5d61d6327f085cbcd520d0eb4f197e23f19817f8a77d8f426dbc3965"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/controller-performance-before.json",
+      "size": 11484,
+      "sha256": "b7c94c81699fe7a5d06e94d19664dcfdfdfda1657fa10be4fc3fc744278a8acf"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/controller-performance-comparison.json",
+      "size": 6888,
+      "sha256": "2b4a6aadd7a29e08be00ce4ecb4dd1d9c5c8efdee17e0c0027f9e993669b5c56"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/controller-production.json",
+      "size": 38411,
+      "sha256": "8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/core-controller-review.json",
+      "size": 16771,
+      "sha256": "5d0b99597001e8ce66f1f806b035811b0d1ddbf9df0f96b73ea02eba07846ba4"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/core-results.json",
+      "size": 35838,
+      "sha256": "c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/final-benchmark-inputs.json",
+      "size": 2515,
+      "sha256": "f91e9c16d328e7be7f6aa9ba34782a2be4bcf6b66b203a8ecd1e6056db9cf5ff"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/incremental-loop.json",
+      "size": 2227,
+      "sha256": "7b4e551e3c792b2254f56c42da58ac1debcdfdf0413e000ed5c922734dfdd600"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/legacy-serialization.json",
+      "size": 5934,
+      "sha256": "2050efee50c3e3d6135a94b3d3ef1b7934991b660528c38675be15e596769204"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/progress-wait-dark.png",
+      "size": 64601,
+      "sha256": "0cf92c692519b7c70d8fb9d6a5d9f4d077cbe43ac8e49996e2d9eda0c44ac678"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/progress-wait-light.png",
+      "size": 84331,
+      "sha256": "91508804ad98dd77aa0a50b0804200f2bf0aa19dc633eca6250b2da367c3c044"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/qa-performance-review.json",
+      "size": 12860,
+      "sha256": "f775dacf66dc4973e506fd27cc9b0c74fcdf92247971a330ef0307ba31c756bb"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/root-integration-review.json",
+      "size": 8296,
+      "sha256": "7d54705ba00aed308d6a01cc744a2e2562a334ff183b70a4e7a33259702d5059"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/scope-results.json",
+      "size": 13824,
+      "sha256": "409e2dd7aac4dbb1cc19ecdefa1aed1c8bf64aa83f0649eb935ecc1277e4e25e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-bulk-final-consistency-results.json",
+      "size": 10623,
+      "sha256": "5c0a0868e19fb673ed6d0334727eb5ae9a89e8df712ccac182e26c138f25c601"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-bulk-history-results.json",
+      "size": 5555,
+      "sha256": "da844ce423a0c30c57640d29b2360ffac6b44a18c837f2a813ece6c2a1183a10"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-cell-csv-workflow-results.json",
+      "size": 5622,
+      "sha256": "effdce4a14b0f9b4fd5300b28295dd8eddef24f286da43a7f133517d28f4550c"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json",
+      "size": 28596,
+      "sha256": "6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-coverage-compact-results.json",
+      "size": 12175,
+      "sha256": "6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-cross-review.json",
+      "size": 12584,
+      "sha256": "b71ff23d21264684c8ba47d9bab83ef2ad80c466ac9628309027440c977bae99"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-existing-final-csv-results.json",
+      "size": 4330,
+      "sha256": "e4cf61b94ef83ed31eff7ce4a2144905af3f54ee96a3d4114e3d672379c7d535"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-final-offsets-results.json",
+      "size": 3854,
+      "sha256": "904b6332ac9caf789be77dd20614ff3f42a1398527b7bcfe74a4df7839cfb8a6"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-hardening-results.json",
+      "size": 4256,
+      "sha256": "e9d5eb815c775ae4f806faf63b3a1dbfe685a11f2372869bed8a2d082325b048"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-integration-impact-results.json",
+      "size": 3013,
+      "sha256": "e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-map-first-results.json",
+      "size": 14693,
+      "sha256": "46e2b4e4d54c35f24830b5063c0527970900bfb0b4020e3e8ea9664b38b58505"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-measurement-workflow-results.json",
+      "size": 8147,
+      "sha256": "34059c2c50fea09dc3a5e93d5f872eaaad9e29452167b3f0f9282032c4de2054"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-offset-init-results.json",
+      "size": 3641,
+      "sha256": "0cbaa83cb68b568ebcbe204861b6663116a1607562da12deb35c563b1c16eea2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-performance-progress-results.json",
+      "size": 7711,
+      "sha256": "a55660485dd3c5dda778d22d37530d26a0de89761aca1b1cb2ed4d7124e46373"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-presentation-baseline.json",
+      "size": 4631,
+      "sha256": "6596e0fcc1e3a5c1d0526bd708c6e1b73e6779d73d390935ff1307d3d7b6cf18"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-presentation-candidate.json",
+      "size": 4563,
+      "sha256": "a763d99c17577afee12c4f9f3e1347649b8ba2d2d6a560867d408b2c256b9c95"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-presentation-comparison.json",
+      "size": 2218,
+      "sha256": "7793edbb618150ac757aa7454dbfb1df2d930f5411f055832f75dee5dd163caa"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-replacement-workflow-results.json",
+      "size": 8372,
+      "sha256": "f56db68641c8cac99bf931df5a376daec39c577414fb3513d48ef8d6a72fc54a"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-representative-apply-results.json",
+      "size": 9842,
+      "sha256": "a0a40b8235d54dddc40e8b4e6e296fe9d0a5d0e56d22faa8bc57fc83ef36f9dd"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-representative-results.json",
+      "size": 8058,
+      "sha256": "f8c6bb60aad1ebfe3b4b6f6d80c9eceae9eb9a909a4cc212ff44149e80214619"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-results.json",
+      "size": 5688,
+      "sha256": "7c474021e22b96991d8cf1e54cf01a905e2a557cbb3a736e767cd4de18803fb2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-side-panels-results.json",
+      "size": 15106,
+      "sha256": "59de045176b647d9200fd9d0c319536ad199c62eb5ebfd80022dfcfa3fe4cb1b"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-summary.json",
+      "size": 10054,
+      "sha256": "f75ba364ef9aeffe42373588563f12e44e4a056dcf73d767943e7438c30ba80f"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-sync-levels-results.json",
+      "size": 4599,
+      "sha256": "4ab280e0f9f412eb7e0f495abb759f908e57fe7f0c8ff9280a10e6e19d761ffa"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json",
+      "size": 17715,
+      "sha256": "485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/.gitattributes",
+      "size": 105,
+      "sha256": "ac906ae462798f719b3ffb9a3c15bb327c2d2b7697d8b73d896d4c651bb9e601"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/backend-read.json",
+      "size": 26611,
+      "sha256": "611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/controller-production.json",
+      "size": 41553,
+      "sha256": "0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/core-multicell-review.json",
+      "size": 13587,
+      "sha256": "7c42a5b76f843b22f1dfdb40cc9e227fdd35e7c71d1d7824eab646f305bcf5c6"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/core-results.json",
+      "size": 36733,
+      "sha256": "f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/dual-readout-dark.png",
+      "size": 53181,
+      "sha256": "33d5bc2fa5a9283eacb7ffb3ab13f2e8e02e22e6b305bc5f42ad89e1277281fe"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/dual-readout-light.png",
+      "size": 66565,
+      "sha256": "339e82eca6012764e5e1bd16c0121ef6e5bcbaa018e4af67cd330e01f003fef3"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/incremental-loop.json",
+      "size": 2227,
+      "sha256": "7b4e551e3c792b2254f56c42da58ac1debcdfdf0413e000ed5c922734dfdd600"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/legacy-serialization.json",
+      "size": 5934,
+      "sha256": "e4315554e30ea6b8597e43faf374403b5b5c8088f914e3d7b77d585785acaf78"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/locate-dark.png",
+      "size": 81783,
+      "sha256": "c5d0ca1f5c0b1ae6ee202ba682283e25b30e3481f2e7bb5129141ed255a5f75c"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/locate-light.png",
+      "size": 93634,
+      "sha256": "c7396fd6374e25e8d4dfafc7d84e9f276d5274e1f4e46c5d35158f0b1769a223"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/qa-refresh-review.json",
+      "size": 13255,
+      "sha256": "6ca9cf8599cc136b056e920ade6cbe2d4ee91a8b18b130361b65a4ed7ec24d4e"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/root-integration-review.json",
+      "size": 9283,
+      "sha256": "bce5a27f28a2dcf7ca3042a90302075f9b791d2489dde1b4d18b624652b3f7b7"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/scope-results.json",
+      "size": 13753,
+      "sha256": "241516f391eb5901600c6a867f51fafc86124c79b97a7b43d38ac98cd16090d3"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-bulk-final-consistency-results.json",
+      "size": 10623,
+      "sha256": "e9dce5d5cc13047197f4e240b9f2d193ed15cd903f5c969432076c7e8981bc9a"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-bulk-history-results.json",
+      "size": 5555,
+      "sha256": "6589637a7075a6874eaebd79508cacd8fce21166560d0f9b2be8b2ed5a4224a5"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-cell-csv-workflow-results.json",
+      "size": 5618,
+      "sha256": "4e08b6330b1161b91715797559bce477e250902bdbb8427121528b8fdc6ace0a"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json",
+      "size": 28596,
+      "sha256": "498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-coverage-compact-results.json",
+      "size": 12175,
+      "sha256": "6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-cross-review.json",
+      "size": 6633,
+      "sha256": "5ac81ff506fa21e6d0b7fc97b0542ab4f72fa1ce0649177e786d55c06bb69f6a"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-existing-final-csv-results.json",
+      "size": 4330,
+      "sha256": "a62cb36a192c514a577d773863ce0830192e67db20a4d39373d8db17b68e79b5"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-final-offsets-results.json",
+      "size": 3854,
+      "sha256": "2ae164f487f2d36db93469c74e1e600bc50500b09b01c1cad1c96461cab40ea5"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-hardening-results.json",
+      "size": 4256,
+      "sha256": "e9d5eb815c775ae4f806faf63b3a1dbfe685a11f2372869bed8a2d082325b048"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-integration-impact-results.json",
+      "size": 3013,
+      "sha256": "e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-locate-cell-bulk-results.json",
+      "size": 10260,
+      "sha256": "e4d3758c97855d7932085ff9ad85f16a94941b09b906aa9f6d4cf00c0a8a48a5"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-map-first-results.json",
+      "size": 14693,
+      "sha256": "529e7024bf8d4034cd5e9cc48e44dddd54630848024ce5a29cd6a764297368c5"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-measurement-workflow-results.json",
+      "size": 8147,
+      "sha256": "39dab9c024b1fd5fbccc494ab4d3b39a5fc6d75bf1f52b10609f6635c941ce07"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-offset-init-results.json",
+      "size": 3641,
+      "sha256": "2e63bef9d8fbcb21992775f247b9f533b9a7022085c67913acff5656c457ff40"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-performance-progress-results.json",
+      "size": 7712,
+      "sha256": "19d2cc9aa874dc263de01d6983424170e64b799c58097bd9b3a3f5793ed8eb13"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-replacement-workflow-results.json",
+      "size": 8372,
+      "sha256": "61d808db5a1552c47a367ef4c38e7b30072410517dd9403039a4858a217ffc71"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-representative-apply-results.json",
+      "size": 9842,
+      "sha256": "48a8bfc628b22935b79350326f3c1f36ed438375d3e55bb07e1fb49f7b7b8d29"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-representative-results.json",
+      "size": 8058,
+      "sha256": "81b70f88d2eaf61992a17c5cebaece238c828622a856ecdba932fd04df08c5e9"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-results.json",
+      "size": 5688,
+      "sha256": "bd0ade37d07a890aca30993335303ac17d16b7e1ea5c2f9a8b40de98ce5b60a3"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-side-panels-results.json",
+      "size": 15106,
+      "sha256": "9cd3a2987308ff5ee7d188886f4da00301c7ed930c943686444119ea5746aaa1"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-summary.json",
+      "size": 10747,
+      "sha256": "ad7ab5b1d34ca7710aae62565326776c430f1ee58c4bc14f60b0f528117339c3"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-sync-levels-results.json",
+      "size": 4599,
+      "sha256": "4ab280e0f9f412eb7e0f495abb759f908e57fe7f0c8ff9280a10e6e19d761ffa"
+    },
+    {
+      "path": "docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json",
+      "size": 17715,
+      "sha256": "eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3"
+    },
+    {
+      "path": "tests/ManualInspection/BULK_HISTORY_QA.md",
+      "size": 6598,
+      "sha256": "79aa0e3e62f4be9cfa1121f6e8c9b438869cb2bb18242eba80c4c290c8358950"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/BackendReadHarness.csproj",
+      "size": 359,
+      "sha256": "19b7c81bd945705ad56f78ae13a18dad6d28ccc6b8616afda7dd86aeccf09d41"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs",
+      "size": 12409,
+      "sha256": "1850e661dee5cfd950d4b0e0a7ac0109f1f7c2ee31c019fc7b1c94fa22fe49d4"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs",
+      "size": 15870,
+      "sha256": "44eea9a58d8ca75b11771418c4e29d42f387e4921e918d9d6daff490f489ef35"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs",
+      "size": 11245,
+      "sha256": "5153999f553cd85698f5cee46f60f9c35b63de351ea6981826fab240c0a9f5f8"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/CurrentPositionMatchCases.cs",
+      "size": 2762,
+      "sha256": "f6ff367836b226b15d1022df7e3eabc575c44d6070b69577c9db60a2c49df927"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs",
+      "size": 13279,
+      "sha256": "96b0dca512045ea65c36759620a68449ea6a9573d861a5248c57c08115d48a5d"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs",
+      "size": 12113,
+      "sha256": "eab594197a562615b34ed61d87a795199ff9e6c76f69d1fbe6c675d4df177cc1"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs",
+      "size": 5961,
+      "sha256": "e4c462555620f38aee98b06eb3c7408c92397f27a4df6d2f8799c3f046ba8466"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs",
+      "size": 6297,
+      "sha256": "c9aac7fdc17c51a2c45ebd937772477eba91ff91f4c29105bd52a01b795df3a9"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs",
+      "size": 12418,
+      "sha256": "5a88bef66f6d8859e1cb6a9864939459a33c395f575d8b10364d004d94dee80c"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs",
+      "size": 8950,
+      "sha256": "7655e96355fd798d75480819d8050ce057076fbf24cea4bb411b7fba1e8caf95"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/MonitorFinalConsistencyCases.cs",
+      "size": 12716,
+      "sha256": "95d2777df6ff3f5182387e3cee5bb3c7f619c03b3c69a4bad9cd72767c56746b"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs",
+      "size": 10569,
+      "sha256": "34be9c8e3c3fdc6359c67789706b90f52a6926a76422da6a8aad08f253c2cd39"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/NativeFirstLoadCases.cs",
+      "size": 2905,
+      "sha256": "c36e558ab85ed55ce600c90230c907cc3303f912b1b2e1e8a6eb7f925e6784bb"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs",
+      "size": 7525,
+      "sha256": "08cffa6446a72f847b6d05b0011f1e50c5ca9987074c477186570ac948f328c8"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/OffsetCsvTransferCases.cs",
+      "size": 16043,
+      "sha256": "b60d9cd03609bf2d3ca0fadc6d69737d2969ca8bcfe8eea92da7bb65ed1bd1a4"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs",
+      "size": 14529,
+      "sha256": "63d4d19c07bd9b2cfc9098d04e4ced93f67aabbf8c04e4870f136621687b42c0"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/Program.cs",
+      "size": 32742,
+      "sha256": "a3cfbafc9858bf51841f87df342f28df084015d3add0bab62f1b793c205ea452"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs",
+      "size": 17119,
+      "sha256": "da8cf56729f7d17cc8a9fefafb8806d4adb71444bcf74edf69980f10f758c06a"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs",
+      "size": 28795,
+      "sha256": "6d6b32dc762009c52a92207671689945e1412eb127f3803e59d6002aad33d929"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs",
+      "size": 12124,
+      "sha256": "f8a923f9cc8a3a8f18d365feb70d8600087547b1e9944841907ef0c0930f2e9e"
+    },
+    {
+      "path": "tests/ManualInspection/BackendReadHarness/RepresentativeCases.cs",
+      "size": 5318,
+      "sha256": "8516f5169e7429c7413eff6dc50c2b8276bde154ecd4feb7fc43afe4e70a954c"
+    },
+    {
+      "path": "tests/ManualInspection/BridgeWriterHarness/BridgeWriterHarness.csproj",
+      "size": 1669,
+      "sha256": "9571255dfda75d5922f2b6dee494e285528f04328faa97a44dc307a95eb2d07e"
+    },
+    {
+      "path": "tests/ManualInspection/BridgeWriterHarness/Contracts.cs",
+      "size": 15327,
+      "sha256": "fa53fda84986c158ddaeb19d6d6362d8a060fb5bfeee798fe3d6d298c3f120e4"
+    },
+    {
+      "path": "tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs",
+      "size": 10740,
+      "sha256": "f8609bf60eee4986e9b1128e15a705ff8dca8213160d74333f324310669078df"
+    },
+    {
+      "path": "tests/ManualInspection/BridgeWriterHarness/Program.cs",
+      "size": 19747,
+      "sha256": "a90e6db6db9ca0b89841043af8aec7d74ba1108e69ece79060b5d43a6a5ef522"
+    },
+    {
+      "path": "tests/ManualInspection/BridgeWriterHarness/fixture-provenance.json",
+      "size": 1871,
+      "sha256": "895825f3ec8425422722118e818f97590b77464712b6ce0d5777c142525c3e21"
+    },
+    {
+      "path": "tests/ManualInspection/BulkHistoryCases.cs",
+      "size": 18628,
+      "sha256": "ebf4a40510fa1fd7b263acb4d7183620a8893c716fd1a9058195f9927c78b8ab"
+    },
+    {
+      "path": "tests/ManualInspection/CELL_CLICK_OFFSET_SYNC_QA.md",
+      "size": 4009,
+      "sha256": "93b7ae2dda6a7325ba24b7275b76c9b9361852a2c25f066b9068a1a2cc985e4e"
+    },
+    {
+      "path": "tests/ManualInspection/CELL_OVERVIEW_QA.md",
+      "size": 7703,
+      "sha256": "14128d81236eacce2f14a031b8219eb65d5d81021375e512d39d78acf32550ee"
+    },
+    {
+      "path": "tests/ManualInspection/COVERAGE_COMPACT_QA.md",
+      "size": 4380,
+      "sha256": "ee1e4743fd164dc5fc2d1e27cf4c4bd1fa20945a92314780cb0d3aebcba9c714"
+    },
+    {
+      "path": "tests/ManualInspection/CellCsvWorkflowCases.cs",
+      "size": 4259,
+      "sha256": "ab14bba53bb3d1060caf740e056b8710bb4218739bbb45574ef78a31a9285615"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs",
+      "size": 6299,
+      "sha256": "389ae77eec1f4de8b1752dc36c4b1b0292106bd018ebb8629443264440d5b279"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/BulkHistoryCases.cs",
+      "size": 11025,
+      "sha256": "50e87df44a405ce38b0eabcf1773a056147cb7853f2d23b77ab592fa0ca61eb2"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs",
+      "size": 9922,
+      "sha256": "ce01bdbb9b227c24c4c676405dd9f5cff7dc209b9e68f39cb0b0fb58bc3c3110"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/CellOverviewCases.cs",
+      "size": 13314,
+      "sha256": "6da296b355cb2620ed7f6805a7955141d19336c261f9989fcefb4a8f4a1d5764"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/Contracts.cs",
+      "size": 8333,
+      "sha256": "1a21f46b8bf35b183499c59107ac9b56f458060284964c638b708f8711b72990"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/ControllerHarness.csproj",
+      "size": 2754,
+      "sha256": "fec87b63ab8ad75c5a1e9549c263b49229d039b818f89565f89914ab4889fc71"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/CoverageCases.cs",
+      "size": 5509,
+      "sha256": "3a1e9b2423dc66e53ec69d0356e020329260b617cfbae767f0c9107411a4ed16"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs",
+      "size": 20539,
+      "sha256": "28a840c2766f389d63b8e9813372e4d203707ac81013c37362e57e8a63d42e9b"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs",
+      "size": 13982,
+      "sha256": "20a441347217b84192a09e3d8d6a3f4ca3b8306a754884fdc1756b9c7d1a1530"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/HardeningCases.cs",
+      "size": 18812,
+      "sha256": "9eb0f110d07c78b2c445a24b910713c20d4d9ecb3fd554ed58694f3cb51eb907"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/InitRecoveryCases.cs",
+      "size": 18085,
+      "sha256": "545c8688a1435005ba73e843f1351a169dbae1516b8ad7bda604ab733d4b1cbb"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs",
+      "size": 11654,
+      "sha256": "f05728e61dcb91efd2c4ac862a01dc99c2282449a0c003db478486af858e618e"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/MeasurementWorkflowCases.cs",
+      "size": 9494,
+      "sha256": "8660e2d9e6cb8cf7a9f97cf581320cda97c092ea1ae5dd351de9206c3b420035"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/OffsetInitCases.cs",
+      "size": 15694,
+      "sha256": "c50aa1a34144e9bacf020190ff616b2eb51c7fdd00bbb077f9d8910e79840ef8"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs",
+      "size": 4855,
+      "sha256": "a9d6ca1c5b127093f0836a579edf26175f1c668163c5b64988a0c83d385c3418"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/PresentationCases.cs",
+      "size": 5231,
+      "sha256": "0edbbed3dbd505982f4bdd8f43cd0b7d54a2c3cc460815268f40a7047b007007"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/Program.cs",
+      "size": 55160,
+      "sha256": "10ecde77554808c14561ea94c2980424e555e77aa990a163c89291e6ea45cd70"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/README.md",
+      "size": 5317,
+      "sha256": "86f37cc716f2804dc9d189b39a58de8dcb81f8e94f9463c52d7d363b7c6d67ac"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs",
+      "size": 10703,
+      "sha256": "c558f1ed9af3f784eb1f225956fb049205bc8d6fb04751397b38e8d8490a827f"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/ReplacementWorkflowCases.cs",
+      "size": 9161,
+      "sha256": "cd435b8fa6ec6297cdbeebe95f4f9e396926d255b619f79989e963895eb3ab9f"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/RepresentativeApplyCases.cs",
+      "size": 10753,
+      "sha256": "e3bc3a9fd6c784bd5f6ad505ef88f5185088aed7e8a54412378e3b3ee5dcd2bd"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/RepresentativeCases.cs",
+      "size": 6496,
+      "sha256": "636f1a8c7a76c65ec1a6edc23aaaf740834f9ae02a52dd4fa4ec903e204b4d81"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs",
+      "size": 12804,
+      "sha256": "a678cc982ec7cdee0dace4e5f19db00584b0f6a83f6eae72107307a793ff259c"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs",
+      "size": 3795,
+      "sha256": "3bf1488e98b49bff6176aa21051cabb5f3749ea1426b4f8613781f0969df802f"
+    },
+    {
+      "path": "tests/ManualInspection/ControllerHarness/SyncCases.cs",
+      "size": 26190,
+      "sha256": "311f67d17de6905765a932d78a5ad8289023c4f4afd718155223bb99240335ac"
+    },
+    {
+      "path": "tests/ManualInspection/ExternalResultsHarness/ExternalResultsHarness.csproj",
+      "size": 360,
+      "sha256": "073c4217281ceaaf970500c555726de2b9fa2325d510b00e7931c77356570a2f"
+    },
+    {
+      "path": "tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs",
+      "size": 6196,
+      "sha256": "d246996dc4c755a493adb15c7bb2884ec30c00f83f8f1f016bf19f413990798f"
+    },
+    {
+      "path": "tests/ManualInspection/ExternalResultsHarness/Program.cs",
+      "size": 9388,
+      "sha256": "6f5148a81a72ded2daf197c2f43bc170bf6e8bb50b604a4d3fc111a0ce06d37b"
+    },
+    {
+      "path": "tests/ManualInspection/ExternalResultsHarness/README.md",
+      "size": 2090,
+      "sha256": "a764d73dfd8e2e332ac7e1543f143897ecae6f0d3ab89beccd8365ab338f4e6c"
+    },
+    {
+      "path": "tests/ManualInspection/FINAL_REVIEW_OFFSET_QA.md",
+      "size": 3010,
+      "sha256": "32a1266bbeff1f87ba51b52dc2dda46d687e78ae52d72002599b05cb575e6e6c"
+    },
+    {
+      "path": "tests/ManualInspection/FIRST_LOAD_PANELS_QA.md",
+      "size": 4056,
+      "sha256": "197461614d762d90f1cf2a3756162c0df9de051f4984ddd7a3c22461e6013fbe"
+    },
+    {
+      "path": "tests/ManualInspection/FirstLoadStateCases.cs",
+      "size": 13314,
+      "sha256": "50d255a86cc7f8ffd9dc0c33ea4bf39da089fed1fb964c1a3e62b00137e9bf2a"
+    },
+    {
+      "path": "tests/ManualInspection/HARDENING_QA.md",
+      "size": 8971,
+      "sha256": "cd6ab975229ef692476b4f9f92e13529575d6cfb43212b3f385a14a377039d19"
+    },
+    {
+      "path": "tests/ManualInspection/HTML_PARITY_CHECKLIST.md",
+      "size": 5163,
+      "sha256": "e4182e3db277efd1d3c7f30fc80d8c3a581035442d2b0163a93617b428f567fb"
+    },
+    {
+      "path": "tests/ManualInspection/IncrementalLoopHarness/IncrementalLoopHarness.csproj",
+      "size": 827,
+      "sha256": "c4c48d5a97335ed60056d59278d6996194863d9ba4d68d517d09f5541b68133c"
+    },
+    {
+      "path": "tests/ManualInspection/IncrementalLoopHarness/Program.cs",
+      "size": 5348,
+      "sha256": "1c122107b8042d701d68a1509360fc7256cf11cdd368de72070f23c7bc7853fc"
+    },
+    {
+      "path": "tests/ManualInspection/InitRecoveryCases.cs",
+      "size": 10316,
+      "sha256": "ed08e35ff74a6925c2b3322ab06aab3543258f1edb565f501e74aff7c846ffec"
+    },
+    {
+      "path": "tests/ManualInspection/LegacySerializationHarness/generate_and_check.py",
+      "size": 8530,
+      "sha256": "08658eb34d52ed755d3e0cda75d25587cd32ce61eecb187893f9cac7790ac2b9"
+    },
+    {
+      "path": "tests/ManualInspection/MAP_FIRST_QA.md",
+      "size": 3658,
+      "sha256": "2dfcedaa24e8a9da92c9cc53c81b7af8198b8c25c5d5f2aa2f4c0d365a7658af"
+    },
+    {
+      "path": "tests/ManualInspection/MASTER_INTEGRATION_QA.md",
+      "size": 4417,
+      "sha256": "ab59db618bd65fe8e9f214dcc0f8abb37cfb445848bb203bc4cc59862a1bf177"
+    },
+    {
+      "path": "tests/ManualInspection/MEASUREMENT_WORKFLOW_QA.md",
+      "size": 5860,
+      "sha256": "96c293dd09fec0a2556f660c08e0a37db439c0d7282b033c4196eca515774df9"
+    },
+    {
+      "path": "tests/ManualInspection/ManualInspection.Tests.csproj",
+      "size": 1213,
+      "sha256": "f0730961c33794dc1fd2e89259f9fd43759ee6ee19c111cab865cbacc81f37d8"
+    },
+    {
+      "path": "tests/ManualInspection/MeasurementWorkflowCases.cs",
+      "size": 13794,
+      "sha256": "16cf5c5d939956b45dd52170847f874e3c44455ec6e609b34ef0777b14131f29"
+    },
+    {
+      "path": "tests/ManualInspection/MultiCellBulkCases.cs",
+      "size": 7596,
+      "sha256": "52fc9d313dd68ed224578c1738b355b8c4266eda0a4b04af8df89315c34f708d"
+    },
+    {
+      "path": "tests/ManualInspection/NuGet.Config",
+      "size": 121,
+      "sha256": "e2f87ecb7f3c504c0628796d48d2260063147ab6dd61d6df5fc97b44345a2c5a"
+    },
+    {
+      "path": "tests/ManualInspection/OFFSET_INIT_QA.md",
+      "size": 6647,
+      "sha256": "ebe8604e91d8141107ca299606efda110b909870d2bd40e8955815361666a774"
+    },
+    {
+      "path": "tests/ManualInspection/OffsetAccumulationCases.cs",
+      "size": 10678,
+      "sha256": "5f6b15ce01a41dd8a7a8e785aaa18f6d56a22b68861f2449b2b2dff00ba4d987"
+    },
+    {
+      "path": "tests/ManualInspection/OffsetInitCases.cs",
+      "size": 9765,
+      "sha256": "5b6127b74d9a1a64da80c481246d2d893a7528793715d0aa85c7ffc56a3a9b5c"
+    },
+    {
+      "path": "tests/ManualInspection/PerformanceHarness/PerformanceHarness.csproj",
+      "size": 1317,
+      "sha256": "d0f5fc6efb2e8b22ebf38b9abb69cd85386fd65f7c0abc0b713af4bb9acf5e0e"
+    },
+    {
+      "path": "tests/ManualInspection/PerformanceHarness/Program.cs",
+      "size": 12522,
+      "sha256": "8d0d11e755fb0cef43a5d832fa7ef1f156bb04942edaffd5f6931a6ca125b1bf"
+    },
+    {
+      "path": "tests/ManualInspection/PerformanceHarness/README.md",
+      "size": 3027,
+      "sha256": "6d0f64bd9c6df4376168915b71c5ff40e34f599c27aac6d4cb6b4ddcac25ffb5"
+    },
+    {
+      "path": "tests/ManualInspection/PerformanceSafetyCases.cs",
+      "size": 5308,
+      "sha256": "cf92871148194ed1397d10e0584b2935c01fb8626ee184171405eb8baaa4e72a"
+    },
+    {
+      "path": "tests/ManualInspection/Program.cs",
+      "size": 56478,
+      "sha256": "80caac6670de2bff58593ef5d9c2fe92e84477a7fa9c844616ca678c51974e5d"
+    },
+    {
+      "path": "tests/ManualInspection/QA_REVIEW.md",
+      "size": 5139,
+      "sha256": "2eb8ded086ad4acf482e23b61149c47178ffef4f78fb0e07b034eeabeed0b0f1"
+    },
+    {
+      "path": "tests/ManualInspection/README.md",
+      "size": 10872,
+      "sha256": "b7a4dceaa2c7feaf87401fbca5e63422c5af96e637a5a4d4e25a116b108f2baa"
+    },
+    {
+      "path": "tests/ManualInspection/RETRY_VISIBILITY_QA.md",
+      "size": 3893,
+      "sha256": "485604bbca4e7a9948977dba548859b48ec6b441705bcc1f04cc66b4f1ff66cc"
+    },
+    {
+      "path": "tests/ManualInspection/ReferenceValueCases.cs",
+      "size": 12617,
+      "sha256": "53508c9d5d1963d994f883f9f026e4696b5a07ebf98cd3d5ab5d4aad73356062"
+    },
+    {
+      "path": "tests/ManualInspection/ReplacementWorkflowCases.cs",
+      "size": 12961,
+      "sha256": "5e7ae38386bf7d156dde8753443b690fea9aec4d3aa3e69d619837b03cba4923"
+    },
+    {
+      "path": "tests/ManualInspection/RepresentativeApplyCases.cs",
+      "size": 11438,
+      "sha256": "8691f1f8146b4debe431edcd0ba38178104f03d61531ddf232062689e212af8b"
+    },
+    {
+      "path": "tests/ManualInspection/RetryVisibilityCases.cs",
+      "size": 8415,
+      "sha256": "18163da9e979912858298d6f38509fbd7d5d92540619e18d841a400ed0dfb216"
+    },
+    {
+      "path": "tests/ManualInspection/STANDARD_SELECTION_REFERENCE_QA.md",
+      "size": 3790,
+      "sha256": "b4ae463c3eed88aca25624af2a4f787fe0642631a0a9d63dd6bd6ea4e57f7968"
+    },
+    {
+      "path": "tests/ManualInspection/SYNC_QA.md",
+      "size": 5812,
+      "sha256": "a66dbc25f1d2d70ae9f940dc5f6fe68d28fd6a09a6e1a6cffd9d7a65030ce57c"
+    },
+    {
+      "path": "tests/ManualInspection/StateSequenceCases.cs",
+      "size": 9529,
+      "sha256": "02f5e6fb13bd5360a062b003e579f900f83017f569a0c2c21b495b75ee25dd73"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs",
+      "size": 17482,
+      "sha256": "80ac12c9078ab4128049fcfd5e9651b8c7bb33ba29f116ab11d6b047a496903b"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/BulkHistoryCases.cs",
+      "size": 13482,
+      "sha256": "2272ee078eb66b1c7795d96d8cee246b22ddc41fa848e4b4e783b646d16a2c1d"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs",
+      "size": 15327,
+      "sha256": "23d2b04914280ce64f0ab429a57f692331db5cfac648e4f9ad7441d8ac8f6301"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/CellOverviewCases.cs",
+      "size": 73731,
+      "sha256": "726f9f2f980c2f48d737d421efc16a1b5a5fc4f4c8428577b36239bd92592a86"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/CoverageCompactCases.cs",
+      "size": 18292,
+      "sha256": "b944b33cac29d8c1891efe07365ddf3d0accb252cb74a2fd8ac67cd0e36022da"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs",
+      "size": 9509,
+      "sha256": "8f89d10564765ab9d2ab03dbb4e62275aedb27e97baa84b5d714959b3cfd0b11"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/FinalOffsetCases.cs",
+      "size": 7774,
+      "sha256": "e2ef6cefdc7bac061970b2ee54bcf478559d70926d20a1b0eac6668bbceded12"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/HardeningCases.cs",
+      "size": 10568,
+      "sha256": "9a339a0c2820bad73fdd4188af73578d39be9d12fbe89d8ec726b057bef7a1d9"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/LocateCellBulkCases.cs",
+      "size": 17037,
+      "sha256": "8acae8351997349edae73b6da5ca6a835bc77b11dc14137eef510b93b70e7ef9"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/ManualInspection.UiHarness.csproj",
+      "size": 3939,
+      "sha256": "8c7de9bbedfc2af7561abfe04cf02825c689558abf98daa72338e04f8f3ae2ba"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/MapFirstCases.cs",
+      "size": 16269,
+      "sha256": "0b37b1a1cfde8052373ec077ba17b570fe3d8e6d93317eae1d003c2188b714b2"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs",
+      "size": 13166,
+      "sha256": "fc8fdb96013ccad6eb09d458b3c25590d66c206fe1f9a2ec8185de9934e5f7bd"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/NuGet.Config",
+      "size": 75,
+      "sha256": "d240b9affa63e3d05d49f0463bc05947ed2ff1d6c97159e1a4ce73fec946d5ef"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/OffsetInitCases.cs",
+      "size": 6101,
+      "sha256": "a0c9c09338abe75404ff3b53f224721aa89e3f67c74fd18837f61c4eaaa5df99"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/PerformanceProgressCases.cs",
+      "size": 18746,
+      "sha256": "68f2950e8aefd60be2b112ba842f147414018e0d8fd7203aa405fad02ac73bb4"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/Program.cs",
+      "size": 41693,
+      "sha256": "5c116d14d8ff595e9f18a6393e39b50604e1dcff702babf423ba8547403265d0"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/README.md",
+      "size": 11124,
+      "sha256": "bf86bff829e70e676c115443d2b7f522ad02e52aa29771baf520a0cabe8e1a5c"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs",
+      "size": 15504,
+      "sha256": "58b6266fe53adc7fb022ab61409ccd27c9e9a3726ac8258cf2690afbd3f24cef"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs",
+      "size": 30005,
+      "sha256": "b20896375dabe3736da95359c1b0f283c38b1c21f1a251734bbe3c29d017d223"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/RepresentativeCases.cs",
+      "size": 9284,
+      "sha256": "70d503ccf1503b3cde946bf0a2b4f5207d1cce240fe558fa7aa7212b8b225046"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/SidePanelsCases.cs",
+      "size": 18102,
+      "sha256": "7ee454661d0a5fd8db65ae8b34cb2b38f0dd5ffa7ecb1e31c9d2932a32e0cf66"
+    },
+    {
+      "path": "tests/ManualInspection/UiHarness/VisualUsabilityCases.cs",
+      "size": 33434,
+      "sha256": "03e285e85020a4ab161390c7c5c64a8e49408b2bc7828a1db3c068152a41e3fa"
+    },
+    {
+      "path": "tests/ManualInspection/VISUAL_USABILITY_QA.md",
+      "size": 6409,
+      "sha256": "a6dda86f5d228195636eb0229fae56f83502f06597b8d25fd7e43f5479418f76"
+    },
+    {
+      "path": "tests/ManualInspection/verify_bulk_final_consistency.py",
+      "size": 5870,
+      "sha256": "2b53ff66dcd828460fce8cb7b7693e23c490ae5dc4f6598363032563ed2fc09b"
+    },
+    {
+      "path": "tests/ManualInspection/verify_cell_csv_workflow.py",
+      "size": 6702,
+      "sha256": "29b3f4b3768f6222b52657aa5bf1482efa6ebc7ba4bbc6069615a17ca67efc95"
+    },
+    {
+      "path": "tests/ManualInspection/verify_existing_final_csv.py",
+      "size": 6630,
+      "sha256": "3f6665cb7d69b7e7f0980d602264a52e13b1fa23d9713de90124241557998520"
+    },
+    {
+      "path": "tests/ManualInspection/verify_final_review_offset.py",
+      "size": 7366,
+      "sha256": "b0124b4b51d45364b07877b911e407f83c272310d5b324b1c08e3e2f0f7b2d46"
+    },
+    {
+      "path": "tests/ManualInspection/verify_incremental_overwrite_scope.py",
+      "size": 5849,
+      "sha256": "5742539e63ea7979267783027e3a5319abc57d5f5aefa332dcb29559b5e16be4"
+    },
+    {
+      "path": "tests/ManualInspection/verify_master_integration.py",
+      "size": 6480,
+      "sha256": "4af9af2c367af3ba4bc6e61d613e4f050a1f11c735291ad40db8b330edae43f5"
+    },
+    {
+      "path": "tests/ManualInspection/verify_performance_scope.py",
+      "size": 5570,
+      "sha256": "0da3f778c9f3e3c53dd75ddaeff055bf191c6b70553f7bac413374476d6b07b9"
+    },
+    {
+      "path": "tests/ManualInspection/verify_refresh_locate_scope.py",
+      "size": 6407,
+      "sha256": "d852be29d01aaf1c6f33b5909a6b1d4aca8927c02cfec4ad614eb831c02ae9e5"
+    },
+    {
+      "path": "tests/ManualInspection/verify_replacement_workflow.py",
+      "size": 8148,
+      "sha256": "b7facf92de237e4de868e306e207ba945ecd93d0426719dbaf7357bd8ad6d2da"
+    },
+    {
+      "path": "tests/ManualInspection/verify_representative_apply.py",
+      "size": 5664,
+      "sha256": "99593502f07b34049bd10a17a7e9a86cd89ed23dd756e256a979575ac21c4e8b"
+    },
+    {
+      "path": "tests/ManualInspection/verify_scope.py",
+      "size": 5980,
+      "sha256": "4bd1c12989f13a01e47aba739649244bfce3c5d903652433c829512546eae528"
+    }
+  ]
+}

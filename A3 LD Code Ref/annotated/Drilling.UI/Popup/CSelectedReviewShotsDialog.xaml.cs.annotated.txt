@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs
-Commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
@@ -15,55 +15,63 @@ L000005 |  ⟦EOL⟧
 L000006 | public partial class CSelectedReviewShotsDialog : Window ⟦EOL⟧
 // 해설 L7: 구문 블록 경계입니다.
 L000007 | { ⟦EOL⟧
-// 해설 L8: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CSelectedReviewShotsDialog.CSelectedReviewShotsDialog(System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_REVIEW_SELECTED_SHOT_ROW>, int)
-L000008 |     public CSelectedReviewShotsDialog(IReadOnlyList<ST_REVIEW_SELECTED_SHOT_ROW> rows, int headCount) ⟦EOL⟧
+// 해설 L8: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CSelectedReviewShotsDialog.CSelectedReviewShotsDialog(System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_REVIEW_SELECTED_SHOT_ROW>, int, bool)
+L000008 |     public CSelectedReviewShotsDialog(IReadOnlyList<ST_REVIEW_SELECTED_SHOT_ROW> rows, int headCount, bool groupByCell = false) ⟦EOL⟧
 // 해설 L9: 구문 블록 경계입니다 · 소속 .ctor.
 L000009 |     { ⟦EOL⟧
 // 해설 L10: 함수·델리게이트 또는 객체 생성자를 호출합니다: InitializeComponent()
 L000010 |         InitializeComponent(); ⟦EOL⟧
 // 해설 L11: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(row => row.HeadNo).ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(row => row.HeadNo) / 지역 변수를 선언합니다: var selectedHeads = rows.Select(row => row.HeadNo).ToHashSet(); / 변수의 초기값을 지정합니다: selectedHeads = rows.Select(row => row.HeadNo).ToHashSet()
 L000011 |         var selectedHeads = rows.Select(row => row.HeadNo).ToHashSet(); ⟦EOL⟧
-// 해설 L12: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Concat(Enumerable.Range(1, headCount) .Where(headNo => !selectedHeads.Contains(headNo)) .Select(headNo => new ST_REVIEW_SELECTED_SHOT_ROW(headNo, 0, 0, "선택된 Shot 없음") { IsEmpty = true })) .OrderBy(row => row.HeadNo … / 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Concat(Enumerable.Range(1, headCount) .Where(headNo => !selectedHeads.Contains(headNo)) .Select(headNo => new ST_REVIEW_SELECTED_SHOT_ROW(headNo, 0, 0, "선택된 Shot 없음") { IsEmpty = true })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(1, headCount) .Where(he
-L000012 |         var displayRows = rows.Concat(Enumerable.Range(1, headCount) ⟦EOL⟧
+// 해설 L12: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Concat(Enumerable.Range(1, groupByCell ? 0 : headCount) .Where(headNo => !selectedHeads.Contains(headNo)) .Select(headNo => new ST_REVIEW_SELECTED_SHOT_ROW(headNo, 0, 0, "선택된 Shot 없음") { IsEmpty = true })) .OrderBy(… / 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Concat(Enumerable.Range(1, groupByCell ? 0 : headCount) .Where(headNo => !selectedHeads.Contains(headNo)) .Select(headNo => new ST_REVIEW_SELECTED_SHOT_ROW(headNo, 0, 0, "선택된 Shot 없음") { IsEmpty = true })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(1, gr
+L000012 |         var displayRows = rows.Concat(Enumerable.Range(1, groupByCell ? 0 : headCount) ⟦EOL⟧
 // 해설 L13: 함수·델리게이트 또는 객체 생성자를 호출합니다: selectedHeads.Contains(headNo)
 L000013 |                 .Where(headNo => !selectedHeads.Contains(headNo)) ⟦EOL⟧
 // 해설 L14: 값을 대상에 대입합니다: IsEmpty = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_SELECTED_SHOT_ROW(headNo, 0, 0, "선택된 Shot 없음") { IsEmpty = true }
 L000014 |                 .Select(headNo => new ST_REVIEW_SELECTED_SHOT_ROW(headNo, 0, 0, "선택된 Shot 없음") { IsEmpty = true })) ⟦EOL⟧
-// 해설 L15: 조건에 따라 결과식을 선택합니다: row.HeadNo > 0 ? row.HeadNo : int.MaxValue
-L000015 |             .OrderBy(row => row.HeadNo > 0 ? row.HeadNo : int.MaxValue) ⟦EOL⟧
-// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CSelectedReviewShotsDialog.CSelectedReviewShotsDialog(System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_REVIEW_SELECTED_SHOT_ROW>, int)
-L000016 |             .ThenBy(row => row.CellNo) ⟦EOL⟧
-// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CSelectedReviewShotsDialog.CSelectedReviewShotsDialog(System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_REVIEW_SELECTED_SHOT_ROW>, int)
+// 해설 L15: 조건에 따라 결과식을 선택합니다: groupByCell ? row.CellNo : row.HeadNo > 0 ? row.HeadNo : int.MaxValue / 조건에 따라 결과식을 선택합니다: row.HeadNo > 0 ? row.HeadNo : int.MaxValue
+L000015 |             .OrderBy(row => groupByCell ? row.CellNo : row.HeadNo > 0 ? row.HeadNo : int.MaxValue) ⟦EOL⟧
+// 해설 L16: 조건에 따라 결과식을 선택합니다: groupByCell ? row.HeadNo : row.CellNo
+L000016 |             .ThenBy(row => groupByCell ? row.HeadNo : row.CellNo) ⟦EOL⟧
+// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CSelectedReviewShotsDialog.CSelectedReviewShotsDialog(System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_REVIEW_SELECTED_SHOT_ROW>, int, bool)
 L000017 |             .ThenBy(row => row.ShotNo) ⟦EOL⟧
-// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CSelectedReviewShotsDialog.CSelectedReviewShotsDialog(System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_REVIEW_SELECTED_SHOT_ROW>, int)
+// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CSelectedReviewShotsDialog.CSelectedReviewShotsDialog(System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_REVIEW_SELECTED_SHOT_ROW>, int, bool)
 L000018 |             .ToArray(); ⟦EOL⟧
 // 해설 L19: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ListCollectionView(displayRows) / 지역 변수를 선언합니다: var view = new ListCollectionView(displayRows); / 변수의 초기값을 지정합니다: view = new ListCollectionView(displayRows)
 L000019 |         var view = new ListCollectionView(displayRows); ⟦EOL⟧
-// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.GroupDescriptions.Add(new PropertyGroupDescription(nameof(ST_REVIEW_SELECTED_SHOT_ROW.Head))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new PropertyGroupDescription(nameof(ST_REVIEW_SELECTED_SHOT_ROW.Head)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(ST_REVIEW_SELECTED_SHOT_ROW.Head)
-L000020 |         view.GroupDescriptions.Add(new PropertyGroupDescription(nameof(ST_REVIEW_SELECTED_SHOT_ROW.Head))); ⟦EOL⟧
-// 해설 L21: 값을 대상에 대입합니다: ShotGrid.ItemsSource = view
-L000021 |         ShotGrid.ItemsSource = view; ⟦EOL⟧
-// 해설 L22: 값을 대상에 대입합니다: SummaryText.Text = $"선택한 Shot: {rows.Count:N0}개 · Head / Cell / Shot 순서"
-L000022 |         SummaryText.Text = $"선택한 Shot: {rows.Count:N0}개 · Head / Cell / Shot 순서"; ⟦EOL⟧
-// 해설 L23: 값을 대상에 대입합니다: EmptyText.Visibility = displayRows.Length == 0 ? Visibility.Visible : Visibility.Collapsed / 조건에 따라 결과식을 선택합니다: displayRows.Length == 0 ? Visibility.Visible : Visibility.Collapsed
-L000023 |         EmptyText.Visibility = displayRows.Length == 0 ? Visibility.Visible : Visibility.Collapsed; ⟦EOL⟧
-// 해설 L24: 구문 블록 경계입니다 · 소속 .ctor.
-L000024 |     } ⟦EOL⟧
-L000025 |  ⟦EOL⟧
-// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: Close()
-L000026 |     private void OnCloseClicked(object sender, RoutedEventArgs e) => Close(); ⟦EOL⟧
-// 해설 L27: 구문 블록 경계입니다.
-L000027 | } ⟦EOL⟧
-L000028 |  ⟦EOL⟧
-// 해설 L29: 타입의 구조/상속 선언입니다: public sealed record ST_REVIEW_SELECTED_SHOT_ROW(int HeadNo, int CellNo, int ShotNo, string ShotName)
-L000029 | public sealed record ST_REVIEW_SELECTED_SHOT_ROW(int HeadNo, int CellNo, int ShotNo, string ShotName) ⟦EOL⟧
-// 해설 L30: 구문 블록 경계입니다.
-L000030 | { ⟦EOL⟧
-// 해설 L31: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.ST_REVIEW_SELECTED_SHOT_ROW.IsEmpty
-L000031 |     public bool IsEmpty { get; init; } ⟦EOL⟧
-// 해설 L32: 조건에 따라 결과식을 선택합니다: HeadNo > 0 ? $"HEAD {HeadNo:00}" : "미할당"
-L000032 |     public string Head => HeadNo > 0 ? $"HEAD {HeadNo:00}" : "미할당"; ⟦EOL⟧
-// 해설 L33: 조건에 따라 결과식을 선택합니다: IsEmpty ? "-" : $"CELL {CellNo:00}"
-L000033 |     public string Cell => IsEmpty ? "-" : $"CELL {CellNo:00}"; ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.GroupDescriptions.Add(new PropertyGroupDescription(groupByCell ? nameof(ST_REVIEW_SELECTED_SHOT_ROW.Cell) : nameof(ST_REVIEW_SELECTED_SHOT_ROW.Head))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new PropertyGroupDescription(groupByCell ? nameof(ST_REVIEW_SELECTED_SHOT_ROW.Cell) : nameof(ST_REVIEW_SELECTED_SHOT_ROW.Head)) / 조건에 따라 결과식을 선택합니다: groupByCell ? nameof(ST_REVIEW_SELECTED_SHOT_ROW.Cell) : nameof(ST_REVIEW_SELECTED_SHOT_ROW.Head)
+L000020 |         view.GroupDescriptions.Add(new PropertyGroupDescription(groupByCell ⟦EOL⟧
+// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(ST_REVIEW_SELECTED_SHOT_ROW.Cell) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(ST_REVIEW_SELECTED_SHOT_ROW.Head)
+L000021 |             ? nameof(ST_REVIEW_SELECTED_SHOT_ROW.Cell) : nameof(ST_REVIEW_SELECTED_SHOT_ROW.Head))); ⟦EOL⟧
+// 해설 L22: 값을 대상에 대입합니다: ShotGrid.ItemsSource = view
+L000022 |         ShotGrid.ItemsSource = view; ⟦EOL⟧
+// 해설 L23: 값을 대상에 대입합니다: SummaryText.Text = groupByCell ? $"선택한 SHOT: {rows.Count:N0}개 · CELL {rows.Select(row => row.CellNo).Distinct().Count():N0}개 · CELL / HEAD / SHOT 순서" : $"선택한 Shot: {rows.Count:N0}개 · Head / Cell / Shot 순서" / 조건에 따라 결과식을 선택합니다: groupByCell ? $"선택한 SHOT: {rows.Count:N0}개 · CELL {rows.Select(row => row.CellNo).Distinct().Count():N0}개 · CELL / HEAD / SHOT 순서" : $"선택한 Shot: {rows.Count:N0}개 · Head / Cell / Shot 순서"
+L000023 |         SummaryText.Text = groupByCell ⟦EOL⟧
+// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(row => row.CellNo).Distinct().Count() / 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(row => row.CellNo).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(row => row.CellNo)
+L000024 |             ? $"선택한 SHOT: {rows.Count:N0}개 · CELL {rows.Select(row => row.CellNo).Distinct().Count():N0}개 · CELL / HEAD / SHOT 순서" ⟦EOL⟧
+// 해설 L25: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CSelectedReviewShotsDialog.CSelectedReviewShotsDialog(System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_REVIEW_SELECTED_SHOT_ROW>, int, bool)
+L000025 |             : $"선택한 Shot: {rows.Count:N0}개 · Head / Cell / Shot 순서"; ⟦EOL⟧
+// 해설 L26: 값을 대상에 대입합니다: CellColumn.Visibility = groupByCell ? Visibility.Collapsed : Visibility.Visible / 조건에 따라 결과식을 선택합니다: groupByCell ? Visibility.Collapsed : Visibility.Visible
+L000026 |         CellColumn.Visibility = groupByCell ? Visibility.Collapsed : Visibility.Visible; ⟦EOL⟧
+// 해설 L27: 값을 대상에 대입합니다: EmptyText.Visibility = displayRows.Length == 0 ? Visibility.Visible : Visibility.Collapsed / 조건에 따라 결과식을 선택합니다: displayRows.Length == 0 ? Visibility.Visible : Visibility.Collapsed
+L000027 |         EmptyText.Visibility = displayRows.Length == 0 ? Visibility.Visible : Visibility.Collapsed; ⟦EOL⟧
+// 해설 L28: 구문 블록 경계입니다 · 소속 .ctor.
+L000028 |     } ⟦EOL⟧
+L000029 |  ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: Close()
+L000030 |     private void OnCloseClicked(object sender, RoutedEventArgs e) => Close(); ⟦EOL⟧
+// 해설 L31: 구문 블록 경계입니다.
+L000031 | } ⟦EOL⟧
+L000032 |  ⟦EOL⟧
+// 해설 L33: 타입의 구조/상속 선언입니다: public sealed record ST_REVIEW_SELECTED_SHOT_ROW(int HeadNo, int CellNo, int ShotNo, string ShotName)
+L000033 | public sealed record ST_REVIEW_SELECTED_SHOT_ROW(int HeadNo, int CellNo, int ShotNo, string ShotName) ⟦EOL⟧
 // 해설 L34: 구문 블록 경계입니다.
-L000034 | } ⟦EOL⟧
+L000034 | { ⟦EOL⟧
+// 해설 L35: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.ST_REVIEW_SELECTED_SHOT_ROW.IsEmpty
+L000035 |     public bool IsEmpty { get; init; } ⟦EOL⟧
+// 해설 L36: 조건에 따라 결과식을 선택합니다: HeadNo > 0 ? $"HEAD {HeadNo:00}" : "미할당"
+L000036 |     public string Head => HeadNo > 0 ? $"HEAD {HeadNo:00}" : "미할당"; ⟦EOL⟧
+// 해설 L37: 조건에 따라 결과식을 선택합니다: IsEmpty ? "-" : $"CELL {CellNo:00}"
+L000037 |     public string Cell => IsEmpty ? "-" : $"CELL {CellNo:00}"; ⟦EOL⟧
+// 해설 L38: 구문 블록 경계입니다.
+L000038 | } ⟦EOL⟧

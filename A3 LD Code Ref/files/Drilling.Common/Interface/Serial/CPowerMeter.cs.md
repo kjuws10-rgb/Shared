@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | 216686ff7781406df15e78760fa99c476b3224135175c866c367b71afbcfab21 |
 | 파일 분류 | code |
 | 원본 크기/행 | 17,474 bytes / 443 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -78,7 +78,7 @@
 
 ### FieldDeclaration `ResponsePollIntervalMs` · L17–17
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L17-L17)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -99,7 +99,7 @@
 
 ### FieldDeclaration `MaxResponseLength` · L18–18
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L18-L18)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -120,7 +120,7 @@
 
 ### FieldDeclaration `DiagnosticTailLength` · L19–19
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L19-L19)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -141,7 +141,7 @@
 
 ### FieldDeclaration `MaxReadAttempts` · L20–20
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L20-L20)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -162,7 +162,7 @@
 
 ### FieldDeclaration `_responseRecoveryRequired` · L21–21
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L21-L21)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -177,7 +177,7 @@
 
 ### PropertyDeclaration `CommandNewLine` · L22–28
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:22–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L22-L28)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:22–28](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L22-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -192,7 +192,7 @@
 
 ### GetAccessorDeclaration `get_CommandNewLine` · L24–27
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:24–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L24-L27)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:24–27](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L24-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -213,7 +213,7 @@
 
 ### MethodDeclaration `FormatCommand` · L30–33
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:30–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L30-L33)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:30–33](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L30-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -232,7 +232,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L55-L55) | FormatCommand | True |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L55-L55) | FormatCommand | True |
 
 호출하는 대상과 해석 범위:
 
@@ -251,7 +251,7 @@
 
 ### MethodDeclaration `ConfigureSerialPort` · L35–38
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:35–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L35-L38)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:35–38](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L35-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -278,7 +278,7 @@
 
 ### MethodDeclaration `Execute` · L40–85
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:40–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L40-L85)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:40–85](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L40-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -382,7 +382,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteWithReceiveRetry` · L87–137
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:87–137](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L87-L137)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:87–137](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L87-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -479,7 +479,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadResponse` · L139–165
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:139–165](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L139-L165)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:139–165](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L139-L165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -498,7 +498,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L63-L63) | ReadResponse | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L63-L63) | ReadResponse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -526,7 +526,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ReadNextByte` · L143–162
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:143–162](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L143-L162)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:143–162](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L143-L162)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -578,7 +578,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadResponseFrame` · L167–257
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:167–257](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L167-L257)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:167–257](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L167-L257)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -597,7 +597,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L164-L164) | ReadResponseFrame | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L164-L164) | ReadResponseFrame | False |
 
 호출하는 대상과 해석 범위:
 
@@ -739,7 +739,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Fail` · L176–184
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:176–184](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L176-L184)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:176–184](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L176-L184)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -758,13 +758,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L191-L191) | Fail | False |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:212–212](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L212-L212) | Fail | False |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L220-L220) | Fail | False |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:224–224](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L224-L224) | Fail | False |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L238-L238) | Fail | False |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L251-L251) | Fail | False |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:253–253](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L253-L253) | Fail | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L191-L191) | Fail | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:212–212](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L212-L212) | Fail | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L220-L220) | Fail | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:224–224](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L224-L224) | Fail | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L238-L238) | Fail | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L251-L251) | Fail | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:253–253](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L253-L253) | Fail | False |
 
 호출하는 대상과 해석 범위:
 
@@ -801,7 +801,7 @@ flowchart TD
 
 ### MethodDeclaration `IsNoResponseCommand` · L259–262
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:259–262](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L259-L262)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:259–262](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L259-L262)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -820,7 +820,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L62-L62) | IsNoResponseCommand | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L62-L62) | IsNoResponseCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -841,7 +841,7 @@ flowchart TD
 
 ### MethodDeclaration `Build` · L264–279
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:264–279](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L264-L279)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:264–279](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L264-L279)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -861,7 +861,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1486–1486](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L1486-L1486) | CPowerMeter.Build | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1496–1496](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CInterfaceManager.cs#L1496-L1496) | CPowerMeter.Build | False |
 
 호출하는 대상과 해석 범위:
 
@@ -892,7 +892,7 @@ flowchart TD
 
 ### MethodDeclaration `IsSuccessResponse` · L281–284
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:281–284](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L281-L284)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:281–284](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L281-L284)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -911,7 +911,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L294-L294) | IsSuccessResponse | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L294-L294) | IsSuccessResponse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -934,7 +934,7 @@ flowchart TD
 
 ### MethodDeclaration `Apply` · L286–334
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:286–334](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L286-L334)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:286–334](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L286-L334)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -958,8 +958,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1501–1501](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L1501-L1501) | CPowerMeter.Apply | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1520–1520](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L1520-L1520) | CPowerMeter.Apply | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1511–1511](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CInterfaceManager.cs#L1511-L1511) | CPowerMeter.Apply | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1530–1530](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CInterfaceManager.cs#L1530-L1530) | CPowerMeter.Apply | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1043,7 +1043,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyPowerValue` · L336–352
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:336–352](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L336-L352)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:336–352](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L336-L352)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1063,7 +1063,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L301-L301) | ApplyPowerValue | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L301-L301) | ApplyPowerValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1102,7 +1102,7 @@ flowchart TD
 
 ### MethodDeclaration `IsIdentityReply` · L354–356
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:354–356](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L354-L356)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:354–356](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L354-L356)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1121,8 +1121,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L302-L302) | IsIdentityReply | False |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L305-L305) | IsIdentityReply | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L302-L302) | IsIdentityReply | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L305-L305) | IsIdentityReply | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1142,7 +1142,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyBeamPosition` · L358–371
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:358–371](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L358-L371)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:358–371](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L358-L371)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1162,7 +1162,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:317–317](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L317-L317) | ApplyBeamPosition | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:317–317](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L317-L317) | ApplyBeamPosition | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1200,7 +1200,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateSimulationResponse` · L373–386
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:373–386](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L373-L386)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:373–386](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L373-L386)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1222,7 +1222,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L288-L288) | CreateSimulationResponse | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L288-L288) | CreateSimulationResponse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1272,7 +1272,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadWaveLengthNm` · L388–392
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:388–392](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L388-L392)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:388–392](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L388-L392)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1291,7 +1291,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:311–311](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L311-L311) | ReadWaveLengthNm | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:311–311](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L311-L311) | ReadWaveLengthNm | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1313,7 +1313,7 @@ flowchart TD
 
 ### MethodDeclaration `ToMeter` · L394–397
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:394–397](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L394-L397)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:394–397](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L394-L397)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1332,9 +1332,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L272-L272) | ToMeter | False |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:381–381](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L381-L381) | ToMeter | False |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L382-L382) | ToMeter | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L272-L272) | ToMeter | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:381–381](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L381-L381) | ToMeter | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L382-L382) | ToMeter | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1347,7 +1347,7 @@ flowchart TD
 
 ### MethodDeclaration `TryReadPower` · L399–402
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:399–402](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L399-L402)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:399–402](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L399-L402)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1367,8 +1367,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CPowerMeasureRun.cs#L395-L395) | CPowerMeter.TryReadPower | False |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L301-L301) | TryReadPower | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CPowerMeasureRun.cs#L395-L395) | CPowerMeter.TryReadPower | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L301-L301) | TryReadPower | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1391,7 +1391,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadDouble` · L404–408
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:404–408](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L404-L408)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:404–408](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L404-L408)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1410,9 +1410,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:368–368](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L368-L368) | ReadDouble | False |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L369-L369) | ReadDouble | False |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L390-L390) | ReadDouble | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:368–368](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L368-L368) | ReadDouble | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L369-L369) | ReadDouble | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L390-L390) | ReadDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1436,7 +1436,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadLeadingNumber` · L410–419
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:410–419](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L410-L419)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:410–419](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L410-L419)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1455,7 +1455,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:406–406](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L406-L406) | ReadLeadingNumber | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:406–406](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L406-L406) | ReadLeadingNumber | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1483,7 +1483,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesChar` · L412–415
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:412–415](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L412-L415)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:412–415](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L412-L415)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1517,7 +1517,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `ReadPower` · L424–424
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:424–424](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L424-L424)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:424–424](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L424-L424)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1532,7 +1532,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `QueryHardwareDescription` · L425–425
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:425–425](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L425-L425)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:425–425](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L425-L425)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1547,7 +1547,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `QuerySerialNumber` · L426–426
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:426–426](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L426-L426)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:426–426](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L426-L426)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1562,7 +1562,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `QueryWaveLength` · L427–427
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L427-L427)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L427-L427)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1577,7 +1577,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `SetWaveLength` · L428–428
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:428–428](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L428-L428)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:428–428](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L428-L428)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1592,7 +1592,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `QueryBeamPosition` · L429–429
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L429-L429)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L429-L429)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1607,7 +1607,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `StartStreaming` · L430–430
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L430-L430)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L430-L430)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1622,7 +1622,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `StopStreaming` · L431–431
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L431-L431)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L431-L431)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1637,7 +1637,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Reset` · L432–432
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L432-L432)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L432-L432)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1652,7 +1652,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Refresh` · L433–433
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:433–433](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L433-L433)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:433–433](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L433-L433)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1667,7 +1667,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Ok` · L438–438
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:438–438](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L438-L438)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:438–438](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L438-L438)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1682,7 +1682,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Error` · L439–439
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:439–439](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L439-L439)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:439–439](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L439-L439)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1697,7 +1697,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Timeout` · L440–440
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:440–440](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L440-L440)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:440–440](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L440-L440)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1712,7 +1712,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `InvalidResponse` · L441–441
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:441–441](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L441-L441)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:441–441](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L441-L441)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1727,7 +1727,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `NotSupported` · L442–442
 
-[Drilling.Common/Interface/Serial/CPowerMeter.cs:442–442](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L442-L442)
+[Drilling.Common/Interface/Serial/CPowerMeter.cs:442–442](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L442-L442)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

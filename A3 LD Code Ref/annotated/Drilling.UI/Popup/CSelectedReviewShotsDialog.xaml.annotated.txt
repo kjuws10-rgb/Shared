@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml
-Commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: XAML UI 구조·속성·리소스 선언입니다: <Window x:Class="Drilling.UI.Popup.CSelectedReviewShotsDialog"
@@ -41,8 +41,8 @@ L000017 |                 <RowDefinition Height="*" /> ⟦EOL⟧
 L000018 |                 <RowDefinition Height="Auto" /> ⟦EOL⟧
 // 해설 L19: XAML 요소 범위를 닫습니다.
 L000019 |             </Grid.RowDefinitions> ⟦EOL⟧
-// 해설 L20: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="Cur Selected Shot" FontSize="24" FontWeight="SemiBold" />
-L000020 |             <TextBlock Text="Cur Selected Shot" FontSize="24" FontWeight="SemiBold" /> ⟦EOL⟧
+// 해설 L20: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding Title, RelativeSource={RelativeSource AncestorType=Window}}" FontSize="24" FontWeight="SemiBold" />
+L000020 |             <TextBlock Text="{Binding Title, RelativeSource={RelativeSource AncestorType=Window}}" FontSize="24" FontWeight="SemiBold" /> ⟦EOL⟧
 // 해설 L21: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="SummaryText" Grid.Row="1" Margin="0,6,0,16"
 L000021 |             <TextBlock x:Name="SummaryText" Grid.Row="1" Margin="0,6,0,16" ⟦EOL⟧
 // 해설 L22: XAML UI 구조·속성·리소스 선언입니다: FontSize="14" Foreground="{DynamicResource TextMutedBrush}" />
@@ -169,8 +169,8 @@ L000081 |                     </DataGrid.GroupStyle> ⟦EOL⟧
 L000082 |                     <DataGrid.Columns> ⟦EOL⟧
 // 해설 L83: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Head" Binding="{Binding Head}" Width="*" ElementStyle="{StaticResource CellText}" />
 L000083 |                         <DataGridTextColumn Header="Head" Binding="{Binding Head}" Width="*" ElementStyle="{StaticResource CellText}" /> ⟦EOL⟧
-// 해설 L84: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Cell" Binding="{Binding Cell}" Width="*" ElementStyle="{StaticResource CellText}" />
-L000084 |                         <DataGridTextColumn Header="Cell" Binding="{Binding Cell}" Width="*" ElementStyle="{StaticResource CellText}" /> ⟦EOL⟧
+// 해설 L84: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn x:Name="CellColumn" Header="Cell" Binding="{Binding Cell}" Width="*" ElementStyle="{StaticResource CellText}" />
+L000084 |                         <DataGridTextColumn x:Name="CellColumn" Header="Cell" Binding="{Binding Cell}" Width="*" ElementStyle="{StaticResource CellText}" /> ⟦EOL⟧
 // 해설 L85: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Shot" Binding="{Binding ShotName}" Width="1.5*" ElementStyle="{StaticResource CellText}" />
 L000085 |                         <DataGridTextColumn Header="Shot" Binding="{Binding ShotName}" Width="1.5*" ElementStyle="{StaticResource CellText}" /> ⟦EOL⟧
 // 해설 L86: XAML 요소 범위를 닫습니다.

@@ -1,13 +1,36 @@
 # 07. 변경 영향 검토와 Offline Studio에서 이 문서를 쓰는 방법
 
-## 12/08 현재 변경 영향과 검증 경계
+> 최신 원본 기준: 2026-12-11 · 문서12.11.1 · master Ver12.9.0 · 9864b096b93ac57652014d5b64393d6f3bd50097 · 정적 검토/실기 미실행.
 
-이번 비교는 **1ae1e0ec → c8fadf0b**, 문서12.08.0/원본2026.12.7.0입니다. Config/Data의 삭제를 코드 기능 삭제나 새로운 설정 자동생성 완료와 혼동하지 않습니다. 필수 reader·writer는 남아 있고 외부 환경을 선택하는 시작 계약이 추가됐습니다. 자동 per-file·annotated·RAG는 현재 Git 추적 범위를 다루므로 삭제된 양식/운영 파일의 문서가 빠지는 것은 누락 검증 실패가 아닙니다. 현재 소스가 요구하는 외부 양식 계약과 그 검증 시나리오를 이 manual에서 설명합니다.
+## 12.11.1 현행 · 영향·위험·검증
+
+| 위험·구분 | 현재 근거/검증 시나리오 |
+|---|---|
+| 높음·새 정책 | Native만 허용. Fine NG·Rough 중복 기준·1:1 우회 거부를 분리 |
+| 높음·출처 분류 | legacy/MEASURED/EDITED/MANUAL/ERROR 대 CALCULATED/RETAINED의 선택/편집과 계산 모집단을 구분 |
+| 높음·재검 commit | OK뒤NG/취소 때 live 표시 제거·이번 Revision/Offset 미저장 확인. commit후재열기 실패는 별도 |
+| 높음·현재 카메라 | Find Mark는 이동 안 함. 단일 선택·현재위치·Vision timeout·취소/Stage STOP 분리 |
+| 높음·축 검사 | 대소문자·USE Head·controller 배정·SDKStart 뒤 Offline·Online설정수정후재연결 |
+| 중간·진행창 | 중복확인·긴 callback·닫기 제한·busy 복구. 전체 timeout 추가 아님 |
+| 중간·peer | 다중server/SIM/client0/끊김cleanup. CONNECT는 Ready가 아님 |
+| 높음·예외 | 로그 후 기본 미처리 종료 가능·파일/장치 상태·재시작 복구 분리 |
+| 기존 잔건 | Margin 기준·Field/총량검사 연결·Init/CAS 구간·90° globalY 중복은 이번 UI 변경으로 해결되지 않음 |
+
+[Native 방식·DESIGN 단위](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L34-L83) [live·non-OK 거부·Revision·재열기](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L273-L357) [Connect/Start 뒤 검증](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L598-L633) [UI await·진행창 닫기 제한](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L7-L52) [Dispatcher 예외 관찰](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L124-L142)
+
+정적 시험 설계이며 과거 PASS·부분 추출 진단을 새 실행으로 합산하지 않습니다. 본 담당은 빌드·WPF·SDK·장비·AeroScript를 실행하지 않았습니다. Root가 별도 build_validation clone에서 수행한 전체 솔루션 Debug 빌드 0경고/0오류는 별도 컴파일 근거이며 현장 동작 합격이 아닙니다. master 밖 파워 feature는 포함하지 않습니다.
+
+---
+
+
+## 12/08 도입 이력과 유지되는 검증 경계
+
+당시 비교는 **1ae1e0ec → c8fadf0b**, 문서12.08.0/원본2026.12.7.0이었습니다. 아래 외부 파일·경로 계약과 미해결 위험은 현재 원본에서도 확인하며, 이번 비교 c8fadf0b → 9864b096은 맨 위 절에서 구분합니다. Config/Data의 삭제를 코드 기능 삭제나 새로운 설정 자동생성 완료와 혼동하지 않습니다. 필수 reader·writer는 남아 있고 외부 환경을 선택하는 시작 계약이 추가됐습니다. 자동 per-file·annotated·RAG는 현재 Git 추적 범위를 다루므로 삭제된 양식/운영 파일의 문서가 빠지는 것은 누락 검증 실패가 아닙니다. 현재 소스가 요구하는 외부 양식 계약과 그 검증 시나리오를 이 manual에서 설명합니다.
 
 | 우선도 | 확인한 근거·상태 | 다음 검증 |
 |---|---|---|
 | 높음·소스 분기 확정 | 빈 checkout에서 필수 Setting 폼 읽기→예외→Startup 실패. 자동 CSV 재생성 없음 | 새/기존 환경별 외부 Config 전체 배포·헤더/key/주소/단위/Recipe/F 복구 확인 |
-| 높음·복구 보장 미확인 | 모든 Dispatcher 예외를 로그 후 Handled 처리. 실패 작업의 rollback·정지 보장과 별개 | 주입한 UI 명령 실패 뒤 busy/소유권·정지 가능·파일 commit·다음 명령 조건 검증 |
+| 높음·복구 보장 미확인 | Dispatcher 예외를 로그 후 기본 미처리 경로로 둠. 실패 작업의 rollback·정지 보장과 별개 | 주입한 UI 명령 실패 뒤 busy/소유권·정지 가능·파일 commit·다음 명령 조건 검증 |
 | 중간·배포 계약 | catalog 삭제 뒤 실제 알람 ID/LEVEL은 외부 파일에 의존 | 필수 ID·중복·LIGHT/HEAVY·catalog 실패 중 감시 대기 확인 |
 | 중간·경로 변경 | Manual MOF 성공 이력은 환경 Data에 고정, LogManager 있으면 Scanner/Queue 로그도 외부 Log 사용 | custom Script·환경루트 이전·파일 없음·재시작·이전 Shift 자동복구 여부 확인 |
 | 중간·조작 의미 | ALL CONNECT의 중지는 현재 장치 완료 후 다음 시도 방지 | 지연/무응답 드라이버·중지/닫기·설정 저장과의 직렬화 확인 |
@@ -33,13 +56,11 @@ Offline Studio는 현재 implementation을 우선 검색하고, 이 manual은 �
 | Map | 포인터·선택 overlay 분리 | 다수 선택·Pan·Zoom·polygon 경계·context menu |
 | XPS | 명령 후 motor poll을 worker에서 await | 연속 명령·취소·poll lock·실패/중지 반환 |
 
-정적 UI 후보로 Monitor 선택 강조를 남깁니다. 빠른 경로는 SelectedItem을 갱신하지만 immutable 좌표행의 IsSelected는 새로 만들지 않고, XAML은 그 IsSelected로 노란색·굵기 스타일을 정합니다. 처음 선택된 행의 스타일이 남는지 실제 WPF에서 확인해야 합니다. 이를 가공 좌표 오류나 이미 재현된 실기 결함이라고 부르지 않습니다. [빠른 선택](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2890-L2922), [행 생성 시 선택값](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3358-L3389), [immutable 행](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L7052-L7060), [행 스타일 소비](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CMonitorView.xaml#L3778-L3807).
+정적 UI 후보로 Monitor 선택 강조를 남깁니다. 빠른 경로는 SelectedItem을 갱신하지만 immutable 좌표행의 IsSelected는 새로 만들지 않고, XAML은 그 IsSelected로 노란색·굵기 스타일을 정합니다. 처음 선택된 행의 스타일이 남는지 실제 WPF에서 확인해야 합니다. 이를 가공 좌표 오류나 이미 재현된 실기 결함이라고 부르지 않습니다. [빠른 선택](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2890-L2922), [행 생성 시 선택값](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3358-L3389), [immutable 행](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L7052-L7060), [행 스타일 소비](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml#L3778-L3807).
 
 Core300회귀 통과와 Controller stub CS0246는 **2026-12-02 / 원본 `20f78e6…`**의 실행 기록입니다. 이번 2026-12-04 / 원본 `1ae1e0e…`에서 해당 두 회귀는 미실행이며 새 실행 횟수 합산은0입니다. Field/회전/완료계약 검토도 당시 범위와 현재 정적 추적을 구분합니다. 설비 정식 빌드·WPF 전체 시나리오·장비·vendor DLL·AeroScript 실행을 수행했다는 뜻이 아닙니다. 문서 검증과 다른 합성 검증이 있으면 현재 검증 기록에서 별도로 봅니다.
 
-> 최신 원본 기준: **2026-12-08 · master Ver12.7.0 · `c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9`**. 아래 수동 소스 추적과 자동 구문 설명을 구분합니다.
-
-> 기준: `A3Drilling/master` · `c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9`. 본 장은 해당 Commit의 소스를 정적으로 읽어 설명합니다. 정식 설비 빌드·장비 연결·가공을 실행한 결과가 아닙니다.
+> 기준: `A3Drilling/master` · `9864b096b93ac57652014d5b64393d6f3bd50097`. 본 장은 해당 Commit의 소스를 정적으로 읽어 설명합니다. 정식 설비 빌드·장비 연결·가공을 실행한 결과가 아닙니다.
 
 > 이전 2026-11-20 갱신 범위: 이전 `96e22cd` → 현재 `28764c9`(Ver11.19.0), 두 Commit. 실제 diff와 현재 전체 소스의 관련 생산자·소비자·호출 경계를 대조했습니다. 11.13.0에서 남은 저장·재시작·알람 한계는 신규 변경과 구분해 유지합니다.
 
@@ -83,9 +104,9 @@ flowchart LR
 
 위험도는 **검증 순서**이며 발생 빈도·실기 재현 결과가 아닙니다. 자세한 데이터 흐름과 출처는 [02장](02-recipe-settings-and-csv.md), [04장](04-product-and-station-lifecycle.md), [06장](06-threading-snapshots-and-logs.md) 및 리뷰 전문 장을 함께 읽습니다. 공통 Margin을 장비 전체 기본값으로 옮긴 현재 구현과, 회의의 RecipeSet/실제 Job Change·조건부 파워 보정·미확정 I/F 방향은 분리합니다.
 
-근거: [Margin 계약](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L6-L51), [INIT](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3910-L3956), [PM 진입](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CRootView.cs#L1287-L1345), [결과패널 조립](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L140-L176), [전일자 적용이력 색인](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L641-L680), [결과 파일 클래스](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.File/ReviewResult/CReviewResultFile.cs#L798-L801)
+근거: [Margin 계약](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CAlignKeyMarginSettings.cs#L6-L51), [INIT](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3910-L3956), [PM 진입](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CRootView.cs#L1287-L1345), [결과패널 조립](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L140-L176), [전일자 적용이력 색인](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L641-L680), [결과 파일 클래스](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.File/ReviewResult/CReviewResultFile.cs#L798-L801)
 
-이전 Fine 재개 결과의 RETAINED가 파일 기반 보정에서 빠진다는 잔건은 이번 MeasuredRows 확장 범위만큼 대체합니다. 반면 날짜를 넘는 중복검사는 경로별 이력 색인으로 개선됐어도 내용 hash/공통 Setting 버전의 계보 검증까지 구현된 것은 아닙니다. [MeasuredRows·적용 경계](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L479-L488)
+이전 Fine 재개 결과의 RETAINED가 파일 기반 보정에서 빠진다는 잔건은 이번 MeasuredRows 확장 범위만큼 대체합니다. 반면 날짜를 넘는 중복검사는 경로별 이력 색인으로 개선됐어도 내용 hash/공통 Setting 버전의 계보 검증까지 구현된 것은 아닙니다. [MeasuredRows·적용 경계](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L479-L488)
 
 이번 검증 증거도 구분합니다. Root가 별도 폴더에서 현재 소스 수치 계산기·DTO를 복사해 수행한 순수 Margin 회귀는34/34 통과했고, Review 담당의 별도 순수회귀는23/23 통과했습니다. 이는 파일/수치 계약 검증이며 WPF 앱 정식 빌드, vendor SDK·Controller compiler·설비·물리 좌표·장시간 성능 검증이 아닙니다. 문서 추출기의 처리·부분 진단 수치도 정식 빌드 결과를 대신하지 않습니다. 빌드 및 실행 증거는 최종 보고의 실제 검증 기록을 따릅니다.
 
@@ -114,7 +135,7 @@ flowchart LR
 | 11.17 도입 · 저장형식 | Default 로그 DOE_EXIST/실제 검사점수 2열 추가 | 헤더 기반 구형/신형 소비자·Marks.Count와 설정 기대수 구분 |
 | 기존 잔건 | Product 새 NG 필드 Active 누락, Retry 재시작 상태, 알람 후보·상관키·대용량 한계 | 고쳐졌다고 승격하지 않고 기존 검증표 유지 |
 
-과거 보고의 'Level 사용자 설정 미확인'은 11.17에서 **임계값3개+색상4개와 UI 소비가 추가된 범위만큼** 대체합니다. 임의 N등급·다른 거리척도·JUDGE 재계산까지 완료됐다고 확대하지 않습니다. 이전의 '전역 격자만으로 Head별 Default DOE 혼합을 표현하지 못함'도 11.17 Head별 Default 검사 분기로 범위를 갱신하되, 일반 가공·모든 Review의 광학 계약까지 해결됐다고 하지 않습니다. [Level 계약](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewResultLevelSettings.cs#L23-L55), [Head별 적용 한계](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L29-L62).
+과거 보고의 'Level 사용자 설정 미확인'은 11.17에서 **임계값3개+색상4개와 UI 소비가 추가된 범위만큼** 대체합니다. 임의 N등급·다른 거리척도·JUDGE 재계산까지 완료됐다고 확대하지 않습니다. 이전의 '전역 격자만으로 Head별 Default DOE 혼합을 표현하지 못함'도 11.17 Head별 Default 검사 분기로 범위를 갱신하되, 일반 가공·모든 Review의 광학 계약까지 해결됐다고 하지 않습니다. [Level 계약](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewResultLevelSettings.cs#L23-L55), [Head별 적용 한계](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L29-L62).
 
 ```mermaid
 flowchart LR
@@ -143,7 +164,7 @@ Review 좌표→Vision 요청→ReviewResult→보정 파일 연결은 별도의
 | UI | Property 변경 이벤트·선택상태·실행 중 편집 금지 | 수정값이 안 보이거나 도중 모델 교체 |
 | 문서/색인 | 최신 Commit·파일 근거·용어·검증상태 | 개발도우미가 오래된 코드로 답변 |
 
-현재 실행 합성의 Setting 우선순위는 [BuildRuntimeParameters](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1528-L1563), 저장/실행 기준의 분리는 [Offset 변환·합성](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L141-L157)에서 확인할 수 있습니다. 표는 그 구조를 확장해 적용하는 검토 절차입니다.
+현재 실행 합성의 Setting 우선순위는 [BuildRuntimeParameters](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1528-L1563), 저장/실행 기준의 분리는 [Offset 변환·합성](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L141-L157)에서 확인할 수 있습니다. 표는 그 구조를 확장해 적용하는 검토 절차입니다.
 
 ## 3. 기존 자료와 소스를 섞을 때의 신뢰도
 
@@ -156,7 +177,7 @@ Review 좌표→Vision 요청→ReviewResult→보정 파일 연결은 별도의
 | 자동 추출 호출 관계 | 찾아갈 후보와 연결 힌트 | 정적 후보, 오버로드/동적 호출 한계 |
 | DLL 파일명 | 외부 의존성 존재 | 내부 로직은 미확인 |
 
-문서에 `검증 계획`이라고 쓰인 항목은 실행 통과 항목이 아닙니다. 예를 들어 `RunScript`에는 Simulation 반환 분기가 있으므로 합성 응답을 받은 것만으로 실제 SDK·Controller compiler·물리 가공 검증까지 통과했다고 표현할 수 없습니다. [Simulation RunScript 분기](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Automation/CAutomationManager.cs#L324-L334).
+문서에 `검증 계획`이라고 쓰인 항목은 실행 통과 항목이 아닙니다. 예를 들어 `RunScript`에는 Simulation 반환 분기가 있으므로 합성 응답을 받은 것만으로 실제 SDK·Controller compiler·물리 가공 검증까지 통과했다고 표현할 수 없습니다. [Simulation RunScript 분기](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CAutomationManager.cs#L324-L334).
 
 ## 4. Offline Studio가 먼저 검색해야 할 단위
 
@@ -181,7 +202,7 @@ Review 좌표→Vision 요청→ReviewResult→보정 파일 연결은 별도의
 검증: 실제 수행한 것 / 아직 해야 할 것
 ```
 
-“자료에 없으니 못 찾는다”라고 끝내기 전에 색인된 소스 경로·파일 수·검색어·후보 누락 여부를 확인해야 합니다. 다만 실제 소스에 없는 계약을 억지로 추론해서 답변하지 않습니다. 예를 들어 Stage Glass/Lot 매핑 TODO가 남은 경로는 합의 완료로 설명하지 않습니다. [미합의 매핑 표시](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CRootView.cs#L3336-L3349).
+“자료에 없으니 못 찾는다”라고 끝내기 전에 색인된 소스 경로·파일 수·검색어·후보 누락 여부를 확인해야 합니다. 다만 실제 소스에 없는 계약을 억지로 추론해서 답변하지 않습니다. 예를 들어 Stage Glass/Lot 매핑 TODO가 남은 경로는 합의 완료로 설명하지 않습니다. [미합의 매핑 표시](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CRootView.cs#L3266-L3279).
 
 ## 6. 주석을 많이 쓸 때도 우선순위가 필요하다
 
@@ -199,7 +220,7 @@ Review 좌표→Vision 요청→ReviewResult→보정 파일 연결은 별도의
 | fallback/default | 구버전 호환인지 설치 기본값인지 임시 미합의값인지 |
 | 미확인 | 코드에 근거가 없어 판정할 수 없는 조건 |
 
-예시: Product `PersistAndLog`는 Active 저장 후 로그 실패가 전이를 뒤집지 않게 처리합니다. 여기에는 단순히 “로그 저장”이 아니라 **이미 커밋된 상태를 중복 실행시키지 않는 경계**를 설명하는 것이 유용합니다. [주석 우선순위가 높은 commit 경계](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Product/CProductManager.cs#L790-L820).
+예시: Product `PersistAndLog`는 Active 저장 후 로그 실패가 전이를 뒤집지 않게 처리합니다. 여기에는 단순히 “로그 저장”이 아니라 **이미 커밋된 상태를 중복 실행시키지 않는 경계**를 설명하는 것이 유용합니다. [주석 우선순위가 높은 commit 경계](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Product/CProductManager.cs#L790-L820).
 
 ## 7. 주기적 업데이트의 완료 조건
 
@@ -232,7 +253,7 @@ Review 좌표→Vision 요청→ReviewResult→보정 파일 연결은 별도의
 | 중간 · 갱신·성능 | watcher는 변경 표식만, 직접 측정은 현재 응답 즉시 게시, 전체 reload는 필요할 때만 | 실기판 크기·대량 파일·실응답 지연 계측 미실시 |
 | 중간 · 추적성 | UI 프로젝트 버전과 통합 Bundle의 ProgramVersion 상수가 다름 | JSON 메타 버전을 native 프로그램 전체 릴리스 번호라고 오해하지 않기 |
 
-근거: [최종 저장·중복 방지·Init 행](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L982-L1113), [외부 결과의 frame/행 검사](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CManualInspectionResultProjection.cs#L33-L83), [현재 표시 편차의 엄격한 계약](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionUiContract.cs#L92-L113), [준비 모델 재확인](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1579-L1600).
+근거: [최종 저장·중복 방지·Init 행](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L982-L1113), [외부 결과의 frame/행 검사](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CManualInspectionResultProjection.cs#L33-L83), [현재 표시 편차의 엄격한 계약](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionUiContract.cs#L92-L113), [준비 모델 재확인](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1579-L1600).
 
 ### Offline Studio 검색 자료에서 우선할 경로
 
@@ -241,6 +262,6 @@ Review 좌표→Vision 요청→ReviewResult→보정 파일 연결은 별도의
 - “현위치 측정이 오래 걸린다”: Controller Run/EnsureCurrent와 Backend 정지 feedback/IOF/측정 결과 저장을 먼저 찾습니다. 생성된 검증 리포트·대량 운영 CSV가 검색을 압도하게 하지 않습니다.
 - “최종 파일 가져오기/내보내기”: CSV는 최종 원문 복사, JSON은 schema와 보호 설정 정책을 가진 별도 계약입니다. README 문장만 근거로 실제 writer를 추론하지 않습니다.
 
-**검증 근거의 등급**: 이번 상세장 추가는 실제 current Commit의 C#/XAML·호출자·Harness 소스를 읽은 정적 검토입니다. 이전 날짜의 검증 보고서나 테스트 case 이름은 이번 실행 횟수가 아닙니다. 특히 `RepresentativeApplyCsvCases`는 production `SaveCoreAsync`의 장비 소유 부분을 합성 writer seam으로 바꾼다고 명시합니다. 테스트가 실제 설비 guard까지 수행했다고 확대하지 않습니다. [합성 seam의 명시적 한계](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L9-L24), [FakeBackend 기반 갱신 회귀](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L15-L120)
+**검증 근거의 등급**: 이번 상세장 추가는 실제 current Commit의 C#/XAML·호출자·Harness 소스를 읽은 정적 검토입니다. 이전 날짜의 검증 보고서나 테스트 case 이름은 이번 실행 횟수가 아닙니다. 특히 `RepresentativeApplyCsvCases`는 production `SaveCoreAsync`의 장비 소유 부분을 합성 writer seam으로 바꾼다고 명시합니다. 테스트가 실제 설비 guard까지 수행했다고 확대하지 않습니다. [합성 seam의 명시적 한계](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L9-L24), [FakeBackend 기반 갱신 회귀](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs#L15-L120)
 
 이번 문서에는 운영/측정 CSV 레코드, 로컬 Recovery JSON, 인증정보를 싣지 않았습니다. 새 코드·수정된 소비자·검증 자료를 분류하는 작업은 모델 가중치 학습이나 Offline Studio 실제 재색인 완료를 뜻하지 않습니다.

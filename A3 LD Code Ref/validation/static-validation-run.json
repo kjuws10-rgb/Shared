@@ -2,11 +2,14 @@
   "schemaVersion": "a3-full-validator-run/1",
   "exitCode": 0,
   "passed": true,
-  "elapsedSeconds": 49.88,
+  "elapsedSeconds": 44.56,
   "fullValidationExecutions": 1,
   "report": "validation/doc-generator/static-validation.json",
   "sameByteAlias": "validation/doc-generator/reference-validation.json",
   "log": "validation/doc-generator/static-validation.log",
   "equipmentBuild": "not run",
-  "equipmentExecution": "not run"
+  "equipmentExecution": "not run",
+  "totalFullValidationExecutionsForRun": 2,
+  "priorStaticReport": "private/pre-visual-fix/evidence/static-validation.json",
+  "scope": "One complete validation of the current frozen snapshot; the earlier snapshot is preserved separately because of an observed SVG label overlap."
 }

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
-| 원본 SHA256 | a4fb2aed1e2a9fdcc155d77b0664232b070e40418cbbe896b9e8d03688dc923c |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
+| 원본 SHA256 | 25e28b47757043b489b90e470b361f9d6eda400f8b31b8049335e9e5de68e771 |
 | 파일 분류 | code |
-| 원본 크기/행 | 14,569 bytes / 404 physical lines |
+| 원본 크기/행 | 14,629 bytes / 405 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -21,7 +21,7 @@
 
 | 타입 | 구분 | 원본 범위 | 선언/상속 |
 | --- | --- | --- | --- |
-| CSocketServerComm | ClassDeclaration | 7–404 | CSocketServerComm: CCommBase(data, option) |
+| CSocketServerComm | ClassDeclaration | 7–405 | CSocketServerComm: CCommBase(data, option) |
 
 ## 멤버 빠른 목록
 
@@ -29,38 +29,39 @@
 | --- | --- | --- | --- |
 | MaxMessageLength | FieldDeclaration | L10–10 | int Drilling.Common.Interface.CSocketServerComm.MaxMessageLength |
 | _clients | FieldDeclaration | L11–11 | System.Collections.Concurrent.ConcurrentDictionary<int, System.Net.Sockets.TcpClient> Drilling.Common.Interface.CSocketServerComm._clients |
-| _clientTasks | FieldDeclaration | L12–12 | System.Collections.Concurrent.ConcurrentDictionary<int, System.Threading.Tasks.Task> Drilling.Common.Interface.CSocketServerComm._clientTasks |
-| _serverLock | FieldDeclaration | L13–13 | System.Threading.SemaphoreSlim Drilling.Common.Interface.CSocketServerComm._serverLock |
-| _listener | FieldDeclaration | L14–14 | System.Net.Sockets.TcpListener? Drilling.Common.Interface.CSocketServerComm._listener |
-| _serverCts | FieldDeclaration | L15–15 | System.Threading.CancellationTokenSource? Drilling.Common.Interface.CSocketServerComm._serverCts |
-| _acceptTask | FieldDeclaration | L16–16 | System.Threading.Tasks.Task? Drilling.Common.Interface.CSocketServerComm._acceptTask |
-| _clientSequence | FieldDeclaration | L17–17 | int Drilling.Common.Interface.CSocketServerComm._clientSequence |
-| MessageReceived | EventFieldDeclaration | L18–18 | System.Func<Drilling.Common.Interface.ST_COMM_RECEIVED_MESSAGE, System.Threading.CancellationToken, System.Threading.Tasks.Task<string>>? Drilling.Common.Interface.CSocketServerComm.MessageReceived |
-| Connect | MethodDeclaration | L19–63 | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.Connect(System.Threading.CancellationToken) |
-| SelectValue | LocalFunctionStatement | L43–46 | System.Threading.Tasks.Task SelectValue() |
-| Disconnect | MethodDeclaration | L65–78 | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.Disconnect(System.Threading.CancellationToken) |
-| Execute | MethodDeclaration | L80–116 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CSocketServerComm.Execute(string, System.Threading.CancellationToken) |
-| AcceptLoop | MethodDeclaration | L118–170 | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.AcceptLoop(System.Net.Sockets.TcpListener, System.Threading.CancellationToken) |
-| SelectValue | LocalFunctionStatement | L146–149 | System.Threading.Tasks.Task SelectValue() |
-| CleanupClientTaskCallback | LocalFunctionStatement | L151–154 | void CleanupClientTaskCallback(System.Threading.Tasks.Task) |
-| ReceiveLoop | MethodDeclaration | L172–222 | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.ReceiveLoop(int, System.Net.Sockets.TcpClient, System.Threading.CancellationToken) |
-| CleanupClientTask | MethodDeclaration | L224–234 | void Drilling.Common.Interface.CSocketServerComm.CleanupClientTask(int, System.Threading.Tasks.Task) |
-| RaiseMessageReceived | MethodDeclaration | L236–262 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CSocketServerComm.RaiseMessageReceived(string, string, System.Threading.CancellationToken) |
-| StopServer | MethodDeclaration | L264–305 | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.StopServer() |
-| CloseAllClients | MethodDeclaration | L307–316 | void Drilling.Common.Interface.CSocketServerComm.CloseAllClients() |
-| IsAllowedRemote | MethodDeclaration | L318–337 | bool Drilling.Common.Interface.CSocketServerComm.IsAllowedRemote(System.Net.Sockets.TcpClient) |
-| ResolveBindAddress | MethodDeclaration | L339–347 | System.Net.IPAddress Drilling.Common.Interface.CSocketServerComm.ResolveBindAddress(string) |
-| ReadProtocolLine | MethodDeclaration | L349–374 | System.Threading.Tasks.Task<string?> Drilling.Common.Interface.CSocketServerComm.ReadProtocolLine(System.IO.StreamReader, System.Threading.CancellationToken) |
-| ReadProtocolLineWithTimeout | MethodDeclaration | L376–388 | System.Threading.Tasks.Task<string?> Drilling.Common.Interface.CSocketServerComm.ReadProtocolLineWithTimeout(System.IO.StreamReader, System.Threading.CancellationToken) |
-| GetRemoteEndPoint | MethodDeclaration | L390–393 | string Drilling.Common.Interface.CSocketServerComm.GetRemoteEndPoint(System.Net.Sockets.TcpClient) |
-| NormalizeReceivedMessage | MethodDeclaration | L395–398 | string Drilling.Common.Interface.CSocketServerComm.NormalizeReceivedMessage(string) |
-| NormalizeProtocolLine | MethodDeclaration | L400–403 | string Drilling.Common.Interface.CSocketServerComm.NormalizeProtocolLine(string) |
+| HasConnectedClient | PropertyDeclaration | L12–12 | bool Drilling.Common.Interface.CSocketServerComm.HasConnectedClient |
+| _clientTasks | FieldDeclaration | L13–13 | System.Collections.Concurrent.ConcurrentDictionary<int, System.Threading.Tasks.Task> Drilling.Common.Interface.CSocketServerComm._clientTasks |
+| _serverLock | FieldDeclaration | L14–14 | System.Threading.SemaphoreSlim Drilling.Common.Interface.CSocketServerComm._serverLock |
+| _listener | FieldDeclaration | L15–15 | System.Net.Sockets.TcpListener? Drilling.Common.Interface.CSocketServerComm._listener |
+| _serverCts | FieldDeclaration | L16–16 | System.Threading.CancellationTokenSource? Drilling.Common.Interface.CSocketServerComm._serverCts |
+| _acceptTask | FieldDeclaration | L17–17 | System.Threading.Tasks.Task? Drilling.Common.Interface.CSocketServerComm._acceptTask |
+| _clientSequence | FieldDeclaration | L18–18 | int Drilling.Common.Interface.CSocketServerComm._clientSequence |
+| MessageReceived | EventFieldDeclaration | L19–19 | System.Func<Drilling.Common.Interface.ST_COMM_RECEIVED_MESSAGE, System.Threading.CancellationToken, System.Threading.Tasks.Task<string>>? Drilling.Common.Interface.CSocketServerComm.MessageReceived |
+| Connect | MethodDeclaration | L20–64 | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.Connect(System.Threading.CancellationToken) |
+| SelectValue | LocalFunctionStatement | L44–47 | System.Threading.Tasks.Task SelectValue() |
+| Disconnect | MethodDeclaration | L66–79 | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.Disconnect(System.Threading.CancellationToken) |
+| Execute | MethodDeclaration | L81–117 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CSocketServerComm.Execute(string, System.Threading.CancellationToken) |
+| AcceptLoop | MethodDeclaration | L119–171 | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.AcceptLoop(System.Net.Sockets.TcpListener, System.Threading.CancellationToken) |
+| SelectValue | LocalFunctionStatement | L147–150 | System.Threading.Tasks.Task SelectValue() |
+| CleanupClientTaskCallback | LocalFunctionStatement | L152–155 | void CleanupClientTaskCallback(System.Threading.Tasks.Task) |
+| ReceiveLoop | MethodDeclaration | L173–223 | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.ReceiveLoop(int, System.Net.Sockets.TcpClient, System.Threading.CancellationToken) |
+| CleanupClientTask | MethodDeclaration | L225–235 | void Drilling.Common.Interface.CSocketServerComm.CleanupClientTask(int, System.Threading.Tasks.Task) |
+| RaiseMessageReceived | MethodDeclaration | L237–263 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CSocketServerComm.RaiseMessageReceived(string, string, System.Threading.CancellationToken) |
+| StopServer | MethodDeclaration | L265–306 | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.StopServer() |
+| CloseAllClients | MethodDeclaration | L308–317 | void Drilling.Common.Interface.CSocketServerComm.CloseAllClients() |
+| IsAllowedRemote | MethodDeclaration | L319–338 | bool Drilling.Common.Interface.CSocketServerComm.IsAllowedRemote(System.Net.Sockets.TcpClient) |
+| ResolveBindAddress | MethodDeclaration | L340–348 | System.Net.IPAddress Drilling.Common.Interface.CSocketServerComm.ResolveBindAddress(string) |
+| ReadProtocolLine | MethodDeclaration | L350–375 | System.Threading.Tasks.Task<string?> Drilling.Common.Interface.CSocketServerComm.ReadProtocolLine(System.IO.StreamReader, System.Threading.CancellationToken) |
+| ReadProtocolLineWithTimeout | MethodDeclaration | L377–389 | System.Threading.Tasks.Task<string?> Drilling.Common.Interface.CSocketServerComm.ReadProtocolLineWithTimeout(System.IO.StreamReader, System.Threading.CancellationToken) |
+| GetRemoteEndPoint | MethodDeclaration | L391–394 | string Drilling.Common.Interface.CSocketServerComm.GetRemoteEndPoint(System.Net.Sockets.TcpClient) |
+| NormalizeReceivedMessage | MethodDeclaration | L396–399 | string Drilling.Common.Interface.CSocketServerComm.NormalizeReceivedMessage(string) |
+| NormalizeProtocolLine | MethodDeclaration | L401–404 | string Drilling.Common.Interface.CSocketServerComm.NormalizeProtocolLine(string) |
 
 ## 멤버별 상세 계약·호출·처리 해설
 
 ### FieldDeclaration `MaxMessageLength` · L10–10
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L10-L10)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -81,7 +82,7 @@
 
 ### FieldDeclaration `_clients` · L11–11
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L11-L11)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -107,9 +108,24 @@
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_clientTasks` · L12–12
+### PropertyDeclaration `HasConnectedClient` · L12–12
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L12-L12)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L12-L12)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | bool Drilling.Common.Interface.CSocketServerComm.HasConnectedClient |
+| 접근/수식자 | Internal / internal |
+| 반환/값 타입 | bool |
+| 소속 타입 | source:Drilling.Common/Interface/Socket/CSocketServerComm.cs:144:ClassDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### FieldDeclaration `_clientTasks` · L13–13
+
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -124,20 +140,20 @@
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 12 | new | resolved | System.Collections.Concurrent.ConcurrentDictionary<int, System.Threading.Tasks.Task>.ConcurrentDictionary() |
+| 13 | new | resolved | System.Collections.Concurrent.ConcurrentDictionary<int, System.Threading.Tasks.Task>.ConcurrentDictionary() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 12 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new() |
-| 12 | variable-initializer | 변수의 초기값을 지정합니다: _clientTasks = new() |
+| 13 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new() |
+| 13 | variable-initializer | 변수의 초기값을 지정합니다: _clientTasks = new() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_serverLock` · L13–13
+### FieldDeclaration `_serverLock` · L14–14
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L13-L13)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -152,20 +168,20 @@
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 13 | new | resolved | System.Threading.SemaphoreSlim.SemaphoreSlim(int, int) |
+| 14 | new | resolved | System.Threading.SemaphoreSlim.SemaphoreSlim(int, int) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 13 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1, 1) |
-| 13 | variable-initializer | 변수의 초기값을 지정합니다: _serverLock = new(1, 1) |
+| 14 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1, 1) |
+| 14 | variable-initializer | 변수의 초기값을 지정합니다: _serverLock = new(1, 1) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_listener` · L14–14
+### FieldDeclaration `_listener` · L15–15
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L14-L14)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -178,9 +194,9 @@
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_serverCts` · L15–15
+### FieldDeclaration `_serverCts` · L16–16
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L15-L15)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -193,9 +209,9 @@
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_acceptTask` · L16–16
+### FieldDeclaration `_acceptTask` · L17–17
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L16-L16)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -208,9 +224,9 @@
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_clientSequence` · L17–17
+### FieldDeclaration `_clientSequence` · L18–18
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L17-L17)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -223,9 +239,9 @@
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EventFieldDeclaration `MessageReceived` · L18–18
+### EventFieldDeclaration `MessageReceived` · L19–19
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L18-L18)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -238,9 +254,9 @@
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Connect` · L19–63
+### MethodDeclaration `Connect` · L20–64
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:19–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L19-L63)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:20–64](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L20-L64)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -259,87 +275,87 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L84-L84) | Connect | True |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L85-L85) | Connect | True |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 21 | _serverLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
-| 27 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
-| 31 | StopServer | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.StopServer() · Drilling.Common/Interface/Socket/CSocketServerComm.cs:264 |
-| 34 | SetError | resolved | void Drilling.Common.Interface.CCommBase.SetError(string) · Drilling.Common/Interface/CComm.cs:126 |
-| 38 | ResolveBindAddress | resolved | System.Net.IPAddress Drilling.Common.Interface.CSocketServerComm.ResolveBindAddress(string) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:339 |
-| 39 | new TcpListener | resolved | System.Net.Sockets.TcpListener.TcpListener(System.Net.IPAddress, int) |
-| 40 | listener.Start | resolved | void System.Net.Sockets.TcpListener.Start() |
-| 42 | new CancellationTokenSource | resolved | System.Threading.CancellationTokenSource.CancellationTokenSource() |
-| 48 | Task.Run | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Run(System.Func<System.Threading.Tasks.Task?>, System.Threading.CancellationToken) |
-| 52 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
-| 56 | StopServer | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.StopServer() · Drilling.Common/Interface/Socket/CSocketServerComm.cs:264 |
-| 57 | SetError | resolved | void Drilling.Common.Interface.CCommBase.SetError(System.Exception) · Drilling.Common/Interface/CComm.cs:120 |
-| 61 | _serverLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
+| 22 | _serverLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
+| 28 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
+| 32 | StopServer | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.StopServer() · Drilling.Common/Interface/Socket/CSocketServerComm.cs:265 |
+| 35 | SetError | resolved | void Drilling.Common.Interface.CCommBase.SetError(string) · Drilling.Common/Interface/CComm.cs:126 |
+| 39 | ResolveBindAddress | resolved | System.Net.IPAddress Drilling.Common.Interface.CSocketServerComm.ResolveBindAddress(string) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:340 |
+| 40 | new TcpListener | resolved | System.Net.Sockets.TcpListener.TcpListener(System.Net.IPAddress, int) |
+| 41 | listener.Start | resolved | void System.Net.Sockets.TcpListener.Start() |
+| 43 | new CancellationTokenSource | resolved | System.Threading.CancellationTokenSource.CancellationTokenSource() |
+| 49 | Task.Run | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Run(System.Func<System.Threading.Tasks.Task?>, System.Threading.CancellationToken) |
+| 53 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
+| 57 | StopServer | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.StopServer() · Drilling.Common/Interface/Socket/CSocketServerComm.cs:265 |
+| 58 | SetError | resolved | void Drilling.Common.Interface.CCommBase.SetError(System.Exception) · Drilling.Common/Interface/CComm.cs:120 |
+| 62 | _serverLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 21 | await | 비동기 완료를 기다립니다: await _serverLock.WaitAsync(cancellationToken) |
-| 21 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _serverLock.WaitAsync(cancellationToken) |
-| 22 | try | 예외 처리 범위입니다: try |
-| 24 | if | 조건에 따라 분기합니다: if (_listener is not null && _serverCts is not null && !_serverCts.IsCancellationRequested) |
-| 26 | assignment | 값을 대상에 대입합니다: LastError = "" |
-| 27 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
-| 28 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 31 | await | 비동기 완료를 기다립니다: await StopServer() |
-| 31 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopServer() |
-| 32 | if | 조건에 따라 분기합니다: if (Option.Port <= 0) |
-| 34 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetError("Socket server port is invalid.") |
-| 35 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 38 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ResolveBindAddress(Option.LocalAddress) |
-| 38 | local-declaration | 지역 변수를 선언합니다: var bindAddress = ResolveBindAddress(Option.LocalAddress); |
-| 38 | variable-initializer | 변수의 초기값을 지정합니다: bindAddress = ResolveBindAddress(Option.LocalAddress) |
-| 39 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new TcpListener(bindAddress, Option.Port) |
-| 39 | local-declaration | 지역 변수를 선언합니다: var listener = new TcpListener(bindAddress, Option.Port); |
-| 39 | variable-initializer | 변수의 초기값을 지정합니다: listener = new TcpListener(bindAddress, Option.Port) |
-| 40 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: listener.Start() |
-| 41 | assignment | 값을 대상에 대입합니다: _listener = listener |
-| 42 | assignment | 값을 대상에 대입합니다: _serverCts = new CancellationTokenSource() |
-| 42 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource() |
-| 48 | assignment | 값을 대상에 대입합니다: _acceptTask = Task.Run(SelectValue, CancellationToken.None) |
-| 48 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(SelectValue, CancellationToken.None) |
-| 49 | assignment | 값을 대상에 대입합니다: LastSent = "" |
-| 50 | assignment | 값을 대상에 대입합니다: LastReceived = "" |
-| 51 | assignment | 값을 대상에 대입합니다: LastError = "" |
-| 52 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
-| 54 | catch | 지정 예외를 처리합니다: catch (Exception ex) when (ex is SocketException or ArgumentException or InvalidOperationException) |
-| 56 | await | 비동기 완료를 기다립니다: await StopServer() |
-| 56 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopServer() |
-| 57 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetError(ex) |
-| 59 | finally | 종료 정리 구간입니다: finally |
-| 61 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _serverLock.Release() |
+| 22 | await | 비동기 완료를 기다립니다: await _serverLock.WaitAsync(cancellationToken) |
+| 22 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _serverLock.WaitAsync(cancellationToken) |
+| 23 | try | 예외 처리 범위입니다: try |
+| 25 | if | 조건에 따라 분기합니다: if (_listener is not null && _serverCts is not null && !_serverCts.IsCancellationRequested) |
+| 27 | assignment | 값을 대상에 대입합니다: LastError = "" |
+| 28 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
+| 29 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 32 | await | 비동기 완료를 기다립니다: await StopServer() |
+| 32 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopServer() |
+| 33 | if | 조건에 따라 분기합니다: if (Option.Port <= 0) |
+| 35 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetError("Socket server port is invalid.") |
+| 36 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 39 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ResolveBindAddress(Option.LocalAddress) |
+| 39 | local-declaration | 지역 변수를 선언합니다: var bindAddress = ResolveBindAddress(Option.LocalAddress); |
+| 39 | variable-initializer | 변수의 초기값을 지정합니다: bindAddress = ResolveBindAddress(Option.LocalAddress) |
+| 40 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new TcpListener(bindAddress, Option.Port) |
+| 40 | local-declaration | 지역 변수를 선언합니다: var listener = new TcpListener(bindAddress, Option.Port); |
+| 40 | variable-initializer | 변수의 초기값을 지정합니다: listener = new TcpListener(bindAddress, Option.Port) |
+| 41 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: listener.Start() |
+| 42 | assignment | 값을 대상에 대입합니다: _listener = listener |
+| 43 | assignment | 값을 대상에 대입합니다: _serverCts = new CancellationTokenSource() |
+| 43 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource() |
+| 49 | assignment | 값을 대상에 대입합니다: _acceptTask = Task.Run(SelectValue, CancellationToken.None) |
+| 49 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(SelectValue, CancellationToken.None) |
+| 50 | assignment | 값을 대상에 대입합니다: LastSent = "" |
+| 51 | assignment | 값을 대상에 대입합니다: LastReceived = "" |
+| 52 | assignment | 값을 대상에 대입합니다: LastError = "" |
+| 53 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
+| 55 | catch | 지정 예외를 처리합니다: catch (Exception ex) when (ex is SocketException or ArgumentException or InvalidOperationException) |
+| 57 | await | 비동기 완료를 기다립니다: await StopServer() |
+| 57 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopServer() |
+| 58 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetError(ex) |
+| 60 | finally | 종료 정리 구간입니다: finally |
+| 62 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _serverLock.Release() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Connect"]
- N0["L22 try"]
+ N0["L23 try"]
  M -->|포함| N0
- N1["L24 if"]
+ N1["L25 if"]
  N0 -->|포함| N1
- N2["L32 if"]
+ N2["L33 if"]
  N0 -->|포함| N2
- N3["L54 catch"]
+ N3["L55 catch"]
  N0 -->|포함| N3
- N4["L59 finally"]
+ N4["L60 finally"]
  N0 -->|포함| N4
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectValue` · L43–46
+### LocalFunctionStatement `SelectValue` · L44–47
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:43–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L43-L46)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:44–47](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L44-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -354,20 +370,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 45 | AcceptLoop | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.AcceptLoop(System.Net.Sockets.TcpListener, System.Threading.CancellationToken) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:118 |
+| 46 | AcceptLoop | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.AcceptLoop(System.Net.Sockets.TcpListener, System.Threading.CancellationToken) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:119 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 45 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AcceptLoop(listener, _serverCts.Token) |
-| 45 | return | 호출자에게 값 또는 제어를 반환합니다: return AcceptLoop(listener, _serverCts.Token); |
+| 46 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AcceptLoop(listener, _serverCts.Token) |
+| 46 | return | 호출자에게 값 또는 제어를 반환합니다: return AcceptLoop(listener, _serverCts.Token); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Disconnect` · L65–78
+### MethodDeclaration `Disconnect` · L66–79
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:65–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L65-L78)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:66–79](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L66-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -388,42 +404,42 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 67 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 68 | _serverLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
-| 71 | StopServer | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.StopServer() · Drilling.Common/Interface/Socket/CSocketServerComm.cs:264 |
-| 72 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
-| 76 | _serverLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
+| 68 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 69 | _serverLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
+| 72 | StopServer | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.StopServer() · Drilling.Common/Interface/Socket/CSocketServerComm.cs:265 |
+| 73 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
+| 77 | _serverLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 67 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
-| 68 | await | 비동기 완료를 기다립니다: await _serverLock.WaitAsync(cancellationToken) |
-| 68 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _serverLock.WaitAsync(cancellationToken) |
-| 69 | try | 예외 처리 범위입니다: try |
-| 71 | await | 비동기 완료를 기다립니다: await StopServer() |
-| 71 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopServer() |
-| 72 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Offline) |
-| 74 | finally | 종료 정리 구간입니다: finally |
-| 76 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _serverLock.Release() |
+| 68 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
+| 69 | await | 비동기 완료를 기다립니다: await _serverLock.WaitAsync(cancellationToken) |
+| 69 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _serverLock.WaitAsync(cancellationToken) |
+| 70 | try | 예외 처리 범위입니다: try |
+| 72 | await | 비동기 완료를 기다립니다: await StopServer() |
+| 72 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopServer() |
+| 73 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Offline) |
+| 75 | finally | 종료 정리 구간입니다: finally |
+| 77 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _serverLock.Release() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Disconnect"]
- N0["L69 try"]
+ N0["L70 try"]
  M -->|포함| N0
- N1["L74 finally"]
+ N1["L75 finally"]
  N0 -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Execute` · L80–116
+### MethodDeclaration `Execute` · L81–117
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:80–116](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L80-L116)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:81–117](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L81-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -445,69 +461,69 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 84 | Connect | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.Connect(System.Threading.CancellationToken) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:19 |
-| 92 | function.Trim | resolved | string string.Trim() |
-| 93 | command.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 93 | command.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 98 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
-| 102 | command.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 104 | CloseAllClients | resolved | void Drilling.Common.Interface.CSocketServerComm.CloseAllClients() · Drilling.Common/Interface/Socket/CSocketServerComm.cs:307 |
-| 108 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
-| 114 | SetCommandError | resolved | void Drilling.Common.Interface.CCommBase.SetCommandError(string) · Drilling.Common/Interface/CComm.cs:132 |
+| 85 | Connect | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.Connect(System.Threading.CancellationToken) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:20 |
+| 93 | function.Trim | resolved | string string.Trim() |
+| 94 | command.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 94 | command.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 99 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
+| 103 | command.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 105 | CloseAllClients | resolved | void Drilling.Common.Interface.CSocketServerComm.CloseAllClients() · Drilling.Common/Interface/Socket/CSocketServerComm.cs:308 |
+| 109 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
+| 115 | SetCommandError | resolved | void Drilling.Common.Interface.CCommBase.SetCommandError(string) · Drilling.Common/Interface/CComm.cs:132 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 82 | if | 조건에 따라 분기합니다: if (_listener is null) |
-| 84 | await | 비동기 완료를 기다립니다: await Connect(cancellationToken) |
-| 84 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Connect(cancellationToken) |
-| 87 | if | 조건에 따라 분기합니다: if (_listener is null) |
-| 89 | return | 호출자에게 값 또는 제어를 반환합니다: return ""; |
-| 92 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: function.Trim() |
-| 92 | local-declaration | 지역 변수를 선언합니다: var command = function.Trim(); |
-| 92 | variable-initializer | 변수의 초기값을 지정합니다: command = function.Trim() |
-| 93 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.Equals("STATUS", StringComparison.OrdinalIgnoreCase) |
-| 93 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.Equals("CLIENTS", StringComparison.OrdinalIgnoreCase) |
-| 93 | if | 조건에 따라 분기합니다: if (command.Equals("STATUS", StringComparison.OrdinalIgnoreCase) &#124;&#124; command.Equals("CLIENTS", StringComparison.OrdinalIgnoreCase)) |
-| 95 | assignment | 값을 대상에 대입합니다: LastSent = command |
-| 96 | assignment | 값을 대상에 대입합니다: LastReceived = $"OK:SOCKET_SERVER:CLIENTS:{_clients.Count}" |
-| 97 | assignment | 값을 대상에 대입합니다: LastError = "" |
-| 98 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
-| 99 | return | 호출자에게 값 또는 제어를 반환합니다: return LastReceived; |
-| 102 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.Equals("CLOSE_CLIENTS", StringComparison.OrdinalIgnoreCase) |
-| 102 | if | 조건에 따라 분기합니다: if (command.Equals("CLOSE_CLIENTS", StringComparison.OrdinalIgnoreCase)) |
-| 104 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseAllClients() |
-| 105 | assignment | 값을 대상에 대입합니다: LastSent = command |
-| 106 | assignment | 값을 대상에 대입합니다: LastReceived = "OK:SOCKET_SERVER:CLOSE_CLIENTS" |
-| 107 | assignment | 값을 대상에 대입합니다: LastError = "" |
-| 108 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
-| 109 | return | 호출자에게 값 또는 제어를 반환합니다: return LastReceived; |
-| 112 | assignment | 값을 대상에 대입합니다: LastSent = command |
-| 113 | assignment | 값을 대상에 대입합니다: LastReceived = "" |
-| 114 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetCommandError($"Socket server command is not supported: {command}") |
-| 115 | return | 호출자에게 값 또는 제어를 반환합니다: return ""; |
+| 83 | if | 조건에 따라 분기합니다: if (_listener is null) |
+| 85 | await | 비동기 완료를 기다립니다: await Connect(cancellationToken) |
+| 85 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Connect(cancellationToken) |
+| 88 | if | 조건에 따라 분기합니다: if (_listener is null) |
+| 90 | return | 호출자에게 값 또는 제어를 반환합니다: return ""; |
+| 93 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: function.Trim() |
+| 93 | local-declaration | 지역 변수를 선언합니다: var command = function.Trim(); |
+| 93 | variable-initializer | 변수의 초기값을 지정합니다: command = function.Trim() |
+| 94 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.Equals("STATUS", StringComparison.OrdinalIgnoreCase) |
+| 94 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.Equals("CLIENTS", StringComparison.OrdinalIgnoreCase) |
+| 94 | if | 조건에 따라 분기합니다: if (command.Equals("STATUS", StringComparison.OrdinalIgnoreCase) &#124;&#124; command.Equals("CLIENTS", StringComparison.OrdinalIgnoreCase)) |
+| 96 | assignment | 값을 대상에 대입합니다: LastSent = command |
+| 97 | assignment | 값을 대상에 대입합니다: LastReceived = $"OK:SOCKET_SERVER:CLIENTS:{_clients.Count}" |
+| 98 | assignment | 값을 대상에 대입합니다: LastError = "" |
+| 99 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
+| 100 | return | 호출자에게 값 또는 제어를 반환합니다: return LastReceived; |
+| 103 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.Equals("CLOSE_CLIENTS", StringComparison.OrdinalIgnoreCase) |
+| 103 | if | 조건에 따라 분기합니다: if (command.Equals("CLOSE_CLIENTS", StringComparison.OrdinalIgnoreCase)) |
+| 105 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseAllClients() |
+| 106 | assignment | 값을 대상에 대입합니다: LastSent = command |
+| 107 | assignment | 값을 대상에 대입합니다: LastReceived = "OK:SOCKET_SERVER:CLOSE_CLIENTS" |
+| 108 | assignment | 값을 대상에 대입합니다: LastError = "" |
+| 109 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
+| 110 | return | 호출자에게 값 또는 제어를 반환합니다: return LastReceived; |
+| 113 | assignment | 값을 대상에 대입합니다: LastSent = command |
+| 114 | assignment | 값을 대상에 대입합니다: LastReceived = "" |
+| 115 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetCommandError($"Socket server command is not supported: {command}") |
+| 116 | return | 호출자에게 값 또는 제어를 반환합니다: return ""; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Execute"]
- N0["L82 if"]
+ N0["L83 if"]
  M -->|포함| N0
- N1["L87 if"]
+ N1["L88 if"]
  M -->|포함| N1
- N2["L93 if"]
+ N2["L94 if"]
  M -->|포함| N2
- N3["L102 if"]
+ N3["L103 if"]
  M -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `AcceptLoop` · L118–170
+### MethodDeclaration `AcceptLoop` · L119–171
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:118–170](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L118-L170)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:119–171](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L119-L171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -527,89 +543,89 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L45-L45) | AcceptLoop | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L46-L46) | AcceptLoop | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 125 | listener.AcceptTcpClientAsync | resolved | System.Threading.Tasks.ValueTask<System.Net.Sockets.TcpClient> System.Net.Sockets.TcpListener.AcceptTcpClientAsync(System.Threading.CancellationToken) |
-| 126 | IsAllowedRemote | resolved | bool Drilling.Common.Interface.CSocketServerComm.IsAllowedRemote(System.Net.Sockets.TcpClient) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:318 |
-| 128 | client.Close | resolved | void System.Net.Sockets.TcpClient.Close() |
-| 132 | Math.Max | resolved | int System.Math.Max(int, int) |
-| 137 | client.Close | resolved | void System.Net.Sockets.TcpClient.Close() |
-| 142 | Interlocked.Increment | resolved | int System.Threading.Interlocked.Increment(ref int) |
-| 145 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
-| 156 | Task.Run | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Run(System.Func<System.Threading.Tasks.Task?>, System.Threading.CancellationToken) |
-| 158 | receiveTask.ContinueWith | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.ContinueWith(System.Action<System.Threading.Tasks.Task>, System.Threading.CancellationToken, System.Threading.Tasks.TaskContinuationOptions, System.Threading.Tasks.TaskScheduler) |
-| 162 | .Close | resolved | void System.Net.Sockets.TcpClient.Close() |
+| 126 | listener.AcceptTcpClientAsync | resolved | System.Threading.Tasks.ValueTask<System.Net.Sockets.TcpClient> System.Net.Sockets.TcpListener.AcceptTcpClientAsync(System.Threading.CancellationToken) |
+| 127 | IsAllowedRemote | resolved | bool Drilling.Common.Interface.CSocketServerComm.IsAllowedRemote(System.Net.Sockets.TcpClient) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:319 |
+| 129 | client.Close | resolved | void System.Net.Sockets.TcpClient.Close() |
+| 133 | Math.Max | resolved | int System.Math.Max(int, int) |
+| 138 | client.Close | resolved | void System.Net.Sockets.TcpClient.Close() |
+| 143 | Interlocked.Increment | resolved | int System.Threading.Interlocked.Increment(ref int) |
+| 146 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
+| 157 | Task.Run | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Run(System.Func<System.Threading.Tasks.Task?>, System.Threading.CancellationToken) |
+| 159 | receiveTask.ContinueWith | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.ContinueWith(System.Action<System.Threading.Tasks.Task>, System.Threading.CancellationToken, System.Threading.Tasks.TaskContinuationOptions, System.Threading.Tasks.TaskScheduler) |
+| 163 | .Close | resolved | void System.Net.Sockets.TcpClient.Close() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 120 | while | 조건을 먼저 확인하며 반복합니다: while (!cancellationToken.IsCancellationRequested) |
-| 122 | local-declaration | 지역 변수를 선언합니다: TcpClient? client = null; |
-| 122 | variable-initializer | 변수의 초기값을 지정합니다: client = null |
-| 123 | try | 예외 처리 범위입니다: try |
-| 125 | assignment | 값을 대상에 대입합니다: client = await listener.AcceptTcpClientAsync(cancellationToken) |
-| 125 | await | 비동기 완료를 기다립니다: await listener.AcceptTcpClientAsync(cancellationToken) |
-| 125 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: listener.AcceptTcpClientAsync(cancellationToken) |
-| 126 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsAllowedRemote(client) |
-| 126 | if | 조건에 따라 분기합니다: if (!IsAllowedRemote(client)) |
-| 128 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: client.Close() |
-| 129 | continue | 다음 반복으로 진행합니다: continue; |
-| 132 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, Option.MaxClientCount) |
-| 132 | local-declaration | 지역 변수를 선언합니다: var maxClientCount = Math.Max(1, Option.MaxClientCount); |
-| 132 | variable-initializer | 변수의 초기값을 지정합니다: maxClientCount = Math.Max(1, Option.MaxClientCount) |
-| 133 | if | 조건에 따라 분기합니다: if (_clients.Count >= maxClientCount) |
-| 135 | assignment | 값을 대상에 대입합니다: LastError = $"Socket server max client count reached: {maxClientCount}" |
-| 136 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
-| 137 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: client.Close() |
-| 138 | continue | 다음 반복으로 진행합니다: continue; |
-| 141 | assignment | 값을 대상에 대입합니다: client.NoDelay = true |
-| 142 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Increment(ref _clientSequence) |
-| 142 | local-declaration | 지역 변수를 선언합니다: var clientId = Interlocked.Increment(ref _clientSequence); |
-| 142 | variable-initializer | 변수의 초기값을 지정합니다: clientId = Interlocked.Increment(ref _clientSequence) |
-| 143 | assignment | 값을 대상에 대입합니다: _clients[clientId] = client |
-| 144 | assignment | 값을 대상에 대입합니다: LastError = "" |
-| 145 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
-| 156 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(SelectValue, CancellationToken.None) |
-| 156 | local-declaration | 지역 변수를 선언합니다: var receiveTask = Task.Run(SelectValue, CancellationToken.None); |
-| 156 | variable-initializer | 변수의 초기값을 지정합니다: receiveTask = Task.Run(SelectValue, CancellationToken.None) |
-| 157 | assignment | 값을 대상에 대입합니다: _clientTasks[clientId] = receiveTask |
-| 158 | assignment | 값을 대상에 대입합니다: _ = receiveTask.ContinueWith(CleanupClientTaskCallback, CancellationToken.None, TaskContinuationOptions.ExecuteSynchronously, TaskScheduler.Default) |
-| 158 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: receiveTask.ContinueWith(CleanupClientTaskCallback, CancellationToken.None, TaskContinuationOptions.ExecuteSynchronously, TaskScheduler.Default) |
-| 160 | catch | 지정 예외를 처리합니다: catch (Exception ex) when (cancellationToken.IsCancellationRequested &#124;&#124; ex is ObjectDisposedException or SocketException or OperationCanceledException) |
-| 162 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Close() |
-| 163 | if | 조건에 따라 분기합니다: if (!cancellationToken.IsCancellationRequested) |
-| 165 | assignment | 값을 대상에 대입합니다: LastError = ex.Message |
-| 166 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
+| 121 | while | 조건을 먼저 확인하며 반복합니다: while (!cancellationToken.IsCancellationRequested) |
+| 123 | local-declaration | 지역 변수를 선언합니다: TcpClient? client = null; |
+| 123 | variable-initializer | 변수의 초기값을 지정합니다: client = null |
+| 124 | try | 예외 처리 범위입니다: try |
+| 126 | assignment | 값을 대상에 대입합니다: client = await listener.AcceptTcpClientAsync(cancellationToken) |
+| 126 | await | 비동기 완료를 기다립니다: await listener.AcceptTcpClientAsync(cancellationToken) |
+| 126 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: listener.AcceptTcpClientAsync(cancellationToken) |
+| 127 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsAllowedRemote(client) |
+| 127 | if | 조건에 따라 분기합니다: if (!IsAllowedRemote(client)) |
+| 129 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: client.Close() |
+| 130 | continue | 다음 반복으로 진행합니다: continue; |
+| 133 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, Option.MaxClientCount) |
+| 133 | local-declaration | 지역 변수를 선언합니다: var maxClientCount = Math.Max(1, Option.MaxClientCount); |
+| 133 | variable-initializer | 변수의 초기값을 지정합니다: maxClientCount = Math.Max(1, Option.MaxClientCount) |
+| 134 | if | 조건에 따라 분기합니다: if (_clients.Count >= maxClientCount) |
+| 136 | assignment | 값을 대상에 대입합니다: LastError = $"Socket server max client count reached: {maxClientCount}" |
+| 137 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
+| 138 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: client.Close() |
+| 139 | continue | 다음 반복으로 진행합니다: continue; |
+| 142 | assignment | 값을 대상에 대입합니다: client.NoDelay = true |
+| 143 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Increment(ref _clientSequence) |
+| 143 | local-declaration | 지역 변수를 선언합니다: var clientId = Interlocked.Increment(ref _clientSequence); |
+| 143 | variable-initializer | 변수의 초기값을 지정합니다: clientId = Interlocked.Increment(ref _clientSequence) |
+| 144 | assignment | 값을 대상에 대입합니다: _clients[clientId] = client |
+| 145 | assignment | 값을 대상에 대입합니다: LastError = "" |
+| 146 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
+| 157 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(SelectValue, CancellationToken.None) |
+| 157 | local-declaration | 지역 변수를 선언합니다: var receiveTask = Task.Run(SelectValue, CancellationToken.None); |
+| 157 | variable-initializer | 변수의 초기값을 지정합니다: receiveTask = Task.Run(SelectValue, CancellationToken.None) |
+| 158 | assignment | 값을 대상에 대입합니다: _clientTasks[clientId] = receiveTask |
+| 159 | assignment | 값을 대상에 대입합니다: _ = receiveTask.ContinueWith(CleanupClientTaskCallback, CancellationToken.None, TaskContinuationOptions.ExecuteSynchronously, TaskScheduler.Default) |
+| 159 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: receiveTask.ContinueWith(CleanupClientTaskCallback, CancellationToken.None, TaskContinuationOptions.ExecuteSynchronously, TaskScheduler.Default) |
+| 161 | catch | 지정 예외를 처리합니다: catch (Exception ex) when (cancellationToken.IsCancellationRequested &#124;&#124; ex is ObjectDisposedException or SocketException or OperationCanceledException) |
+| 163 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Close() |
+| 164 | if | 조건에 따라 분기합니다: if (!cancellationToken.IsCancellationRequested) |
+| 166 | assignment | 값을 대상에 대입합니다: LastError = ex.Message |
+| 167 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["AcceptLoop"]
- N0["L120 while"]
+ N0["L121 while"]
  M -->|포함| N0
- N1["L123 try"]
+ N1["L124 try"]
  N0 -->|포함| N1
- N2["L126 if"]
+ N2["L127 if"]
  N1 -->|포함| N2
- N3["L133 if"]
+ N3["L134 if"]
  N1 -->|포함| N3
- N4["L160 catch"]
+ N4["L161 catch"]
  N1 -->|포함| N4
- N5["L163 if"]
+ N5["L164 if"]
  N4 -->|포함| N5
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectValue` · L146–149
+### LocalFunctionStatement `SelectValue` · L147–150
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:146–149](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L146-L149)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:147–150](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L147-L150)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -624,20 +640,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 148 | ReceiveLoop | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.ReceiveLoop(int, System.Net.Sockets.TcpClient, System.Threading.CancellationToken) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:172 |
+| 149 | ReceiveLoop | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketServerComm.ReceiveLoop(int, System.Net.Sockets.TcpClient, System.Threading.CancellationToken) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:173 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 148 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReceiveLoop(clientId, client, cancellationToken) |
-| 148 | return | 호출자에게 값 또는 제어를 반환합니다: return ReceiveLoop(clientId, client, cancellationToken); |
+| 149 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReceiveLoop(clientId, client, cancellationToken) |
+| 149 | return | 호출자에게 값 또는 제어를 반환합니다: return ReceiveLoop(clientId, client, cancellationToken); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `CleanupClientTaskCallback` · L151–154
+### LocalFunctionStatement `CleanupClientTaskCallback` · L152–155
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:151–154](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L151-L154)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:152–155](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L152-L155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -658,19 +674,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 153 | CleanupClientTask | resolved | void Drilling.Common.Interface.CSocketServerComm.CleanupClientTask(int, System.Threading.Tasks.Task) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:224 |
+| 154 | CleanupClientTask | resolved | void Drilling.Common.Interface.CSocketServerComm.CleanupClientTask(int, System.Threading.Tasks.Task) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:225 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 153 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CleanupClientTask(clientId, task) |
+| 154 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CleanupClientTask(clientId, task) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReceiveLoop` · L172–222
+### MethodDeclaration `ReceiveLoop` · L173–223
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:172–222](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L172-L222)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:173–223](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L173-L223)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -691,110 +707,110 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L148-L148) | ReceiveLoop | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L149-L149) | ReceiveLoop | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 174 | GetRemoteEndPoint | resolved | string Drilling.Common.Interface.CSocketServerComm.GetRemoteEndPoint(System.Net.Sockets.TcpClient) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:390 |
-| 179 | client.GetStream | resolved | System.Net.Sockets.NetworkStream System.Net.Sockets.TcpClient.GetStream() |
-| 180 | new StreamReader | resolved | System.IO.StreamReader.StreamReader(System.IO.Stream, System.Text.Encoding?, bool, int, bool) |
-| 181 | new StreamWriter | resolved | System.IO.StreamWriter.StreamWriter(System.IO.Stream, System.Text.Encoding?, int, bool) |
-| 181 | new UTF8Encoding | resolved | System.Text.UTF8Encoding.UTF8Encoding(bool) |
-| 188 | ReadProtocolLineWithTimeout | resolved | System.Threading.Tasks.Task<string?> Drilling.Common.Interface.CSocketServerComm.ReadProtocolLineWithTimeout(System.IO.StreamReader, System.Threading.CancellationToken) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:376 |
-| 194 | NormalizeReceivedMessage | resolved | string Drilling.Common.Interface.CSocketServerComm.NormalizeReceivedMessage(string) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:395 |
-| 195 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 200 | RaiseMessageReceived | resolved | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CSocketServerComm.RaiseMessageReceived(string, string, System.Threading.CancellationToken) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:236 |
-| 201 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 203 | NormalizeProtocolLine | resolved | string Drilling.Common.Interface.CSocketServerComm.NormalizeProtocolLine(string) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:400 |
-| 204 | writer.WriteLineAsync | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.IO.StreamWriter.WriteLineAsync(System.ReadOnlyMemory<char>, System.Threading.CancellationToken) |
-| 204 | protocolResponse.AsMemory | resolved | System.ReadOnlyMemory<char> string?.AsMemory() |
+| 175 | GetRemoteEndPoint | resolved | string Drilling.Common.Interface.CSocketServerComm.GetRemoteEndPoint(System.Net.Sockets.TcpClient) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:391 |
+| 180 | client.GetStream | resolved | System.Net.Sockets.NetworkStream System.Net.Sockets.TcpClient.GetStream() |
+| 181 | new StreamReader | resolved | System.IO.StreamReader.StreamReader(System.IO.Stream, System.Text.Encoding?, bool, int, bool) |
+| 182 | new StreamWriter | resolved | System.IO.StreamWriter.StreamWriter(System.IO.Stream, System.Text.Encoding?, int, bool) |
+| 182 | new UTF8Encoding | resolved | System.Text.UTF8Encoding.UTF8Encoding(bool) |
+| 189 | ReadProtocolLineWithTimeout | resolved | System.Threading.Tasks.Task<string?> Drilling.Common.Interface.CSocketServerComm.ReadProtocolLineWithTimeout(System.IO.StreamReader, System.Threading.CancellationToken) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:377 |
+| 195 | NormalizeReceivedMessage | resolved | string Drilling.Common.Interface.CSocketServerComm.NormalizeReceivedMessage(string) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:396 |
+| 196 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 201 | RaiseMessageReceived | resolved | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CSocketServerComm.RaiseMessageReceived(string, string, System.Threading.CancellationToken) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:237 |
+| 202 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 204 | NormalizeProtocolLine | resolved | string Drilling.Common.Interface.CSocketServerComm.NormalizeProtocolLine(string) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:401 |
+| 205 | writer.WriteLineAsync | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task System.IO.StreamWriter.WriteLineAsync(System.ReadOnlyMemory<char>, System.Threading.CancellationToken) |
+| 205 | protocolResponse.AsMemory | resolved | System.ReadOnlyMemory<char> string?.AsMemory() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 174 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetRemoteEndPoint(client) |
-| 174 | local-declaration | 지역 변수를 선언합니다: var remoteEndPoint = GetRemoteEndPoint(client); |
-| 174 | variable-initializer | 변수의 초기값을 지정합니다: remoteEndPoint = GetRemoteEndPoint(client) |
-| 175 | try | 예외 처리 범위입니다: try |
-| 177 | using | 자원 사용과 정리 범위를 지정합니다: using (client) |
-| 179 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: client.GetStream() |
-| 179 | local-declaration | 지역 변수를 선언합니다: var stream = client.GetStream(); |
-| 179 | variable-initializer | 변수의 초기값을 지정합니다: stream = client.GetStream() |
-| 180 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new StreamReader(stream, Encoding.UTF8, detectEncodingFromByteOrderMarks: false, bufferSize: 4096, leaveOpen: true) |
-| 180 | using-declaration | 정리할 자원을 선언합니다: using var reader = new StreamReader(stream, Encoding.UTF8, detectEncodingFromByteOrderMarks: false, bufferSize: 4096, leaveOpen: true); |
-| 180 | variable-initializer | 변수의 초기값을 지정합니다: reader = new StreamReader(stream, Encoding.UTF8, detectEncodingFromByteOrderMarks: false, bufferSize: 4096, leaveOpen: true) |
-| 181 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new UTF8Encoding(encoderShouldEmitUTF8Identifier: false) |
-| 181 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new StreamWriter(stream, new UTF8Encoding(encoderShouldEmitUTF8Identifier: false), bufferSize: 4096, leaveOpen: true) { AutoFlush = true, NewLine = "\n" } |
-| 181 | using-declaration | 정리할 자원을 선언합니다: using var writer = new StreamWriter(stream, new UTF8Encoding(encoderShouldEmitUTF8Identifier: false), bufferSize: 4096, leaveOpen: true) { AutoFlush = true, NewLine = "\n" }; |
-| 181 | variable-initializer | 변수의 초기값을 지정합니다: writer = new StreamWriter(stream, new UTF8Encoding(encoderShouldEmitUTF8Identifier: false), bufferSize: 4096, leaveOpen: true) { AutoFlush = true, NewLine = "\n" } |
-| 183 | assignment | 값을 대상에 대입합니다: AutoFlush = true |
-| 184 | assignment | 값을 대상에 대입합니다: NewLine = "\n" |
-| 186 | while | 조건을 먼저 확인하며 반복합니다: while (!cancellationToken.IsCancellationRequested && client.Connected) |
-| 188 | await | 비동기 완료를 기다립니다: await ReadProtocolLineWithTimeout(reader, cancellationToken) |
-| 188 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadProtocolLineWithTimeout(reader, cancellationToken) |
-| 188 | local-declaration | 지역 변수를 선언합니다: var line = await ReadProtocolLineWithTimeout(reader, cancellationToken); |
-| 188 | variable-initializer | 변수의 초기값을 지정합니다: line = await ReadProtocolLineWithTimeout(reader, cancellationToken) |
-| 189 | if | 조건에 따라 분기합니다: if (line is null) |
-| 191 | break | 해당 반복/분기 구간을 종료합니다: break; |
-| 194 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeReceivedMessage(line) |
-| 194 | local-declaration | 지역 변수를 선언합니다: var message = NormalizeReceivedMessage(line); |
-| 194 | variable-initializer | 변수의 초기값을 지정합니다: message = NormalizeReceivedMessage(line) |
-| 195 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(message) |
-| 195 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(message)) |
-| 197 | continue | 다음 반복으로 진행합니다: continue; |
-| 200 | await | 비동기 완료를 기다립니다: await RaiseMessageReceived(remoteEndPoint, message, cancellationToken) |
-| 200 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RaiseMessageReceived(remoteEndPoint, message, cancellationToken) |
-| 200 | local-declaration | 지역 변수를 선언합니다: var response = await RaiseMessageReceived(remoteEndPoint, message, cancellationToken); |
-| 200 | variable-initializer | 변수의 초기값을 지정합니다: response = await RaiseMessageReceived(remoteEndPoint, message, cancellationToken) |
-| 201 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(response) |
-| 201 | if | 조건에 따라 분기합니다: if (!string.IsNullOrWhiteSpace(response)) |
-| 203 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeProtocolLine(response) |
-| 203 | local-declaration | 지역 변수를 선언합니다: var protocolResponse = NormalizeProtocolLine(response); |
-| 203 | variable-initializer | 변수의 초기값을 지정합니다: protocolResponse = NormalizeProtocolLine(response) |
-| 204 | await | 비동기 완료를 기다립니다: await writer.WriteLineAsync(protocolResponse.AsMemory(), cancellationToken) |
-| 204 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: writer.WriteLineAsync(protocolResponse.AsMemory(), cancellationToken) |
-| 204 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: protocolResponse.AsMemory() |
-| 205 | assignment | 값을 대상에 대입합니다: LastSent = protocolResponse |
-| 206 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
-| 211 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested) |
-| 214 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
-| 216 | if | 조건에 따라 분기합니다: if (!cancellationToken.IsCancellationRequested) |
-| 218 | assignment | 값을 대상에 대입합니다: LastError = ex.Message |
-| 219 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
+| 175 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetRemoteEndPoint(client) |
+| 175 | local-declaration | 지역 변수를 선언합니다: var remoteEndPoint = GetRemoteEndPoint(client); |
+| 175 | variable-initializer | 변수의 초기값을 지정합니다: remoteEndPoint = GetRemoteEndPoint(client) |
+| 176 | try | 예외 처리 범위입니다: try |
+| 178 | using | 자원 사용과 정리 범위를 지정합니다: using (client) |
+| 180 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: client.GetStream() |
+| 180 | local-declaration | 지역 변수를 선언합니다: var stream = client.GetStream(); |
+| 180 | variable-initializer | 변수의 초기값을 지정합니다: stream = client.GetStream() |
+| 181 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new StreamReader(stream, Encoding.UTF8, detectEncodingFromByteOrderMarks: false, bufferSize: 4096, leaveOpen: true) |
+| 181 | using-declaration | 정리할 자원을 선언합니다: using var reader = new StreamReader(stream, Encoding.UTF8, detectEncodingFromByteOrderMarks: false, bufferSize: 4096, leaveOpen: true); |
+| 181 | variable-initializer | 변수의 초기값을 지정합니다: reader = new StreamReader(stream, Encoding.UTF8, detectEncodingFromByteOrderMarks: false, bufferSize: 4096, leaveOpen: true) |
+| 182 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new UTF8Encoding(encoderShouldEmitUTF8Identifier: false) |
+| 182 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new StreamWriter(stream, new UTF8Encoding(encoderShouldEmitUTF8Identifier: false), bufferSize: 4096, leaveOpen: true) { AutoFlush = true, NewLine = "\n" } |
+| 182 | using-declaration | 정리할 자원을 선언합니다: using var writer = new StreamWriter(stream, new UTF8Encoding(encoderShouldEmitUTF8Identifier: false), bufferSize: 4096, leaveOpen: true) { AutoFlush = true, NewLine = "\n" }; |
+| 182 | variable-initializer | 변수의 초기값을 지정합니다: writer = new StreamWriter(stream, new UTF8Encoding(encoderShouldEmitUTF8Identifier: false), bufferSize: 4096, leaveOpen: true) { AutoFlush = true, NewLine = "\n" } |
+| 184 | assignment | 값을 대상에 대입합니다: AutoFlush = true |
+| 185 | assignment | 값을 대상에 대입합니다: NewLine = "\n" |
+| 187 | while | 조건을 먼저 확인하며 반복합니다: while (!cancellationToken.IsCancellationRequested && client.Connected) |
+| 189 | await | 비동기 완료를 기다립니다: await ReadProtocolLineWithTimeout(reader, cancellationToken) |
+| 189 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadProtocolLineWithTimeout(reader, cancellationToken) |
+| 189 | local-declaration | 지역 변수를 선언합니다: var line = await ReadProtocolLineWithTimeout(reader, cancellationToken); |
+| 189 | variable-initializer | 변수의 초기값을 지정합니다: line = await ReadProtocolLineWithTimeout(reader, cancellationToken) |
+| 190 | if | 조건에 따라 분기합니다: if (line is null) |
+| 192 | break | 해당 반복/분기 구간을 종료합니다: break; |
+| 195 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeReceivedMessage(line) |
+| 195 | local-declaration | 지역 변수를 선언합니다: var message = NormalizeReceivedMessage(line); |
+| 195 | variable-initializer | 변수의 초기값을 지정합니다: message = NormalizeReceivedMessage(line) |
+| 196 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(message) |
+| 196 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(message)) |
+| 198 | continue | 다음 반복으로 진행합니다: continue; |
+| 201 | await | 비동기 완료를 기다립니다: await RaiseMessageReceived(remoteEndPoint, message, cancellationToken) |
+| 201 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RaiseMessageReceived(remoteEndPoint, message, cancellationToken) |
+| 201 | local-declaration | 지역 변수를 선언합니다: var response = await RaiseMessageReceived(remoteEndPoint, message, cancellationToken); |
+| 201 | variable-initializer | 변수의 초기값을 지정합니다: response = await RaiseMessageReceived(remoteEndPoint, message, cancellationToken) |
+| 202 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(response) |
+| 202 | if | 조건에 따라 분기합니다: if (!string.IsNullOrWhiteSpace(response)) |
+| 204 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeProtocolLine(response) |
+| 204 | local-declaration | 지역 변수를 선언합니다: var protocolResponse = NormalizeProtocolLine(response); |
+| 204 | variable-initializer | 변수의 초기값을 지정합니다: protocolResponse = NormalizeProtocolLine(response) |
+| 205 | await | 비동기 완료를 기다립니다: await writer.WriteLineAsync(protocolResponse.AsMemory(), cancellationToken) |
+| 205 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: writer.WriteLineAsync(protocolResponse.AsMemory(), cancellationToken) |
+| 205 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: protocolResponse.AsMemory() |
+| 206 | assignment | 값을 대상에 대입합니다: LastSent = protocolResponse |
+| 207 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
+| 212 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested) |
+| 215 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
+| 217 | if | 조건에 따라 분기합니다: if (!cancellationToken.IsCancellationRequested) |
+| 219 | assignment | 값을 대상에 대입합니다: LastError = ex.Message |
+| 220 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReceiveLoop"]
- N0["L175 try"]
+ N0["L176 try"]
  M -->|포함| N0
- N1["L177 using"]
+ N1["L178 using"]
  N0 -->|포함| N1
- N2["L186 while"]
+ N2["L187 while"]
  N1 -->|포함| N2
- N3["L189 if"]
+ N3["L190 if"]
  N2 -->|포함| N3
- N4["L195 if"]
+ N4["L196 if"]
  N2 -->|포함| N4
- N5["L201 if"]
+ N5["L202 if"]
  N2 -->|포함| N5
- N6["L211 catch"]
+ N6["L212 catch"]
  N0 -->|포함| N6
- N7["L214 catch"]
+ N7["L215 catch"]
  N0 -->|포함| N7
- N8["L216 if"]
+ N8["L217 if"]
  N7 -->|포함| N8
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CleanupClientTask` · L224–234
+### MethodDeclaration `CleanupClientTask` · L225–235
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:224–234](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L224-L234)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:225–235](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L225-L235)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -814,41 +830,41 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L153-L153) | CleanupClientTask | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L154-L154) | CleanupClientTask | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 228 | .GetBaseException | resolved · 동적 구현 선택 가능 | System.Exception System.AggregateException.GetBaseException() |
-| 232 | _clients.TryRemove | resolved | bool System.Collections.Concurrent.ConcurrentDictionary<int, System.Net.Sockets.TcpClient>.TryRemove(int, out System.Net.Sockets.TcpClient) |
-| 233 | _clientTasks.TryRemove | resolved | bool System.Collections.Concurrent.ConcurrentDictionary<int, System.Threading.Tasks.Task>.TryRemove(int, out System.Threading.Tasks.Task) |
+| 229 | .GetBaseException | resolved · 동적 구현 선택 가능 | System.Exception System.AggregateException.GetBaseException() |
+| 233 | _clients.TryRemove | resolved | bool System.Collections.Concurrent.ConcurrentDictionary<int, System.Net.Sockets.TcpClient>.TryRemove(int, out System.Net.Sockets.TcpClient) |
+| 234 | _clientTasks.TryRemove | resolved | bool System.Collections.Concurrent.ConcurrentDictionary<int, System.Threading.Tasks.Task>.TryRemove(int, out System.Threading.Tasks.Task) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 226 | if | 조건에 따라 분기합니다: if (task.IsFaulted) |
-| 228 | assignment | 값을 대상에 대입합니다: LastError = task.Exception?.GetBaseException().Message ?? "Socket server receive task failed." |
-| 228 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .GetBaseException() |
-| 229 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
-| 232 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _clients.TryRemove(clientId, out _) |
-| 233 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _clientTasks.TryRemove(clientId, out _) |
+| 227 | if | 조건에 따라 분기합니다: if (task.IsFaulted) |
+| 229 | assignment | 값을 대상에 대입합니다: LastError = task.Exception?.GetBaseException().Message ?? "Socket server receive task failed." |
+| 229 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .GetBaseException() |
+| 230 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
+| 233 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _clients.TryRemove(clientId, out _) |
+| 234 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _clientTasks.TryRemove(clientId, out _) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["CleanupClientTask"]
- N0["L226 if"]
+ N0["L227 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `RaiseMessageReceived` · L236–262
+### MethodDeclaration `RaiseMessageReceived` · L237–263
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:236–262](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L236-L262)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:237–263](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L237-L263)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -869,66 +885,66 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L200-L200) | RaiseMessageReceived | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L201-L201) | RaiseMessageReceived | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 240 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
-| 249 | handler | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<string> System.Func<Drilling.Common.Interface.ST_COMM_RECEIVED_MESSAGE, System.Threading.CancellationToken, System.Threading.Tasks.Task<string>>.Invoke(Drilling.Common.Interface.ST_COMM_RECEIVED_MESSAGE, System.Threading.CancellationToken) |
-| 249 | new ST_COMM_RECEIVED_MESSAGE | resolved | Drilling.Common.Interface.ST_COMM_RECEIVED_MESSAGE.ST_COMM_RECEIVED_MESSAGE(string, string, System.DateTimeOffset) · Drilling.Common/Interface/CComm.cs:77 |
-| 250 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 260 | NormalizeProtocolLine | resolved | string Drilling.Common.Interface.CSocketServerComm.NormalizeProtocolLine(string) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:400 |
+| 241 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
+| 250 | handler | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<string> System.Func<Drilling.Common.Interface.ST_COMM_RECEIVED_MESSAGE, System.Threading.CancellationToken, System.Threading.Tasks.Task<string>>.Invoke(Drilling.Common.Interface.ST_COMM_RECEIVED_MESSAGE, System.Threading.CancellationToken) |
+| 250 | new ST_COMM_RECEIVED_MESSAGE | resolved | Drilling.Common.Interface.ST_COMM_RECEIVED_MESSAGE.ST_COMM_RECEIVED_MESSAGE(string, string, System.DateTimeOffset) · Drilling.Common/Interface/CComm.cs:77 |
+| 251 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 261 | NormalizeProtocolLine | resolved | string Drilling.Common.Interface.CSocketServerComm.NormalizeProtocolLine(string) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:401 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 238 | assignment | 값을 대상에 대입합니다: LastReceived = message |
-| 239 | assignment | 값을 대상에 대입합니다: LastError = "" |
-| 240 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
-| 241 | local-declaration | 지역 변수를 선언합니다: var handler = MessageReceived; |
-| 241 | variable-initializer | 변수의 초기값을 지정합니다: handler = MessageReceived |
-| 242 | if | 조건에 따라 분기합니다: if (handler is null) |
-| 244 | return | 호출자에게 값 또는 제어를 반환합니다: return "ACK"; |
-| 247 | try | 예외 처리 범위입니다: try |
-| 249 | await | 비동기 완료를 기다립니다: await handler(new ST_COMM_RECEIVED_MESSAGE(remoteEndPoint, message, DateTimeOffset.Now), cancellationToken) |
-| 249 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: handler(new ST_COMM_RECEIVED_MESSAGE(remoteEndPoint, message, DateTimeOffset.Now), cancellationToken) |
-| 249 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_COMM_RECEIVED_MESSAGE(remoteEndPoint, message, DateTimeOffset.Now) |
-| 249 | local-declaration | 지역 변수를 선언합니다: var response = await handler(new ST_COMM_RECEIVED_MESSAGE(remoteEndPoint, message, DateTimeOffset.Now), cancellationToken); |
-| 249 | variable-initializer | 변수의 초기값을 지정합니다: response = await handler(new ST_COMM_RECEIVED_MESSAGE(remoteEndPoint, message, DateTimeOffset.Now), cancellationToken) |
-| 250 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(response) |
-| 250 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(response) ? "ACK" : response |
-| 250 | return | 호출자에게 값 또는 제어를 반환합니다: return string.IsNullOrWhiteSpace(response) ? "ACK" : response; |
-| 252 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested) |
-| 254 | throw | 예외를 발생/전달합니다: throw; |
-| 256 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
-| 258 | assignment | 값을 대상에 대입합니다: LastError = ex.Message |
-| 259 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
-| 260 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeProtocolLine(ex.Message) |
-| 260 | return | 호출자에게 값 또는 제어를 반환합니다: return $"NAK&#124;{NormalizeProtocolLine(ex.Message)}"; |
+| 239 | assignment | 값을 대상에 대입합니다: LastReceived = message |
+| 240 | assignment | 값을 대상에 대입합니다: LastError = "" |
+| 241 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
+| 242 | local-declaration | 지역 변수를 선언합니다: var handler = MessageReceived; |
+| 242 | variable-initializer | 변수의 초기값을 지정합니다: handler = MessageReceived |
+| 243 | if | 조건에 따라 분기합니다: if (handler is null) |
+| 245 | return | 호출자에게 값 또는 제어를 반환합니다: return "ACK"; |
+| 248 | try | 예외 처리 범위입니다: try |
+| 250 | await | 비동기 완료를 기다립니다: await handler(new ST_COMM_RECEIVED_MESSAGE(remoteEndPoint, message, DateTimeOffset.Now), cancellationToken) |
+| 250 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: handler(new ST_COMM_RECEIVED_MESSAGE(remoteEndPoint, message, DateTimeOffset.Now), cancellationToken) |
+| 250 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_COMM_RECEIVED_MESSAGE(remoteEndPoint, message, DateTimeOffset.Now) |
+| 250 | local-declaration | 지역 변수를 선언합니다: var response = await handler(new ST_COMM_RECEIVED_MESSAGE(remoteEndPoint, message, DateTimeOffset.Now), cancellationToken); |
+| 250 | variable-initializer | 변수의 초기값을 지정합니다: response = await handler(new ST_COMM_RECEIVED_MESSAGE(remoteEndPoint, message, DateTimeOffset.Now), cancellationToken) |
+| 251 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(response) |
+| 251 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(response) ? "ACK" : response |
+| 251 | return | 호출자에게 값 또는 제어를 반환합니다: return string.IsNullOrWhiteSpace(response) ? "ACK" : response; |
+| 253 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested) |
+| 255 | throw | 예외를 발생/전달합니다: throw; |
+| 257 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
+| 259 | assignment | 값을 대상에 대입합니다: LastError = ex.Message |
+| 260 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
+| 261 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: NormalizeProtocolLine(ex.Message) |
+| 261 | return | 호출자에게 값 또는 제어를 반환합니다: return $"NAK&#124;{NormalizeProtocolLine(ex.Message)}"; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["RaiseMessageReceived"]
- N0["L242 if"]
+ N0["L243 if"]
  M -->|포함| N0
- N1["L247 try"]
+ N1["L248 try"]
  M -->|포함| N1
- N2["L252 catch"]
+ N2["L253 catch"]
  N1 -->|포함| N2
- N3["L256 catch"]
+ N3["L257 catch"]
  N1 -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `StopServer` · L264–305
+### MethodDeclaration `StopServer` · L265–306
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:264–305](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L264-L305)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:265–306](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L265-L306)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -941,86 +957,86 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L31-L31) | StopServer | False |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L56-L56) | StopServer | False |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L71-L71) | StopServer | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L32-L32) | StopServer | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L57-L57) | StopServer | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L72-L72) | StopServer | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 272 | .Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
-| 273 | .Stop | resolved | void System.Net.Sockets.TcpListener.Stop() |
-| 274 | CloseAllClients | resolved | void Drilling.Common.Interface.CSocketServerComm.CloseAllClients() · Drilling.Common/Interface/Socket/CSocketServerComm.cs:307 |
-| 279 | acceptTask.ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
-| 286 | _clientTasks.Values.ToArray | resolved | System.Threading.Tasks.Task[] System.Collections.Generic.IEnumerable<System.Threading.Tasks.Task>.ToArray<System.Threading.Tasks.Task>() |
-| 291 | Task.WhenAll(clientTasks).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
-| 291 | Task.WhenAll | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WhenAll(params System.Threading.Tasks.Task[]) |
-| 303 | _clientTasks.Clear | resolved | void System.Collections.Concurrent.ConcurrentDictionary<int, System.Threading.Tasks.Task>.Clear() |
-| 304 | .Dispose | resolved | void System.Threading.CancellationTokenSource.Dispose() |
+| 273 | .Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
+| 274 | .Stop | resolved | void System.Net.Sockets.TcpListener.Stop() |
+| 275 | CloseAllClients | resolved | void Drilling.Common.Interface.CSocketServerComm.CloseAllClients() · Drilling.Common/Interface/Socket/CSocketServerComm.cs:308 |
+| 280 | acceptTask.ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
+| 287 | _clientTasks.Values.ToArray | resolved | System.Threading.Tasks.Task[] System.Collections.Generic.IEnumerable<System.Threading.Tasks.Task>.ToArray<System.Threading.Tasks.Task>() |
+| 292 | Task.WhenAll(clientTasks).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
+| 292 | Task.WhenAll | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WhenAll(params System.Threading.Tasks.Task[]) |
+| 304 | _clientTasks.Clear | resolved | void System.Collections.Concurrent.ConcurrentDictionary<int, System.Threading.Tasks.Task>.Clear() |
+| 305 | .Dispose | resolved | void System.Threading.CancellationTokenSource.Dispose() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 266 | local-declaration | 지역 변수를 선언합니다: var cts = _serverCts; |
-| 266 | variable-initializer | 변수의 초기값을 지정합니다: cts = _serverCts |
-| 267 | local-declaration | 지역 변수를 선언합니다: var listener = _listener; |
-| 267 | variable-initializer | 변수의 초기값을 지정합니다: listener = _listener |
-| 268 | local-declaration | 지역 변수를 선언합니다: var acceptTask = _acceptTask; |
-| 268 | variable-initializer | 변수의 초기값을 지정합니다: acceptTask = _acceptTask |
-| 269 | assignment | 값을 대상에 대입합니다: _serverCts = null |
-| 270 | assignment | 값을 대상에 대입합니다: _listener = null |
-| 271 | assignment | 값을 대상에 대입합니다: _acceptTask = null |
-| 272 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Cancel() |
-| 273 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Stop() |
-| 274 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseAllClients() |
-| 275 | if | 조건에 따라 분기합니다: if (acceptTask is not null) |
-| 277 | try | 예외 처리 범위입니다: try |
-| 279 | await | 비동기 완료를 기다립니다: await acceptTask.ConfigureAwait(false) |
-| 279 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: acceptTask.ConfigureAwait(false) |
-| 281 | catch | 지정 예외를 처리합니다: catch (Exception ex) when (ex is ObjectDisposedException or SocketException or OperationCanceledException) |
-| 286 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _clientTasks.Values.ToArray() |
-| 286 | local-declaration | 지역 변수를 선언합니다: var clientTasks = _clientTasks.Values.ToArray(); |
-| 286 | variable-initializer | 변수의 초기값을 지정합니다: clientTasks = _clientTasks.Values.ToArray() |
-| 287 | if | 조건에 따라 분기합니다: if (clientTasks.Length > 0) |
-| 289 | try | 예외 처리 범위입니다: try |
-| 291 | await | 비동기 완료를 기다립니다: await Task.WhenAll(clientTasks).ConfigureAwait(false) |
-| 291 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.WhenAll(clientTasks).ConfigureAwait(false) |
-| 291 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.WhenAll(clientTasks) |
-| 293 | catch | 지정 예외를 처리합니다: catch (Exception ex) when (ex is ObjectDisposedException or SocketException or IOException or OperationCanceledException) |
-| 295 | if | 조건에 따라 분기합니다: if (cts is not null && !cts.IsCancellationRequested) |
-| 297 | assignment | 값을 대상에 대입합니다: LastError = ex.Message |
-| 298 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
-| 303 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _clientTasks.Clear() |
-| 304 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Dispose() |
+| 267 | local-declaration | 지역 변수를 선언합니다: var cts = _serverCts; |
+| 267 | variable-initializer | 변수의 초기값을 지정합니다: cts = _serverCts |
+| 268 | local-declaration | 지역 변수를 선언합니다: var listener = _listener; |
+| 268 | variable-initializer | 변수의 초기값을 지정합니다: listener = _listener |
+| 269 | local-declaration | 지역 변수를 선언합니다: var acceptTask = _acceptTask; |
+| 269 | variable-initializer | 변수의 초기값을 지정합니다: acceptTask = _acceptTask |
+| 270 | assignment | 값을 대상에 대입합니다: _serverCts = null |
+| 271 | assignment | 값을 대상에 대입합니다: _listener = null |
+| 272 | assignment | 값을 대상에 대입합니다: _acceptTask = null |
+| 273 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Cancel() |
+| 274 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Stop() |
+| 275 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseAllClients() |
+| 276 | if | 조건에 따라 분기합니다: if (acceptTask is not null) |
+| 278 | try | 예외 처리 범위입니다: try |
+| 280 | await | 비동기 완료를 기다립니다: await acceptTask.ConfigureAwait(false) |
+| 280 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: acceptTask.ConfigureAwait(false) |
+| 282 | catch | 지정 예외를 처리합니다: catch (Exception ex) when (ex is ObjectDisposedException or SocketException or OperationCanceledException) |
+| 287 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _clientTasks.Values.ToArray() |
+| 287 | local-declaration | 지역 변수를 선언합니다: var clientTasks = _clientTasks.Values.ToArray(); |
+| 287 | variable-initializer | 변수의 초기값을 지정합니다: clientTasks = _clientTasks.Values.ToArray() |
+| 288 | if | 조건에 따라 분기합니다: if (clientTasks.Length > 0) |
+| 290 | try | 예외 처리 범위입니다: try |
+| 292 | await | 비동기 완료를 기다립니다: await Task.WhenAll(clientTasks).ConfigureAwait(false) |
+| 292 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.WhenAll(clientTasks).ConfigureAwait(false) |
+| 292 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.WhenAll(clientTasks) |
+| 294 | catch | 지정 예외를 처리합니다: catch (Exception ex) when (ex is ObjectDisposedException or SocketException or IOException or OperationCanceledException) |
+| 296 | if | 조건에 따라 분기합니다: if (cts is not null && !cts.IsCancellationRequested) |
+| 298 | assignment | 값을 대상에 대입합니다: LastError = ex.Message |
+| 299 | assignment | 값을 대상에 대입합니다: LastChangedAt = DateTimeOffset.Now |
+| 304 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _clientTasks.Clear() |
+| 305 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Dispose() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["StopServer"]
- N0["L275 if"]
+ N0["L276 if"]
  M -->|포함| N0
- N1["L277 try"]
+ N1["L278 try"]
  N0 -->|포함| N1
- N2["L281 catch"]
+ N2["L282 catch"]
  N1 -->|포함| N2
- N3["L287 if"]
+ N3["L288 if"]
  M -->|포함| N3
- N4["L289 try"]
+ N4["L290 try"]
  N3 -->|포함| N4
- N5["L293 catch"]
+ N5["L294 catch"]
  N4 -->|포함| N5
- N6["L295 if"]
+ N6["L296 if"]
  N5 -->|포함| N6
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CloseAllClients` · L307–316
+### MethodDeclaration `CloseAllClients` · L308–317
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:307–316](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L307-L316)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:308–317](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L308-L317)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1033,43 +1049,43 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L104-L104) | CloseAllClients | False |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L274-L274) | CloseAllClients | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L105-L105) | CloseAllClients | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L275-L275) | CloseAllClients | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 309 | _clients.ToArray | resolved | System.Collections.Generic.KeyValuePair<int, System.Net.Sockets.TcpClient>[] System.Collections.Concurrent.ConcurrentDictionary<int, System.Net.Sockets.TcpClient>.ToArray() |
-| 311 | _clients.TryRemove | resolved | bool System.Collections.Concurrent.ConcurrentDictionary<int, System.Net.Sockets.TcpClient>.TryRemove(int, out System.Net.Sockets.TcpClient) |
-| 313 | client.Close | resolved | void System.Net.Sockets.TcpClient.Close() |
+| 310 | _clients.ToArray | resolved | System.Collections.Generic.KeyValuePair<int, System.Net.Sockets.TcpClient>[] System.Collections.Concurrent.ConcurrentDictionary<int, System.Net.Sockets.TcpClient>.ToArray() |
+| 312 | _clients.TryRemove | resolved | bool System.Collections.Concurrent.ConcurrentDictionary<int, System.Net.Sockets.TcpClient>.TryRemove(int, out System.Net.Sockets.TcpClient) |
+| 314 | client.Close | resolved | void System.Net.Sockets.TcpClient.Close() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 309 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _clients.ToArray() |
-| 309 | foreach | 컬렉션 요소를 순회합니다: foreach (var pair in _clients.ToArray()) |
-| 311 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _clients.TryRemove(pair.Key, out var client) |
-| 311 | if | 조건에 따라 분기합니다: if (_clients.TryRemove(pair.Key, out var client)) |
-| 313 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: client.Close() |
+| 310 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _clients.ToArray() |
+| 310 | foreach | 컬렉션 요소를 순회합니다: foreach (var pair in _clients.ToArray()) |
+| 312 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _clients.TryRemove(pair.Key, out var client) |
+| 312 | if | 조건에 따라 분기합니다: if (_clients.TryRemove(pair.Key, out var client)) |
+| 314 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: client.Close() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["CloseAllClients"]
- N0["L309 foreach"]
+ N0["L310 foreach"]
  M -->|포함| N0
- N1["L311 if"]
+ N1["L312 if"]
  N0 -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `IsAllowedRemote` · L318–337
+### MethodDeclaration `IsAllowedRemote` · L319–338
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:318–337](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L318-L337)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:319–338](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L319-L338)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1088,63 +1104,63 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L126-L126) | IsAllowedRemote | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L127-L127) | IsAllowedRemote | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 320 | Option.RemoteAddress.Trim | resolved | string string.Trim() |
-| 321 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 321 | allowedRemote.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 321 | allowedRemote.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 321 | allowedRemote.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 331 | IPAddress.TryParse | resolved | bool System.Net.IPAddress.TryParse(string?, out System.Net.IPAddress?) |
-| 333 | remoteEndPoint.Address.Equals | resolved · 동적 구현 선택 가능 | bool System.Net.IPAddress.Equals(object?) |
-| 336 | remoteEndPoint.Address.ToString().Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 336 | remoteEndPoint.Address.ToString | resolved · 동적 구현 선택 가능 | string System.Net.IPAddress.ToString() |
+| 321 | Option.RemoteAddress.Trim | resolved | string string.Trim() |
+| 322 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 322 | allowedRemote.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 322 | allowedRemote.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 322 | allowedRemote.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 332 | IPAddress.TryParse | resolved | bool System.Net.IPAddress.TryParse(string?, out System.Net.IPAddress?) |
+| 334 | remoteEndPoint.Address.Equals | resolved · 동적 구현 선택 가능 | bool System.Net.IPAddress.Equals(object?) |
+| 337 | remoteEndPoint.Address.ToString().Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 337 | remoteEndPoint.Address.ToString | resolved · 동적 구현 선택 가능 | string System.Net.IPAddress.ToString() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 320 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Option.RemoteAddress.Trim() |
-| 320 | local-declaration | 지역 변수를 선언합니다: var allowedRemote = Option.RemoteAddress.Trim(); |
-| 320 | variable-initializer | 변수의 초기값을 지정합니다: allowedRemote = Option.RemoteAddress.Trim() |
-| 321 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(allowedRemote) |
-| 321 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: allowedRemote.Equals("*", StringComparison.OrdinalIgnoreCase) |
-| 321 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: allowedRemote.Equals("ANY", StringComparison.OrdinalIgnoreCase) |
-| 321 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: allowedRemote.Equals("0.0.0.0", StringComparison.OrdinalIgnoreCase) |
-| 321 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(allowedRemote) &#124;&#124; allowedRemote.Equals("*", StringComparison.OrdinalIgnoreCase) &#124;&#124; allowedRemote.Equals("ANY", StringComparison.OrdinalIgnoreCase) &#124;&#124; allowedRemote.Equals("0.0.0.0", StringCompar…) |
-| 323 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
-| 326 | if | 조건에 따라 분기합니다: if (client.Client.RemoteEndPoint is not IPEndPoint remoteEndPoint) |
-| 328 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
-| 331 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IPAddress.TryParse(allowedRemote, out var allowedAddress) |
-| 331 | if | 조건에 따라 분기합니다: if (IPAddress.TryParse(allowedRemote, out var allowedAddress)) |
-| 333 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: remoteEndPoint.Address.Equals(allowedAddress) |
-| 333 | return | 호출자에게 값 또는 제어를 반환합니다: return remoteEndPoint.Address.Equals(allowedAddress); |
-| 336 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: remoteEndPoint.Address.ToString().Equals(allowedRemote, StringComparison.OrdinalIgnoreCase) |
-| 336 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: remoteEndPoint.Address.ToString() |
-| 336 | return | 호출자에게 값 또는 제어를 반환합니다: return remoteEndPoint.Address.ToString().Equals(allowedRemote, StringComparison.OrdinalIgnoreCase); |
+| 321 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Option.RemoteAddress.Trim() |
+| 321 | local-declaration | 지역 변수를 선언합니다: var allowedRemote = Option.RemoteAddress.Trim(); |
+| 321 | variable-initializer | 변수의 초기값을 지정합니다: allowedRemote = Option.RemoteAddress.Trim() |
+| 322 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(allowedRemote) |
+| 322 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: allowedRemote.Equals("*", StringComparison.OrdinalIgnoreCase) |
+| 322 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: allowedRemote.Equals("ANY", StringComparison.OrdinalIgnoreCase) |
+| 322 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: allowedRemote.Equals("0.0.0.0", StringComparison.OrdinalIgnoreCase) |
+| 322 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(allowedRemote) &#124;&#124; allowedRemote.Equals("*", StringComparison.OrdinalIgnoreCase) &#124;&#124; allowedRemote.Equals("ANY", StringComparison.OrdinalIgnoreCase) &#124;&#124; allowedRemote.Equals("0.0.0.0", StringCompar…) |
+| 324 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 327 | if | 조건에 따라 분기합니다: if (client.Client.RemoteEndPoint is not IPEndPoint remoteEndPoint) |
+| 329 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 332 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IPAddress.TryParse(allowedRemote, out var allowedAddress) |
+| 332 | if | 조건에 따라 분기합니다: if (IPAddress.TryParse(allowedRemote, out var allowedAddress)) |
+| 334 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: remoteEndPoint.Address.Equals(allowedAddress) |
+| 334 | return | 호출자에게 값 또는 제어를 반환합니다: return remoteEndPoint.Address.Equals(allowedAddress); |
+| 337 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: remoteEndPoint.Address.ToString().Equals(allowedRemote, StringComparison.OrdinalIgnoreCase) |
+| 337 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: remoteEndPoint.Address.ToString() |
+| 337 | return | 호출자에게 값 또는 제어를 반환합니다: return remoteEndPoint.Address.ToString().Equals(allowedRemote, StringComparison.OrdinalIgnoreCase); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["IsAllowedRemote"]
- N0["L321 if"]
+ N0["L322 if"]
  M -->|포함| N0
- N1["L326 if"]
+ N1["L327 if"]
  M -->|포함| N1
- N2["L331 if"]
+ N2["L332 if"]
  M -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ResolveBindAddress` · L339–347
+### MethodDeclaration `ResolveBindAddress` · L340–348
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:339–347](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L339-L347)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:340–348](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L340-L348)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1163,47 +1179,47 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L38-L38) | ResolveBindAddress | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L39-L39) | ResolveBindAddress | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 341 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 341 | localAddress.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 341 | localAddress.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 346 | IPAddress.TryParse | resolved | bool System.Net.IPAddress.TryParse(string?, out System.Net.IPAddress?) |
-| 346 | new ArgumentException | resolved | System.ArgumentException.ArgumentException(string?) |
+| 342 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 342 | localAddress.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 342 | localAddress.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 347 | IPAddress.TryParse | resolved | bool System.Net.IPAddress.TryParse(string?, out System.Net.IPAddress?) |
+| 347 | new ArgumentException | resolved | System.ArgumentException.ArgumentException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 341 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(localAddress) |
-| 341 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: localAddress.Equals("*", StringComparison.OrdinalIgnoreCase) |
-| 341 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: localAddress.Equals("ANY", StringComparison.OrdinalIgnoreCase) |
-| 341 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(localAddress) &#124;&#124; localAddress.Equals("*", StringComparison.OrdinalIgnoreCase) &#124;&#124; localAddress.Equals("ANY", StringComparison.OrdinalIgnoreCase)) |
-| 343 | return | 호출자에게 값 또는 제어를 반환합니다: return IPAddress.Any; |
-| 346 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IPAddress.TryParse(localAddress, out var address) |
-| 346 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException($"Socket server local address is invalid: {localAddress}") |
-| 346 | conditional-expression | 조건에 따라 결과식을 선택합니다: IPAddress.TryParse(localAddress, out var address) ? address : throw new ArgumentException($"Socket server local address is invalid: {localAddress}") |
-| 346 | return | 호출자에게 값 또는 제어를 반환합니다: return IPAddress.TryParse(localAddress, out var address) ? address : throw new ArgumentException($"Socket server local address is invalid: {localAddress}"); |
-| 346 | throw | 예외를 발생/전달합니다: throw new ArgumentException($"Socket server local address is invalid: {localAddress}") |
+| 342 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(localAddress) |
+| 342 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: localAddress.Equals("*", StringComparison.OrdinalIgnoreCase) |
+| 342 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: localAddress.Equals("ANY", StringComparison.OrdinalIgnoreCase) |
+| 342 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(localAddress) &#124;&#124; localAddress.Equals("*", StringComparison.OrdinalIgnoreCase) &#124;&#124; localAddress.Equals("ANY", StringComparison.OrdinalIgnoreCase)) |
+| 344 | return | 호출자에게 값 또는 제어를 반환합니다: return IPAddress.Any; |
+| 347 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IPAddress.TryParse(localAddress, out var address) |
+| 347 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException($"Socket server local address is invalid: {localAddress}") |
+| 347 | conditional-expression | 조건에 따라 결과식을 선택합니다: IPAddress.TryParse(localAddress, out var address) ? address : throw new ArgumentException($"Socket server local address is invalid: {localAddress}") |
+| 347 | return | 호출자에게 값 또는 제어를 반환합니다: return IPAddress.TryParse(localAddress, out var address) ? address : throw new ArgumentException($"Socket server local address is invalid: {localAddress}"); |
+| 347 | throw | 예외를 발생/전달합니다: throw new ArgumentException($"Socket server local address is invalid: {localAddress}") |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ResolveBindAddress"]
- N0["L341 if"]
+ N0["L342 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadProtocolLine` · L349–374
+### MethodDeclaration `ReadProtocolLine` · L350–375
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:349–374](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L349-L374)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:350–375](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L350-L375)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1223,71 +1239,71 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L382-L382) | ReadProtocolLine | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:383–383](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L383-L383) | ReadProtocolLine | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 352 | new StringBuilder | resolved | System.Text.StringBuilder.StringBuilder() |
-| 355 | reader.ReadAsync | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.ValueTask<int> System.IO.StreamReader.ReadAsync(System.Memory<char>, System.Threading.CancellationToken) |
-| 355 | buffer.AsMemory | resolved | System.Memory<char> char[].AsMemory<char>(int, int) |
-| 358 | message.ToString | resolved · 동적 구현 선택 가능 | string System.Text.StringBuilder.ToString() |
-| 364 | message.ToString().TrimEnd | resolved | string string.TrimEnd(char) |
-| 364 | message.ToString | resolved · 동적 구현 선택 가능 | string System.Text.StringBuilder.ToString() |
-| 369 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
-| 372 | message.Append | resolved | System.Text.StringBuilder System.Text.StringBuilder.Append(char) |
+| 353 | new StringBuilder | resolved | System.Text.StringBuilder.StringBuilder() |
+| 356 | reader.ReadAsync | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.ValueTask<int> System.IO.StreamReader.ReadAsync(System.Memory<char>, System.Threading.CancellationToken) |
+| 356 | buffer.AsMemory | resolved | System.Memory<char> char[].AsMemory<char>(int, int) |
+| 359 | message.ToString | resolved · 동적 구현 선택 가능 | string System.Text.StringBuilder.ToString() |
+| 365 | message.ToString().TrimEnd | resolved | string string.TrimEnd(char) |
+| 365 | message.ToString | resolved · 동적 구현 선택 가능 | string System.Text.StringBuilder.ToString() |
+| 370 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
+| 373 | message.Append | resolved | System.Text.StringBuilder System.Text.StringBuilder.Append(char) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 351 | local-declaration | 지역 변수를 선언합니다: var buffer = new char[1]; |
-| 351 | variable-initializer | 변수의 초기값을 지정합니다: buffer = new char[1] |
-| 352 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new StringBuilder() |
-| 352 | local-declaration | 지역 변수를 선언합니다: var message = new StringBuilder(); |
-| 352 | variable-initializer | 변수의 초기값을 지정합니다: message = new StringBuilder() |
-| 353 | while | 조건을 먼저 확인하며 반복합니다: while (true) |
-| 355 | await | 비동기 완료를 기다립니다: await reader.ReadAsync(buffer.AsMemory(0, 1), cancellationToken) |
-| 355 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: reader.ReadAsync(buffer.AsMemory(0, 1), cancellationToken) |
-| 355 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: buffer.AsMemory(0, 1) |
-| 355 | local-declaration | 지역 변수를 선언합니다: var readCount = await reader.ReadAsync(buffer.AsMemory(0, 1), cancellationToken); |
-| 355 | variable-initializer | 변수의 초기값을 지정합니다: readCount = await reader.ReadAsync(buffer.AsMemory(0, 1), cancellationToken) |
-| 356 | if | 조건에 따라 분기합니다: if (readCount == 0) |
-| 358 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: message.ToString() |
-| 358 | conditional-expression | 조건에 따라 결과식을 선택합니다: message.Length == 0 ? null : message.ToString() |
-| 358 | return | 호출자에게 값 또는 제어를 반환합니다: return message.Length == 0 ? null : message.ToString(); |
-| 361 | local-declaration | 지역 변수를 선언합니다: var ch = buffer[0]; |
-| 361 | variable-initializer | 변수의 초기값을 지정합니다: ch = buffer[0] |
-| 362 | if | 조건에 따라 분기합니다: if (ch == '\n') |
-| 364 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: message.ToString().TrimEnd('\r') |
-| 364 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: message.ToString() |
-| 364 | return | 호출자에게 값 또는 제어를 반환합니다: return message.ToString().TrimEnd('\r'); |
-| 367 | if | 조건에 따라 분기합니다: if (message.Length >= MaxMessageLength) |
-| 369 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Socket server message exceeded {MaxMessageLength} characters.") |
-| 369 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"Socket server message exceeded {MaxMessageLength} characters."); |
-| 372 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: message.Append(ch) |
+| 352 | local-declaration | 지역 변수를 선언합니다: var buffer = new char[1]; |
+| 352 | variable-initializer | 변수의 초기값을 지정합니다: buffer = new char[1] |
+| 353 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new StringBuilder() |
+| 353 | local-declaration | 지역 변수를 선언합니다: var message = new StringBuilder(); |
+| 353 | variable-initializer | 변수의 초기값을 지정합니다: message = new StringBuilder() |
+| 354 | while | 조건을 먼저 확인하며 반복합니다: while (true) |
+| 356 | await | 비동기 완료를 기다립니다: await reader.ReadAsync(buffer.AsMemory(0, 1), cancellationToken) |
+| 356 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: reader.ReadAsync(buffer.AsMemory(0, 1), cancellationToken) |
+| 356 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: buffer.AsMemory(0, 1) |
+| 356 | local-declaration | 지역 변수를 선언합니다: var readCount = await reader.ReadAsync(buffer.AsMemory(0, 1), cancellationToken); |
+| 356 | variable-initializer | 변수의 초기값을 지정합니다: readCount = await reader.ReadAsync(buffer.AsMemory(0, 1), cancellationToken) |
+| 357 | if | 조건에 따라 분기합니다: if (readCount == 0) |
+| 359 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: message.ToString() |
+| 359 | conditional-expression | 조건에 따라 결과식을 선택합니다: message.Length == 0 ? null : message.ToString() |
+| 359 | return | 호출자에게 값 또는 제어를 반환합니다: return message.Length == 0 ? null : message.ToString(); |
+| 362 | local-declaration | 지역 변수를 선언합니다: var ch = buffer[0]; |
+| 362 | variable-initializer | 변수의 초기값을 지정합니다: ch = buffer[0] |
+| 363 | if | 조건에 따라 분기합니다: if (ch == '\n') |
+| 365 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: message.ToString().TrimEnd('\r') |
+| 365 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: message.ToString() |
+| 365 | return | 호출자에게 값 또는 제어를 반환합니다: return message.ToString().TrimEnd('\r'); |
+| 368 | if | 조건에 따라 분기합니다: if (message.Length >= MaxMessageLength) |
+| 370 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"Socket server message exceeded {MaxMessageLength} characters.") |
+| 370 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"Socket server message exceeded {MaxMessageLength} characters."); |
+| 373 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: message.Append(ch) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReadProtocolLine"]
- N0["L353 while"]
+ N0["L354 while"]
  M -->|포함| N0
- N1["L356 if"]
+ N1["L357 if"]
  N0 -->|포함| N1
- N2["L362 if"]
+ N2["L363 if"]
  N0 -->|포함| N2
- N3["L367 if"]
+ N3["L368 if"]
  N0 -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadProtocolLineWithTimeout` · L376–388
+### MethodDeclaration `ReadProtocolLineWithTimeout` · L377–389
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:376–388](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L376-L388)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:377–389](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L377-L389)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1307,55 +1323,55 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L188-L188) | ReadProtocolLineWithTimeout | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L189-L189) | ReadProtocolLineWithTimeout | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 378 | CancellationTokenSource.CreateLinkedTokenSource | resolved | System.Threading.CancellationTokenSource System.Threading.CancellationTokenSource.CreateLinkedTokenSource(System.Threading.CancellationToken) |
-| 379 | timeoutCts.CancelAfter | resolved | void System.Threading.CancellationTokenSource.CancelAfter(System.TimeSpan) |
-| 379 | TimeSpan.FromMilliseconds | resolved | System.TimeSpan System.TimeSpan.FromMilliseconds(long) |
-| 379 | Math.Max | resolved | int System.Math.Max(int, int) |
-| 382 | ReadProtocolLine | resolved | System.Threading.Tasks.Task<string?> Drilling.Common.Interface.CSocketServerComm.ReadProtocolLine(System.IO.StreamReader, System.Threading.CancellationToken) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:349 |
-| 386 | new TimeoutException | resolved | System.TimeoutException.TimeoutException(string?) |
-| 386 | Math.Max | resolved | int System.Math.Max(int, int) |
+| 379 | CancellationTokenSource.CreateLinkedTokenSource | resolved | System.Threading.CancellationTokenSource System.Threading.CancellationTokenSource.CreateLinkedTokenSource(System.Threading.CancellationToken) |
+| 380 | timeoutCts.CancelAfter | resolved | void System.Threading.CancellationTokenSource.CancelAfter(System.TimeSpan) |
+| 380 | TimeSpan.FromMilliseconds | resolved | System.TimeSpan System.TimeSpan.FromMilliseconds(long) |
+| 380 | Math.Max | resolved | int System.Math.Max(int, int) |
+| 383 | ReadProtocolLine | resolved | System.Threading.Tasks.Task<string?> Drilling.Common.Interface.CSocketServerComm.ReadProtocolLine(System.IO.StreamReader, System.Threading.CancellationToken) · Drilling.Common/Interface/Socket/CSocketServerComm.cs:350 |
+| 387 | new TimeoutException | resolved | System.TimeoutException.TimeoutException(string?) |
+| 387 | Math.Max | resolved | int System.Math.Max(int, int) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 378 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancellationTokenSource.CreateLinkedTokenSource(cancellationToken) |
-| 378 | using-declaration | 정리할 자원을 선언합니다: using var timeoutCts = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken); |
-| 378 | variable-initializer | 변수의 초기값을 지정합니다: timeoutCts = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken) |
-| 379 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: timeoutCts.CancelAfter(TimeSpan.FromMilliseconds(Math.Max(1, Option.TimeoutMs))) |
-| 379 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromMilliseconds(Math.Max(1, Option.TimeoutMs)) |
-| 379 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, Option.TimeoutMs) |
-| 380 | try | 예외 처리 범위입니다: try |
-| 382 | await | 비동기 완료를 기다립니다: await ReadProtocolLine(reader, timeoutCts.Token) |
-| 382 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadProtocolLine(reader, timeoutCts.Token) |
-| 382 | return | 호출자에게 값 또는 제어를 반환합니다: return await ReadProtocolLine(reader, timeoutCts.Token); |
-| 384 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested) |
-| 386 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException($"Socket server receive timeout after {Math.Max(1, Option.TimeoutMs)} ms.") |
-| 386 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, Option.TimeoutMs) |
-| 386 | throw | 예외를 발생/전달합니다: throw new TimeoutException($"Socket server receive timeout after {Math.Max(1, Option.TimeoutMs)} ms."); |
+| 379 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancellationTokenSource.CreateLinkedTokenSource(cancellationToken) |
+| 379 | using-declaration | 정리할 자원을 선언합니다: using var timeoutCts = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken); |
+| 379 | variable-initializer | 변수의 초기값을 지정합니다: timeoutCts = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken) |
+| 380 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: timeoutCts.CancelAfter(TimeSpan.FromMilliseconds(Math.Max(1, Option.TimeoutMs))) |
+| 380 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromMilliseconds(Math.Max(1, Option.TimeoutMs)) |
+| 380 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, Option.TimeoutMs) |
+| 381 | try | 예외 처리 범위입니다: try |
+| 383 | await | 비동기 완료를 기다립니다: await ReadProtocolLine(reader, timeoutCts.Token) |
+| 383 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadProtocolLine(reader, timeoutCts.Token) |
+| 383 | return | 호출자에게 값 또는 제어를 반환합니다: return await ReadProtocolLine(reader, timeoutCts.Token); |
+| 385 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) when (!cancellationToken.IsCancellationRequested) |
+| 387 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException($"Socket server receive timeout after {Math.Max(1, Option.TimeoutMs)} ms.") |
+| 387 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, Option.TimeoutMs) |
+| 387 | throw | 예외를 발생/전달합니다: throw new TimeoutException($"Socket server receive timeout after {Math.Max(1, Option.TimeoutMs)} ms."); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReadProtocolLineWithTimeout"]
- N0["L380 try"]
+ N0["L381 try"]
  M -->|포함| N0
- N1["L384 catch"]
+ N1["L385 catch"]
  N0 -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetRemoteEndPoint` · L390–393
+### MethodDeclaration `GetRemoteEndPoint` · L391–394
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:390–393](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L390-L393)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:391–394](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L391-L394)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1374,26 +1390,26 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L174-L174) | GetRemoteEndPoint | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L175-L175) | GetRemoteEndPoint | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 392 | .ToString | resolved · 동적 구현 선택 가능 | string? object.ToString() |
+| 393 | .ToString | resolved · 동적 구현 선택 가능 | string? object.ToString() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 392 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() |
-| 392 | return | 호출자에게 값 또는 제어를 반환합니다: return client.Client.RemoteEndPoint?.ToString() ?? "UNKNOWN"; |
+| 393 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() |
+| 393 | return | 호출자에게 값 또는 제어를 반환합니다: return client.Client.RemoteEndPoint?.ToString() ?? "UNKNOWN"; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `NormalizeReceivedMessage` · L395–398
+### MethodDeclaration `NormalizeReceivedMessage` · L396–399
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:395–398](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L395-L398)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:396–399](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L396-L399)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1412,28 +1428,28 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L194-L194) | NormalizeReceivedMessage | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L195-L195) | NormalizeReceivedMessage | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 397 | message.TrimEnd('\0').Trim | resolved | string string.Trim() |
-| 397 | message.TrimEnd | resolved | string string.TrimEnd(char) |
+| 398 | message.TrimEnd('\0').Trim | resolved | string string.Trim() |
+| 398 | message.TrimEnd | resolved | string string.TrimEnd(char) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 397 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: message.TrimEnd('\0').Trim() |
-| 397 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: message.TrimEnd('\0') |
-| 397 | return | 호출자에게 값 또는 제어를 반환합니다: return message.TrimEnd('\0').Trim(); |
+| 398 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: message.TrimEnd('\0').Trim() |
+| 398 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: message.TrimEnd('\0') |
+| 398 | return | 호출자에게 값 또는 제어를 반환합니다: return message.TrimEnd('\0').Trim(); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `NormalizeProtocolLine` · L400–403
+### MethodDeclaration `NormalizeProtocolLine` · L401–404
 
-[Drilling.Common/Interface/Socket/CSocketServerComm.cs:400–403](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L400-L403)
+[Drilling.Common/Interface/Socket/CSocketServerComm.cs:401–404](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L401-L404)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1452,25 +1468,25 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L203-L203) | NormalizeProtocolLine | False |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L260-L260) | NormalizeProtocolLine | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L204-L204) | NormalizeProtocolLine | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L261-L261) | NormalizeProtocolLine | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 402 | value.Replace('\r', ' ').Replace('\n', ' ').Trim | resolved | string string.Trim() |
-| 402 | value.Replace('\r', ' ').Replace | resolved | string string.Replace(char, char) |
-| 402 | value.Replace | resolved | string string.Replace(char, char) |
+| 403 | value.Replace('\r', ' ').Replace('\n', ' ').Trim | resolved | string string.Trim() |
+| 403 | value.Replace('\r', ' ').Replace | resolved | string string.Replace(char, char) |
+| 403 | value.Replace | resolved | string string.Replace(char, char) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 402 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace('\r', ' ').Replace('\n', ' ').Trim() |
-| 402 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace('\r', ' ').Replace('\n', ' ') |
-| 402 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace('\r', ' ') |
-| 402 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Replace('\r', ' ').Replace('\n', ' ').Trim(); |
+| 403 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace('\r', ' ').Replace('\n', ' ').Trim() |
+| 403 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace('\r', ' ').Replace('\n', ' ') |
+| 403 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace('\r', ' ') |
+| 403 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Replace('\r', ' ').Replace('\n', ' ').Trim(); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 

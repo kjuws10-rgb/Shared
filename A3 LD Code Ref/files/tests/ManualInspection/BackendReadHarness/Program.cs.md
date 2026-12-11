@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | a3cfbafc9858bf51841f87df342f28df084015d3add0bab62f1b793c205ea452 |
 | 파일 분류 | code |
 | 원본 크기/행 | 32,742 bytes / 378 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -73,7 +73,7 @@
 
 ### FieldDeclaration `Checks` · L16–16
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L16-L16)
+[tests/ManualInspection/BackendReadHarness/Program.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -94,7 +94,7 @@
 
 ### FieldDeclaration `Failures` · L17–17
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L17-L17)
+[tests/ManualInspection/BackendReadHarness/Program.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -109,7 +109,7 @@
 
 ### MethodDeclaration `Check` · L18–22
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:18–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L18-L22)
+[tests/ManualInspection/BackendReadHarness/Program.cs:18–22](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L18-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -167,7 +167,7 @@ flowchart TD
 
 ### MethodDeclaration `True` · L23–23
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L23-L23)
+[tests/ManualInspection/BackendReadHarness/Program.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -211,7 +211,7 @@ flowchart TD
 
 ### MethodDeclaration `Reject` · L24–28
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:24–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L24-L28)
+[tests/ManualInspection/BackendReadHarness/Program.cs:24–28](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L24-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -270,7 +270,7 @@ flowchart TD
 
 ### MethodDeclaration `Main` · L29–307
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:29–307](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L29-L307)
+[tests/ManualInspection/BackendReadHarness/Program.cs:29–307](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L29-L307)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1522,7 +1522,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Run` · L35–36
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:35–36](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L35-L36)
+[tests/ManualInspection/BackendReadHarness/Program.cs:35–36](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L35-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1560,7 +1560,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Resolve` · L45–46
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:45–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L45-L46)
+[tests/ManualInspection/BackendReadHarness/Program.cs:45–46](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L45-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1595,7 +1595,7 @@ flowchart TD
 
 ### MethodDeclaration `Engine` · L308–309
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:308–309](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L308-L309)
+[tests/ManualInspection/BackendReadHarness/Program.cs:308–309](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L308-L309)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1633,7 +1633,7 @@ flowchart TD
 
 ### MethodDeclaration `ExplicitFile` · L310–323
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:310–323](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L310-L323)
+[tests/ManualInspection/BackendReadHarness/Program.cs:310–323](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L310-L323)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1748,7 +1748,7 @@ flowchart TD
 
 ### FieldDeclaration `Root` · L326–326
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:326–326](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L326-L326)
+[tests/ManualInspection/BackendReadHarness/Program.cs:326–326](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L326-L326)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1782,7 +1782,7 @@ flowchart TD
 
 ### FieldDeclaration `Selected` · L327–327
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:327–327](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L327-L327)
+[tests/ManualInspection/BackendReadHarness/Program.cs:327–327](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L327-L327)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1803,7 +1803,7 @@ flowchart TD
 
 ### FieldDeclaration `SettingRows` · L328–328
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:328–328](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L328-L328)
+[tests/ManualInspection/BackendReadHarness/Program.cs:328–328](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L328-L328)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1818,7 +1818,7 @@ flowchart TD
 
 ### FieldDeclaration `Recipe` · L329–329
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:329–329](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L329-L329)
+[tests/ManualInspection/BackendReadHarness/Program.cs:329–329](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L329-L329)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1833,7 +1833,7 @@ flowchart TD
 
 ### FieldDeclaration `Settings` · L330–330
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L330-L330)
+[tests/ManualInspection/BackendReadHarness/Program.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L330-L330)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1848,7 +1848,7 @@ flowchart TD
 
 ### FieldDeclaration `Review` · L331–331
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L331-L331)
+[tests/ManualInspection/BackendReadHarness/Program.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L331-L331)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1863,7 +1863,7 @@ flowchart TD
 
 ### FieldDeclaration `Results` · L332–332
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:332–332](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L332-L332)
+[tests/ManualInspection/BackendReadHarness/Program.cs:332–332](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L332-L332)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1878,7 +1878,7 @@ flowchart TD
 
 ### FieldDeclaration `Offsets` · L333–333
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L333-L333)
+[tests/ManualInspection/BackendReadHarness/Program.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L333-L333)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1893,7 +1893,7 @@ flowchart TD
 
 ### FieldDeclaration `Backend` · L334–334
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L334-L334)
+[tests/ManualInspection/BackendReadHarness/Program.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L334-L334)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1908,7 +1908,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L335–350
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:335–350](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L335-L350)
+[tests/ManualInspection/BackendReadHarness/Program.cs:335–350](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L335-L350)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2030,7 +2030,7 @@ flowchart TD
 
 ### PropertyDeclaration `RootPath` · L354–354
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:354–354](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L354-L354)
+[tests/ManualInspection/BackendReadHarness/Program.cs:354–354](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L354-L354)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2045,7 +2045,7 @@ flowchart TD
 
 ### FieldDeclaration `OnList` · L355–355
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L355-L355)
+[tests/ManualInspection/BackendReadHarness/Program.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L355-L355)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2060,7 +2060,7 @@ flowchart TD
 
 ### FieldDeclaration `Catalog` · L356–356
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L356-L356)
+[tests/ManualInspection/BackendReadHarness/Program.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L356-L356)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2081,7 +2081,7 @@ flowchart TD
 
 ### FieldDeclaration `Files` · L357–357
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:357–357](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L357-L357)
+[tests/ManualInspection/BackendReadHarness/Program.cs:357–357](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L357-L357)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2102,7 +2102,7 @@ flowchart TD
 
 ### MethodDeclaration `ListCorrectionResults` · L358–358
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:358–358](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L358-L358)
+[tests/ManualInspection/BackendReadHarness/Program.cs:358–358](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L358-L358)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2147,7 +2147,7 @@ flowchart TD
 
 ### MethodDeclaration `Load` · L359–359
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L359-L359)
+[tests/ManualInspection/BackendReadHarness/Program.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L359-L359)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2181,7 +2181,7 @@ flowchart TD
 
 ### MethodDeclaration `Save` · L360–360
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:360–360](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L360-L360)
+[tests/ManualInspection/BackendReadHarness/Program.cs:360–360](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L360-L360)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2216,7 +2216,7 @@ flowchart TD
 
 ### MethodDeclaration `Load` · L364–364
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L364-L364)
+[tests/ManualInspection/BackendReadHarness/Program.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L364-L364)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2244,7 +2244,7 @@ flowchart TD
 
 ### MethodDeclaration `Save` · L365–365
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L365-L365)
+[tests/ManualInspection/BackendReadHarness/Program.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L365-L365)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2280,7 +2280,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadHistory` · L366–366
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L366-L366)
+[tests/ManualInspection/BackendReadHarness/Program.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L366-L366)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2302,7 +2302,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadAll` · L370–370
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:370–370](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L370-L370)
+[tests/ManualInspection/BackendReadHarness/Program.cs:370–370](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L370-L370)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2335,7 +2335,7 @@ flowchart TD
 
 ### MethodDeclaration `Find` · L371–371
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:371–371](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L371-L371)
+[tests/ManualInspection/BackendReadHarness/Program.cs:371–371](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L371-L371)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2369,7 +2369,7 @@ flowchart TD
 
 ### MethodDeclaration `Save` · L372–372
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L372-L372)
+[tests/ManualInspection/BackendReadHarness/Program.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L372-L372)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2404,7 +2404,7 @@ flowchart TD
 
 ### MethodDeclaration `Rename` · L373–373
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:373–373](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L373-L373)
+[tests/ManualInspection/BackendReadHarness/Program.cs:373–373](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L373-L373)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2440,7 +2440,7 @@ flowchart TD
 
 ### MethodDeclaration `Delete` · L374–374
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:374–374](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L374-L374)
+[tests/ManualInspection/BackendReadHarness/Program.cs:374–374](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L374-L374)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2475,7 +2475,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadHistory` · L375–375
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:375–375](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L375-L375)
+[tests/ManualInspection/BackendReadHarness/Program.cs:375–375](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L375-L375)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2508,7 +2508,7 @@ flowchart TD
 
 ### MethodDeclaration `RecordSelection` · L376–376
 
-[tests/ManualInspection/BackendReadHarness/Program.cs:376–376](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L376-L376)
+[tests/ManualInspection/BackendReadHarness/Program.cs:376–376](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L376-L376)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

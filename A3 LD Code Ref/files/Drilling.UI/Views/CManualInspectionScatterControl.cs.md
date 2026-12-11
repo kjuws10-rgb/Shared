@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | b235410900c61e3361ecd10ca5804c636a2a4a1c2aef270980c10c72630b4655 |
 | 파일 분류 | code |
 | 원본 크기/행 | 31,920 bytes / 532 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -156,7 +156,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Total` · L13–13
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L13-L13)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -171,7 +171,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Total` · L13–13
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L13-L13)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -186,7 +186,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_Total` · L13–13
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L13-L13)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -207,7 +207,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Count` · L14–14
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L14-L14)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -222,7 +222,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Count` · L14–14
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L14-L14)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -237,7 +237,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_Count` · L14–14
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L14-L14)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -258,7 +258,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ProxyCount` · L15–15
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L15-L15)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -273,7 +273,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_ProxyCount` · L15–15
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L15-L15)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -288,7 +288,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_ProxyCount` · L15–15
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L15-L15)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -309,7 +309,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `CorrectionBasedCount` · L16–16
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L16-L16)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -324,7 +324,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_CorrectionBasedCount` · L16–16
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L16-L16)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -339,7 +339,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_CorrectionBasedCount` · L16–16
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L16-L16)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -360,7 +360,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Masked` · L17–17
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L17-L17)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -375,7 +375,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Masked` · L17–17
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L17-L17)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -390,7 +390,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_Masked` · L17–17
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L17-L17)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -411,7 +411,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Unmeasured` · L18–18
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L18-L18)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -426,7 +426,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Unmeasured` · L18–18
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L18-L18)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -441,7 +441,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_Unmeasured` · L18–18
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L18-L18)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -462,7 +462,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Errors` · L19–19
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L19-L19)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -477,7 +477,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Errors` · L19–19
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L19-L19)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -492,7 +492,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_Errors` · L19–19
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L19-L19)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -513,7 +513,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Invalid` · L20–20
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L20-L20)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -528,7 +528,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Invalid` · L20–20
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L20-L20)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -543,7 +543,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_Invalid` · L20–20
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L20-L20)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -564,7 +564,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `MeanX` · L21–21
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L21-L21)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -579,7 +579,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_MeanX` · L21–21
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L21-L21)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -594,7 +594,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_MeanX` · L21–21
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L21-L21)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -615,7 +615,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `MeanY` · L22–22
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L22-L22)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -630,7 +630,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_MeanY` · L22–22
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L22-L22)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -645,7 +645,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_MeanY` · L22–22
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L22-L22)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -666,7 +666,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `SigmaX` · L23–23
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L23-L23)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -681,7 +681,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_SigmaX` · L23–23
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L23-L23)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -696,7 +696,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_SigmaX` · L23–23
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L23-L23)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -717,7 +717,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `SigmaY` · L24–24
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L24-L24)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -732,7 +732,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_SigmaY` · L24–24
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L24-L24)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -747,7 +747,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_SigmaY` · L24–24
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L24-L24)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -768,7 +768,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `MaximumVector` · L25–25
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L25-L25)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -783,7 +783,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_MaximumVector` · L25–25
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L25-L25)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -798,7 +798,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_MaximumVector` · L25–25
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L25-L25)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -819,7 +819,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ValidPoints` · L26–26
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L26-L26)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -834,7 +834,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_ValidPoints` · L26–26
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L26-L26)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -849,7 +849,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_ValidPoints` · L26–26
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L26-L26)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -870,7 +870,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `Calculate` · L28–74
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:28–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L28-L74)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:28–74](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L28-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -889,9 +889,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L165-L165) | CManualInspectionScatterMetrics.Calculate | False |
-| [Drilling.UI/Views/CManualInspectionView.xaml.cs:682–682](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionView.xaml.cs#L682-L682) | CManualInspectionScatterMetrics.Calculate | False |
-| [tests/ManualInspection/UiHarness/CoverageCompactCases.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L80-L80) | CManualInspectionScatterMetrics.Calculate | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L165-L165) | CManualInspectionScatterMetrics.Calculate | False |
+| [Drilling.UI/Views/CManualInspectionView.xaml.cs:682–682](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionView.xaml.cs#L682-L682) | CManualInspectionScatterMetrics.Calculate | False |
+| [tests/ManualInspection/UiHarness/CoverageCompactCases.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L80-L80) | CManualInspectionScatterMetrics.Calculate | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1075,7 +1075,7 @@ flowchart TD
 
 ### FieldDeclaration `_points` · L80–80
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L80-L80)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1096,7 +1096,7 @@ flowchart TD
 
 ### FieldDeclaration `_selected` · L81–81
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L81-L81)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1124,7 +1124,7 @@ flowchart TD
 
 ### FieldDeclaration `_hits` · L82–82
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L82-L82)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1145,7 +1145,7 @@ flowchart TD
 
 ### FieldDeclaration `_hitBuckets` · L83–83
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L83-L83)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L83-L83)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1166,7 +1166,7 @@ flowchart TD
 
 ### FieldDeclaration `_pointByKey` · L84–84
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L84-L84)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L84-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1194,7 +1194,7 @@ flowchart TD
 
 ### FieldDeclaration `_columnCountByCell` · L85–85
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L85-L85)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L85-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1215,7 +1215,7 @@ flowchart TD
 
 ### FieldDeclaration `_tip` · L86–86
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L86-L86)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L86-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1244,7 +1244,7 @@ flowchart TD
 
 ### FieldDeclaration `_hoverKey` · L87–87
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L87-L87)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1259,7 +1259,7 @@ flowchart TD
 
 ### FieldDeclaration `_hoverSignature` · L88–88
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L88-L88)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L88-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1280,7 +1280,7 @@ flowchart TD
 
 ### FieldDeclaration `_cycleCluster` · L89–89
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L89-L89)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L89-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1301,7 +1301,7 @@ flowchart TD
 
 ### FieldDeclaration `_cycleIndex` · L90–90
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L90-L90)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L90-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1316,7 +1316,7 @@ flowchart TD
 
 ### FieldDeclaration `_byHead` · L91–91
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L91-L91)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1331,7 +1331,7 @@ flowchart TD
 
 ### FieldDeclaration `_toleranceX` · L92–92
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L92-L92)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1352,7 +1352,7 @@ flowchart TD
 
 ### FieldDeclaration `_toleranceY` · L93–93
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L93-L93)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1373,7 +1373,7 @@ flowchart TD
 
 ### FieldDeclaration `_dataKind` · L94–94
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L94-L94)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1394,7 +1394,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsOffsetData` · L95–95
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L95-L95)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L95-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1409,7 +1409,7 @@ flowchart TD
 
 ### FieldDeclaration `_emptyText` · L96–96
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L96-L96)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L96-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1430,7 +1430,7 @@ flowchart TD
 
 ### FieldDeclaration `_autoScale` · L97–97
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L97-L97)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L97-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1451,7 +1451,7 @@ flowchart TD
 
 ### FieldDeclaration `_halfRange` · L98–98
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L98-L98)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L98-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1472,7 +1472,7 @@ flowchart TD
 
 ### FieldDeclaration `_referenceHalfRange` · L99–99
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L99-L99)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L99-L99)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1493,7 +1493,7 @@ flowchart TD
 
 ### FieldDeclaration `_gridUnitUm` · L100–100
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L100-L100)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L100-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1508,7 +1508,7 @@ flowchart TD
 
 ### FieldDeclaration `_centerX` · L101–101
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L101-L101)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L101-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1523,7 +1523,7 @@ flowchart TD
 
 ### FieldDeclaration `_centerY` · L101–101
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L101-L101)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L101-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1538,7 +1538,7 @@ flowchart TD
 
 ### FieldDeclaration `_displayValuesInMm` · L102–102
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L102-L102)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L102-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1553,7 +1553,7 @@ flowchart TD
 
 ### FieldDeclaration `_plotBounds` · L103–103
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L103-L103)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L103-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1568,7 +1568,7 @@ flowchart TD
 
 ### FieldDeclaration `_focusKey` · L104–104
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L104-L104)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L104-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1583,7 +1583,7 @@ flowchart TD
 
 ### FieldDeclaration `_contextIdentity` · L105–105
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L105-L105)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L105-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1604,7 +1604,7 @@ flowchart TD
 
 ### FieldDeclaration `_scopeIdentity` · L105–105
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L105-L105)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L105-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1625,7 +1625,7 @@ flowchart TD
 
 ### FieldDeclaration `_selectionBeforeClick` · L107–107
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L107-L107)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L107-L107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1640,7 +1640,7 @@ flowchart TD
 
 ### FieldDeclaration `_selectionDispatching` · L108–108
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L108-L108)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L108-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1655,7 +1655,7 @@ flowchart TD
 
 ### EventFieldDeclaration `SelectionRequested` · L109–109
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L109-L109)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L109-L109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1670,7 +1670,7 @@ flowchart TD
 
 ### EventFieldDeclaration `ViewChanged` · L110–110
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L110-L110)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L110-L110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1685,7 +1685,7 @@ flowchart TD
 
 ### PropertyDeclaration `Metrics` · L111–111
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L111-L111)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L111-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1712,7 +1712,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Metrics` · L111–111
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L111-L111)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L111-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1727,7 +1727,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Metrics` · L111–111
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L111-L111)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L111-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1748,7 +1748,7 @@ flowchart TD
 
 ### PropertyDeclaration `DataKind` · L112–112
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L112-L112)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L112-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1763,7 +1763,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsAutoScale` · L113–113
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L113-L113)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L113-L113)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1778,7 +1778,7 @@ flowchart TD
 
 ### PropertyDeclaration `Zoom` · L114–114
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L114-L114)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L114-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1793,7 +1793,7 @@ flowchart TD
 
 ### PropertyDeclaration `MinXUm` · L115–115
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L115-L115)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L115-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1808,7 +1808,7 @@ flowchart TD
 
 ### PropertyDeclaration `MaxXUm` · L116–116
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L116-L116)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L116-L116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1823,7 +1823,7 @@ flowchart TD
 
 ### PropertyDeclaration `MinYUm` · L117–117
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L117-L117)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L117-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1838,7 +1838,7 @@ flowchart TD
 
 ### PropertyDeclaration `MaxYUm` · L118–118
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L118-L118)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L118-L118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1853,7 +1853,7 @@ flowchart TD
 
 ### PropertyDeclaration `GridUnitUm` · L119–119
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L119-L119)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L119-L119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1868,7 +1868,7 @@ flowchart TD
 
 ### PropertyDeclaration `DisplayValuesInMm` · L120–130
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:120–130](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L120-L130)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:120–130](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L120-L130)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1883,7 +1883,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DisplayValuesInMm` · L122–122
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L122-L122)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L122-L122)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1898,7 +1898,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_DisplayValuesInMm` · L123–129
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:123–129](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L123-L129)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:123–129](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L123-L129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1945,7 +1945,7 @@ flowchart TD
 
 ### PropertyDeclaration `RangeText` · L131–132
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:131–132](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L132)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:131–132](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L132)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1981,7 +1981,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L134–146
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:134–146](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L134-L146)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:134–146](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L134-L146)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1994,8 +1994,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L41-L41) | new CManualInspectionScatterControl | False |
-| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L202-L202) | new CManualInspectionScatterControl | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L41-L41) | new CManualInspectionScatterControl | False |
+| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L202-L202) | new CManualInspectionScatterControl | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2032,7 +2032,7 @@ flowchart TD
 
 ### MethodDeclaration `OnCreateAutomationPeer` · L148–148
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L148-L148)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L148-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2059,7 +2059,7 @@ flowchart TD
 
 ### MethodDeclaration `Configure` · L150–174
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:150–174](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L150-L174)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:150–174](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L150-L174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2087,16 +2087,16 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L44-L44) | scatter.Configure | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L55-L55) | scatter.Configure | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L58-L58) | scatter.Configure | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L64-L64) | scatter.Configure | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L76-L76) | scatter.Configure | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L78-L78) | scatter.Configure | False |
-| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L206-L206) | standaloneScatter.Configure | False |
-| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L216-L216) | standaloneScatter.Configure | False |
-| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L219-L219) | standaloneScatter.Configure | False |
-| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L225-L225) | standaloneScatter.Configure | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L44-L44) | scatter.Configure | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L55-L55) | scatter.Configure | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L58-L58) | scatter.Configure | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L64-L64) | scatter.Configure | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L76-L76) | scatter.Configure | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L78-L78) | scatter.Configure | False |
+| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L206-L206) | standaloneScatter.Configure | False |
+| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L216-L216) | standaloneScatter.Configure | False |
+| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L219-L219) | standaloneScatter.Configure | False |
+| [tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L225-L225) | standaloneScatter.Configure | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2191,7 +2191,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateInteractionContext` · L177–182
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:177–182](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L177-L182)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:177–182](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L177-L182)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2218,7 +2218,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L158-L158) | UpdateInteractionContext | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L158-L158) | UpdateInteractionContext | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2243,7 +2243,7 @@ flowchart TD
 
 ### MethodDeclaration `SetFixedHalfRange` · L184–189
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:184–189](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L184-L189)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:184–189](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L184-L189)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2262,10 +2262,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L50-L50) | scatter.SetFixedHalfRange | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L71-L71) | scatter.SetFixedHalfRange | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L204-L204) | scatter.SetFixedHalfRange | False |
-| [tests/ManualInspection/UiHarness/OffsetInitCases.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L52-L52) | plot.SetFixedHalfRange | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L50-L50) | scatter.SetFixedHalfRange | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L71-L71) | scatter.SetFixedHalfRange | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L204-L204) | scatter.SetFixedHalfRange | False |
+| [tests/ManualInspection/UiHarness/OffsetInitCases.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L52-L52) | plot.SetFixedHalfRange | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2301,7 +2301,7 @@ flowchart TD
 
 ### MethodDeclaration `SetFixedRange` · L192–201
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:192–201](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L192-L201)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:192–201](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L192-L201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2330,7 +2330,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1646–1646](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1646-L1646) | scatter.SetFixedRange | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1721–1721](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1721-L1721) | scatter.SetFixedRange | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2388,7 +2388,7 @@ flowchart TD
 
 ### MethodDeclaration `ResetView` · L203–203
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L203-L203)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L203-L203)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2401,13 +2401,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:483–483](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L483-L483) | ResetView | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L57-L57) | scatter.ResetView | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L74-L74) | scatter.ResetView | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L76-L76) | scatter.ResetView | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L78-L78) | scatter.ResetView | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L211-L211) | scatter.ResetView | False |
-| [tests/ManualInspection/UiHarness/OffsetInitCases.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L52-L52) | plot.ResetView | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:483–483](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L483-L483) | ResetView | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L57-L57) | scatter.ResetView | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L74-L74) | scatter.ResetView | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L76-L76) | scatter.ResetView | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L78-L78) | scatter.ResetView | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L211-L211) | scatter.ResetView | False |
+| [tests/ManualInspection/UiHarness/OffsetInitCases.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L52-L52) | plot.ResetView | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2426,7 +2426,7 @@ flowchart TD
 
 ### MethodDeclaration `SetGridUnit` · L205–211
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:205–211](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L205-L211)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:205–211](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L205-L211)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2445,7 +2445,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1647–1647](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1647-L1647) | scatter.SetGridUnit | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1722–1722](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1722-L1722) | scatter.SetGridUnit | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2485,7 +2485,7 @@ flowchart TD
 
 ### MethodDeclaration `FitPopulation` · L213–219
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:213–219](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L213-L219)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:213–219](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L213-L219)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2498,8 +2498,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L169-L169) | FitPopulation | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L203-L203) | FitPopulation | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L169-L169) | FitPopulation | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L203-L203) | FitPopulation | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2539,7 +2539,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidRange` · L221–223
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:221–223](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L221-L223)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:221–223](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L221-L223)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2560,7 +2560,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L198-L198) | ValidRange | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L198-L198) | ValidRange | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2590,7 +2590,7 @@ flowchart TD
 
 ### MethodDeclaration `SetRange` · L225–229
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:225–229](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L225-L229)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:225–229](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L225-L229)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2613,9 +2613,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L188-L188) | SetRange | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L200-L200) | SetRange | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L218-L218) | SetRange | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L188-L188) | SetRange | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L200-L200) | SetRange | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L218-L218) | SetRange | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2642,7 +2642,7 @@ flowchart TD
 
 ### MethodDeclaration `ClearHover` · L231–237
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:231–237](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L231-L237)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:231–237](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L231-L237)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2655,9 +2655,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L210-L210) | ClearHover | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:228–228](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L228-L228) | ClearHover | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L249-L249) | ClearHover | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L210-L210) | ClearHover | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:228–228](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L228-L228) | ClearHover | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L249-L249) | ClearHover | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2683,7 +2683,7 @@ flowchart TD
 
 ### MethodDeclaration `ZoomAt` · L239–250
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:239–250](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L239-L250)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:239–250](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L239-L250)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2703,10 +2703,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L62-L62) | scatter.ZoomAt | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L66-L66) | scatter.ZoomAt | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L67-L67) | scatter.ZoomAt | False |
-| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L204-L204) | scatter.ZoomAt | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L62-L62) | scatter.ZoomAt | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L66-L66) | scatter.ZoomAt | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L67-L67) | scatter.ZoomAt | False |
+| [tests/ManualInspection/UiHarness/CellOverviewCases.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L204-L204) | scatter.ZoomAt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2779,7 +2779,7 @@ flowchart TD
 
 ### MethodDeclaration `PlotBounds` · L252–259
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:252–259](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L252-L259)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:252–259](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L252-L259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2792,8 +2792,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L242-L242) | PlotBounds | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L294-L294) | PlotBounds | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L242-L242) | PlotBounds | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L294-L294) | PlotBounds | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2838,7 +2838,7 @@ flowchart TD
 
 ### MethodDeclaration `Normalized` · L261–262
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:261–262](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L261-L262)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:261–262](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L261-L262)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2859,16 +2859,16 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L304-L304) | Normalized | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L304-L304) | Normalized | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:309–309](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L309-L309) | Normalized | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:309–309](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L309-L309) | Normalized | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:310–310](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L310-L310) | Normalized | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:310–310](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L310-L310) | Normalized | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:337–337](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L337-L337) | Normalized | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L338-L338) | Normalized | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L364-L364) | Normalized | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L365-L365) | Normalized | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L304-L304) | Normalized | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L304-L304) | Normalized | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:309–309](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L309-L309) | Normalized | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:309–309](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L309-L309) | Normalized | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:310–310](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L310-L310) | Normalized | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:310–310](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L310-L310) | Normalized | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:337–337](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L337-L337) | Normalized | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L338-L338) | Normalized | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L364-L364) | Normalized | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L365-L365) | Normalized | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2890,7 +2890,7 @@ flowchart TD
 
 ### MethodDeclaration `AxisNumber` · L263–264
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:263–264](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L263-L264)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:263–264](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L263-L264)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2909,7 +2909,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L268-L268) | AxisNumber | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L268-L268) | AxisNumber | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2934,7 +2934,7 @@ flowchart TD
 
 ### MethodDeclaration `DisplayAxisNumber` · L266–268
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:266–268](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L266-L268)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:266–268](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L266-L268)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2953,15 +2953,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L131) | DisplayAxisNumber | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L131) | DisplayAxisNumber | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L131) | DisplayAxisNumber | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L131) | DisplayAxisNumber | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L132-L132) | DisplayAxisNumber | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:328–328](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L328-L328) | DisplayAxisNumber | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:328–328](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L328-L328) | DisplayAxisNumber | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:403–403](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L403-L403) | DisplayAxisNumber | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:409–409](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L409-L409) | DisplayAxisNumber | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L131) | DisplayAxisNumber | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L131) | DisplayAxisNumber | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L131) | DisplayAxisNumber | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L131-L131) | DisplayAxisNumber | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L132-L132) | DisplayAxisNumber | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:328–328](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L328-L328) | DisplayAxisNumber | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:328–328](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L328-L328) | DisplayAxisNumber | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:403–403](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L403-L403) | DisplayAxisNumber | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:409–409](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L409-L409) | DisplayAxisNumber | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2982,7 +2982,7 @@ flowchart TD
 
 ### PropertyDeclaration `DisplayUnit` · L269–269
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L269-L269)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L269-L269)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3003,7 +3003,7 @@ flowchart TD
 
 ### MethodDeclaration `DisplayPair` · L270–279
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:270–279](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L270-L279)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:270–279](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L270-L279)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3023,8 +3023,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:497–497](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L497-L497) | DisplayPair | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:498–498](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L498-L498) | DisplayPair | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:497–497](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L497-L497) | DisplayPair | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:498–498](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L498-L498) | DisplayPair | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3045,7 +3045,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Number` · L272–277
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:272–277](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L272-L277)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:272–277](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L272-L277)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3064,8 +3064,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L278-L278) | Number | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L278-L278) | Number | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L278-L278) | Number | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L278-L278) | Number | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3101,7 +3101,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateAutomationHelpText` · L281–288
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:281–288](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L281-L288)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:281–288](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L281-L288)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3114,9 +3114,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L127-L127) | UpdateAutomationHelpText | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L144-L144) | UpdateAutomationHelpText | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L162-L162) | UpdateAutomationHelpText | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L127-L127) | UpdateAutomationHelpText | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L144-L144) | UpdateAutomationHelpText | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L162-L162) | UpdateAutomationHelpText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3135,7 +3135,7 @@ flowchart TD
 
 ### MethodDeclaration `OnRender` · L290–393
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:290–393](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L290-L393)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:290–393](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L290-L393)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3181,7 +3181,7 @@ flowchart TD
 | 307 | new | unresolved | None |
 | 307 | new | unresolved | None |
 | 308 | new Pen | unresolved | None |
-| 308 | CManualInspectionDrawing.Color | resolved | Brush Drilling.UI.Views.CManualInspectionDrawing.Color(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1874 |
+| 308 | CManualInspectionDrawing.Color | resolved | Brush Drilling.UI.Views.CManualInspectionDrawing.Color(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1882 |
 | 309 | Normalized | resolved | double Drilling.UI.Views.CManualInspectionScatterControl.Normalized(double, double, double) · Drilling.UI/Views/CManualInspectionScatterControl.cs:261 |
 | 309 | Normalized | resolved | double Drilling.UI.Views.CManualInspectionScatterControl.Normalized(double, double, double) · Drilling.UI/Views/CManualInspectionScatterControl.cs:261 |
 | 310 | Normalized | resolved | double Drilling.UI.Views.CManualInspectionScatterControl.Normalized(double, double, double) · Drilling.UI/Views/CManualInspectionScatterControl.cs:261 |
@@ -3191,7 +3191,7 @@ flowchart TD
 | 312 | Math.Clamp | resolved | double System.Math.Clamp(double, double, double) |
 | 312 | Math.Clamp | resolved | double System.Math.Clamp(double, double, double) |
 | 317 | dc.DrawRectangle | unresolved | None |
-| 317 | CManualInspectionDrawing.Color | resolved | Brush Drilling.UI.Views.CManualInspectionDrawing.Color(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1874 |
+| 317 | CManualInspectionDrawing.Color | resolved | Brush Drilling.UI.Views.CManualInspectionDrawing.Color(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1882 |
 | 317 | new Rect | unresolved | None |
 | 317 | Math.Max | candidate | OverloadResolutionFailure |
 | 317 | Math.Max | candidate | OverloadResolutionFailure |
@@ -3241,11 +3241,11 @@ flowchart TD
 | 339 | Math.Abs | resolved | double System.Math.Abs(double) |
 | 339 | Math.Abs | resolved | double System.Math.Abs(double) |
 | 342 | Math.Max | resolved | int System.Math.Max(int, int) |
-| 343 | CManualInspectionDrawing.Color | resolved | Brush Drilling.UI.Views.CManualInspectionDrawing.Color(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1874 |
-| 344 | CManualInspectionDrawing.Color | resolved | Brush Drilling.UI.Views.CManualInspectionDrawing.Color(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1874 |
-| 345 | CManualInspectionDrawing.Color | resolved | Brush Drilling.UI.Views.CManualInspectionDrawing.Color(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1874 |
+| 343 | CManualInspectionDrawing.Color | resolved | Brush Drilling.UI.Views.CManualInspectionDrawing.Color(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1882 |
+| 344 | CManualInspectionDrawing.Color | resolved | Brush Drilling.UI.Views.CManualInspectionDrawing.Color(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1882 |
+| 345 | CManualInspectionDrawing.Color | resolved | Brush Drilling.UI.Views.CManualInspectionDrawing.Color(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1882 |
 | 346 | _selected.Contains | resolved | bool System.Collections.Generic.HashSet<string>.Contains(string) |
-| 347 | CManualInspectionDrawing.Marker | resolved | void Drilling.UI.Views.CManualInspectionDrawing.Marker(DrawingContext, Point, double, Brush, string, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:1921 |
+| 347 | CManualInspectionDrawing.Marker | resolved | void Drilling.UI.Views.CManualInspectionDrawing.Marker(DrawingContext, Point, double, Brush, string, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:1929 |
 | 347 | new Point | unresolved | None |
 | 349 | selectedHits.Add | resolved | void System.Collections.Generic.List<(Drilling.UI.Views.CManualInspectionUiPoint Point, Point At)>.Add((Drilling.UI.Views.CManualInspectionUiPoint Point, Point At)) |
 | 349 | new Point | unresolved | None |
@@ -3282,8 +3282,8 @@ flowchart TD
 | 378 | Math.Max | candidate | OverloadResolutionFailure |
 | 382 | groups.Take | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Take<int>(int) |
 | 384 | Math.Max | resolved | int System.Math.Max(int, int) |
-| 385 | CManualInspectionDrawing.Color | resolved | Brush Drilling.UI.Views.CManualInspectionDrawing.Color(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1874 |
-| 386 | CManualInspectionDrawing.Marker | resolved | void Drilling.UI.Views.CManualInspectionDrawing.Marker(DrawingContext, Point, double, Brush, string, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:1921 |
+| 385 | CManualInspectionDrawing.Color | resolved | Brush Drilling.UI.Views.CManualInspectionDrawing.Color(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1882 |
+| 386 | CManualInspectionDrawing.Marker | resolved | void Drilling.UI.Views.CManualInspectionDrawing.Marker(DrawingContext, Point, double, Brush, string, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:1929 |
 | 386 | new Point | unresolved | None |
 | 387 | CManualInspectionDrawing.Text | candidate | OverloadResolutionFailure |
 | 387 | new Point | unresolved | None |
@@ -3618,7 +3618,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawGrid` · L395–411
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:395–411](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L395-L411)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:395–411](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L395-L411)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3709,7 +3709,7 @@ flowchart TD
 
 ### MethodDeclaration `GridValues` · L413–423
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:413–423](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L413-L423)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:413–423](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L413-L423)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3730,8 +3730,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L399-L399) | GridValues | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:405–405](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L405-L405) | GridValues | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L399-L399) | GridValues | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:405–405](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L405-L405) | GridValues | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3781,7 +3781,7 @@ flowchart TD
 
 ### MethodDeclaration `OnMouseLeftButtonDown` · L425–431
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:425–431](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L425-L431)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:425–431](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L425-L431)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3841,7 +3841,7 @@ flowchart TD
 
 ### MethodDeclaration `HitGroup` · L436–452
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:436–452](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L436-L452)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:436–452](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L436-L452)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3860,7 +3860,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L457-L457) | HitGroup | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L457-L457) | HitGroup | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3945,7 +3945,7 @@ flowchart TD
 
 ### MethodDeclaration `SelectHit` · L454–470
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:454–470](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L454-L470)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:454–470](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L454-L470)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4029,7 +4029,7 @@ flowchart TD
 
 ### MethodDeclaration `TryResetOnDoubleClick` · L472–484
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:472–484](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L472-L484)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:472–484](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L472-L484)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4095,7 +4095,7 @@ flowchart TD
 
 ### MethodDeclaration `OnMouseMove` · L486–503
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:486–503](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L486-L503)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:486–503](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L486-L503)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4126,7 +4126,7 @@ flowchart TD
 | 496 | PointDisplayIdentity | resolved | string Drilling.UI.Views.CManualInspectionScatterControl.PointDisplayIdentity(Drilling.UI.Views.CManualInspectionUiPoint) · Drilling.UI/Views/CManualInspectionScatterControl.cs:510 |
 | 497 | DisplayPair | resolved | string Drilling.UI.Views.CManualInspectionScatterControl.DisplayPair(double?, double?) · Drilling.UI/Views/CManualInspectionScatterControl.cs:270 |
 | 498 | DisplayPair | resolved | string Drilling.UI.Views.CManualInspectionScatterControl.DisplayPair(double?, double?) · Drilling.UI/Views/CManualInspectionScatterControl.cs:270 |
-| 498 | CManualInspectionDrawing.MeasurementOrigin | resolved | string Drilling.UI.Views.CManualInspectionDrawing.MeasurementOrigin(Drilling.UI.Views.CManualInspectionUiPoint) · Drilling.UI/Views/CManualInspectionMapControl.cs:1910 |
+| 498 | CManualInspectionDrawing.MeasurementOrigin | resolved | string Drilling.UI.Views.CManualInspectionDrawing.MeasurementOrigin(Drilling.UI.Views.CManualInspectionUiPoint) · Drilling.UI/Views/CManualInspectionMapControl.cs:1918 |
 | 500 | string.Join | resolved | string string.Join(string?, System.Collections.Generic.IEnumerable<string?>) |
 | 500 | group.Take(4).Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<(string Key, Point Point)>.Select<(string Key, Point Point), string>(System.Func<(string Key, Point Point), string>) |
 | 500 | group.Take | resolved | System.Collections.Generic.IEnumerable<(string Key, Point Point)> System.Collections.Generic.IEnumerable<(string Key, Point Point)>.Take<(string Key, Point Point)>(int) |
@@ -4192,7 +4192,7 @@ flowchart TD
 
 ### MethodDeclaration `OnMouseLeave` · L505–508
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:505–508](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L505-L508)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:505–508](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L505-L508)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4230,7 +4230,7 @@ flowchart TD
 
 ### MethodDeclaration `PointDisplayIdentity` · L510–515
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:510–515](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L510-L515)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:510–515](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L510-L515)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4249,8 +4249,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L496-L496) | PointDisplayIdentity | False |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:500–500](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L500-L500) | PointDisplayIdentity | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L496-L496) | PointDisplayIdentity | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:500–500](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L500-L500) | PointDisplayIdentity | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4276,7 +4276,7 @@ flowchart TD
 
 ### MethodDeclaration `MatrixShotName` · L517–531
 
-[Drilling.UI/Views/CManualInspectionScatterControl.cs:517–531](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L517-L531)
+[Drilling.UI/Views/CManualInspectionScatterControl.cs:517–531](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L517-L531)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4296,7 +4296,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionScatterControl.cs:513–513](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionScatterControl.cs#L513-L513) | MatrixShotName | False |
+| [Drilling.UI/Views/CManualInspectionScatterControl.cs:513–513](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionScatterControl.cs#L513-L513) | MatrixShotName | False |
 
 호출하는 대상과 해석 범위:
 

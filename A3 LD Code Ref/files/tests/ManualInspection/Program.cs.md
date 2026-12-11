@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | 80caac6670de2bff58593ef5d9c2fe92e84477a7fa9c844616ca678c51974e5d |
 | 파일 분류 | code |
 | 원본 크기/행 | 56,478 bytes / 625 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/Program.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/Program.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -49,7 +49,7 @@
 
 ### FieldDeclaration `Results` · L8–8
 
-[tests/ManualInspection/Program.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/Program.cs#L8-L8)
+[tests/ManualInspection/Program.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/Program.cs#L8-L8)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -70,7 +70,7 @@
 
 ### FieldDeclaration `Failed` · L9–9
 
-[tests/ManualInspection/Program.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/Program.cs#L9-L9)
+[tests/ManualInspection/Program.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/Program.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -85,7 +85,7 @@
 
 ### FieldDeclaration `Initial` · L10–10
 
-[tests/ManualInspection/Program.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/Program.cs#L10-L10)
+[tests/ManualInspection/Program.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/Program.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -113,7 +113,7 @@
 
 ### FieldDeclaration `DefaultLimits` · L11–11
 
-[tests/ManualInspection/Program.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/Program.cs#L11-L11)
+[tests/ManualInspection/Program.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/Program.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -141,7 +141,7 @@
 
 ### FieldDeclaration `InsideField` · L12–12
 
-[tests/ManualInspection/Program.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/Program.cs#L12-L12)
+[tests/ManualInspection/Program.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/Program.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -169,7 +169,7 @@
 
 ### MethodDeclaration `Main` · L14–592
 
-[tests/ManualInspection/Program.cs:14–592](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/Program.cs#L14-L592)
+[tests/ManualInspection/Program.cs:14–592](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/Program.cs#L14-L592)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3880,7 +3880,7 @@ flowchart TD
 
 ### MethodDeclaration `Point` · L594–600
 
-[tests/ManualInspection/Program.cs:594–600](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/Program.cs#L594-L600)
+[tests/ManualInspection/Program.cs:594–600](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/Program.cs#L594-L600)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3940,7 +3940,7 @@ flowchart TD
 
 ### MethodDeclaration `Key` · L601–601
 
-[tests/ManualInspection/Program.cs:601–601](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/Program.cs#L601-L601)
+[tests/ManualInspection/Program.cs:601–601](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/Program.cs#L601-L601)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3964,7 +3964,7 @@ flowchart TD
 
 ### MethodDeclaration `Measurement` · L602–602
 
-[tests/ManualInspection/Program.cs:602–602](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/Program.cs#L602-L602)
+[tests/ManualInspection/Program.cs:602–602](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/Program.cs#L602-L602)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4003,7 +4003,7 @@ flowchart TD
 
 ### MethodDeclaration `Workspace` · L603–607
 
-[tests/ManualInspection/Program.cs:603–607](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/Program.cs#L603-L607)
+[tests/ManualInspection/Program.cs:603–607](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/Program.cs#L603-L607)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4051,7 +4051,7 @@ flowchart TD
 
 ### MethodDeclaration `Apply` · L608–608
 
-[tests/ManualInspection/Program.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/Program.cs#L608-L608)
+[tests/ManualInspection/Program.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/Program.cs#L608-L608)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4089,7 +4089,7 @@ flowchart TD
 
 ### MethodDeclaration `Offset` · L609–609
 
-[tests/ManualInspection/Program.cs:609–609](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/Program.cs#L609-L609)
+[tests/ManualInspection/Program.cs:609–609](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/Program.cs#L609-L609)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4126,7 +4126,7 @@ flowchart TD
 
 ### MethodDeclaration `Equal` · L610–610
 
-[tests/ManualInspection/Program.cs:610–610](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/Program.cs#L610-L610)
+[tests/ManualInspection/Program.cs:610–610](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/Program.cs#L610-L610)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4175,7 +4175,7 @@ flowchart TD
 
 ### MethodDeclaration `True` · L611–611
 
-[tests/ManualInspection/Program.cs:611–611](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/Program.cs#L611-L611)
+[tests/ManualInspection/Program.cs:611–611](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/Program.cs#L611-L611)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4219,7 +4219,7 @@ flowchart TD
 
 ### MethodDeclaration `Throws` · L612–612
 
-[tests/ManualInspection/Program.cs:612–612](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/Program.cs#L612-L612)
+[tests/ManualInspection/Program.cs:612–612](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/Program.cs#L612-L612)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4274,7 +4274,7 @@ flowchart TD
 
 ### MethodDeclaration `Check` · L613–617
 
-[tests/ManualInspection/Program.cs:613–617](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/Program.cs#L613-L617)
+[tests/ManualInspection/Program.cs:613–617](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/Program.cs#L613-L617)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4331,7 +4331,7 @@ flowchart TD
 
 ### MethodDeclaration `SourceInputs` · L618–624
 
-[tests/ManualInspection/Program.cs:618–624](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/Program.cs#L618-L624)
+[tests/ManualInspection/Program.cs:618–624](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/Program.cs#L618-L624)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

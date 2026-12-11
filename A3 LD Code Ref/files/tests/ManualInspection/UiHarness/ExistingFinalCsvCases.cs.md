@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | 8f89d10564765ab9d2ab03dbb4e62275aedb27e97baa84b5d714959b3cfd0b11 |
 | 파일 분류 | code |
 | 원본 크기/행 | 9,509 bytes / 110 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -38,7 +38,7 @@
 
 ### MethodDeclaration `ExistingFinalCsv` · L12–23
 
-[tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:12–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L12-L23)
+[tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:12–23](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L12-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -119,7 +119,7 @@ flowchart TD
 
 ### MethodDeclaration `SelectMeasurementView` · L27–30
 
-[tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:27–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L27-L30)
+[tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:27–30](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L27-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -152,7 +152,7 @@ flowchart TD
 
 ### MethodDeclaration `SelectViewChoice` · L32–37
 
-[tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:32–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L32-L37)
+[tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:32–37](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L32-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -204,7 +204,7 @@ flowchart TD
 
 ### MethodDeclaration `ExistingCsvState` · L39–62
 
-[tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:39–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L39-L62)
+[tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:39–62](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L39-L62)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -301,7 +301,7 @@ flowchart TD
 
 ### MethodDeclaration `RunExistingFinalCsvBehavior` · L64–92
 
-[tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:64–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L64-L92)
+[tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:64–92](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L64-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -519,7 +519,7 @@ flowchart TD
 
 ### MethodDeclaration `RunExistingFinalCsvLayouts` · L94–107
 
-[tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:94–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L94-L107)
+[tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:94–107](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L94-L107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

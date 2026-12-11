@@ -4,16 +4,16 @@
 
 - [오프라인 HTML 목차](index.html) · [전체 파일 목차](FILE_INDEX.md)
 - [전체 구조 그림](diagrams/architecture.svg) · [Offline Studio 첨부 방법](offline-studio/README.md)
-- [원본 저장소](https://github.com/kjuws10-rgb/A3Drilling) · 기준 master Commit `c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9`
+- [원본 저장소](https://github.com/kjuws10-rgb/A3Drilling) · 기준 master Commit `9864b096b93ac57652014d5b64393d6f3bd50097`
 
 |범위|수량|
 |---|---:|
-|Git 추적 파일/개별 문서|860 / 860|
-|C#|274|
-|타입/멤버|1219 / 20330|
-|호출 구문|72979|
-|전체 행 주석 해설본|788파일|
-|RAG 근거 레코드|31273|
+|Git 추적 파일/개별 문서|862 / 862|
+|C#|275|
+|타입/멤버|1220 / 20365|
+|호출 구문|73146|
+|전체 행 주석 해설본|790파일|
+|RAG 근거 레코드|31325|
 
 ## 읽는 순서
 

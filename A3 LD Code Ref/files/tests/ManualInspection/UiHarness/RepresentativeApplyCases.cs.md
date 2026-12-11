@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | b20896375dabe3736da95359c1b0f283c38b1c21f1a251734bbe3c29d017d223 |
 | 파일 분류 | code |
 | 원본 크기/행 | 30,005 bytes / 256 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -55,7 +55,7 @@
 
 ### MethodDeclaration `RepresentativeApply` · L15–27
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:15–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L15-L27)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:15–27](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L15-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -157,7 +157,7 @@ flowchart TD
 
 ### MethodDeclaration `RepresentativeApplyState` · L29–34
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:29–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L29-L34)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:29–34](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L29-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -207,7 +207,7 @@ flowchart TD
 
 ### MethodDeclaration `HostRepresentativeView` · L36–39
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:36–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L36-L39)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:36–39](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L36-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -257,7 +257,7 @@ flowchart TD
 
 ### MethodDeclaration `RunRepresentativeConfirmationChecks` · L40–84
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:40–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L40-L84)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:40–84](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L40-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -537,7 +537,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Find` · L43–43
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L43-L43)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L43-L43)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -570,7 +570,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ClickCopy` · L44–44
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L44-L44)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L44-L44)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -603,7 +603,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectCopy` · L45–50
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:45–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L45-L50)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:45–50](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L45-L50)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -642,7 +642,7 @@ flowchart TD
 
 ### MethodDeclaration `RunManualInputChecks` · L86–115
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:86–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L86-L115)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:86–115](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L86-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -873,7 +873,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Input` · L90–90
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L90-L90)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L90-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -906,7 +906,7 @@ flowchart TD
 
 ### MethodDeclaration `RunActualCopyConfirmationThemes` · L117–133
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:117–133](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L117-L133)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:117–133](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L117-L133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1012,7 +1012,7 @@ flowchart TD
 
 ### MethodDeclaration `RunCopyPendingWriteChecks` · L135–144
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:135–144](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L135-L144)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:135–144](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L135-L144)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1104,7 +1104,7 @@ flowchart TD
 
 ### FieldDeclaration `_release` · L148–148
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L148-L148)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L148-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1132,7 +1132,7 @@ flowchart TD
 
 ### PropertyDeclaration `Snapshot` · L149–149
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L149-L149)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L149-L149)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1147,7 +1147,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Snapshot` · L149–149
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L149-L149)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L149-L149)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1162,7 +1162,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Snapshot` · L149–149
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L149-L149)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L149-L149)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1183,7 +1183,7 @@ flowchart TD
 
 ### EventFieldDeclaration `Changed` · L150–150
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L150-L150)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L150-L150)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1198,7 +1198,7 @@ flowchart TD
 
 ### FieldDeclaration `Calls` · L151–151
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L151-L151)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L151-L151)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1213,7 +1213,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteAsync` · L152–153
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:152–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L152-L153)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:152–153](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L152-L153)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1242,7 +1242,7 @@ flowchart TD
 
 ### MethodDeclaration `Complete` · L154–154
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L154-L154)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L154-L154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1273,7 +1273,7 @@ flowchart TD
 
 ### MethodDeclaration `RunManualContextChecks` · L157–230
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:157–230](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L157-L230)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:157–230](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L157-L230)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1304,7 +1304,7 @@ flowchart TD
 | 161 | Invoke | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 161 | new CManualInspectionSelectionEventArgs | resolved | Drilling.UI.Views.CManualInspectionSelectionEventArgs.CManualInspectionSelectionEventArgs(System.Collections.Generic.IReadOnlyList<string>, string?, bool, bool, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:12 |
 | 161 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 161 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1605 |
+| 161 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1612 |
 | 161 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 162 | menu.Items.OfType<MenuItem>().Single | unresolved | None |
 | 162 | menu.Items.OfType<MenuItem> | unresolved | None |
@@ -1402,7 +1402,7 @@ flowchart TD
 | 206 | Invoke | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 206 | new CManualInspectionSelectionEventArgs | resolved | Drilling.UI.Views.CManualInspectionSelectionEventArgs.CManualInspectionSelectionEventArgs(System.Collections.Generic.IReadOnlyList<string>, string?, bool, bool, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:12 |
 | 206 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 207 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1605 |
+| 207 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1612 |
 | 207 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 207 | menu.Items.OfType<MenuItem>().Single | unresolved | None |
 | 207 | menu.Items.OfType<MenuItem> | unresolved | None |
@@ -1416,13 +1416,13 @@ flowchart TD
 | 208 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 211 | Slots | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 211 | new Vector | unresolved | None |
-| 212 | map.RestoreView | resolved | void Drilling.UI.Views.CManualInspectionMapControl.RestoreView(double, Vector) · Drilling.UI/Views/CManualInspectionMapControl.cs:343 |
+| 212 | map.RestoreView | resolved | void Drilling.UI.Views.CManualInspectionMapControl.RestoreView(double, Vector) · Drilling.UI/Views/CManualInspectionMapControl.cs:344 |
 | 212 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 212 | Centre | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 213 | Invoke | candidate | OverloadResolutionFailure |
 | 213 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 213 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 214 | map.RestoreView | resolved | void Drilling.UI.Views.CManualInspectionMapControl.RestoreView(double, Vector) · Drilling.UI/Views/CManualInspectionMapControl.cs:343 |
+| 214 | map.RestoreView | resolved | void Drilling.UI.Views.CManualInspectionMapControl.RestoreView(double, Vector) · Drilling.UI/Views/CManualInspectionMapControl.cs:344 |
 | 214 | new Vector | unresolved | None |
 | 214 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 214 | Invoke | candidate | OverloadResolutionFailure |
@@ -1790,7 +1790,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Centre` · L210–210
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L210-L210)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L210-L210)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1822,7 +1822,7 @@ flowchart TD
 
 ### MethodDeclaration `RunRealNumericKeypadChecks` · L232–255
 
-[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:232–255](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L232-L255)
+[tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:232–255](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L232-L255)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

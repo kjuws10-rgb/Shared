@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "a3-extractor-self-test/1",
+  "generatorVersion": "12.02.0",
+  "passed": true,
+  "exitCode": 0,
+  "passedAssertions": 29,
+  "elapsedSeconds": 43.59,
+  "scope": "Synthetic metadata-only fixtures; no equipment source execution or vendor assemblies."
+}

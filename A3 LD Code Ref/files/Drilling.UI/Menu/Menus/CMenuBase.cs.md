@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
-| 원본 SHA256 | 31fc7fd5d1bc8a106d960e109ec096c8b31569f20f8cefb2480daf82d4302047 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
+| 원본 SHA256 | 43b4dbc4189330441478725b23455680143a3c4b9aec36ae26f5b067a5f09b77 |
 | 파일 분류 | code |
-| 원본 크기/행 | 17,673 bytes / 601 physical lines |
+| 원본 크기/행 | 17,958 bytes / 594 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -25,11 +25,11 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | EN_MENU | EnumDeclaration | 29–41 | EN_MENU |
 | ST_DISPLAY_ITEM | RecordDeclaration | 43–60 | ST_DISPLAY_ITEM |
 | CStatusBrush | ClassDeclaration | 62–336 | CStatusBrush |
-| ST_HEADER_STATUS_ITEM | RecordDeclaration | 338–408 | ST_HEADER_STATUS_ITEM |
-| ST_SCREEN_SECTION | RecordDeclaration | 410–410 | ST_SCREEN_SECTION |
-| CScreenViewModel | ClassDeclaration | 411–524 | CScreenViewModel |
-| CMenuItem | ClassDeclaration | 526–573 | CMenuItem: CBindingBase |
-| CMenuIcon | ClassDeclaration | 575–601 | CMenuIcon |
+| ST_HEADER_STATUS_ITEM | RecordDeclaration | 338–401 | ST_HEADER_STATUS_ITEM |
+| ST_SCREEN_SECTION | RecordDeclaration | 403–403 | ST_SCREEN_SECTION |
+| CScreenViewModel | ClassDeclaration | 404–517 | CScreenViewModel |
+| CMenuItem | ClassDeclaration | 519–566 | CMenuItem: CBindingBase |
+| CMenuIcon | ClassDeclaration | 568–594 | CMenuIcon |
 
 ## 멤버 빠른 목록
 
@@ -149,92 +149,90 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | Normalize | MethodDeclaration | L320–323 | string Drilling.UI.Menu.Menus.CStatusBrush.Normalize(string) |
 | Pick | MethodDeclaration | L325–328 | Brush Drilling.UI.Menu.Menus.CStatusBrush.Pick(Brush, Brush) |
 | Frozen | MethodDeclaration | L330–335 | SolidColorBrush Drilling.UI.Menu.Menus.CStatusBrush.Frozen(byte, byte, byte) |
-| DisplayValue | PropertyDeclaration | L351–352 | string Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.DisplayValue |
-| CardBrush | PropertyDeclaration | L353–359 | Brush Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.CardBrush |
-| get_CardBrush | GetAccessorDeclaration | L355–358 | Brush Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.CardBrush.get |
-| CardTextBrush | PropertyDeclaration | L361–367 | Brush Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.CardTextBrush |
-| get_CardTextBrush | GetAccessorDeclaration | L363–366 | Brush Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.CardTextBrush.get |
-| AccentBrush | PropertyDeclaration | L369–375 | Brush Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.AccentBrush |
-| get_AccentBrush | GetAccessorDeclaration | L371–374 | Brush Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.AccentBrush.get |
-| ValueBrush | PropertyDeclaration | L377–383 | Brush Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.ValueBrush |
-| get_ValueBrush | GetAccessorDeclaration | L379–382 | Brush Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.ValueBrush.get |
-| Previous | PropertyDeclaration | L385–391 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.Previous |
-| get_Previous | GetAccessorDeclaration | L387–390 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.Previous.get |
-| Next | PropertyDeclaration | L393–399 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.Next |
-| get_Next | GetAccessorDeclaration | L395–398 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.Next.get |
-| Open | PropertyDeclaration | L401–407 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.Open |
-| get_Open | GetAccessorDeclaration | L403–406 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.Open.get |
-| Menu | PropertyDeclaration | L429–429 | Drilling.UI.Menu.Menus.EN_MENU Drilling.UI.Menu.Menus.CScreenViewModel.Menu |
-| get_Menu | GetAccessorDeclaration | L429–429 | Drilling.UI.Menu.Menus.EN_MENU Drilling.UI.Menu.Menus.CScreenViewModel.Menu.get |
-| Title | PropertyDeclaration | L430–430 | string Drilling.UI.Menu.Menus.CScreenViewModel.Title |
-| get_Title | GetAccessorDeclaration | L430–430 | string Drilling.UI.Menu.Menus.CScreenViewModel.Title.get |
-| Subtitle | PropertyDeclaration | L431–431 | string Drilling.UI.Menu.Menus.CScreenViewModel.Subtitle |
-| get_Subtitle | GetAccessorDeclaration | L431–431 | string Drilling.UI.Menu.Menus.CScreenViewModel.Subtitle.get |
-| Metrics | PropertyDeclaration | L432–432 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> Drilling.UI.Menu.Menus.CScreenViewModel.Metrics |
-| get_Metrics | GetAccessorDeclaration | L432–432 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> Drilling.UI.Menu.Menus.CScreenViewModel.Metrics.get |
-| Sections | PropertyDeclaration | L433–433 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION> Drilling.UI.Menu.Menus.CScreenViewModel.Sections |
-| get_Sections | GetAccessorDeclaration | L433–433 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION> Drilling.UI.Menu.Menus.CScreenViewModel.Sections.get |
-| ShowCycleControls | PropertyDeclaration | L434–434 | bool Drilling.UI.Menu.Menus.CScreenViewModel.ShowCycleControls |
-| get_ShowCycleControls | GetAccessorDeclaration | L434–434 | bool Drilling.UI.Menu.Menus.CScreenViewModel.ShowCycleControls.get |
-| MainOperating | PropertyDeclaration | L435–435 | Drilling.UI.Menu.Menus.CMenuMain? Drilling.UI.Menu.Menus.CScreenViewModel.MainOperating |
-| get_MainOperating | GetAccessorDeclaration | L435–435 | Drilling.UI.Menu.Menus.CMenuMain? Drilling.UI.Menu.Menus.CScreenViewModel.MainOperating.get |
-| Manual | PropertyDeclaration | L436–436 | Drilling.UI.Menu.Menus.CMenuManual? Drilling.UI.Menu.Menus.CScreenViewModel.Manual |
-| get_Manual | GetAccessorDeclaration | L436–436 | Drilling.UI.Menu.Menus.CMenuManual? Drilling.UI.Menu.Menus.CScreenViewModel.Manual.get |
-| Recipe | PropertyDeclaration | L437–437 | Drilling.UI.Menu.Menus.CMenuRecipe? Drilling.UI.Menu.Menus.CScreenViewModel.Recipe |
-| get_Recipe | GetAccessorDeclaration | L437–437 | Drilling.UI.Menu.Menus.CMenuRecipe? Drilling.UI.Menu.Menus.CScreenViewModel.Recipe.get |
-| Setting | PropertyDeclaration | L438–438 | Drilling.UI.Menu.Menus.CMenuSetting? Drilling.UI.Menu.Menus.CScreenViewModel.Setting |
-| get_Setting | GetAccessorDeclaration | L438–438 | Drilling.UI.Menu.Menus.CMenuSetting? Drilling.UI.Menu.Menus.CScreenViewModel.Setting.get |
-| Alarm | PropertyDeclaration | L439–439 | Drilling.UI.Menu.Menus.CMenuAlarm? Drilling.UI.Menu.Menus.CScreenViewModel.Alarm |
-| get_Alarm | GetAccessorDeclaration | L439–439 | Drilling.UI.Menu.Menus.CMenuAlarm? Drilling.UI.Menu.Menus.CScreenViewModel.Alarm.get |
-| Monitor | PropertyDeclaration | L440–440 | Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Menu.Menus.CScreenViewModel.Monitor |
-| get_Monitor | GetAccessorDeclaration | L440–440 | Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Menu.Menus.CScreenViewModel.Monitor.get |
-| Review | PropertyDeclaration | L441–441 | Drilling.UI.Menu.Menus.CMenuReview? Drilling.UI.Menu.Menus.CScreenViewModel.Review |
-| get_Review | GetAccessorDeclaration | L441–441 | Drilling.UI.Menu.Menus.CMenuReview? Drilling.UI.Menu.Menus.CScreenViewModel.Review.get |
-| Correction | PropertyDeclaration | L442–442 | Drilling.UI.Menu.Menus.CMenuCorrection? Drilling.UI.Menu.Menus.CScreenViewModel.Correction |
-| get_Correction | GetAccessorDeclaration | L442–442 | Drilling.UI.Menu.Menus.CMenuCorrection? Drilling.UI.Menu.Menus.CScreenViewModel.Correction.get |
-| Pm | PropertyDeclaration | L443–443 | Drilling.UI.Menu.Menus.CMenuPm? Drilling.UI.Menu.Menus.CScreenViewModel.Pm |
-| get_Pm | GetAccessorDeclaration | L443–443 | Drilling.UI.Menu.Menus.CMenuPm? Drilling.UI.Menu.Menus.CScreenViewModel.Pm.get |
-| IsMainLayout | PropertyDeclaration | L445–451 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsMainLayout |
-| get_IsMainLayout | GetAccessorDeclaration | L447–450 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsMainLayout.get |
-| IsManualLayout | PropertyDeclaration | L453–459 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsManualLayout |
-| get_IsManualLayout | GetAccessorDeclaration | L455–458 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsManualLayout.get |
-| IsRecipeLayout | PropertyDeclaration | L461–467 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsRecipeLayout |
-| get_IsRecipeLayout | GetAccessorDeclaration | L463–466 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsRecipeLayout.get |
-| IsSettingLayout | PropertyDeclaration | L469–475 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsSettingLayout |
-| get_IsSettingLayout | GetAccessorDeclaration | L471–474 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsSettingLayout.get |
-| IsAlarmLayout | PropertyDeclaration | L477–483 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsAlarmLayout |
-| get_IsAlarmLayout | GetAccessorDeclaration | L479–482 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsAlarmLayout.get |
-| IsMonitorLayout | PropertyDeclaration | L485–491 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsMonitorLayout |
-| get_IsMonitorLayout | GetAccessorDeclaration | L487–490 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsMonitorLayout.get |
-| IsReviewLayout | PropertyDeclaration | L493–499 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsReviewLayout |
-| get_IsReviewLayout | GetAccessorDeclaration | L495–498 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsReviewLayout.get |
-| IsCorrectionLayout | PropertyDeclaration | L501–507 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsCorrectionLayout |
-| get_IsCorrectionLayout | GetAccessorDeclaration | L503–506 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsCorrectionLayout.get |
-| IsPmLayout | PropertyDeclaration | L509–515 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsPmLayout |
-| get_IsPmLayout | GetAccessorDeclaration | L511–514 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsPmLayout.get |
-| IsGenericLayout | PropertyDeclaration | L517–523 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsGenericLayout |
-| get_IsGenericLayout | GetAccessorDeclaration | L519–522 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsGenericLayout.get |
-| _isEnabled | FieldDeclaration | L528–528 | bool Drilling.UI.Menu.Menus.CMenuItem._isEnabled |
-| Menu | PropertyDeclaration | L529–529 | Drilling.UI.Menu.Menus.EN_MENU Drilling.UI.Menu.Menus.CMenuItem.Menu |
-| get_Menu | GetAccessorDeclaration | L529–529 | Drilling.UI.Menu.Menus.EN_MENU Drilling.UI.Menu.Menus.CMenuItem.Menu.get |
-| Name | PropertyDeclaration | L530–530 | string Drilling.UI.Menu.Menus.CMenuItem.Name |
-| get_Name | GetAccessorDeclaration | L530–530 | string Drilling.UI.Menu.Menus.CMenuItem.Name.get |
-| IsEnabled | PropertyDeclaration | L532–543 | bool Drilling.UI.Menu.Menus.CMenuItem.IsEnabled |
-| get_IsEnabled | GetAccessorDeclaration | L534–537 | bool Drilling.UI.Menu.Menus.CMenuItem.IsEnabled.get |
-| set_IsEnabled | SetAccessorDeclaration | L539–542 | void Drilling.UI.Menu.Menus.CMenuItem.IsEnabled.set |
-| IconGeometry | PropertyDeclaration | L545–551 | Geometry Drilling.UI.Menu.Menus.CMenuItem.IconGeometry |
-| get_IconGeometry | GetAccessorDeclaration | L547–550 | Geometry Drilling.UI.Menu.Menus.CMenuItem.IconGeometry.get |
-| Description | PropertyDeclaration | L553–572 | string Drilling.UI.Menu.Menus.CMenuItem.Description |
-| get_Description | GetAccessorDeclaration | L555–571 | string Drilling.UI.Menu.Menus.CMenuItem.Description.get |
-| Icons | FieldDeclaration | L577–589 | System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Menu.Menus.EN_MENU, Geometry> Drilling.UI.Menu.Menus.CMenuIcon.Icons |
-| Get | MethodDeclaration | L590–593 | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Get(Drilling.UI.Menu.Menus.EN_MENU) |
-| Icon | MethodDeclaration | L595–600 | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) |
+| DisplayValue | PropertyDeclaration | L346–346 | string Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.DisplayValue |
+| HasClientConnectionText | PropertyDeclaration | L347–347 | bool Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.HasClientConnectionText |
+| FromInterfaces | MethodDeclaration | L349–361 | Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.FromInterfaces(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>, Drilling.UI.Menu.CButtonCommand?) |
+| CardBrush | PropertyDeclaration | L362–368 | Brush Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.CardBrush |
+| get_CardBrush | GetAccessorDeclaration | L364–367 | Brush Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.CardBrush.get |
+| CardTextBrush | PropertyDeclaration | L370–376 | Brush Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.CardTextBrush |
+| get_CardTextBrush | GetAccessorDeclaration | L372–375 | Brush Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.CardTextBrush.get |
+| AccentBrush | PropertyDeclaration | L378–384 | Brush Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.AccentBrush |
+| get_AccentBrush | GetAccessorDeclaration | L380–383 | Brush Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.AccentBrush.get |
+| ValueBrush | PropertyDeclaration | L386–392 | Brush Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.ValueBrush |
+| get_ValueBrush | GetAccessorDeclaration | L388–391 | Brush Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.ValueBrush.get |
+| Open | PropertyDeclaration | L394–400 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.Open |
+| get_Open | GetAccessorDeclaration | L396–399 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.Open.get |
+| Menu | PropertyDeclaration | L422–422 | Drilling.UI.Menu.Menus.EN_MENU Drilling.UI.Menu.Menus.CScreenViewModel.Menu |
+| get_Menu | GetAccessorDeclaration | L422–422 | Drilling.UI.Menu.Menus.EN_MENU Drilling.UI.Menu.Menus.CScreenViewModel.Menu.get |
+| Title | PropertyDeclaration | L423–423 | string Drilling.UI.Menu.Menus.CScreenViewModel.Title |
+| get_Title | GetAccessorDeclaration | L423–423 | string Drilling.UI.Menu.Menus.CScreenViewModel.Title.get |
+| Subtitle | PropertyDeclaration | L424–424 | string Drilling.UI.Menu.Menus.CScreenViewModel.Subtitle |
+| get_Subtitle | GetAccessorDeclaration | L424–424 | string Drilling.UI.Menu.Menus.CScreenViewModel.Subtitle.get |
+| Metrics | PropertyDeclaration | L425–425 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> Drilling.UI.Menu.Menus.CScreenViewModel.Metrics |
+| get_Metrics | GetAccessorDeclaration | L425–425 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> Drilling.UI.Menu.Menus.CScreenViewModel.Metrics.get |
+| Sections | PropertyDeclaration | L426–426 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION> Drilling.UI.Menu.Menus.CScreenViewModel.Sections |
+| get_Sections | GetAccessorDeclaration | L426–426 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION> Drilling.UI.Menu.Menus.CScreenViewModel.Sections.get |
+| ShowCycleControls | PropertyDeclaration | L427–427 | bool Drilling.UI.Menu.Menus.CScreenViewModel.ShowCycleControls |
+| get_ShowCycleControls | GetAccessorDeclaration | L427–427 | bool Drilling.UI.Menu.Menus.CScreenViewModel.ShowCycleControls.get |
+| MainOperating | PropertyDeclaration | L428–428 | Drilling.UI.Menu.Menus.CMenuMain? Drilling.UI.Menu.Menus.CScreenViewModel.MainOperating |
+| get_MainOperating | GetAccessorDeclaration | L428–428 | Drilling.UI.Menu.Menus.CMenuMain? Drilling.UI.Menu.Menus.CScreenViewModel.MainOperating.get |
+| Manual | PropertyDeclaration | L429–429 | Drilling.UI.Menu.Menus.CMenuManual? Drilling.UI.Menu.Menus.CScreenViewModel.Manual |
+| get_Manual | GetAccessorDeclaration | L429–429 | Drilling.UI.Menu.Menus.CMenuManual? Drilling.UI.Menu.Menus.CScreenViewModel.Manual.get |
+| Recipe | PropertyDeclaration | L430–430 | Drilling.UI.Menu.Menus.CMenuRecipe? Drilling.UI.Menu.Menus.CScreenViewModel.Recipe |
+| get_Recipe | GetAccessorDeclaration | L430–430 | Drilling.UI.Menu.Menus.CMenuRecipe? Drilling.UI.Menu.Menus.CScreenViewModel.Recipe.get |
+| Setting | PropertyDeclaration | L431–431 | Drilling.UI.Menu.Menus.CMenuSetting? Drilling.UI.Menu.Menus.CScreenViewModel.Setting |
+| get_Setting | GetAccessorDeclaration | L431–431 | Drilling.UI.Menu.Menus.CMenuSetting? Drilling.UI.Menu.Menus.CScreenViewModel.Setting.get |
+| Alarm | PropertyDeclaration | L432–432 | Drilling.UI.Menu.Menus.CMenuAlarm? Drilling.UI.Menu.Menus.CScreenViewModel.Alarm |
+| get_Alarm | GetAccessorDeclaration | L432–432 | Drilling.UI.Menu.Menus.CMenuAlarm? Drilling.UI.Menu.Menus.CScreenViewModel.Alarm.get |
+| Monitor | PropertyDeclaration | L433–433 | Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Menu.Menus.CScreenViewModel.Monitor |
+| get_Monitor | GetAccessorDeclaration | L433–433 | Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Menu.Menus.CScreenViewModel.Monitor.get |
+| Review | PropertyDeclaration | L434–434 | Drilling.UI.Menu.Menus.CMenuReview? Drilling.UI.Menu.Menus.CScreenViewModel.Review |
+| get_Review | GetAccessorDeclaration | L434–434 | Drilling.UI.Menu.Menus.CMenuReview? Drilling.UI.Menu.Menus.CScreenViewModel.Review.get |
+| Correction | PropertyDeclaration | L435–435 | Drilling.UI.Menu.Menus.CMenuCorrection? Drilling.UI.Menu.Menus.CScreenViewModel.Correction |
+| get_Correction | GetAccessorDeclaration | L435–435 | Drilling.UI.Menu.Menus.CMenuCorrection? Drilling.UI.Menu.Menus.CScreenViewModel.Correction.get |
+| Pm | PropertyDeclaration | L436–436 | Drilling.UI.Menu.Menus.CMenuPm? Drilling.UI.Menu.Menus.CScreenViewModel.Pm |
+| get_Pm | GetAccessorDeclaration | L436–436 | Drilling.UI.Menu.Menus.CMenuPm? Drilling.UI.Menu.Menus.CScreenViewModel.Pm.get |
+| IsMainLayout | PropertyDeclaration | L438–444 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsMainLayout |
+| get_IsMainLayout | GetAccessorDeclaration | L440–443 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsMainLayout.get |
+| IsManualLayout | PropertyDeclaration | L446–452 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsManualLayout |
+| get_IsManualLayout | GetAccessorDeclaration | L448–451 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsManualLayout.get |
+| IsRecipeLayout | PropertyDeclaration | L454–460 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsRecipeLayout |
+| get_IsRecipeLayout | GetAccessorDeclaration | L456–459 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsRecipeLayout.get |
+| IsSettingLayout | PropertyDeclaration | L462–468 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsSettingLayout |
+| get_IsSettingLayout | GetAccessorDeclaration | L464–467 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsSettingLayout.get |
+| IsAlarmLayout | PropertyDeclaration | L470–476 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsAlarmLayout |
+| get_IsAlarmLayout | GetAccessorDeclaration | L472–475 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsAlarmLayout.get |
+| IsMonitorLayout | PropertyDeclaration | L478–484 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsMonitorLayout |
+| get_IsMonitorLayout | GetAccessorDeclaration | L480–483 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsMonitorLayout.get |
+| IsReviewLayout | PropertyDeclaration | L486–492 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsReviewLayout |
+| get_IsReviewLayout | GetAccessorDeclaration | L488–491 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsReviewLayout.get |
+| IsCorrectionLayout | PropertyDeclaration | L494–500 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsCorrectionLayout |
+| get_IsCorrectionLayout | GetAccessorDeclaration | L496–499 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsCorrectionLayout.get |
+| IsPmLayout | PropertyDeclaration | L502–508 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsPmLayout |
+| get_IsPmLayout | GetAccessorDeclaration | L504–507 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsPmLayout.get |
+| IsGenericLayout | PropertyDeclaration | L510–516 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsGenericLayout |
+| get_IsGenericLayout | GetAccessorDeclaration | L512–515 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsGenericLayout.get |
+| _isEnabled | FieldDeclaration | L521–521 | bool Drilling.UI.Menu.Menus.CMenuItem._isEnabled |
+| Menu | PropertyDeclaration | L522–522 | Drilling.UI.Menu.Menus.EN_MENU Drilling.UI.Menu.Menus.CMenuItem.Menu |
+| get_Menu | GetAccessorDeclaration | L522–522 | Drilling.UI.Menu.Menus.EN_MENU Drilling.UI.Menu.Menus.CMenuItem.Menu.get |
+| Name | PropertyDeclaration | L523–523 | string Drilling.UI.Menu.Menus.CMenuItem.Name |
+| get_Name | GetAccessorDeclaration | L523–523 | string Drilling.UI.Menu.Menus.CMenuItem.Name.get |
+| IsEnabled | PropertyDeclaration | L525–536 | bool Drilling.UI.Menu.Menus.CMenuItem.IsEnabled |
+| get_IsEnabled | GetAccessorDeclaration | L527–530 | bool Drilling.UI.Menu.Menus.CMenuItem.IsEnabled.get |
+| set_IsEnabled | SetAccessorDeclaration | L532–535 | void Drilling.UI.Menu.Menus.CMenuItem.IsEnabled.set |
+| IconGeometry | PropertyDeclaration | L538–544 | Geometry Drilling.UI.Menu.Menus.CMenuItem.IconGeometry |
+| get_IconGeometry | GetAccessorDeclaration | L540–543 | Geometry Drilling.UI.Menu.Menus.CMenuItem.IconGeometry.get |
+| Description | PropertyDeclaration | L546–565 | string Drilling.UI.Menu.Menus.CMenuItem.Description |
+| get_Description | GetAccessorDeclaration | L548–564 | string Drilling.UI.Menu.Menus.CMenuItem.Description.get |
+| Icons | FieldDeclaration | L570–582 | System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Menu.Menus.EN_MENU, Geometry> Drilling.UI.Menu.Menus.CMenuIcon.Icons |
+| Get | MethodDeclaration | L583–586 | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Get(Drilling.UI.Menu.Menus.EN_MENU) |
+| Icon | MethodDeclaration | L588–593 | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) |
 
 ## 멤버별 상세 계약·호출·처리 해설
 
 ### PropertyDeclaration `OperationAllowed` · L13–13
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L13-L13)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -249,7 +247,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_OperationAllowed` · L13–13
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L13-L13)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -264,7 +262,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_OperationAllowed` · L13–13
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L13-L13)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -285,7 +283,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `CheckOperationAlarm` · L15–15
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L15-L15)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -304,21 +302,21 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L15-L15) | CheckOperationAlarm | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3128–3128](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3128-L3128) | CheckOperationAlarm | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3167–3167](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3167-L3167) | CheckOperationAlarm | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4110–4110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4110-L4110) | CheckOperationAlarm | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4162–4162](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4162-L4162) | CheckOperationAlarm | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:1281–1281](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuManual.cs#L1281-L1281) | CheckOperationAlarm | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3479–3479](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuManual.cs#L3479-L3479) | CheckOperationAlarm | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3558–3558](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuManual.cs#L3558-L3558) | CheckOperationAlarm | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L74-L74) | CheckOperationAlarm | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L153-L153) | CheckOperationAlarm | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L231-L231) | CheckOperationAlarm | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2539–2539](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L2539-L2539) | CheckOperationAlarm | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3848–3848](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L3848-L3848) | CheckOperationAlarm | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4221–4221](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L4221-L4221) | CheckOperationAlarm | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4469–4469](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L4469-L4469) | CheckOperationAlarm | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs#L15-L15) | CheckOperationAlarm | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3128–3128](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3128-L3128) | CheckOperationAlarm | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3167–3167](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3167-L3167) | CheckOperationAlarm | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4110–4110](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4110-L4110) | CheckOperationAlarm | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4162–4162](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4162-L4162) | CheckOperationAlarm | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:1281–1281](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuManual.cs#L1281-L1281) | CheckOperationAlarm | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3479–3479](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuManual.cs#L3479-L3479) | CheckOperationAlarm | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3558–3558](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuManual.cs#L3558-L3558) | CheckOperationAlarm | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L74-L74) | CheckOperationAlarm | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L153-L153) | CheckOperationAlarm | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L252-L252) | CheckOperationAlarm | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2539–2539](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L2539-L2539) | CheckOperationAlarm | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3848–3848](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L3848-L3848) | CheckOperationAlarm | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4221–4221](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L4221-L4221) | CheckOperationAlarm | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4469–4469](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L4469-L4469) | CheckOperationAlarm | False |
 
 호출하는 대상과 해석 범위:
 
@@ -336,7 +334,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `StopForHeavyAlarm` · L16–16
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L16-L16)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -349,13 +347,13 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:3108–3108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CRootView.cs#L3108-L3108) | menu.StopForHeavyAlarm | True |
+| [Drilling.UI/CRootView.cs:3038–3038](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CRootView.cs#L3038-L3038) | menu.StopForHeavyAlarm | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### PropertyDeclaration `Menu` · L17–17
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L17-L17)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -370,7 +368,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Menu` · L17–17
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L17-L17)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -385,7 +383,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `Build` · L19–19
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L19-L19)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -404,13 +402,13 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:584–584](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CRootView.cs#L584-L584) | menu.Build | False |
+| [Drilling.UI/CRootView.cs:584–584](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CRootView.cs#L584-L584) | menu.Build | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `OnActivated` · L20–22
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:20–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L20-L22)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:20–22](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L20-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -423,14 +421,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CRootView.cs#L258-L258) | _menus[_selectedMenu.Menu].OnActivated | True |
-| [Drilling.UI/CRootView.cs:367–367](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CRootView.cs#L367-L367) | selectedMenuViewModel.OnActivated | True |
+| [Drilling.UI/CRootView.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CRootView.cs#L258-L258) | _menus[_selectedMenu.Menu].OnActivated | True |
+| [Drilling.UI/CRootView.cs:367–367](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CRootView.cs#L367-L367) | selectedMenuViewModel.OnActivated | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `OnDeactivated` · L24–26
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:24–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L24-L26)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:24–26](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L24-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -443,13 +441,13 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:362–362](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CRootView.cs#L362-L362) | previousMenuViewModel.OnDeactivated | True |
+| [Drilling.UI/CRootView.cs:362–362](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CRootView.cs#L362-L362) | previousMenuViewModel.OnDeactivated | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### EnumMemberDeclaration `Main` · L31–31
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L31-L31)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -464,7 +462,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Manual` · L32–32
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L32-L32)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -479,7 +477,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Recipe` · L33–33
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L33-L33)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L33-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -494,7 +492,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Setting` · L34–34
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L34-L34)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -509,7 +507,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Alarm` · L35–35
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L35-L35)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L35-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -524,7 +522,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Monitor` · L36–36
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L36-L36)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L36-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -539,7 +537,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Review` · L37–37
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L37-L37)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L37-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -554,7 +552,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Correction` · L38–38
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L38-L38)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -569,7 +567,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Pm` · L39–39
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L39-L39)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -584,7 +582,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EnumMemberDeclaration `Exit` · L40–40
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L40-L40)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L40-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -599,7 +597,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ValueBrush` · L45–51
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:45–51](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L45-L51)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:45–51](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L45-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -614,7 +612,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_ValueBrush` · L47–50
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:47–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L47-L50)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:47–50](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L47-L50)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -645,7 +643,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `StateBrush` · L53–59
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:53–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L53-L59)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:53–59](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L53-L59)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -660,7 +658,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_StateBrush` · L55–58
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:55–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L55-L58)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:55–58](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L55-L58)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -688,7 +686,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightPrimaryText` · L64–64
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L64-L64)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L64-L64)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -716,7 +714,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightRecipe` · L65–65
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L65-L65)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L65-L65)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -744,7 +742,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightOnline` · L66–66
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L66-L66)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L66-L66)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -772,7 +770,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightSimul` · L67–67
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L67-L67)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L67-L67)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -800,7 +798,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightOffline` · L68–68
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L68-L68)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L68-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -828,7 +826,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightWait` · L69–69
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L69-L69)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L69-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -856,7 +854,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightActive` · L70–70
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L70-L70)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L70-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -884,7 +882,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightMuted` · L71–71
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L71-L71)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L71-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -912,7 +910,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightCommandBlue` · L72–72
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L72-L72)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L72-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -940,7 +938,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightCommandBlueBorder` · L73–73
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L73-L73)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L73-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -968,7 +966,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightCommandGreen` · L74–74
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L74-L74)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L74-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -996,7 +994,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightCommandGreenBorder` · L75–75
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L75-L75)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1024,7 +1022,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightCommandRed` · L76–76
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L76-L76)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1052,7 +1050,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightCommandRedBorder` · L77–77
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L77-L77)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1080,7 +1078,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightCommandDark` · L78–78
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L78-L78)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1108,7 +1106,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightCommandDarkBorder` · L79–79
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L79-L79)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1136,7 +1134,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightCardBackground` · L80–80
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L80-L80)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1164,7 +1162,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightSoftSelectedBackground` · L81–81
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L81-L81)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1192,7 +1190,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightMaskBackground` · L82–82
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L82-L82)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1220,7 +1218,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LightChessBackground` · L83–83
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L83-L83)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L83-L83)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1248,7 +1246,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkPrimaryText` · L84–84
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L84-L84)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L84-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1276,7 +1274,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkRecipe` · L85–85
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L85-L85)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L85-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1304,7 +1302,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkOnline` · L86–86
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L86-L86)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L86-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1332,7 +1330,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkSimul` · L87–87
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L87-L87)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1360,7 +1358,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkOffline` · L88–88
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L88-L88)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L88-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1388,7 +1386,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkWait` · L89–89
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L89-L89)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L89-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1416,7 +1414,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkActive` · L90–90
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L90-L90)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L90-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1444,7 +1442,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkMuted` · L91–91
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L91-L91)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1472,7 +1470,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkCommandBlue` · L92–92
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L92-L92)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1500,7 +1498,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkCommandBlueBorder` · L93–93
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L93-L93)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1528,7 +1526,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkCommandGreen` · L94–94
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L94-L94)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1556,7 +1554,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkCommandGreenBorder` · L95–95
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L95-L95)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L95-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1584,7 +1582,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkCommandRed` · L96–96
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L96-L96)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L96-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1612,7 +1610,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkCommandRedBorder` · L97–97
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L97-L97)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L97-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1640,7 +1638,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkCommandDark` · L98–98
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L98-L98)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L98-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1668,7 +1666,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkCommandDarkBorder` · L99–99
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L99-L99)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L99-L99)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1696,7 +1694,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkCardBackground` · L100–100
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L100-L100)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L100-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1724,7 +1722,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkSoftSelectedBackground` · L101–101
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L101-L101)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L101-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1752,7 +1750,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkMaskBackground` · L102–102
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L102-L102)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L102-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1780,7 +1778,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DarkChessBackground` · L103–103
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L103-L103)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L103-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1808,7 +1806,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `PrimaryText` · L104–110
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:104–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L104-L110)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:104–110](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L104-L110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1823,7 +1821,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_PrimaryText` · L106–109
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:106–109](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L106-L109)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:106–109](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L106-L109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1851,7 +1849,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Recipe` · L112–118
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:112–118](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L112-L118)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:112–118](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L112-L118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1866,7 +1864,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Recipe` · L114–117
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:114–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L114-L117)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:114–117](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L114-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1894,7 +1892,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Online` · L120–126
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:120–126](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L120-L126)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:120–126](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L120-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1909,7 +1907,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Online` · L122–125
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:122–125](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L122-L125)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:122–125](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L122-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1937,7 +1935,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Simul` · L128–134
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:128–134](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L128-L134)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:128–134](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L128-L134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1952,7 +1950,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Simul` · L130–133
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:130–133](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L130-L133)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:130–133](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L130-L133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1980,7 +1978,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Offline` · L136–142
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:136–142](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L136-L142)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:136–142](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L136-L142)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1995,7 +1993,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Offline` · L138–141
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:138–141](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L138-L141)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:138–141](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L138-L141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2023,7 +2021,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Wait` · L144–150
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:144–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L144-L150)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:144–150](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L144-L150)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2038,7 +2036,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Wait` · L146–149
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:146–149](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L146-L149)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:146–149](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L146-L149)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2066,7 +2064,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Active` · L152–158
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:152–158](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L152-L158)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:152–158](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L152-L158)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2081,7 +2079,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Active` · L154–157
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:154–157](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L154-L157)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:154–157](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L154-L157)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2109,7 +2107,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Muted` · L160–166
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:160–166](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L160-L166)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:160–166](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L160-L166)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2124,7 +2122,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Muted` · L162–165
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:162–165](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L162-L165)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:162–165](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L162-L165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2152,7 +2150,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `CommandBlue` · L168–174
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:168–174](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L168-L174)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:168–174](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L168-L174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2167,7 +2165,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_CommandBlue` · L170–173
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:170–173](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L170-L173)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:170–173](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L170-L173)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2195,7 +2193,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `CommandBlueBorder` · L176–182
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:176–182](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L176-L182)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:176–182](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L176-L182)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2210,7 +2208,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_CommandBlueBorder` · L178–181
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:178–181](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L178-L181)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:178–181](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L178-L181)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2238,7 +2236,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `CommandGreen` · L184–190
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:184–190](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L184-L190)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:184–190](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L184-L190)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2253,7 +2251,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_CommandGreen` · L186–189
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:186–189](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L186-L189)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:186–189](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L186-L189)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2281,7 +2279,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `CommandGreenBorder` · L192–198
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:192–198](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L192-L198)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:192–198](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L192-L198)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2296,7 +2294,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_CommandGreenBorder` · L194–197
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:194–197](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L194-L197)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:194–197](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L194-L197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2324,7 +2322,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `CommandRed` · L200–206
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:200–206](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L200-L206)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:200–206](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L200-L206)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2339,7 +2337,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_CommandRed` · L202–205
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:202–205](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L202-L205)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:202–205](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L202-L205)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2367,7 +2365,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `CommandRedBorder` · L208–214
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:208–214](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L208-L214)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:208–214](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L208-L214)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2382,7 +2380,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_CommandRedBorder` · L210–213
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:210–213](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L210-L213)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:210–213](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L210-L213)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2410,7 +2408,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `CommandDark` · L216–222
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:216–222](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L216-L222)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:216–222](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L216-L222)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2425,7 +2423,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_CommandDark` · L218–221
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:218–221](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L218-L221)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:218–221](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L218-L221)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2453,7 +2451,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `CommandDarkBorder` · L224–230
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:224–230](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L224-L230)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:224–230](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L224-L230)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2468,7 +2466,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_CommandDarkBorder` · L226–229
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:226–229](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L226-L229)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:226–229](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L226-L229)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2496,7 +2494,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `CardBackground` · L232–238
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:232–238](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L232-L238)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:232–238](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L232-L238)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2511,7 +2509,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_CardBackground` · L234–237
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:234–237](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L234-L237)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:234–237](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L234-L237)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2539,7 +2537,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `SoftSelectedBackground` · L240–246
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:240–246](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L240-L246)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:240–246](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L240-L246)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2554,7 +2552,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_SoftSelectedBackground` · L242–245
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:242–245](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L242-L245)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:242–245](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L242-L245)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2582,7 +2580,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `MaskBackground` · L248–254
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:248–254](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L248-L254)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:248–254](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L248-L254)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2597,7 +2595,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_MaskBackground` · L250–253
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:250–253](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L250-L253)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:250–253](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L250-L253)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2625,7 +2623,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ChessBackground` · L256–262
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:256–262](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L256-L262)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:256–262](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L256-L262)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2640,7 +2638,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_ChessBackground` · L258–261
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:258–261](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L258-L261)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:258–261](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L258-L261)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2668,7 +2666,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `SoftSelectedText` · L264–270
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:264–270](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L264-L270)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:264–270](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L264-L270)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2683,7 +2681,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_SoftSelectedText` · L266–269
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:266–269](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L266-L269)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:266–269](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L266-L269)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2705,7 +2703,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `IsLightTheme` · L272–278
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:272–278](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L272-L278)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:272–278](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L272-L278)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2720,7 +2718,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_IsLightTheme` · L274–277
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:274–277](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L274-L277)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:274–277](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L274-L277)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2741,7 +2739,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `ForHeaderState` · L280–292
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:280–292](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L280-L292)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:280–292](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L280-L292)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2760,10 +2758,10 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:357–357](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L357-L357) | CStatusBrush.ForHeaderState | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:373–373](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L373-L373) | CStatusBrush.ForHeaderState | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:381–381](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L381-L381) | CStatusBrush.ForHeaderState | False |
-| [Drilling.UI/Popup/CInterfaceStatusDialog.xaml.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CInterfaceStatusDialog.xaml.cs#L49-L49) | CStatusBrush.ForHeaderState | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L366-L366) | CStatusBrush.ForHeaderState | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L382-L382) | CStatusBrush.ForHeaderState | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L390-L390) | CStatusBrush.ForHeaderState | False |
+| [Drilling.UI/Popup/CInterfaceStatusDialog.xaml.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CInterfaceStatusDialog.xaml.cs#L49-L49) | CStatusBrush.ForHeaderState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2792,7 +2790,7 @@ flowchart TD
 
 ### MethodDeclaration `ForDisplayState` · L294–306
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:294–306](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L294-L306)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:294–306](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L294-L306)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2811,32 +2809,32 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L49-L49) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L57-L57) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L24-L24) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:1380–1380](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1380-L1380) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:1507–1507](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1507-L1507) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:668–668](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L668-L668) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:704–704](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L704-L704) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:941–941](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L941-L941) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:942–942](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L942-L942) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs:611–611](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs#L611-L611) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:378–378](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L378-L378) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7221–7221](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7221-L7221) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7232–7232](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7232-L7232) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7240–7240](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7240-L7240) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7267–7267](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7267-L7267) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7275–7275](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7275-L7275) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7347–7347](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7347-L7347) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7379–7379](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7379-L7379) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:826–826](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMain.cs#L826-L826) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:924–924](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMain.cs#L924-L924) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:2681–2681](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMain.cs#L2681-L2681) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:2687–2687](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMain.cs#L2687-L2687) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:3586–3586](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMain.cs#L3586-L3586) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:3813–3813](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMain.cs#L3813-L3813) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:3821–3821](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMain.cs#L3821-L3821) | CStatusBrush.ForDisplayState | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5853–5853](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5853-L5853) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L49-L49) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L57-L57) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L24-L24) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:1380–1380](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1380-L1380) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:1507–1507](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1507-L1507) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:668–668](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L668-L668) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:704–704](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L704-L704) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:941–941](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L941-L941) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:942–942](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L942-L942) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs:611–611](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs#L611-L611) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:378–378](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L378-L378) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7221–7221](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7221-L7221) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7232–7232](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7232-L7232) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7240–7240](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7240-L7240) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7267–7267](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7267-L7267) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7275–7275](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7275-L7275) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7347–7347](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7347-L7347) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7379–7379](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7379-L7379) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:826–826](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMain.cs#L826-L826) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:924–924](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMain.cs#L924-L924) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:2681–2681](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMain.cs#L2681-L2681) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:2687–2687](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMain.cs#L2687-L2687) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:3586–3586](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMain.cs#L3586-L3586) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:3813–3813](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMain.cs#L3813-L3813) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:3821–3821](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMain.cs#L3821-L3821) | CStatusBrush.ForDisplayState | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5853–5853](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5853-L5853) | CStatusBrush.ForDisplayState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2865,7 +2863,7 @@ flowchart TD
 
 ### MethodDeclaration `ForHeadStatus` · L308–318
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:308–318](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L308-L318)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:308–318](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L308-L318)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2884,7 +2882,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:8201–8201](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuManual.cs#L8201-L8201) | CStatusBrush.ForHeadStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:8201–8201](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuManual.cs#L8201-L8201) | CStatusBrush.ForHeadStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2913,7 +2911,7 @@ flowchart TD
 
 ### MethodDeclaration `Normalize` · L320–323
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:320–323](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L320-L323)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:320–323](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L320-L323)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2932,9 +2930,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:282–282](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L282-L282) | Normalize | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L296-L296) | Normalize | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:310–310](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L310-L310) | Normalize | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:282–282](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L282-L282) | Normalize | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L296-L296) | Normalize | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:310–310](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L310-L310) | Normalize | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2955,7 +2953,7 @@ flowchart TD
 
 ### MethodDeclaration `Pick` · L325–328
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:325–328](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L325-L328)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:325–328](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L325-L328)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2975,26 +2973,26 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L108-L108) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L116-L116) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L124-L124) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L132-L132) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L140-L140) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L148-L148) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L156-L156) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L164-L164) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L172-L172) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:180–180](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L180-L180) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L188-L188) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L196-L196) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L204-L204) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:212–212](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L212-L212) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L220-L220) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:228–228](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L228-L228) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L236-L236) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L244-L244) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L252-L252) | Pick | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L260-L260) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L108-L108) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L116-L116) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L124-L124) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L132-L132) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L140-L140) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L148-L148) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L156-L156) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L164-L164) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L172-L172) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:180–180](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L180-L180) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L188-L188) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L196-L196) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L204-L204) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:212–212](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L212-L212) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L220-L220) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:228–228](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L228-L228) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L236-L236) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L244-L244) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L252-L252) | Pick | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L260-L260) | Pick | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -3007,7 +3005,7 @@ flowchart TD
 
 ### MethodDeclaration `Frozen` · L330–335
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:330–335](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L330-L335)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:330–335](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L330-L335)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3028,100 +3026,100 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L64-L64) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L65-L65) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L66-L66) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L67-L67) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L68-L68) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L69-L69) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L70-L70) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L71-L71) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L72-L72) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L73-L73) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L74-L74) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L75-L75) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L76-L76) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L77-L77) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L78-L78) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L79-L79) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L80-L80) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L81-L81) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L82-L82) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L83-L83) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L84-L84) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L85-L85) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L86-L86) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L87-L87) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L88-L88) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L89-L89) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L90-L90) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L91-L91) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L92-L92) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L93-L93) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L94-L94) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L95-L95) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L96-L96) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L97-L97) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L98-L98) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L99-L99) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L100-L100) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L101-L101) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L102-L102) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L103-L103) | Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:357–357](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L357-L357) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:784–784](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L784-L784) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:801–801](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L801-L801) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:813–813](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L813-L813) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:846–846](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L846-L846) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:851–851](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L851-L851) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:869–869](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L869-L869) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:874–874](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L874-L874) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:884–884](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L884-L884) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4640–4640](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4640-L4640) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4848–4848](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4848-L4848) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4855–4855](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4855-L4855) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4884–4884](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4884-L4884) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4925–4925](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4925-L4925) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4991–4991](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4991-L4991) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4999–4999](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4999-L4999) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5039–5039](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5039-L5039) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5072–5072](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5072-L5072) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5105–5105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5105-L5105) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5106–5106](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5106-L5106) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5107–5107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5107-L5107) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5128–5128](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5128-L5128) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:3407–3407](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMain.cs#L3407-L3407) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:3436–3436](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMain.cs#L3436-L3436) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:3437–3437](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMain.cs#L3437-L3437) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:3438–3438](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMain.cs#L3438-L3438) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:7107–7107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L7107-L7107) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:7110–7110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L7110-L7110) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4986–4986](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L4986-L4986) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5707–5707](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5707-L5707) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5725–5725](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5725-L5725) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5726–5726](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5726-L5726) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5727–5727](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5727-L5727) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5728–5728](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5728-L5728) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5749–5749](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5749-L5749) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5749–5749](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5749-L5749) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5831–5831](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5831-L5831) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5831–5831](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5831-L5831) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5831–5831](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5831-L5831) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5838–5838](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5838-L5838) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5839–5839](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5839-L5839) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5840–5840](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5840-L5840) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5841–5841](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5841-L5841) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5842–5842](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5842-L5842) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5843–5843](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5843-L5843) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5924–5924](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5924-L5924) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5925–5925](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5925-L5925) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5925–5925](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L5925-L5925) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:623–623](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L623-L623) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:629–629](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L629-L629) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:641–641](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L641-L641) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:940–940](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L940-L940) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:958–958](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L958-L958) | CStatusBrush.Frozen | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1008–1008](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1008-L1008) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L64-L64) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L65-L65) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L66-L66) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L67-L67) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L68-L68) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L69-L69) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L70-L70) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L71-L71) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L72-L72) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L73-L73) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L74-L74) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L75-L75) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L76-L76) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L77-L77) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L78-L78) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L79-L79) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L80-L80) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L81-L81) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L82-L82) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L83-L83) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L84-L84) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L85-L85) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L86-L86) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L87-L87) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L88-L88) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L89-L89) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L90-L90) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L91-L91) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L92-L92) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L93-L93) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L94-L94) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L95-L95) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L96-L96) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L97-L97) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L98-L98) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L99-L99) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L100-L100) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L101-L101) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L102-L102) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L103-L103) | Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L366-L366) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:784–784](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L784-L784) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:801–801](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L801-L801) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:813–813](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L813-L813) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:846–846](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L846-L846) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:851–851](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L851-L851) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:869–869](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L869-L869) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:874–874](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L874-L874) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:884–884](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L884-L884) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4640–4640](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4640-L4640) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4848–4848](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4848-L4848) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4855–4855](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4855-L4855) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4884–4884](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4884-L4884) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4925–4925](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4925-L4925) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4991–4991](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4991-L4991) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4999–4999](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4999-L4999) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5039–5039](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5039-L5039) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5072–5072](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5072-L5072) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5105–5105](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5105-L5105) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5106–5106](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5106-L5106) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5107–5107](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5107-L5107) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5128–5128](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5128-L5128) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:3407–3407](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMain.cs#L3407-L3407) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:3436–3436](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMain.cs#L3436-L3436) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:3437–3437](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMain.cs#L3437-L3437) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:3438–3438](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMain.cs#L3438-L3438) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:7107–7107](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L7107-L7107) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:7110–7110](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L7110-L7110) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4986–4986](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L4986-L4986) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5707–5707](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5707-L5707) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5725–5725](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5725-L5725) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5726–5726](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5726-L5726) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5727–5727](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5727-L5727) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5728–5728](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5728-L5728) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5749–5749](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5749-L5749) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5749–5749](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5749-L5749) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5831–5831](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5831-L5831) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5831–5831](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5831-L5831) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5831–5831](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5831-L5831) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5838–5838](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5838-L5838) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5839–5839](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5839-L5839) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5840–5840](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5840-L5840) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5841–5841](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5841-L5841) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5842–5842](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5842-L5842) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5843–5843](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5843-L5843) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5924–5924](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5924-L5924) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5925–5925](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5925-L5925) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5925–5925](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L5925-L5925) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:623–623](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L623-L623) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:629–629](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L629-L629) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:641–641](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L641-L641) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:940–940](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L940-L940) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:958–958](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L958-L958) | CStatusBrush.Frozen | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1008–1008](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1008-L1008) | CStatusBrush.Frozen | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3144,9 +3142,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `DisplayValue` · L351–352
+### PropertyDeclaration `DisplayValue` · L346–346
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:351–352](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L351-L352)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:346–346](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L346-L346)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3157,26 +3155,86 @@ flowchart TD
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### PropertyDeclaration `HasClientConnectionText` · L347–347
+
+[Drilling.UI/Menu/Menus/CMenuBase.cs:347–347](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L347-L347)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | bool Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.HasClientConnectionText |
+| 접근/수식자 | Public / public |
+| 반환/값 타입 | bool |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:10028:RecordDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### MethodDeclaration `FromInterfaces` · L349–361
+
+[Drilling.UI/Menu/Menus/CMenuBase.cs:349–361](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L349-L361)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.FromInterfaces(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>, Drilling.UI.Menu.CButtonCommand?) |
+| 접근/수식자 | Public / public, static |
+| 반환/값 타입 | Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:10028:RecordDeclaration |
+
+입력 계약:
+
+| 이름 | 타입 | 전달 | 선택/기본값 |
+| --- | --- | --- | --- |
+| name | string | None | False /  |
+| statuses | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> | None | False /  |
+| open | Drilling.UI.Menu.CButtonCommand? | None | True / null |
+
+정적 호출자로 확인된 위치:
+
+| 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
+| --- | --- | --- |
+| [Drilling.UI/CRootView.cs:2829–2830](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CRootView.cs#L2829-L2830) | ST_HEADER_STATUS_ITEM.FromInterfaces | False |
+
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 351 | Name.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 352 | Value.Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
+| 352 | statuses.Any | resolved | bool System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.Any<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>(System.Func<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS, bool>) |
+| 354 | statuses.Any | resolved | bool System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.Any<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>(System.Func<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS, bool>) |
+| 356 | statuses.Where(status => status.InterfaceType == EN_INTERFACE_TYPE.SocketServer).ToArray | resolved | Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS[] System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.ToArray<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>() |
+| 356 | statuses.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.Where<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>(System.Func<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS, bool>) |
+| 357 | servers.All | resolved | bool System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.All<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>(System.Func<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS, bool>) |
+| 360 | new | resolved | Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.ST_HEADER_STATUS_ITEM(string, string, string, Drilling.UI.Menu.CButtonCommand?, string) · Drilling.UI/Menu/Menus/CMenuBase.cs:338 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 351 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Name.Equals("VISION", StringComparison.OrdinalIgnoreCase) |
-| 351 | conditional-expression | 조건에 따라 결과식을 선택합니다: Name.Equals("VISION", StringComparison.OrdinalIgnoreCase) ? Value.Replace(" (", "\n(", StringComparison.Ordinal) : Value |
-| 352 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Value.Replace(" (", "\n(", StringComparison.Ordinal) |
+| 352 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: statuses.Any(status => status.ConnectionState == EN_COMM_STATE.Offline) |
+| 352 | conditional-expression | 조건에 따라 결과식을 선택합니다: statuses.Count == 0 &#124;&#124; statuses.Any(status => status.ConnectionState == EN_COMM_STATE.Offline) ? "OFFLINE" : statuses.Any(status => status.IsSimulation &#124;&#124; status.ConnectionState == EN_COMM_STATE.Simulation) ? "SIMULATION" : "ONLIN |
+| 352 | local-declaration | 지역 변수를 선언합니다: var state = statuses.Count == 0 &#124;&#124; statuses.Any(status => status.ConnectionState == EN_COMM_STATE.Offline) ? "OFFLINE" : statuses.Any(status => status.IsSimulation &#124;&#124; status.ConnectionState == EN_COMM_STATE.Simulation) ? "SIMULATI |
+| 352 | variable-initializer | 변수의 초기값을 지정합니다: state = statuses.Count == 0 &#124;&#124; statuses.Any(status => status.ConnectionState == EN_COMM_STATE.Offline) ? "OFFLINE" : statuses.Any(status => status.IsSimulation &#124;&#124; status.ConnectionState == EN_COMM_STATE.Simulation) ? "SIMULATION"  |
+| 354 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: statuses.Any(status => status.IsSimulation &#124;&#124; status.ConnectionState == EN_COMM_STATE.Simulation) |
+| 354 | conditional-expression | 조건에 따라 결과식을 선택합니다: statuses.Any(status => status.IsSimulation &#124;&#124; status.ConnectionState == EN_COMM_STATE.Simulation) ? "SIMULATION" : "ONLINE" |
+| 356 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: statuses.Where(status => status.InterfaceType == EN_INTERFACE_TYPE.SocketServer).ToArray() |
+| 356 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: statuses.Where(status => status.InterfaceType == EN_INTERFACE_TYPE.SocketServer) |
+| 356 | local-declaration | 지역 변수를 선언합니다: var servers = statuses.Where(status => status.InterfaceType == EN_INTERFACE_TYPE.SocketServer).ToArray(); |
+| 356 | variable-initializer | 변수의 초기값을 지정합니다: servers = statuses.Where(status => status.InterfaceType == EN_INTERFACE_TYPE.SocketServer).ToArray() |
+| 357 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: servers.All(status => !status.IsSimulation && status.ConnectionState == EN_COMM_STATE.Online && status.IsClientConnected == true) |
+| 357 | conditional-expression | 조건에 따라 결과식을 선택합니다: servers.Length == 0 ? "" : servers.All(status => !status.IsSimulation && status.ConnectionState == EN_COMM_STATE.Online && status.IsClientConnected == true) ? "CONNECT" : "NOT CONNECT" |
+| 357 | conditional-expression | 조건에 따라 결과식을 선택합니다: servers.All(status => !status.IsSimulation && status.ConnectionState == EN_COMM_STATE.Online && status.IsClientConnected == true) ? "CONNECT" : "NOT CONNECT" |
+| 357 | local-declaration | 지역 변수를 선언합니다: var peer = servers.Length == 0 ? "" : servers.All(status => !status.IsSimulation && status.ConnectionState == EN_COMM_STATE.Online && status.IsClientConnected == true) ? "CONNECT" : "NOT CONNECT"; |
+| 357 | variable-initializer | 변수의 초기값을 지정합니다: peer = servers.Length == 0 ? "" : servers.All(status => !status.IsSimulation && status.ConnectionState == EN_COMM_STATE.Online && status.IsClientConnected == true) ? "CONNECT" : "NOT CONNECT" |
+| 360 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(name, state, state, open, peer) |
+| 360 | return | 호출자에게 값 또는 제어를 반환합니다: return new(name, state, state, open, peer); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `CardBrush` · L353–359
+### PropertyDeclaration `CardBrush` · L362–368
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:353–359](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L353-L359)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:362–368](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L362-L368)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3189,9 +3247,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_CardBrush` · L355–358
+### GetAccessorDeclaration `get_CardBrush` · L364–367
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:355–358](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L355-L358)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:364–367](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L364-L367)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3206,25 +3264,25 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 357 | Name.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 357 | CStatusBrush.Frozen | resolved | SolidColorBrush Drilling.UI.Menu.Menus.CStatusBrush.Frozen(byte, byte, byte) · Drilling.UI/Menu/Menus/CMenuBase.cs:330 |
-| 357 | CStatusBrush.ForHeaderState | resolved | Brush Drilling.UI.Menu.Menus.CStatusBrush.ForHeaderState(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:280 |
+| 366 | Name.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 366 | CStatusBrush.Frozen | resolved | SolidColorBrush Drilling.UI.Menu.Menus.CStatusBrush.Frozen(byte, byte, byte) · Drilling.UI/Menu/Menus/CMenuBase.cs:330 |
+| 366 | CStatusBrush.ForHeaderState | resolved | Brush Drilling.UI.Menu.Menus.CStatusBrush.ForHeaderState(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:280 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 357 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Name.Equals("RECIPE", StringComparison.OrdinalIgnoreCase) |
-| 357 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CStatusBrush.Frozen(0xFF, 0xFF, 0xFF) |
-| 357 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CStatusBrush.ForHeaderState(State) |
-| 357 | conditional-expression | 조건에 따라 결과식을 선택합니다: Name.Equals("RECIPE", StringComparison.OrdinalIgnoreCase) ? CStatusBrush.Frozen(0xFF, 0xFF, 0xFF) : CStatusBrush.ForHeaderState(State) |
-| 357 | return | 호출자에게 값 또는 제어를 반환합니다: return Name.Equals("RECIPE", StringComparison.OrdinalIgnoreCase) ? CStatusBrush.Frozen(0xFF, 0xFF, 0xFF) : CStatusBrush.ForHeaderState(State); |
+| 366 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Name.Equals("RECIPE", StringComparison.OrdinalIgnoreCase) |
+| 366 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CStatusBrush.Frozen(0xFF, 0xFF, 0xFF) |
+| 366 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CStatusBrush.ForHeaderState(State) |
+| 366 | conditional-expression | 조건에 따라 결과식을 선택합니다: Name.Equals("RECIPE", StringComparison.OrdinalIgnoreCase) ? CStatusBrush.Frozen(0xFF, 0xFF, 0xFF) : CStatusBrush.ForHeaderState(State) |
+| 366 | return | 호출자에게 값 또는 제어를 반환합니다: return Name.Equals("RECIPE", StringComparison.OrdinalIgnoreCase) ? CStatusBrush.Frozen(0xFF, 0xFF, 0xFF) : CStatusBrush.ForHeaderState(State); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `CardTextBrush` · L361–367
+### PropertyDeclaration `CardTextBrush` · L370–376
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:361–367](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L361-L367)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:370–376](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L370-L376)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3237,9 +3295,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_CardTextBrush` · L363–366
+### GetAccessorDeclaration `get_CardTextBrush` · L372–375
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:363–366](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L363-L366)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:372–375](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L372-L375)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3254,21 +3312,21 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 365 | Name.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 374 | Name.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 365 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Name.Equals("RECIPE", StringComparison.OrdinalIgnoreCase) |
-| 365 | conditional-expression | 조건에 따라 결과식을 선택합니다: Name.Equals("RECIPE", StringComparison.OrdinalIgnoreCase) ? CStatusBrush.PrimaryText : Brushes.White |
-| 365 | return | 호출자에게 값 또는 제어를 반환합니다: return Name.Equals("RECIPE", StringComparison.OrdinalIgnoreCase) ? CStatusBrush.PrimaryText : Brushes.White; |
+| 374 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Name.Equals("RECIPE", StringComparison.OrdinalIgnoreCase) |
+| 374 | conditional-expression | 조건에 따라 결과식을 선택합니다: Name.Equals("RECIPE", StringComparison.OrdinalIgnoreCase) ? CStatusBrush.PrimaryText : Brushes.White |
+| 374 | return | 호출자에게 값 또는 제어를 반환합니다: return Name.Equals("RECIPE", StringComparison.OrdinalIgnoreCase) ? CStatusBrush.PrimaryText : Brushes.White; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `AccentBrush` · L369–375
+### PropertyDeclaration `AccentBrush` · L378–384
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:369–375](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L369-L375)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:378–384](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L378-L384)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3281,9 +3339,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_AccentBrush` · L371–374
+### GetAccessorDeclaration `get_AccentBrush` · L380–383
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:371–374](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L371-L374)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:380–383](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L380-L383)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3298,20 +3356,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 373 | CStatusBrush.ForHeaderState | resolved | Brush Drilling.UI.Menu.Menus.CStatusBrush.ForHeaderState(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:280 |
+| 382 | CStatusBrush.ForHeaderState | resolved | Brush Drilling.UI.Menu.Menus.CStatusBrush.ForHeaderState(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:280 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 373 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CStatusBrush.ForHeaderState(State) |
-| 373 | return | 호출자에게 값 또는 제어를 반환합니다: return CStatusBrush.ForHeaderState(State); |
+| 382 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CStatusBrush.ForHeaderState(State) |
+| 382 | return | 호출자에게 값 또는 제어를 반환합니다: return CStatusBrush.ForHeaderState(State); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ValueBrush` · L377–383
+### PropertyDeclaration `ValueBrush` · L386–392
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:377–383](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L377-L383)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:386–392](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L386-L392)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3324,9 +3382,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ValueBrush` · L379–382
+### GetAccessorDeclaration `get_ValueBrush` · L388–391
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:379–382](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L379-L382)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:388–391](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L388-L391)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3341,92 +3399,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 381 | CStatusBrush.ForHeaderState | resolved | Brush Drilling.UI.Menu.Menus.CStatusBrush.ForHeaderState(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:280 |
+| 390 | CStatusBrush.ForHeaderState | resolved | Brush Drilling.UI.Menu.Menus.CStatusBrush.ForHeaderState(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:280 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 381 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CStatusBrush.ForHeaderState(State) |
-| 381 | return | 호출자에게 값 또는 제어를 반환합니다: return CStatusBrush.ForHeaderState(State); |
+| 390 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CStatusBrush.ForHeaderState(State) |
+| 390 | return | 호출자에게 값 또는 제어를 반환합니다: return CStatusBrush.ForHeaderState(State); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Previous` · L385–391
+### PropertyDeclaration `Open` · L394–400
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:385–391](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L385-L391)
-
-| 항목 | 실제 추출 값 |
-| --- | --- |
-| 서명 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.Previous |
-| 접근/수식자 | Public / public |
-| 반환/값 타입 | Drilling.UI.Menu.CButtonCommand |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:10028:RecordDeclaration |
-
-현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
-
-변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
-
-### GetAccessorDeclaration `get_Previous` · L387–390
-
-[Drilling.UI/Menu/Menus/CMenuBase.cs:387–390](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L387-L390)
-
-| 항목 | 실제 추출 값 |
-| --- | --- |
-| 서명 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.Previous.get |
-| 접근/수식자 | Public / get |
-| 반환/값 타입 | Drilling.UI.Menu.CButtonCommand |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:10028:RecordDeclaration |
-
-현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
-
-본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
-
-| 원본 행 | 종류 | 주석 해설 |
-| --- | --- | --- |
-| 389 | return | 호출자에게 값 또는 제어를 반환합니다: return PreviousCommand ?? CButtonCommand.NoOp; |
-
-변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
-
-### PropertyDeclaration `Next` · L393–399
-
-[Drilling.UI/Menu/Menus/CMenuBase.cs:393–399](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L393-L399)
-
-| 항목 | 실제 추출 값 |
-| --- | --- |
-| 서명 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.Next |
-| 접근/수식자 | Public / public |
-| 반환/값 타입 | Drilling.UI.Menu.CButtonCommand |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:10028:RecordDeclaration |
-
-현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
-
-변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
-
-### GetAccessorDeclaration `get_Next` · L395–398
-
-[Drilling.UI/Menu/Menus/CMenuBase.cs:395–398](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L395-L398)
-
-| 항목 | 실제 추출 값 |
-| --- | --- |
-| 서명 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM.Next.get |
-| 접근/수식자 | Public / get |
-| 반환/값 타입 | Drilling.UI.Menu.CButtonCommand |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:10028:RecordDeclaration |
-
-현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
-
-본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
-
-| 원본 행 | 종류 | 주석 해설 |
-| --- | --- | --- |
-| 397 | return | 호출자에게 값 또는 제어를 반환합니다: return NextCommand ?? CButtonCommand.NoOp; |
-
-변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
-
-### PropertyDeclaration `Open` · L401–407
-
-[Drilling.UI/Menu/Menus/CMenuBase.cs:401–407](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L401-L407)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:394–400](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L394-L400)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3439,9 +3425,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Open` · L403–406
+### GetAccessorDeclaration `get_Open` · L396–399
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:403–406](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L403-L406)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:396–399](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L396-L399)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3456,485 +3442,485 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 405 | return | 호출자에게 값 또는 제어를 반환합니다: return OpenCommand ?? CButtonCommand.NoOp; |
+| 398 | return | 호출자에게 값 또는 제어를 반환합니다: return OpenCommand ?? CButtonCommand.NoOp; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Menu` · L429–429
+### PropertyDeclaration `Menu` · L422–422
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L429-L429)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:422–422](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L422-L422)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.EN_MENU Drilling.UI.Menu.Menus.CScreenViewModel.Menu |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.EN_MENU |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Menu` · L429–429
+### GetAccessorDeclaration `get_Menu` · L422–422
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L429-L429)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:422–422](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L422-L422)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.EN_MENU Drilling.UI.Menu.Menus.CScreenViewModel.Menu.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.EN_MENU |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Title` · L430–430
+### PropertyDeclaration `Title` · L423–423
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L430-L430)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:423–423](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L423-L423)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CScreenViewModel.Title |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Title` · L430–430
+### GetAccessorDeclaration `get_Title` · L423–423
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L430-L430)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:423–423](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L423-L423)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CScreenViewModel.Title.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Subtitle` · L431–431
+### PropertyDeclaration `Subtitle` · L424–424
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L431-L431)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:424–424](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L424-L424)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CScreenViewModel.Subtitle |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Subtitle` · L431–431
+### GetAccessorDeclaration `get_Subtitle` · L424–424
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L431-L431)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:424–424](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L424-L424)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CScreenViewModel.Subtitle.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Metrics` · L432–432
+### PropertyDeclaration `Metrics` · L425–425
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L432-L432)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:425–425](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L425-L425)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> Drilling.UI.Menu.Menus.CScreenViewModel.Metrics |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Metrics` · L432–432
+### GetAccessorDeclaration `get_Metrics` · L425–425
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L432-L432)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:425–425](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L425-L425)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> Drilling.UI.Menu.Menus.CScreenViewModel.Metrics.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_DISPLAY_ITEM> |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Sections` · L433–433
+### PropertyDeclaration `Sections` · L426–426
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:433–433](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L433-L433)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:426–426](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L426-L426)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION> Drilling.UI.Menu.Menus.CScreenViewModel.Sections |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION> |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Sections` · L433–433
+### GetAccessorDeclaration `get_Sections` · L426–426
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:433–433](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L433-L433)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:426–426](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L426-L426)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION> Drilling.UI.Menu.Menus.CScreenViewModel.Sections.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_SCREEN_SECTION> |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ShowCycleControls` · L434–434
+### PropertyDeclaration `ShowCycleControls` · L427–427
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:434–434](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L434-L434)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L427-L427)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.ShowCycleControls |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ShowCycleControls` · L434–434
+### GetAccessorDeclaration `get_ShowCycleControls` · L427–427
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:434–434](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L434-L434)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L427-L427)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.ShowCycleControls.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `MainOperating` · L435–435
+### PropertyDeclaration `MainOperating` · L428–428
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:435–435](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L435-L435)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:428–428](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L428-L428)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMenuMain? Drilling.UI.Menu.Menus.CScreenViewModel.MainOperating |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMenuMain? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_MainOperating` · L435–435
+### GetAccessorDeclaration `get_MainOperating` · L428–428
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:435–435](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L435-L435)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:428–428](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L428-L428)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMenuMain? Drilling.UI.Menu.Menus.CScreenViewModel.MainOperating.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMenuMain? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Manual` · L436–436
+### PropertyDeclaration `Manual` · L429–429
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:436–436](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L436-L436)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L429-L429)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMenuManual? Drilling.UI.Menu.Menus.CScreenViewModel.Manual |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMenuManual? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Manual` · L436–436
+### GetAccessorDeclaration `get_Manual` · L429–429
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:436–436](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L436-L436)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L429-L429)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMenuManual? Drilling.UI.Menu.Menus.CScreenViewModel.Manual.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMenuManual? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Recipe` · L437–437
+### PropertyDeclaration `Recipe` · L430–430
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:437–437](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L437-L437)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L430-L430)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMenuRecipe? Drilling.UI.Menu.Menus.CScreenViewModel.Recipe |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMenuRecipe? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Recipe` · L437–437
+### GetAccessorDeclaration `get_Recipe` · L430–430
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:437–437](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L437-L437)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L430-L430)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMenuRecipe? Drilling.UI.Menu.Menus.CScreenViewModel.Recipe.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMenuRecipe? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Setting` · L438–438
+### PropertyDeclaration `Setting` · L431–431
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:438–438](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L438-L438)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L431-L431)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMenuSetting? Drilling.UI.Menu.Menus.CScreenViewModel.Setting |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMenuSetting? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Setting` · L438–438
+### GetAccessorDeclaration `get_Setting` · L431–431
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:438–438](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L438-L438)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L431-L431)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMenuSetting? Drilling.UI.Menu.Menus.CScreenViewModel.Setting.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMenuSetting? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Alarm` · L439–439
+### PropertyDeclaration `Alarm` · L432–432
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:439–439](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L439-L439)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L432-L432)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMenuAlarm? Drilling.UI.Menu.Menus.CScreenViewModel.Alarm |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMenuAlarm? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Alarm` · L439–439
+### GetAccessorDeclaration `get_Alarm` · L432–432
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:439–439](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L439-L439)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L432-L432)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMenuAlarm? Drilling.UI.Menu.Menus.CScreenViewModel.Alarm.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMenuAlarm? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Monitor` · L440–440
+### PropertyDeclaration `Monitor` · L433–433
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:440–440](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L440-L440)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:433–433](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L433-L433)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Menu.Menus.CScreenViewModel.Monitor |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMenuMonitor? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Monitor` · L440–440
+### GetAccessorDeclaration `get_Monitor` · L433–433
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:440–440](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L440-L440)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:433–433](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L433-L433)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMenuMonitor? Drilling.UI.Menu.Menus.CScreenViewModel.Monitor.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMenuMonitor? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Review` · L441–441
+### PropertyDeclaration `Review` · L434–434
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:441–441](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L441-L441)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:434–434](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L434-L434)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMenuReview? Drilling.UI.Menu.Menus.CScreenViewModel.Review |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMenuReview? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Review` · L441–441
+### GetAccessorDeclaration `get_Review` · L434–434
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:441–441](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L441-L441)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:434–434](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L434-L434)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMenuReview? Drilling.UI.Menu.Menus.CScreenViewModel.Review.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMenuReview? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Correction` · L442–442
+### PropertyDeclaration `Correction` · L435–435
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:442–442](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L442-L442)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:435–435](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L435-L435)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMenuCorrection? Drilling.UI.Menu.Menus.CScreenViewModel.Correction |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMenuCorrection? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Correction` · L442–442
+### GetAccessorDeclaration `get_Correction` · L435–435
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:442–442](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L442-L442)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:435–435](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L435-L435)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMenuCorrection? Drilling.UI.Menu.Menus.CScreenViewModel.Correction.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMenuCorrection? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Pm` · L443–443
+### PropertyDeclaration `Pm` · L436–436
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:443–443](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L443-L443)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:436–436](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L436-L436)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMenuPm? Drilling.UI.Menu.Menus.CScreenViewModel.Pm |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMenuPm? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Pm` · L443–443
+### GetAccessorDeclaration `get_Pm` · L436–436
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:443–443](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L443-L443)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:436–436](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L436-L436)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMenuPm? Drilling.UI.Menu.Menus.CScreenViewModel.Pm.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMenuPm? |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsMainLayout` · L445–451
+### PropertyDeclaration `IsMainLayout` · L438–444
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:445–451](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L445-L451)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:438–444](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L438-L444)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsMainLayout |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsMainLayout` · L447–450
+### GetAccessorDeclaration `get_IsMainLayout` · L440–443
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:447–450](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L447-L450)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:440–443](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L440-L443)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsMainLayout.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -3942,35 +3928,35 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 449 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu == EN_MENU.Main; |
+| 442 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu == EN_MENU.Main; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsManualLayout` · L453–459
+### PropertyDeclaration `IsManualLayout` · L446–452
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:453–459](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L453-L459)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:446–452](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L446-L452)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsManualLayout |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsManualLayout` · L455–458
+### GetAccessorDeclaration `get_IsManualLayout` · L448–451
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:455–458](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L455-L458)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:448–451](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L448-L451)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsManualLayout.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -3978,35 +3964,35 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 457 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu == EN_MENU.Manual; |
+| 450 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu == EN_MENU.Manual; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsRecipeLayout` · L461–467
+### PropertyDeclaration `IsRecipeLayout` · L454–460
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:461–467](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L461-L467)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:454–460](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L454-L460)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsRecipeLayout |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsRecipeLayout` · L463–466
+### GetAccessorDeclaration `get_IsRecipeLayout` · L456–459
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:463–466](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L463-L466)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:456–459](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L456-L459)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsRecipeLayout.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -4014,35 +4000,35 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 465 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu == EN_MENU.Recipe; |
+| 458 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu == EN_MENU.Recipe; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsSettingLayout` · L469–475
+### PropertyDeclaration `IsSettingLayout` · L462–468
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:469–475](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L469-L475)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:462–468](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L462-L468)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsSettingLayout |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsSettingLayout` · L471–474
+### GetAccessorDeclaration `get_IsSettingLayout` · L464–467
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:471–474](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L471-L474)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:464–467](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L464-L467)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsSettingLayout.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -4050,35 +4036,35 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 473 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu == EN_MENU.Setting; |
+| 466 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu == EN_MENU.Setting; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsAlarmLayout` · L477–483
+### PropertyDeclaration `IsAlarmLayout` · L470–476
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:477–483](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L477-L483)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:470–476](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L470-L476)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsAlarmLayout |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsAlarmLayout` · L479–482
+### GetAccessorDeclaration `get_IsAlarmLayout` · L472–475
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:479–482](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L479-L482)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:472–475](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L472-L475)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsAlarmLayout.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -4086,35 +4072,35 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 481 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu == EN_MENU.Alarm; |
+| 474 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu == EN_MENU.Alarm; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsMonitorLayout` · L485–491
+### PropertyDeclaration `IsMonitorLayout` · L478–484
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:485–491](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L485-L491)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:478–484](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L478-L484)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsMonitorLayout |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsMonitorLayout` · L487–490
+### GetAccessorDeclaration `get_IsMonitorLayout` · L480–483
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:487–490](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L487-L490)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:480–483](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L480-L483)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsMonitorLayout.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -4122,35 +4108,35 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 489 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu == EN_MENU.Monitor; |
+| 482 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu == EN_MENU.Monitor; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsReviewLayout` · L493–499
+### PropertyDeclaration `IsReviewLayout` · L486–492
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:493–499](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L493-L499)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:486–492](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L486-L492)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsReviewLayout |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsReviewLayout` · L495–498
+### GetAccessorDeclaration `get_IsReviewLayout` · L488–491
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:495–498](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L495-L498)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:488–491](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L488-L491)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsReviewLayout.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -4158,35 +4144,35 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 497 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu == EN_MENU.Review; |
+| 490 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu == EN_MENU.Review; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsCorrectionLayout` · L501–507
+### PropertyDeclaration `IsCorrectionLayout` · L494–500
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:501–507](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L501-L507)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:494–500](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L494-L500)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsCorrectionLayout |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsCorrectionLayout` · L503–506
+### GetAccessorDeclaration `get_IsCorrectionLayout` · L496–499
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:503–506](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L503-L506)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:496–499](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L496-L499)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsCorrectionLayout.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -4194,35 +4180,35 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 505 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu == EN_MENU.Correction; |
+| 498 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu == EN_MENU.Correction; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsPmLayout` · L509–515
+### PropertyDeclaration `IsPmLayout` · L502–508
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:509–515](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L509-L515)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:502–508](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L502-L508)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsPmLayout |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsPmLayout` · L511–514
+### GetAccessorDeclaration `get_IsPmLayout` · L504–507
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:511–514](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L511-L514)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:504–507](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L504-L507)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsPmLayout.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -4230,35 +4216,35 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 513 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu == EN_MENU.Pm; |
+| 506 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu == EN_MENU.Pm; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsGenericLayout` · L517–523
+### PropertyDeclaration `IsGenericLayout` · L510–516
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:517–523](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L517-L523)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:510–516](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L510-L516)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsGenericLayout |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsGenericLayout` · L519–522
+### GetAccessorDeclaration `get_IsGenericLayout` · L512–515
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:519–522](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L519-L522)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:512–515](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L512-L515)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CScreenViewModel.IsGenericLayout.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:11870:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:12155:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -4266,20 +4252,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 521 | return | 호출자에게 값 또는 제어를 반환합니다: return !IsMainLayout && !IsManualLayout && !IsRecipeLayout && !IsSettingLayout && !IsAlarmLayout && !IsMonitorLayout && !IsReviewLayout && !IsCorrectionLayout && !IsPmLayout; |
+| 514 | return | 호출자에게 값 또는 제어를 반환합니다: return !IsMainLayout && !IsManualLayout && !IsRecipeLayout && !IsSettingLayout && !IsAlarmLayout && !IsMonitorLayout && !IsReviewLayout && !IsCorrectionLayout && !IsPmLayout; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_isEnabled` · L528–528
+### FieldDeclaration `_isEnabled` · L521–521
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:528–528](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L528-L528)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:521–521](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L521-L521)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CMenuItem._isEnabled |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14659:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14944:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -4287,95 +4273,95 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 528 | variable-initializer | 변수의 초기값을 지정합니다: _isEnabled = true |
+| 521 | variable-initializer | 변수의 초기값을 지정합니다: _isEnabled = true |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Menu` · L529–529
+### PropertyDeclaration `Menu` · L522–522
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:529–529](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L529-L529)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:522–522](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L522-L522)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.EN_MENU Drilling.UI.Menu.Menus.CMenuItem.Menu |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.EN_MENU |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14659:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14944:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Menu` · L529–529
+### GetAccessorDeclaration `get_Menu` · L522–522
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:529–529](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L529-L529)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:522–522](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L522-L522)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.EN_MENU Drilling.UI.Menu.Menus.CMenuItem.Menu.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.EN_MENU |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14659:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14944:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Name` · L530–530
+### PropertyDeclaration `Name` · L523–523
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:530–530](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L530-L530)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:523–523](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L523-L523)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CMenuItem.Name |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14659:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14944:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Name` · L530–530
+### GetAccessorDeclaration `get_Name` · L523–523
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:530–530](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L530-L530)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:523–523](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L523-L523)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CMenuItem.Name.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14659:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14944:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsEnabled` · L532–543
+### PropertyDeclaration `IsEnabled` · L525–536
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:532–543](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L532-L543)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:525–536](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L525-L536)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CMenuItem.IsEnabled |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14659:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14944:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsEnabled` · L534–537
+### GetAccessorDeclaration `get_IsEnabled` · L527–530
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:534–537](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L534-L537)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:527–530](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L527-L530)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CMenuItem.IsEnabled.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14659:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14944:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -4383,20 +4369,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 536 | return | 호출자에게 값 또는 제어를 반환합니다: return _isEnabled; |
+| 529 | return | 호출자에게 값 또는 제어를 반환합니다: return _isEnabled; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### SetAccessorDeclaration `set_IsEnabled` · L539–542
+### SetAccessorDeclaration `set_IsEnabled` · L532–535
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:539–542](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L539-L542)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:532–535](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L532-L535)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMenuItem.IsEnabled.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14659:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14944:ClassDeclaration |
 
 입력 계약:
 
@@ -4410,41 +4396,41 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 541 | SetProperty | resolved | bool Drilling.UI.Menu.CBindingBase.SetProperty<bool>(ref bool, bool, string?) · Drilling.UI/Menu/CBindingBase.cs:791 |
+| 534 | SetProperty | resolved | bool Drilling.UI.Menu.CBindingBase.SetProperty<bool>(ref bool, bool, string?) · Drilling.UI/Menu/CBindingBase.cs:791 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 541 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetProperty(ref _isEnabled, value) |
+| 534 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetProperty(ref _isEnabled, value) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IconGeometry` · L545–551
+### PropertyDeclaration `IconGeometry` · L538–544
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:545–551](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L545-L551)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:538–544](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L538-L544)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Geometry Drilling.UI.Menu.Menus.CMenuItem.IconGeometry |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Geometry |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14659:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14944:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IconGeometry` · L547–550
+### GetAccessorDeclaration `get_IconGeometry` · L540–543
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:547–550](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L547-L550)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:540–543](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L540-L543)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Geometry Drilling.UI.Menu.Menus.CMenuItem.IconGeometry.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Geometry |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14659:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14944:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -4452,42 +4438,42 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 549 | CMenuIcon.Get | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Get(Drilling.UI.Menu.Menus.EN_MENU) · Drilling.UI/Menu/Menus/CMenuBase.cs:590 |
+| 542 | CMenuIcon.Get | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Get(Drilling.UI.Menu.Menus.EN_MENU) · Drilling.UI/Menu/Menus/CMenuBase.cs:583 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 549 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CMenuIcon.Get(Menu) |
-| 549 | return | 호출자에게 값 또는 제어를 반환합니다: return CMenuIcon.Get(Menu); |
+| 542 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CMenuIcon.Get(Menu) |
+| 542 | return | 호출자에게 값 또는 제어를 반환합니다: return CMenuIcon.Get(Menu); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Description` · L553–572
+### PropertyDeclaration `Description` · L546–565
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:553–572](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L553-L572)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:546–565](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L546-L565)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CMenuItem.Description |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14659:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14944:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Description` · L555–571
+### GetAccessorDeclaration `get_Description` · L548–564
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:555–571](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L555-L571)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:548–564](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L548-L564)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CMenuItem.Description.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14659:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:14944:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -4495,30 +4481,30 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 557 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu switch { EN_MENU.Main => "Auto", EN_MENU.Manual => "Manual", EN_MENU.Recipe => "Recipe", EN_MENU.Setting => "Setting", EN_MENU.Alarm => "Alarm", EN_MENU.Monitor => "Monitor", EN_MENU.Review => "Review", EN_MENU.Correct |
-| 557 | switch-expression | 값별 결과식을 선택합니다: Menu switch { EN_MENU.Main => "Auto", EN_MENU.Manual => "Manual", EN_MENU.Recipe => "Recipe", EN_MENU.Setting => "Setting", EN_MENU.Alarm => "Alarm", EN_MENU.Monitor => "Monitor", EN_MENU.Review => "Review", EN_MENU.Correction =>  |
+| 550 | return | 호출자에게 값 또는 제어를 반환합니다: return Menu switch { EN_MENU.Main => "Auto", EN_MENU.Manual => "Manual", EN_MENU.Recipe => "Recipe", EN_MENU.Setting => "Setting", EN_MENU.Alarm => "Alarm", EN_MENU.Monitor => "Monitor", EN_MENU.Review => "Review", EN_MENU.Correct |
+| 550 | switch-expression | 값별 결과식을 선택합니다: Menu switch { EN_MENU.Main => "Auto", EN_MENU.Manual => "Manual", EN_MENU.Recipe => "Recipe", EN_MENU.Setting => "Setting", EN_MENU.Alarm => "Alarm", EN_MENU.Monitor => "Monitor", EN_MENU.Review => "Review", EN_MENU.Correction =>  |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["get_Description"]
- N0["L557 switch-expression"]
+ N0["L550 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `Icons` · L577–589
+### FieldDeclaration `Icons` · L570–582
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:577–589](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L577-L589)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:570–582](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L570-L582)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Menu.Menus.EN_MENU, Geometry> Drilling.UI.Menu.Menus.CMenuIcon.Icons |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Menu.Menus.EN_MENU, Geometry> |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:15811:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:16096:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -4526,57 +4512,57 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 577 | new Dictionary<EN_MENU, Geometry> | resolved | System.Collections.Generic.Dictionary<Drilling.UI.Menu.Menus.EN_MENU, Geometry>.Dictionary() |
-| 579 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:595 |
-| 580 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:595 |
-| 581 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:595 |
-| 582 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:595 |
-| 583 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:595 |
-| 584 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:595 |
-| 585 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:595 |
-| 586 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:595 |
-| 587 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:595 |
-| 588 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:595 |
+| 570 | new Dictionary<EN_MENU, Geometry> | resolved | System.Collections.Generic.Dictionary<Drilling.UI.Menu.Menus.EN_MENU, Geometry>.Dictionary() |
+| 572 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:588 |
+| 573 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:588 |
+| 574 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:588 |
+| 575 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:588 |
+| 576 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:588 |
+| 577 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:588 |
+| 578 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:588 |
+| 579 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:588 |
+| 580 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:588 |
+| 581 | Icon | resolved | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:588 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 577 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<EN_MENU, Geometry> { [EN_MENU.Main] = Icon("M3,11 L12,4 L21,11 M5,10 V21 H10 V15 H14 V21 H19 V10"), [EN_MENU.Manual] = Icon("M7,12 V6 M10,12 V4 M13,12 V5 M16,13 V7 M7,12 L5,10 C4,9 3,10 4,12 L6,17 C7,20 9,… |
-| 577 | variable-initializer | 변수의 초기값을 지정합니다: Icons = new Dictionary<EN_MENU, Geometry> { [EN_MENU.Main] = Icon("M3,11 L12,4 L21,11 M5,10 V21 H10 V15 H14 V21 H19 V10"), [EN_MENU.Manual] = Icon("M7,12 V6 M10,12 V4 M13,12 V5 M16,13 V7 M7,12 L5,10 C4,9 3,10 4,12 L6,17 C7,20 9,22 |
-| 579 | assignment | 값을 대상에 대입합니다: [EN_MENU.Main] = Icon("M3,11 L12,4 L21,11 M5,10 V21 H10 V15 H14 V21 H19 V10") |
-| 579 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M3,11 L12,4 L21,11 M5,10 V21 H10 V15 H14 V21 H19 V10") |
-| 580 | assignment | 값을 대상에 대입합니다: [EN_MENU.Manual] = Icon("M7,12 V6 M10,12 V4 M13,12 V5 M16,13 V7 M7,12 L5,10 C4,9 3,10 4,12 L6,17 C7,20 9,22 12,22 H14 C17,22 19,19 19,16 V10") |
-| 580 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M7,12 V6 M10,12 V4 M13,12 V5 M16,13 V7 M7,12 L5,10 C4,9 3,10 4,12 L6,17 C7,20 9,22 12,22 H14 C17,22 19,19 19,16 V10") |
-| 581 | assignment | 값을 대상에 대입합니다: [EN_MENU.Recipe] = Icon("M6,4 H18 V20 H6 Z M9,8 H15 M9,12 H15 M9,16 H13") |
-| 581 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M6,4 H18 V20 H6 Z M9,8 H15 M9,12 H15 M9,16 H13") |
-| 582 | assignment | 값을 대상에 대입합니다: [EN_MENU.Setting] = Icon("M12,8 C14.2,8 16,9.8 16,12 C16,14.2 14.2,16 12,16 C9.8,16 8,14.2 8,12 C8,9.8 9.8,8 12,8 M12,2 V5 M12,19 V22 M2,12 H5 M19,12 H22 M4.9,4.9 L7,7 M17,17 L19.1,19.1 M19.1,4.9 L17,7 M7,17 L4.9,19.1") |
-| 582 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M12,8 C14.2,8 16,9.8 16,12 C16,14.2 14.2,16 12,16 C9.8,16 8,14.2 8,12 C8,9.8 9.8,8 12,8 M12,2 V5 M12,19 V22 M2,12 H5 M19,12 H22 M4.9,4.9 L7,7 M17,17 L19.1,19.1 M19.1,4.9 L17,7 M7,17 L4.9,19.1") |
-| 583 | assignment | 값을 대상에 대입합니다: [EN_MENU.Alarm] = Icon("M8,18 H16 M10,20 H14 M6,17 H18 L16,15 V10 C16,7.8 14.2,6 12,6 C9.8,6 8,7.8 8,10 V15 Z M10,6 C10,4.9 10.9,4 12,4 C13.1,4 14,4.9 14,6") |
-| 583 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M8,18 H16 M10,20 H14 M6,17 H18 L16,15 V10 C16,7.8 14.2,6 12,6 C9.8,6 8,7.8 8,10 V15 Z M10,6 C10,4.9 10.9,4 12,4 C13.1,4 14,4.9 14,6") |
-| 584 | assignment | 값을 대상에 대입합니다: [EN_MENU.Monitor] = Icon("M4,5 H20 V16 H4 Z M9,20 H15 M12,16 V20 M7,11 H10 L11.5,8 L14,14 L15,11 H17") |
-| 584 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M4,5 H20 V16 H4 Z M9,20 H15 M12,16 V20 M7,11 H10 L11.5,8 L14,14 L15,11 H17") |
-| 585 | assignment | 값을 대상에 대입합니다: [EN_MENU.Review] = Icon("M11,5 C14.3,5 17,7.7 17,11 C17,14.3 14.3,17 11,17 C7.7,17 5,14.3 5,11 C5,7.7 7.7,5 11,5 M15.5,15.5 L20,20 M11,7 V15 M7,11 H15") |
-| 585 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M11,5 C14.3,5 17,7.7 17,11 C17,14.3 14.3,17 11,17 C7.7,17 5,14.3 5,11 C5,7.7 7.7,5 11,5 M15.5,15.5 L20,20 M11,7 V15 M7,11 H15") |
-| 586 | assignment | 값을 대상에 대입합니다: [EN_MENU.Correction] = Icon("M12,4 V8 M12,16 V20 M4,12 H8 M16,12 H20 M8.5,8.5 L6,6 M15.5,15.5 L18,18 M15.5,8.5 L18,6 M8.5,15.5 L6,18 M10,10 H14 V14 H10 Z") |
-| 586 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M12,4 V8 M12,16 V20 M4,12 H8 M16,12 H20 M8.5,8.5 L6,6 M15.5,15.5 L18,18 M15.5,8.5 L18,6 M8.5,15.5 L6,18 M10,10 H14 V14 H10 Z") |
-| 587 | assignment | 값을 대상에 대입합니다: [EN_MENU.Pm] = Icon("M15,4 C17,3 19,4 20,5 L17,8 L19,10 L16,13 L14,11 L7,18 C6,19 5,19 4,18 C3,17 3,16 4,15 L11,8 L9,6 L12,3 Z") |
-| 587 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M15,4 C17,3 19,4 20,5 L17,8 L19,10 L16,13 L14,11 L7,18 C6,19 5,19 4,18 C3,17 3,16 4,15 L11,8 L9,6 L12,3 Z") |
-| 588 | assignment | 값을 대상에 대입합니다: [EN_MENU.Exit] = Icon("M10,5 H5 V19 H10 M13,8 L18,12 L13,16 M18,12 H8") |
-| 588 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M10,5 H5 V19 H10 M13,8 L18,12 L13,16 M18,12 H8") |
+| 570 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<EN_MENU, Geometry> { [EN_MENU.Main] = Icon("M3,11 L12,4 L21,11 M5,10 V21 H10 V15 H14 V21 H19 V10"), [EN_MENU.Manual] = Icon("M7,12 V6 M10,12 V4 M13,12 V5 M16,13 V7 M7,12 L5,10 C4,9 3,10 4,12 L6,17 C7,20 9,… |
+| 570 | variable-initializer | 변수의 초기값을 지정합니다: Icons = new Dictionary<EN_MENU, Geometry> { [EN_MENU.Main] = Icon("M3,11 L12,4 L21,11 M5,10 V21 H10 V15 H14 V21 H19 V10"), [EN_MENU.Manual] = Icon("M7,12 V6 M10,12 V4 M13,12 V5 M16,13 V7 M7,12 L5,10 C4,9 3,10 4,12 L6,17 C7,20 9,22 |
+| 572 | assignment | 값을 대상에 대입합니다: [EN_MENU.Main] = Icon("M3,11 L12,4 L21,11 M5,10 V21 H10 V15 H14 V21 H19 V10") |
+| 572 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M3,11 L12,4 L21,11 M5,10 V21 H10 V15 H14 V21 H19 V10") |
+| 573 | assignment | 값을 대상에 대입합니다: [EN_MENU.Manual] = Icon("M7,12 V6 M10,12 V4 M13,12 V5 M16,13 V7 M7,12 L5,10 C4,9 3,10 4,12 L6,17 C7,20 9,22 12,22 H14 C17,22 19,19 19,16 V10") |
+| 573 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M7,12 V6 M10,12 V4 M13,12 V5 M16,13 V7 M7,12 L5,10 C4,9 3,10 4,12 L6,17 C7,20 9,22 12,22 H14 C17,22 19,19 19,16 V10") |
+| 574 | assignment | 값을 대상에 대입합니다: [EN_MENU.Recipe] = Icon("M6,4 H18 V20 H6 Z M9,8 H15 M9,12 H15 M9,16 H13") |
+| 574 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M6,4 H18 V20 H6 Z M9,8 H15 M9,12 H15 M9,16 H13") |
+| 575 | assignment | 값을 대상에 대입합니다: [EN_MENU.Setting] = Icon("M12,8 C14.2,8 16,9.8 16,12 C16,14.2 14.2,16 12,16 C9.8,16 8,14.2 8,12 C8,9.8 9.8,8 12,8 M12,2 V5 M12,19 V22 M2,12 H5 M19,12 H22 M4.9,4.9 L7,7 M17,17 L19.1,19.1 M19.1,4.9 L17,7 M7,17 L4.9,19.1") |
+| 575 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M12,8 C14.2,8 16,9.8 16,12 C16,14.2 14.2,16 12,16 C9.8,16 8,14.2 8,12 C8,9.8 9.8,8 12,8 M12,2 V5 M12,19 V22 M2,12 H5 M19,12 H22 M4.9,4.9 L7,7 M17,17 L19.1,19.1 M19.1,4.9 L17,7 M7,17 L4.9,19.1") |
+| 576 | assignment | 값을 대상에 대입합니다: [EN_MENU.Alarm] = Icon("M8,18 H16 M10,20 H14 M6,17 H18 L16,15 V10 C16,7.8 14.2,6 12,6 C9.8,6 8,7.8 8,10 V15 Z M10,6 C10,4.9 10.9,4 12,4 C13.1,4 14,4.9 14,6") |
+| 576 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M8,18 H16 M10,20 H14 M6,17 H18 L16,15 V10 C16,7.8 14.2,6 12,6 C9.8,6 8,7.8 8,10 V15 Z M10,6 C10,4.9 10.9,4 12,4 C13.1,4 14,4.9 14,6") |
+| 577 | assignment | 값을 대상에 대입합니다: [EN_MENU.Monitor] = Icon("M4,5 H20 V16 H4 Z M9,20 H15 M12,16 V20 M7,11 H10 L11.5,8 L14,14 L15,11 H17") |
+| 577 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M4,5 H20 V16 H4 Z M9,20 H15 M12,16 V20 M7,11 H10 L11.5,8 L14,14 L15,11 H17") |
+| 578 | assignment | 값을 대상에 대입합니다: [EN_MENU.Review] = Icon("M11,5 C14.3,5 17,7.7 17,11 C17,14.3 14.3,17 11,17 C7.7,17 5,14.3 5,11 C5,7.7 7.7,5 11,5 M15.5,15.5 L20,20 M11,7 V15 M7,11 H15") |
+| 578 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M11,5 C14.3,5 17,7.7 17,11 C17,14.3 14.3,17 11,17 C7.7,17 5,14.3 5,11 C5,7.7 7.7,5 11,5 M15.5,15.5 L20,20 M11,7 V15 M7,11 H15") |
+| 579 | assignment | 값을 대상에 대입합니다: [EN_MENU.Correction] = Icon("M12,4 V8 M12,16 V20 M4,12 H8 M16,12 H20 M8.5,8.5 L6,6 M15.5,15.5 L18,18 M15.5,8.5 L18,6 M8.5,15.5 L6,18 M10,10 H14 V14 H10 Z") |
+| 579 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M12,4 V8 M12,16 V20 M4,12 H8 M16,12 H20 M8.5,8.5 L6,6 M15.5,15.5 L18,18 M15.5,8.5 L18,6 M8.5,15.5 L6,18 M10,10 H14 V14 H10 Z") |
+| 580 | assignment | 값을 대상에 대입합니다: [EN_MENU.Pm] = Icon("M15,4 C17,3 19,4 20,5 L17,8 L19,10 L16,13 L14,11 L7,18 C6,19 5,19 4,18 C3,17 3,16 4,15 L11,8 L9,6 L12,3 Z") |
+| 580 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M15,4 C17,3 19,4 20,5 L17,8 L19,10 L16,13 L14,11 L7,18 C6,19 5,19 4,18 C3,17 3,16 4,15 L11,8 L9,6 L12,3 Z") |
+| 581 | assignment | 값을 대상에 대입합니다: [EN_MENU.Exit] = Icon("M10,5 H5 V19 H10 M13,8 L18,12 L13,16 M18,12 H8") |
+| 581 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icon("M10,5 H5 V19 H10 M13,8 L18,12 L13,16 M18,12 H8") |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Get` · L590–593
+### MethodDeclaration `Get` · L583–586
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:590–593](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L590-L593)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:583–586](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L583-L586)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Get(Drilling.UI.Menu.Menus.EN_MENU) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Geometry |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:15811:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:16096:ClassDeclaration |
 
 입력 계약:
 
@@ -4588,34 +4574,34 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:549–549](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L549-L549) | CMenuIcon.Get | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:542–542](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L542-L542) | CMenuIcon.Get | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 592 | Icons.TryGetValue | resolved · 동적 구현 선택 가능 | bool System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Menu.Menus.EN_MENU, Geometry>.TryGetValue(Drilling.UI.Menu.Menus.EN_MENU, out Geometry) |
+| 585 | Icons.TryGetValue | resolved · 동적 구현 선택 가능 | bool System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Menu.Menus.EN_MENU, Geometry>.TryGetValue(Drilling.UI.Menu.Menus.EN_MENU, out Geometry) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 592 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icons.TryGetValue(menu, out var geometry) |
-| 592 | conditional-expression | 조건에 따라 결과식을 선택합니다: Icons.TryGetValue(menu, out var geometry) ? geometry : Geometry.Empty |
-| 592 | return | 호출자에게 값 또는 제어를 반환합니다: return Icons.TryGetValue(menu, out var geometry) ? geometry : Geometry.Empty; |
+| 585 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Icons.TryGetValue(menu, out var geometry) |
+| 585 | conditional-expression | 조건에 따라 결과식을 선택합니다: Icons.TryGetValue(menu, out var geometry) ? geometry : Geometry.Empty |
+| 585 | return | 호출자에게 값 또는 제어를 반환합니다: return Icons.TryGetValue(menu, out var geometry) ? geometry : Geometry.Empty; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Icon` · L595–600
+### MethodDeclaration `Icon` · L588–593
 
-[Drilling.UI/Menu/Menus/CMenuBase.cs:595–600](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L595-L600)
+[Drilling.UI/Menu/Menus/CMenuBase.cs:588–593](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L588-L593)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Geometry Drilling.UI.Menu.Menus.CMenuIcon.Icon(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Geometry |
-| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:15811:ClassDeclaration |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMenuBase.cs:16096:ClassDeclaration |
 
 입력 계약:
 
@@ -4627,33 +4613,33 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:579–579](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L579-L579) | Icon | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:580–580](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L580-L580) | Icon | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:581–581](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L581-L581) | Icon | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:582–582](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L582-L582) | Icon | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:583–583](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L583-L583) | Icon | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:584–584](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L584-L584) | Icon | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:585–585](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L585-L585) | Icon | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:586–586](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L586-L586) | Icon | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:587–587](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L587-L587) | Icon | False |
-| [Drilling.UI/Menu/Menus/CMenuBase.cs:588–588](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuBase.cs#L588-L588) | Icon | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:572–572](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L572-L572) | Icon | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:573–573](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L573-L573) | Icon | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:574–574](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L574-L574) | Icon | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:575–575](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L575-L575) | Icon | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:576–576](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L576-L576) | Icon | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:577–577](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L577-L577) | Icon | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:578–578](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L578-L578) | Icon | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:579–579](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L579-L579) | Icon | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:580–580](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L580-L580) | Icon | False |
+| [Drilling.UI/Menu/Menus/CMenuBase.cs:581–581](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L581-L581) | Icon | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 597 | Geometry.Parse | unresolved | None |
-| 598 | geometry.Freeze | unresolved | None |
+| 590 | Geometry.Parse | unresolved | None |
+| 591 | geometry.Freeze | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 597 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Geometry.Parse(data) |
-| 597 | local-declaration | 지역 변수를 선언합니다: var geometry = Geometry.Parse(data); |
-| 597 | variable-initializer | 변수의 초기값을 지정합니다: geometry = Geometry.Parse(data) |
-| 598 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: geometry.Freeze() |
-| 599 | return | 호출자에게 값 또는 제어를 반환합니다: return geometry; |
+| 590 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Geometry.Parse(data) |
+| 590 | local-declaration | 지역 변수를 선언합니다: var geometry = Geometry.Parse(data); |
+| 590 | variable-initializer | 변수의 초기값을 지정합니다: geometry = Geometry.Parse(data) |
+| 591 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: geometry.Freeze() |
+| 592 | return | 호출자에게 값 또는 제어를 반환합니다: return geometry; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 

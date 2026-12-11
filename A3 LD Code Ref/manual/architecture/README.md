@@ -1,6 +1,24 @@
 # A3 전체 구조·데이터 흐름 상세 안내
 
-## 현재 갱신 · 12.08.0 문서 / 원본 Version2026.12.7.0
+> 최신 원본 기준: 2026-12-11 · 문서12.11.1 · master Ver12.9.0 · 9864b096b93ac57652014d5b64393d6f3bd50097 · 정적 검토/실기 미실행.
+
+## 현재 갱신 · 문서12.11.1 / master Ver12.9.0
+
+c8→9864 한 Commit의 24경로(+710/−347)를 추적했습니다. 새 수식이 아니라 Native 자동 계산·직접검사 분류 작업 제한·이동 없는 Find Mark·재검 non-OK 묶음 거부·적용 진행창이 핵심입니다. 장치 쪽은 실제 Automation1 축 이름 검사와 SocketServer peer 집계 표시가 추가됐습니다.
+
+| 상세 장 | 현재 변경 |
+|---|---|
+| [01 시작](01-startup-and-composition.md)·[06 동시성](06-threading-snapshots-and-logs.md) | Dispatcher 미처리 예외·worker 연결·UI modal 수명 |
+| [05 장치](05-device-interfaces-and-drivers.md) | Connect/Start 뒤 축 대조·Offline·listener와 client 구분 |
+| [11 검사 UI](11-manual-inspection-ui-and-offset-flow.md)·[Review08](../review/08_ManualInspection_최종보정_연결.md) | Native/live/저장 사본·Revision·최종 보정의 경계 |
+| [07 영향](07-change-impact-and-offline-reference.md) | 새 위험·기존 잔건·검증 시나리오 |
+
+프로그램 Ver12.9.0·문서12.11.1·추출기12.02.0을 구분합니다. extractor 부분 의미 추출은 설비 정식 빌드가 아닙니다. 본 담당은 정적 검토만 했습니다. master 밖 파워 feature/compact12.11.0는 포함하지 않습니다. 운영 레코드·인증값은 복제하지 않았고 이전 날짜 절/시험은 당시 이력으로 보존합니다.
+
+---
+
+
+## 이전 검토 이력 · 12.08.0 문서 / 원본 Version2026.12.7.0
 
 먼저 **코드 저장소**와 **외부 운영 환경**을 나눠 봅니다. 이번 Git에서는 Config/Data가 제거됐지만 필수 JHMI reader가 남아 있습니다. A3_LD_ENV_ROOT는 환경루트를 선택하며 승인된 양식·Recipe·최종 보정/이력 배포를 대신하지 않습니다. 빈 checkout은 Setting 양식 선행 읽기에서 시작 실패할 수 있는 분기가 소스로 확인됐습니다.
 
@@ -13,9 +31,7 @@
 | [08 알람](08-alarm-cause-analysis.md)·[09 로그](09_Log_PM_큐와_이력추적.md) | 진단과 실제 정지의 구분·외부 catalog·환경 Log 경로 |
 | [07 영향](07-change-impact-and-offline-reference.md) | 위험도·분리 검증·Offline 검색자료의 범위 |
 
-수동 소스 추적은 최신 c8 Commit에 고정합니다. 과거 도입 기록과 시험 결과는 보존하되 현재 실행으로 합산하지 않습니다. 이번 작업에서 정식 빌드·UI·장비·vendor DLL·AeroScript를 실행하지 않았고, 외부 사양/운영 CSV 레코드를 복제하지 않았습니다.
-
-> 최신 원본 기준: **2026-12-08 · master Ver12.7.0 · `c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9`**. 아래 수동 소스 추적과 자동 구문 설명을 구분합니다.
+이 12/08 절은 당시 c8 검토 이력입니다. 현재 활성 소스 링크는 9864에 고정합니다. 과거 도입 기록과 시험 결과는 보존하되 현재 실행으로 합산하지 않습니다. 이번 작업에서 정식 빌드·UI·장비·vendor DLL·AeroScript를 실행하지 않았고, 외부 사양/운영 CSV 레코드를 복제하지 않았습니다.
 
 ## 이전 갱신 · 12.04.0 문서 / 원본 Version2026.12.3.0
 
@@ -39,12 +55,12 @@ Manual Inspection이 master에 포함됐습니다. 작업 편차Δ와기존B·�
 | [11. Manual Inspection UI·최종 보정 공유](11-manual-inspection-ui-and-offset-flow.md) | 현재 SAMPLE/provider와 별도 Controller·Δ/B/F·갱신/누적·모델 Init·Monitor/Recipe/DoReady |
 | [Review 08. 최종 보정 저장 경계](../review/08_ManualInspection_최종보정_연결.md) | 좌표계·writer·출처소비·초기화·Field·정전/재시작확인 |
 
-아래날짜별변경기록은과거검토범위입니다. 이전'feature미병합'설명을현재구현으로읽지않습니다. 최신 소스 링크는 본문 상단의 c8 Commit에 고정하고각소스파일의줄범위를확인합니다.
+아래날짜별변경기록은과거검토범위입니다. 이전'feature미병합'설명을현재구현으로읽지않습니다. 현재 활성 소스 링크는 9864 Commit에 고정하고각소스파일의줄범위를확인합니다.
 
 
 이 묶음은 프로그램 시작부터 조건 파일·좌표·Script·Product·장치·동시성까지 연결해서 읽는 상세 장입니다. 파일별 전체 레퍼런스와 함께 사용합니다. 원본 코드에 주석을 추가하거나 장비 프로그램을 변경한 산출물이 아닙니다.
 
-> 기준: `A3Drilling/master` · `c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9`. 본 장은 해당 Commit의 소스를 정적으로 읽어 설명합니다. 정식 설비 빌드·장비 연결·가공을 실행한 결과가 아닙니다.
+> 기준: `A3Drilling/master` · `9864b096b93ac57652014d5b64393d6f3bd50097`. 본 장은 해당 Commit의 소스를 정적으로 읽어 설명합니다. 정식 설비 빌드·장비 연결·가공을 실행한 결과가 아닙니다.
 
 
 | 장 | 설명 |
@@ -80,4 +96,4 @@ Level은 오차 크기의 표시 등급이고 측정 JUDGE와 다릅니다. 현�
 |---|---|
 | [10. Stage Glass Data·Product 필드 분리](10-stage-glass-data-and-product-fields.md) | WF600 44개 수신 항목·43개 Product 필드·PPID와 Recipe·두 판정·CSV·SIM 경계 |
 
-`334b359` → `0219666` 한 Commit을 추적했다. 기존 가공/Review 구조는 보존하고, Stage 수신→Monitor 생성→Product 사전/CSV→표시의 생산자와 소비자를 갱신했다. 이 문단은 당시 master Ver11.23.0의 검토 이력입니다. 현재 c8 master에는 Manual Inspection이 포함되어 있으며 아래 현행 장을 우선합니다.
+`334b359` → `0219666` 한 Commit을 추적했다. 기존 가공/Review 구조는 보존하고, Stage 수신→Monitor 생성→Product 사전/CSV→표시의 생산자와 소비자를 갱신했다. 이 문단은 당시 master Ver11.23.0의 검토 이력입니다. 12/08 c8 기준에도 Manual Inspection이 포함되어 있었으며 아래 현행 장을 우선합니다.

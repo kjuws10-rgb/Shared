@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "a3-generated-source-link-audit/1",
+  "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+  "passed": true,
+  "counts": {
+    "generatedMarkdownFiles": 867,
+    "activeSourceUrlOccurrences": 42297,
+    "activeConfigDataSourceUrlOccurrences": 0,
+    "fencedEvidenceSourceUrlOccurrences": 0,
+    "fencedEvidenceConfigDataUrlOccurrences": 0
+  },
+  "currentConfigDataFiles": 0,
+  "errors": [],
+  "scope": "Current generated files/root/offline Markdown navigation source URLs and exact tracked inventory; source URLs inside code fences remain inherited source evidence and are counted separately. Full source URL line bounds and manual/HTML links are covered by the one full validator. No output or original edits."
+}

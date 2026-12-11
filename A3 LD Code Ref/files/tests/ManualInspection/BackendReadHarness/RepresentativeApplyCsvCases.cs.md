@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | f8a923f9cc8a3a8f18d365feb70d8600087547b1e9944841907ef0c0930f2e9e |
 | 파일 분류 | code |
 | 원본 크기/행 | 12,124 bytes / 112 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -67,7 +67,7 @@
 
 ### MethodDeclaration `RunRepresentativeApplyCsvChecks` · L14–68
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:14–68](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L14-L68)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:14–68](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L14-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -429,7 +429,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Dispatch` · L16–21
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:16–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L16-L21)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:16–21](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L16-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -475,7 +475,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Matrix` · L22–23
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:22–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L22-L23)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:22–23](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L22-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -516,7 +516,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsSimulation` · L72–72
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L72-L72)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L72-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -531,7 +531,7 @@ flowchart TD
 
 ### PropertyDeclaration `StateDirectory` · L73–73
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L73-L73)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L73-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -546,7 +546,7 @@ flowchart TD
 
 ### PropertyDeclaration `WatchRoots` · L74–74
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L74-L74)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L74-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -561,7 +561,7 @@ flowchart TD
 
 ### PropertyDeclaration `LastSavedValues` · L75–75
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L75-L75)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -588,7 +588,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_LastSavedValues` · L75–75
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L75-L75)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -603,7 +603,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_LastSavedValues` · L75–75
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L75-L75)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -624,7 +624,7 @@ flowchart TD
 
 ### PropertyDeclaration `ConsumedMeasurements` · L76–76
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L76-L76)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -639,7 +639,7 @@ flowchart TD
 
 ### PropertyDeclaration `LastSource` · L77–77
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L77-L77)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -654,7 +654,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_LastSource` · L77–77
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L77-L77)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -669,7 +669,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_LastSource` · L77–77
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L77-L77)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -690,7 +690,7 @@ flowchart TD
 
 ### FieldDeclaration `SuccessfulSaves` · L78–78
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L78-L78)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -705,7 +705,7 @@ flowchart TD
 
 ### FieldDeclaration `DeviceCalls` · L78–78
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L78-L78)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -720,7 +720,7 @@ flowchart TD
 
 ### FieldDeclaration `SyntheticGuards` · L78–78
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L78-L78)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -735,7 +735,7 @@ flowchart TD
 
 ### PropertyDeclaration `LastReceiptPath` · L79–79
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L79-L79)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -750,7 +750,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_LastReceiptPath` · L79–79
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L79-L79)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -765,7 +765,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_LastReceiptPath` · L79–79
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L79-L79)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -786,7 +786,7 @@ flowchart TD
 
 ### PropertyDeclaration `LastDrivingRows` · L80–80
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L80-L80)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -801,7 +801,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_LastDrivingRows` · L80–80
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L80-L80)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -816,7 +816,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_LastDrivingRows` · L80–80
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L80-L80)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -837,7 +837,7 @@ flowchart TD
 
 ### PropertyDeclaration `LastCompanionTokens` · L81–81
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L81-L81)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -864,7 +864,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_LastCompanionTokens` · L81–81
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L81-L81)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -879,7 +879,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_LastCompanionTokens` · L81–81
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L81-L81)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -900,7 +900,7 @@ flowchart TD
 
 ### FieldDeclaration `BeforeWrite` · L82–82
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L82-L82)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -915,7 +915,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadAsync` · L83–84
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:83–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L83-L84)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:83–84](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L83-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -952,7 +952,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadSavedOffsetSnapshotAsync` · L85–86
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:85–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L85-L86)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:85–86](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L85-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -986,7 +986,7 @@ flowchart TD
 
 ### MethodDeclaration `EnsureCurrentAsync` · L87–87
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L87-L87)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1020,7 +1020,7 @@ flowchart TD
 
 ### MethodDeclaration `GuardOperation` · L88–88
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L88-L88)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L88-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1035,7 +1035,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecutePointAsync` · L89–90
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:89–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L89-L90)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:89–90](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L89-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1073,7 +1073,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFlyingAsync` · L91–92
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:91–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L91-L92)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:91–92](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L91-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1111,7 +1111,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L93–93
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L93-L93)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1139,7 +1139,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveAsync` · L94–110
 
-[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:94–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L94-L110)
+[tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs:94–110](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs#L94-L110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

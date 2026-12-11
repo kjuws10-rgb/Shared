@@ -3,23 +3,23 @@
   "generatorVersion": "12.02.0",
   "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
   "sourceBranch": "master",
-  "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
-  "generatedAt": "2026-12-08T00:26:25.812022+00:00",
+  "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+  "generatedAt": "2026-12-11T00:30:41.306784+00:00",
   "coverage": {
-    "trackedFiles": 860,
-    "filePages": 860,
+    "trackedFiles": 862,
+    "filePages": 862,
     "byKind": {
       "build_or_reference": 49,
-      "code": 739,
+      "code": 741,
       "binary_reference": 72
     },
-    "csharpFiles": 274,
-    "typeCount": 1219,
-    "memberCount": 20330,
-    "callSites": 72979,
-    "sourceLines": 386776,
-    "annotatedFiles": 788,
-    "ragRecords": 31273
+    "csharpFiles": 275,
+    "typeCount": 1220,
+    "memberCount": 20365,
+    "callSites": 73146,
+    "sourceLines": 387139,
+    "annotatedFiles": 790,
+    "ragRecords": 31325
   },
   "semanticScope": {
     "syntax": "All Git-tracked C# files parsed with Roslyn; inactive conditional-compilation branches are reported separately as disabled text.",
@@ -92,32 +92,32 @@
     ]
   },
   "syntaxSummary": {
-    "trackedFiles": 860,
-    "csharpFiles": 274,
-    "sourceLines": 153826,
-    "types": 1219,
-    "members": 20330,
-    "calls": 72979,
-    "operations": 156196,
+    "trackedFiles": 862,
+    "csharpFiles": 275,
+    "sourceLines": 154200,
+    "types": 1220,
+    "members": 20365,
+    "calls": 73146,
+    "operations": 156602,
     "callResolution": {
-      "resolved": 52061,
-      "unresolved": 6395,
-      "candidate": 14523
+      "resolved": 52183,
+      "unresolved": 6423,
+      "candidate": 14540
     },
     "compilationDiagnostics": {
-      "Error": 11884,
-      "Hidden": 703,
+      "Error": 11940,
+      "Hidden": 705,
       "Warning": 30,
       "Info": 5
     },
     "diagnosticCodes": [
       {
         "code": "CS0246",
-        "count": 3721
+        "count": 3726
       },
       {
         "code": "CS0103",
-        "count": 2805
+        "count": 2835
       },
       {
         "code": "CS0121",
@@ -125,11 +125,11 @@
       },
       {
         "code": "CS1061",
-        "count": 1407
+        "count": 1417
       },
       {
         "code": "CS8019",
-        "count": 622
+        "count": 624
       },
       {
         "code": "CS0229",
@@ -141,7 +141,7 @@
       },
       {
         "code": "CS0234",
-        "count": 233
+        "count": 235
       },
       {
         "code": "CS0119",
@@ -153,7 +153,7 @@
       },
       {
         "code": "CS0117",
-        "count": 125
+        "count": 129
       },
       {
         "code": "CS8933",
@@ -165,7 +165,7 @@
       },
       {
         "code": "CS0723",
-        "count": 33
+        "count": 35
       },
       {
         "code": "CS0101",
@@ -177,7 +177,7 @@
       },
       {
         "code": "CS0712",
-        "count": 21
+        "count": 22
       },
       {
         "code": "CS8863",
@@ -188,11 +188,11 @@
         "count": 18
       },
       {
-        "code": "CS0721",
-        "count": 14
+        "code": "CS0165",
+        "count": 15
       },
       {
-        "code": "CS0165",
+        "code": "CS0721",
         "count": 14
       },
       {
@@ -217,7 +217,7 @@
       },
       {
         "code": "CS0722",
-        "count": 6
+        "count": 7
       },
       {
         "code": "CS8602",
@@ -236,23 +236,22 @@
   "originalSourceModified": false,
   "detailedReview": "Agent-authored and cross-checked static tracing chapters cover selected critical domains; generated per-file/member/line explanations are structural analysis, not human semantic certification",
   "build": "Equipment project not built/executed by documentation generator",
-  "operationalRecords": "Current source has zero Config/Data tracked files and zero CSV/bak; no external operational records copied",
+  "operationalRecords": "Zero tracked Config/Data and CSV/bak in current source; external records were not imported",
   "binaryPolicy": "names/path/size/SHA only; no code load or decompilation",
   "retrievalPolicy": "Primary: implementation/configuration and authored manual. Optional: Data generated evidence and docs source reports. JSONL and individual documents retain every record; docs JSON values are not schema-filtered.",
   "extractorVersion": "12.02.0",
   "xamlCoverage": {
-    "files": 63,
-    "namedElements": 652,
-    "events": 432,
-    "bindings": 3031
+    "files": 64,
+    "namedElements": 656,
+    "events": 431,
+    "bindings": 3030
   },
   "memberScope": "Explicit C# source declarations; compiler-synthesized record/primary-constructor members and WPF-generated fields are not counted. Static XAML named elements/events/bindings are recorded separately in metadata/xaml.",
-  "documentVersion": "12.08.0",
+  "documentVersion": "12.11.1",
   "validation": {
     "status": "passed",
-    "scope": "Documentation/source provenance/navigation validation only; static UI candidates and operational validation remain open",
+    "scope": "Documentation/source provenance/offline navigation; product compilation in separate clone. Equipment runtime and metrology are not certified.",
     "staticReport": "validation/static-validation.json",
-    "staticReportScope": "Fresh full validator for current source and generated output; old validation retained under history only",
     "browserReport": "validation/browser-validation.json",
     "diagramReport": "validation/diagram-browser-validation.json",
     "manualReport": "validation/manual-integrated-validation.json",
@@ -262,23 +261,23 @@
     "pythonRegressionReport": "validation/python-regression-validation.json",
     "modelSourceAuditReport": "validation/model-source-audit.json",
     "toolInputReport": "validation/tool-consumption-audit.json",
+    "productBuildReport": "validation/product-build.json",
     "crosscheckReports": [
-      "validation/manual-ui-crosscheck.json",
-      "validation/review-offset-crosscheck.json",
-      "validation/report-content-independent.json"
+      "validation/architecture-review.json",
+      "validation/report-content-independent.json",
+      "validation/baseline-independent.json"
     ],
-    "equipmentBuild": "not_run",
+    "productBuild": "passed_debug_separate_clone_0warnings_0errors",
     "equipmentExecution": "not_run",
     "modelWeightTraining": "not_run",
     "modelInferenceAccuracy": "not_tested",
     "gitDiffCheck": "passed_final_staged_tree_before_publication",
-    "pureMathReport": "validation/review-math-validation.json",
-    "legacyEvidencePolicy": "Only reports linked by this manifest/current validation README describe this run; preserved unlinked legacy reports keep their original source Commit and execution scope."
+    "legacyEvidencePolicy": "Only reports linked by this manifest/current validation README describe this run; history and unlinked old reports retain their original Commit/scope."
   },
   "architectureBaseline": {
-    "sharedPath": "20261208_090017_SW아키텍쳐분석/README.md",
-    "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
-    "comparisonBaseCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af"
+    "sharedPath": "20261211_090005_SW아키텍쳐분석/README.md",
+    "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+    "comparisonBaseCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9"
   },
   "recurringUpdate": {
     "automationId": "a3",
@@ -288,122 +287,134 @@
   "evidenceRedaction": [
     {
       "report": "static-validation.json",
-      "privateEvidenceSha256": "c43c189d28b18028d92d98ed90bce0d45a03a73190f8cb6be344538ce99c7ede",
-      "publishedSha256": "56fd30cab7a7c98fb78680f1df5d6a09b8878a2d69c08b54b2f1444ec6735e70",
+      "privateEvidenceSha256": "84d3c6ce971dc7117d0468639746d2457e1575cddaba204935f58028ba913306",
+      "publishedSha256": "218d97bc863e4e0474e1fb578a296ac085393e3a08b08b3caf3718a8f5e3c411",
       "privatePathsRedacted": true
     },
     {
       "report": "tool-consumption-audit.json",
-      "privateEvidenceSha256": "1f6de1394a7ee8ebc48f37ed79e1e8398e9dc57f38115564b2d210707b8ad263",
-      "publishedSha256": "1f6de1394a7ee8ebc48f37ed79e1e8398e9dc57f38115564b2d210707b8ad263",
+      "privateEvidenceSha256": "1ea62096367f7596947ab51f71651a7874491cd3c678b70e486ac9bed63c4348",
+      "publishedSha256": "1ea62096367f7596947ab51f71651a7874491cd3c678b70e486ac9bed63c4348",
       "privatePathsRedacted": true
     },
     {
       "report": "extractor-regression-validation.json",
-      "privateEvidenceSha256": "cdbef2eeac8c29eb5b9a8181feb78caec3d465c2150f788bd9774b9d2b2a4825",
-      "publishedSha256": "cdbef2eeac8c29eb5b9a8181feb78caec3d465c2150f788bd9774b9d2b2a4825",
+      "privateEvidenceSha256": "6a45bf2ce7da677be689eabe0e333eccabe5b966eda247776688374dcb77e99b",
+      "publishedSha256": "6a45bf2ce7da677be689eabe0e333eccabe5b966eda247776688374dcb77e99b",
       "privatePathsRedacted": true
     },
     {
       "report": "python-regression-validation.json",
-      "privateEvidenceSha256": "e5ddf930c26a35ec995995817b91a6dc561c1951c027e58c2c924c5a7e600f20",
-      "publishedSha256": "e5ddf930c26a35ec995995817b91a6dc561c1951c027e58c2c924c5a7e600f20",
+      "privateEvidenceSha256": "011da804d21970ddc3fa05c7ee5d5a5d1d5995bb10e80cab7e9927892e78b820",
+      "publishedSha256": "011da804d21970ddc3fa05c7ee5d5a5d1d5995bb10e80cab7e9927892e78b820",
       "privatePathsRedacted": true
     },
     {
       "report": "model-source-audit.json",
-      "privateEvidenceSha256": "1663a610da470215abed9135401b42f362c38215d787d12892b3532a46eb1e20",
-      "publishedSha256": "1663a610da470215abed9135401b42f362c38215d787d12892b3532a46eb1e20",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "browser-validation.json",
-      "privateEvidenceSha256": "bba63f1e5de6e01143fdb68cec160017602ec11c5bd0601820e9abe22400fd1b",
-      "publishedSha256": "b1e8af1581237bbced45a77f09a0d3f66113b863e8fc5741c69b880d7c6b653b",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "diagram-browser-validation.json",
-      "privateEvidenceSha256": "0bbb82f580426ec40e7b0b0af81f3bbb3b2d90683e60aed4bf66a30d1c4c3021",
-      "publishedSha256": "ff91def69fa2862033b8e206ef56727be4976bc7629436a35df071f63b591406",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "manual-integrated-validation.json",
-      "privateEvidenceSha256": "b58406de970e23dbfbf08db075ffa257b3f20267ef0f8b1fb35eda6064b58d57",
-      "publishedSha256": "b58406de970e23dbfbf08db075ffa257b3f20267ef0f8b1fb35eda6064b58d57",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "publication-privacy-check.json",
-      "privateEvidenceSha256": "6e14c3ab69145eee1c05b812bdc670372e2461dccf535f0e3e00867ff8c5bc94",
-      "publishedSha256": "eee17445865e9d0a6382ee6634e5f725da3f0d4c1dd9f365e39197dc05815a4a",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "review-math-validation.json",
-      "privateEvidenceSha256": "fb4afa6a90354d4d434292bde8a163009cf1ef8267f02e4d9622a014cc83f477",
-      "publishedSha256": "fb4afa6a90354d4d434292bde8a163009cf1ef8267f02e4d9622a014cc83f477",
+      "privateEvidenceSha256": "99ac50fbf9a35fa0a433d79bf82a06c397736a1647049d08a952e1bec44089c5",
+      "publishedSha256": "99ac50fbf9a35fa0a433d79bf82a06c397736a1647049d08a952e1bec44089c5",
       "privatePathsRedacted": true
     },
     {
       "report": "generated-source-link-audit.json",
-      "privateEvidenceSha256": "2f3b4220888c29417c8235e23d06a82bd573b53b56542d541c77a3590695c483",
-      "publishedSha256": "2f3b4220888c29417c8235e23d06a82bd573b53b56542d541c77a3590695c483",
+      "privateEvidenceSha256": "d82c0f06932d8e5788f2f95c5401845d0a6e2bb7d73d6dcf6d85467239281134",
+      "publishedSha256": "d82c0f06932d8e5788f2f95c5401845d0a6e2bb7d73d6dcf6d85467239281134",
       "privatePathsRedacted": true
     },
     {
-      "report": "manual-ui-crosscheck.json",
-      "privateEvidenceSha256": "0371ec1417580e3eee585a6d363eacfc236d9c514c9fc4376c162f4b3f696e6f",
-      "publishedSha256": "04190d137b0b907fb3f01e922e83d1f751d80233c3cf46ee0e0d05cf95e3c0cc",
+      "report": "visual-refresh-protection.json",
+      "privateEvidenceSha256": "73a0c39eced19e6936f9bc54200f54a313ce64e5af1d57477cf1c730db91f13d",
+      "publishedSha256": "73a0c39eced19e6936f9bc54200f54a313ce64e5af1d57477cf1c730db91f13d",
       "privatePathsRedacted": true
     },
     {
-      "report": "review-offset-crosscheck.json",
-      "privateEvidenceSha256": "94583b06912908e2019c7cfacbda15baa600537800ccc6a0fd619696cedade10",
-      "publishedSha256": "94583b06912908e2019c7cfacbda15baa600537800ccc6a0fd619696cedade10",
+      "report": "generator-validation-summary.json",
+      "privateEvidenceSha256": "11ed12c998fa8b33c70948edbf60686039aa294bab24ef20115a22de82554afc",
+      "publishedSha256": "11ed12c998fa8b33c70948edbf60686039aa294bab24ef20115a22de82554afc",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "browser-validation.json",
+      "privateEvidenceSha256": "6aa5877ed7566f73f0e7388ad684bbbbc44786d812f66a690f7eced04ca6f7e7",
+      "publishedSha256": "715ea187f26455fa5c6b55072878366e6fe7a09db650a80d6f9af1244c53be87",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "diagram-browser-validation.json",
+      "privateEvidenceSha256": "d23f73aa3c4c2ce72414a7192cb75a56d09b693c90e2634139d1b440ffa208f5",
+      "publishedSha256": "95bbdd2c9c595eff5ea3975247fb8c3e8902bf9d02499665050ae1c35de7271b",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "publication-privacy-check.json",
+      "privateEvidenceSha256": "121340e57c84c7b9ef9558f35b90a99806d1b444422f66860701a5182621ae9a",
+      "publishedSha256": "a11eb749cfe5311def7ca8c8d1401abab4bf5df694b37f58df0e7851f47e84f8",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "product-build.json",
+      "privateEvidenceSha256": "49a694d2fa2f32f5901e45b12a68bfdf0ca0e3e9da86ae8e0f195b87389aea38",
+      "publishedSha256": "565a952dc09dea3f029f8c12ecf819b83cdd47c8cf1929d96c714b2cf76833e8",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "mermaid-validation.json",
+      "privateEvidenceSha256": "846e74b3228f8dac4f74f221efd2170c287043298081dcc523822f9768177e25",
+      "publishedSha256": "de88cb256566e09b0b0aa0f043b14394de58266f9702db15f6e273486e675b38",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "diagram-label-layout.json",
+      "privateEvidenceSha256": "13eea0bbcf7bc01329f342a8d45ddbc2e44b6d2cfe364e5d6b453e6cc78ac39e",
+      "publishedSha256": "13eea0bbcf7bc01329f342a8d45ddbc2e44b6d2cfe364e5d6b453e6cc78ac39e",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "manual-integrated-validation.json",
+      "privateEvidenceSha256": "1dc2d9cacba158efae1a8ef48d017b4adfbabc93b203fe43b77a0a0dcc694646",
+      "publishedSha256": "1dc2d9cacba158efae1a8ef48d017b4adfbabc93b203fe43b77a0a0dcc694646",
       "privatePathsRedacted": true
     },
     {
       "report": "report-content-independent.json",
-      "privateEvidenceSha256": "cdbc4d84b61f4785409b89ea9fa66c4c39863cd6a9f41e25d3d86a11f21fff08",
-      "publishedSha256": "c9d0eba609016ca377b26283789549519cf9d9c93fe6be6db8b46824c924daa3",
+      "privateEvidenceSha256": "54c83005bebc50028f644f4a5209d7bbb5ee9fa905a070463dbf9ad09f7fa395",
+      "publishedSha256": "a5c277ccc1a171abbde323e2267e9d1ac4ecefd3b41242fd73c7bab9b993c0fc",
       "privatePathsRedacted": true
     },
     {
-      "report": "browser-harness-adjustment.json",
-      "privateEvidenceSha256": "c6798cad377df443f04211bc3c8d629e77d94a20f581e1dc247f4cc08bfa4074",
-      "publishedSha256": "4dc0b16dd2321b60c186fa6bb31cfdf86c239fd22f378c7cdcaba3e603661273",
+      "report": "baseline-independent.json",
+      "privateEvidenceSha256": "cec9a856f72e13dff152a957156006fde500d2b938bb382c1fe6473955de3a1b",
+      "publishedSha256": "0fa9bf852d33d42d43ba3d9d516ac2ff416322f15255d6183672a89a850764c6",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "architecture-review.json",
+      "privateEvidenceSha256": "6ec208cafcf6380fd32fa95fad0fe9eca341bd425dbacbbdabeeae7d01b60682",
+      "publishedSha256": "6ec208cafcf6380fd32fa95fad0fe9eca341bd425dbacbbdabeeae7d01b60682",
       "privatePathsRedacted": true
     },
     {
       "report": "source-model-extraction.json",
-      "privateEvidenceSha256": "1025fddef90bdc0d58bcc22088d9c340df8646f03d96b3162f870f412c730a8e",
-      "publishedSha256": "1025fddef90bdc0d58bcc22088d9c340df8646f03d96b3162f870f412c730a8e",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "source-model-verification.json",
-      "privateEvidenceSha256": "dbc453a585e84e39746425fea6e481936fb7ac6f0c066aff8b3876d559a43ac9",
-      "publishedSha256": "c500c7a54cf77c453e0ba560ef670adaf974a391be817c00f0bd778ddca45956",
+      "privateEvidenceSha256": "0cbe1fe6fa1a9111f25563c04250cf6773746c3242b66b745bf945cb09a46985",
+      "publishedSha256": "0cbe1fe6fa1a9111f25563c04250cf6773746c3242b66b745bf945cb09a46985",
       "privatePathsRedacted": true
     },
     {
       "report": "generation-run.json",
-      "privateEvidenceSha256": "c58aa420d8f2af213dbb69d18f83d6a100b3519d1078e3e26879c85cc6f64908",
-      "publishedSha256": "c58aa420d8f2af213dbb69d18f83d6a100b3519d1078e3e26879c85cc6f64908",
+      "privateEvidenceSha256": "6a173786f29ba772e140571c5060da28ea6f393d6f955dae848cabfc092b4146",
+      "publishedSha256": "6a173786f29ba772e140571c5060da28ea6f393d6f955dae848cabfc092b4146",
       "privatePathsRedacted": true
     },
     {
       "report": "static-validation-run.json",
-      "privateEvidenceSha256": "c6c3a79b18a30ed7ac788261ff64dfc61e4f064b87ed01e0a3a9183193da6593",
-      "publishedSha256": "c6c3a79b18a30ed7ac788261ff64dfc61e4f064b87ed01e0a3a9183193da6593",
+      "privateEvidenceSha256": "7bd340180bf7d0a28923a27b62264cbe635c90a0faeefd013289a817d837296f",
+      "publishedSha256": "7bd340180bf7d0a28923a27b62264cbe635c90a0faeefd013289a817d837296f",
       "privatePathsRedacted": true
     },
     {
       "report": "manual-consumed-snapshot.json",
-      "privateEvidenceSha256": "f9b0af0ac6b483666f0ca2ee4efc1c05f46445d4a6f94bde4275d35502109800",
-      "publishedSha256": "f9b0af0ac6b483666f0ca2ee4efc1c05f46445d4a6f94bde4275d35502109800",
+      "privateEvidenceSha256": "e73ed19f80f01e6a45d65b27d5da48edc60c06b7564b7c81cc8fdd9d6974a9a8",
+      "publishedSha256": "e73ed19f80f01e6a45d65b27d5da48edc60c06b7564b7c81cc8fdd9d6974a9a8",
       "privatePathsRedacted": true
     },
     {
@@ -414,15 +425,26 @@
     },
     {
       "report": "source-classification-counts.json",
-      "privateEvidenceSha256": "1ddef1e7402d288048af560d47b23f30560d5ab99138c66b74222e3f005c3b46",
-      "publishedSha256": "1ddef1e7402d288048af560d47b23f30560d5ab99138c66b74222e3f005c3b46",
+      "privateEvidenceSha256": "2aa2a9cd945cbc9b1143f73f6c4326643a983fe1a925aa29e9f91ccc5ce28a58",
+      "publishedSha256": "2aa2a9cd945cbc9b1143f73f6c4326643a983fe1a925aa29e9f91ccc5ce28a58",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "source-model-verification.json",
+      "privateEvidenceSha256": "7ff2676ffc824d1da63e9d90939f8ac40218c2fd7089ab3ecf9d07804c593363",
+      "publishedSha256": "c437cdb231e57bfbf2e0d407b4055e1b99164ecd3797dc355a3e11d93ee47785",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "manual-link-migration.json",
+      "privateEvidenceSha256": "7eeb96d2fb5363cc8a3bb575c572750e3984c9cdbb1faf690532e1eee18f2470",
+      "publishedSha256": "f3bb23fb536a5723d045af208c6077f544d6bc25427f3c27d63388577854dc22",
       "privatePathsRedacted": true
     }
   ],
   "manualSourceReview": {
-    "chapters": 19,
-    "navigationGuides": 1,
-    "sourceLinks": 1383,
+    "markdownPages": 20,
+    "sourceLinks": 1496,
     "runtimeCertified": false
   }
 }

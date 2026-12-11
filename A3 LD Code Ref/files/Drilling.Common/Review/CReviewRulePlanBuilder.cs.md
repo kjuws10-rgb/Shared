@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | d4c481c952d7c4c873497d61445fcb6d577aed14fa9a83277a5e0b4d1e3e62e0 |
 | 파일 분류 | code |
 | 원본 크기/행 | 26,279 bytes / 563 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -89,7 +89,7 @@
 
 ### MethodDeclaration `Build` · L5–20
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:5–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L5-L20)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:5–20](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L5-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -109,10 +109,10 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:256–258](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L256-L258) | CReviewRulePlanBuilder.Build | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6474–6474](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6474-L6474) | CReviewRulePlanBuilder.Build | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:330–336](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L330-L336) | CReviewRulePlanBuilder.Build | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2359–2359](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L2359-L2359) | CReviewRulePlanBuilder.Build | False |
+| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:256–258](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L256-L258) | CReviewRulePlanBuilder.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:6474–6474](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6474-L6474) | CReviewRulePlanBuilder.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:330–336](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L330-L336) | CReviewRulePlanBuilder.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2359–2359](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L2359-L2359) | CReviewRulePlanBuilder.Build | False |
 
 호출하는 대상과 해석 범위:
 
@@ -159,7 +159,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildSimple` · L22–26
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:22–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L22-L26)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:22–26](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L22-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -179,7 +179,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L13-L13) | BuildSimple | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L13-L13) | BuildSimple | False |
 
 호출하는 대상과 해석 범위:
 
@@ -205,7 +205,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildRough` · L28–70
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:28–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L28-L70)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:28–70](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L28-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -226,7 +226,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L14-L14) | BuildRough | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L14-L14) | BuildRough | False |
 
 호출하는 대상과 해석 범위:
 
@@ -337,7 +337,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildRoughByHeadCell` · L72–136
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:72–136](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L72-L136)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:72–136](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L72-L136)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -357,7 +357,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L32-L32) | BuildRoughByHeadCell | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L32-L32) | BuildRoughByHeadCell | False |
 
 호출하는 대상과 해석 범위:
 
@@ -485,7 +485,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveRoughCellSelectionY` · L138–169
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:138–169](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L138-L169)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:138–169](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L138-L169)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -507,7 +507,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L101-L101) | ResolveRoughCellSelectionY | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L101-L101) | ResolveRoughCellSelectionY | False |
 
 호출하는 대상과 해석 범위:
 
@@ -578,7 +578,7 @@ flowchart TD
 
 ### MethodDeclaration `CellContainsHead` · L171–182
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:171–182](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L171-L182)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:171–182](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L171-L182)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -599,7 +599,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L148-L148) | CellContainsHead | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L148-L148) | CellContainsHead | False |
 
 호출하는 대상과 해석 범위:
 
@@ -635,7 +635,7 @@ flowchart TD
 
 ### MethodDeclaration `PreferRoughCellSelectionY` · L184–187
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:184–187](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L184-L187)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:184–187](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L184-L187)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -656,7 +656,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L155-L155) | PreferRoughCellSelectionY | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L155-L155) | PreferRoughCellSelectionY | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -669,7 +669,7 @@ flowchart TD
 
 ### MethodDeclaration `TryGetCellYRange` · L189–214
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:189–214](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L189-L214)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:189–214](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L189-L214)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -691,8 +691,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L105-L105) | TryGetCellYRange | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L148-L148) | TryGetCellYRange | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L105-L105) | TryGetCellYRange | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L148-L148) | TryGetCellYRange | False |
 
 호출하는 대상과 해석 범위:
 
@@ -755,7 +755,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveReferenceY` · L216–224
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:216–224](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L216-L224)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:216–224](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L216-L224)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -775,8 +775,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L49-L49) | ResolveReferenceY | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L143-L143) | ResolveReferenceY | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L49-L49) | ResolveReferenceY | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L143-L143) | ResolveReferenceY | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -798,7 +798,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateHeadRange` · L226–241
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:226–241](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L226-L241)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:226–241](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L226-L241)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -818,10 +818,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L41-L41) | UpdateHeadRange | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L44-L44) | UpdateHeadRange | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L88-L88) | UpdateHeadRange | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L91-L91) | UpdateHeadRange | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L41-L41) | UpdateHeadRange | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L44-L44) | UpdateHeadRange | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L88-L88) | UpdateHeadRange | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L91-L91) | UpdateHeadRange | False |
 
 호출하는 대상과 해석 범위:
 
@@ -866,7 +866,7 @@ flowchart TD
 
 ### MethodDeclaration `IsEarlierRoughPoint` · L243–267
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:243–267](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L243-L267)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:243–267](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L243-L267)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -887,8 +887,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L62-L62) | IsEarlierRoughPoint | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L127-L127) | IsEarlierRoughPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L62-L62) | IsEarlierRoughPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L127-L127) | IsEarlierRoughPoint | False |
 
 호출하는 대상과 해석 범위:
 
@@ -949,7 +949,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildUnshiftedFine` · L269–276
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:269–276](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L269-L276)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:269–276](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L269-L276)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -969,7 +969,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L15-L15) | BuildUnshiftedFine | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L15-L15) | BuildUnshiftedFine | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1023,7 +1023,7 @@ flowchart TD
 
 ### MethodDeclaration `IsExecutablePoint` · L278–278
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L278-L278)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L278-L278)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1042,9 +1042,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L57-L57) | IsExecutablePoint | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L121-L121) | IsExecutablePoint | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:362–362](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L362-L362) | IsExecutablePoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L57-L57) | IsExecutablePoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L121-L121) | IsExecutablePoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:362–362](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L362-L362) | IsExecutablePoint | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1066,7 +1066,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildEdge` · L279–301
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:279–301](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L279-L301)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:279–301](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L279-L301)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1085,7 +1085,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L16-L16) | BuildEdge | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L16-L16) | BuildEdge | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1141,7 +1141,7 @@ flowchart TD
 
 ### MethodDeclaration `EnumerateCells` · L303–341
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:303–341](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L303-L341)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:303–341](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L303-L341)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1160,10 +1160,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L35-L35) | EnumerateCells | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L77-L77) | EnumerateCells | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:282–282](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L282-L282) | EnumerateCells | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L427-L427) | EnumerateCells | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L35-L35) | EnumerateCells | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L77-L77) | EnumerateCells | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:282–282](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L282-L282) | EnumerateCells | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L427-L427) | EnumerateCells | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1251,7 +1251,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildFine` · L343–421
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:343–421](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L343-L421)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:343–421](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L343-L421)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1271,7 +1271,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L9-L9) | BuildFine | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L9-L9) | BuildFine | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1385,7 +1385,7 @@ flowchart TD
 
 ### LocalFunctionStatement `IsClean` · L353–367
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:353–367](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L353-L367)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:353–367](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L353-L367)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1449,7 +1449,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Nearest` · L381–382
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:381–382](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L381-L382)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:381–382](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L381-L382)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1470,8 +1470,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:385–385](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L385-L385) | Nearest | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L386-L386) | Nearest | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:385–385](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L385-L385) | Nearest | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L386-L386) | Nearest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1495,7 +1495,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Closest` · L383–387
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:383–387](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L383-L387)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:383–387](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L383-L387)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1516,8 +1516,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:398–398](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L398-L398) | Closest | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:404–404](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L404-L404) | Closest | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:398–398](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L398-L398) | Closest | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:404–404](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L404-L404) | Closest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1544,7 +1544,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectInterior` · L388–401
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:388–401](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L388-L401)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:388–401](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L388-L401)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1564,9 +1564,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L399-L399) | SelectInterior | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:400–400](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L400-L400) | SelectInterior | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:409–409](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L409-L409) | SelectInterior | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L399-L399) | SelectInterior | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:400–400](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L400-L400) | SelectInterior | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:409–409](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L409-L409) | SelectInterior | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1626,7 +1626,7 @@ flowchart TD
 
 ### MethodDeclaration `EnumerateFineCells` · L423–444
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:423–444](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L423-L444)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:423–444](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L423-L444)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1645,7 +1645,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:346–346](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L346-L346) | EnumerateFineCells | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:346–346](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L346-L346) | EnumerateFineCells | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1730,7 +1730,7 @@ flowchart TD
 
 ### MethodDeclaration `DistanceToRange` · L446–454
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:446–454](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L446-L454)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:446–454](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L446-L454)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1751,7 +1751,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L153-L153) | DistanceToRange | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L153-L153) | DistanceToRange | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1775,7 +1775,7 @@ flowchart TD
 
 ### MethodDeclaration `GetPoint` · L456–456
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L456-L456)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L456-L456)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1797,21 +1797,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L41-L41) | GetPoint | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L44-L44) | GetPoint | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L56-L56) | GetPoint | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L88-L88) | GetPoint | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L91-L91) | GetPoint | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L120-L120) | GetPoint | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L175-L175) | GetPoint | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L175-L175) | GetPoint | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L195-L195) | GetPoint | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L204-L204) | GetPoint | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:292–292](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L292-L292) | GetPoint | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L430-L430) | GetPoint | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L430-L430) | GetPoint | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L431-L431) | GetPoint | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L432-L432) | GetPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L41-L41) | GetPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L44-L44) | GetPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L56-L56) | GetPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L88-L88) | GetPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L91-L91) | GetPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L120-L120) | GetPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L175-L175) | GetPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L175-L175) | GetPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L195-L195) | GetPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L204-L204) | GetPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:292–292](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L292-L292) | GetPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L430-L430) | GetPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L430-L430) | GetPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L431-L431) | GetPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L432-L432) | GetPoint | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1823,7 +1823,7 @@ flowchart TD
 
 ### MethodDeclaration `FineCellRows` · L457–468
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:457–468](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L457-L468)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:457–468](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L457-L468)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1845,7 +1845,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L274-L274) | FineCellRows | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L274-L274) | FineCellRows | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1906,7 +1906,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateTarget` · L470–475
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:470–475](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L470-L475)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:470–475](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L470-L475)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1926,12 +1926,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L25-L25) | CreateTarget | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L69-L69) | CreateTarget | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L135-L135) | CreateTarget | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L274-L274) | CreateTarget | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L295-L295) | CreateTarget | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:416–416](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L416-L416) | CreateTarget | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L25-L25) | CreateTarget | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L69-L69) | CreateTarget | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L135-L135) | CreateTarget | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L274-L274) | CreateTarget | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L295-L295) | CreateTarget | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:416–416](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L416-L416) | CreateTarget | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1958,7 +1958,7 @@ flowchart TD
 
 ### MethodDeclaration `TryGetPoint` · L477–483
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:477–483](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L477-L483)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:477–483](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L477-L483)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1978,7 +1978,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L24-L24) | TryGetPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L24-L24) | TryGetPoint | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2021,7 +2021,7 @@ flowchart TD
 
 ### MethodDeclaration `CoordinateKey` · L485–485
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:485–485](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L485-L485)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:485–485](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L485-L485)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2040,8 +2040,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L273-L273) | CoordinateKey | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L382-L382) | CoordinateKey | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L273-L273) | CoordinateKey | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L382-L382) | CoordinateKey | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2059,7 +2059,7 @@ flowchart TD
 
 ### MethodDeclaration `SelectEdgeShotKeys` · L488–496
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:488–496](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L488-L496)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:488–496](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L488-L496)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2078,7 +2078,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2296–2296](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L2296-L2296) | CReviewRulePlanBuilder.SelectEdgeShotKeys | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2296–2296](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L2296-L2296) | CReviewRulePlanBuilder.SelectEdgeShotKeys | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2103,7 +2103,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectShotKey` · L490–493
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:490–493](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L490-L493)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:490–493](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L490-L493)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2130,7 +2130,7 @@ flowchart TD
 
 ### MethodDeclaration `SelectCenterShotKeys` · L498–506
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:498–506](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L498-L506)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:498–506](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L498-L506)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2149,7 +2149,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2302–2302](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L2302-L2302) | CReviewRulePlanBuilder.SelectCenterShotKeys | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2302–2302](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L2302-L2302) | CReviewRulePlanBuilder.SelectCenterShotKeys | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2174,7 +2174,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectShotKey` · L500–503
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:500–503](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L500-L503)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:500–503](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L500-L503)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2201,7 +2201,7 @@ flowchart TD
 
 ### MethodDeclaration `IsCellEdgeShot` · L508–516
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:508–516](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L508-L516)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:508–516](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L508-L516)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2220,7 +2220,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:520–520](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L520-L520) | IsCellEdgeShot | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:520–520](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L520-L520) | IsCellEdgeShot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2253,7 +2253,7 @@ flowchart TD
 
 ### MethodDeclaration `IsCellCenterShot` · L518–521
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:518–521](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L518-L521)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:518–521](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L518-L521)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2287,7 +2287,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Simple` · L527–527
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:527–527](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L527-L527)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:527–527](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L527-L527)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2302,7 +2302,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Rough` · L528–528
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:528–528](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L528-L528)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:528–528](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L528-L528)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2317,7 +2317,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Fine` · L529–529
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:529–529](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L529-L529)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:529–529](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L529-L529)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2332,7 +2332,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Edge` · L530–530
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:530–530](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L530-L530)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:530–530](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L530-L530)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2347,7 +2347,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Head` · L535–535
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:535–535](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L535-L535)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:535–535](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L535-L535)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2362,7 +2362,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `HeadCell` · L536–536
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:536–536](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L536-L536)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:536–536](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L536-L536)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2377,7 +2377,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `First` · L541–541
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:541–541](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L541-L541)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:541–541](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L541-L541)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2392,7 +2392,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Center` · L542–542
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:542–542](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L542-L542)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:542–542](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L542-L542)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2407,7 +2407,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Last` · L543–543
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:543–543](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L543-L543)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:543–543](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L543-L543)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2422,7 +2422,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsZeroLineFollowUp` · L555–555
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:555–555](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L555-L555)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:555–555](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L555-L555)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2437,7 +2437,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsZeroLineFollowUp` · L555–555
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:555–555](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L555-L555)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:555–555](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L555-L555)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2452,7 +2452,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_IsZeroLineFollowUp` · L555–555
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:555–555](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L555-L555)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:555–555](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L555-L555)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2473,7 +2473,7 @@ flowchart TD
 
 ### PropertyDeclaration `ShotKeys` · L560–560
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:560–560](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L560-L560)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:560–560](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L560-L560)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2504,7 +2504,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ShotKeys` · L560–560
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:560–560](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L560-L560)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:560–560](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L560-L560)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2519,7 +2519,7 @@ flowchart TD
 
 ### PropertyDeclaration `ValidationMessage` · L561–561
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:561–561](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L561-L561)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:561–561](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L561-L561)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2534,7 +2534,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ValidationMessage` · L561–561
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:561–561](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L561-L561)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:561–561](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L561-L561)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2549,7 +2549,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ValidationMessage` · L561–561
 
-[Drilling.Common/Review/CReviewRulePlanBuilder.cs:561–561](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L561-L561)
+[Drilling.Common/Review/CReviewRulePlanBuilder.cs:561–561](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L561-L561)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

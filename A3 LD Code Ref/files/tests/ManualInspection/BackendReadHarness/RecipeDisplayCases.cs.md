@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | da8cf56729f7d17cc8a9fefafb8806d4adb71444bcf74edf69980f10f758c06a |
 | 파일 분류 | code |
 | 원본 크기/행 | 17,119 bytes / 213 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -65,7 +65,7 @@
 
 ### MethodDeclaration `RunRecipeDisplayChecks` · L10–153
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:10–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L10-L153)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:10–153](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L10-L153)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -724,7 +724,7 @@ flowchart TD
 
 ### MethodDeclaration `RecipeSaveRows` · L155–156
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:155–156](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L155-L156)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:155–156](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L155-L156)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -759,7 +759,7 @@ flowchart TD
 
 ### MethodDeclaration `RecipeFinalOffsets` · L157–158
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:157–158](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L157-L158)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:157–158](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L157-L158)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -796,7 +796,7 @@ flowchart TD
 
 ### MethodDeclaration `AssertRecipePreview` · L159–167
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:159–167](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L159-L167)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:159–167](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L159-L167)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -874,7 +874,7 @@ flowchart TD
 
 ### FieldDeclaration `View` · L171–171
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L171-L171)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L171-L171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -895,7 +895,7 @@ flowchart TD
 
 ### FieldDeclaration `Selected` · L171–171
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L171-L171)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L171-L171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -916,7 +916,7 @@ flowchart TD
 
 ### FieldDeclaration `Category` · L171–171
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L171-L171)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L171-L171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -937,7 +937,7 @@ flowchart TD
 
 ### FieldDeclaration `Messages` · L172–172
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L172-L172)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L172-L172)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -958,7 +958,7 @@ flowchart TD
 
 ### FieldDeclaration `Store` · L173–173
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L173-L173)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L173-L173)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -986,7 +986,7 @@ flowchart TD
 
 ### FieldDeclaration `Menu` · L174–174
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L174-L174)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L174-L174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1001,7 +1001,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L175–181
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:175–181](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L175-L181)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:175–181](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L175-L181)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1051,7 +1051,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadAll` · L185–185
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L185-L185)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L185-L185)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1084,7 +1084,7 @@ flowchart TD
 
 ### MethodDeclaration `Find` · L186–186
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:186–186](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L186-L186)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:186–186](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L186-L186)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1120,7 +1120,7 @@ flowchart TD
 
 ### MethodDeclaration `Save` · L187–187
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L187-L187)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L187-L187)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1155,7 +1155,7 @@ flowchart TD
 
 ### MethodDeclaration `Rename` · L188–188
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L188-L188)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L188-L188)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1191,7 +1191,7 @@ flowchart TD
 
 ### MethodDeclaration `Delete` · L189–189
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L189-L189)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L189-L189)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1226,7 +1226,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadHistory` · L190–190
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L190-L190)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L190-L190)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1259,7 +1259,7 @@ flowchart TD
 
 ### MethodDeclaration `RecordSelection` · L191–191
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L191-L191)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L191-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1282,7 +1282,7 @@ flowchart TD
 
 ### FieldDeclaration `Files` · L195–195
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L195-L195)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L195-L195)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1310,7 +1310,7 @@ flowchart TD
 
 ### FieldDeclaration `OnRead` · L196–196
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L196-L196)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L196-L196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1325,7 +1325,7 @@ flowchart TD
 
 ### FieldDeclaration `Reads` · L197–197
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L197-L197)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L197-L197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1340,7 +1340,7 @@ flowchart TD
 
 ### FieldDeclaration `LastReadThread` · L197–197
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L197-L197)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L197-L197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1355,7 +1355,7 @@ flowchart TD
 
 ### FieldDeclaration `LastRecipe` · L198–198
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L198-L198)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L198-L198)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1376,7 +1376,7 @@ flowchart TD
 
 ### MethodDeclaration `Put` · L199–200
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:199–200](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L199-L200)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:199–200](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L199-L200)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1422,7 +1422,7 @@ flowchart TD
 
 ### PropertyDeclaration `RootPath` · L201–201
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L201-L201)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L201-L201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1437,7 +1437,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadLatest` · L202–207
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:202–207](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L202-L207)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:202–207](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L202-L207)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1493,7 +1493,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNew` · L208–208
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L208-L208)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L208-L208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1529,7 +1529,7 @@ flowchart TD
 
 ### MethodDeclaration `FindSourceApplication` · L209–209
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L209-L209)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L209-L209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1565,7 +1565,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNewFromSource` · L210–210
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L210-L210)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L210-L210)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1603,7 +1603,7 @@ flowchart TD
 
 ### MethodDeclaration `RollbackLatest` · L211–211
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L211-L211)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L211-L211)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

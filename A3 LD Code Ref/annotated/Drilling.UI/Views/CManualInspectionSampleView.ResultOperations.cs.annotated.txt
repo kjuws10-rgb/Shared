@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs
-Commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Views;
@@ -22,276 +22,455 @@ L000009 | { ⟦EOL⟧
 // 해설 L10: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint? Drilling.UI.Views.CManualInspectionSampleView._sampleCopyReference
 L000010 |     private CManualInspectionUiPoint? _sampleCopyReference; ⟦EOL⟧
 L000011 |  ⟦EOL⟧
-// 해설 L12: 선언·서명/매개변수·접근 조건입니다 · ContextMenu? Drilling.UI.Views.CManualInspectionSampleView.BuildSampleResultOperationMenu(System.Collections.Generic.IReadOnlyList<string>, string?)
-L000012 |     private ContextMenu? BuildSampleResultOperationMenu(IReadOnlyList<string> keys, string? focusKey) ⟦EOL⟧
-// 해설 L13: 구문 블록 경계입니다 · 소속 BuildSampleResultOperationMenu.
-L000013 |     { ⟦EOL⟧
-// 해설 L14: 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentSampleOffsetPreview() / 조건에 따라 분기합니다: if (_inspectionMode != ResultEditMode || _sampleResultPending || _offsetCalculation is not null || CurrentSampleOffsetPreview() is not null || InspectionPreviewProvider is not { IsSampleReviewActive: false } provider || Curr…)
-L000014 |         if (_inspectionMode != ResultEditMode || _sampleResultPending || _offsetCalculation is not null || CurrentSampleOffsetPreview() is not null ⟦EOL⟧
-// 해설 L15: 선언·서명/매개변수·접근 조건입니다 · ContextMenu? Drilling.UI.Views.CManualInspectionSampleView.BuildSampleResultOperationMenu(System.Collections.Generic.IReadOnlyList<string>, string?)
-L000015 |             || InspectionPreviewProvider is not { IsSampleReviewActive: false } provider ⟦EOL⟧
-// 해설 L16: 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 호출자에게 값 또는 제어를 반환합니다: return null;
-L000016 |             || CurrentLoadedSampleResult() is not { } frame) return null; ⟦EOL⟧
-L000017 |  ⟦EOL⟧
-// 해설 L18: 함수·델리게이트 또는 객체 생성자를 호출합니다: keys.ToHashSet(StringComparer.Ordinal) / 지역 변수를 선언합니다: var selected = keys.ToHashSet(StringComparer.Ordinal); / 변수의 초기값을 지정합니다: selected = keys.ToHashSet(StringComparer.Ordinal)
-L000018 |         var selected = keys.ToHashSet(StringComparer.Ordinal); ⟦EOL⟧
-// 해설 L19: 함수·델리게이트 또는 객체 생성자를 호출합니다: _snapshot.Points.Where(point => selected.Contains(point.Key) && !point.IsMasked && frame.Shots.ContainsKey(SamplePointId(point))).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _snapshot.Points.Where(point => selected.Contains(point.Key) && !point.IsMasked && frame.Shots.ContainsKey(SamplePointId(point))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: selected.Contains(point.Key) / 지역 변수를 선언합니다: var points = _snapshot.Points.Where(point => selected.Contains(point.Key) && !point.IsMasked && frame.Shots.ContainsKey(SamplePointId(point)
-L000019 |         var points = _snapshot.Points.Where(point => selected.Contains(point.Key) && !point.IsMasked ⟦EOL⟧
-// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.Shots.ContainsKey(SamplePointId(point)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point)
-L000020 |             && frame.Shots.ContainsKey(SamplePointId(point))).ToArray(); ⟦EOL⟧
-// 해설 L21: 조건에 따라 분기합니다: if (points.Length == 0) / 호출자에게 값 또는 제어를 반환합니다: return null;
-L000021 |         if (points.Length == 0) return null; ⟦EOL⟧
-// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(SamplePointId).Distinct().ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(SamplePointId).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(SamplePointId) / 지역 변수를 선언합니다: var targets = points.Select(SamplePointId).Distinct().ToArray(); / 변수의 초기값을 지정합니다: targets = points.Select(SamplePointId).Distinct().ToArray()
-L000022 |         var targets = points.Select(SamplePointId).Distinct().ToArray(); ⟦EOL⟧
-// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.FirstOrDefault(point => point.Key == focusKey) / 지역 변수를 선언합니다: var focus = points.FirstOrDefault(point => point.Key == focusKey) ?? points[0]; / 변수의 초기값을 지정합니다: focus = points.FirstOrDefault(point => point.Key == focusKey) ?? points[0]
-L000023 |         var focus = points.FirstOrDefault(point => point.Key == focusKey) ?? points[0]; ⟦EOL⟧
-// 해설 L24: 지역 변수를 선언합니다: var referenceKey = _sampleCopyReference?.Key; / 변수의 초기값을 지정합니다: referenceKey = _sampleCopyReference?.Key
-L000024 |         var referenceKey = _sampleCopyReference?.Key; ⟦EOL⟧
-// 해설 L25: 조건에 따라 결과식을 선택합니다: referenceKey is null ? null : _snapshot.Points.FirstOrDefault(point => point.Key == referenceKey && !point.IsMasked && HasSampleCopyValue(frame.Shots.GetValueOrDefault(SamplePointId(point)))) / 지역 변수를 선언합니다: var reference = referenceKey is null ? null : _snapshot.Points.FirstOrDefault(point => point.Key == referenceKey && !point.IsMasked && HasSampleCopyValue(frame.Shots.GetValueOrDefault(SamplePointId(point)))); / 변수의 초기값을 지정합니다: reference = referenceKey is null ? null : _snapshot.Points.FirstOrDefault(point => poi
-L000025 |         var reference = referenceKey is null ? null ⟦EOL⟧
-// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: _snapshot.Points.FirstOrDefault(point => point.Key == referenceKey && !point.IsMasked && HasSampleCopyValue(frame.Shots.GetValueOrDefault(SamplePointId(point))))
-L000026 |             : _snapshot.Points.FirstOrDefault(point => point.Key == referenceKey && !point.IsMasked ⟦EOL⟧
-// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: HasSampleCopyValue(frame.Shots.GetValueOrDefault(SamplePointId(point))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.Shots.GetValueOrDefault(SamplePointId(point)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point)
-L000027 |                 && HasSampleCopyValue(frame.Shots.GetValueOrDefault(SamplePointId(point)))); ⟦EOL⟧
-// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Where(point => point.Key != reference?.Key).Select(SamplePointId).Distinct().ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Where(point => point.Key != reference?.Key).Select(SamplePointId).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Where(point => point.Key != reference?.Key).Select(SamplePointId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Where(point => point.Key != reference?.Key) / 지역 변수를 선언합니다: var copyTargets = points.Where(point => point.Key != reference?.Key).Select(SamplePointId).Distinct().ToArra
-L000028 |         var copyTargets = points.Where(point => point.Key != reference?.Key).Select(SamplePointId).Distinct().ToArray(); ⟦EOL⟧
-// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionDrawing.CreateContextMenu(ResultMap) / 지역 변수를 선언합니다: var menu = CManualInspectionDrawing.CreateContextMenu(ResultMap); / 변수의 초기값을 지정합니다: menu = CManualInspectionDrawing.CreateContextMenu(ResultMap)
-L000029 |         var menu = CManualInspectionDrawing.CreateContextMenu(ResultMap); ⟦EOL⟧
-// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultShotLabel(focus) / 지역 변수를 선언합니다: var heading = $"선택 {points.Length}점 · {SampleResultShotLabel(focus)}"; / 변수의 초기값을 지정합니다: heading = $"선택 {points.Length}점 · {SampleResultShotLabel(focus)}"
-L000030 |         var heading = $"선택 {points.Length}점 · {SampleResultShotLabel(focus)}"; ⟦EOL⟧
-// 해설 L31: 조건에 따라 분기합니다: if (reference is not null)
-L000031 |         if (reference is not null) ⟦EOL⟧
-// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultShotLabel(reference) / 복합 대입 또는 이벤트 구독/해지 표현입니다: heading += $"\n복사 기준 · {SampleResultShotLabel(reference)}"
-L000032 |             heading += $"\n복사 기준 · {SampleResultShotLabel(reference)}"; ⟦EOL⟧
-// 해설 L33: 값을 대상에 대입합니다: Header = heading / 값을 대상에 대입합니다: IsEnabled = false / 함수·델리게이트 또는 객체 생성자를 호출합니다: menu.Items.Add(new MenuItem { Header = heading, IsEnabled = false }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new MenuItem { Header = heading, IsEnabled = false }
-L000033 |         menu.Items.Add(new MenuItem { Header = heading, IsEnabled = false }); ⟦EOL⟧
-// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: menu.Items.Add(new Separator()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Separator()
-L000034 |         menu.Items.Add(new Separator()); ⟦EOL⟧
-// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: Add("이동만", points.Length == 1, () => RunSampleResultActionAsync(provider, frame, async () => { await provider.MoveSampleResultShotAsync(frame, SamplePointId(focus)); return null; })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleResultActionAsync(provider, frame, async () => { await provider.MoveSampleResultShotAsync(frame, SamplePointId(focus)); return null; })
-L000035 |         Add("이동만", points.Length == 1, () => RunSampleResultActionAsync(provider, frame, async () => ⟦EOL⟧
-// 해설 L36: 구문 블록 경계입니다 · 소속 BuildSampleResultOperationMenu.
-L000036 |         { ⟦EOL⟧
-// 해설 L37: 비동기 완료를 기다립니다: await provider.MoveSampleResultShotAsync(frame, SamplePointId(focus)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: provider.MoveSampleResultShotAsync(frame, SamplePointId(focus)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(focus)
-L000037 |             await provider.MoveSampleResultShotAsync(frame, SamplePointId(focus)); ⟦EOL⟧
-// 해설 L38: 호출자에게 값 또는 제어를 반환합니다: return null;
-L000038 |             return null; ⟦EOL⟧
-// 해설 L39: 선언·서명/매개변수·접근 조건입니다 · ContextMenu? Drilling.UI.Views.CManualInspectionSampleView.BuildSampleResultOperationMenu(System.Collections.Generic.IReadOnlyList<string>, string?)
-L000039 |         })); ⟦EOL⟧
-// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: Add("이동 후 검사", true, () => RunSampleResultActionAsync(provider, frame, () => provider.ReinspectSampleResultAsync(frame, targets))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleResultActionAsync(provider, frame, () => provider.ReinspectSampleResultAsync(frame, targets))
-L000040 |         Add("이동 후 검사", true, () => RunSampleResultActionAsync(provider, frame, ⟦EOL⟧
-// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: provider.ReinspectSampleResultAsync(frame, targets)
-L000041 |             () => provider.ReinspectSampleResultAsync(frame, targets))); ⟦EOL⟧
-// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: Add("결과값 수기 입력", true, () => RunSampleResultActionAsync(provider, frame, () => EnterSampleResultAsync(provider, frame, targets, focus))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleResultActionAsync(provider, frame, () => EnterSampleResultAsync(provider, frame, targets, focus))
-L000042 |         Add("결과값 수기 입력", true, () => RunSampleResultActionAsync(provider, frame, ⟦EOL⟧
-// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: EnterSampleResultAsync(provider, frame, targets, focus)
-L000043 |             () => EnterSampleResultAsync(provider, frame, targets, focus))); ⟦EOL⟧
-// 해설 L44: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddJudge("NG")
-L000044 |         AddJudge("NG"); ⟦EOL⟧
-// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddJudge("OK")
-L000045 |         AddJudge("OK"); ⟦EOL⟧
-// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: menu.Items.Add(new Separator()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Separator()
-L000046 |         menu.Items.Add(new Separator()); ⟦EOL⟧
-// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: Add("복사 기준 SHOT 지정", HasSampleCopyValue(frame.Shots.GetValueOrDefault(SamplePointId(focus))), () => { if (ReferenceEquals(frame, CurrentLoadedSampleResult()) && !_sampleResultPending) { _sampleCopyReference = focus; Refr… / 함수·델리게이트 또는 객체 생성자를 호출합니다: HasSampleCopyValue(frame.Shots.GetValueOrDefault(SamplePointId(focus))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.Shots.GetValueOrDefault(SamplePointId(focus)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(focus)
-L000047 |         Add("복사 기준 SHOT 지정", HasSampleCopyValue(frame.Shots.GetValueOrDefault(SamplePointId(focus))), () => ⟦EOL⟧
-// 해설 L48: 구문 블록 경계입니다 · 소속 BuildSampleResultOperationMenu.
-L000048 |         { ⟦EOL⟧
-// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 조건에 따라 분기합니다: if (ReferenceEquals(frame, CurrentLoadedSampleResult()) && !_sampleResultPending)
-L000049 |             if (ReferenceEquals(frame, CurrentLoadedSampleResult()) && !_sampleResultPending) ⟦EOL⟧
-// 해설 L50: 구문 블록 경계입니다 · 소속 BuildSampleResultOperationMenu.
-L000050 |             { ⟦EOL⟧
-// 해설 L51: 값을 대상에 대입합니다: _sampleCopyReference = focus
-L000051 |                 _sampleCopyReference = focus; ⟦EOL⟧
-// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMaps()
-L000052 |                 RefreshMaps(); ⟦EOL⟧
-// 해설 L53: 구문 블록 경계입니다 · 소속 BuildSampleResultOperationMenu.
-L000053 |             } ⟦EOL⟧
-// 해설 L54: 호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask;
-L000054 |             return Task.CompletedTask; ⟦EOL⟧
-// 해설 L55: 선언·서명/매개변수·접근 조건입니다 · ContextMenu? Drilling.UI.Views.CManualInspectionSampleView.BuildSampleResultOperationMenu(System.Collections.Generic.IReadOnlyList<string>, string?)
-L000055 |         }); ⟦EOL⟧
-// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddCopy("기준 SHOT X값 복사", ENSampleResultCopyAxes.X)
-L000056 |         AddCopy("기준 SHOT X값 복사", ENSampleResultCopyAxes.X); ⟦EOL⟧
-// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddCopy("기준 SHOT Y값 복사", ENSampleResultCopyAxes.Y)
-L000057 |         AddCopy("기준 SHOT Y값 복사", ENSampleResultCopyAxes.Y); ⟦EOL⟧
-// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddCopy("기준 SHOT X/Y값 복사", ENSampleResultCopyAxes.XY)
-L000058 |         AddCopy("기준 SHOT X/Y값 복사", ENSampleResultCopyAxes.XY); ⟦EOL⟧
-// 해설 L59: 호출자에게 값 또는 제어를 반환합니다: return menu;
-L000059 |         return menu; ⟦EOL⟧
-L000060 |  ⟦EOL⟧
-// 해설 L61: 선언·서명/매개변수·접근 조건입니다 · void Add(string, bool, System.Func<System.Threading.Tasks.Task>)
-L000061 |         void Add(string title, bool enabled, Func<Task> command) ⟦EOL⟧
-// 해설 L62: 구문 블록 경계입니다 · 소속 Add.
-L000062 |         { ⟦EOL⟧
-// 해설 L63: 값을 대상에 대입합니다: Header = title / 값을 대상에 대입합니다: IsEnabled = enabled / 함수·델리게이트 또는 객체 생성자를 호출합니다: new MenuItem { Header = title, IsEnabled = enabled } / 지역 변수를 선언합니다: var item = new MenuItem { Header = title, IsEnabled = enabled }; / 변수의 초기값을 지정합니다: item = new MenuItem { Header = title, IsEnabled = enabled }
-L000063 |             var item = new MenuItem { Header = title, IsEnabled = enabled }; ⟦EOL⟧
-// 해설 L64: 함수·델리게이트 또는 객체 생성자를 호출합니다: item.SetResourceReference(ForegroundProperty, "TextPrimaryBrush")
-L000064 |             item.SetResourceReference(ForegroundProperty, "TextPrimaryBrush"); ⟦EOL⟧
-// 해설 L65: 복합 대입 또는 이벤트 구독/해지 표현입니다: item.Click += async (_, _) => { if (item.IsEnabled) await command(); }
-L000065 |             item.Click += async (_, _) => ⟦EOL⟧
-// 해설 L66: 구문 블록 경계입니다 · 소속 Add.
-L000066 |             { ⟦EOL⟧
-// 해설 L67: 비동기 완료를 기다립니다: await command() / 함수·델리게이트 또는 객체 생성자를 호출합니다: command() / 조건에 따라 분기합니다: if (item.IsEnabled)
-L000067 |                 if (item.IsEnabled) await command(); ⟦EOL⟧
-// 해설 L68: 구문 블록 경계입니다 · 소속 Add.
-L000068 |             }; ⟦EOL⟧
-// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: menu.Items.Add(item)
-L000069 |             menu.Items.Add(item); ⟦EOL⟧
-// 해설 L70: 구문 블록 경계입니다 · 소속 Add.
-L000070 |         } ⟦EOL⟧
-L000071 |  ⟦EOL⟧
-// 해설 L72: 선언·서명/매개변수·접근 조건입니다 · void AddCopy(string, Drilling.UI.Views.ENSampleResultCopyAxes)
-L000072 |         void AddCopy(string title, ENSampleResultCopyAxes axes) ⟦EOL⟧
-// 해설 L73: 구문 블록 경계입니다 · 소속 AddCopy.
-L000073 |         { ⟦EOL⟧
-// 해설 L74: 함수·델리게이트 또는 객체 생성자를 호출합니다: copyTargets.All(target => axes == ENSampleResultCopyAxes.XY || CManualInspectionUiPoint.Finite(axes == ENSampleResultCopyAxes.X ? frame.Shots[target]?.YUm : frame.Shots[target]?.XUm)) / 지역 변수를 선언합니다: var enabled = reference is not null && copyTargets.Length > 0 && copyTargets.All(target => axes == ENSampleResultCopyAxes.XY || CManualInspectionUiPoint.Finite(axes == ENSampleResultCopyAxes.X ? frame.Shots[target]?.YUm : frame.Sh / 변수의 초기값을 지정합니다: enabled = reference is not null && copyTargets.Length > 0 && cop
-L000074 |             var enabled = reference is not null && copyTargets.Length > 0 && copyTargets.All(target => ⟦EOL⟧
-// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionUiPoint.Finite(axes == ENSampleResultCopyAxes.X ? frame.Shots[target]?.YUm : frame.Shots[target]?.XUm) / 조건에 따라 결과식을 선택합니다: axes == ENSampleResultCopyAxes.X ? frame.Shots[target]?.YUm : frame.Shots[target]?.XUm
-L000075 |                 axes == ENSampleResultCopyAxes.XY || CManualInspectionUiPoint.Finite(axes == ENSampleResultCopyAxes.X ⟦EOL⟧
-// 해설 L76: 선언·서명/매개변수·접근 조건입니다 · void AddCopy(string, Drilling.UI.Views.ENSampleResultCopyAxes)
-L000076 |                     ? frame.Shots[target]?.YUm : frame.Shots[target]?.XUm)); ⟦EOL⟧
-// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: Add(title, enabled, () => RunSampleResultActionAsync(provider, frame, async () => { if (reference is null || !CRecipeConfirmDialog.ShowConfirmation(title, $"{SampleResultShotLabel(reference)}의 값을 선택 SHOT {copyTargets.Len… / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleResultActionAsync(provider, frame, async () => { if (reference is null || !CRecipeConfirmDialog.ShowConfirmation(title, $"{SampleResultShotLabel(reference)}의 값을 선택 SHOT {copyTargets.Length}개에 복사합니다.\n원본 파일과 대상 판…
-L000077 |             Add(title, enabled, () => RunSampleResultActionAsync(provider, frame, async () => ⟦EOL⟧
-// 해설 L78: 구문 블록 경계입니다 · 소속 AddCopy.
-L000078 |             { ⟦EOL⟧
-// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation(title, $"{SampleResultShotLabel(reference)}의 값을 선택 SHOT {copyTargets.Length}개에 복사합니다.\n원본 파일과 대상 판정은 유지합니다.", "복사") / 조건에 따라 분기합니다: if (reference is null || !CRecipeConfirmDialog.ShowConfirmation(title, $"{SampleResultShotLabel(reference)}의 값을 선택 SHOT {copyTargets.Length}개에 복사합니다.\n원본 파일과 대상 판정은 유지합니다.", "복사"))
-L000079 |                 if (reference is null || !CRecipeConfirmDialog.ShowConfirmation(title, ⟦EOL⟧
-// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultShotLabel(reference)
-L000080 |                     $"{SampleResultShotLabel(reference)}의 값을 선택 SHOT {copyTargets.Length}개에 복사합니다.\n원본 파일과 대상 판정은 유지합니다.", "복사")) ⟦EOL⟧
-// 해설 L81: 호출자에게 값 또는 제어를 반환합니다: return null;
-L000081 |                     return null; ⟦EOL⟧
-// 해설 L82: 비동기 완료를 기다립니다: await provider.CopySampleResultAsync(frame, SamplePointId(reference), copyTargets, axes) / 함수·델리게이트 또는 객체 생성자를 호출합니다: provider.CopySampleResultAsync(frame, SamplePointId(reference), copyTargets, axes) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(reference) / 호출자에게 값 또는 제어를 반환합니다: return await provider.CopySampleResultAsync(frame, SamplePointId(reference), copyTargets, axes);
-L000082 |                 return await provider.CopySampleResultAsync(frame, SamplePointId(reference), copyTargets, axes); ⟦EOL⟧
-// 해설 L83: 선언·서명/매개변수·접근 조건입니다 · void AddCopy(string, Drilling.UI.Views.ENSampleResultCopyAxes)
-L000083 |             })); ⟦EOL⟧
-// 해설 L84: 구문 블록 경계입니다 · 소속 AddCopy.
-L000084 |         } ⟦EOL⟧
-L000085 |  ⟦EOL⟧
-// 해설 L86: 선언·서명/매개변수·접근 조건입니다 · void AddJudge(string)
-L000086 |         void AddJudge(string judge) ⟦EOL⟧
-// 해설 L87: 구문 블록 경계입니다 · 소속 AddJudge.
-L000087 |         { ⟦EOL⟧
-// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Where(id => frame.Shots[id]?.Judge != judge).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Where(id => frame.Shots[id]?.Judge != judge) / 지역 변수를 선언합니다: var judgeTargets = targets.Where(id => frame.Shots[id]?.Judge != judge).ToArray(); / 변수의 초기값을 지정합니다: judgeTargets = targets.Where(id => frame.Shots[id]?.Judge != judge).ToArray()
-L000088 |             var judgeTargets = targets.Where(id => frame.Shots[id]?.Judge != judge).ToArray(); ⟦EOL⟧
-// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: judgeTargets.All(id => HasSampleCopyValue(frame.Shots[id])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: HasSampleCopyValue(frame.Shots[id]) / 지역 변수를 선언합니다: var enabled = judgeTargets.Length > 0 && (judge == "NG" || judgeTargets.All(id => HasSampleCopyValue(frame.Shots[id]))); / 변수의 초기값을 지정합니다: enabled = judgeTargets.Length > 0 && (judge == "NG" || judgeTargets.All(id => HasSampleCopyValue(frame.Shots[id])))
-L000089 |             var enabled = judgeTargets.Length > 0 && (judge == "NG" || judgeTargets.All(id => HasSampleCopyValue(frame.Shots[id]))); ⟦EOL⟧
-// 해설 L90: 지역 변수를 선언합니다: var title = $"결과 상태 {judge}로 변경"; / 변수의 초기값을 지정합니다: title = $"결과 상태 {judge}로 변경"
-L000090 |             var title = $"결과 상태 {judge}로 변경"; ⟦EOL⟧
-// 해설 L91: 함수·델리게이트 또는 객체 생성자를 호출합니다: Add(title, enabled, () => RunSampleResultActionAsync(provider, frame, async () => { if (!CRecipeConfirmDialog.ShowConfirmation(title, $"선택 SHOT {judgeTargets.Length}개의 판정을 {judge}로 변경합니다. X/Y 값은 유지합니다.", "변경")) return nu… / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleResultActionAsync(provider, frame, async () => { if (!CRecipeConfirmDialog.ShowConfirmation(title, $"선택 SHOT {judgeTargets.Length}개의 판정을 {judge}로 변경합니다. X/Y 값은 유지합니다.", "변경")) return null; return await provider.…
-L000091 |             Add(title, enabled, () => RunSampleResultActionAsync(provider, frame, async () => ⟦EOL⟧
-// 해설 L92: 구문 블록 경계입니다 · 소속 AddJudge.
-L000092 |             { ⟦EOL⟧
-// 해설 L93: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation(title, $"선택 SHOT {judgeTargets.Length}개의 판정을 {judge}로 변경합니다. X/Y 값은 유지합니다.", "변경") / 조건에 따라 분기합니다: if (!CRecipeConfirmDialog.ShowConfirmation(title, $"선택 SHOT {judgeTargets.Length}개의 판정을 {judge}로 변경합니다. X/Y 값은 유지합니다.", "변경"))
-L000093 |                 if (!CRecipeConfirmDialog.ShowConfirmation(title, ⟦EOL⟧
-// 해설 L94: 선언·서명/매개변수·접근 조건입니다 · void AddJudge(string)
-L000094 |                     $"선택 SHOT {judgeTargets.Length}개의 판정을 {judge}로 변경합니다. X/Y 값은 유지합니다.", "변경")) ⟦EOL⟧
-// 해설 L95: 호출자에게 값 또는 제어를 반환합니다: return null;
-L000095 |                     return null; ⟦EOL⟧
-// 해설 L96: 비동기 완료를 기다립니다: await provider.SetSampleResultJudgeAsync(frame, judgeTargets, judge) / 함수·델리게이트 또는 객체 생성자를 호출합니다: provider.SetSampleResultJudgeAsync(frame, judgeTargets, judge) / 호출자에게 값 또는 제어를 반환합니다: return await provider.SetSampleResultJudgeAsync(frame, judgeTargets, judge);
-L000096 |                 return await provider.SetSampleResultJudgeAsync(frame, judgeTargets, judge); ⟦EOL⟧
-// 해설 L97: 선언·서명/매개변수·접근 조건입니다 · void AddJudge(string)
-L000097 |             })); ⟦EOL⟧
-// 해설 L98: 구문 블록 경계입니다 · 소속 AddJudge.
-L000098 |         } ⟦EOL⟧
-// 해설 L99: 구문 블록 경계입니다 · 소속 BuildSampleResultOperationMenu.
-L000099 |     } ⟦EOL⟧
-L000100 |  ⟦EOL⟧
-// 해설 L101: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionSampleView.SampleResultShotLabel(Drilling.UI.Views.CManualInspectionUiPoint)
-L000101 |     private static string SampleResultShotLabel(CManualInspectionUiPoint point) => ⟦EOL⟧
-// 해설 L102: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionMapControl.MatrixShotName(point)
-L000102 |         $"CELL {point.CellNo:00} / {CManualInspectionMapControl.MatrixShotName(point)}"; ⟦EOL⟧
-L000103 |  ⟦EOL⟧
-// 해설 L104: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionSampleView.HasSampleCopyValue(Drilling.UI.Views.CSampleReviewMeasurement?)
-L000104 |     private static bool HasSampleCopyValue(CSampleReviewMeasurement? measurement) => ⟦EOL⟧
-// 해설 L105: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionUiPoint.Finite(measurement?.XUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionUiPoint.Finite(measurement?.YUm)
-L000105 |         CManualInspectionUiPoint.Finite(measurement?.XUm) && CManualInspectionUiPoint.Finite(measurement?.YUm); ⟦EOL⟧
-L000106 |  ⟦EOL⟧
-// 해설 L107: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Views.CManualInspectionSampleView.EnterSampleResultAsync(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.View
-L000107 |     private async Task<CSampleReviewResultFrame?> EnterSampleResultAsync( ⟦EOL⟧
-// 해설 L108: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Views.CManualInspectionSampleView.EnterSampleResultAsync(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.View
-L000108 |         ISampleInspectionPreviewProvider provider, CSampleReviewResultFrame frame, ⟦EOL⟧
-// 해설 L109: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Views.CManualInspectionSampleView.EnterSampleResultAsync(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.View
-L000109 |         IReadOnlyCollection<CSampleReviewPointId> targets, CManualInspectionUiPoint focus) ⟦EOL⟧
-// 해설 L110: 구문 블록 경계입니다 · 소속 EnterSampleResultAsync.
-L000110 |     { ⟦EOL⟧
-// 해설 L111: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.Shots.GetValueOrDefault(SamplePointId(focus)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(focus) / 조건에 따라 결과식을 선택합니다: targets.Count == 1 ? frame.Shots.GetValueOrDefault(SamplePointId(focus)) : null / 지역 변수를 선언합니다: var previous = targets.Count == 1 ? frame.Shots.GetValueOrDefault(SamplePointId(focus)) : null; / 변수의 초기값을 지정합니다: previous = targets.Count == 1 ? frame.Shots.GetValueOrDefault(SamplePointId(focus)) : null
-L000111 |         var previous = targets.Count == 1 ? frame.Shots.GetValueOrDefault(SamplePointId(focus)) : null; ⟦EOL⟧
-// 해설 L112: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultShotLabel(focus) / 조건에 따라 결과식을 선택합니다: targets.Count == 1 ? SampleResultShotLabel(focus) : $"선택 SHOT {targets.Count:N0}개" / 지역 변수를 선언합니다: var prompt = targets.Count == 1 ? SampleResultShotLabel(focus) : $"선택 SHOT {targets.Count:N0}개"; / 변수의 초기값을 지정합니다: prompt = targets.Count == 1 ? SampleResultShotLabel(focus) : $"선택 SHOT {targets.Count:N0}개"
-L000112 |         var prompt = targets.Count == 1 ? SampleResultShotLabel(focus) : $"선택 SHOT {targets.Count:N0}개"; ⟦EOL⟧
-// 해설 L113: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(prompt, FormatValue(previous?.XUm), FormatValue(previous?.YUm)) { Owner = Window.GetWindow(this) } / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatValue(previous?.XUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatValue(previous?.YUm) / 지역 변수를 선언합니다: var dialog = new CValueInputDialog(prompt, FormatValue(previous?.XUm), FormatValue(previous?.YUm)) { Owner = Window.GetWindow(this) }; / 변수의 초기값을 지정합니다: dialog = new CValueInputDialog(prompt, FormatValue(previous?.XUm), FormatValue(previous?.YUm)) { Owner = Window
-L000113 |         var dialog = new CValueInputDialog(prompt, FormatValue(previous?.XUm), FormatValue(previous?.YUm)) ⟦EOL⟧
-// 해설 L114: 구문 블록 경계입니다 · 소속 EnterSampleResultAsync.
-L000114 |         { ⟦EOL⟧
-// 해설 L115: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
-L000115 |             Owner = Window.GetWindow(this) ⟦EOL⟧
-// 해설 L116: 구문 블록 경계입니다 · 소속 EnterSampleResultAsync.
-L000116 |         }; ⟦EOL⟧
-// 해설 L117: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 조건에 따라 결과식을 선택합니다: dialog.ShowDialog() == true && ReferenceEquals(frame, CurrentLoadedSampleResult()) ? await provider.EditSampleResultAsync(frame, targets, dialog.XResultMm, dialog.YResultMm) : null / 호출자에게 값 또는 제어를 반환합니다: return dialog.ShowDialog() == true && ReferenceEquals(frame, CurrentLoadedSampleResult()) ? await provider.EditSampleResultAsync(
-L000117 |         return dialog.ShowDialog() == true && ReferenceEquals(frame, CurrentLoadedSampleResult()) ⟦EOL⟧
-// 해설 L118: 비동기 완료를 기다립니다: await provider.EditSampleResultAsync(frame, targets, dialog.XResultMm, dialog.YResultMm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: provider.EditSampleResultAsync(frame, targets, dialog.XResultMm, dialog.YResultMm)
-L000118 |             ? await provider.EditSampleResultAsync(frame, targets, dialog.XResultMm, dialog.YResultMm) ⟦EOL⟧
-// 해설 L119: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Views.CManualInspectionSampleView.EnterSampleResultAsync(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.View
-L000119 |             : null; ⟦EOL⟧
-L000120 |  ⟦EOL⟧
-// 해설 L121: 선언·서명/매개변수·접근 조건입니다 · string FormatValue(double?)
-L000121 |         static string FormatValue(double? valueUm) => ⟦EOL⟧
-// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString("0.######", CultureInfo.InvariantCulture)
-L000122 |             (valueUm / 1000.0)?.ToString("0.######", CultureInfo.InvariantCulture) ?? ""; ⟦EOL⟧
-// 해설 L123: 구문 블록 경계입니다 · 소속 EnterSampleResultAsync.
-L000123 |     } ⟦EOL⟧
-L000124 |  ⟦EOL⟧
-// 해설 L125: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Views.CManualInspectionSampleView.RunSampleResultActionAsync(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.Views.CSampleReviewResultFrame, System.Func<S
-L000125 |     private async Task RunSampleResultActionAsync(ISampleInspectionPreviewProvider provider, CSampleReviewResultFrame frame, ⟦EOL⟧
-// 해설 L126: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Views.CManualInspectionSampleView.RunSampleResultActionAsync(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.Views.CSampleReviewResultFrame, System.Func<S
-L000126 |         Func<Task<CSampleReviewResultFrame?>> action) ⟦EOL⟧
-// 해설 L127: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000127 |     { ⟦EOL⟧
-// 해설 L128: 조건에 따라 분기합니다: if (_sampleResultPending || _inspectionMode != ResultEditMode || provider.IsSampleReviewActive || _offsetCalculation is not null || CurrentSampleOffsetPreview() is not null || !ReferenceEquals(provider, InspectionPreviewProv…)
-L000128 |         if (_sampleResultPending || _inspectionMode != ResultEditMode || provider.IsSampleReviewActive ⟦EOL⟧
-// 해설 L129: 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentSampleOffsetPreview()
-L000129 |             || _offsetCalculation is not null || CurrentSampleOffsetPreview() is not null ⟦EOL⟧
-// 해설 L130: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(provider, InspectionPreviewProvider) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 호출자에게 값 또는 제어를 반환합니다: return;
-L000130 |             || !ReferenceEquals(provider, InspectionPreviewProvider) || !ReferenceEquals(frame, CurrentLoadedSampleResult())) return; ⟦EOL⟧
-// 해설 L131: 값을 대상에 대입합니다: _sampleResultPending = true
-L000131 |         _sampleResultPending = true; ⟦EOL⟧
-// 해설 L132: 값을 대상에 대입합니다: InspectionModeSelector.IsEnabled = false
-L000132 |         InspectionModeSelector.IsEnabled = false; ⟦EOL⟧
-// 해설 L133: 예외 처리 범위입니다: try
-L000133 |         try ⟦EOL⟧
-// 해설 L134: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000134 |         { ⟦EOL⟧
-// 해설 L135: 비동기 완료를 기다립니다: await action() / 함수·델리게이트 또는 객체 생성자를 호출합니다: action() / 지역 변수를 선언합니다: var revised = await action(); / 변수의 초기값을 지정합니다: revised = await action()
-L000135 |             var revised = await action(); ⟦EOL⟧
-// 해설 L136: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 조건에 따라 분기합니다: if (revised is not null && IsLoaded && ReferenceEquals(frame, CurrentLoadedSampleResult()))
-L000136 |             if (revised is not null && IsLoaded && ReferenceEquals(frame, CurrentLoadedSampleResult())) ⟦EOL⟧
-// 해설 L137: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000137 |             { ⟦EOL⟧
-// 해설 L138: 값을 대상에 대입합니다: _loadedSampleResult = revised
-L000138 |                 _loadedSampleResult = revised; ⟦EOL⟧
-// 해설 L139: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMaps()
-L000139 |                 RefreshMaps(); ⟦EOL⟧
-// 해설 L140: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000140 |             } ⟦EOL⟧
-// 해설 L141: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000141 |         } ⟦EOL⟧
-// 해설 L142: 지정 예외를 처리합니다: catch (Exception error)
-L000142 |         catch (Exception error) ⟦EOL⟧
-// 해설 L143: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000143 |         { ⟦EOL⟧
-// 해설 L144: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("검사 결과 작업", error.Message)
-L000144 |             CRecipeConfirmDialog.ShowWarning("검사 결과 작업", error.Message); ⟦EOL⟧
-// 해설 L145: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000145 |         } ⟦EOL⟧
-// 해설 L146: 종료 정리 구간입니다: finally
-L000146 |         finally ⟦EOL⟧
-// 해설 L147: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000147 |         { ⟦EOL⟧
-// 해설 L148: 값을 대상에 대입합니다: InspectionModeSelector.IsEnabled = true
-L000148 |             InspectionModeSelector.IsEnabled = true; ⟦EOL⟧
-// 해설 L149: 값을 대상에 대입합니다: _sampleResultPending = false
-L000149 |             _sampleResultPending = false; ⟦EOL⟧
-// 해설 L150: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000150 |         } ⟦EOL⟧
-// 해설 L151: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
-L000151 |     } ⟦EOL⟧
-// 해설 L152: 구문 블록 경계입니다.
-L000152 | } ⟦EOL⟧
+// 해설 L12: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiPoint[] Drilling.UI.Views.CManualInspectionSampleView.GetFindMarkSelection()
+L000012 |     private CManualInspectionUiPoint[] GetFindMarkSelection() => ⟦EOL⟧
+// 해설 L13: 함수·델리게이트 또는 객체 생성자를 호출합니다: _snapshot.Points.Where(point => _selected.Contains(point.Key)).DistinctBy(SamplePointId).Take(2).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _snapshot.Points.Where(point => _selected.Contains(point.Key)).DistinctBy(SamplePointId).Take(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _snapshot.Points.Where(point => _selected.Contains(point.Key)).DistinctBy(SamplePointId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _snapshot.Points.Where(point => _selected.Contains(point.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _selected.Contains(point.Key)
+L000013 |         _snapshot.Points.Where(point => _selected.Contains(point.Key)).DistinctBy(SamplePointId).Take(2).ToArray(); ⟦EOL⟧
+L000014 |  ⟦EOL⟧
+// 해설 L15: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.FindMarkButton_Click(object, RoutedEventArgs)
+L000015 |     private async void FindMarkButton_Click(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L16: 구문 블록 경계입니다 · 소속 FindMarkButton_Click.
+L000016 |     { ⟦EOL⟧
+// 해설 L17: 조건에 따라 분기합니다: if (_sampleResultPending || _sampleStartClickInProgress || _offsetWriteBusy || InspectionPreviewProvider?.IsSampleReviewActive == true)
+L000017 |         if (_sampleResultPending || _sampleStartClickInProgress || _offsetWriteBusy ⟦EOL⟧
+// 해설 L18: 호출자에게 값 또는 제어를 반환합니다: return;
+L000018 |             || InspectionPreviewProvider?.IsSampleReviewActive == true) return; ⟦EOL⟧
+// 해설 L19: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetFindMarkSelection() / 지역 변수를 선언합니다: var selected = GetFindMarkSelection(); / 변수의 초기값을 지정합니다: selected = GetFindMarkSelection()
+L000019 |         var selected = GetFindMarkSelection(); ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this) / 지역 변수를 선언합니다: var owner = Window.GetWindow(this); / 변수의 초기값을 지정합니다: owner = Window.GetWindow(this)
+L000020 |         var owner = Window.GetWindow(this); ⟦EOL⟧
+// 해설 L21: 조건에 따라 분기합니다: if (selected.Length == 0)
+L000021 |         if (selected.Length == 0) ⟦EOL⟧
+// 해설 L22: 구문 블록 경계입니다 · 소속 FindMarkButton_Click.
+L000022 |         { ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("Find Mark", "선택된 SHOT이 없습니다.", owner)
+L000023 |             CRecipeConfirmDialog.ShowWarning("Find Mark", "선택된 SHOT이 없습니다.", owner); ⟦EOL⟧
+// 해설 L24: 호출자에게 값 또는 제어를 반환합니다: return;
+L000024 |             return; ⟦EOL⟧
+// 해설 L25: 구문 블록 경계입니다 · 소속 FindMarkButton_Click.
+L000025 |         } ⟦EOL⟧
+// 해설 L26: 조건에 따라 분기합니다: if (selected.Length != 1)
+L000026 |         if (selected.Length != 1) ⟦EOL⟧
+// 해설 L27: 구문 블록 경계입니다 · 소속 FindMarkButton_Click.
+L000027 |         { ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("Find Mark", "선택된 SHOT이 여러 개입니다. SHOT을 하나만 선택해 주세요.", owner)
+L000028 |             CRecipeConfirmDialog.ShowWarning("Find Mark", "선택된 SHOT이 여러 개입니다. SHOT을 하나만 선택해 주세요.", owner); ⟦EOL⟧
+// 해설 L29: 호출자에게 값 또는 제어를 반환합니다: return;
+L000029 |             return; ⟦EOL⟧
+// 해설 L30: 구문 블록 경계입니다 · 소속 FindMarkButton_Click.
+L000030 |         } ⟦EOL⟧
+// 해설 L31: 조건에 따라 분기합니다: if (_inspectionMode != ResultEditMode || InspectionPreviewProvider is not { } provider || CurrentLoadedSampleResult() is not { } frame)
+L000031 |         if (_inspectionMode != ResultEditMode || InspectionPreviewProvider is not { } provider ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult()
+L000032 |             || CurrentLoadedSampleResult() is not { } frame) ⟦EOL⟧
+// 해설 L33: 구문 블록 경계입니다 · 소속 FindMarkButton_Click.
+L000033 |         { ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("Find Mark", "결과를 반영할 수 있도록 RESULT EDIT에서 검사 결과 파일을 열어 주세요.", owner)
+L000034 |             CRecipeConfirmDialog.ShowWarning("Find Mark", "결과를 반영할 수 있도록 RESULT EDIT에서 검사 결과 파일을 열어 주세요.", owner); ⟦EOL⟧
+// 해설 L35: 호출자에게 값 또는 제어를 반환합니다: return;
+L000035 |             return; ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다 · 소속 FindMarkButton_Click.
+L000036 |         } ⟦EOL⟧
+// 해설 L37: 지역 변수를 선언합니다: var point = selected[0]; / 변수의 초기값을 지정합니다: point = selected[0]
+L000037 |         var point = selected[0]; ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsDirectlyInspectedResultShot(point) / 조건에 따라 분기합니다: if (!IsDirectlyInspectedResultShot(point))
+L000038 |         if (!IsDirectlyInspectedResultShot(point)) ⟦EOL⟧
+// 해설 L39: 구문 블록 경계입니다 · 소속 FindMarkButton_Click.
+L000039 |         { ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("Find Mark", "직접 검사한 SHOT만 다시 측정할 수 있습니다.", owner)
+L000040 |             CRecipeConfirmDialog.ShowWarning("Find Mark", "직접 검사한 SHOT만 다시 측정할 수 있습니다.", owner); ⟦EOL⟧
+// 해설 L41: 호출자에게 값 또는 제어를 반환합니다: return;
+L000041 |             return; ⟦EOL⟧
+// 해설 L42: 구문 블록 경계입니다 · 소속 FindMarkButton_Click.
+L000042 |         } ⟦EOL⟧
+// 해설 L43: 조건에 따라 분기합니다: if (_offsetCalculation is not null)
+L000043 |         if (_offsetCalculation is not null) ⟦EOL⟧
+// 해설 L44: 구문 블록 경계입니다 · 소속 FindMarkButton_Click.
+L000044 |         { ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("Find Mark", "OFFSET 계산이 끝난 후 다시 시도해 주세요.", owner)
+L000045 |             CRecipeConfirmDialog.ShowWarning("Find Mark", "OFFSET 계산이 끝난 후 다시 시도해 주세요.", owner); ⟦EOL⟧
+// 해설 L46: 호출자에게 값 또는 제어를 반환합니다: return;
+L000046 |             return; ⟦EOL⟧
+// 해설 L47: 구문 블록 경계입니다 · 소속 FindMarkButton_Click.
+L000047 |         } ⟦EOL⟧
+L000048 |  ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point) / 지역 변수를 선언합니다: var id = SamplePointId(point); / 변수의 초기값을 지정합니다: id = SamplePointId(point)
+L000049 |         var id = SamplePointId(point); ⟦EOL⟧
+// 해설 L50: 비동기 완료를 기다립니다: await RunSampleResultActionAsync(provider, frame, async () => { var message = $"CELL {point.CellNo:00} / H{point.HeadNo:00} / {CManualInspectionMapControl.MatrixShotName(point)} / BEAM {frame.GetShotBeam(id):00}\n\n" + "이동 없이 현재 R / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleResultActionAsync(provider, frame, async () => { var message = $"CELL {point.CellNo:00} / H{point.HeadNo:00} / {CManualInspectionMapControl.MatrixShotName(point)} / BEAM {frame.GetShotBeam(id):00}\n\n" + "이동 없이 …
+L000050 |         await RunSampleResultActionAsync(provider, frame, async () => ⟦EOL⟧
+// 해설 L51: 구문 블록 경계입니다 · 소속 FindMarkButton_Click.
+L000051 |         { ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionMapControl.MatrixShotName(point) / 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.GetShotBeam(id) / 지역 변수를 선언합니다: var message = $"CELL {point.CellNo:00} / H{point.HeadNo:00} / {CManualInspectionMapControl.MatrixShotName(point)} / BEAM {frame.GetShotBeam(id):00}\n\n" + "이동 없이 현재 REVIEW 카메라 위치에서 Find Mark Single을 실행합니다.\n" + "측정 결과는 선택한 SHOT에 바 / 변수의 초기값을 지정합니다: message = $"CELL {point.CellNo:00} / H{point.HeadNo:00} / {CManualInspectionMapControl.MatrixShotName(point)} / BEAM {frame.GetShotBeam(id):00}\n\n
+L000052 |             var message = $"CELL {point.CellNo:00} / H{point.HeadNo:00} / {CManualInspectionMapControl.MatrixShotName(point)} / BEAM {frame.GetShotBeam(id):00}\n\n" ⟦EOL⟧
+// 해설 L53: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.FindMarkButton_Click(object, RoutedEventArgs)
+L000053 |                 + "이동 없이 현재 REVIEW 카메라 위치에서 Find Mark Single을 실행합니다.\n" ⟦EOL⟧
+// 해설 L54: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.FindMarkButton_Click(object, RoutedEventArgs)
+L000054 |                 + "측정 결과는 선택한 SHOT에 바로 반영되며, 다른 SHOT의 OFFSET 보간값에도 영향을 줄 수 있습니다.\n\n진행하시겠습니까?"; ⟦EOL⟧
+// 해설 L55: 값을 대상에 대입합니다: Owner = owner / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("Find Mark", message, "확인") { Owner = owner } / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("Find Mark", message, "확인") { Owner = owner }; / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("Find Mark", message, "확인") { Owner = owner }
+L000055 |             var dialog = new CRecipeConfirmDialog("Find Mark", message, "확인") { Owner = owner }; ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 조건에 따라 분기합니다: if (dialog.ShowDialog() != true || !ReferenceEquals(frame, CurrentLoadedSampleResult()) || !ReferenceEquals(provider, InspectionPreviewProvider) || GetFindMarkSelection() is not [var confirmed] || SamplePointId(confirmed) !=…)
+L000056 |             if (dialog.ShowDialog() != true || !ReferenceEquals(frame, CurrentLoadedSampleResult()) ⟦EOL⟧
+// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(provider, InspectionPreviewProvider)
+L000057 |                 || !ReferenceEquals(provider, InspectionPreviewProvider) ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetFindMarkSelection() / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(confirmed)
+L000058 |                 || GetFindMarkSelection() is not [var confirmed] || SamplePointId(confirmed) != id) ⟦EOL⟧
+// 해설 L59: 호출자에게 값 또는 제어를 반환합니다: return null;
+L000059 |                 return null; ⟦EOL⟧
+// 해설 L60: 비동기 완료를 기다립니다: await provider.FindSampleResultMarkAsync(frame, id) / 함수·델리게이트 또는 객체 생성자를 호출합니다: provider.FindSampleResultMarkAsync(frame, id) / 호출자에게 값 또는 제어를 반환합니다: return await provider.FindSampleResultMarkAsync(frame, id);
+L000060 |             return await provider.FindSampleResultMarkAsync(frame, id); ⟦EOL⟧
+// 해설 L61: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.FindMarkButton_Click(object, RoutedEventArgs)
+L000061 |         }); ⟦EOL⟧
+// 해설 L62: 구문 블록 경계입니다 · 소속 FindMarkButton_Click.
+L000062 |     } ⟦EOL⟧
+L000063 |  ⟦EOL⟧
+// 해설 L64: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_REVIEW_SELECTED_SHOT_ROW> Drilling.UI.Views.CManualInspectionSampleView.BuildSampleSelectedShotRows()
+L000064 |     private IReadOnlyList<ST_REVIEW_SELECTED_SHOT_ROW> BuildSampleSelectedShotRows() => ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: _snapshot.Points.Where(point => _selected.Contains(point.Key) && IsDirectlyInspectedResultShot(point)) .DistinctBy(SamplePointId) .OrderBy(point => point.CellNo).ThenBy(point => point.HeadNo).ThenBy(point => point.ShotNo… / 함수·델리게이트 또는 객체 생성자를 호출합니다: _snapshot.Points.Where(point => _selected.Contains(point.Key) && IsDirectlyInspectedResultShot(point)) .DistinctBy(SamplePointId) .OrderBy(point => point.CellNo).ThenBy(point => point.HeadNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _snapshot.Points.Where(point => _selected
+L000065 |         _snapshot.Points.Where(point => _selected.Contains(point.Key) && IsDirectlyInspectedResultShot(point)) ⟦EOL⟧
+// 해설 L66: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_REVIEW_SELECTED_SHOT_ROW> Drilling.UI.Views.CManualInspectionSampleView.BuildSampleSelectedShotRows()
+L000066 |             .DistinctBy(SamplePointId) ⟦EOL⟧
+// 해설 L67: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_REVIEW_SELECTED_SHOT_ROW> Drilling.UI.Views.CManualInspectionSampleView.BuildSampleSelectedShotRows()
+L000067 |             .OrderBy(point => point.CellNo).ThenBy(point => point.HeadNo).ThenBy(point => point.ShotNo) ⟦EOL⟧
+// 해설 L68: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_SELECTED_SHOT_ROW(point.HeadNo, point.CellNo, point.ShotNo, CManualInspectionMapControl.MatrixShotName(point))
+L000068 |             .Select(point => new ST_REVIEW_SELECTED_SHOT_ROW(point.HeadNo, point.CellNo, point.ShotNo, ⟦EOL⟧
+// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionMapControl.MatrixShotName(point)
+L000069 |                 CManualInspectionMapControl.MatrixShotName(point))).ToArray(); ⟦EOL⟧
+L000070 |  ⟦EOL⟧
+// 해설 L71: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.SampleSelectedShotList_Click(object, RoutedEventArgs)
+L000071 |     private void SampleSelectedShotList_Click(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L72: 구문 블록 경계입니다 · 소속 SampleSelectedShotList_Click.
+L000072 |     { ⟦EOL⟧
+// 해설 L73: 조건에 따라 분기합니다: if (_inspectionMode != ResultEditMode) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000073 |         if (_inspectionMode != ResultEditMode) return; ⟦EOL⟧
+// 해설 L74: 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildSampleSelectedShotRows() / 지역 변수를 선언합니다: var rows = BuildSampleSelectedShotRows(); / 변수의 초기값을 지정합니다: rows = BuildSampleSelectedShotRows()
+L000074 |         var rows = BuildSampleSelectedShotRows(); ⟦EOL⟧
+// 해설 L75: 조건에 따라 분기합니다: if (rows.Count == 0) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000075 |         if (rows.Count == 0) return; ⟦EOL⟧
+// 해설 L76: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CSelectedReviewShotsDialog(rows, 0, groupByCell: true) { Owner = Window.GetWindow(this), Title = "현재 선택 SHOT 목록" }.ShowDialog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CSelectedReviewShotsDialog(rows, 0, groupByCell: true) { Owner = Window.GetWindow(this), Title = "현재 선택 SHOT 목록" }
+L000076 |         new CSelectedReviewShotsDialog(rows, 0, groupByCell: true) ⟦EOL⟧
+// 해설 L77: 구문 블록 경계입니다 · 소속 SampleSelectedShotList_Click.
+L000077 |         { ⟦EOL⟧
+// 해설 L78: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000078 |             Owner = Window.GetWindow(this), ⟦EOL⟧
+// 해설 L79: 값을 대상에 대입합니다: Title = "현재 선택 SHOT 목록"
+L000079 |             Title = "현재 선택 SHOT 목록" ⟦EOL⟧
+// 해설 L80: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.CManualInspectionSampleView.SampleSelectedShotList_Click(object, RoutedEventArgs)
+L000080 |         }.ShowDialog(); ⟦EOL⟧
+// 해설 L81: 구문 블록 경계입니다 · 소속 SampleSelectedShotList_Click.
+L000081 |     } ⟦EOL⟧
+L000082 |  ⟦EOL⟧
+// 해설 L83: 선언·서명/매개변수·접근 조건입니다 · ContextMenu? Drilling.UI.Views.CManualInspectionSampleView.BuildSampleResultOperationMenu(System.Collections.Generic.IReadOnlyList<string>, string?)
+L000083 |     private ContextMenu? BuildSampleResultOperationMenu(IReadOnlyList<string> keys, string? focusKey) ⟦EOL⟧
+// 해설 L84: 구문 블록 경계입니다 · 소속 BuildSampleResultOperationMenu.
+L000084 |     { ⟦EOL⟧
+// 해설 L85: 조건에 따라 분기합니다: if (_inspectionMode != ResultEditMode || _sampleResultPending || _offsetCalculation is not null || _offsetWriteBusy || InspectionPreviewProvider is not { IsSampleReviewActive: false } provider || CurrentLoadedSampleResult() …)
+L000085 |         if (_inspectionMode != ResultEditMode || _sampleResultPending || _offsetCalculation is not null || _offsetWriteBusy ⟦EOL⟧
+// 해설 L86: 선언·서명/매개변수·접근 조건입니다 · ContextMenu? Drilling.UI.Views.CManualInspectionSampleView.BuildSampleResultOperationMenu(System.Collections.Generic.IReadOnlyList<string>, string?)
+L000086 |             || InspectionPreviewProvider is not { IsSampleReviewActive: false } provider ⟦EOL⟧
+// 해설 L87: 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 호출자에게 값 또는 제어를 반환합니다: return null;
+L000087 |             || CurrentLoadedSampleResult() is not { } frame) return null; ⟦EOL⟧
+L000088 |  ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: keys.ToHashSet(StringComparer.Ordinal) / 지역 변수를 선언합니다: var selected = keys.ToHashSet(StringComparer.Ordinal); / 변수의 초기값을 지정합니다: selected = keys.ToHashSet(StringComparer.Ordinal)
+L000089 |         var selected = keys.ToHashSet(StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: _snapshot.Points.Any(point => point.Key == focusKey && IsDirectlyInspectedResultShot(point)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: IsDirectlyInspectedResultShot(point) / 조건에 따라 분기합니다: if (focusKey is not null && !_snapshot.Points.Any(point => point.Key == focusKey && IsDirectlyInspectedResultShot(point)))
+L000090 |         if (focusKey is not null && !_snapshot.Points.Any(point => point.Key == focusKey && IsDirectlyInspectedResultShot(point))) ⟦EOL⟧
+// 해설 L91: 호출자에게 값 또는 제어를 반환합니다: return null;
+L000091 |             return null; ⟦EOL⟧
+// 해설 L92: 함수·델리게이트 또는 객체 생성자를 호출합니다: _snapshot.Points.Where(point => selected.Contains(point.Key) && !point.IsMasked && IsDirectlyInspectedResultShot(point)).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _snapshot.Points.Where(point => selected.Contains(point.Key) && !point.IsMasked && IsDirectlyInspectedResultShot(point)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: selected.Contains(point.Key) / 지역 변수를 선언합니다: var points = _snapshot.Points.Where(point => selected.Contains(point.Key) && !point.IsMasked && IsDirectlyInspectedResultShot(point)).ToArray(); / 변수의 초기값을 지정
+L000092 |         var points = _snapshot.Points.Where(point => selected.Contains(point.Key) && !point.IsMasked ⟦EOL⟧
+// 해설 L93: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsDirectlyInspectedResultShot(point)
+L000093 |             && IsDirectlyInspectedResultShot(point)).ToArray(); ⟦EOL⟧
+// 해설 L94: 조건에 따라 분기합니다: if (points.Length == 0) / 호출자에게 값 또는 제어를 반환합니다: return null;
+L000094 |         if (points.Length == 0) return null; ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(SamplePointId).Distinct().ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(SamplePointId).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(SamplePointId) / 지역 변수를 선언합니다: var targets = points.Select(SamplePointId).Distinct().ToArray(); / 변수의 초기값을 지정합니다: targets = points.Select(SamplePointId).Distinct().ToArray()
+L000095 |         var targets = points.Select(SamplePointId).Distinct().ToArray(); ⟦EOL⟧
+// 해설 L96: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.FirstOrDefault(point => point.Key == focusKey) / 지역 변수를 선언합니다: var focus = points.FirstOrDefault(point => point.Key == focusKey) ?? points[0]; / 변수의 초기값을 지정합니다: focus = points.FirstOrDefault(point => point.Key == focusKey) ?? points[0]
+L000096 |         var focus = points.FirstOrDefault(point => point.Key == focusKey) ?? points[0]; ⟦EOL⟧
+// 해설 L97: 지역 변수를 선언합니다: var referenceKey = _sampleCopyReference?.Key; / 변수의 초기값을 지정합니다: referenceKey = _sampleCopyReference?.Key
+L000097 |         var referenceKey = _sampleCopyReference?.Key; ⟦EOL⟧
+// 해설 L98: 조건에 따라 결과식을 선택합니다: referenceKey is null ? null : _snapshot.Points.FirstOrDefault(point => point.Key == referenceKey && !point.IsMasked && IsDirectlyInspectedResultShot(point) && HasSampleCopyValue(frame.Shots.GetValueOrDefault(SamplePointId(point))) / 지역 변수를 선언합니다: var reference = referenceKey is null ? null : _snapshot.Points.FirstOrDefault(point => point.Key == referenceKey && !point.IsMasked && IsDirectlyInspectedResultShot(point) && HasSampleCopyValue(frame.Shots.GetValueOrDefault(Sample / 변수의 초기값을 지정합니다: reference = referenceKey
+L000098 |         var reference = referenceKey is null ? null ⟦EOL⟧
+// 해설 L99: 함수·델리게이트 또는 객체 생성자를 호출합니다: _snapshot.Points.FirstOrDefault(point => point.Key == referenceKey && !point.IsMasked && IsDirectlyInspectedResultShot(point) && HasSampleCopyValue(frame.Shots.GetValueOrDefault(SamplePointId(point))))
+L000099 |             : _snapshot.Points.FirstOrDefault(point => point.Key == referenceKey && !point.IsMasked ⟦EOL⟧
+// 해설 L100: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsDirectlyInspectedResultShot(point)
+L000100 |                 && IsDirectlyInspectedResultShot(point) ⟦EOL⟧
+// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: HasSampleCopyValue(frame.Shots.GetValueOrDefault(SamplePointId(point))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.Shots.GetValueOrDefault(SamplePointId(point)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(point)
+L000101 |                 && HasSampleCopyValue(frame.Shots.GetValueOrDefault(SamplePointId(point)))); ⟦EOL⟧
+// 해설 L102: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Where(point => point.Key != reference?.Key).Select(SamplePointId).Distinct().ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Where(point => point.Key != reference?.Key).Select(SamplePointId).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Where(point => point.Key != reference?.Key).Select(SamplePointId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Where(point => point.Key != reference?.Key) / 지역 변수를 선언합니다: var copyTargets = points.Where(point => point.Key != reference?.Key).Select(SamplePointId).Distinct().ToArra
+L000102 |         var copyTargets = points.Where(point => point.Key != reference?.Key).Select(SamplePointId).Distinct().ToArray(); ⟦EOL⟧
+// 해설 L103: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionDrawing.CreateContextMenu(ResultMap) / 지역 변수를 선언합니다: var menu = CManualInspectionDrawing.CreateContextMenu(ResultMap); / 변수의 초기값을 지정합니다: menu = CManualInspectionDrawing.CreateContextMenu(ResultMap)
+L000103 |         var menu = CManualInspectionDrawing.CreateContextMenu(ResultMap); ⟦EOL⟧
+// 해설 L104: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultShotLabel(focus) / 지역 변수를 선언합니다: var heading = $"선택 {points.Length}점 · {SampleResultShotLabel(focus)}"; / 변수의 초기값을 지정합니다: heading = $"선택 {points.Length}점 · {SampleResultShotLabel(focus)}"
+L000104 |         var heading = $"선택 {points.Length}점 · {SampleResultShotLabel(focus)}"; ⟦EOL⟧
+// 해설 L105: 조건에 따라 분기합니다: if (reference is not null)
+L000105 |         if (reference is not null) ⟦EOL⟧
+// 해설 L106: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultShotLabel(reference) / 복합 대입 또는 이벤트 구독/해지 표현입니다: heading += $"\n복사 기준 · {SampleResultShotLabel(reference)}"
+L000106 |             heading += $"\n복사 기준 · {SampleResultShotLabel(reference)}"; ⟦EOL⟧
+// 해설 L107: 값을 대상에 대입합니다: Header = heading / 값을 대상에 대입합니다: IsEnabled = false / 함수·델리게이트 또는 객체 생성자를 호출합니다: menu.Items.Add(new MenuItem { Header = heading, IsEnabled = false }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new MenuItem { Header = heading, IsEnabled = false }
+L000107 |         menu.Items.Add(new MenuItem { Header = heading, IsEnabled = false }); ⟦EOL⟧
+// 해설 L108: 함수·델리게이트 또는 객체 생성자를 호출합니다: menu.Items.Add(new Separator()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Separator()
+L000108 |         menu.Items.Add(new Separator()); ⟦EOL⟧
+// 해설 L109: 함수·델리게이트 또는 객체 생성자를 호출합니다: Add("이동만", points.Length == 1, () => RunSampleResultActionAsync(provider, frame, async () => { await provider.MoveSampleResultShotAsync(frame, SamplePointId(focus)); return null; })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleResultActionAsync(provider, frame, async () => { await provider.MoveSampleResultShotAsync(frame, SamplePointId(focus)); return null; })
+L000109 |         Add("이동만", points.Length == 1, () => RunSampleResultActionAsync(provider, frame, async () => ⟦EOL⟧
+// 해설 L110: 구문 블록 경계입니다 · 소속 BuildSampleResultOperationMenu.
+L000110 |         { ⟦EOL⟧
+// 해설 L111: 비동기 완료를 기다립니다: await provider.MoveSampleResultShotAsync(frame, SamplePointId(focus)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: provider.MoveSampleResultShotAsync(frame, SamplePointId(focus)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(focus)
+L000111 |             await provider.MoveSampleResultShotAsync(frame, SamplePointId(focus)); ⟦EOL⟧
+// 해설 L112: 호출자에게 값 또는 제어를 반환합니다: return null;
+L000112 |             return null; ⟦EOL⟧
+// 해설 L113: 선언·서명/매개변수·접근 조건입니다 · ContextMenu? Drilling.UI.Views.CManualInspectionSampleView.BuildSampleResultOperationMenu(System.Collections.Generic.IReadOnlyList<string>, string?)
+L000113 |         })); ⟦EOL⟧
+// 해설 L114: 함수·델리게이트 또는 객체 생성자를 호출합니다: Add("이동 후 검사", true, () => RunSampleResultActionAsync(provider, frame, () => provider.ReinspectSampleResultAsync(frame, targets))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleResultActionAsync(provider, frame, () => provider.ReinspectSampleResultAsync(frame, targets))
+L000114 |         Add("이동 후 검사", true, () => RunSampleResultActionAsync(provider, frame, ⟦EOL⟧
+// 해설 L115: 함수·델리게이트 또는 객체 생성자를 호출합니다: provider.ReinspectSampleResultAsync(frame, targets)
+L000115 |             () => provider.ReinspectSampleResultAsync(frame, targets))); ⟦EOL⟧
+// 해설 L116: 함수·델리게이트 또는 객체 생성자를 호출합니다: Add("결과값 수기 입력", true, () => RunSampleResultActionAsync(provider, frame, () => EnterSampleResultAsync(provider, frame, targets, focus))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleResultActionAsync(provider, frame, () => EnterSampleResultAsync(provider, frame, targets, focus))
+L000116 |         Add("결과값 수기 입력", true, () => RunSampleResultActionAsync(provider, frame, ⟦EOL⟧
+// 해설 L117: 함수·델리게이트 또는 객체 생성자를 호출합니다: EnterSampleResultAsync(provider, frame, targets, focus)
+L000117 |             () => EnterSampleResultAsync(provider, frame, targets, focus))); ⟦EOL⟧
+// 해설 L118: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddJudge("OK")
+L000118 |         AddJudge("OK"); ⟦EOL⟧
+// 해설 L119: 함수·델리게이트 또는 객체 생성자를 호출합니다: menu.Items.Add(new Separator()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Separator()
+L000119 |         menu.Items.Add(new Separator()); ⟦EOL⟧
+// 해설 L120: 함수·델리게이트 또는 객체 생성자를 호출합니다: Add("복사 기준 SHOT 지정", HasSampleCopyValue(frame.Shots.GetValueOrDefault(SamplePointId(focus))), () => { if (ReferenceEquals(frame, CurrentLoadedSampleResult()) && !_sampleResultPending) { _sampleCopyReference = focus; Refr… / 함수·델리게이트 또는 객체 생성자를 호출합니다: HasSampleCopyValue(frame.Shots.GetValueOrDefault(SamplePointId(focus))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.Shots.GetValueOrDefault(SamplePointId(focus)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(focus)
+L000120 |         Add("복사 기준 SHOT 지정", HasSampleCopyValue(frame.Shots.GetValueOrDefault(SamplePointId(focus))), () => ⟦EOL⟧
+// 해설 L121: 구문 블록 경계입니다 · 소속 BuildSampleResultOperationMenu.
+L000121 |         { ⟦EOL⟧
+// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 조건에 따라 분기합니다: if (ReferenceEquals(frame, CurrentLoadedSampleResult()) && !_sampleResultPending)
+L000122 |             if (ReferenceEquals(frame, CurrentLoadedSampleResult()) && !_sampleResultPending) ⟦EOL⟧
+// 해설 L123: 구문 블록 경계입니다 · 소속 BuildSampleResultOperationMenu.
+L000123 |             { ⟦EOL⟧
+// 해설 L124: 값을 대상에 대입합니다: _sampleCopyReference = focus
+L000124 |                 _sampleCopyReference = focus; ⟦EOL⟧
+// 해설 L125: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMaps()
+L000125 |                 RefreshMaps(); ⟦EOL⟧
+// 해설 L126: 구문 블록 경계입니다 · 소속 BuildSampleResultOperationMenu.
+L000126 |             } ⟦EOL⟧
+// 해설 L127: 호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask;
+L000127 |             return Task.CompletedTask; ⟦EOL⟧
+// 해설 L128: 선언·서명/매개변수·접근 조건입니다 · ContextMenu? Drilling.UI.Views.CManualInspectionSampleView.BuildSampleResultOperationMenu(System.Collections.Generic.IReadOnlyList<string>, string?)
+L000128 |         }); ⟦EOL⟧
+// 해설 L129: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddCopy("기준 SHOT X값 복사", ENSampleResultCopyAxes.X)
+L000129 |         AddCopy("기준 SHOT X값 복사", ENSampleResultCopyAxes.X); ⟦EOL⟧
+// 해설 L130: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddCopy("기준 SHOT Y값 복사", ENSampleResultCopyAxes.Y)
+L000130 |         AddCopy("기준 SHOT Y값 복사", ENSampleResultCopyAxes.Y); ⟦EOL⟧
+// 해설 L131: 함수·델리게이트 또는 객체 생성자를 호출합니다: AddCopy("기준 SHOT X/Y/결과값 복사", ENSampleResultCopyAxes.XY)
+L000131 |         AddCopy("기준 SHOT X/Y/결과값 복사", ENSampleResultCopyAxes.XY); ⟦EOL⟧
+// 해설 L132: 호출자에게 값 또는 제어를 반환합니다: return menu;
+L000132 |         return menu; ⟦EOL⟧
+L000133 |  ⟦EOL⟧
+// 해설 L134: 선언·서명/매개변수·접근 조건입니다 · void Add(string, bool, System.Func<System.Threading.Tasks.Task>)
+L000134 |         void Add(string title, bool enabled, Func<Task> command) ⟦EOL⟧
+// 해설 L135: 구문 블록 경계입니다 · 소속 Add.
+L000135 |         { ⟦EOL⟧
+// 해설 L136: 값을 대상에 대입합니다: Header = title / 값을 대상에 대입합니다: IsEnabled = enabled / 함수·델리게이트 또는 객체 생성자를 호출합니다: new MenuItem { Header = title, IsEnabled = enabled } / 지역 변수를 선언합니다: var item = new MenuItem { Header = title, IsEnabled = enabled }; / 변수의 초기값을 지정합니다: item = new MenuItem { Header = title, IsEnabled = enabled }
+L000136 |             var item = new MenuItem { Header = title, IsEnabled = enabled }; ⟦EOL⟧
+// 해설 L137: 함수·델리게이트 또는 객체 생성자를 호출합니다: item.SetResourceReference(ForegroundProperty, "TextPrimaryBrush")
+L000137 |             item.SetResourceReference(ForegroundProperty, "TextPrimaryBrush"); ⟦EOL⟧
+// 해설 L138: 복합 대입 또는 이벤트 구독/해지 표현입니다: item.Click += async (_, _) => { if (item.IsEnabled) await command(); }
+L000138 |             item.Click += async (_, _) => ⟦EOL⟧
+// 해설 L139: 구문 블록 경계입니다 · 소속 Add.
+L000139 |             { ⟦EOL⟧
+// 해설 L140: 비동기 완료를 기다립니다: await command() / 함수·델리게이트 또는 객체 생성자를 호출합니다: command() / 조건에 따라 분기합니다: if (item.IsEnabled)
+L000140 |                 if (item.IsEnabled) await command(); ⟦EOL⟧
+// 해설 L141: 구문 블록 경계입니다 · 소속 Add.
+L000141 |             }; ⟦EOL⟧
+// 해설 L142: 함수·델리게이트 또는 객체 생성자를 호출합니다: menu.Items.Add(item)
+L000142 |             menu.Items.Add(item); ⟦EOL⟧
+// 해설 L143: 구문 블록 경계입니다 · 소속 Add.
+L000143 |         } ⟦EOL⟧
+L000144 |  ⟦EOL⟧
+// 해설 L145: 선언·서명/매개변수·접근 조건입니다 · void AddCopy(string, Drilling.UI.Views.ENSampleResultCopyAxes)
+L000145 |         void AddCopy(string title, ENSampleResultCopyAxes axes) ⟦EOL⟧
+// 해설 L146: 구문 블록 경계입니다 · 소속 AddCopy.
+L000146 |         { ⟦EOL⟧
+// 해설 L147: 함수·델리게이트 또는 객체 생성자를 호출합니다: copyTargets.All(target => axes == ENSampleResultCopyAxes.XY || CManualInspectionUiPoint.Finite(axes == ENSampleResultCopyAxes.X ? frame.Shots[target]?.YUm : frame.Shots[target]?.XUm)) / 지역 변수를 선언합니다: var enabled = reference is not null && copyTargets.Length > 0 && copyTargets.All(target => axes == ENSampleResultCopyAxes.XY || CManualInspectionUiPoint.Finite(axes == ENSampleResultCopyAxes.X ? frame.Shots[target]?.YUm : frame.Sh / 변수의 초기값을 지정합니다: enabled = reference is not null && copyTargets.Length > 0 && cop
+L000147 |             var enabled = reference is not null && copyTargets.Length > 0 && copyTargets.All(target => ⟦EOL⟧
+// 해설 L148: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionUiPoint.Finite(axes == ENSampleResultCopyAxes.X ? frame.Shots[target]?.YUm : frame.Shots[target]?.XUm) / 조건에 따라 결과식을 선택합니다: axes == ENSampleResultCopyAxes.X ? frame.Shots[target]?.YUm : frame.Shots[target]?.XUm
+L000148 |                 axes == ENSampleResultCopyAxes.XY || CManualInspectionUiPoint.Finite(axes == ENSampleResultCopyAxes.X ⟦EOL⟧
+// 해설 L149: 선언·서명/매개변수·접근 조건입니다 · void AddCopy(string, Drilling.UI.Views.ENSampleResultCopyAxes)
+L000149 |                     ? frame.Shots[target]?.YUm : frame.Shots[target]?.XUm)); ⟦EOL⟧
+// 해설 L150: 함수·델리게이트 또는 객체 생성자를 호출합니다: Add(title, enabled, () => RunSampleResultActionAsync(provider, frame, async () => { var copyDescription = axes == ENSampleResultCopyAxes.XY ? "X/Y 값과 판정(OK/NG)을 함께 복사합니다.\n원본 파일은 유지합니다." : "선택한 축의 값을 복사합니다.\n원본 파일과 대상 판정… / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleResultActionAsync(provider, frame, async () => { var copyDescription = axes == ENSampleResultCopyAxes.XY ? "X/Y 값과 판정(OK/NG)을 함께 복사합니다.\n원본 파일은 유지합니다." : "선택한 축의 값을 복사합니다.\n원본 파일과 대상 판정은 유지합니다."; if (reference i…
+L000150 |             Add(title, enabled, () => RunSampleResultActionAsync(provider, frame, async () => ⟦EOL⟧
+// 해설 L151: 구문 블록 경계입니다 · 소속 AddCopy.
+L000151 |             { ⟦EOL⟧
+// 해설 L152: 조건에 따라 결과식을 선택합니다: axes == ENSampleResultCopyAxes.XY ? "X/Y 값과 판정(OK/NG)을 함께 복사합니다.\n원본 파일은 유지합니다." : "선택한 축의 값을 복사합니다.\n원본 파일과 대상 판정은 유지합니다." / 지역 변수를 선언합니다: var copyDescription = axes == ENSampleResultCopyAxes.XY ? "X/Y 값과 판정(OK/NG)을 함께 복사합니다.\n원본 파일은 유지합니다." : "선택한 축의 값을 복사합니다.\n원본 파일과 대상 판정은 유지합니다."; / 변수의 초기값을 지정합니다: copyDescription = axes == ENSampleResultCopyAxes.XY ? "X/Y 값과 판정(OK/NG)을 함께 복사합니다.\n원본 파일은 유지합니다." : "선택한 축의 값을 복사합니다.\n원본 파일과 대상 판정은 유지합니다."
+L000152 |                 var copyDescription = axes == ENSampleResultCopyAxes.XY ⟦EOL⟧
+// 해설 L153: 선언·서명/매개변수·접근 조건입니다 · void AddCopy(string, Drilling.UI.Views.ENSampleResultCopyAxes)
+L000153 |                     ? "X/Y 값과 판정(OK/NG)을 함께 복사합니다.\n원본 파일은 유지합니다." ⟦EOL⟧
+// 해설 L154: 선언·서명/매개변수·접근 조건입니다 · void AddCopy(string, Drilling.UI.Views.ENSampleResultCopyAxes)
+L000154 |                     : "선택한 축의 값을 복사합니다.\n원본 파일과 대상 판정은 유지합니다."; ⟦EOL⟧
+// 해설 L155: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation(title, $"{SampleResultShotLabel(reference)} → 선택 SHOT {copyTargets.Length}개\n{copyDescription}", "복사") / 조건에 따라 분기합니다: if (reference is null || !CRecipeConfirmDialog.ShowConfirmation(title, $"{SampleResultShotLabel(reference)} → 선택 SHOT {copyTargets.Length}개\n{copyDescription}", "복사"))
+L000155 |                 if (reference is null || !CRecipeConfirmDialog.ShowConfirmation(title, ⟦EOL⟧
+// 해설 L156: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultShotLabel(reference)
+L000156 |                     $"{SampleResultShotLabel(reference)} → 선택 SHOT {copyTargets.Length}개\n{copyDescription}", "복사")) ⟦EOL⟧
+// 해설 L157: 호출자에게 값 또는 제어를 반환합니다: return null;
+L000157 |                     return null; ⟦EOL⟧
+// 해설 L158: 비동기 완료를 기다립니다: await provider.CopySampleResultAsync(frame, SamplePointId(reference), copyTargets, axes) / 함수·델리게이트 또는 객체 생성자를 호출합니다: provider.CopySampleResultAsync(frame, SamplePointId(reference), copyTargets, axes) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(reference) / 호출자에게 값 또는 제어를 반환합니다: return await provider.CopySampleResultAsync(frame, SamplePointId(reference), copyTargets, axes);
+L000158 |                 return await provider.CopySampleResultAsync(frame, SamplePointId(reference), copyTargets, axes); ⟦EOL⟧
+// 해설 L159: 선언·서명/매개변수·접근 조건입니다 · void AddCopy(string, Drilling.UI.Views.ENSampleResultCopyAxes)
+L000159 |             })); ⟦EOL⟧
+// 해설 L160: 구문 블록 경계입니다 · 소속 AddCopy.
+L000160 |         } ⟦EOL⟧
+L000161 |  ⟦EOL⟧
+// 해설 L162: 선언·서명/매개변수·접근 조건입니다 · void AddJudge(string)
+L000162 |         void AddJudge(string judge) ⟦EOL⟧
+// 해설 L163: 구문 블록 경계입니다 · 소속 AddJudge.
+L000163 |         { ⟦EOL⟧
+// 해설 L164: 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Where(id => frame.Shots[id]?.Judge != judge).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Where(id => frame.Shots[id]?.Judge != judge) / 지역 변수를 선언합니다: var judgeTargets = targets.Where(id => frame.Shots[id]?.Judge != judge).ToArray(); / 변수의 초기값을 지정합니다: judgeTargets = targets.Where(id => frame.Shots[id]?.Judge != judge).ToArray()
+L000164 |             var judgeTargets = targets.Where(id => frame.Shots[id]?.Judge != judge).ToArray(); ⟦EOL⟧
+// 해설 L165: 함수·델리게이트 또는 객체 생성자를 호출합니다: judgeTargets.All(id => HasSampleCopyValue(frame.Shots[id])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: HasSampleCopyValue(frame.Shots[id]) / 지역 변수를 선언합니다: var enabled = judgeTargets.Length > 0 && (judge == "NG" || judgeTargets.All(id => HasSampleCopyValue(frame.Shots[id]))); / 변수의 초기값을 지정합니다: enabled = judgeTargets.Length > 0 && (judge == "NG" || judgeTargets.All(id => HasSampleCopyValue(frame.Shots[id])))
+L000165 |             var enabled = judgeTargets.Length > 0 && (judge == "NG" || judgeTargets.All(id => HasSampleCopyValue(frame.Shots[id]))); ⟦EOL⟧
+// 해설 L166: 지역 변수를 선언합니다: var title = $"결과 상태 {judge}로 변경"; / 변수의 초기값을 지정합니다: title = $"결과 상태 {judge}로 변경"
+L000166 |             var title = $"결과 상태 {judge}로 변경"; ⟦EOL⟧
+// 해설 L167: 함수·델리게이트 또는 객체 생성자를 호출합니다: Add(title, enabled, () => RunSampleResultActionAsync(provider, frame, async () => { if (!CRecipeConfirmDialog.ShowConfirmation(title, $"선택 SHOT {judgeTargets.Length}개의 판정을 {judge}로 변경합니다. X/Y 값은 유지합니다.", "변경")) return nu… / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleResultActionAsync(provider, frame, async () => { if (!CRecipeConfirmDialog.ShowConfirmation(title, $"선택 SHOT {judgeTargets.Length}개의 판정을 {judge}로 변경합니다. X/Y 값은 유지합니다.", "변경")) return null; return await provider.…
+L000167 |             Add(title, enabled, () => RunSampleResultActionAsync(provider, frame, async () => ⟦EOL⟧
+// 해설 L168: 구문 블록 경계입니다 · 소속 AddJudge.
+L000168 |             { ⟦EOL⟧
+// 해설 L169: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation(title, $"선택 SHOT {judgeTargets.Length}개의 판정을 {judge}로 변경합니다. X/Y 값은 유지합니다.", "변경") / 조건에 따라 분기합니다: if (!CRecipeConfirmDialog.ShowConfirmation(title, $"선택 SHOT {judgeTargets.Length}개의 판정을 {judge}로 변경합니다. X/Y 값은 유지합니다.", "변경"))
+L000169 |                 if (!CRecipeConfirmDialog.ShowConfirmation(title, ⟦EOL⟧
+// 해설 L170: 선언·서명/매개변수·접근 조건입니다 · void AddJudge(string)
+L000170 |                     $"선택 SHOT {judgeTargets.Length}개의 판정을 {judge}로 변경합니다. X/Y 값은 유지합니다.", "변경")) ⟦EOL⟧
+// 해설 L171: 호출자에게 값 또는 제어를 반환합니다: return null;
+L000171 |                     return null; ⟦EOL⟧
+// 해설 L172: 비동기 완료를 기다립니다: await provider.SetSampleResultJudgeAsync(frame, judgeTargets, judge) / 함수·델리게이트 또는 객체 생성자를 호출합니다: provider.SetSampleResultJudgeAsync(frame, judgeTargets, judge) / 호출자에게 값 또는 제어를 반환합니다: return await provider.SetSampleResultJudgeAsync(frame, judgeTargets, judge);
+L000172 |                 return await provider.SetSampleResultJudgeAsync(frame, judgeTargets, judge); ⟦EOL⟧
+// 해설 L173: 선언·서명/매개변수·접근 조건입니다 · void AddJudge(string)
+L000173 |             })); ⟦EOL⟧
+// 해설 L174: 구문 블록 경계입니다 · 소속 AddJudge.
+L000174 |         } ⟦EOL⟧
+// 해설 L175: 구문 블록 경계입니다 · 소속 BuildSampleResultOperationMenu.
+L000175 |     } ⟦EOL⟧
+L000176 |  ⟦EOL⟧
+// 해설 L177: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionSampleView.SampleResultShotLabel(Drilling.UI.Views.CManualInspectionUiPoint)
+L000177 |     private static string SampleResultShotLabel(CManualInspectionUiPoint point) => ⟦EOL⟧
+// 해설 L178: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionMapControl.MatrixShotName(point)
+L000178 |         $"CELL {point.CellNo:00} / {CManualInspectionMapControl.MatrixShotName(point)}"; ⟦EOL⟧
+L000179 |  ⟦EOL⟧
+// 해설 L180: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionSampleView.HasSampleCopyValue(Drilling.UI.Views.CSampleReviewMeasurement?)
+L000180 |     private static bool HasSampleCopyValue(CSampleReviewMeasurement? measurement) => ⟦EOL⟧
+// 해설 L181: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionUiPoint.Finite(measurement?.XUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionUiPoint.Finite(measurement?.YUm)
+L000181 |         CManualInspectionUiPoint.Finite(measurement?.XUm) && CManualInspectionUiPoint.Finite(measurement?.YUm); ⟦EOL⟧
+L000182 |  ⟦EOL⟧
+// 해설 L183: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Views.CManualInspectionSampleView.EnterSampleResultAsync(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.View
+L000183 |     private async Task<CSampleReviewResultFrame?> EnterSampleResultAsync( ⟦EOL⟧
+// 해설 L184: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Views.CManualInspectionSampleView.EnterSampleResultAsync(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.View
+L000184 |         ISampleInspectionPreviewProvider provider, CSampleReviewResultFrame frame, ⟦EOL⟧
+// 해설 L185: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Views.CManualInspectionSampleView.EnterSampleResultAsync(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.View
+L000185 |         IReadOnlyCollection<CSampleReviewPointId> targets, CManualInspectionUiPoint focus) ⟦EOL⟧
+// 해설 L186: 구문 블록 경계입니다 · 소속 EnterSampleResultAsync.
+L000186 |     { ⟦EOL⟧
+// 해설 L187: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.Shots.GetValueOrDefault(SamplePointId(focus)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SamplePointId(focus) / 조건에 따라 결과식을 선택합니다: targets.Count == 1 ? frame.Shots.GetValueOrDefault(SamplePointId(focus)) : null / 지역 변수를 선언합니다: var previous = targets.Count == 1 ? frame.Shots.GetValueOrDefault(SamplePointId(focus)) : null; / 변수의 초기값을 지정합니다: previous = targets.Count == 1 ? frame.Shots.GetValueOrDefault(SamplePointId(focus)) : null
+L000187 |         var previous = targets.Count == 1 ? frame.Shots.GetValueOrDefault(SamplePointId(focus)) : null; ⟦EOL⟧
+// 해설 L188: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultShotLabel(focus) / 조건에 따라 결과식을 선택합니다: targets.Count == 1 ? SampleResultShotLabel(focus) : $"선택 SHOT {targets.Count:N0}개" / 지역 변수를 선언합니다: var prompt = targets.Count == 1 ? SampleResultShotLabel(focus) : $"선택 SHOT {targets.Count:N0}개"; / 변수의 초기값을 지정합니다: prompt = targets.Count == 1 ? SampleResultShotLabel(focus) : $"선택 SHOT {targets.Count:N0}개"
+L000188 |         var prompt = targets.Count == 1 ? SampleResultShotLabel(focus) : $"선택 SHOT {targets.Count:N0}개"; ⟦EOL⟧
+// 해설 L189: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CValueInputDialog(prompt, FormatValue(previous?.XUm), FormatValue(previous?.YUm)) { Owner = Window.GetWindow(this) } / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatValue(previous?.XUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatValue(previous?.YUm) / 지역 변수를 선언합니다: var dialog = new CValueInputDialog(prompt, FormatValue(previous?.XUm), FormatValue(previous?.YUm)) { Owner = Window.GetWindow(this) }; / 변수의 초기값을 지정합니다: dialog = new CValueInputDialog(prompt, FormatValue(previous?.XUm), FormatValue(previous?.YUm)) { Owner = Window
+L000189 |         var dialog = new CValueInputDialog(prompt, FormatValue(previous?.XUm), FormatValue(previous?.YUm)) ⟦EOL⟧
+// 해설 L190: 구문 블록 경계입니다 · 소속 EnterSampleResultAsync.
+L000190 |         { ⟦EOL⟧
+// 해설 L191: 값을 대상에 대입합니다: Owner = Window.GetWindow(this) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Window.GetWindow(this)
+L000191 |             Owner = Window.GetWindow(this) ⟦EOL⟧
+// 해설 L192: 구문 블록 경계입니다 · 소속 EnterSampleResultAsync.
+L000192 |         }; ⟦EOL⟧
+// 해설 L193: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 조건에 따라 결과식을 선택합니다: dialog.ShowDialog() == true && ReferenceEquals(frame, CurrentLoadedSampleResult()) ? await provider.EditSampleResultAsync(frame, targets, dialog.XResultMm, dialog.YResultMm) : null / 호출자에게 값 또는 제어를 반환합니다: return dialog.ShowDialog() == true && ReferenceEquals(frame, CurrentLoadedSampleResult()) ? await provider.EditSampleResultAsync(
+L000193 |         return dialog.ShowDialog() == true && ReferenceEquals(frame, CurrentLoadedSampleResult()) ⟦EOL⟧
+// 해설 L194: 비동기 완료를 기다립니다: await provider.EditSampleResultAsync(frame, targets, dialog.XResultMm, dialog.YResultMm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: provider.EditSampleResultAsync(frame, targets, dialog.XResultMm, dialog.YResultMm)
+L000194 |             ? await provider.EditSampleResultAsync(frame, targets, dialog.XResultMm, dialog.YResultMm) ⟦EOL⟧
+// 해설 L195: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Views.CManualInspectionSampleView.EnterSampleResultAsync(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.View
+L000195 |             : null; ⟦EOL⟧
+L000196 |  ⟦EOL⟧
+// 해설 L197: 선언·서명/매개변수·접근 조건입니다 · string FormatValue(double?)
+L000197 |         static string FormatValue(double? valueUm) => ⟦EOL⟧
+// 해설 L198: 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString("0.######", CultureInfo.InvariantCulture)
+L000198 |             (valueUm / 1000.0)?.ToString("0.######", CultureInfo.InvariantCulture) ?? ""; ⟦EOL⟧
+// 해설 L199: 구문 블록 경계입니다 · 소속 EnterSampleResultAsync.
+L000199 |     } ⟦EOL⟧
+L000200 |  ⟦EOL⟧
+// 해설 L201: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Views.CManualInspectionSampleView.RunSampleResultActionAsync(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.Views.CSampleReviewResultFrame, System.Func<S
+L000201 |     private async Task RunSampleResultActionAsync(ISampleInspectionPreviewProvider provider, CSampleReviewResultFrame frame, ⟦EOL⟧
+// 해설 L202: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Views.CManualInspectionSampleView.RunSampleResultActionAsync(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.Views.CSampleReviewResultFrame, System.Func<S
+L000202 |         Func<Task<CSampleReviewResultFrame?>> action) ⟦EOL⟧
+// 해설 L203: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000203 |     { ⟦EOL⟧
+// 해설 L204: 조건에 따라 분기합니다: if (_sampleResultPending || _inspectionMode != ResultEditMode || provider.IsSampleReviewActive || _offsetCalculation is not null || _offsetWriteBusy || !ReferenceEquals(provider, InspectionPreviewProvider) || !ReferenceEqual…)
+L000204 |         if (_sampleResultPending || _inspectionMode != ResultEditMode || provider.IsSampleReviewActive ⟦EOL⟧
+// 해설 L205: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Views.CManualInspectionSampleView.RunSampleResultActionAsync(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.Views.CSampleReviewResultFrame, System.Func<S
+L000205 |             || _offsetCalculation is not null || _offsetWriteBusy ⟦EOL⟧
+// 해설 L206: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(provider, InspectionPreviewProvider) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 호출자에게 값 또는 제어를 반환합니다: return;
+L000206 |             || !ReferenceEquals(provider, InspectionPreviewProvider) || !ReferenceEquals(frame, CurrentLoadedSampleResult())) return; ⟦EOL⟧
+// 해설 L207: 값을 대상에 대입합니다: _sampleResultPending = true
+L000207 |         _sampleResultPending = true; ⟦EOL⟧
+// 해설 L208: 값을 대상에 대입합니다: _offsetWritePreview = null
+L000208 |         _offsetWritePreview = null; ⟦EOL⟧
+// 해설 L209: 값을 대상에 대입합니다: InspectionModeSelector.IsEnabled = false
+L000209 |         InspectionModeSelector.IsEnabled = false; ⟦EOL⟧
+// 해설 L210: 예외 처리 범위입니다: try
+L000210 |         try ⟦EOL⟧
+// 해설 L211: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000211 |         { ⟦EOL⟧
+// 해설 L212: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMapsCore(resultOnly: true)
+L000212 |             RefreshMapsCore(resultOnly: true); ⟦EOL⟧
+// 해설 L213: 비동기 완료를 기다립니다: await action() / 함수·델리게이트 또는 객체 생성자를 호출합니다: action() / 지역 변수를 선언합니다: var revised = await action(); / 변수의 초기값을 지정합니다: revised = await action()
+L000213 |             var revised = await action(); ⟦EOL⟧
+// 해설 L214: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(provider, InspectionPreviewProvider) / 조건에 따라 분기합니다: if (revised is not null && IsLoaded && ReferenceEquals(provider, InspectionPreviewProvider) && ReferenceEquals(frame, CurrentLoadedSampleResult()))
+L000214 |             if (revised is not null && IsLoaded && ReferenceEquals(provider, InspectionPreviewProvider) ⟦EOL⟧
+// 해설 L215: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult()
+L000215 |                 && ReferenceEquals(frame, CurrentLoadedSampleResult())) ⟦EOL⟧
+// 해설 L216: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000216 |             { ⟦EOL⟧
+// 해설 L217: 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearSampleOffsetPreview()
+L000217 |                 ClearSampleOffsetPreview(); ⟦EOL⟧
+// 해설 L218: 값을 대상에 대입합니다: _loadedSampleResult = revised
+L000218 |                 _loadedSampleResult = revised; ⟦EOL⟧
+// 해설 L219: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000219 |             } ⟦EOL⟧
+// 해설 L220: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000220 |         } ⟦EOL⟧
+// 해설 L221: 지정 예외를 처리합니다: catch (CSampleReinspectionReloadException error)
+L000221 |         catch (CSampleReinspectionReloadException error) ⟦EOL⟧
+// 해설 L222: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000222 |         { ⟦EOL⟧
+// 해설 L223: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(provider, InspectionPreviewProvider) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, CurrentLoadedSampleResult()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CurrentLoadedSampleResult() / 조건에 따라 분기합니다: if (ReferenceEquals(provider, InspectionPreviewProvider) && ReferenceEquals(frame, CurrentLoadedSampleResult()))
+L000223 |             if (ReferenceEquals(provider, InspectionPreviewProvider) && ReferenceEquals(frame, CurrentLoadedSampleResult())) ⟦EOL⟧
+// 해설 L224: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000224 |             { ⟦EOL⟧
+// 해설 L225: 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearSampleOffsetPreview()
+L000225 |                 ClearSampleOffsetPreview(); ⟦EOL⟧
+// 해설 L226: 값을 대상에 대입합니다: _loadedSampleResult = null
+L000226 |                 _loadedSampleResult = null; ⟦EOL⟧
+// 해설 L227: 값을 대상에 대입합니다: _sampleCopyReference = null
+L000227 |                 _sampleCopyReference = null; ⟦EOL⟧
+// 해설 L228: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMapsCore(resultOnly: true) / 조건에 따라 분기합니다: if (IsLoaded)
+L000228 |                 if (IsLoaded) RefreshMapsCore(resultOnly: true); ⟦EOL⟧
+// 해설 L229: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000229 |             } ⟦EOL⟧
+// 해설 L230: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("재검사 결과 다시 열기 실패", error.Message) / 조건에 따라 분기합니다: if (IsLoaded)
+L000230 |             if (IsLoaded) CRecipeConfirmDialog.ShowWarning("재검사 결과 다시 열기 실패", error.Message); ⟦EOL⟧
+// 해설 L231: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000231 |         } ⟦EOL⟧
+// 해설 L232: 지정 예외를 처리합니다: catch (Exception error)
+L000232 |         catch (Exception error) ⟦EOL⟧
+// 해설 L233: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000233 |         { ⟦EOL⟧
+// 해설 L234: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("검사 결과 작업", error.Message)
+L000234 |             CRecipeConfirmDialog.ShowWarning("검사 결과 작업", error.Message); ⟦EOL⟧
+// 해설 L235: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000235 |         } ⟦EOL⟧
+// 해설 L236: 종료 정리 구간입니다: finally
+L000236 |         finally ⟦EOL⟧
+// 해설 L237: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000237 |         { ⟦EOL⟧
+// 해설 L238: 함수·델리게이트 또는 객체 생성자를 호출합니다: ClearLiveSampleOffsetPreview()
+L000238 |             ClearLiveSampleOffsetPreview(); ⟦EOL⟧
+// 해설 L239: 값을 대상에 대입합니다: InspectionModeSelector.IsEnabled = true
+L000239 |             InspectionModeSelector.IsEnabled = true; ⟦EOL⟧
+// 해설 L240: 값을 대상에 대입합니다: _sampleResultPending = false
+L000240 |             _sampleResultPending = false; ⟦EOL⟧
+// 해설 L241: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshMaps() / 조건에 따라 분기합니다: if (IsLoaded)
+L000241 |             if (IsLoaded) RefreshMaps(); ⟦EOL⟧
+// 해설 L242: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000242 |         } ⟦EOL⟧
+// 해설 L243: 구문 블록 경계입니다 · 소속 RunSampleResultActionAsync.
+L000243 |     } ⟦EOL⟧
+// 해설 L244: 구문 블록 경계입니다.
+L000244 | } ⟦EOL⟧

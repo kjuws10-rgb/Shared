@@ -11,7 +11,7 @@
       "passed": true
     },
     {
-      "name": "review-fine-math-offline.png_rendered",
+      "name": "review-result-edit-offline.png_rendered",
       "passed": true
     },
     {
@@ -31,22 +31,22 @@
     {
       "name": "manual-inspection-offline.png",
       "sourceFile": "<private-run>\\staging\\A3Ref\\manual\\architecture\\diagrams\\11-manual-inspection.svg",
-      "sourceSha256": "06b1708ab7b58cd4afa91995bbf38fc78a8331e86e013c1865dae1c2ce0ca008"
+      "sourceSha256": "f6a1853df2ec4d9d5147fffd12bcd04c3fb9b89ad3bde6be83ee0330fa444e87"
     },
     {
       "name": "review-offset-offline.png",
       "sourceFile": "<private-run>\\staging\\A3Ref\\manual\\review\\diagrams\\review-08.svg",
-      "sourceSha256": "5661b20510fa5c144409106891de57c4836b02eb0a28fe898197e06643eef64e"
+      "sourceSha256": "0d3b506a3573df9d89d26eb9ead6a7761639dbf7f523a724514795e3999decbd"
     },
     {
-      "name": "review-fine-math-offline.png",
+      "name": "review-result-edit-offline.png",
       "sourceFile": "<private-run>\\staging\\A3Ref\\manual\\review\\diagrams\\review-10.svg",
-      "sourceSha256": "ab14ef070084847b57b806d3e5e0fdee9d4f515a5657eb34328adf1e707e9b71"
+      "sourceSha256": "f9eb88ab0304a0d0e7b4471e2a96f62f0e3045866a83a764d8c6f45586147339"
     },
     {
       "name": "integrated-flow-offline.png",
       "sourceFile": "<private-run>\\report\\diagrams\\integrated.svg",
-      "sourceSha256": "a00fafa1ce939b09747d9f5194748058931e7b2d9334797f48e78dfec91b7abd"
+      "sourceSha256": "976f2944c76ab8181f7223c3c2e2314de0ba124739d702c0b77aa9e919794b2a"
     }
   ],
   "externalRequests": [],

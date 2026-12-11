@@ -1,0 +1,8 @@
+{
+  "schemaVersion": "a3-validator-run/1",
+  "exitCode": 1,
+  "elapsedSeconds": 694.84,
+  "report": "validation/reference-validation.json",
+  "log": "validation/reference-validation.log",
+  "equipmentExecution": false
+}

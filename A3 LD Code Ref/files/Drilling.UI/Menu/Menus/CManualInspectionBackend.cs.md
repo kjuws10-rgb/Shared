@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | 875c6e3d86fe2e86d2311efdc82aab829c76fb95406ee2c4b376795adf9f0cd5 |
 | 파일 분류 | code |
 | 원본 크기/행 | 111,088 bytes / 1,458 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -215,7 +215,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `IsSimulation` · L24–24
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L24-L24)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -230,7 +230,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_IsSimulation` · L24–24
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L24-L24)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -245,7 +245,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `StateDirectory` · L25–25
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L25-L25)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -260,7 +260,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_StateDirectory` · L25–25
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L25-L25)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -275,7 +275,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `LastSavedValues` · L26–26
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L26-L26)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -302,7 +302,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ConsumedMeasurements` · L27–27
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L27-L27)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -317,7 +317,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `WatchRoots` · L28–28
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L28-L28)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -332,7 +332,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ImportedInitializedOffsetKeys` · L29–29
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L29-L29)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -359,7 +359,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `LoadAsync` · L30–30
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L30-L30)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -382,7 +382,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `ReadSavedOffsetSnapshotAsync` · L31–32
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:31–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L31-L32)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:31–32](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L31-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -416,7 +416,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `ExportFinalOffsetBundleAsync` · L33–34
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:33–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L33-L34)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:33–34](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L33-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -452,7 +452,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `ExportCurrentOffsetCsvAsync` · L35–36
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:35–36](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L35-L36)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:35–36](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L35-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -489,7 +489,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ImportedOffsetDescription` · L37–37
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L37-L37)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L37-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -504,7 +504,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `EnsureCurrentAsync` · L38–38
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L38-L38)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -526,7 +526,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `ReadCurrentPositionAsync` · L39–40
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:39–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L39-L40)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:39–40](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L39-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -561,7 +561,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `GuardOperation` · L41–41
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L41-L41)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L41-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -576,7 +576,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `ExecutePointAsync` · L42–43
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:42–43](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L42-L43)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:42–43](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L42-L43)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -601,7 +601,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `ExecuteFlyingAsync` · L44–45
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:44–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L44-L45)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:44–45](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L44-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -626,7 +626,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `ExecuteFlyingAsync` · L46–52
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:46–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L46-L52)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:46–52](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L46-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -682,7 +682,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFlyingAsync` · L53–60
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:53–60](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L53-L60)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:53–60](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L53-L60)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -725,7 +725,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveAsync` · L61–63
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:61–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L61-L63)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:61–63](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L61-L63)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -751,7 +751,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveCumulativeAsync` · L64–69
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:64–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L64-L69)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:64–69](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L64-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -794,7 +794,7 @@ flowchart TD
 
 ### MethodDeclaration `ExportOffsetBundleAsync` · L70–72
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:70–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L70-L72)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:70–72](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L70-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -833,7 +833,7 @@ flowchart TD
 
 ### MethodDeclaration `ImportOffsetBundleAsync` · L73–75
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:73–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L73-L75)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:73–75](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L73-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -869,7 +869,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L76–76
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L76-L76)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -884,7 +884,7 @@ flowchart TD
 
 ### PropertyDeclaration `ReadOnly` · L85–85
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L85-L85)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L85-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -899,7 +899,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ReadOnly` · L85–85
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L85-L85)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L85-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -914,7 +914,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ReadOnly` · L85–85
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L85-L85)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L85-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -935,7 +935,7 @@ flowchart TD
 
 ### PropertyDeclaration `AppliedOffsetKeys` · L87–87
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L87-L87)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -968,7 +968,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AppliedOffsetKeys` · L87–87
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L87-L87)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -983,7 +983,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_AppliedOffsetKeys` · L87–87
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L87-L87)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1004,7 +1004,7 @@ flowchart TD
 
 ### PropertyDeclaration `ImportedResults` · L88–89
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:88–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L88-L89)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:88–89](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L88-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1031,7 +1031,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ImportedResults` · L88–88
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L88-L88)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L88-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1046,7 +1046,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ImportedResults` · L88–88
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L88-L88)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L88-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1067,7 +1067,7 @@ flowchart TD
 
 ### PropertyDeclaration `RecentResults` · L90–90
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L90-L90)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L90-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1082,7 +1082,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RecentResults` · L90–90
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L90-L90)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L90-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1097,7 +1097,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_RecentResults` · L90–90
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L90-L90)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L90-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1118,7 +1118,7 @@ flowchart TD
 
 ### PropertyDeclaration `ObservationFingerprint` · L91–91
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L91-L91)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1133,7 +1133,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ObservationFingerprint` · L91–91
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L91-L91)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1148,7 +1148,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ObservationFingerprint` · L91–91
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L91-L91)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1169,7 +1169,7 @@ flowchart TD
 
 ### PropertyDeclaration `CellLayouts` · L92–92
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L92-L92)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1184,7 +1184,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CellLayouts` · L92–92
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L92-L92)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1199,7 +1199,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_CellLayouts` · L92–92
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L92-L92)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1220,7 +1220,7 @@ flowchart TD
 
 ### PropertyDeclaration `GlassWidthMm` · L93–93
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L93-L93)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1235,7 +1235,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_GlassWidthMm` · L93–93
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L93-L93)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1250,7 +1250,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_GlassWidthMm` · L93–93
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L93-L93)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1271,7 +1271,7 @@ flowchart TD
 
 ### PropertyDeclaration `GlassHeightMm` · L94–94
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L94-L94)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1286,7 +1286,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_GlassHeightMm` · L94–94
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L94-L94)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1301,7 +1301,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_GlassHeightMm` · L94–94
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L94-L94)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1322,7 +1322,7 @@ flowchart TD
 
 ### PropertyDeclaration `InitializationCellNos` · L96–96
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L96-L96)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L96-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1343,7 +1343,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_InitializationCellNos` · L96–96
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L96-L96)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L96-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1358,7 +1358,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_InitializationCellNos` · L96–96
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L96-L96)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L96-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1379,7 +1379,7 @@ flowchart TD
 
 ### PropertyDeclaration `InitializationOffsetKeys` · L98–98
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L98-L98)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L98-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1412,7 +1412,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_InitializationOffsetKeys` · L98–98
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L98-L98)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L98-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1427,7 +1427,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_InitializationOffsetKeys` · L98–98
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L98-L98)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L98-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1448,7 +1448,7 @@ flowchart TD
 
 ### PropertyDeclaration `HasExplicitMeasurementState` · L100–100
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L100-L100)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L100-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1469,7 +1469,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_HasExplicitMeasurementState` · L100–100
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L100-L100)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L100-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1484,7 +1484,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_HasExplicitMeasurementState` · L100–100
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L100-L100)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L100-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1505,7 +1505,7 @@ flowchart TD
 
 ### PropertyDeclaration `StoredInitializedOffsetKeys` · L102–102
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L102-L102)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L102-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1526,7 +1526,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_StoredInitializedOffsetKeys` · L102–102
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L102-L102)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L102-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1541,7 +1541,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_StoredInitializedOffsetKeys` · L102–102
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L102-L102)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L102-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1562,7 +1562,7 @@ flowchart TD
 
 ### PropertyDeclaration `ShiftOffsetXmm` · L103–103
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L103-L103)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L103-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1577,7 +1577,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ShiftOffsetXmm` · L103–103
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L103-L103)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L103-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1592,7 +1592,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ShiftOffsetXmm` · L103–103
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L103-L103)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L103-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1613,7 +1613,7 @@ flowchart TD
 
 ### PropertyDeclaration `ShiftOffsetYmm` · L104–104
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L104-L104)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L104-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1628,7 +1628,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ShiftOffsetYmm` · L104–104
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L104-L104)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L104-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1643,7 +1643,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ShiftOffsetYmm` · L104–104
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L104-L104)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L104-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1664,7 +1664,7 @@ flowchart TD
 
 ### PropertyDeclaration `SavedOffsets` · L105–105
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L105-L105)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L105-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1679,7 +1679,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SavedOffsets` · L105–105
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L105-L105)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L105-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1694,7 +1694,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_SavedOffsets` · L105–105
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L105-L105)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L105-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1715,7 +1715,7 @@ flowchart TD
 
 ### PropertyDeclaration `ResultType` · L107–107
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L107-L107)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L107-L107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1736,7 +1736,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ResultType` · L107–107
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L107-L107)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L107-L107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1751,7 +1751,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ResultType` · L107–107
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L107-L107)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L107-L107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1772,7 +1772,7 @@ flowchart TD
 
 ### PropertyDeclaration `ResultLineCount` · L108–108
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L108-L108)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L108-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1787,7 +1787,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ResultLineCount` · L108–108
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L108-L108)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L108-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1802,7 +1802,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ResultLineCount` · L108–108
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L108-L108)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L108-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1823,7 +1823,7 @@ flowchart TD
 
 ### FieldDeclaration `_recipe` · L140–140
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L140-L140)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L140-L140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1838,7 +1838,7 @@ flowchart TD
 
 ### FieldDeclaration `_latest` · L141–141
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L141-L141)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L141-L141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1853,7 +1853,7 @@ flowchart TD
 
 ### FieldDeclaration `_parameters` · L142–142
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L142-L142)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L142-L142)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1881,7 +1881,7 @@ flowchart TD
 
 ### FieldDeclaration `_targets` · L143–143
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L143-L143)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L143-L143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1909,7 +1909,7 @@ flowchart TD
 
 ### FieldDeclaration `_plans` · L144–144
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L144-L144)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L144-L144)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1930,7 +1930,7 @@ flowchart TD
 
 ### FieldDeclaration `_shots` · L145–145
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L145-L145)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L145-L145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1958,7 +1958,7 @@ flowchart TD
 
 ### FieldDeclaration `_baseline` · L146–146
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L146-L146)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L146-L146)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1986,7 +1986,7 @@ flowchart TD
 
 ### FieldDeclaration `_resultCache` · L147–147
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L147-L147)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L147-L147)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2014,7 +2014,7 @@ flowchart TD
 
 ### FieldDeclaration `_sourceRun` · L148–148
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L148-L148)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L148-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2035,7 +2035,7 @@ flowchart TD
 
 ### FieldDeclaration `_sourceSimulation` · L149–149
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L149-L149)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L149-L149)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2050,7 +2050,7 @@ flowchart TD
 
 ### FieldDeclaration `_sourceStageSimulation` · L150–150
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L150-L150)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L150-L150)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2065,7 +2065,7 @@ flowchart TD
 
 ### FieldDeclaration `_sourceVisionSimulation` · L151–151
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L151-L151)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L151-L151)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2080,7 +2080,7 @@ flowchart TD
 
 ### FieldDeclaration `_shiftX` · L152–152
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L152-L152)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L152-L152)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2095,7 +2095,7 @@ flowchart TD
 
 ### FieldDeclaration `_shiftY` · L152–152
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L152-L152)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L152-L152)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2110,7 +2110,7 @@ flowchart TD
 
 ### FieldDeclaration `_legacyInitializationRevision` · L153–153
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L153-L153)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L153-L153)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2131,7 +2131,7 @@ flowchart TD
 
 ### FieldDeclaration `_legacyInitializationConfirmed` · L154–154
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L154-L154)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L154-L154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2146,7 +2146,7 @@ flowchart TD
 
 ### PropertyDeclaration `LastSavedValues` · L155–155
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L155-L155)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L155-L155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2173,7 +2173,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_LastSavedValues` · L155–155
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L155-L155)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L155-L155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2188,7 +2188,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_LastSavedValues` · L155–155
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L155-L155)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L155-L155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2209,7 +2209,7 @@ flowchart TD
 
 ### PropertyDeclaration `ConsumedMeasurements` · L156–156
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L156-L156)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L156-L156)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2224,7 +2224,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ConsumedMeasurements` · L156–156
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L156-L156)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L156-L156)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2239,7 +2239,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_ConsumedMeasurements` · L156–156
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L156-L156)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L156-L156)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2260,7 +2260,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsSimulation` · L157–164
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:157–164](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L157-L164)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:157–164](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L157-L164)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2275,7 +2275,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsSimulation` · L159–163
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:159–163](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L159-L163)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:159–163](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L159-L163)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2305,7 +2305,7 @@ flowchart TD
 
 ### PropertyDeclaration `StateDirectory` · L165–165
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L165-L165)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L165-L165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2334,7 +2334,7 @@ flowchart TD
 
 ### PropertyDeclaration `WatchRoots` · L166–167
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:166–167](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L166-L167)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:166–167](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L166-L167)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2369,7 +2369,7 @@ flowchart TD
 
 ### PropertyDeclaration `ImportedInitializedOffsetKeys` · L168–168
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L168-L168)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L168-L168)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2396,7 +2396,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ImportedInitializedOffsetKeys` · L168–168
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L168-L168)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L168-L168)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2411,7 +2411,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_ImportedInitializedOffsetKeys` · L168–168
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L168-L168)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L168-L168)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2432,7 +2432,7 @@ flowchart TD
 
 ### PropertyDeclaration `ImportedOffsetDescription` · L169–169
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L169-L169)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L169-L169)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2447,7 +2447,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ImportedOffsetDescription` · L169–169
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L169-L169)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L169-L169)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2462,7 +2462,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_ImportedOffsetDescription` · L169–169
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L169-L169)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L169-L169)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2483,7 +2483,7 @@ flowchart TD
 
 ### MethodDeclaration `CurrentSimulationModes` · L171–186
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:171–186](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L171-L186)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:171–186](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L171-L186)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2499,11 +2499,11 @@ flowchart TD
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 173 | simulationModes | resolved · 동적 구현 선택 가능 | (bool Stage, bool Vision) System.Func<(bool Stage, bool Vision)>.Invoke() |
-| 175 | manager.Interface | resolved | Drilling.Common.Interface.CInterfaceManager Drilling.Common.Managers.CManager.Interface() · Drilling.Common/Managers/CManager.cs:349 |
+| 175 | manager.Interface | resolved | Drilling.Common.Interface.CInterfaceManager Drilling.Common.Managers.CManager.Interface() · Drilling.Common/Managers/CManager.cs:351 |
 | 176 | interfaces.Melsec.Map .FirstOrDefault | resolved | Drilling.Common.Interface.ST_MELSEC_MAP_DATA? System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>.FirstOrDefault<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>(System.Func<Drilling.Common.Interface.ST_MELSEC_MAP_DATA, bool>) |
 | 177 | row.Id.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 | 178 | interfaces.GetInterfaceList(EN_EQP_MODULE.Melsec).FirstOrDefault | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA? System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.FirstOrDefault<Drilling.Common.Interface.ST_INTERFACE_DATA>() |
-| 178 | interfaces.GetInterfaceList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Interface.CInterfaceManager.GetInterfaceList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:497 |
+| 178 | interfaces.GetInterfaceList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Interface.CInterfaceManager.GetInterfaceList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:507 |
 | 185 | DeviceMode | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 185 | DeviceMode | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 
@@ -2544,7 +2544,7 @@ flowchart TD
 
 ### LocalFunctionStatement `DeviceMode` · L180–184
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:180–184](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L180-L184)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:180–184](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L180-L184)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2567,7 +2567,7 @@ flowchart TD
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 182 | interfaces.GetInterfaceCommunicationList(module).FirstOrDefault | resolved | Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS? System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.FirstOrDefault<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>(System.Func<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS, bool>) |
-| 182 | interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:527 |
+| 182 | interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:537 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2583,7 +2583,7 @@ flowchart TD
 
 ### MethodDeclaration `Mode` · L188–193
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:188–193](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L188-L193)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:188–193](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L188-L193)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2619,7 +2619,7 @@ flowchart TD
 
 ### MethodDeclaration `GuardOperation` · L195–206
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:195–206](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L195-L206)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:195–206](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L195-L206)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2636,11 +2636,11 @@ flowchart TD
 | --- | --- | --- | --- |
 | 197 | guard | resolved · 동적 구현 선택 가능 | void System.Action.Invoke() |
 | 198 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 199 | manager.Station | resolved | Drilling.Common.Station.CStationManager Drilling.Common.Managers.CManager.Station() · Drilling.Common/Managers/CManager.cs:324 |
-| 201 | manager.Interface | resolved | Drilling.Common.Interface.CInterfaceManager Drilling.Common.Managers.CManager.Interface() · Drilling.Common/Managers/CManager.cs:349 |
+| 199 | manager.Station | resolved | Drilling.Common.Station.CStationManager Drilling.Common.Managers.CManager.Station() · Drilling.Common/Managers/CManager.cs:326 |
+| 201 | manager.Interface | resolved | Drilling.Common.Interface.CInterfaceManager Drilling.Common.Managers.CManager.Interface() · Drilling.Common/Managers/CManager.cs:351 |
 | 203 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 204 | manager.Alarm().CurAlarm.Any | resolved | bool System.Collections.Generic.IEnumerable<Drilling.Common.Alarm.ST_ALARM_DATA>.Any<Drilling.Common.Alarm.ST_ALARM_DATA>(System.Func<Drilling.Common.Alarm.ST_ALARM_DATA, bool>) |
-| 204 | manager.Alarm | resolved | Drilling.Common.Alarm.CAlarmManager Drilling.Common.Managers.CManager.Alarm() · Drilling.Common/Managers/CManager.cs:372 |
+| 204 | manager.Alarm | resolved | Drilling.Common.Alarm.CAlarmManager Drilling.Common.Managers.CManager.Alarm() · Drilling.Common/Managers/CManager.cs:374 |
 | 205 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -2681,7 +2681,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadAsync` · L208–439
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:208–439](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L208-L439)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:208–439](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L208-L439)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2724,8 +2724,8 @@ flowchart TD
 | 233 | Int | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 234 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 235 | Math.Min | resolved | int System.Math.Min(int, int) |
-| 236 | .Station | resolved | Drilling.Common.Station.CStationManager Drilling.Common.Managers.CManager.Station() · Drilling.Common/Managers/CManager.cs:324 |
-| 237 | .Product | resolved | Drilling.Common.Product.CProductManager Drilling.Common.Managers.CManager.Product() · Drilling.Common/Managers/CManager.cs:339 |
+| 236 | .Station | resolved | Drilling.Common.Station.CStationManager Drilling.Common.Managers.CManager.Station() · Drilling.Common/Managers/CManager.cs:326 |
+| 237 | .Product | resolved | Drilling.Common.Product.CProductManager Drilling.Common.Managers.CManager.Product() · Drilling.Common/Managers/CManager.cs:341 |
 | 240 | ResolveCompletion | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 242 | product.RecipeId.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 | 246 | new ST_MANUAL_RESULT_FRAME | resolved | Drilling.Common.Review.ST_MANUAL_RESULT_FRAME.ST_MANUAL_RESULT_FRAME(string, string, System.DateTimeOffset?, double, double, bool, bool) · Drilling.Common/Review/CManualInspectionResultProjection.cs:10 |
@@ -3416,7 +3416,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildCellLayouts` · L446–474
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:446–474](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L446-L474)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:446–474](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L446-L474)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3574,7 +3574,7 @@ flowchart TD
 
 ### MethodDeclaration `RestoreLegacyInitializationMetadata` · L481–526
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:481–526](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L481-L526)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:481–526](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L481-L526)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3720,7 +3720,7 @@ flowchart TD
 
 ### MethodDeclaration `LegacyStateReason` · L528–571
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:528–571](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L528-L571)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:528–571](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L528-L571)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3870,7 +3870,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadResult` · L573–588
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:573–588](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L573-L588)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:573–588](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L573-L588)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3971,7 +3971,7 @@ flowchart TD
 
 ### MethodDeclaration `ObservationFingerprint` · L590–599
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:590–599](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L590-L599)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:590–599](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L590-L599)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4043,7 +4043,7 @@ flowchart TD
 
 ### MethodDeclaration `FileStamp` · L601–605
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:601–605](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L601-L605)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:601–605](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L601-L605)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4084,7 +4084,7 @@ flowchart TD
 
 ### MethodDeclaration `EnsureCurrentAsync` · L608–632
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:608–632](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L608-L632)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:608–632](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L608-L632)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4207,7 +4207,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadRecipesOffUiAsync` · L634–635
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:634–635](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L634-L635)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:634–635](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L634-L635)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4242,7 +4242,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadLatestOffsetOffUiAsync` · L637–638
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:637–638](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L637-L638)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:637–638](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L637-L638)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4278,7 +4278,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadSavedOffsetSnapshotAsync` · L640–642
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:640–642](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L640-L642)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:640–642](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L640-L642)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4313,7 +4313,7 @@ flowchart TD
 
 ### MethodDeclaration `ExportFinalOffsetBundleAsync` · L644–652
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:644–652](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L644-L652)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:644–652](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L644-L652)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4355,7 +4355,7 @@ flowchart TD
 
 ### MethodDeclaration `ExportCurrentOffsetCsvAsync` · L656–691
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:656–691](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L656-L691)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:656–691](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L656-L691)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4516,7 +4516,7 @@ flowchart TD
 
 ### MethodDeclaration `RequireOffsetCsvExportPath` · L693–718
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:693–718](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L693-L718)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:693–718](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L693-L718)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4650,7 +4650,7 @@ flowchart TD
 
 ### MethodDeclaration `IsInsidePath` · L720–725
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:720–725](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L720-L725)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:720–725](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L720-L725)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4693,7 +4693,7 @@ flowchart TD
 
 ### MethodDeclaration `FindGitAncestor` · L726–731
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:726–731](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L726-L731)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:726–731](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L726-L731)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4751,7 +4751,7 @@ flowchart TD
 
 ### MethodDeclaration `IsRecipeConfigurationPath` · L732–738
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:732–738](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L732-L738)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:732–738](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L732-L738)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4805,7 +4805,7 @@ flowchart TD
 
 ### MethodDeclaration `FindRecipeOffsetDirectory` · L739–745
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:739–745](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L739-L745)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:739–745](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L739-L745)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4859,7 +4859,7 @@ flowchart TD
 
 ### MethodDeclaration `AssertNoLinkedCsvPath` · L746–753
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:746–753](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L746-L753)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:746–753](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L746-L753)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4922,7 +4922,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadSavedState` · L757–832
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:757–832](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L757-L832)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:757–832](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L757-L832)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5223,7 +5223,7 @@ flowchart TD
 
 ### MethodDeclaration `SavedSnapshot` · L834–839
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:834–839](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L834-L839)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:834–839](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L834-L839)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5278,7 +5278,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadCurrentPositionAsync` · L841–861
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:841–861](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L841-L861)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:841–861](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L841-L861)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5302,7 +5302,7 @@ flowchart TD
 | --- | --- | --- | --- |
 | 843 | GuardOperation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 843 | EnsureCurrentAsync | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 844 | manager!.Interface | resolved | Drilling.Common.Interface.CInterfaceManager Drilling.Common.Managers.CManager.Interface() · Drilling.Common/Managers/CManager.cs:349 |
+| 844 | manager!.Interface | resolved | Drilling.Common.Interface.CInterfaceManager Drilling.Common.Managers.CManager.Interface() · Drilling.Common/Managers/CManager.cs:351 |
 | 845 | interfaces.Melsec.Map.FirstOrDefault | resolved | Drilling.Common.Interface.ST_MELSEC_MAP_DATA? System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>.FirstOrDefault<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>(System.Func<Drilling.Common.Interface.ST_MELSEC_MAP_DATA, bool>) |
 | 846 | interfaces.StageReviewSequences.Open | resolved | Drilling.Common.Station.CStageReviewSequences.Session Drilling.Common.Station.CStageReviewSequences.Open(int, System.Func<bool>?, bool, bool) · Drilling.Common/Station/CStageReviewSequences.cs:176 |
 | 847 | lease.ReadStationaryPosition | resolved | System.Threading.Tasks.Task<double> Drilling.Common.Station.CStageReviewSequences.Session.ReadStationaryPosition(Drilling.Common.Motion.EN_MANUAL_STAGE_AXIS, System.Threading.CancellationToken) · Drilling.Common/Station/CStageReviewSequences.cs:528 |
@@ -5378,7 +5378,7 @@ flowchart TD
 
 ### MethodDeclaration `FindPositionTargets` · L863–868
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:863–868](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L863-L868)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:863–868](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L863-L868)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5437,7 +5437,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecutePointAsync` · L870–900
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:870–900](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L870-L900)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:870–900](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L870-L900)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5464,7 +5464,7 @@ flowchart TD
 | --- | --- | --- | --- |
 | 873 | GuardOperation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 873 | EnsureCurrentAsync | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 881 | manager!.Interface | resolved | Drilling.Common.Interface.CInterfaceManager Drilling.Common.Managers.CManager.Interface() · Drilling.Common/Managers/CManager.cs:349 |
+| 881 | manager!.Interface | resolved | Drilling.Common.Interface.CInterfaceManager Drilling.Common.Managers.CManager.Interface() · Drilling.Common/Managers/CManager.cs:351 |
 | 882 | interfaces.Melsec.Map.FirstOrDefault | resolved | Drilling.Common.Interface.ST_MELSEC_MAP_DATA? System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>.FirstOrDefault<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>(System.Func<Drilling.Common.Interface.ST_MELSEC_MAP_DATA, bool>) |
 | 883 | interfaces.StageReviewSequences.Open | resolved | Drilling.Common.Station.CStageReviewSequences.Session Drilling.Common.Station.CStageReviewSequences.Open(int, System.Func<bool>?, bool, bool) · Drilling.Common/Station/CStageReviewSequences.cs:176 |
 | 884 | ST_REVIEW_MOTION_PARAMETERS.Read | resolved | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Review/CReviewManager.cs:4548 |
@@ -5555,7 +5555,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFlyingAsync` · L902–904
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:902–904](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L902-L904)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:902–904](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L902-L904)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5592,7 +5592,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFlyingAsync` · L906–909
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:906–909](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L906-L909)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:906–909](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L906-L909)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5630,7 +5630,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFlyingAsync` · L911–958
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:911–958](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L911-L958)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:911–958](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L911-L958)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5679,7 +5679,7 @@ flowchart TD
 | 927 | EnsureCurrentAsync | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 928 | CreateSingleFlyingRequest | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 929 | new | resolved | Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT.ST_FINE_REVIEW_CONTEXT(string, string, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>) · Drilling.Common/Review/CAutoFineReviewCoordinator.cs:361 |
-| 929 | .Product | resolved | Drilling.Common.Product.CProductManager Drilling.Common.Managers.CManager.Product() · Drilling.Common/Managers/CManager.cs:339 |
+| 929 | .Product | resolved | Drilling.Common.Product.CProductManager Drilling.Common.Managers.CManager.Product() · Drilling.Common/Managers/CManager.cs:341 |
 | 930 | new Dictionary<string, string> | resolved | System.Collections.Generic.Dictionary<string, string>.Dictionary(System.Collections.Generic.IDictionary<string, string>, System.Collections.Generic.IEqualityComparer<string>?) |
 | 933 | activeTargets | resolved · 동적 구현 선택 가능 | void System.Action<System.Collections.Generic.IReadOnlyList<string>>.Invoke(System.Collections.Generic.IReadOnlyList<string>) |
 | 933 | line.Points.Select(p=>lookup[Normalize(p.ShotKey)]).ToArray | resolved | string[] System.Collections.Generic.IEnumerable<string>.ToArray<string>() |
@@ -5830,7 +5830,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateSingleFlyingRequest` · L960–970
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:960–970](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L960-L970)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:960–970](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L960-L970)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5876,7 +5876,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveAsync` · L972–975
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:972–975](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L972-L975)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:972–975](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L972-L975)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5914,7 +5914,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveCumulativeAsync` · L977–980
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:977–980](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L977-L980)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:977–980](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L977-L980)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5953,7 +5953,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveCoreAsync` · L982–1071
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:982–1071](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L982-L1071)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:982–1071](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L982-L1071)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6040,7 +6040,7 @@ flowchart TD
 | 1043 | rebuilt.Shots.ToDictionary | resolved | System.Collections.Generic.Dictionary<string, Drilling.Common.Recipe.ST_HEAD_SHOT_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Recipe.ST_HEAD_SHOT_POINT>.ToDictionary<Drilling.Common.Recipe.ST_HEAD_SHOT_POINT, string>(System.Func<Drilling.Common.Recipe.ST_HEAD_SHOT_POINT, string>, System.Collections.Generic.IEqualityComparer<string>?) |
 | 1043 | OffsetKey | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 1044 | .Station().InvalidatePreparedReviewOffset | resolved | void Drilling.Common.Station.CStationManager.InvalidatePreparedReviewOffset() · Drilling.Common/Station/CStationManager.cs:117 |
-| 1044 | .Station | resolved | Drilling.Common.Station.CStationManager Drilling.Common.Managers.CManager.Station() · Drilling.Common/Managers/CManager.cs:324 |
+| 1044 | .Station | resolved | Drilling.Common.Station.CStationManager Drilling.Common.Managers.CManager.Station() · Drilling.Common/Managers/CManager.cs:326 |
 | 1049 | GuardOperation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 1049 | EnsureCurrentAsync | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 1051 | Task.Run | candidate | OverloadResolutionFailure |
@@ -6247,7 +6247,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildWorkingRows` · L1073–1115
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1073–1115](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1073-L1115)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1073–1115](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1073-L1115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6392,7 +6392,7 @@ flowchart TD
 
 ### MethodDeclaration `SourceWithSaveState` · L1117–1152
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1117–1152](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1117-L1152)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1117–1152](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1117-L1152)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6502,7 +6502,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ReadKeys` · L1126–1135
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1126–1135](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1126-L1135)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1126–1135](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1126-L1135)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6583,7 +6583,7 @@ flowchart TD
 
 ### MethodDeclaration `ExportOffsetBundleAsync` · L1159–1223
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1159–1223](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1159-L1223)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1159–1223](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1159-L1223)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6825,7 +6825,7 @@ flowchart TD
 
 ### MethodDeclaration `ImportOffsetBundleAsync` · L1229–1285
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1229–1285](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1229-L1285)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1229–1285](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1229-L1285)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7046,7 +7046,7 @@ flowchart TD
 
 ### MethodDeclaration `ImportOffsetCsvAsync` · L1287–1335
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1287–1335](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1287-L1335)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1287–1335](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1287-L1335)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7262,7 +7262,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateWorkingValues` · L1337–1346
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1337–1346](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1337-L1346)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1337–1346](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1337-L1346)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7332,7 +7332,7 @@ flowchart TD
 
 ### MethodDeclaration `WrittenRow` · L1348–1352
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1348–1352](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1348-L1352)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1348–1352](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1348-L1352)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7370,7 +7370,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Written` · L1350–1350
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1350–1350](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1350-L1350)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1350–1350](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1350-L1350)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7405,7 +7405,7 @@ flowchart TD
 
 ### MethodDeclaration `RequireBundlePath` · L1354–1366
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1354–1366](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1354-L1366)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1354–1366](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1354-L1366)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7475,7 +7475,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L1368–1368
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1368–1368](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1368-L1368)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1368–1368](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1368-L1368)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7502,7 +7502,7 @@ flowchart TD
 
 ### MethodDeclaration `Field` · L1369–1372
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1369–1372](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1369-L1372)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1369–1372](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1369-L1372)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7542,7 +7542,7 @@ flowchart TD
 
 ### MethodDeclaration `Parameters` · L1373–1380
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1373–1380](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1373-L1380)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1373–1380](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1373-L1380)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7608,7 +7608,7 @@ flowchart TD
 
 ### MethodDeclaration `RunIdentity` · L1381–1386
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1381–1386](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1381-L1386)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1381–1386](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1381-L1386)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7623,8 +7623,8 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1383 | .Product | resolved | Drilling.Common.Product.CProductManager Drilling.Common.Managers.CManager.Product() · Drilling.Common/Managers/CManager.cs:339 |
-| 1383 | .Station | resolved | Drilling.Common.Station.CStationManager Drilling.Common.Managers.CManager.Station() · Drilling.Common/Managers/CManager.cs:324 |
+| 1383 | .Product | resolved | Drilling.Common.Product.CProductManager Drilling.Common.Managers.CManager.Product() · Drilling.Common/Managers/CManager.cs:341 |
+| 1383 | .Station | resolved | Drilling.Common.Station.CStationManager Drilling.Common.Managers.CManager.Station() · Drilling.Common/Managers/CManager.cs:326 |
 | 1384 | CreateRunIdentity | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -7644,7 +7644,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveCompletion` · L1387–1396
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1387–1396](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1387-L1396)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1387–1396](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1387-L1396)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7696,7 +7696,7 @@ flowchart TD
 
 ### MethodDeclaration `LegacyRunIdentity` · L1397–1401
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1397–1401](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1397-L1401)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1397–1401](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1397-L1401)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7711,8 +7711,8 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1399 | .Product | resolved | Drilling.Common.Product.CProductManager Drilling.Common.Managers.CManager.Product() · Drilling.Common/Managers/CManager.cs:339 |
-| 1399 | .Station | resolved | Drilling.Common.Station.CStationManager Drilling.Common.Managers.CManager.Station() · Drilling.Common/Managers/CManager.cs:324 |
+| 1399 | .Product | resolved | Drilling.Common.Product.CProductManager Drilling.Common.Managers.CManager.Product() · Drilling.Common/Managers/CManager.cs:341 |
+| 1399 | .Station | resolved | Drilling.Common.Station.CStationManager Drilling.Common.Managers.CManager.Station() · Drilling.Common/Managers/CManager.cs:326 |
 | 1400 | Digest | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -7732,7 +7732,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateRunIdentity` · L1402–1409
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1402–1409](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1402-L1409)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1402–1409](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1402-L1409)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7778,7 +7778,7 @@ flowchart TD
 
 ### MethodDeclaration `Measurement` · L1410–1417
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1410–1417](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1410-L1417)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1410–1417](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1410-L1417)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7834,7 +7834,7 @@ flowchart TD
 
 ### MethodDeclaration `Signature` · L1418–1422
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1418–1422](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1418-L1422)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1418–1422](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1418-L1422)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7883,7 +7883,7 @@ flowchart TD
 
 ### MethodDeclaration `ShiftSignature` · L1423–1423
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1423–1423](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1423-L1423)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1423–1423](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1423-L1423)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7910,7 +7910,7 @@ flowchart TD
 
 ### MethodDeclaration `CoordinateSignature` · L1424–1424
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1424–1424](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1424-L1424)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1424–1424](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1424-L1424)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7939,7 +7939,7 @@ flowchart TD
 
 ### MethodDeclaration `Digest` · L1425–1425
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1425–1425](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1425-L1425)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1425–1425](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1425-L1425)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7976,7 +7976,7 @@ flowchart TD
 
 ### MethodDeclaration `DigestFile` · L1426–1426
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1426–1426](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1426-L1426)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1426–1426](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1426-L1426)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8016,7 +8016,7 @@ flowchart TD
 
 ### MethodDeclaration `Revision` · L1427–1428
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1427–1428](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1427-L1428)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1427–1428](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1427-L1428)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8053,7 +8053,7 @@ flowchart TD
 
 ### MethodDeclaration `Normalize` · L1429–1429
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1429–1429](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1429-L1429)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1429–1429](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1429-L1429)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8092,7 +8092,7 @@ flowchart TD
 
 ### MethodDeclaration `SamePath` · L1430–1435
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1430–1435](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1430-L1435)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1430–1435](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1430-L1435)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8153,7 +8153,7 @@ flowchart TD
 
 ### MethodDeclaration `InferResultType` · L1436–1446
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1436–1446](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1436-L1446)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1436–1446](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1436-L1446)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8240,7 +8240,7 @@ flowchart TD
 
 ### MethodDeclaration `OffsetKey` · L1447–1447
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1447–1447](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1447-L1447)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1447–1447](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1447-L1447)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8262,7 +8262,7 @@ flowchart TD
 
 ### MethodDeclaration `Int` · L1448–1448
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1448–1448](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1448-L1448)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1448–1448](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1448-L1448)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8296,7 +8296,7 @@ flowchart TD
 
 ### MethodDeclaration `Number` · L1449–1450
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1449–1450](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1449-L1450)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1449–1450](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1449-L1450)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8336,7 +8336,7 @@ flowchart TD
 
 ### MethodDeclaration `AtomicText` · L1451–1456
 
-[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1451–1456](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1451-L1456)
+[Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1451–1456](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1451-L1456)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

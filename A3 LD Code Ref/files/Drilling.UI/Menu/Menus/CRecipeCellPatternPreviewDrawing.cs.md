@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | 643ca42558d183c75bd9650b427ea7942ff5456048314e6a05b8b126227da990 |
 | 파일 분류 | code |
 | 원본 크기/행 | 32,123 bytes / 669 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -76,7 +76,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `CellMapPortraitDesignWidth` · L9–9
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L9-L9)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -97,7 +97,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `CellMapPortraitDesignHeight` · L10–10
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L10-L10)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -118,7 +118,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `CellMapLandscapeDesignWidth` · L11–11
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L11-L11)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -139,7 +139,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `CellMapLandscapeDesignHeight` · L12–12
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L12-L12)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -160,7 +160,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `ShotDetailDesignWidth` · L13–13
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L13-L13)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -181,7 +181,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `ShotDetailDesignHeight` · L14–14
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L14-L14)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -202,7 +202,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `CellMapPortraitRect` · L15–15
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L15-L15)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -230,7 +230,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `CellMapLandscapeRect` · L16–16
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L16-L16)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -258,7 +258,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `ShotDetailRect` · L17–17
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L17-L17)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -286,7 +286,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `GetCellMapDesignWidth` · L18–21
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:18–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L18-L21)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:18–21](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L18-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -305,8 +305,8 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:444–444](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L444-L444) | CRecipeCellPatternPreviewDrawing.GetCellMapDesignWidth | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L43-L43) | GetCellMapDesignWidth | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:444–444](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L444-L444) | CRecipeCellPatternPreviewDrawing.GetCellMapDesignWidth | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L43-L43) | GetCellMapDesignWidth | False |
 
 호출하는 대상과 해석 범위:
 
@@ -326,7 +326,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `GetCellMapDesignHeight` · L23–26
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:23–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L23-L26)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:23–26](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L23-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -345,8 +345,8 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L453-L453) | CRecipeCellPatternPreviewDrawing.GetCellMapDesignHeight | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L44-L44) | GetCellMapDesignHeight | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L453-L453) | CRecipeCellPatternPreviewDrawing.GetCellMapDesignHeight | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L44-L44) | GetCellMapDesignHeight | False |
 
 호출하는 대상과 해석 범위:
 
@@ -366,7 +366,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `CreateCellMap` · L28–70
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:28–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L28-L70)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:28–70](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L28-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -389,7 +389,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:2176–2176](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L2176-L2176) | CRecipeCellPatternPreviewDrawing.CreateCellMap | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:2176–2176](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L2176-L2176) | CRecipeCellPatternPreviewDrawing.CreateCellMap | False |
 
 호출하는 대상과 해석 범위:
 
@@ -495,7 +495,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateShotDetail` · L72–122
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:72–122](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L72-L122)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:72–122](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L72-L122)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -517,7 +517,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:2177–2177](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L2177-L2177) | CRecipeCellPatternPreviewDrawing.CreateShotDetail | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:2177–2177](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L2177-L2177) | CRecipeCellPatternPreviewDrawing.CreateShotDetail | False |
 
 호출하는 대상과 해석 범위:
 
@@ -644,7 +644,7 @@ flowchart TD
 
 ### MethodDeclaration `TryResolveCellShotNo` · L124–139
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:124–139](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L124-L139)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:124–139](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L124-L139)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -666,8 +666,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:919–919](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L919-L919) | CRecipeCellPatternPreviewDrawing.TryResolveCellShotNo | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:930–930](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L930-L930) | CRecipeCellPatternPreviewDrawing.TryResolveCellShotNo | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:919–919](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L919-L919) | CRecipeCellPatternPreviewDrawing.TryResolveCellShotNo | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:930–930](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L930-L930) | CRecipeCellPatternPreviewDrawing.TryResolveCellShotNo | False |
 
 호출하는 대상과 해석 범위:
 
@@ -719,7 +719,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawMapGrid` · L141–157
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:141–157](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L141-L157)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:141–157](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L141-L157)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -798,7 +798,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawShotCenters` · L159–184
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:159–184](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L159-L184)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:159–184](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L159-L184)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -892,7 +892,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawMaskingAreas` · L186–211
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:186–211](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L186-L211)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:186–211](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L186-L211)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -972,7 +972,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawEdgeMaskingArea` · L213–239
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:213–239](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L213-L239)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:213–239](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L213-L239)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1054,7 +1054,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawEdgeMaskingOutline` · L241–257
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:241–257](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L241-L257)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:241–257](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L241-L257)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1117,7 +1117,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildEdgeMaskingGeometry` · L259–288
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:259–288](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L259-L288)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:259–288](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L259-L288)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1138,8 +1138,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L220-L220) | BuildEdgeMaskingGeometry | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:248–248](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L248-L248) | BuildEdgeMaskingGeometry | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L220-L220) | BuildEdgeMaskingGeometry | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:248–248](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L248-L248) | BuildEdgeMaskingGeometry | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1196,7 +1196,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildEdgeMaskingRectGeometry` · L290–310
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:290–310](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L290-L310)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:290–310](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L290-L310)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1217,7 +1217,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L269-L269) | BuildEdgeMaskingRectGeometry | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L269-L269) | BuildEdgeMaskingRectGeometry | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1277,7 +1277,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildMaskingAreaGeometry` · L312–339
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:312–339](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L312-L339)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:312–339](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L312-L339)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1298,7 +1298,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L199-L199) | BuildMaskingAreaGeometry | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L199-L199) | BuildMaskingAreaGeometry | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1364,7 +1364,7 @@ flowchart TD
 
 ### MethodDeclaration `TryProjectDoeOriginToCellMap` · L341–359
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:341–359](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L341-L359)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:341–359](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L341-L359)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1386,11 +1386,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:293–293](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L293-L293) | TryProjectDoeOriginToCellMap | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L294-L294) | TryProjectDoeOriginToCellMap | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L295-L295) | TryProjectDoeOriginToCellMap | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L296-L296) | TryProjectDoeOriginToCellMap | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:324–324](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L324-L324) | TryProjectDoeOriginToCellMap | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:293–293](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L293-L293) | TryProjectDoeOriginToCellMap | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L294-L294) | TryProjectDoeOriginToCellMap | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L295-L295) | TryProjectDoeOriginToCellMap | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L296-L296) | TryProjectDoeOriginToCellMap | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:324–324](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L324-L324) | TryProjectDoeOriginToCellMap | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1448,7 +1448,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawMaskingHatches` · L361–376
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:361–376](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L361-L376)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:361–376](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L361-L376)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1510,7 +1510,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawMaskedShots` · L378–418
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:378–418](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L378-L418)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:378–418](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L378-L418)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1609,7 +1609,7 @@ flowchart TD
 
 ### LocalFunctionStatement `DrawShotMarkers` · L405–417
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:405–417](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L405-L417)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:405–417](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L405-L417)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1679,7 +1679,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawSelectedShot` · L420–438
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:420–438](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L420-L438)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:420–438](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L420-L438)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1761,7 +1761,7 @@ flowchart TD
 
 ### MethodDeclaration `GetShotMapPoint` · L441–442
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:441–442](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L441-L442)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:441–442](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L441-L442)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1798,7 +1798,7 @@ flowchart TD
 
 ### MethodDeclaration `IsLandscape` · L444–447
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:444–447](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L444-L447)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:444–447](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L444-L447)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1817,9 +1817,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L20-L20) | IsLandscape | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L25-L25) | IsLandscape | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:451–451](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L451-L451) | IsLandscape | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L20-L20) | IsLandscape | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L25-L25) | IsLandscape | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:451–451](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L451-L451) | IsLandscape | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1831,7 +1831,7 @@ flowchart TD
 
 ### MethodDeclaration `GetCellMapRect` · L449–452
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:449–452](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L449-L452)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:449–452](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L449-L452)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1850,8 +1850,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L45-L45) | GetCellMapRect | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L129-L129) | GetCellMapRect | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L45-L45) | GetCellMapRect | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L129-L129) | GetCellMapRect | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1871,7 +1871,7 @@ flowchart TD
 
 ### MethodDeclaration `GetProcessedMapRect` · L454–471
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:454–471](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L454-L471)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:454–471](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L454-L471)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1891,8 +1891,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L46-L46) | GetProcessedMapRect | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L129-L129) | GetProcessedMapRect | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L46-L46) | GetProcessedMapRect | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L129-L129) | GetProcessedMapRect | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1944,7 +1944,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawExcludedTargetEdges` · L473–490
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:473–490](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L473-L490)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:473–490](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L473-L490)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2011,7 +2011,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawBeamPitchGrid` · L492–505
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:492–505](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L492-L505)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:492–505](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L492-L505)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2083,7 +2083,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawPixelLattice` · L507–539
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:507–539](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L507-L539)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:507–539](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L507-L539)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2184,7 +2184,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawDoeBeams` · L541–568
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:541–568](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L541-L568)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:541–568](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L541-L568)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2307,7 +2307,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawLaserOffStamp` · L570–579
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:570–579](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L570-L579)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:570–579](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L570-L579)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2370,7 +2370,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatBeamList` · L581–608
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:581–608](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L581-L608)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:581–608](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L581-L608)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2389,7 +2389,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:577–577](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L577-L577) | FormatBeamList | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:577–577](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L577-L577) | FormatBeamList | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2458,7 +2458,7 @@ flowchart TD
 
 ### MethodDeclaration `ToDetailPoint` · L610–614
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:610–614](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L610-L614)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:610–614](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L610-L614)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2480,13 +2480,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L93-L93) | ToDetailPoint | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:498–498](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L498-L498) | ToDetailPoint | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L499-L499) | ToDetailPoint | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:501–501](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L501-L501) | ToDetailPoint | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:502–502](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L502-L502) | ToDetailPoint | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:531–531](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L531-L531) | ToDetailPoint | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:560–560](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L560-L560) | ToDetailPoint | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L93-L93) | ToDetailPoint | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:498–498](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L498-L498) | ToDetailPoint | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L499-L499) | ToDetailPoint | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:501–501](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L501-L501) | ToDetailPoint | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:502–502](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L502-L502) | ToDetailPoint | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:531–531](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L531-L531) | ToDetailPoint | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:560–560](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L560-L560) | ToDetailPoint | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2509,7 +2509,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawAxes` · L616–631
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:616–631](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L616-L631)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:616–631](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L616-L631)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2589,7 +2589,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawText` · L633–637
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:633–637](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L633-L637)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:633–637](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L633-L637)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2632,7 +2632,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawCenteredText` · L639–643
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:639–643](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L639-L643)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:639–643](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L639-L643)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2677,7 +2677,7 @@ flowchart TD
 
 ### MethodDeclaration `CreatePen` · L645–650
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:645–650](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L645-L650)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:645–650](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L645-L650)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2700,21 +2700,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L62-L62) | CreatePen | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L94-L94) | CreatePen | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L114-L114) | CreatePen | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L145-L145) | CreatePen | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L194-L194) | CreatePen | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L195-L195) | CreatePen | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L232-L232) | CreatePen | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:233–233](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L233-L233) | CreatePen | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L255-L255) | CreatePen | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:396–396](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L396-L396) | CreatePen | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:398–398](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L398-L398) | CreatePen | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:480–480](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L480-L480) | CreatePen | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L494-L494) | CreatePen | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:574–574](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L574-L574) | CreatePen | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:618–618](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L618-L618) | CreatePen | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L62-L62) | CreatePen | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L94-L94) | CreatePen | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L114-L114) | CreatePen | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L145-L145) | CreatePen | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L194-L194) | CreatePen | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L195-L195) | CreatePen | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L232-L232) | CreatePen | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:233–233](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L233-L233) | CreatePen | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L255-L255) | CreatePen | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:396–396](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L396-L396) | CreatePen | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:398–398](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L398-L398) | CreatePen | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:480–480](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L480-L480) | CreatePen | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L494-L494) | CreatePen | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:574–574](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L574-L574) | CreatePen | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:618–618](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L618-L618) | CreatePen | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2739,7 +2739,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateBrush` · L652–657
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:652–657](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L652-L657)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:652–657](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L652-L657)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2761,33 +2761,33 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L51-L51) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L52-L52) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L90-L90) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L91-L91) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L107-L107) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L107-L107) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L183-L183) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L193-L193) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L231-L231) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L395-L395) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:397–397](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L397-L397) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L431-L431) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L432-L432) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L432-L432) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:435–435](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L435-L435) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:538–538](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L538-L538) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:544–544](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L544-L544) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:545–545](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L545-L545) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:546–546](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L546-L546) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:547–547](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L547-L547) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:548–548](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L548-L548) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:549–549](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L549-L549) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:573–573](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L573-L573) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:576–576](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L576-L576) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:578–578](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L578-L578) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:628–628](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L628-L628) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:647–647](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L647-L647) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L51-L51) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L52-L52) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L90-L90) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L91-L91) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L107-L107) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L107-L107) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:183–183](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L183-L183) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L193-L193) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L231-L231) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L395-L395) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:397–397](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L397-L397) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L431-L431) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L432-L432) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L432-L432) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:435–435](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L435-L435) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:538–538](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L538-L538) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:544–544](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L544-L544) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:545–545](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L545-L545) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:546–546](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L546-L546) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:547–547](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L547-L547) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:548–548](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L548-L548) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:549–549](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L549-L549) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:573–573](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L573-L573) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:576–576](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L576-L576) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:578–578](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L578-L578) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:628–628](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L628-L628) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:647–647](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L647-L647) | CreateBrush | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2812,7 +2812,7 @@ flowchart TD
 
 ### MethodDeclaration `AddCircle` · L659–668
 
-[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:659–668](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L659-L668)
+[Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs:659–668](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs#L659-L668)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

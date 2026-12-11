@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | c315e6675ba7269a8ecc6f8440a19c652af89dfce7bb694f87ecc12c46d2b4ec |
 | 파일 분류 | code |
 | 원본 크기/행 | 10,588 bytes / 248 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -49,7 +49,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LandscapeWidth` · L8–8
 
-[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L8-L8)
+[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L8-L8)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -70,7 +70,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LandscapeHeight` · L9–9
 
-[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L9-L9)
+[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -91,7 +91,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `PortraitWidth` · L10–10
 
-[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L10-L10)
+[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -112,7 +112,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `PortraitHeight` · L11–11
 
-[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L11-L11)
+[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -133,7 +133,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `MapMargin` · L12–12
 
-[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L12-L12)
+[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -154,7 +154,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `Create` · L14–114
 
-[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:14–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L14-L114)
+[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:14–114](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L14-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -174,7 +174,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3899–3899](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3899-L3899) | CCoordinateShotMapPreviewDrawing.Create | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3899–3899](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3899-L3899) | CCoordinateShotMapPreviewDrawing.Create | False |
 
 호출하는 대상과 해석 범위:
 
@@ -420,7 +420,7 @@ flowchart TD
 
 ### MethodDeclaration `AddSelection` · L116–131
 
-[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:116–131](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L116-L131)
+[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:116–131](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L116-L131)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -443,7 +443,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3464–3464](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3464-L3464) | CCoordinateShotMapPreviewDrawing.AddSelection | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3464–3464](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3464-L3464) | CCoordinateShotMapPreviewDrawing.AddSelection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -497,7 +497,7 @@ flowchart TD
 
 ### MethodDeclaration `TryResolveShot` · L133–157
 
-[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:133–157](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L133-L157)
+[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:133–157](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L133-L157)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -521,7 +521,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2948–2948](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2948-L2948) | CCoordinateShotMapPreviewDrawing.TryResolveShot | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2948–2948](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2948-L2948) | CCoordinateShotMapPreviewDrawing.TryResolveShot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -569,7 +569,7 @@ flowchart TD
 
 ### MethodDeclaration `GetSurfaceSize` · L159–164
 
-[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:159–164](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L159-L164)
+[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:159–164](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L159-L164)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -589,8 +589,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L29-L29) | GetSurfaceSize | False |
-| [Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L168-L168) | GetSurfaceSize | False |
+| [Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L29-L29) | GetSurfaceSize | False |
+| [Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L168-L168) | GetSurfaceSize | False |
 
 호출하는 대상과 해석 범위:
 
@@ -612,7 +612,7 @@ flowchart TD
 
 ### MethodDeclaration `GetMapRect` · L166–170
 
-[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:166–170](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L166-L170)
+[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:166–170](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L166-L170)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -632,9 +632,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L30-L30) | GetMapRect | False |
-| [Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L120-L120) | GetMapRect | False |
-| [Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L148-L148) | GetMapRect | False |
+| [Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L30-L30) | GetMapRect | False |
+| [Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L120-L120) | GetMapRect | False |
+| [Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L148-L148) | GetMapRect | False |
 
 호출하는 대상과 해석 범위:
 
@@ -657,7 +657,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawGrid` · L172–189
 
-[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:172–189](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L172-L189)
+[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:172–189](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L172-L189)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -744,7 +744,7 @@ flowchart TD
 
 ### MethodDeclaration `DrawSelectedShot` · L191–213
 
-[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:191–213](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L191-L213)
+[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:191–213](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L191-L213)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -826,7 +826,7 @@ flowchart TD
 
 ### MethodDeclaration `AddRectangle` · L215–221
 
-[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:215–221](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L215-L221)
+[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:215–221](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L215-L221)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -866,7 +866,7 @@ flowchart TD
 
 ### MethodDeclaration `AddMaskCross` · L223–229
 
-[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:223–229](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L223-L229)
+[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:223–229](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L223-L229)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -916,7 +916,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateBrush` · L231–236
 
-[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:231–236](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L231-L236)
+[Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:231–236](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L231-L236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -937,10 +937,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L79-L79) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L80-L80) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L105-L105) | CreateBrush | False |
-| [Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L206-L206) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L79-L79) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L80-L80) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L105-L105) | CreateBrush | False |
+| [Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L206-L206) | CreateBrush | False |
 
 호출하는 대상과 해석 범위:
 

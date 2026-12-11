@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
-| 원본 SHA256 | 9eb0989a881e5e1a8a9d35c17326583f983fb49f30f7391f2d867c4c776a34e2 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
+| 원본 SHA256 | aaca11205926dcf7dc23b210e9c37ca37d7d59a89ebd334a4383bdf53a74a587 |
 | 파일 분류 | code |
-| 원본 크기/행 | 16,295 bytes / 296 physical lines |
+| 원본 크기/행 | 16,444 bytes / 297 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -21,14 +21,14 @@
 
 | 타입 | 구분 | 원본 범위 | 선언/상속 |
 | --- | --- | --- | --- |
-| CSettingManager | ClassDeclaration | 14–191 | CSettingManager |
-| CRunOptionSettings | ClassDeclaration | 194–241 | CRunOptionSettings |
-| ST_RUN_OPTION_SETTINGS | RecordDeclaration | 243–255 | ST_RUN_OPTION_SETTINGS |
-| EN_SETTING_TAB | EnumDeclaration | 257–264 | EN_SETTING_TAB |
-| ST_SYSTEM_PARAMETER | RecordDeclaration | 266–282 | ST_SYSTEM_PARAMETER |
-| ST_SETTING_HISTORY | RecordDeclaration | 283–283 | ST_SETTING_HISTORY |
-| CSettingFileBase | ClassDeclaration | 284–289 | CSettingFileBase |
-| CInterfaceFileBase | ClassDeclaration | 291–295 | CInterfaceFileBase |
+| CSettingManager | ClassDeclaration | 14–192 | CSettingManager |
+| CRunOptionSettings | ClassDeclaration | 195–242 | CRunOptionSettings |
+| ST_RUN_OPTION_SETTINGS | RecordDeclaration | 244–256 | ST_RUN_OPTION_SETTINGS |
+| EN_SETTING_TAB | EnumDeclaration | 258–265 | EN_SETTING_TAB |
+| ST_SYSTEM_PARAMETER | RecordDeclaration | 267–283 | ST_SYSTEM_PARAMETER |
+| ST_SETTING_HISTORY | RecordDeclaration | 284–284 | ST_SETTING_HISTORY |
+| CSettingFileBase | ClassDeclaration | 285–290 | CSettingFileBase |
+| CInterfaceFileBase | ClassDeclaration | 292–296 | CInterfaceFileBase |
 
 ## 멤버 빠른 목록
 
@@ -59,48 +59,48 @@
 | LoadHistory | MethodDeclaration | L158–161 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY> Drilling.Common.Managers.CSettingManager.LoadHistory(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) |
 | LoadInterfaceList | MethodDeclaration | L163–166 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Managers.CSettingManager.LoadInterfaceList(System.Threading.CancellationToken) |
 | SaveInterfaceList | MethodDeclaration | L168–172 | System.Threading.Tasks.Task Drilling.Common.Managers.CSettingManager.SaveInterfaceList(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>, System.Threading.CancellationToken) |
-| ConnectInterface | MethodDeclaration | L174–177 | System.Threading.Tasks.Task Drilling.Common.Managers.CSettingManager.ConnectInterface(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken) |
-| ConnectOfflineInterfaces | MethodDeclaration | L179–180 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_CONNECT_RESULT> Drilling.Common.Managers.CSettingManager.ConnectOfflineInterfaces(System.IProgress<Drilling.Common.Interface.ST_INTERFACE_CONNECT_PROGRESS>, System.Threading.CancellationToken) |
-| DisconnectInterface | MethodDeclaration | L182–185 | System.Threading.Tasks.Task Drilling.Common.Managers.CSettingManager.DisconnectInterface(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken) |
-| ReconnectInterface | MethodDeclaration | L187–190 | System.Threading.Tasks.Task Drilling.Common.Managers.CSettingManager.ReconnectInterface(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken) |
-| ZeroDefence | FieldDeclaration | L196–196 | string Drilling.Common.Managers.CRunOptionSettings.ZeroDefence |
-| CurrentGroup | FieldDeclaration | L197–197 | string Drilling.Common.Managers.CRunOptionSettings.CurrentGroup |
-| FollowUp | FieldDeclaration | L198–198 | string Drilling.Common.Managers.CRunOptionSettings.FollowUp |
-| DistortionGroup0 | FieldDeclaration | L199–199 | string Drilling.Common.Managers.CRunOptionSettings.DistortionGroup0 |
-| DistortionGroup1 | FieldDeclaration | L200–200 | string Drilling.Common.Managers.CRunOptionSettings.DistortionGroup1 |
-| DistortionGroup2 | FieldDeclaration | L201–201 | string Drilling.Common.Managers.CRunOptionSettings.DistortionGroup2 |
-| ReviewMethod | FieldDeclaration | L202–202 | string Drilling.Common.Managers.CRunOptionSettings.ReviewMethod |
-| ReviewLine | FieldDeclaration | L203–203 | string Drilling.Common.Managers.CRunOptionSettings.ReviewLine |
-| ImmediateRetry | FieldDeclaration | L204–204 | string Drilling.Common.Managers.CRunOptionSettings.ImmediateRetry |
-| RetryCount | FieldDeclaration | L205–205 | string Drilling.Common.Managers.CRunOptionSettings.RetryCount |
-| Keys | FieldDeclaration | L206–206 | System.Collections.Generic.HashSet<string> Drilling.Common.Managers.CRunOptionSettings.Keys |
-| IsKey | MethodDeclaration | L207–207 | bool Drilling.Common.Managers.CRunOptionSettings.IsKey(string) |
-| Read | MethodDeclaration | L208–208 | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(Drilling.Common.Managers.CSettingManager) |
-| Read | MethodDeclaration | L209–232 | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) |
-| Number | LocalFunctionStatement | L224–231 | int Number(string, int, int, int) |
-| EncodeLine | MethodDeclaration | L234–240 | int Drilling.Common.Managers.CRunOptionSettings.EncodeLine(int) |
-| DistortionGroupMask | PropertyDeclaration | L245–245 | int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.DistortionGroupMask |
-| get_DistortionGroupMask | GetAccessorDeclaration | L245–245 | int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.DistortionGroupMask.get |
-| set_DistortionGroupMask | InitAccessorDeclaration | L245–245 | void Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.DistortionGroupMask.init |
-| DistortionGroups | PropertyDeclaration | L246–246 | System.Collections.Generic.IReadOnlyList<int> Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.DistortionGroups |
-| ReviewLineCount | PropertyDeclaration | L247–253 | int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.ReviewLineCount |
-| ReviewOptions | PropertyDeclaration | L254–254 | Drilling.Common.Review.ST_AUTO_REVIEW_OPTIONS Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.ReviewOptions |
-| Option | EnumMemberDeclaration | L259–259 | Drilling.Common.Managers.EN_SETTING_TAB.Option |
-| Interface | EnumMemberDeclaration | L260–260 | Drilling.Common.Managers.EN_SETTING_TAB.Interface |
-| Io | EnumMemberDeclaration | L261–261 | Drilling.Common.Managers.EN_SETTING_TAB.Io |
-| Motor | EnumMemberDeclaration | L262–262 | Drilling.Common.Managers.EN_SETTING_TAB.Motor |
-| Alarm | EnumMemberDeclaration | L263–263 | Drilling.Common.Managers.EN_SETTING_TAB.Alarm |
-| Load | MethodDeclaration | L286–286 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Drilling.Common.Managers.CSettingFileBase.Load(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) |
-| Save | MethodDeclaration | L287–287 | void Drilling.Common.Managers.CSettingFileBase.Save(Drilling.Common.Managers.EN_SETTING_TAB, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, System.Threading.CancellationToken) |
-| LoadHistory | MethodDeclaration | L288–288 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY> Drilling.Common.Managers.CSettingFileBase.LoadHistory(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) |
-| LoadAll | MethodDeclaration | L293–293 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Managers.CInterfaceFileBase.LoadAll(System.Threading.CancellationToken) |
-| SaveAll | MethodDeclaration | L294–294 | void Drilling.Common.Managers.CInterfaceFileBase.SaveAll(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>, System.Threading.CancellationToken) |
+| ConnectInterface | MethodDeclaration | L174–178 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Managers.CSettingManager.ConnectInterface(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken) |
+| ConnectOfflineInterfaces | MethodDeclaration | L180–181 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_CONNECT_RESULT> Drilling.Common.Managers.CSettingManager.ConnectOfflineInterfaces(System.IProgress<Drilling.Common.Interface.ST_INTERFACE_CONNECT_PROGRESS>, System.Threading.CancellationToken) |
+| DisconnectInterface | MethodDeclaration | L183–186 | System.Threading.Tasks.Task Drilling.Common.Managers.CSettingManager.DisconnectInterface(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken) |
+| ReconnectInterface | MethodDeclaration | L188–191 | System.Threading.Tasks.Task Drilling.Common.Managers.CSettingManager.ReconnectInterface(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken) |
+| ZeroDefence | FieldDeclaration | L197–197 | string Drilling.Common.Managers.CRunOptionSettings.ZeroDefence |
+| CurrentGroup | FieldDeclaration | L198–198 | string Drilling.Common.Managers.CRunOptionSettings.CurrentGroup |
+| FollowUp | FieldDeclaration | L199–199 | string Drilling.Common.Managers.CRunOptionSettings.FollowUp |
+| DistortionGroup0 | FieldDeclaration | L200–200 | string Drilling.Common.Managers.CRunOptionSettings.DistortionGroup0 |
+| DistortionGroup1 | FieldDeclaration | L201–201 | string Drilling.Common.Managers.CRunOptionSettings.DistortionGroup1 |
+| DistortionGroup2 | FieldDeclaration | L202–202 | string Drilling.Common.Managers.CRunOptionSettings.DistortionGroup2 |
+| ReviewMethod | FieldDeclaration | L203–203 | string Drilling.Common.Managers.CRunOptionSettings.ReviewMethod |
+| ReviewLine | FieldDeclaration | L204–204 | string Drilling.Common.Managers.CRunOptionSettings.ReviewLine |
+| ImmediateRetry | FieldDeclaration | L205–205 | string Drilling.Common.Managers.CRunOptionSettings.ImmediateRetry |
+| RetryCount | FieldDeclaration | L206–206 | string Drilling.Common.Managers.CRunOptionSettings.RetryCount |
+| Keys | FieldDeclaration | L207–207 | System.Collections.Generic.HashSet<string> Drilling.Common.Managers.CRunOptionSettings.Keys |
+| IsKey | MethodDeclaration | L208–208 | bool Drilling.Common.Managers.CRunOptionSettings.IsKey(string) |
+| Read | MethodDeclaration | L209–209 | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(Drilling.Common.Managers.CSettingManager) |
+| Read | MethodDeclaration | L210–233 | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) |
+| Number | LocalFunctionStatement | L225–232 | int Number(string, int, int, int) |
+| EncodeLine | MethodDeclaration | L235–241 | int Drilling.Common.Managers.CRunOptionSettings.EncodeLine(int) |
+| DistortionGroupMask | PropertyDeclaration | L246–246 | int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.DistortionGroupMask |
+| get_DistortionGroupMask | GetAccessorDeclaration | L246–246 | int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.DistortionGroupMask.get |
+| set_DistortionGroupMask | InitAccessorDeclaration | L246–246 | void Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.DistortionGroupMask.init |
+| DistortionGroups | PropertyDeclaration | L247–247 | System.Collections.Generic.IReadOnlyList<int> Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.DistortionGroups |
+| ReviewLineCount | PropertyDeclaration | L248–254 | int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.ReviewLineCount |
+| ReviewOptions | PropertyDeclaration | L255–255 | Drilling.Common.Review.ST_AUTO_REVIEW_OPTIONS Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.ReviewOptions |
+| Option | EnumMemberDeclaration | L260–260 | Drilling.Common.Managers.EN_SETTING_TAB.Option |
+| Interface | EnumMemberDeclaration | L261–261 | Drilling.Common.Managers.EN_SETTING_TAB.Interface |
+| Io | EnumMemberDeclaration | L262–262 | Drilling.Common.Managers.EN_SETTING_TAB.Io |
+| Motor | EnumMemberDeclaration | L263–263 | Drilling.Common.Managers.EN_SETTING_TAB.Motor |
+| Alarm | EnumMemberDeclaration | L264–264 | Drilling.Common.Managers.EN_SETTING_TAB.Alarm |
+| Load | MethodDeclaration | L287–287 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Drilling.Common.Managers.CSettingFileBase.Load(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) |
+| Save | MethodDeclaration | L288–288 | void Drilling.Common.Managers.CSettingFileBase.Save(Drilling.Common.Managers.EN_SETTING_TAB, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, System.Threading.CancellationToken) |
+| LoadHistory | MethodDeclaration | L289–289 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY> Drilling.Common.Managers.CSettingFileBase.LoadHistory(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) |
+| LoadAll | MethodDeclaration | L294–294 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Managers.CInterfaceFileBase.LoadAll(System.Threading.CancellationToken) |
+| SaveAll | MethodDeclaration | L295–295 | void Drilling.Common.Managers.CInterfaceFileBase.SaveAll(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>, System.Threading.CancellationToken) |
 
 ## 멤버별 상세 계약·호출·처리 해설
 
 ### FieldDeclaration `ReviewCameraResolutionKey` · L16–16
 
-[Drilling.Common/Managers/CSettingManager.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L16-L16)
+[Drilling.Common/Managers/CSettingManager.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -121,7 +121,7 @@
 
 ### FieldDeclaration `VisionCameraResolutionKey` · L17–17
 
-[Drilling.Common/Managers/CSettingManager.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L17-L17)
+[Drilling.Common/Managers/CSettingManager.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -142,7 +142,7 @@
 
 ### FieldDeclaration `DefaultVisionCameraResolution` · L18–18
 
-[Drilling.Common/Managers/CSettingManager.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L18-L18)
+[Drilling.Common/Managers/CSettingManager.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -163,7 +163,7 @@
 
 ### FieldDeclaration `AlignCameraResolutionKey` · L19–19
 
-[Drilling.Common/Managers/CSettingManager.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L19-L19)
+[Drilling.Common/Managers/CSettingManager.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -184,7 +184,7 @@
 
 ### FieldDeclaration `DefaultAlignCameraResolution` · L20–20
 
-[Drilling.Common/Managers/CSettingManager.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L20-L20)
+[Drilling.Common/Managers/CSettingManager.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -205,7 +205,7 @@
 
 ### FieldDeclaration `WapageAlignBaseToleranceKey` · L21–21
 
-[Drilling.Common/Managers/CSettingManager.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L21-L21)
+[Drilling.Common/Managers/CSettingManager.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -226,7 +226,7 @@
 
 ### FieldDeclaration `DefaultWapageAlignBaseTolerance` · L22–22
 
-[Drilling.Common/Managers/CSettingManager.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L22-L22)
+[Drilling.Common/Managers/CSettingManager.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -247,7 +247,7 @@
 
 ### FieldDeclaration `_cacheLock` · L23–23
 
-[Drilling.Common/Managers/CSettingManager.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L23-L23)
+[Drilling.Common/Managers/CSettingManager.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -275,7 +275,7 @@
 
 ### FieldDeclaration `_saveLock` · L24–24
 
-[Drilling.Common/Managers/CSettingManager.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L24-L24)
+[Drilling.Common/Managers/CSettingManager.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -303,7 +303,7 @@
 
 ### FieldDeclaration `_sectionCache` · L25–25
 
-[Drilling.Common/Managers/CSettingManager.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L25-L25)
+[Drilling.Common/Managers/CSettingManager.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -331,7 +331,7 @@
 
 ### MethodDeclaration `LoadSection` · L26–38
 
-[Drilling.Common/Managers/CSettingManager.cs:26–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L26-L38)
+[Drilling.Common/Managers/CSettingManager.cs:26–38](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L26-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -351,11 +351,11 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CSettingManager.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L63-L63) | LoadSection | False |
-| [Drilling.Common/Managers/CSettingManager.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L78-L78) | LoadSection | False |
-| [Drilling.Common/Managers/CSettingManager.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L145-L145) | LoadSection | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:227–227](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuSetting.cs#L227-L227) | _settingManager.LoadSection | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:233–233](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuSetting.cs#L233-L233) | _settingManager.LoadSection | False |
+| [Drilling.Common/Managers/CSettingManager.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L63-L63) | LoadSection | False |
+| [Drilling.Common/Managers/CSettingManager.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L78-L78) | LoadSection | False |
+| [Drilling.Common/Managers/CSettingManager.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L145-L145) | LoadSection | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:228–228](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L228-L228) | _settingManager.LoadSection | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:234–234](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L234-L234) | _settingManager.LoadSection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -392,7 +392,7 @@ flowchart TD
 
 ### MethodDeclaration `ReloadSection` · L40–50
 
-[Drilling.Common/Managers/CSettingManager.cs:40–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L40-L50)
+[Drilling.Common/Managers/CSettingManager.cs:40–50](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L40-L50)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -412,16 +412,16 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CSettingManager.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L37-L37) | ReloadSection | False |
-| [Drilling.Common/Managers/CSettingManager.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L56-L56) | ReloadSection | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:535–535](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuSetting.cs#L535-L535) | _settingManager.ReloadSection | False |
+| [Drilling.Common/Managers/CSettingManager.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L37-L37) | ReloadSection | False |
+| [Drilling.Common/Managers/CSettingManager.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L56-L56) | ReloadSection | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:549–549](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L549-L549) | _settingManager.ReloadSection | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 45 | settingFile.Load(section, cancellationToken).ToArray | resolved | Drilling.Common.Managers.ST_SYSTEM_PARAMETER[] System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.ToArray<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>() |
-| 45 | settingFile.Load | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Drilling.Common.Managers.CSettingFileBase.Load(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:286 |
+| 45 | settingFile.Load | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Drilling.Common.Managers.CSettingFileBase.Load(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:287 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -451,7 +451,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadAllSections` · L52–58
 
-[Drilling.Common/Managers/CSettingManager.cs:52–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L52-L58)
+[Drilling.Common/Managers/CSettingManager.cs:52–58](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L52-L58)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -470,7 +470,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CManager.cs#L97-L97) | _settingManager.LoadAllSections | False |
+| [Drilling.Common/Managers/CManager.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CManager.cs#L97-L97) | _settingManager.LoadAllSections | False |
 
 호출하는 대상과 해석 범위:
 
@@ -500,7 +500,7 @@ flowchart TD
 
 ### MethodDeclaration `GetValue` · L60–71
 
-[Drilling.Common/Managers/CSettingManager.cs:60–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L60-L71)
+[Drilling.Common/Managers/CSettingManager.cs:60–71](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L60-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -548,7 +548,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L64–67
 
-[Drilling.Common/Managers/CSettingManager.cs:64–67](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L64-L67)
+[Drilling.Common/Managers/CSettingManager.cs:64–67](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L64-L67)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -584,7 +584,7 @@ flowchart TD
 
 ### MethodDeclaration `SetValue` · L73–103
 
-[Drilling.Common/Managers/CSettingManager.cs:73–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L73-L103)
+[Drilling.Common/Managers/CSettingManager.cs:73–103](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L73-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -650,7 +650,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectParameter` · L80–93
 
-[Drilling.Common/Managers/CSettingManager.cs:80–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L80-L93)
+[Drilling.Common/Managers/CSettingManager.cs:80–93](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L80-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -701,7 +701,7 @@ flowchart TD
 
 ### MethodDeclaration `GetVisionMaxHoleCountPerLine` · L105–112
 
-[Drilling.Common/Managers/CSettingManager.cs:105–112](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L105-L112)
+[Drilling.Common/Managers/CSettingManager.cs:105–112](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L105-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -714,9 +714,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:2137–2137](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L2137-L2137) | settingManager.GetVisionMaxHoleCountPerLine | False |
-| [Drilling.Common/Review/CReviewManager.cs:2563–2563](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L2563-L2563) | settingManager.GetVisionMaxHoleCountPerLine | False |
-| [Drilling.Common/Review/CReviewManager.cs:2680–2680](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L2680-L2680) | settingManager.GetVisionMaxHoleCountPerLine | False |
+| [Drilling.Common/Review/CReviewManager.cs:2137–2137](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewManager.cs#L2137-L2137) | settingManager.GetVisionMaxHoleCountPerLine | False |
+| [Drilling.Common/Review/CReviewManager.cs:2563–2563](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewManager.cs#L2563-L2563) | settingManager.GetVisionMaxHoleCountPerLine | False |
+| [Drilling.Common/Review/CReviewManager.cs:2680–2680](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewManager.cs#L2680-L2680) | settingManager.GetVisionMaxHoleCountPerLine | False |
 
 호출하는 대상과 해석 범위:
 
@@ -756,7 +756,7 @@ flowchart TD
 
 ### MethodDeclaration `GetVisionCameraResolution` · L114–114
 
-[Drilling.Common/Managers/CSettingManager.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L114-L114)
+[Drilling.Common/Managers/CSettingManager.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L114-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -769,10 +769,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L49-L49) | settingManager.GetVisionCameraResolution | False |
-| [Drilling.Common/Review/CReviewManager.cs:2196–2196](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L2196-L2196) | settingManager.GetVisionCameraResolution | False |
-| [Drilling.Common/Review/CReviewManager.cs:2295–2295](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L2295-L2295) | settingManager.GetVisionCameraResolution | False |
-| [Drilling.Common/Review/CReviewManager.cs:2372–2372](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L2372-L2372) | settingManager.GetVisionCameraResolution | False |
+| [Drilling.Common/Review/CReviewManager.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewManager.cs#L49-L49) | settingManager.GetVisionCameraResolution | False |
+| [Drilling.Common/Review/CReviewManager.cs:2196–2196](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewManager.cs#L2196-L2196) | settingManager.GetVisionCameraResolution | False |
+| [Drilling.Common/Review/CReviewManager.cs:2295–2295](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewManager.cs#L2295-L2295) | settingManager.GetVisionCameraResolution | False |
+| [Drilling.Common/Review/CReviewManager.cs:2372–2372](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewManager.cs#L2372-L2372) | settingManager.GetVisionCameraResolution | False |
 
 호출하는 대상과 해석 범위:
 
@@ -794,7 +794,7 @@ flowchart TD
 
 ### MethodDeclaration `GetAlignKeyMargins` · L116–117
 
-[Drilling.Common/Managers/CSettingManager.cs:116–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L116-L117)
+[Drilling.Common/Managers/CSettingManager.cs:116–117](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L116-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -813,11 +813,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L50-L50) | settingManager.GetAlignKeyMargins | False |
-| [Drilling.Common/Review/CReviewManager.cs:517–517](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L517-L517) | settingManager.GetAlignKeyMargins | False |
-| [Drilling.Common/Review/CReviewManager.cs:1455–1455](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L1455-L1455) | settingManager.GetAlignKeyMargins | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2999–2999](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2999-L2999) | _settingManager.GetAlignKeyMargins | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3073–3073](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3073-L3073) | _settingManager.GetAlignKeyMargins | False |
+| [Drilling.Common/Review/CReviewManager.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewManager.cs#L50-L50) | settingManager.GetAlignKeyMargins | False |
+| [Drilling.Common/Review/CReviewManager.cs:517–517](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewManager.cs#L517-L517) | settingManager.GetAlignKeyMargins | False |
+| [Drilling.Common/Review/CReviewManager.cs:1455–1455](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewManager.cs#L1455-L1455) | settingManager.GetAlignKeyMargins | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2999–2999](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2999-L2999) | _settingManager.GetAlignKeyMargins | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3073–3073](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3073-L3073) | _settingManager.GetAlignKeyMargins | False |
 
 호출하는 대상과 해석 범위:
 
@@ -837,7 +837,7 @@ flowchart TD
 
 ### MethodDeclaration `ParseVisionCameraResolution` · L119–124
 
-[Drilling.Common/Managers/CSettingManager.cs:119–124](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L119-L124)
+[Drilling.Common/Managers/CSettingManager.cs:119–124](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L119-L124)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -856,8 +856,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CSettingManager.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L114-L114) | ParseVisionCameraResolution | False |
-| [Drilling.Common/Managers/CSettingManager.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L135-L135) | ParseVisionCameraResolution | False |
+| [Drilling.Common/Managers/CSettingManager.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L114-L114) | ParseVisionCameraResolution | False |
+| [Drilling.Common/Managers/CSettingManager.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L135-L135) | ParseVisionCameraResolution | False |
 
 호출하는 대상과 해석 범위:
 
@@ -891,7 +891,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveSection` · L126–156
 
-[Drilling.Common/Managers/CSettingManager.cs:126–156](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L126-L156)
+[Drilling.Common/Managers/CSettingManager.cs:126–156](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L126-L156)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -912,8 +912,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CSettingManager.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L101-L101) | SaveSection | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:464–464](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuSetting.cs#L464-L464) | _settingManager.SaveSection | False |
+| [Drilling.Common/Managers/CSettingManager.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L101-L101) | SaveSection | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:478–478](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L478-L478) | _settingManager.SaveSection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -934,13 +934,13 @@ flowchart TD
 | 141 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
 | 142 | CAlignKeyMarginSettings.Read | resolved | Drilling.Common.Managers.ST_ALIGN_KEY_MARGINS Drilling.Common.Managers.CAlignKeyMarginSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Managers/CAlignKeyMarginSettings.cs:15 |
 | 143 | CReviewResultLevelSettings.Read | resolved | Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS Drilling.Common.Review.CReviewResultLevelSettings.Read(System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Review/CReviewResultLevelSettings.cs:94 |
-| 144 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Managers/CSettingManager.cs:209 |
-| 145 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Managers/CSettingManager.cs:209 |
+| 144 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Managers/CSettingManager.cs:210 |
+| 145 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Managers/CSettingManager.cs:210 |
 | 145 | LoadSection | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Drilling.Common.Managers.CSettingManager.LoadSection(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:26 |
 | 146 | .Melsec.GetCachedValue | resolved | Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE? Drilling.Common.Interface.CMelsec.GetCachedValue(string) · Drilling.Common/Interface/Melsec/CMelsec.cs:2569 |
 | 147 | Convert.ToDouble | resolved | double System.Convert.ToDouble(object?, System.IFormatProvider?) |
 | 148 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
-| 151 | settingFile.Save | resolved | void Drilling.Common.Managers.CSettingFileBase.Save(Drilling.Common.Managers.EN_SETTING_TAB, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:287 |
+| 151 | settingFile.Save | resolved | void Drilling.Common.Managers.CSettingFileBase.Save(Drilling.Common.Managers.EN_SETTING_TAB, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:288 |
 | 154 | parameters.ToArray | resolved | Drilling.Common.Managers.ST_SYSTEM_PARAMETER[] System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.ToArray<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -1022,7 +1022,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadHistory` · L158–161
 
-[Drilling.Common/Managers/CSettingManager.cs:158–161](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L158-L161)
+[Drilling.Common/Managers/CSettingManager.cs:158–161](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L158-L161)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1042,13 +1042,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuSetting.cs#L258-L258) | _settingManager.LoadHistory | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L259-L259) | _settingManager.LoadHistory | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 160 | settingFile.LoadHistory | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY> Drilling.Common.Managers.CSettingFileBase.LoadHistory(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:288 |
+| 160 | settingFile.LoadHistory | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY> Drilling.Common.Managers.CSettingFileBase.LoadHistory(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:289 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1061,7 +1061,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadInterfaceList` · L163–166
 
-[Drilling.Common/Managers/CSettingManager.cs:163–166](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L163-L166)
+[Drilling.Common/Managers/CSettingManager.cs:163–166](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L163-L166)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1080,13 +1080,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:235–235](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuSetting.cs#L235-L235) | _settingManager.LoadInterfaceList | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:236–236](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L236-L236) | _settingManager.LoadInterfaceList | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 165 | interfaceFile.LoadAll | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Managers.CInterfaceFileBase.LoadAll(System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:293 |
+| 165 | interfaceFile.LoadAll | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Managers.CInterfaceFileBase.LoadAll(System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:294 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1099,7 +1099,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveInterfaceList` · L168–172
 
-[Drilling.Common/Managers/CSettingManager.cs:168–172](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L168-L172)
+[Drilling.Common/Managers/CSettingManager.cs:168–172](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L168-L172)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1119,14 +1119,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:434–434](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuSetting.cs#L434-L434) | _settingManager.SaveInterfaceList | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L448-L448) | _settingManager.SaveInterfaceList | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 170 | interfaceFile.SaveAll | resolved | void Drilling.Common.Managers.CInterfaceFileBase.SaveAll(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:294 |
-| 171 | interfaceManager.Reload | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CInterfaceManager.Reload(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>, bool, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:2112 |
+| 170 | interfaceFile.SaveAll | resolved | void Drilling.Common.Managers.CInterfaceFileBase.SaveAll(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>, System.Threading.CancellationToken) · Drilling.Common/Managers/CSettingManager.cs:295 |
+| 171 | interfaceManager.Reload | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CInterfaceManager.Reload(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>, bool, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:2122 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1138,15 +1138,15 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ConnectInterface` · L174–177
+### MethodDeclaration `ConnectInterface` · L174–178
 
-[Drilling.Common/Managers/CSettingManager.cs:174–177](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L174-L177)
+[Drilling.Common/Managers/CSettingManager.cs:174–178](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L174-L178)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
-| 서명 | System.Threading.Tasks.Task Drilling.Common.Managers.CSettingManager.ConnectInterface(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken) |
-| 접근/수식자 | Public / public |
-| 반환/값 타입 | System.Threading.Tasks.Task |
+| 서명 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Managers.CSettingManager.ConnectInterface(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken) |
+| 접근/수식자 | Public / public, async |
+| 반환/값 타입 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> |
 | 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:398:ClassDeclaration |
 
 입력 계약:
@@ -1161,26 +1161,31 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:349–351](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuSetting.cs#L349-L351) | _settingManager.ConnectInterface | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:350–352](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L350-L352) | _settingManager.ConnectInterface | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 176 | interfaceManager.Connect | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CInterfaceManager.Connect(Drilling.Common.Interface.EN_EQP_MODULE, int, bool, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:317 |
+| 176 | interfaceManager.Connect | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CInterfaceManager.Connect(Drilling.Common.Interface.EN_EQP_MODULE, int, bool, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:327 |
+| 177 | interfaceManager.GetInterfaceCommunicationList(module).Single | resolved | Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.Single<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>(System.Func<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS, bool>) |
+| 177 | interfaceManager.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:537 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
+| 176 | await | 비동기 완료를 기다립니다: await interfaceManager.Connect(module, number, cancellationToken: cancellationToken) |
 | 176 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.Connect(module, number, cancellationToken: cancellationToken) |
-| 176 | return | 호출자에게 값 또는 제어를 반환합니다: return interfaceManager.Connect(module, number, cancellationToken: cancellationToken); |
+| 177 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.GetInterfaceCommunicationList(module).Single(status => status.Number == number) |
+| 177 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.GetInterfaceCommunicationList(module) |
+| 177 | return | 호출자에게 값 또는 제어를 반환합니다: return interfaceManager.GetInterfaceCommunicationList(module).Single(status => status.Number == number); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ConnectOfflineInterfaces` · L179–180
+### MethodDeclaration `ConnectOfflineInterfaces` · L180–181
 
-[Drilling.Common/Managers/CSettingManager.cs:179–180](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L179-L180)
+[Drilling.Common/Managers/CSettingManager.cs:180–181](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L180-L181)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1202,19 +1207,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 180 | interfaceManager.ConnectOfflineInterfaces | resolved | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_CONNECT_RESULT> Drilling.Common.Interface.CInterfaceManager.ConnectOfflineInterfaces(System.IProgress<Drilling.Common.Interface.ST_INTERFACE_CONNECT_PROGRESS>?, System.Threading.CancellationToken, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:264 |
+| 181 | interfaceManager.ConnectOfflineInterfaces | resolved | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_CONNECT_RESULT> Drilling.Common.Interface.CInterfaceManager.ConnectOfflineInterfaces(System.IProgress<Drilling.Common.Interface.ST_INTERFACE_CONNECT_PROGRESS>?, System.Threading.CancellationToken, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:274 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 180 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.ConnectOfflineInterfaces(progress, stopAfterCurrent: stopAfterCurrent) |
+| 181 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.ConnectOfflineInterfaces(progress, stopAfterCurrent: stopAfterCurrent) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `DisconnectInterface` · L182–185
+### MethodDeclaration `DisconnectInterface` · L183–186
 
-[Drilling.Common/Managers/CSettingManager.cs:182–185](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L182-L185)
+[Drilling.Common/Managers/CSettingManager.cs:183–186](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L183-L186)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1235,26 +1240,26 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:391–393](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuSetting.cs#L391-L393) | _settingManager.DisconnectInterface | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:405–407](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L405-L407) | _settingManager.DisconnectInterface | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 184 | interfaceManager.Disconnect | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CInterfaceManager.Disconnect(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:331 |
+| 185 | interfaceManager.Disconnect | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CInterfaceManager.Disconnect(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:341 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 184 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.Disconnect(module, number, cancellationToken) |
-| 184 | return | 호출자에게 값 또는 제어를 반환합니다: return interfaceManager.Disconnect(module, number, cancellationToken); |
+| 185 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.Disconnect(module, number, cancellationToken) |
+| 185 | return | 호출자에게 값 또는 제어를 반환합니다: return interfaceManager.Disconnect(module, number, cancellationToken); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReconnectInterface` · L187–190
+### MethodDeclaration `ReconnectInterface` · L188–191
 
-[Drilling.Common/Managers/CSettingManager.cs:187–190](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L187-L190)
+[Drilling.Common/Managers/CSettingManager.cs:188–191](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L188-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1277,27 +1282,27 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 189 | interfaceManager.Reconnect | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CInterfaceManager.Reconnect(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:347 |
+| 190 | interfaceManager.Reconnect | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CInterfaceManager.Reconnect(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:357 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 189 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.Reconnect(module, number, cancellationToken) |
-| 189 | return | 호출자에게 값 또는 제어를 반환합니다: return interfaceManager.Reconnect(module, number, cancellationToken); |
+| 190 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: interfaceManager.Reconnect(module, number, cancellationToken) |
+| 190 | return | 호출자에게 값 또는 제어를 반환합니다: return interfaceManager.Reconnect(module, number, cancellationToken); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `ZeroDefence` · L196–196
+### FieldDeclaration `ZeroDefence` · L197–197
 
-[Drilling.Common/Managers/CSettingManager.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L196-L196)
+[Drilling.Common/Managers/CSettingManager.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L197-L197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Managers.CRunOptionSettings.ZeroDefence |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10720:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10869:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1305,20 +1310,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 196 | variable-initializer | 변수의 초기값을 지정합니다: ZeroDefence = "RUNOPTION_ZERO_DEFENCE_USE" |
+| 197 | variable-initializer | 변수의 초기값을 지정합니다: ZeroDefence = "RUNOPTION_ZERO_DEFENCE_USE" |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `CurrentGroup` · L197–197
+### FieldDeclaration `CurrentGroup` · L198–198
 
-[Drilling.Common/Managers/CSettingManager.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L197-L197)
+[Drilling.Common/Managers/CSettingManager.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L198-L198)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Managers.CRunOptionSettings.CurrentGroup |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10720:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10869:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1326,20 +1331,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 197 | variable-initializer | 변수의 초기값을 지정합니다: CurrentGroup = "RUNOPTION_CURRENT_GROUP" |
+| 198 | variable-initializer | 변수의 초기값을 지정합니다: CurrentGroup = "RUNOPTION_CURRENT_GROUP" |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `FollowUp` · L198–198
+### FieldDeclaration `FollowUp` · L199–199
 
-[Drilling.Common/Managers/CSettingManager.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L198-L198)
+[Drilling.Common/Managers/CSettingManager.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L199-L199)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Managers.CRunOptionSettings.FollowUp |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10720:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10869:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1347,20 +1352,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 198 | variable-initializer | 변수의 초기값을 지정합니다: FollowUp = "RUNOPTION_FOLLOWUP_USE" |
+| 199 | variable-initializer | 변수의 초기값을 지정합니다: FollowUp = "RUNOPTION_FOLLOWUP_USE" |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `DistortionGroup0` · L199–199
+### FieldDeclaration `DistortionGroup0` · L200–200
 
-[Drilling.Common/Managers/CSettingManager.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L199-L199)
+[Drilling.Common/Managers/CSettingManager.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L200-L200)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Managers.CRunOptionSettings.DistortionGroup0 |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10720:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10869:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1368,20 +1373,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 199 | variable-initializer | 변수의 초기값을 지정합니다: DistortionGroup0 = "RUNOPTION_DISTORTION_GROUP0_USE" |
+| 200 | variable-initializer | 변수의 초기값을 지정합니다: DistortionGroup0 = "RUNOPTION_DISTORTION_GROUP0_USE" |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `DistortionGroup1` · L200–200
+### FieldDeclaration `DistortionGroup1` · L201–201
 
-[Drilling.Common/Managers/CSettingManager.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L200-L200)
+[Drilling.Common/Managers/CSettingManager.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L201-L201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Managers.CRunOptionSettings.DistortionGroup1 |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10720:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10869:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1389,20 +1394,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 200 | variable-initializer | 변수의 초기값을 지정합니다: DistortionGroup1 = "RUNOPTION_DISTORTION_GROUP1_USE" |
+| 201 | variable-initializer | 변수의 초기값을 지정합니다: DistortionGroup1 = "RUNOPTION_DISTORTION_GROUP1_USE" |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `DistortionGroup2` · L201–201
+### FieldDeclaration `DistortionGroup2` · L202–202
 
-[Drilling.Common/Managers/CSettingManager.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L201-L201)
+[Drilling.Common/Managers/CSettingManager.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L202-L202)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Managers.CRunOptionSettings.DistortionGroup2 |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10720:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10869:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1410,20 +1415,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 201 | variable-initializer | 변수의 초기값을 지정합니다: DistortionGroup2 = "RUNOPTION_DISTORTION_GROUP2_USE" |
+| 202 | variable-initializer | 변수의 초기값을 지정합니다: DistortionGroup2 = "RUNOPTION_DISTORTION_GROUP2_USE" |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `ReviewMethod` · L202–202
+### FieldDeclaration `ReviewMethod` · L203–203
 
-[Drilling.Common/Managers/CSettingManager.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L202-L202)
+[Drilling.Common/Managers/CSettingManager.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L203-L203)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Managers.CRunOptionSettings.ReviewMethod |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10720:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10869:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1431,20 +1436,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 202 | variable-initializer | 변수의 초기값을 지정합니다: ReviewMethod = "RUNOPTION_REVIEW_METHOD" |
+| 203 | variable-initializer | 변수의 초기값을 지정합니다: ReviewMethod = "RUNOPTION_REVIEW_METHOD" |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `ReviewLine` · L203–203
+### FieldDeclaration `ReviewLine` · L204–204
 
-[Drilling.Common/Managers/CSettingManager.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L203-L203)
+[Drilling.Common/Managers/CSettingManager.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L204-L204)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Managers.CRunOptionSettings.ReviewLine |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10720:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10869:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1452,20 +1457,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 203 | variable-initializer | 변수의 초기값을 지정합니다: ReviewLine = "RUNOPTION_REVIEW_LINE" |
+| 204 | variable-initializer | 변수의 초기값을 지정합니다: ReviewLine = "RUNOPTION_REVIEW_LINE" |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `ImmediateRetry` · L204–204
+### FieldDeclaration `ImmediateRetry` · L205–205
 
-[Drilling.Common/Managers/CSettingManager.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L204-L204)
+[Drilling.Common/Managers/CSettingManager.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L205-L205)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Managers.CRunOptionSettings.ImmediateRetry |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10720:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10869:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1473,20 +1478,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 204 | variable-initializer | 변수의 초기값을 지정합니다: ImmediateRetry = "RUNOPTION_REVIEW_IMMEDIATE_RETRY" |
+| 205 | variable-initializer | 변수의 초기값을 지정합니다: ImmediateRetry = "RUNOPTION_REVIEW_IMMEDIATE_RETRY" |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `RetryCount` · L205–205
+### FieldDeclaration `RetryCount` · L206–206
 
-[Drilling.Common/Managers/CSettingManager.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L205-L205)
+[Drilling.Common/Managers/CSettingManager.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L206-L206)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Managers.CRunOptionSettings.RetryCount |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10720:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10869:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1494,20 +1499,20 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 205 | variable-initializer | 변수의 초기값을 지정합니다: RetryCount = "RUNOPTION_REVIEW_RETRY_COUNT" |
+| 206 | variable-initializer | 변수의 초기값을 지정합니다: RetryCount = "RUNOPTION_REVIEW_RETRY_COUNT" |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `Keys` · L206–206
+### FieldDeclaration `Keys` · L207–207
 
-[Drilling.Common/Managers/CSettingManager.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L206-L206)
+[Drilling.Common/Managers/CSettingManager.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L207-L207)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.HashSet<string> Drilling.Common.Managers.CRunOptionSettings.Keys |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.Collections.Generic.HashSet<string> |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10720:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10869:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1515,27 +1520,27 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 206 | new | resolved | System.Collections.Generic.HashSet<string>.HashSet(System.Collections.Generic.IEnumerable<string>, System.Collections.Generic.IEqualityComparer<string>?) |
+| 207 | new | resolved | System.Collections.Generic.HashSet<string>.HashSet(System.Collections.Generic.IEnumerable<string>, System.Collections.Generic.IEqualityComparer<string>?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 206 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new([ZeroDefence, CurrentGroup, FollowUp, DistortionGroup0, DistortionGroup1, DistortionGroup2, ReviewMethod, ReviewLine, ImmediateRetry, RetryCount], StringComparer.OrdinalIgnoreCase) |
-| 206 | variable-initializer | 변수의 초기값을 지정합니다: Keys = new([ZeroDefence, CurrentGroup, FollowUp, DistortionGroup0, DistortionGroup1, DistortionGroup2, ReviewMethod, ReviewLine, ImmediateRetry, RetryCount], StringComparer.OrdinalIgnoreCase) |
+| 207 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new([ZeroDefence, CurrentGroup, FollowUp, DistortionGroup0, DistortionGroup1, DistortionGroup2, ReviewMethod, ReviewLine, ImmediateRetry, RetryCount], StringComparer.OrdinalIgnoreCase) |
+| 207 | variable-initializer | 변수의 초기값을 지정합니다: Keys = new([ZeroDefence, CurrentGroup, FollowUp, DistortionGroup0, DistortionGroup1, DistortionGroup2, ReviewMethod, ReviewLine, ImmediateRetry, RetryCount], StringComparer.OrdinalIgnoreCase) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `IsKey` · L207–207
+### MethodDeclaration `IsKey` · L208–208
 
-[Drilling.Common/Managers/CSettingManager.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L207-L207)
+[Drilling.Common/Managers/CSettingManager.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L208-L208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Managers.CRunOptionSettings.IsKey(string) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10720:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10869:ClassDeclaration |
 
 입력 계약:
 
@@ -1547,33 +1552,33 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CSettingManager.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L211-L211) | IsKey | False |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1244–1244](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1244-L1244) | CRunOptionSettings.IsKey | False |
+| [Drilling.Common/Managers/CSettingManager.cs:212–212](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L212-L212) | IsKey | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:1258–1258](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L1258-L1258) | CRunOptionSettings.IsKey | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 207 | Keys.Contains | resolved | bool System.Collections.Generic.HashSet<string>.Contains(string) |
+| 208 | Keys.Contains | resolved | bool System.Collections.Generic.HashSet<string>.Contains(string) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 207 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Keys.Contains(key) |
+| 208 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Keys.Contains(key) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Read` · L208–208
+### MethodDeclaration `Read` · L209–209
 
-[Drilling.Common/Managers/CSettingManager.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L208-L208)
+[Drilling.Common/Managers/CSettingManager.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L209-L209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(Drilling.Common.Managers.CSettingManager) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10720:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10869:ClassDeclaration |
 
 입력 계약:
 
@@ -1585,41 +1590,41 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:6117–6117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6117-L6117) | CRunOptionSettings.Read | False |
-| [Drilling.Common/Station/CStationProcess.cs:6225–6225](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6225-L6225) | CRunOptionSettings.Read | False |
-| [Drilling.Common/Station/CStationProcess.cs:6320–6320](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6320-L6320) | CRunOptionSettings.Read | False |
-| [Drilling.Common/Station/CStationProcess.cs:6555–6555](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6555-L6555) | CRunOptionSettings.Read | False |
-| [Drilling.Common/Station/CStationProcess.cs:6561–6561](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6561-L6561) | CRunOptionSettings.Read | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:2862–2862](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMain.cs#L2862-L2862) | CRunOptionSettings.Read | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:2872–2872](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMain.cs#L2872-L2872) | CRunOptionSettings.Read | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:2971–2971](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMain.cs#L2971-L2971) | CRunOptionSettings.Read | False |
+| [Drilling.Common/Station/CStationProcess.cs:6117–6117](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6117-L6117) | CRunOptionSettings.Read | False |
+| [Drilling.Common/Station/CStationProcess.cs:6225–6225](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6225-L6225) | CRunOptionSettings.Read | False |
+| [Drilling.Common/Station/CStationProcess.cs:6320–6320](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6320-L6320) | CRunOptionSettings.Read | False |
+| [Drilling.Common/Station/CStationProcess.cs:6555–6555](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6555-L6555) | CRunOptionSettings.Read | False |
+| [Drilling.Common/Station/CStationProcess.cs:6561–6561](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6561-L6561) | CRunOptionSettings.Read | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:2862–2862](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMain.cs#L2862-L2862) | CRunOptionSettings.Read | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:2872–2872](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMain.cs#L2872-L2872) | CRunOptionSettings.Read | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:2971–2971](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMain.cs#L2971-L2971) | CRunOptionSettings.Read | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 208 | Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Managers/CSettingManager.cs:209 |
-| 208 | settings.LoadSection | candidate | OverloadResolutionFailure |
+| 209 | Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Managers/CSettingManager.cs:210 |
+| 209 | settings.LoadSection | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 208 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Read(settings.LoadSection(EN_SETTING_TAB.Option)) |
-| 208 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.LoadSection(EN_SETTING_TAB.Option) |
+| 209 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Read(settings.LoadSection(EN_SETTING_TAB.Option)) |
+| 209 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.LoadSection(EN_SETTING_TAB.Option) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Read` · L209–232
+### MethodDeclaration `Read` · L210–233
 
-[Drilling.Common/Managers/CSettingManager.cs:209–232](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L209-L232)
+[Drilling.Common/Managers/CSettingManager.cs:210–233](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L210-L233)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10720:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10869:ClassDeclaration |
 
 입력 계약:
 
@@ -1631,67 +1636,67 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:286–286](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Correction/CAlignInterpolation.cs#L286-L286) | CRunOptionSettings.Read | False |
-| [Drilling.Common/Managers/CSettingManager.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L144-L144) | CRunOptionSettings.Read | False |
-| [Drilling.Common/Managers/CSettingManager.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L145-L145) | CRunOptionSettings.Read | False |
-| [Drilling.Common/Managers/CSettingManager.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L208-L208) | Read | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L268-L268) | CRunOptionSettings.Read | False |
-| [Drilling.Common/Station/CStationProcess.cs:4301–4301](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4301-L4301) | CRunOptionSettings.Read | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:286–286](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Correction/CAlignInterpolation.cs#L286-L286) | CRunOptionSettings.Read | False |
+| [Drilling.Common/Managers/CSettingManager.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L144-L144) | CRunOptionSettings.Read | False |
+| [Drilling.Common/Managers/CSettingManager.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L145-L145) | CRunOptionSettings.Read | False |
+| [Drilling.Common/Managers/CSettingManager.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L209-L209) | Read | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L268-L268) | CRunOptionSettings.Read | False |
+| [Drilling.Common/Station/CStationProcess.cs:4301–4301](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4301-L4301) | CRunOptionSettings.Read | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 211 | parameters.Where(p => IsKey(p.Key)).ToDictionary | resolved | System.Collections.Generic.Dictionary<string, string> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.ToDictionary<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, string, string>(System.Func<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, string>, System.Func<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, string>, System.Collections.Generic.IEqualityComparer<string>?) |
-| 211 | parameters.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.Where<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>(System.Func<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, bool>) |
-| 211 | IsKey | resolved | bool Drilling.Common.Managers.CRunOptionSettings.IsKey(string) · Drilling.Common/Managers/CSettingManager.cs:207 |
-| 212 | new | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.ST_RUN_OPTION_SETTINGS(bool, int, bool, int, int, bool, int) · Drilling.Common/Managers/CSettingManager.cs:243 |
-| 213 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:224 |
-| 214 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:224 |
-| 215 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:224 |
-| 216 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:224 |
-| 217 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:224 |
-| 218 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:224 |
-| 219 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:224 |
-| 222 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:224 |
-| 222 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:224 |
-| 222 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:224 |
+| 212 | parameters.Where(p => IsKey(p.Key)).ToDictionary | resolved | System.Collections.Generic.Dictionary<string, string> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.ToDictionary<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, string, string>(System.Func<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, string>, System.Func<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, string>, System.Collections.Generic.IEqualityComparer<string>?) |
+| 212 | parameters.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.Where<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>(System.Func<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, bool>) |
+| 212 | IsKey | resolved | bool Drilling.Common.Managers.CRunOptionSettings.IsKey(string) · Drilling.Common/Managers/CSettingManager.cs:208 |
+| 213 | new | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.ST_RUN_OPTION_SETTINGS(bool, int, bool, int, int, bool, int) · Drilling.Common/Managers/CSettingManager.cs:244 |
+| 214 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:225 |
+| 215 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:225 |
+| 216 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:225 |
+| 217 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:225 |
+| 218 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:225 |
+| 219 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:225 |
+| 220 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:225 |
+| 223 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:225 |
+| 223 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:225 |
+| 223 | Number | resolved | int Number(string, int, int, int) · Drilling.Common/Managers/CSettingManager.cs:225 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 211 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Where(p => IsKey(p.Key)).ToDictionary(p => p.Key, p => p.Value, StringComparer.OrdinalIgnoreCase) |
-| 211 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Where(p => IsKey(p.Key)) |
-| 211 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsKey(p.Key) |
-| 211 | local-declaration | 지역 변수를 선언합니다: var values = parameters.Where(p => IsKey(p.Key)).ToDictionary(p => p.Key, p => p.Value, StringComparer.OrdinalIgnoreCase); |
-| 211 | variable-initializer | 변수의 초기값을 지정합니다: values = parameters.Where(p => IsKey(p.Key)).ToDictionary(p => p.Key, p => p.Value, StringComparer.OrdinalIgnoreCase) |
-| 212 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new( Number(ZeroDefence, 0, 0, 1) == 1, Number(CurrentGroup, 1, 1, 4), Number(FollowUp, 0, 0, 1) == 1, Number(ReviewMethod, 1, 0, 1), Number(ReviewLine, 0, 0, 3), Number(ImmediateRetry, 0, 0, 1) == 1, Number(RetryCount, … |
-| 212 | return | 호출자에게 값 또는 제어를 반환합니다: return new( Number(ZeroDefence, 0, 0, 1) == 1, Number(CurrentGroup, 1, 1, 4), Number(FollowUp, 0, 0, 1) == 1, Number(ReviewMethod, 1, 0, 1), Number(ReviewLine, 0, 0, 3), Number(ImmediateRetry, 0, 0, 1) == 1, Number(RetryCount, 1,  |
-| 213 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(ZeroDefence, 0, 0, 1) |
-| 214 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(CurrentGroup, 1, 1, 4) |
-| 215 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(FollowUp, 0, 0, 1) |
-| 216 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(ReviewMethod, 1, 0, 1) |
-| 217 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(ReviewLine, 0, 0, 3) |
-| 218 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(ImmediateRetry, 0, 0, 1) |
-| 219 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(RetryCount, 1, 1, 3) |
-| 222 | assignment | 값을 대상에 대입합니다: DistortionGroupMask = Number(DistortionGroup0, 0, 0, 1) &#124; Number(DistortionGroup1, 0, 0, 1) << 1 &#124; Number(DistortionGroup2, 0, 0, 1) << 2 |
-| 222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(DistortionGroup0, 0, 0, 1) |
-| 222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(DistortionGroup1, 0, 0, 1) |
-| 222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(DistortionGroup2, 0, 0, 1) |
+| 212 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Where(p => IsKey(p.Key)).ToDictionary(p => p.Key, p => p.Value, StringComparer.OrdinalIgnoreCase) |
+| 212 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Where(p => IsKey(p.Key)) |
+| 212 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsKey(p.Key) |
+| 212 | local-declaration | 지역 변수를 선언합니다: var values = parameters.Where(p => IsKey(p.Key)).ToDictionary(p => p.Key, p => p.Value, StringComparer.OrdinalIgnoreCase); |
+| 212 | variable-initializer | 변수의 초기값을 지정합니다: values = parameters.Where(p => IsKey(p.Key)).ToDictionary(p => p.Key, p => p.Value, StringComparer.OrdinalIgnoreCase) |
+| 213 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new( Number(ZeroDefence, 0, 0, 1) == 1, Number(CurrentGroup, 1, 1, 4), Number(FollowUp, 0, 0, 1) == 1, Number(ReviewMethod, 1, 0, 1), Number(ReviewLine, 0, 0, 3), Number(ImmediateRetry, 0, 0, 1) == 1, Number(RetryCount, … |
+| 213 | return | 호출자에게 값 또는 제어를 반환합니다: return new( Number(ZeroDefence, 0, 0, 1) == 1, Number(CurrentGroup, 1, 1, 4), Number(FollowUp, 0, 0, 1) == 1, Number(ReviewMethod, 1, 0, 1), Number(ReviewLine, 0, 0, 3), Number(ImmediateRetry, 0, 0, 1) == 1, Number(RetryCount, 1,  |
+| 214 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(ZeroDefence, 0, 0, 1) |
+| 215 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(CurrentGroup, 1, 1, 4) |
+| 216 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(FollowUp, 0, 0, 1) |
+| 217 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(ReviewMethod, 1, 0, 1) |
+| 218 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(ReviewLine, 0, 0, 3) |
+| 219 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(ImmediateRetry, 0, 0, 1) |
+| 220 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(RetryCount, 1, 1, 3) |
+| 223 | assignment | 값을 대상에 대입합니다: DistortionGroupMask = Number(DistortionGroup0, 0, 0, 1) &#124; Number(DistortionGroup1, 0, 0, 1) << 1 &#124; Number(DistortionGroup2, 0, 0, 1) << 2 |
+| 223 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(DistortionGroup0, 0, 0, 1) |
+| 223 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(DistortionGroup1, 0, 0, 1) |
+| 223 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(DistortionGroup2, 0, 0, 1) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `Number` · L224–231
+### LocalFunctionStatement `Number` · L225–232
 
-[Drilling.Common/Managers/CSettingManager.cs:224–231](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L224-L231)
+[Drilling.Common/Managers/CSettingManager.cs:225–232](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L225-L232)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Number(string, int, int, int) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10720:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10869:ClassDeclaration |
 
 입력 계약:
 
@@ -1706,61 +1711,61 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CSettingManager.cs:213–213](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L213-L213) | Number | False |
-| [Drilling.Common/Managers/CSettingManager.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L214-L214) | Number | False |
-| [Drilling.Common/Managers/CSettingManager.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L215-L215) | Number | False |
-| [Drilling.Common/Managers/CSettingManager.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L216-L216) | Number | False |
-| [Drilling.Common/Managers/CSettingManager.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L217-L217) | Number | False |
-| [Drilling.Common/Managers/CSettingManager.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L218-L218) | Number | False |
-| [Drilling.Common/Managers/CSettingManager.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L219-L219) | Number | False |
-| [Drilling.Common/Managers/CSettingManager.cs:222–222](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L222-L222) | Number | False |
-| [Drilling.Common/Managers/CSettingManager.cs:222–222](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L222-L222) | Number | False |
-| [Drilling.Common/Managers/CSettingManager.cs:222–222](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L222-L222) | Number | False |
+| [Drilling.Common/Managers/CSettingManager.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L214-L214) | Number | False |
+| [Drilling.Common/Managers/CSettingManager.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L215-L215) | Number | False |
+| [Drilling.Common/Managers/CSettingManager.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L216-L216) | Number | False |
+| [Drilling.Common/Managers/CSettingManager.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L217-L217) | Number | False |
+| [Drilling.Common/Managers/CSettingManager.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L218-L218) | Number | False |
+| [Drilling.Common/Managers/CSettingManager.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L219-L219) | Number | False |
+| [Drilling.Common/Managers/CSettingManager.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L220-L220) | Number | False |
+| [Drilling.Common/Managers/CSettingManager.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L223-L223) | Number | False |
+| [Drilling.Common/Managers/CSettingManager.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L223-L223) | Number | False |
+| [Drilling.Common/Managers/CSettingManager.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L223-L223) | Number | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 226 | values.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<string, string>.TryGetValue(string, out string) |
-| 228 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
-| 230 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
+| 227 | values.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<string, string>.TryGetValue(string, out string) |
+| 229 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
+| 231 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 226 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: values.TryGetValue(key, out var text) |
-| 226 | if | 조건에 따라 분기합니다: if (!values.TryGetValue(key, out var text)) |
-| 227 | return | 호출자에게 값 또는 제어를 반환합니다: return fallback; |
-| 228 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(text, NumberStyles.Integer, CultureInfo.InvariantCulture, out var value) |
-| 228 | if | 조건에 따라 분기합니다: if (int.TryParse(text, NumberStyles.Integer, CultureInfo.InvariantCulture, out var value) && value >= min && value <= max) |
-| 229 | return | 호출자에게 값 또는 제어를 반환합니다: return value; |
-| 230 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"{key}: {min}~{max} 범위의 정수를 입력해 주세요.") |
-| 230 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"{key}: {min}~{max} 범위의 정수를 입력해 주세요."); |
+| 227 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: values.TryGetValue(key, out var text) |
+| 227 | if | 조건에 따라 분기합니다: if (!values.TryGetValue(key, out var text)) |
+| 228 | return | 호출자에게 값 또는 제어를 반환합니다: return fallback; |
+| 229 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(text, NumberStyles.Integer, CultureInfo.InvariantCulture, out var value) |
+| 229 | if | 조건에 따라 분기합니다: if (int.TryParse(text, NumberStyles.Integer, CultureInfo.InvariantCulture, out var value) && value >= min && value <= max) |
+| 230 | return | 호출자에게 값 또는 제어를 반환합니다: return value; |
+| 231 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException($"{key}: {min}~{max} 범위의 정수를 입력해 주세요.") |
+| 231 | throw | 예외를 발생/전달합니다: throw new InvalidDataException($"{key}: {min}~{max} 범위의 정수를 입력해 주세요."); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Number"]
- N0["L226 if"]
+ N0["L227 if"]
  M -->|포함| N0
- N1["L228 if"]
+ N1["L229 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `EncodeLine` · L234–240
+### MethodDeclaration `EncodeLine` · L235–241
 
-[Drilling.Common/Managers/CSettingManager.cs:234–240](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L234-L240)
+[Drilling.Common/Managers/CSettingManager.cs:235–241](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L235-L241)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Managers.CRunOptionSettings.EncodeLine(int) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10720:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:10869:ClassDeclaration |
 
 입력 계약:
 
@@ -1772,75 +1777,75 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:2942–2942](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMain.cs#L2942-L2942) | CRunOptionSettings.EncodeLine | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:2942–2942](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMain.cs#L2942-L2942) | CRunOptionSettings.EncodeLine | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 240 | new ArgumentOutOfRangeException | resolved | System.ArgumentOutOfRangeException.ArgumentOutOfRangeException(string?) |
-| 240 | nameof | unresolved | None |
+| 241 | new ArgumentOutOfRangeException | resolved | System.ArgumentOutOfRangeException.ArgumentOutOfRangeException(string?) |
+| 241 | nameof | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 234 | switch-expression | 값별 결과식을 선택합니다: count switch { 1 => 0, 3 => 1, 5 => 2, 7 => 3, _ => throw new ArgumentOutOfRangeException(nameof(count))} |
-| 240 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(count)) |
-| 240 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(count) |
-| 240 | throw | 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(count)) |
+| 235 | switch-expression | 값별 결과식을 선택합니다: count switch { 1 => 0, 3 => 1, 5 => 2, 7 => 3, _ => throw new ArgumentOutOfRangeException(nameof(count))} |
+| 241 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(count)) |
+| 241 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(count) |
+| 241 | throw | 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(count)) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["EncodeLine"]
- N0["L234 switch-expression"]
+ N0["L235 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `DistortionGroupMask` · L245–245
+### PropertyDeclaration `DistortionGroupMask` · L246–246
 
-[Drilling.Common/Managers/CSettingManager.cs:245–245](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L245-L245)
+[Drilling.Common/Managers/CSettingManager.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L246-L246)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.DistortionGroupMask |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:13502:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:13651:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_DistortionGroupMask` · L245–245
+### GetAccessorDeclaration `get_DistortionGroupMask` · L246–246
 
-[Drilling.Common/Managers/CSettingManager.cs:245–245](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L245-L245)
+[Drilling.Common/Managers/CSettingManager.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L246-L246)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.DistortionGroupMask.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:13502:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:13651:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_DistortionGroupMask` · L245–245
+### InitAccessorDeclaration `set_DistortionGroupMask` · L246–246
 
-[Drilling.Common/Managers/CSettingManager.cs:245–245](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L245-L245)
+[Drilling.Common/Managers/CSettingManager.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L246-L246)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.DistortionGroupMask.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:13502:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:13651:RecordDeclaration |
 
 입력 계약:
 
@@ -1852,16 +1857,16 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `DistortionGroups` · L246–246
+### PropertyDeclaration `DistortionGroups` · L247–247
 
-[Drilling.Common/Managers/CSettingManager.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L246-L246)
+[Drilling.Common/Managers/CSettingManager.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L247-L247)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<int> Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.DistortionGroups |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<int> |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:13502:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:13651:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1869,30 +1874,30 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 246 | Enumerable.Range(0, 3).Where(index => (DistortionGroupMask & (1 << index)) != 0).ToArray | resolved | int[] System.Collections.Generic.IEnumerable<int>.ToArray<int>() |
-| 246 | Enumerable.Range(0, 3).Where | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Where<int>(System.Func<int, bool>) |
-| 246 | Enumerable.Range | resolved | System.Collections.Generic.IEnumerable<int> System.Linq.Enumerable.Range(int, int) |
+| 247 | Enumerable.Range(0, 3).Where(index => (DistortionGroupMask & (1 << index)) != 0).ToArray | resolved | int[] System.Collections.Generic.IEnumerable<int>.ToArray<int>() |
+| 247 | Enumerable.Range(0, 3).Where | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Where<int>(System.Func<int, bool>) |
+| 247 | Enumerable.Range | resolved | System.Collections.Generic.IEnumerable<int> System.Linq.Enumerable.Range(int, int) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 246 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(0, 3).Where(index => (DistortionGroupMask & (1 << index)) != 0).ToArray() |
-| 246 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(0, 3).Where(index => (DistortionGroupMask & (1 << index)) != 0) |
-| 246 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(0, 3) |
+| 247 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(0, 3).Where(index => (DistortionGroupMask & (1 << index)) != 0).ToArray() |
+| 247 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(0, 3).Where(index => (DistortionGroupMask & (1 << index)) != 0) |
+| 247 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(0, 3) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ReviewLineCount` · L247–253
+### PropertyDeclaration `ReviewLineCount` · L248–254
 
-[Drilling.Common/Managers/CSettingManager.cs:247–253](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L247-L253)
+[Drilling.Common/Managers/CSettingManager.cs:248–254](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L248-L254)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.ReviewLineCount |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:13502:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:13651:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1900,37 +1905,37 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 253 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
+| 254 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 247 | switch-expression | 값별 결과식을 선택합니다: ReviewLineIndex switch { 0 => 1, 1 => 3, 2 => 5, 3 => 7, _ => throw new InvalidDataException("Review Line 설정 오류")} |
-| 253 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("Review Line 설정 오류") |
-| 253 | throw | 예외를 발생/전달합니다: throw new InvalidDataException("Review Line 설정 오류") |
+| 248 | switch-expression | 값별 결과식을 선택합니다: ReviewLineIndex switch { 0 => 1, 1 => 3, 2 => 5, 3 => 7, _ => throw new InvalidDataException("Review Line 설정 오류")} |
+| 254 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("Review Line 설정 오류") |
+| 254 | throw | 예외를 발생/전달합니다: throw new InvalidDataException("Review Line 설정 오류") |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReviewLineCount"]
- N0["L247 switch-expression"]
+ N0["L248 switch-expression"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ReviewOptions` · L254–254
+### PropertyDeclaration `ReviewOptions` · L255–255
 
-[Drilling.Common/Managers/CSettingManager.cs:254–254](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L254-L254)
+[Drilling.Common/Managers/CSettingManager.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L255-L255)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.ST_AUTO_REVIEW_OPTIONS Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS.ReviewOptions |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Review.ST_AUTO_REVIEW_OPTIONS |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:13502:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:13651:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1938,102 +1943,102 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 254 | new | resolved | Drilling.Common.Review.ST_AUTO_REVIEW_OPTIONS.ST_AUTO_REVIEW_OPTIONS(int, Drilling.Common.Review.EN_FINE_INSPECTION_METHOD, int, bool) · Drilling.Common/Review/CAutoFineReviewCoordinator.cs:345 |
+| 255 | new | resolved | Drilling.Common.Review.ST_AUTO_REVIEW_OPTIONS.ST_AUTO_REVIEW_OPTIONS(int, Drilling.Common.Review.EN_FINE_INSPECTION_METHOD, int, bool) · Drilling.Common/Review/CAutoFineReviewCoordinator.cs:345 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 254 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(ReviewLineCount, ReviewMethod == 0 ? EN_FINE_INSPECTION_METHOD.PtoP : EN_FINE_INSPECTION_METHOD.Flying, RetryCount, ImmediateRetry) |
-| 254 | conditional-expression | 조건에 따라 결과식을 선택합니다: ReviewMethod == 0 ? EN_FINE_INSPECTION_METHOD.PtoP : EN_FINE_INSPECTION_METHOD.Flying |
+| 255 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(ReviewLineCount, ReviewMethod == 0 ? EN_FINE_INSPECTION_METHOD.PtoP : EN_FINE_INSPECTION_METHOD.Flying, RetryCount, ImmediateRetry) |
+| 255 | conditional-expression | 조건에 따라 결과식을 선택합니다: ReviewMethod == 0 ? EN_FINE_INSPECTION_METHOD.PtoP : EN_FINE_INSPECTION_METHOD.Flying |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Option` · L259–259
+### EnumMemberDeclaration `Option` · L260–260
 
-[Drilling.Common/Managers/CSettingManager.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L259-L259)
+[Drilling.Common/Managers/CSettingManager.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L260-L260)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Managers.EN_SETTING_TAB.Option |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Managers.EN_SETTING_TAB |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:14318:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:14467:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Interface` · L260–260
+### EnumMemberDeclaration `Interface` · L261–261
 
-[Drilling.Common/Managers/CSettingManager.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L260-L260)
+[Drilling.Common/Managers/CSettingManager.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L261-L261)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Managers.EN_SETTING_TAB.Interface |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Managers.EN_SETTING_TAB |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:14318:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:14467:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Io` · L261–261
+### EnumMemberDeclaration `Io` · L262–262
 
-[Drilling.Common/Managers/CSettingManager.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L261-L261)
+[Drilling.Common/Managers/CSettingManager.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L262-L262)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Managers.EN_SETTING_TAB.Io |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Managers.EN_SETTING_TAB |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:14318:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:14467:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Motor` · L262–262
+### EnumMemberDeclaration `Motor` · L263–263
 
-[Drilling.Common/Managers/CSettingManager.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L262-L262)
+[Drilling.Common/Managers/CSettingManager.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L263-L263)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Managers.EN_SETTING_TAB.Motor |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Managers.EN_SETTING_TAB |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:14318:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:14467:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Alarm` · L263–263
+### EnumMemberDeclaration `Alarm` · L264–264
 
-[Drilling.Common/Managers/CSettingManager.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L263-L263)
+[Drilling.Common/Managers/CSettingManager.cs:264–264](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L264-L264)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Managers.EN_SETTING_TAB.Alarm |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Managers.EN_SETTING_TAB |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:14318:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:14467:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Load` · L286–286
+### MethodDeclaration `Load` · L287–287
 
-[Drilling.Common/Managers/CSettingManager.cs:286–286](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L286-L286)
+[Drilling.Common/Managers/CSettingManager.cs:287–287](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L287-L287)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Drilling.Common.Managers.CSettingFileBase.Load(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, abstract |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:15185:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:15334:ClassDeclaration |
 
 입력 계약:
 
@@ -2046,20 +2051,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CSettingManager.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L45-L45) | settingFile.Load | False |
+| [Drilling.Common/Managers/CSettingManager.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L45-L45) | settingFile.Load | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Save` · L287–287
+### MethodDeclaration `Save` · L288–288
 
-[Drilling.Common/Managers/CSettingManager.cs:287–287](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L287-L287)
+[Drilling.Common/Managers/CSettingManager.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L288-L288)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Managers.CSettingFileBase.Save(Drilling.Common.Managers.EN_SETTING_TAB, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, abstract |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:15185:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:15334:ClassDeclaration |
 
 입력 계약:
 
@@ -2073,20 +2078,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CSettingManager.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L151-L151) | settingFile.Save | False |
+| [Drilling.Common/Managers/CSettingManager.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L151-L151) | settingFile.Save | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `LoadHistory` · L288–288
+### MethodDeclaration `LoadHistory` · L289–289
 
-[Drilling.Common/Managers/CSettingManager.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L288-L288)
+[Drilling.Common/Managers/CSettingManager.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L289-L289)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY> Drilling.Common.Managers.CSettingFileBase.LoadHistory(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, abstract |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY> |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:15185:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:15334:ClassDeclaration |
 
 입력 계약:
 
@@ -2099,20 +2104,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CSettingManager.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L160-L160) | settingFile.LoadHistory | False |
+| [Drilling.Common/Managers/CSettingManager.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L160-L160) | settingFile.LoadHistory | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `LoadAll` · L293–293
+### MethodDeclaration `LoadAll` · L294–294
 
-[Drilling.Common/Managers/CSettingManager.cs:293–293](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L293-L293)
+[Drilling.Common/Managers/CSettingManager.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L294-L294)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Managers.CInterfaceFileBase.LoadAll(System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, abstract |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:15679:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:15828:ClassDeclaration |
 
 입력 계약:
 
@@ -2124,21 +2129,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:474–474](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CManager.cs#L474-L474) | _interfaceFile.LoadAll | False |
-| [Drilling.Common/Managers/CSettingManager.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L165-L165) | interfaceFile.LoadAll | False |
+| [Drilling.Common/Managers/CManager.cs:476–476](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CManager.cs#L476-L476) | _interfaceFile.LoadAll | False |
+| [Drilling.Common/Managers/CSettingManager.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L165-L165) | interfaceFile.LoadAll | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SaveAll` · L294–294
+### MethodDeclaration `SaveAll` · L295–295
 
-[Drilling.Common/Managers/CSettingManager.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L294-L294)
+[Drilling.Common/Managers/CSettingManager.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L295-L295)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Managers.CInterfaceFileBase.SaveAll(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, abstract |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:15679:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Managers/CSettingManager.cs:15828:ClassDeclaration |
 
 입력 계약:
 
@@ -2151,7 +2156,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CSettingManager.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L170-L170) | interfaceFile.SaveAll | False |
+| [Drilling.Common/Managers/CSettingManager.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L170-L170) | interfaceFile.SaveAll | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 

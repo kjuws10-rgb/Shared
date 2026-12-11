@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | 68f2950e8aefd60be2b112ba842f147414018e0d8fd7203aa405fad02ac73bb4 |
 | 파일 분류 | code |
 | 원본 크기/행 | 18,746 bytes / 178 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -49,7 +49,7 @@
 
 ### MethodDeclaration `PerformanceProgress` · L13–24
 
-[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:13–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L13-L24)
+[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:13–24](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L13-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -132,7 +132,7 @@ flowchart TD
 
 ### MethodDeclaration `RunProgressProjectionChecks` · L26–97
 
-[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:26–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L26-L97)
+[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:26–97](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L26-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -192,7 +192,7 @@ flowchart TD
 | 58 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
 | 58 | Private | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 59 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 59 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1881 |
+| 59 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1889 |
 | 59 | JsonSerializer.Serialize | resolved | string System.Text.Json.JsonSerializer.Serialize<System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>>(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, System.Text.Json.JsonSerializerOptions?) |
 | 60 | ((SolidColorBrush)CManualInspectionDrawing.PointBrush(view, ng, "level", fake.Snapshot)).Color.ToString | unresolved | None |
 | 60 | CManualInspectionDrawing.PointBrush | candidate | OverloadResolutionFailure |
@@ -261,7 +261,7 @@ flowchart TD
 | 88 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 88 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
 | 88 | Private | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 89 | map.ZoomAt | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ZoomAt(double, Point) · Drilling.UI/Views/CManualInspectionMapControl.cs:365 |
+| 89 | map.ZoomAt | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ZoomAt(double, Point) · Drilling.UI/Views/CManualInspectionMapControl.cs:366 |
 | 89 | new Point | unresolved | None |
 | 89 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 90 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -516,7 +516,7 @@ flowchart TD
 
 ### LocalFunctionStatement `FirstHitBounds` · L81–81
 
-[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L81-L81)
+[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -552,7 +552,7 @@ flowchart TD
 
 ### PropertyDeclaration `Snapshot` · L101–101
 
-[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L101-L101)
+[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L101-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -567,7 +567,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Snapshot` · L101–101
 
-[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L101-L101)
+[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L101-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -582,7 +582,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Snapshot` · L101–101
 
-[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L101-L101)
+[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L101-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -603,7 +603,7 @@ flowchart TD
 
 ### EventFieldDeclaration `Changed` · L102–102
 
-[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L102-L102)
+[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L102-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -618,7 +618,7 @@ flowchart TD
 
 ### FieldDeclaration `MeasurementFinish` · L103–103
 
-[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L103-L103)
+[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L103-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -646,7 +646,7 @@ flowchart TD
 
 ### FieldDeclaration `CleanupFinish` · L104–104
 
-[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L104-L104)
+[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L104-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -674,7 +674,7 @@ flowchart TD
 
 ### FieldDeclaration `Calls` · L105–105
 
-[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L105-L105)
+[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L105-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -695,7 +695,7 @@ flowchart TD
 
 ### FieldDeclaration `_stopping` · L106–106
 
-[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L106-L106)
+[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L106-L106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -710,7 +710,7 @@ flowchart TD
 
 ### MethodDeclaration `State` · L107–107
 
-[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L107-L107)
+[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L107-L107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -752,7 +752,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteAsync` · L108–116
 
-[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:108–116](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L108-L116)
+[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:108–116](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L108-L116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -818,7 +818,7 @@ flowchart TD
 
 ### MethodDeclaration `RunDelayedCurrentPointChecks` · L118–141
 
-[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:118–141](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L118-L141)
+[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:118–141](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L118-L141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1011,7 +1011,7 @@ flowchart TD
 
 ### MethodDeclaration `RunProgressLayouts` · L143–167
 
-[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:143–167](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L143-L167)
+[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:143–167](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L143-L167)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1198,7 +1198,7 @@ flowchart TD
 
 ### MethodDeclaration `RunExistingMapLayoutChecks` · L169–177
 
-[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:169–177](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L169-L177)
+[tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:169–177](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L169-L177)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1213,7 +1213,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 171 | new CManualInspectionMapControl | resolved | Drilling.UI.Views.CManualInspectionMapControl.CManualInspectionMapControl() · Drilling.UI/Views/CManualInspectionMapControl.cs:191 |
+| 171 | new CManualInspectionMapControl | resolved | Drilling.UI.Views.CManualInspectionMapControl.CManualInspectionMapControl() · Drilling.UI/Views/CManualInspectionMapControl.cs:192 |
 | 172 | map.Measure | unresolved | None |
 | 172 | new Size | unresolved | None |
 | 172 | map.Arrange | unresolved | None |

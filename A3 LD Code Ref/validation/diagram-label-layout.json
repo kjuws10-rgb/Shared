@@ -1,0 +1,656 @@
+{
+  "passed": true,
+  "scope": "Six revised manual SVG layouts only; headless offline Chromium; no source/application/SDK/equipment execution",
+  "browserVersion": "151.0.7922.34",
+  "viewport": {
+    "width": 1560,
+    "height": 1000
+  },
+  "font": "Malgun Gothic,Segoe UI,sans-serif",
+  "labelNodeHalo": 2.5,
+  "results": [
+    {
+      "id": "05-device",
+      "group": "architecture",
+      "sourceFile": "manual/architecture/diagrams/05-device.svg",
+      "sourceSha256": "4550672e19df691567927d6ba9d1ca2d70a0fd596a4107c383651e034c7edade",
+      "png": "private/visual-fix/05-device.png",
+      "rendered": true,
+      "layoutMatches": true,
+      "labels": [
+        {
+          "index": 0,
+          "text": "연결",
+          "x": 368,
+          "y": 127,
+          "width": 24,
+          "height": 16
+        },
+        {
+          "index": 1,
+          "text": "거부",
+          "x": 768,
+          "y": 127,
+          "width": 24,
+          "height": 16
+        },
+        {
+          "index": 2,
+          "text": "통과",
+          "x": 368,
+          "y": 242,
+          "width": 24,
+          "height": 16
+        },
+        {
+          "index": 3,
+          "text": "상태",
+          "x": 568,
+          "y": 419,
+          "width": 24,
+          "height": 16
+        },
+        {
+          "index": 4,
+          "text": "peer",
+          "x": 767.8515625,
+          "y": 342,
+          "width": 25.05078125,
+          "height": 16
+        }
+      ],
+      "nodes": [
+        {
+          "id": "n0",
+          "x": 30,
+          "y": 100,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n1",
+          "x": 430,
+          "y": 100,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n2",
+          "x": 830,
+          "y": 100,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n3",
+          "x": 30,
+          "y": 315,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n4",
+          "x": 430,
+          "y": 315,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n5",
+          "x": 830,
+          "y": 315,
+          "width": 300,
+          "height": 100
+        }
+      ],
+      "nodeIntersections": [],
+      "labelIntersections": [],
+      "visuallyInspectedWithViewImage": true
+    },
+    {
+      "id": "06-thread",
+      "group": "architecture",
+      "sourceFile": "manual/architecture/diagrams/06-thread.svg",
+      "sourceSha256": "dd616dbdf7789aad3f497e88fbd43c19f9c26f03cfa452f64e759b68ed789b3d",
+      "png": "private/visual-fix/06-thread.png",
+      "rendered": true,
+      "layoutMatches": true,
+      "labels": [
+        {
+          "index": 0,
+          "text": "연결 결과",
+          "x": 353.890625,
+          "y": 127,
+          "width": 52.21875,
+          "height": 16
+        },
+        {
+          "index": 1,
+          "text": "표시",
+          "x": 768,
+          "y": 127,
+          "width": 24,
+          "height": 16
+        },
+        {
+          "index": 2,
+          "text": "별도 적용",
+          "x": 353.890625,
+          "y": 342,
+          "width": 52.21875,
+          "height": 16
+        },
+        {
+          "index": 3,
+          "text": "미처리 시",
+          "x": 753.890625,
+          "y": 342,
+          "width": 52.21875,
+          "height": 16
+        }
+      ],
+      "nodes": [
+        {
+          "id": "n0",
+          "x": 30,
+          "y": 100,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n1",
+          "x": 430,
+          "y": 100,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n2",
+          "x": 830,
+          "y": 100,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n3",
+          "x": 30,
+          "y": 315,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n4",
+          "x": 430,
+          "y": 315,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n5",
+          "x": 830,
+          "y": 315,
+          "width": 300,
+          "height": 100
+        }
+      ],
+      "nodeIntersections": [],
+      "labelIntersections": [],
+      "visuallyInspectedWithViewImage": true
+    },
+    {
+      "id": "07-change",
+      "group": "architecture",
+      "sourceFile": "manual/architecture/diagrams/07-change.svg",
+      "sourceSha256": "23761523058cf480b7cc4468a851b90acae71321c1352c9c288f49ff3f4cf787",
+      "png": "private/visual-fix/07-change.png",
+      "rendered": true,
+      "layoutMatches": true,
+      "labels": [
+        {
+          "index": 0,
+          "text": "diff",
+          "x": 371.109375,
+          "y": 127,
+          "width": 18.974609375,
+          "height": 16
+        },
+        {
+          "index": 1,
+          "text": "문서화",
+          "x": 762,
+          "y": 127,
+          "width": 36,
+          "height": 16
+        },
+        {
+          "index": 2,
+          "text": "검증 범위",
+          "x": 590,
+          "y": 242,
+          "width": 52.21875,
+          "height": 16
+        },
+        {
+          "index": 3,
+          "text": "합산 금지",
+          "x": 353.890625,
+          "y": 342,
+          "width": 52.21875,
+          "height": 16
+        },
+        {
+          "index": 4,
+          "text": "별도 확인",
+          "x": 753.890625,
+          "y": 342,
+          "width": 52.21875,
+          "height": 16
+        }
+      ],
+      "nodes": [
+        {
+          "id": "n0",
+          "x": 30,
+          "y": 100,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n1",
+          "x": 430,
+          "y": 100,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n2",
+          "x": 830,
+          "y": 100,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n3",
+          "x": 30,
+          "y": 315,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n4",
+          "x": 430,
+          "y": 315,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n5",
+          "x": 830,
+          "y": 315,
+          "width": 300,
+          "height": 100
+        }
+      ],
+      "nodeIntersections": [],
+      "labelIntersections": [],
+      "visuallyInspectedWithViewImage": true
+    },
+    {
+      "id": "11-manual-inspection",
+      "group": "architecture",
+      "sourceFile": "manual/architecture/diagrams/11-manual-inspection.svg",
+      "sourceSha256": "f6a1853df2ec4d9d5147fffd12bcd04c3fb9b89ad3bde6be83ee0330fa444e87",
+      "png": "private/visual-fix/11-manual-inspection.png",
+      "rendered": true,
+      "layoutMatches": true,
+      "labels": [
+        {
+          "index": 0,
+          "text": "계산",
+          "x": 368,
+          "y": 127,
+          "width": 24,
+          "height": 16
+        },
+        {
+          "index": 1,
+          "text": "분류된 행 작업",
+          "x": 539.78125,
+          "y": 217,
+          "width": 80.4375,
+          "height": 16
+        },
+        {
+          "index": 2,
+          "text": "판정",
+          "x": 568,
+          "y": 242,
+          "width": 24,
+          "height": 16
+        },
+        {
+          "index": 3,
+          "text": "재열기",
+          "x": 362,
+          "y": 267,
+          "width": 36,
+          "height": 16
+        },
+        {
+          "index": 4,
+          "text": "미리보기",
+          "x": 590,
+          "y": 292,
+          "width": 48,
+          "height": 16
+        },
+        {
+          "index": 5,
+          "text": "적용",
+          "x": 768,
+          "y": 342,
+          "width": 24,
+          "height": 16
+        }
+      ],
+      "nodes": [
+        {
+          "id": "n0",
+          "x": 30,
+          "y": 100,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n1",
+          "x": 430,
+          "y": 100,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n2",
+          "x": 830,
+          "y": 100,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n3",
+          "x": 30,
+          "y": 315,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n4",
+          "x": 430,
+          "y": 315,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n5",
+          "x": 830,
+          "y": 315,
+          "width": 300,
+          "height": 100
+        }
+      ],
+      "nodeIntersections": [],
+      "labelIntersections": [],
+      "visuallyInspectedWithViewImage": true
+    },
+    {
+      "id": "review-08",
+      "group": "review",
+      "sourceFile": "manual/review/diagrams/review-08.svg",
+      "sourceSha256": "0d3b506a3573df9d89d26eb9ead6a7761639dbf7f523a724514795e3999decbd",
+      "png": "private/visual-fix/review-08.png",
+      "rendered": true,
+      "layoutMatches": true,
+      "labels": [
+        {
+          "index": 0,
+          "text": "계산",
+          "x": 368,
+          "y": 127,
+          "width": 24,
+          "height": 16
+        },
+        {
+          "index": 1,
+          "text": "재검",
+          "x": 568,
+          "y": 217,
+          "width": 24,
+          "height": 16
+        },
+        {
+          "index": 2,
+          "text": "모두 OK",
+          "x": 557.703125,
+          "y": 242,
+          "width": 45.5,
+          "height": 16
+        },
+        {
+          "index": 3,
+          "text": "재열기",
+          "x": 362,
+          "y": 267,
+          "width": 36,
+          "height": 16
+        },
+        {
+          "index": 4,
+          "text": "F 예고",
+          "x": 590,
+          "y": 292,
+          "width": 34.203125,
+          "height": 16
+        },
+        {
+          "index": 5,
+          "text": "확인",
+          "x": 768,
+          "y": 342,
+          "width": 24,
+          "height": 16
+        }
+      ],
+      "nodes": [
+        {
+          "id": "n0",
+          "x": 30,
+          "y": 100,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n1",
+          "x": 430,
+          "y": 100,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n2",
+          "x": 830,
+          "y": 100,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n3",
+          "x": 30,
+          "y": 315,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n4",
+          "x": 430,
+          "y": 315,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n5",
+          "x": 830,
+          "y": 315,
+          "width": 300,
+          "height": 100
+        }
+      ],
+      "nodeIntersections": [],
+      "labelIntersections": [],
+      "visuallyInspectedWithViewImage": true
+    },
+    {
+      "id": "review-10",
+      "group": "review",
+      "sourceFile": "manual/review/diagrams/review-10.svg",
+      "sourceSha256": "f9eb88ab0304a0d0e7b4471e2a96f62f0e3045866a83a764d8c6f45586147339",
+      "png": "private/visual-fix/review-10.png",
+      "rendered": true,
+      "layoutMatches": true,
+      "labels": [
+        {
+          "index": 0,
+          "text": "작업",
+          "x": 368,
+          "y": 127,
+          "width": 24,
+          "height": 16
+        },
+        {
+          "index": 1,
+          "text": "현재 위치 검사",
+          "x": 539.78125,
+          "y": 217,
+          "width": 80.4375,
+          "height": 16
+        },
+        {
+          "index": 2,
+          "text": "일반 재검",
+          "x": 190,
+          "y": 242,
+          "width": 52.21875,
+          "height": 16
+        },
+        {
+          "index": 3,
+          "text": "Find OK 표시",
+          "x": 544.046875,
+          "y": 267,
+          "width": 71.90625,
+          "height": 16
+        },
+        {
+          "index": 4,
+          "text": "Find NG 즉시 거부",
+          "x": 729.3203125,
+          "y": 292,
+          "width": 101.359375,
+          "height": 16
+        },
+        {
+          "index": 5,
+          "text": "재검 non-OK",
+          "x": 344.7109375,
+          "y": 342,
+          "width": 71.486328125,
+          "height": 16
+        },
+        {
+          "index": 6,
+          "text": "전부 OK",
+          "x": 557.703125,
+          "y": 419,
+          "width": 45.5,
+          "height": 16
+        }
+      ],
+      "nodes": [
+        {
+          "id": "n0",
+          "x": 30,
+          "y": 100,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n1",
+          "x": 430,
+          "y": 100,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n2",
+          "x": 830,
+          "y": 100,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n3",
+          "x": 30,
+          "y": 315,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n4",
+          "x": 430,
+          "y": 315,
+          "width": 300,
+          "height": 100
+        },
+        {
+          "id": "n5",
+          "x": 830,
+          "y": 315,
+          "width": 300,
+          "height": 100
+        }
+      ],
+      "nodeIntersections": [],
+      "labelIntersections": [],
+      "visuallyInspectedWithViewImage": true
+    }
+  ],
+  "externalRequests": [],
+  "errors": [],
+  "schemaVersion": "a3-diagram-label-layout/1",
+  "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+  "documentVersion": "12.11.1",
+  "manualArtifactCount": 43,
+  "manualSvgCount": 21,
+  "targetSvgCount": 6,
+  "edgeLabelsChecked": 33,
+  "nodeRectanglesChecked": 36,
+  "edgeLabelNodeIntersections": 0,
+  "edgeLabelPairIntersections": 0,
+  "allTargetPngsDirectlyViewed": true,
+  "edgeSetAndLabelContentUnchanged": true,
+  "specAndSvgLayoutsMatch": true,
+  "sourceMutated": false,
+  "equipmentExecuted": false,
+  "sourceSdkOrApplicationExecuted": false,
+  "previousValidationBoundary": "Gen1 full automated validator reported PASS(1274705 checks); it did not certify edge-label visual occlusion. Direct PNG inspection found top long-edge labels behind center node lower edge in architecture11/review08/review10. Gen1 remains historical evidence and is superseded for visual layout only.",
+  "cause": "Top long-edge label baseline207 placed glyph ascent above node bottom200; later painted node rectangle hid part of glyphs.",
+  "correction": "Preserved directed edges and all wording. Top long-edge label baseline230. Cross-row lanes240/265/290 use baselines255/280/305,25px spacing. Bottom long-edge labels remain432. Specs record exact label anchors/path coordinates.",
+  "executionBoundary": "Headless offline Chromium only at1560x1000/deviceScale1. SVG DOM getBBox() plus2.5px halo checked against all six node rects per target; label-pair intersections checked. No network requests, application build, equipment/SDK/AeroScript execution.",
+  "excluded": "Remaining15 unchanged SVGs received XML check only in this correction; they were not newly rendered or covered by this6-target visual result. Root integrated SVG unchanged.",
+  "markdownUnchangedBySvgLayoutCorrection": true,
+  "additionalAuthorizedAuthorshipOnlyEdits": [
+    "review/08_ManualInspection_최종보정_연결.md",
+    "architecture/09_Log_PM_큐와_이력추적.md"
+  ],
+  "finalManualArtifactCount": 43,
+  "finalManualFreezeDigest": "6003fae08dbe823078ab5915253d913ea039b5103f1e8781420804c21dedfa66",
+  "scopeNote": "Visual correction touched6 SVGs/2 specs only. Two separately authorized MD wording edits clarified agent authorship; no formulas/source links/flow edges changed."
+}

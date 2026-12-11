@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | e1b2795f94c03a68a562aef8512a76b23cea6de951bac69f605695c2fa3353b2 |
 | 파일 분류 | code |
 | 원본 크기/행 | 9,191 bytes / 260 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -59,7 +59,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_dataType` · L10–10
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L10-L10)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -74,7 +74,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_min` · L11–11
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L11-L11)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -89,7 +89,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_max` · L12–12
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L12-L12)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -104,7 +104,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_pairedCoordinates` · L13–13
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L13-L13)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -119,7 +119,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_keypadInput` · L14–14
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L14-L14)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -134,7 +134,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `KeypadInput` · L16–16
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L16-L16)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -149,7 +149,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L18–34
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:18–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L18-L34)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:18–34](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L18-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -172,11 +172,11 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualView.xaml.cs:107–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualView.xaml.cs#L107-L110) | new CValueInputDialog | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:275–278](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CMonitorView.xaml.cs#L275-L278) | new CValueInputDialog | False |
-| [Drilling.UI/Views/CMonitorView.xaml.cs:563–566](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CMonitorView.xaml.cs#L563-L566) | new CValueInputDialog | False |
-| [Drilling.UI/Views/CRecipeView.xaml.cs:335–338](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CRecipeView.xaml.cs#L335-L338) | new CValueInputDialog | False |
-| [Drilling.UI/Views/CSettingView.xaml.cs:69–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CSettingView.xaml.cs#L69-L72) | new CValueInputDialog | False |
+| [Drilling.UI/Views/CManualView.xaml.cs:107–110](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualView.xaml.cs#L107-L110) | new CValueInputDialog | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:275–278](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L275-L278) | new CValueInputDialog | False |
+| [Drilling.UI/Views/CMonitorView.xaml.cs:563–566](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CMonitorView.xaml.cs#L563-L566) | new CValueInputDialog | False |
+| [Drilling.UI/Views/CRecipeView.xaml.cs:335–338](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CRecipeView.xaml.cs#L335-L338) | new CValueInputDialog | False |
+| [Drilling.UI/Views/CSettingView.xaml.cs:69–72](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CSettingView.xaml.cs#L69-L72) | new CValueInputDialog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -214,7 +214,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L36–51
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:36–51](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L36-L51)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:36–51](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L36-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -235,7 +235,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:113–116](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L113-L116) | new CValueInputDialog | False |
+| [Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs:189–192](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L189-L192) | new CValueInputDialog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -272,7 +272,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `XResultMm` · L53–53
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L53-L53)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L53-L53)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -299,7 +299,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `YResultMm` · L54–54
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L54-L54)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L54-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -326,7 +326,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ResultValue` · L56–62
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:56–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L56-L62)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:56–62](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L56-L62)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -341,7 +341,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_ResultValue` · L58–61
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:58–61](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L58-L61)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:58–61](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L58-L61)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -362,7 +362,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `BuildKeys` · L64–83
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:64–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L64-L83)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:64–83](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L64-L83)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -375,7 +375,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L28-L28) | BuildKeys | False |
+| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L28-L28) | BuildKeys | False |
 
 호출하는 대상과 해석 범위:
 
@@ -426,7 +426,7 @@ flowchart TD
 
 ### MethodDeclaration `KeyClick` · L85–103
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:85–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L85-L103)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:85–103](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L85-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -491,7 +491,7 @@ flowchart TD
 
 ### MethodDeclaration `SpaceClick` · L105–113
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:105–113](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L105-L113)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:105–113](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L105-L113)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -534,7 +534,7 @@ flowchart TD
 
 ### MethodDeclaration `BackClick` · L115–128
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:115–128](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L115-L128)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:115–128](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L115-L128)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -591,7 +591,7 @@ flowchart TD
 
 ### MethodDeclaration `ClearClick` · L130–133
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:130–133](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L130-L133)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:130–133](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L130-L133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -625,7 +625,7 @@ flowchart TD
 
 ### MethodDeclaration `ValueTextBoxPreviewTextInput` · L135–140
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:135–140](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L135-L140)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:135–140](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L135-L140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -673,7 +673,7 @@ flowchart TD
 
 ### MethodDeclaration `ValueTextBoxPasting` · L142–151
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:142–151](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L142-L151)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:142–151](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L142-L151)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -729,7 +729,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateProspectiveValue` · L153–159
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:153–159](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L153-L159)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:153–159](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L153-L159)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -749,7 +749,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L147-L147) | CreateProspectiveValue | False |
+| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L147-L147) | CreateProspectiveValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -780,7 +780,7 @@ flowchart TD
 
 ### MethodDeclaration `IsValidNumericInput` · L161–182
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:161–182](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L161-L182)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:161–182](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L161-L182)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -799,8 +799,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L139-L139) | IsValidNumericInput | False |
-| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L147-L147) | IsValidNumericInput | False |
+| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L139-L139) | IsValidNumericInput | False |
+| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L147-L147) | IsValidNumericInput | False |
 
 호출하는 대상과 해석 범위:
 
@@ -853,7 +853,7 @@ flowchart TD
 
 ### MethodDeclaration `CancelClick` · L184–187
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:184–187](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L184-L187)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:184–187](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L184-L187)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -881,7 +881,7 @@ flowchart TD
 
 ### MethodDeclaration `WindowKeyDown` · L189–201
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:189–201](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L189-L201)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:189–201](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L189-L201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -934,7 +934,7 @@ flowchart TD
 
 ### MethodDeclaration `OkClick` · L203–208
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:203–208](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L203-L208)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:203–208](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L203-L208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -983,7 +983,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateField` · L210–223
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:210–223](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L210-L223)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:210–223](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L210-L223)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1042,7 +1042,7 @@ flowchart TD
 
 ### MethodDeclaration `Validate` · L225–248
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:225–248](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L225-L248)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:225–248](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L225-L248)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1111,7 +1111,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateRange` · L250–259
 
-[Drilling.UI/Popup/CValueInputDialog.xaml.cs:250–259](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L250-L259)
+[Drilling.UI/Popup/CValueInputDialog.xaml.cs:250–259](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L250-L259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1131,8 +1131,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L238-L238) | ValidateRange | False |
-| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L247-L247) | ValidateRange | False |
+| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L238-L238) | ValidateRange | False |
+| [Drilling.UI/Popup/CValueInputDialog.xaml.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CValueInputDialog.xaml.cs#L247-L247) | ValidateRange | False |
 
 호출하는 대상과 해석 범위:
 

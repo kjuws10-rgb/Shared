@@ -1,13 +1,13 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.Common/Motion/XPS/CXpsComm.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.Common/Motion/XPS/CXpsComm.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs">Git 원본</a></p><h1>Drilling.Common/Motion/XPS/CXpsComm.cs</h1>
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.Common/Motion/XPS/CXpsComm.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.Common/Motion/XPS/CXpsComm.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs">Git 원본</a></p><h1>Drilling.Common/Motion/XPS/CXpsComm.cs</h1>
 <table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
-<tr><td>원본 Commit</td><td>c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9</td></tr>
+<tr><td>원본 Commit</td><td>9864b096b93ac57652014d5b64393d6f3bd50097</td></tr>
 <tr><td>원본 SHA256</td><td>2547fa677b62759bf61624c4dc2fdde006655b9b56079b894b432b3d899ee1f2</td></tr>
 <tr><td>파일 분류</td><td>code</td></tr>
 <tr><td>원본 크기/행</td><td>24,496 bytes / 629 physical lines</td></tr>
 <tr><td>인코딩</td><td>utf-8-sig</td></tr>
 <tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
-<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs">고정 Commit 원본</a></td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs">고정 Commit 원본</a></td></tr>
 </tbody></table>
 <h2>파일의 역할과 읽는 순서</h2>
 <p>모션 인터페이스·제어 명령을 정의하거나 전달합니다. 문서 생성 과정에서는 축이나 장비를 움직이지 않았습니다.</p>
@@ -63,7 +63,7 @@
 </tbody></table>
 <h2>멤버별 상세 계약·호출·처리 해설</h2>
 <h3 id="L15">FieldDeclaration <code>_commLock</code> · L15–15</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L15-L15">Drilling.Common/Motion/XPS/CXpsComm.cs:15–15</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L15-L15">Drilling.Common/Motion/XPS/CXpsComm.cs:15–15</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.SemaphoreSlim Drilling.Common.Motion.CXpsComm._commLock</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -82,7 +82,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L16">FieldDeclaration <code>_diagnosticLock</code> · L16–16</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L16-L16">Drilling.Common/Motion/XPS/CXpsComm.cs:16–16</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L16-L16">Drilling.Common/Motion/XPS/CXpsComm.cs:16–16</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>object Drilling.Common.Motion.CXpsComm._diagnosticLock</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -101,7 +101,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L17">FieldDeclaration <code>_diagnosticSequence</code> · L17–17</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L17-L17">Drilling.Common/Motion/XPS/CXpsComm.cs:17–17</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L17-L17">Drilling.Common/Motion/XPS/CXpsComm.cs:17–17</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>long Drilling.Common.Motion.CXpsComm._diagnosticSequence</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -111,7 +111,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L18">FieldDeclaration <code>_lastAppliedDiagnosticSequence</code> · L18–18</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L18-L18">Drilling.Common/Motion/XPS/CXpsComm.cs:18–18</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L18-L18">Drilling.Common/Motion/XPS/CXpsComm.cs:18–18</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>long Drilling.Common.Motion.CXpsComm._lastAppliedDiagnosticSequence</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -121,7 +121,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L19">FieldDeclaration <code>_priorityStopGeneration</code> · L19–19</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L19-L19">Drilling.Common/Motion/XPS/CXpsComm.cs:19–19</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L19-L19">Drilling.Common/Motion/XPS/CXpsComm.cs:19–19</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>long Drilling.Common.Motion.CXpsComm._priorityStopGeneration</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -131,7 +131,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L20">FieldDeclaration <code>_api</code> · L20–20</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L20-L20">Drilling.Common/Motion/XPS/CXpsComm.cs:20–20</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L20-L20">Drilling.Common/Motion/XPS/CXpsComm.cs:20–20</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>XPS? Drilling.Common.Motion.CXpsComm._api</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -141,7 +141,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L21">MethodDeclaration <code>Connect</code> · L21–37</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L21-L37">Drilling.Common/Motion/XPS/CXpsComm.cs:21–37</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L21-L37">Drilling.Common/Motion/XPS/CXpsComm.cs:21–37</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.Common.Motion.CXpsComm.Connect(System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, override, async</td></tr>
@@ -184,7 +184,7 @@
  N0 --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L39">MethodDeclaration <code>Disconnect</code> · L39–51</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L39-L51">Drilling.Common/Motion/XPS/CXpsComm.cs:39–51</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L39-L51">Drilling.Common/Motion/XPS/CXpsComm.cs:39–51</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.Common.Motion.CXpsComm.Disconnect(System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, override, async</td></tr>
@@ -222,7 +222,7 @@
  N0 --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L53">MethodDeclaration <code>Execute</code> · L53–114</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L53-L114">Drilling.Common/Motion/XPS/CXpsComm.cs:53–114</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L53-L114">Drilling.Common/Motion/XPS/CXpsComm.cs:53–114</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task&lt;string&gt; Drilling.Common.Motion.CXpsComm.Execute(string, System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, override, async</td></tr>
@@ -329,7 +329,7 @@
  N1 --&gt;|포함| N9</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L63">LocalFunctionStatement <code>ThrowIfPriorityStopOccurredCallback</code> · L63–66</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L63-L66">Drilling.Common/Motion/XPS/CXpsComm.cs:63–66</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L63-L66">Drilling.Common/Motion/XPS/CXpsComm.cs:63–66</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void ThrowIfPriorityStopOccurredCallback()</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -347,7 +347,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L116">MethodDeclaration <code>ConnectLocked</code> · L116–128</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L116-L128">Drilling.Common/Motion/XPS/CXpsComm.cs:116–128</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L116-L128">Drilling.Common/Motion/XPS/CXpsComm.cs:116–128</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Motion.CXpsComm.ConnectLocked()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -356,8 +356,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L26-L26">Drilling.Common/Motion/XPS/CXpsComm.cs:26–26</a></td><td>ConnectLocked</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L87-L87">Drilling.Common/Motion/XPS/CXpsComm.cs:87–87</a></td><td>ConnectLocked</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L26-L26">Drilling.Common/Motion/XPS/CXpsComm.cs:26–26</a></td><td>ConnectLocked</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L87-L87">Drilling.Common/Motion/XPS/CXpsComm.cs:87–87</a></td><td>ConnectLocked</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -391,7 +391,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L130">MethodDeclaration <code>ExecuteXpsFunction</code> · L130–145</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L130-L145">Drilling.Common/Motion/XPS/CXpsComm.cs:130–145</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L130-L145">Drilling.Common/Motion/XPS/CXpsComm.cs:130–145</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Motion.CXpsComm.ExecuteXpsFunction(XPS, string, System.Threading.CancellationToken, System.Action?)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -407,7 +407,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L525-L525">Drilling.Common/Motion/XPS/CXpsComm.cs:525–525</a></td><td>ExecuteXpsFunction</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L525-L525">Drilling.Common/Motion/XPS/CXpsComm.cs:525–525</a></td><td>ExecuteXpsFunction</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -448,7 +448,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L147">MethodDeclaration <code>ExecuteAxisFunction</code> · L147–261</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L147-L261">Drilling.Common/Motion/XPS/CXpsComm.cs:147–261</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L147-L261">Drilling.Common/Motion/XPS/CXpsComm.cs:147–261</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Motion.CXpsComm.ExecuteAxisFunction(XPS, System.Collections.Generic.IReadOnlyList&lt;string&gt;, System.Threading.CancellationToken, System.Action?)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -464,7 +464,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L142-L142">Drilling.Common/Motion/XPS/CXpsComm.cs:142–142</a></td><td>ExecuteAxisFunction</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L142-L142">Drilling.Common/Motion/XPS/CXpsComm.cs:142–142</a></td><td>ExecuteAxisFunction</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -688,7 +688,7 @@
  N1 --&gt;|포함| N7</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L263">MethodDeclaration <code>ExecuteIoFunction</code> · L263–288</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L263-L288">Drilling.Common/Motion/XPS/CXpsComm.cs:263–288</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L263-L288">Drilling.Common/Motion/XPS/CXpsComm.cs:263–288</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Motion.CXpsComm.ExecuteIoFunction(XPS, System.Collections.Generic.IReadOnlyList&lt;string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -702,7 +702,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L143-L143">Drilling.Common/Motion/XPS/CXpsComm.cs:143–143</a></td><td>ExecuteIoFunction</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L143-L143">Drilling.Common/Motion/XPS/CXpsComm.cs:143–143</a></td><td>ExecuteIoFunction</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -759,7 +759,7 @@
  M --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L290">MethodDeclaration <code>ExecuteRawCommand</code> · L290–309</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L290-L309">Drilling.Common/Motion/XPS/CXpsComm.cs:290–309</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L290-L309">Drilling.Common/Motion/XPS/CXpsComm.cs:290–309</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Motion.CXpsComm.ExecuteRawCommand(XPS, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -773,8 +773,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L137-L137">Drilling.Common/Motion/XPS/CXpsComm.cs:137–137</a></td><td>ExecuteRawCommand</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L144-L144">Drilling.Common/Motion/XPS/CXpsComm.cs:144–144</a></td><td>ExecuteRawCommand</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L137-L137">Drilling.Common/Motion/XPS/CXpsComm.cs:137–137</a></td><td>ExecuteRawCommand</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L144-L144">Drilling.Common/Motion/XPS/CXpsComm.cs:144–144</a></td><td>ExecuteRawCommand</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -802,7 +802,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L297">LocalFunctionStatement <code>ExecuteStatus</code> · L297–302</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L297-L302">Drilling.Common/Motion/XPS/CXpsComm.cs:297–302</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L297-L302">Drilling.Common/Motion/XPS/CXpsComm.cs:297–302</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string ExecuteStatus(XPS)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -815,7 +815,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L294-L294">Drilling.Common/Motion/XPS/CXpsComm.cs:294–294</a></td><td>ExecuteStatus</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L294-L294">Drilling.Common/Motion/XPS/CXpsComm.cs:294–294</a></td><td>ExecuteStatus</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -834,7 +834,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L304">LocalFunctionStatement <code>ExecuteSockets</code> · L304–308</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L304-L308">Drilling.Common/Motion/XPS/CXpsComm.cs:304–308</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L304-L308">Drilling.Common/Motion/XPS/CXpsComm.cs:304–308</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string ExecuteSockets(XPS)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -847,7 +847,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L295-L295">Drilling.Common/Motion/XPS/CXpsComm.cs:295–295</a></td><td>ExecuteSockets</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L295-L295">Drilling.Common/Motion/XPS/CXpsComm.cs:295–295</a></td><td>ExecuteSockets</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -862,7 +862,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L311">MethodDeclaration <code>CloseApi</code> · L311–330</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L311-L330">Drilling.Common/Motion/XPS/CXpsComm.cs:311–330</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L311-L330">Drilling.Common/Motion/XPS/CXpsComm.cs:311–330</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Motion.CXpsComm.CloseApi()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -871,9 +871,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L30-L30">Drilling.Common/Motion/XPS/CXpsComm.cs:30–30</a></td><td>CloseApi</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L44-L44">Drilling.Common/Motion/XPS/CXpsComm.cs:44–44</a></td><td>CloseApi</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L118-L118">Drilling.Common/Motion/XPS/CXpsComm.cs:118–118</a></td><td>CloseApi</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L30-L30">Drilling.Common/Motion/XPS/CXpsComm.cs:30–30</a></td><td>CloseApi</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L44-L44">Drilling.Common/Motion/XPS/CXpsComm.cs:44–44</a></td><td>CloseApi</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L118-L118">Drilling.Common/Motion/XPS/CXpsComm.cs:118–118</a></td><td>CloseApi</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -902,7 +902,7 @@
  N1 --&gt;|포함| N3</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L332">MethodDeclaration <code>CheckResult</code> · L332–351</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L332-L351">Drilling.Common/Motion/XPS/CXpsComm.cs:332–351</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L332-L351">Drilling.Common/Motion/XPS/CXpsComm.cs:332–351</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Motion.CXpsComm.CheckResult(XPS, int, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -951,7 +951,7 @@
  N1 --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L353">MethodDeclaration <code>ReadDouble</code> · L353–361</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L353-L361">Drilling.Common/Motion/XPS/CXpsComm.cs:353–361</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L353-L361">Drilling.Common/Motion/XPS/CXpsComm.cs:353–361</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.Common.Motion.CXpsComm.ReadDouble(System.Collections.Generic.IReadOnlyList&lt;string&gt;, int, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -966,10 +966,10 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L174-L174">Drilling.Common/Motion/XPS/CXpsComm.cs:174–174</a></td><td>ReadDouble</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L177-L177">Drilling.Common/Motion/XPS/CXpsComm.cs:177–177</a></td><td>ReadDouble</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L183-L183">Drilling.Common/Motion/XPS/CXpsComm.cs:183–183</a></td><td>ReadDouble</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L587-L587">Drilling.Common/Motion/XPS/CXpsComm.cs:587–587</a></td><td>ReadDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L174-L174">Drilling.Common/Motion/XPS/CXpsComm.cs:174–174</a></td><td>ReadDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L177-L177">Drilling.Common/Motion/XPS/CXpsComm.cs:177–177</a></td><td>ReadDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L183-L183">Drilling.Common/Motion/XPS/CXpsComm.cs:183–183</a></td><td>ReadDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L587-L587">Drilling.Common/Motion/XPS/CXpsComm.cs:587–587</a></td><td>ReadDouble</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -993,7 +993,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L363">MethodDeclaration <code>ExecutePriorityStop</code> · L363–392</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L363-L392">Drilling.Common/Motion/XPS/CXpsComm.cs:363–392</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L363-L392">Drilling.Common/Motion/XPS/CXpsComm.cs:363–392</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task&lt;string&gt; Drilling.Common.Motion.CXpsComm.ExecutePriorityStop(string, System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, async</td></tr>
@@ -1007,7 +1007,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L59-L59">Drilling.Common/Motion/XPS/CXpsComm.cs:59–59</a></td><td>ExecutePriorityStop</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L59-L59">Drilling.Common/Motion/XPS/CXpsComm.cs:59–59</a></td><td>ExecutePriorityStop</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1057,7 +1057,7 @@
  N0 --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L366">LocalFunctionStatement <code>SelectValue</code> · L366–369</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L366-L369">Drilling.Common/Motion/XPS/CXpsComm.cs:366–369</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L366-L369">Drilling.Common/Motion/XPS/CXpsComm.cs:366–369</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectValue()</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1076,7 +1076,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L371">LocalFunctionStatement <code>SelectAggregateexception</code> · L371–374</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L371-L374">Drilling.Common/Motion/XPS/CXpsComm.cs:371–374</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L371-L374">Drilling.Common/Motion/XPS/CXpsComm.cs:371–374</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.AggregateException? SelectAggregateexception(System.Threading.Tasks.Task&lt;string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1095,7 +1095,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L394">MethodDeclaration <code>BeginCommandDiagnostic</code> · L394–405</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L394-L405">Drilling.Common/Motion/XPS/CXpsComm.cs:394–405</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L394-L405">Drilling.Common/Motion/XPS/CXpsComm.cs:394–405</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>long Drilling.Common.Motion.CXpsComm.BeginCommandDiagnostic(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1108,8 +1108,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L82-L82">Drilling.Common/Motion/XPS/CXpsComm.cs:82–82</a></td><td>BeginCommandDiagnostic</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L365-L365">Drilling.Common/Motion/XPS/CXpsComm.cs:365–365</a></td><td>BeginCommandDiagnostic</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L82-L82">Drilling.Common/Motion/XPS/CXpsComm.cs:82–82</a></td><td>BeginCommandDiagnostic</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L365-L365">Drilling.Common/Motion/XPS/CXpsComm.cs:365–365</a></td><td>BeginCommandDiagnostic</td><td>False</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
@@ -1129,7 +1129,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L407">MethodDeclaration <code>CompletePrimaryCommand</code> · L407–420</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L407-L420">Drilling.Common/Motion/XPS/CXpsComm.cs:407–420</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L407-L420">Drilling.Common/Motion/XPS/CXpsComm.cs:407–420</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Motion.CXpsComm.CompletePrimaryCommand(long, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1143,7 +1143,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L98-L98">Drilling.Common/Motion/XPS/CXpsComm.cs:98–98</a></td><td>CompletePrimaryCommand</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L98-L98">Drilling.Common/Motion/XPS/CXpsComm.cs:98–98</a></td><td>CompletePrimaryCommand</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1167,7 +1167,7 @@
  N0 --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L422">MethodDeclaration <code>FailPrimaryCommand</code> · L422–437</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L422-L437">Drilling.Common/Motion/XPS/CXpsComm.cs:422–437</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L422-L437">Drilling.Common/Motion/XPS/CXpsComm.cs:422–437</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Motion.CXpsComm.FailPrimaryCommand(long, System.Exception)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1181,7 +1181,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L107-L107">Drilling.Common/Motion/XPS/CXpsComm.cs:107–107</a></td><td>FailPrimaryCommand</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L107-L107">Drilling.Common/Motion/XPS/CXpsComm.cs:107–107</a></td><td>FailPrimaryCommand</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1210,7 +1210,7 @@
  N0 --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L439">MethodDeclaration <code>CompletePriorityStop</code> · L439–451</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L439-L451">Drilling.Common/Motion/XPS/CXpsComm.cs:439–451</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L439-L451">Drilling.Common/Motion/XPS/CXpsComm.cs:439–451</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Motion.CXpsComm.CompletePriorityStop(long, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1224,7 +1224,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L381-L381">Drilling.Common/Motion/XPS/CXpsComm.cs:381–381</a></td><td>CompletePriorityStop</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L381-L381">Drilling.Common/Motion/XPS/CXpsComm.cs:381–381</a></td><td>CompletePriorityStop</td><td>False</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
@@ -1243,7 +1243,7 @@
  N0 --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L453">MethodDeclaration <code>FailPriorityStop</code> · L453–468</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L453-L468">Drilling.Common/Motion/XPS/CXpsComm.cs:453–468</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L453-L468">Drilling.Common/Motion/XPS/CXpsComm.cs:453–468</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Motion.CXpsComm.FailPriorityStop(long, System.Exception)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1257,8 +1257,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L386-L386">Drilling.Common/Motion/XPS/CXpsComm.cs:386–386</a></td><td>FailPriorityStop</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L390-L390">Drilling.Common/Motion/XPS/CXpsComm.cs:390–390</a></td><td>FailPriorityStop</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L386-L386">Drilling.Common/Motion/XPS/CXpsComm.cs:386–386</a></td><td>FailPriorityStop</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L390-L390">Drilling.Common/Motion/XPS/CXpsComm.cs:390–390</a></td><td>FailPriorityStop</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1286,7 +1286,7 @@
  N0 --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L470">MethodDeclaration <code>CreateErrorResponse</code> · L470–473</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L470-L473">Drilling.Common/Motion/XPS/CXpsComm.cs:470–473</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L470-L473">Drilling.Common/Motion/XPS/CXpsComm.cs:470–473</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Motion.CXpsComm.CreateErrorResponse(System.Exception)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1299,8 +1299,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L424-L424">Drilling.Common/Motion/XPS/CXpsComm.cs:424–424</a></td><td>CreateErrorResponse</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L455-L455">Drilling.Common/Motion/XPS/CXpsComm.cs:455–455</a></td><td>CreateErrorResponse</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L424-L424">Drilling.Common/Motion/XPS/CXpsComm.cs:424–424</a></td><td>CreateErrorResponse</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L455-L455">Drilling.Common/Motion/XPS/CXpsComm.cs:455–455</a></td><td>CreateErrorResponse</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1313,7 +1313,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L475">MethodDeclaration <code>CreateErrorResponse</code> · L475–479</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L475-L479">Drilling.Common/Motion/XPS/CXpsComm.cs:475–479</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L475-L479">Drilling.Common/Motion/XPS/CXpsComm.cs:475–479</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Motion.CXpsComm.CreateErrorResponse(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1326,9 +1326,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L72-L72">Drilling.Common/Motion/XPS/CXpsComm.cs:72–72</a></td><td>CreateErrorResponse</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L79-L79">Drilling.Common/Motion/XPS/CXpsComm.cs:79–79</a></td><td>CreateErrorResponse</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L472-L472">Drilling.Common/Motion/XPS/CXpsComm.cs:472–472</a></td><td>CreateErrorResponse</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L72-L72">Drilling.Common/Motion/XPS/CXpsComm.cs:72–72</a></td><td>CreateErrorResponse</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L79-L79">Drilling.Common/Motion/XPS/CXpsComm.cs:79–79</a></td><td>CreateErrorResponse</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L472-L472">Drilling.Common/Motion/XPS/CXpsComm.cs:472–472</a></td><td>CreateErrorResponse</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1346,7 +1346,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L481">MethodDeclaration <code>ThrowIfPriorityStopOccurred</code> · L481–487</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L481-L487">Drilling.Common/Motion/XPS/CXpsComm.cs:481–487</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L481-L487">Drilling.Common/Motion/XPS/CXpsComm.cs:481–487</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Motion.CXpsComm.ThrowIfPriorityStopOccurred(long)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1359,8 +1359,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L65-L65">Drilling.Common/Motion/XPS/CXpsComm.cs:65–65</a></td><td>ThrowIfPriorityStopOccurred</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L96-L96">Drilling.Common/Motion/XPS/CXpsComm.cs:96–96</a></td><td>ThrowIfPriorityStopOccurred</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L65-L65">Drilling.Common/Motion/XPS/CXpsComm.cs:65–65</a></td><td>ThrowIfPriorityStopOccurred</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L96-L96">Drilling.Common/Motion/XPS/CXpsComm.cs:96–96</a></td><td>ThrowIfPriorityStopOccurred</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1381,7 +1381,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L489">MethodDeclaration <code>SetPrimaryConnected</code> · L489–496</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L489-L496">Drilling.Common/Motion/XPS/CXpsComm.cs:489–496</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L489-L496">Drilling.Common/Motion/XPS/CXpsComm.cs:489–496</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Motion.CXpsComm.SetPrimaryConnected()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1390,7 +1390,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L127-L127">Drilling.Common/Motion/XPS/CXpsComm.cs:127–127</a></td><td>SetPrimaryConnected</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L127-L127">Drilling.Common/Motion/XPS/CXpsComm.cs:127–127</a></td><td>SetPrimaryConnected</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1409,7 +1409,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L498">MethodDeclaration <code>SetPrimaryState</code> · L498–504</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L498-L504">Drilling.Common/Motion/XPS/CXpsComm.cs:498–504</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L498-L504">Drilling.Common/Motion/XPS/CXpsComm.cs:498–504</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Motion.CXpsComm.SetPrimaryState(Drilling.Common.Interface.EN_COMM_STATE)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1422,7 +1422,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L45-L45">Drilling.Common/Motion/XPS/CXpsComm.cs:45–45</a></td><td>SetPrimaryState</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L45-L45">Drilling.Common/Motion/XPS/CXpsComm.cs:45–45</a></td><td>SetPrimaryState</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1440,7 +1440,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L506">MethodDeclaration <code>SetPrimaryError</code> · L506–512</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L506-L512">Drilling.Common/Motion/XPS/CXpsComm.cs:506–512</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L506-L512">Drilling.Common/Motion/XPS/CXpsComm.cs:506–512</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Motion.CXpsComm.SetPrimaryError(System.Exception)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1453,7 +1453,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L31-L31">Drilling.Common/Motion/XPS/CXpsComm.cs:31–31</a></td><td>SetPrimaryError</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L31-L31">Drilling.Common/Motion/XPS/CXpsComm.cs:31–31</a></td><td>SetPrimaryError</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1471,7 +1471,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L514">MethodDeclaration <code>ExecutePriorityStopCore</code> · L514–538</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L514-L538">Drilling.Common/Motion/XPS/CXpsComm.cs:514–538</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L514-L538">Drilling.Common/Motion/XPS/CXpsComm.cs:514–538</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Motion.CXpsComm.ExecutePriorityStopCore(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1484,7 +1484,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L368-L368">Drilling.Common/Motion/XPS/CXpsComm.cs:368–368</a></td><td>ExecutePriorityStopCore</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L368-L368">Drilling.Common/Motion/XPS/CXpsComm.cs:368–368</a></td><td>ExecutePriorityStopCore</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1530,7 +1530,7 @@
  N3 --&gt;|포함| N4</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L540">MethodDeclaration <code>IsPriorityStopCommand</code> · L540–550</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L540-L550">Drilling.Common/Motion/XPS/CXpsComm.cs:540–550</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L540-L550">Drilling.Common/Motion/XPS/CXpsComm.cs:540–550</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.Common.Motion.CXpsComm.IsPriorityStopCommand(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1543,7 +1543,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L56-L56">Drilling.Common/Motion/XPS/CXpsComm.cs:56–56</a></td><td>IsPriorityStopCommand</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L56-L56">Drilling.Common/Motion/XPS/CXpsComm.cs:56–56</a></td><td>IsPriorityStopCommand</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1576,7 +1576,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L552">MethodDeclaration <code>StopJogAndDisable</code> · L552–576</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L552-L576">Drilling.Common/Motion/XPS/CXpsComm.cs:552–576</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L552-L576">Drilling.Common/Motion/XPS/CXpsComm.cs:552–576</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Motion.CXpsComm.StopJogAndDisable(XPS, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1590,8 +1590,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L204-L204">Drilling.Common/Motion/XPS/CXpsComm.cs:204–204</a></td><td>StopJogAndDisable</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L216-L216">Drilling.Common/Motion/XPS/CXpsComm.cs:216–216</a></td><td>StopJogAndDisable</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L204-L204">Drilling.Common/Motion/XPS/CXpsComm.cs:204–204</a></td><td>StopJogAndDisable</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L216-L216">Drilling.Common/Motion/XPS/CXpsComm.cs:216–216</a></td><td>StopJogAndDisable</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1640,7 +1640,7 @@
  N0 --&gt;|포함| N3</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L578">MethodDeclaration <code>IsGroupJogging</code> · L578–583</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L578-L583">Drilling.Common/Motion/XPS/CXpsComm.cs:578–583</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L578-L583">Drilling.Common/Motion/XPS/CXpsComm.cs:578–583</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.Common.Motion.CXpsComm.IsGroupJogging(XPS, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1654,7 +1654,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L564-L564">Drilling.Common/Motion/XPS/CXpsComm.cs:564–564</a></td><td>IsGroupJogging</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L564-L564">Drilling.Common/Motion/XPS/CXpsComm.cs:564–564</a></td><td>IsGroupJogging</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1675,7 +1675,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L585">MethodDeclaration <code>ReadPositiveDouble</code> · L585–594</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L585-L594">Drilling.Common/Motion/XPS/CXpsComm.cs:585–594</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L585-L594">Drilling.Common/Motion/XPS/CXpsComm.cs:585–594</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.Common.Motion.CXpsComm.ReadPositiveDouble(System.Collections.Generic.IReadOnlyList&lt;string&gt;, int, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1690,9 +1690,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L180-L180">Drilling.Common/Motion/XPS/CXpsComm.cs:180–180</a></td><td>ReadPositiveDouble</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L180-L180">Drilling.Common/Motion/XPS/CXpsComm.cs:180–180</a></td><td>ReadPositiveDouble</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L184-L184">Drilling.Common/Motion/XPS/CXpsComm.cs:184–184</a></td><td>ReadPositiveDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L180-L180">Drilling.Common/Motion/XPS/CXpsComm.cs:180–180</a></td><td>ReadPositiveDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L180-L180">Drilling.Common/Motion/XPS/CXpsComm.cs:180–180</a></td><td>ReadPositiveDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L184-L184">Drilling.Common/Motion/XPS/CXpsComm.cs:184–184</a></td><td>ReadPositiveDouble</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1716,7 +1716,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L596">MethodDeclaration <code>ReadRequiredFirst</code> · L596–604</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L596-L604">Drilling.Common/Motion/XPS/CXpsComm.cs:596–604</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L596-L604">Drilling.Common/Motion/XPS/CXpsComm.cs:596–604</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.Common.Motion.CXpsComm.ReadRequiredFirst(double[]?, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1749,7 +1749,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L606">MethodDeclaration <code>ParseDigitalIoAddress</code> · L606–623</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L606-L623">Drilling.Common/Motion/XPS/CXpsComm.cs:606–623</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L606-L623">Drilling.Common/Motion/XPS/CXpsComm.cs:606–623</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>(string GpioName, int BitNo) Drilling.Common.Motion.CXpsComm.ParseDigitalIoAddress(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1762,7 +1762,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L271-L271">Drilling.Common/Motion/XPS/CXpsComm.cs:271–271</a></td><td>ParseDigitalIoAddress</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L271-L271">Drilling.Common/Motion/XPS/CXpsComm.cs:271–271</a></td><td>ParseDigitalIoAddress</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1810,7 +1810,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L625">MethodDeclaration <code>SanitizeResponseText</code> · L625–628</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L625-L628">Drilling.Common/Motion/XPS/CXpsComm.cs:625–628</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L625-L628">Drilling.Common/Motion/XPS/CXpsComm.cs:625–628</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Motion.CXpsComm.SanitizeResponseText(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1823,7 +1823,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsComm.cs#L477-L477">Drilling.Common/Motion/XPS/CXpsComm.cs:477–477</a></td><td>SanitizeResponseText</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsComm.cs#L477-L477">Drilling.Common/Motion/XPS/CXpsComm.cs:477–477</a></td><td>SanitizeResponseText</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>

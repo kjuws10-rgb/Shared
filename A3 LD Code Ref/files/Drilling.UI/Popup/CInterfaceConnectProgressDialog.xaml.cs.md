@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | c162a9b2ac08309eda8ec1bf53330fdfd1eff8444e22f2f75d5870a0e2a3fd1e |
 | 파일 분류 | code |
 | 원본 크기/행 | 3,273 bytes / 83 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -43,7 +43,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_connect` · L9–9
 
-[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L9-L9)
+[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -58,7 +58,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_stopAfterCurrent` · L10–10
 
-[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L10-L10)
+[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -86,7 +86,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_running` · L11–11
 
-[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L11-L11)
+[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -107,7 +107,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L13–18
 
-[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:13–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L13-L18)
+[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:13–18](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L13-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -126,7 +126,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuSetting.cs:415–415](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuSetting.cs#L415-L415) | new CInterfaceConnectProgressDialog | False |
+| [Drilling.UI/Menu/Menus/CMenuSetting.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuSetting.cs#L429-L429) | new CInterfaceConnectProgressDialog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -146,7 +146,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Outcome` · L20–20
 
-[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L20-L20)
+[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -161,7 +161,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Outcome` · L20–20
 
-[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L20-L20)
+[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -176,7 +176,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_Outcome` · L20–20
 
-[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L20-L20)
+[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -197,7 +197,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `Connect` · L22–57
 
-[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:22–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L22-L57)
+[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:22–57](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L22-L57)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -223,7 +223,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 28 | Task.Run | resolved | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_CONNECT_RESULT> System.Threading.Tasks.Task.Run<Drilling.Common.Interface.ST_INTERFACE_CONNECT_RESULT>(System.Func<System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_CONNECT_RESULT>?>) |
 | 28 | _connect | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_CONNECT_RESULT> System.Func<System.IProgress<Drilling.Common.Interface.ST_INTERFACE_CONNECT_PROGRESS>, System.Threading.CancellationToken, System.Threading.Tasks.Task<Drilling.Common.Interface.ST_INTERFACE_CONNECT_RESULT>>.Invoke(System.IProgress<Drilling.Common.Interface.ST_INTERFACE_CONNECT_PROGRESS>, System.Threading.CancellationToken) |
 | 29 | UpdateProgress | resolved | void Drilling.UI.Popup.CInterfaceConnectProgressDialog.UpdateProgress(Drilling.Common.Interface.ST_INTERFACE_CONNECT_PROGRESS) · Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:67 |
-| 29 | new | resolved | Drilling.Common.Interface.ST_INTERFACE_CONNECT_PROGRESS.ST_INTERFACE_CONNECT_PROGRESS(int, int, string) · Drilling.Common/Interface/CInterfaceManager.cs:2960 |
+| 29 | new | resolved | Drilling.Common.Interface.ST_INTERFACE_CONNECT_PROGRESS.ST_INTERFACE_CONNECT_PROGRESS(int, int, string) · Drilling.Common/Interface/CInterfaceManager.cs:2970 |
 | 37 | string.Join | resolved | string string.Join(string?, System.Collections.Generic.IEnumerable<string?>) |
 | 52 | _stopAfterCurrent.Dispose | resolved | void System.Threading.CancellationTokenSource.Dispose() |
 | 55 | CloseButton.Focus | unresolved | None |
@@ -285,7 +285,7 @@ flowchart TD
 
 ### MethodDeclaration `StopClicked` · L59–65
 
-[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:59–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L59-L65)
+[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:59–65](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L59-L65)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -332,7 +332,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateProgress` · L67–76
 
-[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:67–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L67-L76)
+[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:67–76](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L67-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -351,7 +351,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L29-L29) | UpdateProgress | False |
+| [Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L29-L29) | UpdateProgress | False |
 
 호출하는 대상과 해석 범위:
 
@@ -388,7 +388,7 @@ flowchart TD
 
 ### MethodDeclaration `OnClosing` · L78–82
 
-[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:78–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L78-L82)
+[Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs:78–82](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs#L78-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

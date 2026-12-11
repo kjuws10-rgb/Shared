@@ -1,13 +1,13 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.Common/Interface/Serial/CPowerMeter.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.Common/Interface/Serial/CPowerMeter.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs">Git 원본</a></p><h1>Drilling.Common/Interface/Serial/CPowerMeter.cs</h1>
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.Common/Interface/Serial/CPowerMeter.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.Common/Interface/Serial/CPowerMeter.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs">Git 원본</a></p><h1>Drilling.Common/Interface/Serial/CPowerMeter.cs</h1>
 <table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
-<tr><td>원본 Commit</td><td>c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9</td></tr>
+<tr><td>원본 Commit</td><td>9864b096b93ac57652014d5b64393d6f3bd50097</td></tr>
 <tr><td>원본 SHA256</td><td>216686ff7781406df15e78760fa99c476b3224135175c866c367b71afbcfab21</td></tr>
 <tr><td>파일 분류</td><td>code</td></tr>
 <tr><td>원본 크기/행</td><td>17,474 bytes / 443 physical lines</td></tr>
 <tr><td>인코딩</td><td>utf-8-sig</td></tr>
 <tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
-<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs">고정 Commit 원본</a></td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs">고정 Commit 원본</a></td></tr>
 </tbody></table>
 <h2>파일의 역할과 읽는 순서</h2>
 <p>외부 통신과 장치 인터페이스를 연결합니다. 요청 생성·전송·수신·장치 실행을 같은 의미로 합치지 않습니다.</p>
@@ -67,7 +67,7 @@
 </tbody></table>
 <h2>멤버별 상세 계약·호출·처리 해설</h2>
 <h3 id="L17">FieldDeclaration <code>ResponsePollIntervalMs</code> · L17–17</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L17-L17">Drilling.Common/Interface/Serial/CPowerMeter.cs:17–17</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L17-L17">Drilling.Common/Interface/Serial/CPowerMeter.cs:17–17</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.Common.Interface.CPowerMeter.ResponsePollIntervalMs</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, const</td></tr>
@@ -81,7 +81,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L18">FieldDeclaration <code>MaxResponseLength</code> · L18–18</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L18-L18">Drilling.Common/Interface/Serial/CPowerMeter.cs:18–18</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L18-L18">Drilling.Common/Interface/Serial/CPowerMeter.cs:18–18</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.Common.Interface.CPowerMeter.MaxResponseLength</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, const</td></tr>
@@ -95,7 +95,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L19">FieldDeclaration <code>DiagnosticTailLength</code> · L19–19</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L19-L19">Drilling.Common/Interface/Serial/CPowerMeter.cs:19–19</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L19-L19">Drilling.Common/Interface/Serial/CPowerMeter.cs:19–19</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.Common.Interface.CPowerMeter.DiagnosticTailLength</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, const</td></tr>
@@ -109,7 +109,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L20">FieldDeclaration <code>MaxReadAttempts</code> · L20–20</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L20-L20">Drilling.Common/Interface/Serial/CPowerMeter.cs:20–20</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L20-L20">Drilling.Common/Interface/Serial/CPowerMeter.cs:20–20</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.Common.Interface.CPowerMeter.MaxReadAttempts</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, const</td></tr>
@@ -123,7 +123,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L21">FieldDeclaration <code>_responseRecoveryRequired</code> · L21–21</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L21-L21">Drilling.Common/Interface/Serial/CPowerMeter.cs:21–21</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L21-L21">Drilling.Common/Interface/Serial/CPowerMeter.cs:21–21</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.Common.Interface.CPowerMeter._responseRecoveryRequired</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -133,7 +133,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L22">PropertyDeclaration <code>CommandNewLine</code> · L22–28</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L22-L28">Drilling.Common/Interface/Serial/CPowerMeter.cs:22–28</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L22-L28">Drilling.Common/Interface/Serial/CPowerMeter.cs:22–28</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Interface.CPowerMeter.CommandNewLine</td></tr>
 <tr><td>접근/수식자</td><td>Protected / protected, override</td></tr>
@@ -143,7 +143,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L24">GetAccessorDeclaration <code>get_CommandNewLine</code> · L24–27</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L24-L27">Drilling.Common/Interface/Serial/CPowerMeter.cs:24–27</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L24-L27">Drilling.Common/Interface/Serial/CPowerMeter.cs:24–27</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Interface.CPowerMeter.CommandNewLine.get</td></tr>
 <tr><td>접근/수식자</td><td>Protected / get</td></tr>
@@ -157,7 +157,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L30">MethodDeclaration <code>FormatCommand</code> · L30–33</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L30-L33">Drilling.Common/Interface/Serial/CPowerMeter.cs:30–33</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L30-L33">Drilling.Common/Interface/Serial/CPowerMeter.cs:30–33</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Interface.CPowerMeter.FormatCommand(string)</td></tr>
 <tr><td>접근/수식자</td><td>Protected / protected, override</td></tr>
@@ -170,7 +170,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L55-L55">Drilling.Common/Interface/Serial/CPowerMeter.cs:55–55</a></td><td>FormatCommand</td><td>True</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L55-L55">Drilling.Common/Interface/Serial/CPowerMeter.cs:55–55</a></td><td>FormatCommand</td><td>True</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -183,7 +183,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L35">MethodDeclaration <code>ConfigureSerialPort</code> · L35–38</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L35-L38">Drilling.Common/Interface/Serial/CPowerMeter.cs:35–38</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L35-L38">Drilling.Common/Interface/Serial/CPowerMeter.cs:35–38</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Interface.CPowerMeter.ConfigureSerialPort(SerialPort)</td></tr>
 <tr><td>접근/수식자</td><td>Protected / protected, override</td></tr>
@@ -201,7 +201,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L40">MethodDeclaration <code>Execute</code> · L40–85</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L40-L85">Drilling.Common/Interface/Serial/CPowerMeter.cs:40–85</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L40-L85">Drilling.Common/Interface/Serial/CPowerMeter.cs:40–85</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task&lt;string&gt; Drilling.Common.Interface.CPowerMeter.Execute(string, System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, override, async</td></tr>
@@ -290,7 +290,7 @@
  N0 --&gt;|포함| N6</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L87">MethodDeclaration <code>ExecuteWithReceiveRetry</code> · L87–137</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L87-L137">Drilling.Common/Interface/Serial/CPowerMeter.cs:87–137</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L87-L137">Drilling.Common/Interface/Serial/CPowerMeter.cs:87–137</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task&lt;string&gt; Drilling.Common.Interface.CPowerMeter.ExecuteWithReceiveRetry(string, System.Func&lt;System.Threading.CancellationToken, System.Threading.Tasks.Task&lt;(string Response, string? Error)&gt;&gt;, System.Func&lt;System.Threading.CancellationToken, System.Threading.Tasks.Task&gt;, System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Internal / internal, async</td></tr>
@@ -372,7 +372,7 @@
  N0 --&gt;|포함| N6</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L139">MethodDeclaration <code>ReadResponse</code> · L139–165</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L139-L165">Drilling.Common/Interface/Serial/CPowerMeter.cs:139–165</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L139-L165">Drilling.Common/Interface/Serial/CPowerMeter.cs:139–165</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>(string Response, string? Error) Drilling.Common.Interface.CPowerMeter.ReadResponse(System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -385,7 +385,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L63-L63">Drilling.Common/Interface/Serial/CPowerMeter.cs:63–63</a></td><td>ReadResponse</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L63-L63">Drilling.Common/Interface/Serial/CPowerMeter.cs:63–63</a></td><td>ReadResponse</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -407,7 +407,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L143">LocalFunctionStatement <code>ReadNextByte</code> · L143–162</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L143-L162">Drilling.Common/Interface/Serial/CPowerMeter.cs:143–162</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L143-L162">Drilling.Common/Interface/Serial/CPowerMeter.cs:143–162</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int ReadNextByte()</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -446,7 +446,7 @@
  N0 --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L167">MethodDeclaration <code>ReadResponseFrame</code> · L167–257</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L167-L257">Drilling.Common/Interface/Serial/CPowerMeter.cs:167–257</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L167-L257">Drilling.Common/Interface/Serial/CPowerMeter.cs:167–257</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>(string Response, string? Error) Drilling.Common.Interface.CPowerMeter.ReadResponseFrame(System.Func&lt;int&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Internal / internal, static</td></tr>
@@ -459,7 +459,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L164-L164">Drilling.Common/Interface/Serial/CPowerMeter.cs:164–164</a></td><td>ReadResponseFrame</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L164-L164">Drilling.Common/Interface/Serial/CPowerMeter.cs:164–164</a></td><td>ReadResponseFrame</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -591,7 +591,7 @@
  N0 --&gt;|포함| N20</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L176">LocalFunctionStatement <code>Fail</code> · L176–184</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L176-L184">Drilling.Common/Interface/Serial/CPowerMeter.cs:176–184</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L176-L184">Drilling.Common/Interface/Serial/CPowerMeter.cs:176–184</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>(string Response, string Error) Fail(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -604,13 +604,13 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L191-L191">Drilling.Common/Interface/Serial/CPowerMeter.cs:191–191</a></td><td>Fail</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L212-L212">Drilling.Common/Interface/Serial/CPowerMeter.cs:212–212</a></td><td>Fail</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L220-L220">Drilling.Common/Interface/Serial/CPowerMeter.cs:220–220</a></td><td>Fail</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L224-L224">Drilling.Common/Interface/Serial/CPowerMeter.cs:224–224</a></td><td>Fail</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L238-L238">Drilling.Common/Interface/Serial/CPowerMeter.cs:238–238</a></td><td>Fail</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L251-L251">Drilling.Common/Interface/Serial/CPowerMeter.cs:251–251</a></td><td>Fail</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L253-L253">Drilling.Common/Interface/Serial/CPowerMeter.cs:253–253</a></td><td>Fail</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L191-L191">Drilling.Common/Interface/Serial/CPowerMeter.cs:191–191</a></td><td>Fail</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L212-L212">Drilling.Common/Interface/Serial/CPowerMeter.cs:212–212</a></td><td>Fail</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L220-L220">Drilling.Common/Interface/Serial/CPowerMeter.cs:220–220</a></td><td>Fail</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L224-L224">Drilling.Common/Interface/Serial/CPowerMeter.cs:224–224</a></td><td>Fail</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L238-L238">Drilling.Common/Interface/Serial/CPowerMeter.cs:238–238</a></td><td>Fail</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L251-L251">Drilling.Common/Interface/Serial/CPowerMeter.cs:251–251</a></td><td>Fail</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L253-L253">Drilling.Common/Interface/Serial/CPowerMeter.cs:253–253</a></td><td>Fail</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -637,7 +637,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L259">MethodDeclaration <code>IsNoResponseCommand</code> · L259–262</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L259-L262">Drilling.Common/Interface/Serial/CPowerMeter.cs:259–262</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L259-L262">Drilling.Common/Interface/Serial/CPowerMeter.cs:259–262</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.Common.Interface.CPowerMeter.IsNoResponseCommand(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -650,7 +650,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L62-L62">Drilling.Common/Interface/Serial/CPowerMeter.cs:62–62</a></td><td>IsNoResponseCommand</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L62-L62">Drilling.Common/Interface/Serial/CPowerMeter.cs:62–62</a></td><td>IsNoResponseCommand</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -665,7 +665,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L264">MethodDeclaration <code>Build</code> · L264–279</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L264-L279">Drilling.Common/Interface/Serial/CPowerMeter.cs:264–279</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L264-L279">Drilling.Common/Interface/Serial/CPowerMeter.cs:264–279</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Interface.CPowerMeter.Build(Drilling.Common.Interface.EN_POWER_METER_COMMAND, double)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -679,7 +679,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L1486-L1486">Drilling.Common/Interface/CInterfaceManager.cs:1486–1486</a></td><td>CPowerMeter.Build</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CInterfaceManager.cs#L1496-L1496">Drilling.Common/Interface/CInterfaceManager.cs:1496–1496</a></td><td>CPowerMeter.Build</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -700,7 +700,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L281">MethodDeclaration <code>IsSuccessResponse</code> · L281–284</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L281-L284">Drilling.Common/Interface/Serial/CPowerMeter.cs:281–284</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L281-L284">Drilling.Common/Interface/Serial/CPowerMeter.cs:281–284</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.Common.Interface.CPowerMeter.IsSuccessResponse(string)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -713,7 +713,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L294-L294">Drilling.Common/Interface/Serial/CPowerMeter.cs:294–294</a></td><td>IsSuccessResponse</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L294-L294">Drilling.Common/Interface/Serial/CPowerMeter.cs:294–294</a></td><td>IsSuccessResponse</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -730,7 +730,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L286">MethodDeclaration <code>Apply</code> · L286–334</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L286-L334">Drilling.Common/Interface/Serial/CPowerMeter.cs:286–334</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L286-L334">Drilling.Common/Interface/Serial/CPowerMeter.cs:286–334</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CPowerMeter.Apply(Drilling.Common.Interface.EN_POWER_METER_COMMAND, double, string, Drilling.Common.Managers.ST_POWER_METER_STATUS, bool, double?)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -748,8 +748,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L1501-L1501">Drilling.Common/Interface/CInterfaceManager.cs:1501–1501</a></td><td>CPowerMeter.Apply</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L1520-L1520">Drilling.Common/Interface/CInterfaceManager.cs:1520–1520</a></td><td>CPowerMeter.Apply</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CInterfaceManager.cs#L1511-L1511">Drilling.Common/Interface/CInterfaceManager.cs:1511–1511</a></td><td>CPowerMeter.Apply</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CInterfaceManager.cs#L1530-L1530">Drilling.Common/Interface/CInterfaceManager.cs:1530–1530</a></td><td>CPowerMeter.Apply</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -823,7 +823,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L336">MethodDeclaration <code>ApplyPowerValue</code> · L336–352</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L336-L352">Drilling.Common/Interface/Serial/CPowerMeter.cs:336–352</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L336-L352">Drilling.Common/Interface/Serial/CPowerMeter.cs:336–352</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CPowerMeter.ApplyPowerValue(Drilling.Common.Managers.ST_POWER_METER_STATUS, double)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -837,7 +837,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L301-L301">Drilling.Common/Interface/Serial/CPowerMeter.cs:301–301</a></td><td>ApplyPowerValue</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L301-L301">Drilling.Common/Interface/Serial/CPowerMeter.cs:301–301</a></td><td>ApplyPowerValue</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -870,7 +870,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L354">MethodDeclaration <code>IsIdentityReply</code> · L354–356</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L354-L356">Drilling.Common/Interface/Serial/CPowerMeter.cs:354–356</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L354-L356">Drilling.Common/Interface/Serial/CPowerMeter.cs:354–356</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.Common.Interface.CPowerMeter.IsIdentityReply(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -883,8 +883,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L302-L302">Drilling.Common/Interface/Serial/CPowerMeter.cs:302–302</a></td><td>IsIdentityReply</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L305-L305">Drilling.Common/Interface/Serial/CPowerMeter.cs:305–305</a></td><td>IsIdentityReply</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L302-L302">Drilling.Common/Interface/Serial/CPowerMeter.cs:302–302</a></td><td>IsIdentityReply</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L305-L305">Drilling.Common/Interface/Serial/CPowerMeter.cs:305–305</a></td><td>IsIdentityReply</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -898,7 +898,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L358">MethodDeclaration <code>ApplyBeamPosition</code> · L358–371</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L358-L371">Drilling.Common/Interface/Serial/CPowerMeter.cs:358–371</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L358-L371">Drilling.Common/Interface/Serial/CPowerMeter.cs:358–371</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CPowerMeter.ApplyBeamPosition(Drilling.Common.Managers.ST_POWER_METER_STATUS, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -912,7 +912,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L317-L317">Drilling.Common/Interface/Serial/CPowerMeter.cs:317–317</a></td><td>ApplyBeamPosition</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L317-L317">Drilling.Common/Interface/Serial/CPowerMeter.cs:317–317</a></td><td>ApplyBeamPosition</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -940,7 +940,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L373">MethodDeclaration <code>CreateSimulationResponse</code> · L373–386</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L373-L386">Drilling.Common/Interface/Serial/CPowerMeter.cs:373–386</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L373-L386">Drilling.Common/Interface/Serial/CPowerMeter.cs:373–386</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Interface.CPowerMeter.CreateSimulationResponse(Drilling.Common.Interface.EN_POWER_METER_COMMAND, double, Drilling.Common.Managers.ST_POWER_METER_STATUS, double?)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -956,7 +956,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L288-L288">Drilling.Common/Interface/Serial/CPowerMeter.cs:288–288</a></td><td>CreateSimulationResponse</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L288-L288">Drilling.Common/Interface/Serial/CPowerMeter.cs:288–288</a></td><td>CreateSimulationResponse</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -996,7 +996,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L388">MethodDeclaration <code>ReadWaveLengthNm</code> · L388–392</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L388-L392">Drilling.Common/Interface/Serial/CPowerMeter.cs:388–392</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L388-L392">Drilling.Common/Interface/Serial/CPowerMeter.cs:388–392</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.Common.Interface.CPowerMeter.ReadWaveLengthNm(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1009,7 +1009,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L311-L311">Drilling.Common/Interface/Serial/CPowerMeter.cs:311–311</a></td><td>ReadWaveLengthNm</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L311-L311">Drilling.Common/Interface/Serial/CPowerMeter.cs:311–311</a></td><td>ReadWaveLengthNm</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1025,7 +1025,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L394">MethodDeclaration <code>ToMeter</code> · L394–397</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L394-L397">Drilling.Common/Interface/Serial/CPowerMeter.cs:394–397</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L394-L397">Drilling.Common/Interface/Serial/CPowerMeter.cs:394–397</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.Common.Interface.CPowerMeter.ToMeter(double)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1038,9 +1038,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L272-L272">Drilling.Common/Interface/Serial/CPowerMeter.cs:272–272</a></td><td>ToMeter</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L381-L381">Drilling.Common/Interface/Serial/CPowerMeter.cs:381–381</a></td><td>ToMeter</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L382-L382">Drilling.Common/Interface/Serial/CPowerMeter.cs:382–382</a></td><td>ToMeter</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L272-L272">Drilling.Common/Interface/Serial/CPowerMeter.cs:272–272</a></td><td>ToMeter</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L381-L381">Drilling.Common/Interface/Serial/CPowerMeter.cs:381–381</a></td><td>ToMeter</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L382-L382">Drilling.Common/Interface/Serial/CPowerMeter.cs:382–382</a></td><td>ToMeter</td><td>False</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
@@ -1049,7 +1049,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L399">MethodDeclaration <code>TryReadPower</code> · L399–402</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L399-L402">Drilling.Common/Interface/Serial/CPowerMeter.cs:399–402</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L399-L402">Drilling.Common/Interface/Serial/CPowerMeter.cs:399–402</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.Common.Interface.CPowerMeter.TryReadPower(string, out double)</td></tr>
 <tr><td>접근/수식자</td><td>Internal / internal, static</td></tr>
@@ -1063,8 +1063,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CPowerMeasureRun.cs#L395-L395">Drilling.Common/Interface/CPowerMeasureRun.cs:395–395</a></td><td>CPowerMeter.TryReadPower</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L301-L301">Drilling.Common/Interface/Serial/CPowerMeter.cs:301–301</a></td><td>TryReadPower</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CPowerMeasureRun.cs#L395-L395">Drilling.Common/Interface/CPowerMeasureRun.cs:395–395</a></td><td>CPowerMeter.TryReadPower</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L301-L301">Drilling.Common/Interface/Serial/CPowerMeter.cs:301–301</a></td><td>TryReadPower</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1081,7 +1081,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L404">MethodDeclaration <code>ReadDouble</code> · L404–408</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L404-L408">Drilling.Common/Interface/Serial/CPowerMeter.cs:404–408</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L404-L408">Drilling.Common/Interface/Serial/CPowerMeter.cs:404–408</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.Common.Interface.CPowerMeter.ReadDouble(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1094,9 +1094,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L368-L368">Drilling.Common/Interface/Serial/CPowerMeter.cs:368–368</a></td><td>ReadDouble</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L369-L369">Drilling.Common/Interface/Serial/CPowerMeter.cs:369–369</a></td><td>ReadDouble</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L390-L390">Drilling.Common/Interface/Serial/CPowerMeter.cs:390–390</a></td><td>ReadDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L368-L368">Drilling.Common/Interface/Serial/CPowerMeter.cs:368–368</a></td><td>ReadDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L369-L369">Drilling.Common/Interface/Serial/CPowerMeter.cs:369–369</a></td><td>ReadDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L390-L390">Drilling.Common/Interface/Serial/CPowerMeter.cs:390–390</a></td><td>ReadDouble</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1114,7 +1114,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L410">MethodDeclaration <code>ReadLeadingNumber</code> · L410–419</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L410-L419">Drilling.Common/Interface/Serial/CPowerMeter.cs:410–419</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L410-L419">Drilling.Common/Interface/Serial/CPowerMeter.cs:410–419</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Interface.CPowerMeter.ReadLeadingNumber(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1127,7 +1127,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L406-L406">Drilling.Common/Interface/Serial/CPowerMeter.cs:406–406</a></td><td>ReadLeadingNumber</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L406-L406">Drilling.Common/Interface/Serial/CPowerMeter.cs:406–406</a></td><td>ReadLeadingNumber</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1149,7 +1149,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L412">LocalFunctionStatement <code>MatchesChar</code> · L412–415</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L412-L415">Drilling.Common/Interface/Serial/CPowerMeter.cs:412–415</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L412-L415">Drilling.Common/Interface/Serial/CPowerMeter.cs:412–415</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool MatchesChar(char)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1172,7 +1172,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L424">EnumMemberDeclaration <code>ReadPower</code> · L424–424</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L424-L424">Drilling.Common/Interface/Serial/CPowerMeter.cs:424–424</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L424-L424">Drilling.Common/Interface/Serial/CPowerMeter.cs:424–424</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.ReadPower</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
@@ -1182,7 +1182,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L425">EnumMemberDeclaration <code>QueryHardwareDescription</code> · L425–425</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L425-L425">Drilling.Common/Interface/Serial/CPowerMeter.cs:425–425</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L425-L425">Drilling.Common/Interface/Serial/CPowerMeter.cs:425–425</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.QueryHardwareDescription</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
@@ -1192,7 +1192,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L426">EnumMemberDeclaration <code>QuerySerialNumber</code> · L426–426</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L426-L426">Drilling.Common/Interface/Serial/CPowerMeter.cs:426–426</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L426-L426">Drilling.Common/Interface/Serial/CPowerMeter.cs:426–426</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.QuerySerialNumber</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
@@ -1202,7 +1202,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L427">EnumMemberDeclaration <code>QueryWaveLength</code> · L427–427</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L427-L427">Drilling.Common/Interface/Serial/CPowerMeter.cs:427–427</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L427-L427">Drilling.Common/Interface/Serial/CPowerMeter.cs:427–427</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.QueryWaveLength</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
@@ -1212,7 +1212,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L428">EnumMemberDeclaration <code>SetWaveLength</code> · L428–428</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L428-L428">Drilling.Common/Interface/Serial/CPowerMeter.cs:428–428</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L428-L428">Drilling.Common/Interface/Serial/CPowerMeter.cs:428–428</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.SetWaveLength</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
@@ -1222,7 +1222,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L429">EnumMemberDeclaration <code>QueryBeamPosition</code> · L429–429</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L429-L429">Drilling.Common/Interface/Serial/CPowerMeter.cs:429–429</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L429-L429">Drilling.Common/Interface/Serial/CPowerMeter.cs:429–429</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.QueryBeamPosition</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
@@ -1232,7 +1232,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L430">EnumMemberDeclaration <code>StartStreaming</code> · L430–430</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L430-L430">Drilling.Common/Interface/Serial/CPowerMeter.cs:430–430</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L430-L430">Drilling.Common/Interface/Serial/CPowerMeter.cs:430–430</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.StartStreaming</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
@@ -1242,7 +1242,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L431">EnumMemberDeclaration <code>StopStreaming</code> · L431–431</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L431-L431">Drilling.Common/Interface/Serial/CPowerMeter.cs:431–431</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L431-L431">Drilling.Common/Interface/Serial/CPowerMeter.cs:431–431</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.StopStreaming</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
@@ -1252,7 +1252,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L432">EnumMemberDeclaration <code>Reset</code> · L432–432</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L432-L432">Drilling.Common/Interface/Serial/CPowerMeter.cs:432–432</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L432-L432">Drilling.Common/Interface/Serial/CPowerMeter.cs:432–432</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.Reset</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
@@ -1262,7 +1262,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L433">EnumMemberDeclaration <code>Refresh</code> · L433–433</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L433-L433">Drilling.Common/Interface/Serial/CPowerMeter.cs:433–433</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L433-L433">Drilling.Common/Interface/Serial/CPowerMeter.cs:433–433</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_COMMAND.Refresh</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
@@ -1272,7 +1272,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L438">EnumMemberDeclaration <code>Ok</code> · L438–438</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L438-L438">Drilling.Common/Interface/Serial/CPowerMeter.cs:438–438</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L438-L438">Drilling.Common/Interface/Serial/CPowerMeter.cs:438–438</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.Ok</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
@@ -1282,7 +1282,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L439">EnumMemberDeclaration <code>Error</code> · L439–439</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L439-L439">Drilling.Common/Interface/Serial/CPowerMeter.cs:439–439</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L439-L439">Drilling.Common/Interface/Serial/CPowerMeter.cs:439–439</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.Error</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
@@ -1292,7 +1292,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L440">EnumMemberDeclaration <code>Timeout</code> · L440–440</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L440-L440">Drilling.Common/Interface/Serial/CPowerMeter.cs:440–440</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L440-L440">Drilling.Common/Interface/Serial/CPowerMeter.cs:440–440</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.Timeout</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
@@ -1302,7 +1302,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L441">EnumMemberDeclaration <code>InvalidResponse</code> · L441–441</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L441-L441">Drilling.Common/Interface/Serial/CPowerMeter.cs:441–441</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L441-L441">Drilling.Common/Interface/Serial/CPowerMeter.cs:441–441</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.InvalidResponse</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>
@@ -1312,7 +1312,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L442">EnumMemberDeclaration <code>NotSupported</code> · L442–442</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Serial/CPowerMeter.cs#L442-L442">Drilling.Common/Interface/Serial/CPowerMeter.cs:442–442</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Serial/CPowerMeter.cs#L442-L442">Drilling.Common/Interface/Serial/CPowerMeter.cs:442–442</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Interface.EN_POWER_METER_ERROR.NotSupported</td></tr>
 <tr><td>접근/수식자</td><td>Public /</td></tr>

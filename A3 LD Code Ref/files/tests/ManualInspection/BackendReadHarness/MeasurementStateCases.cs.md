@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | 5a88bef66f6d8859e1cb6a9864939459a33c395f575d8b10364d004d94dee80c |
 | 파일 분류 | code |
 | 원본 크기/행 | 12,418 bytes / 115 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -37,7 +37,7 @@
 
 ### MethodDeclaration `RunMeasurementStateChecks` · L13–114
 
-[tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:13–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L13-L114)
+[tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:13–114](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L13-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -682,7 +682,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Working` · L15–16
 
-[tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:15–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L15-L16)
+[tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:15–16](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L15-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -720,7 +720,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Reset` · L17–18
 
-[tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:17–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L17-L18)
+[tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:17–18](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L17-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -763,7 +763,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Values` · L19–19
 
-[tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L19-L19)
+[tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -800,7 +800,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ExportZero` · L20–24
 
-[tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:20–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L20-L24)
+[tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:20–24](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L20-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

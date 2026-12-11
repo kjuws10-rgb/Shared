@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
-| 원본 SHA256 | d2a75a6585fbb0315c9c2611d912e1b958ff6e9629e5fe8c05d1ebf2fb33ddc8 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
+| 원본 SHA256 | e04b1fc1b0848f0f3ed1ee10e1b960de6a377544677e00b8aed868103cb39ce3 |
 | 파일 분류 | code |
-| 원본 크기/행 | 87,606 bytes / 1,915 physical lines |
+| 원본 크기/행 | 88,376 bytes / 1,927 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -21,11 +21,11 @@
 
 | 타입 | 구분 | 원본 범위 | 선언/상속 |
 | --- | --- | --- | --- |
-| CAutomation1Comm | ClassDeclaration | 9–1914 | CAutomation1Comm: CCommBase(data, option) |
-| CAutoAxis | RecordDeclaration | 1789–1798 | CAutoAxis |
-| CBufferedRunRequest | RecordDeclaration | 1800–1800 | CBufferedRunRequest |
-| CBufferedRunQueue | RecordDeclaration | 1801–1801 | CBufferedRunQueue |
-| CBufferedRunTaskState | RecordDeclaration | 1802–1815 | CBufferedRunTaskState |
+| CAutomation1Comm | ClassDeclaration | 9–1926 | CAutomation1Comm: CCommBase(data, option) |
+| CAutoAxis | RecordDeclaration | 1801–1810 | CAutoAxis |
+| CBufferedRunRequest | RecordDeclaration | 1812–1812 | CBufferedRunRequest |
+| CBufferedRunQueue | RecordDeclaration | 1813–1813 | CBufferedRunQueue |
+| CBufferedRunTaskState | RecordDeclaration | 1814–1827 | CBufferedRunTaskState |
 
 ## 멤버 빠른 목록
 
@@ -43,129 +43,132 @@
 | _activeBufferedRunTaskStates | FieldDeclaration | L24–24 | System.Collections.Generic.IReadOnlyDictionary<int, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState> Drilling.Common.Interface.CAutomation1Comm._activeBufferedRunTaskStates |
 | _activeBufferedRunRequestedTasks | FieldDeclaration | L25–25 | System.Collections.Generic.IReadOnlySet<int> Drilling.Common.Interface.CAutomation1Comm._activeBufferedRunRequestedTasks |
 | _lastTaskStatusResponses | FieldDeclaration | L26–26 | System.Collections.Generic.Dictionary<int, string> Drilling.Common.Interface.CAutomation1Comm._lastTaskStatusResponses |
-| Connect | MethodDeclaration | L29–54 | System.Threading.Tasks.Task Drilling.Common.Interface.CAutomation1Comm.Connect(System.Threading.CancellationToken) |
-| Disconnect | MethodDeclaration | L56–74 | System.Threading.Tasks.Task Drilling.Common.Interface.CAutomation1Comm.Disconnect(System.Threading.CancellationToken) |
-| Execute | MethodDeclaration | L76–159 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CAutomation1Comm.Execute(string, System.Threading.CancellationToken) |
-| SelectValue | LocalFunctionStatement | L110–113 | string SelectValue() |
-| AcquireCommandLockOrReadBufferedStatus | MethodDeclaration | L161–197 | System.Threading.Tasks.Task<string?> Drilling.Common.Interface.CAutomation1Comm.AcquireCommandLockOrReadBufferedStatus(string, System.Threading.CancellationToken) |
-| FinishBufferedRunAfterStatusReads | MethodDeclaration | L199–212 | System.Threading.Tasks.Task Drilling.Common.Interface.CAutomation1Comm.FinishBufferedRunAfterStatusReads(System.Threading.CancellationTokenSource) |
-| RegisterActiveBufferedRun | MethodDeclaration | L214–233 | void Drilling.Common.Interface.CAutomation1Comm.RegisterActiveBufferedRun(System.Threading.CancellationTokenSource, string) |
-| UnregisterActiveBufferedRun | MethodDeclaration | L235–247 | void Drilling.Common.Interface.CAutomation1Comm.UnregisterActiveBufferedRun(System.Threading.CancellationTokenSource) |
-| SignalBufferedRunChanged | MethodDeclaration | L250–255 | void Drilling.Common.Interface.CAutomation1Comm.SignalBufferedRunChanged() |
-| TryReadActiveBufferedRunTaskStatus | MethodDeclaration | L257–294 | bool Drilling.Common.Interface.CAutomation1Comm.TryReadActiveBufferedRunTaskStatus(string, out string) |
-| TryExecuteActiveBufferedRunStatusRead | MethodDeclaration | L296–354 | System.Threading.Tasks.Task<string?> Drilling.Common.Interface.CAutomation1Comm.TryExecuteActiveBufferedRunStatusRead(string, System.Threading.CancellationToken) |
-| ReadBufferedRunStatus | LocalFunctionStatement | L316–319 | string ReadBufferedRunStatus() |
-| TryGetActiveBufferedRunController | MethodDeclaration | L356–369 | bool Drilling.Common.Interface.CAutomation1Comm.TryGetActiveBufferedRunController(out Controller) |
-| IsBufferedRunReadOnlyStatusRequest | MethodDeclaration | L371–421 | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunReadOnlyStatusRequest(string) |
-| RememberTaskStatusResponse | MethodDeclaration | L423–439 | void Drilling.Common.Interface.CAutomation1Comm.RememberTaskStatusResponse(string, string) |
-| CancelActiveBufferedRunIfStopCommand | MethodDeclaration | L441–447 | void Drilling.Common.Interface.CAutomation1Comm.CancelActiveBufferedRunIfStopCommand(string) |
-| CancelActiveBufferedRun | MethodDeclaration | L449–455 | void Drilling.Common.Interface.CAutomation1Comm.CancelActiveBufferedRun() |
-| IsBufferedRunCommand | MethodDeclaration | L457–472 | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunCommand(string) |
-| IsBufferedRunStopCommand | MethodDeclaration | L474–500 | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunStopCommand(string) |
-| IsTaskStopCommand | MethodDeclaration | L502–512 | bool Drilling.Common.Interface.CAutomation1Comm.IsTaskStopCommand(string) |
-| TryReadTaskStatusRequest | MethodDeclaration | L514–563 | bool Drilling.Common.Interface.CAutomation1Comm.TryReadTaskStatusRequest(string, out int) |
-| TryGetAutomationBody | MethodDeclaration | L565–587 | bool Drilling.Common.Interface.CAutomation1Comm.TryGetAutomationBody(string, out string) |
-| ReadAutomationSection | MethodDeclaration | L589–593 | string Drilling.Common.Interface.CAutomation1Comm.ReadAutomationSection(string) |
-| ConnectLocked | MethodDeclaration | L595–622 | void Drilling.Common.Interface.CAutomation1Comm.ConnectLocked() |
-| ConnectController | MethodDeclaration | L624–637 | Controller Drilling.Common.Interface.CAutomation1Comm.ConnectController() |
-| ExecuteAutomation1Function | MethodDeclaration | L639–674 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteAutomation1Function(Controller, string, System.Threading.CancellationToken) |
-| ExecuteFeedbackFunction | MethodDeclaration | L676–694 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteFeedbackFunction(Controller, string[]) |
-| ExecuteScriptFunction | MethodDeclaration | L696–716 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteScriptFunction(Controller, string, System.Threading.CancellationToken) |
-| ExecuteTaskFunction | MethodDeclaration | L718–752 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteTaskFunction(Controller, string) |
-| ExecuteCommandFunction | MethodDeclaration | L754–767 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteCommandFunction(Controller, string) |
-| UploadScript | MethodDeclaration | L769–780 | string Drilling.Common.Interface.CAutomation1Comm.UploadScript(Controller, System.Collections.Generic.IReadOnlyList<string>) |
-| RunControllerScript | MethodDeclaration | L782–803 | string Drilling.Common.Interface.CAutomation1Comm.RunControllerScript(Controller, System.Collections.Generic.IReadOnlyList<string>, bool) |
-| RunLocalScript | MethodDeclaration | L805–820 | string Drilling.Common.Interface.CAutomation1Comm.RunLocalScript(Controller, System.Collections.Generic.IReadOnlyList<string>) |
-| RunBufferedScript | MethodDeclaration | L822–836 | string Drilling.Common.Interface.CAutomation1Comm.RunBufferedScript(Controller, System.Collections.Generic.IReadOnlyList<string>, System.Threading.CancellationToken) |
-| RunBufferedScriptGroup | MethodDeclaration | L838–864 | string Drilling.Common.Interface.CAutomation1Comm.RunBufferedScriptGroup(Controller, System.Collections.Generic.IReadOnlyList<string>, System.Threading.CancellationToken) |
-| RunBufferedControllerFiles | MethodDeclaration | L866–918 | string Drilling.Common.Interface.CAutomation1Comm.RunBufferedControllerFiles(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>, int, int, int, System.Threading.CancellationToken) |
-| WaitForBufferedRunTasksComplete | MethodDeclaration | L920–944 | void Drilling.Common.Interface.CAutomation1Comm.WaitForBufferedRunTasksComplete(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>, int, System.Threading.CancellationToken) |
-| ReadBufferedRunTaskState | MethodDeclaration | L946–963 | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState Drilling.Common.Interface.CAutomation1Comm.ReadBufferedRunTaskState(Controller, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue) |
-| ReadBufferedRunTaskStates | MethodDeclaration | L965–974 | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState[] Drilling.Common.Interface.CAutomation1Comm.ReadBufferedRunTaskStates(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>) |
-| FindBufferedRunErrorState | MethodDeclaration | L976–987 | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState? Drilling.Common.Interface.CAutomation1Comm.FindBufferedRunErrorState(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) |
-| AreBufferedRunQueuesComplete | MethodDeclaration | L989–1000 | bool Drilling.Common.Interface.CAutomation1Comm.AreBufferedRunQueuesComplete(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) |
-| ThrowIfBufferedRunTimeout | MethodDeclaration | L1002–1014 | void Drilling.Common.Interface.CAutomation1Comm.ThrowIfBufferedRunTimeout(long, int, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) |
-| WaitBufferedRunPollInterval | MethodDeclaration | L1016–1037 | void Drilling.Common.Interface.CAutomation1Comm.WaitBufferedRunPollInterval(long, int, System.Threading.CancellationToken) |
-| ReadBufferedRunRequests | MethodDeclaration | L1039–1048 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest> Drilling.Common.Interface.CAutomation1Comm.ReadBufferedRunRequests(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>) |
-| UpdateActiveBufferedRunTaskStates | MethodDeclaration | L1050–1059 | void Drilling.Common.Interface.CAutomation1Comm.UpdateActiveBufferedRunTaskStates(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>) |
-| SetActiveBufferedRunTaskStates | MethodDeclaration | L1061–1076 | void Drilling.Common.Interface.CAutomation1Comm.SetActiveBufferedRunTaskStates(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) |
-| FormatActiveBufferedRunTaskStatus | MethodDeclaration | L1078–1083 | string Drilling.Common.Interface.CAutomation1Comm.FormatActiveBufferedRunTaskStatus(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) |
-| FormatBufferedRunTaskStatusStarting | MethodDeclaration | L1085–1088 | string Drilling.Common.Interface.CAutomation1Comm.FormatBufferedRunTaskStatusStarting(int) |
-| FormatActiveBufferedRunTaskState | MethodDeclaration | L1090–1112 | string Drilling.Common.Interface.CAutomation1Comm.FormatActiveBufferedRunTaskState(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) |
-| HasBufferedRunQueueActivity | MethodDeclaration | L1114–1117 | bool Drilling.Common.Interface.CAutomation1Comm.HasBufferedRunQueueActivity(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) |
-| IsBufferedRunQueueComplete | MethodDeclaration | L1119–1128 | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunQueueComplete(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) |
-| FormatBufferedRunTaskStates | MethodDeclaration | L1130–1139 | string Drilling.Common.Interface.CAutomation1Comm.FormatBufferedRunTaskStates(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) |
-| StopBufferedRunTasks | MethodDeclaration | L1141–1159 | void Drilling.Common.Interface.CAutomation1Comm.StopBufferedRunTasks(Controller, System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>, System.Collections.Generic.ICollection<System.Exception>) |
-| SelectTaskIndex | LocalFunctionStatement | L1143–1146 | int SelectTaskIndex(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest) |
-| EndBufferedCommandQueues | MethodDeclaration | L1161–1181 | void Drilling.Common.Interface.CAutomation1Comm.EndBufferedCommandQueues(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>, int, System.Collections.Generic.ICollection<System.Exception>) |
-| ReadCommandQueueCleanupTimeoutMs | MethodDeclaration | L1183–1196 | int Drilling.Common.Interface.CAutomation1Comm.ReadCommandQueueCleanupTimeoutMs(System.Exception?, int) |
-| AddCleanupExceptions | MethodDeclaration | L1198–1211 | void Drilling.Common.Interface.CAutomation1Comm.AddCleanupExceptions(System.Exception, System.Collections.Generic.IReadOnlyCollection<System.Exception>) |
-| SelectMessage | LocalFunctionStatement | L1205–1208 | string SelectMessage(System.Exception) |
-| StopTask | MethodDeclaration | L1213–1218 | string Drilling.Common.Interface.CAutomation1Comm.StopTask(Controller, int) |
-| ReadTaskStatus | MethodDeclaration | L1220–1226 | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskStatus(Controller, int) |
-| ReadTaskLineStatus | MethodDeclaration | L1228–1236 | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskLineStatus(Controller, int) |
-| ExecuteAxisFunction | MethodDeclaration | L1238–1382 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteAxisFunction(Controller, System.Collections.Generic.IReadOnlyList<string>) |
-| ExecuteIntCallback | LocalFunctionStatement | L1251–1254 | void ExecuteIntCallback(int) |
-| ExecuteStringCallback | LocalFunctionStatement | L1256–1259 | void ExecuteStringCallback(string) |
-| ExecuteIntCallback2 | LocalFunctionStatement | L1261–1264 | void ExecuteIntCallback2(int) |
-| ExecuteStringCallback2 | LocalFunctionStatement | L1266–1269 | void ExecuteStringCallback2(string) |
-| ExecuteIntCallback3 | LocalFunctionStatement | L1271–1274 | void ExecuteIntCallback3(int) |
-| ExecuteStringCallback3 | LocalFunctionStatement | L1276–1279 | void ExecuteStringCallback3(string) |
-| ExecuteIntCallback4 | LocalFunctionStatement | L1281–1284 | void ExecuteIntCallback4(int) |
-| ExecuteStringCallback4 | LocalFunctionStatement | L1286–1289 | void ExecuteStringCallback4(string) |
-| ExecuteIntCallback5 | LocalFunctionStatement | L1291–1294 | void ExecuteIntCallback5(int, double, double) |
-| ExecuteStringCallback5 | LocalFunctionStatement | L1296–1299 | void ExecuteStringCallback5(string, double, double) |
-| ExecuteIntCallback6 | LocalFunctionStatement | L1301–1304 | void ExecuteIntCallback6(int, double, double) |
-| ExecuteStringCallback6 | LocalFunctionStatement | L1306–1309 | void ExecuteStringCallback6(string, double, double) |
-| ExecuteIntCallback7 | LocalFunctionStatement | L1311–1314 | void ExecuteIntCallback7(int) |
-| ExecuteStringCallback7 | LocalFunctionStatement | L1316–1319 | void ExecuteStringCallback7(string) |
-| ReadAxisStatus | MethodDeclaration | L1384–1470 | string Drilling.Common.Interface.CAutomation1Comm.ReadAxisStatus(Controller, Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, string, int, bool) |
-| ReadStatusFlag | MethodDeclaration | L1472–1481 | string Drilling.Common.Interface.CAutomation1Comm.ReadStatusFlag(string, long) |
-| ReadMotorTemperatureFromAnalogInput | MethodDeclaration | L1483–1486 | double Drilling.Common.Interface.CAutomation1Comm.ReadMotorTemperatureFromAnalogInput(StatusItemResults, AxisStatusItem, Drilling.Common.Interface.CAutomation1Comm.CAutoAxis) |
-| ReadAxisStatusAnalogInputNo | MethodDeclaration | L1488–1501 | int Drilling.Common.Interface.CAutomation1Comm.ReadAxisStatusAnalogInputNo(System.Collections.Generic.IReadOnlyList<string>, int) |
-| ReadAxisStatusExtendedFlag | MethodDeclaration | L1503–1516 | bool Drilling.Common.Interface.CAutomation1Comm.ReadAxisStatusExtendedFlag(System.Collections.Generic.IReadOnlyList<string>, int) |
-| ReadAnalogInputNo | MethodDeclaration | L1518–1527 | int Drilling.Common.Interface.CAutomation1Comm.ReadAnalogInputNo(string) |
-| ToAnalogInputStatusItem | MethodDeclaration | L1529–1544 | AxisStatusItem Drilling.Common.Interface.CAutomation1Comm.ToAnalogInputStatusItem(int) |
-| CreateAxisReference | MethodDeclaration | L1546–1560 | Drilling.Common.Interface.CAutomation1Comm.CAutoAxis Drilling.Common.Interface.CAutomation1Comm.CreateAxisReference(string) |
-| ExecuteAxis | MethodDeclaration | L1562–1571 | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int>, System.Action<string>) |
-| ExecuteAxis | MethodDeclaration | L1573–1582 | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int, double, double>, System.Action<string, double, double>, double, double) |
-| GetAxisStatusValue | MethodDeclaration | L1584–1587 | object Drilling.Common.Interface.CAutomation1Comm.GetAxisStatusValue(StatusItemResults, AxisStatusItem, Drilling.Common.Interface.CAutomation1Comm.CAutoAxis) |
-| ExecuteIoFunction | MethodDeclaration | L1589–1616 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteIoFunction(Controller, System.Collections.Generic.IReadOnlyList<string>) |
-| ReadIo | MethodDeclaration | L1618–1627 | string Drilling.Common.Interface.CAutomation1Comm.ReadIo(Controller, string, int, int, bool) |
-| ExecuteSystemFunction | MethodDeclaration | L1629–1648 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteSystemFunction(Controller, System.Collections.Generic.IReadOnlyList<string>) |
-| ResetController | MethodDeclaration | L1650–1654 | string Drilling.Common.Interface.CAutomation1Comm.ResetController(Controller) |
-| ReadProcessorUsage | MethodDeclaration | L1656–1663 | string Drilling.Common.Interface.CAutomation1Comm.ReadProcessorUsage(Controller) |
-| ExecuteStatus | MethodDeclaration | L1665–1672 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteStatus(Controller) |
-| EnsureController | MethodDeclaration | L1674–1687 | Controller Drilling.Common.Interface.CAutomation1Comm.EnsureController() |
-| CloseController | MethodDeclaration | L1689–1708 | void Drilling.Common.Interface.CAutomation1Comm.CloseController() |
-| ValidateTask | MethodDeclaration | L1710–1717 | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) |
-| SplitColon | MethodDeclaration | L1719–1722 | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) |
-| SplitPipe | MethodDeclaration | L1724–1727 | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) |
-| ReadInt | MethodDeclaration | L1729–1732 | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(string, string) |
-| ReadInt | MethodDeclaration | L1734–1737 | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) |
-| ReadDouble | MethodDeclaration | L1739–1747 | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) |
-| ReadDouble | MethodDeclaration | L1749–1752 | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, double, string) |
-| ParseIoAddress | MethodDeclaration | L1754–1766 | (int AxisNo, int BitNo, bool IsOutput) Drilling.Common.Interface.CAutomation1Comm.ParseIoAddress(string) |
-| Sanitize | MethodDeclaration | L1768–1771 | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) |
-| CreateErrorResponse | MethodDeclaration | L1773–1776 | string Drilling.Common.Interface.CAutomation1Comm.CreateErrorResponse(System.Exception) |
-| CreateErrorMessage | MethodDeclaration | L1778–1787 | string Drilling.Common.Interface.CAutomation1Comm.CreateErrorMessage(System.Exception) |
-| CommandText | PropertyDeclaration | L1791–1797 | string Drilling.Common.Interface.CAutomation1Comm.CAutoAxis.CommandText |
-| get_CommandText | GetAccessorDeclaration | L1793–1796 | string Drilling.Common.Interface.CAutomation1Comm.CAutoAxis.CommandText.get |
-| FeedComplete | PropertyDeclaration | L1814–1814 | bool Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState.FeedComplete |
-| get_FeedComplete | GetAccessorDeclaration | L1814–1814 | bool Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState.FeedComplete.get |
-| set_FeedComplete | InitAccessorDeclaration | L1814–1814 | void Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState.FeedComplete.init |
-| ExecuteConfiguredHomeSpeedFunction | MethodDeclaration | L1821–1858 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteConfiguredHomeSpeedFunction(Controller, System.Collections.Generic.IReadOnlyList<string>) |
-| ConfiguredHomeSpeedAxis | MethodDeclaration | L1860–1860 | AxisParameterCategory Drilling.Common.Interface.CAutomation1Comm.ConfiguredHomeSpeedAxis(ConfiguredParameters, string) |
-| ValidateConfiguredHomeSpeedAxis | MethodDeclaration | L1861–1869 | string Drilling.Common.Interface.CAutomation1Comm.ValidateConfiguredHomeSpeedAxis(string) |
-| IsMofReadinessReadRequest | MethodDeclaration | L1873–1879 | bool Drilling.Common.Interface.CAutomation1Comm.IsMofReadinessReadRequest(string) |
-| ExecuteVariableFunction | MethodDeclaration | L1881–1897 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteVariableFunction(Controller, string[]) |
-| ExecuteMofReadinessFunction | MethodDeclaration | L1899–1912 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteMofReadinessFunction(string[], int, System.Func<int, long>, System.Action<int, long>) |
+| AxisValidator | PropertyDeclaration | L27–27 | System.Func<int, System.Collections.Generic.IReadOnlyList<string>, string?>? Drilling.Common.Interface.CAutomation1Comm.AxisValidator |
+| get_AxisValidator | GetAccessorDeclaration | L27–27 | System.Func<int, System.Collections.Generic.IReadOnlyList<string>, string?>? Drilling.Common.Interface.CAutomation1Comm.AxisValidator.get |
+| set_AxisValidator | SetAccessorDeclaration | L27–27 | void Drilling.Common.Interface.CAutomation1Comm.AxisValidator.set |
+| Connect | MethodDeclaration | L30–55 | System.Threading.Tasks.Task Drilling.Common.Interface.CAutomation1Comm.Connect(System.Threading.CancellationToken) |
+| Disconnect | MethodDeclaration | L57–75 | System.Threading.Tasks.Task Drilling.Common.Interface.CAutomation1Comm.Disconnect(System.Threading.CancellationToken) |
+| Execute | MethodDeclaration | L77–162 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CAutomation1Comm.Execute(string, System.Threading.CancellationToken) |
+| SelectValue | LocalFunctionStatement | L113–116 | string SelectValue() |
+| AcquireCommandLockOrReadBufferedStatus | MethodDeclaration | L164–200 | System.Threading.Tasks.Task<string?> Drilling.Common.Interface.CAutomation1Comm.AcquireCommandLockOrReadBufferedStatus(string, System.Threading.CancellationToken) |
+| FinishBufferedRunAfterStatusReads | MethodDeclaration | L202–215 | System.Threading.Tasks.Task Drilling.Common.Interface.CAutomation1Comm.FinishBufferedRunAfterStatusReads(System.Threading.CancellationTokenSource) |
+| RegisterActiveBufferedRun | MethodDeclaration | L217–236 | void Drilling.Common.Interface.CAutomation1Comm.RegisterActiveBufferedRun(System.Threading.CancellationTokenSource, string) |
+| UnregisterActiveBufferedRun | MethodDeclaration | L238–250 | void Drilling.Common.Interface.CAutomation1Comm.UnregisterActiveBufferedRun(System.Threading.CancellationTokenSource) |
+| SignalBufferedRunChanged | MethodDeclaration | L253–258 | void Drilling.Common.Interface.CAutomation1Comm.SignalBufferedRunChanged() |
+| TryReadActiveBufferedRunTaskStatus | MethodDeclaration | L260–297 | bool Drilling.Common.Interface.CAutomation1Comm.TryReadActiveBufferedRunTaskStatus(string, out string) |
+| TryExecuteActiveBufferedRunStatusRead | MethodDeclaration | L299–357 | System.Threading.Tasks.Task<string?> Drilling.Common.Interface.CAutomation1Comm.TryExecuteActiveBufferedRunStatusRead(string, System.Threading.CancellationToken) |
+| ReadBufferedRunStatus | LocalFunctionStatement | L319–322 | string ReadBufferedRunStatus() |
+| TryGetActiveBufferedRunController | MethodDeclaration | L359–372 | bool Drilling.Common.Interface.CAutomation1Comm.TryGetActiveBufferedRunController(out Controller) |
+| IsBufferedRunReadOnlyStatusRequest | MethodDeclaration | L374–424 | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunReadOnlyStatusRequest(string) |
+| RememberTaskStatusResponse | MethodDeclaration | L426–442 | void Drilling.Common.Interface.CAutomation1Comm.RememberTaskStatusResponse(string, string) |
+| CancelActiveBufferedRunIfStopCommand | MethodDeclaration | L444–450 | void Drilling.Common.Interface.CAutomation1Comm.CancelActiveBufferedRunIfStopCommand(string) |
+| CancelActiveBufferedRun | MethodDeclaration | L452–458 | void Drilling.Common.Interface.CAutomation1Comm.CancelActiveBufferedRun() |
+| IsBufferedRunCommand | MethodDeclaration | L460–475 | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunCommand(string) |
+| IsBufferedRunStopCommand | MethodDeclaration | L477–503 | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunStopCommand(string) |
+| IsTaskStopCommand | MethodDeclaration | L505–515 | bool Drilling.Common.Interface.CAutomation1Comm.IsTaskStopCommand(string) |
+| TryReadTaskStatusRequest | MethodDeclaration | L517–566 | bool Drilling.Common.Interface.CAutomation1Comm.TryReadTaskStatusRequest(string, out int) |
+| TryGetAutomationBody | MethodDeclaration | L568–590 | bool Drilling.Common.Interface.CAutomation1Comm.TryGetAutomationBody(string, out string) |
+| ReadAutomationSection | MethodDeclaration | L592–596 | string Drilling.Common.Interface.CAutomation1Comm.ReadAutomationSection(string) |
+| ConnectLocked | MethodDeclaration | L598–634 | bool Drilling.Common.Interface.CAutomation1Comm.ConnectLocked() |
+| ConnectController | MethodDeclaration | L636–649 | Controller Drilling.Common.Interface.CAutomation1Comm.ConnectController() |
+| ExecuteAutomation1Function | MethodDeclaration | L651–686 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteAutomation1Function(Controller, string, System.Threading.CancellationToken) |
+| ExecuteFeedbackFunction | MethodDeclaration | L688–706 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteFeedbackFunction(Controller, string[]) |
+| ExecuteScriptFunction | MethodDeclaration | L708–728 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteScriptFunction(Controller, string, System.Threading.CancellationToken) |
+| ExecuteTaskFunction | MethodDeclaration | L730–764 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteTaskFunction(Controller, string) |
+| ExecuteCommandFunction | MethodDeclaration | L766–779 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteCommandFunction(Controller, string) |
+| UploadScript | MethodDeclaration | L781–792 | string Drilling.Common.Interface.CAutomation1Comm.UploadScript(Controller, System.Collections.Generic.IReadOnlyList<string>) |
+| RunControllerScript | MethodDeclaration | L794–815 | string Drilling.Common.Interface.CAutomation1Comm.RunControllerScript(Controller, System.Collections.Generic.IReadOnlyList<string>, bool) |
+| RunLocalScript | MethodDeclaration | L817–832 | string Drilling.Common.Interface.CAutomation1Comm.RunLocalScript(Controller, System.Collections.Generic.IReadOnlyList<string>) |
+| RunBufferedScript | MethodDeclaration | L834–848 | string Drilling.Common.Interface.CAutomation1Comm.RunBufferedScript(Controller, System.Collections.Generic.IReadOnlyList<string>, System.Threading.CancellationToken) |
+| RunBufferedScriptGroup | MethodDeclaration | L850–876 | string Drilling.Common.Interface.CAutomation1Comm.RunBufferedScriptGroup(Controller, System.Collections.Generic.IReadOnlyList<string>, System.Threading.CancellationToken) |
+| RunBufferedControllerFiles | MethodDeclaration | L878–930 | string Drilling.Common.Interface.CAutomation1Comm.RunBufferedControllerFiles(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>, int, int, int, System.Threading.CancellationToken) |
+| WaitForBufferedRunTasksComplete | MethodDeclaration | L932–956 | void Drilling.Common.Interface.CAutomation1Comm.WaitForBufferedRunTasksComplete(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>, int, System.Threading.CancellationToken) |
+| ReadBufferedRunTaskState | MethodDeclaration | L958–975 | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState Drilling.Common.Interface.CAutomation1Comm.ReadBufferedRunTaskState(Controller, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue) |
+| ReadBufferedRunTaskStates | MethodDeclaration | L977–986 | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState[] Drilling.Common.Interface.CAutomation1Comm.ReadBufferedRunTaskStates(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>) |
+| FindBufferedRunErrorState | MethodDeclaration | L988–999 | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState? Drilling.Common.Interface.CAutomation1Comm.FindBufferedRunErrorState(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) |
+| AreBufferedRunQueuesComplete | MethodDeclaration | L1001–1012 | bool Drilling.Common.Interface.CAutomation1Comm.AreBufferedRunQueuesComplete(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) |
+| ThrowIfBufferedRunTimeout | MethodDeclaration | L1014–1026 | void Drilling.Common.Interface.CAutomation1Comm.ThrowIfBufferedRunTimeout(long, int, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) |
+| WaitBufferedRunPollInterval | MethodDeclaration | L1028–1049 | void Drilling.Common.Interface.CAutomation1Comm.WaitBufferedRunPollInterval(long, int, System.Threading.CancellationToken) |
+| ReadBufferedRunRequests | MethodDeclaration | L1051–1060 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest> Drilling.Common.Interface.CAutomation1Comm.ReadBufferedRunRequests(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>) |
+| UpdateActiveBufferedRunTaskStates | MethodDeclaration | L1062–1071 | void Drilling.Common.Interface.CAutomation1Comm.UpdateActiveBufferedRunTaskStates(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>) |
+| SetActiveBufferedRunTaskStates | MethodDeclaration | L1073–1088 | void Drilling.Common.Interface.CAutomation1Comm.SetActiveBufferedRunTaskStates(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) |
+| FormatActiveBufferedRunTaskStatus | MethodDeclaration | L1090–1095 | string Drilling.Common.Interface.CAutomation1Comm.FormatActiveBufferedRunTaskStatus(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) |
+| FormatBufferedRunTaskStatusStarting | MethodDeclaration | L1097–1100 | string Drilling.Common.Interface.CAutomation1Comm.FormatBufferedRunTaskStatusStarting(int) |
+| FormatActiveBufferedRunTaskState | MethodDeclaration | L1102–1124 | string Drilling.Common.Interface.CAutomation1Comm.FormatActiveBufferedRunTaskState(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) |
+| HasBufferedRunQueueActivity | MethodDeclaration | L1126–1129 | bool Drilling.Common.Interface.CAutomation1Comm.HasBufferedRunQueueActivity(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) |
+| IsBufferedRunQueueComplete | MethodDeclaration | L1131–1140 | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunQueueComplete(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) |
+| FormatBufferedRunTaskStates | MethodDeclaration | L1142–1151 | string Drilling.Common.Interface.CAutomation1Comm.FormatBufferedRunTaskStates(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) |
+| StopBufferedRunTasks | MethodDeclaration | L1153–1171 | void Drilling.Common.Interface.CAutomation1Comm.StopBufferedRunTasks(Controller, System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>, System.Collections.Generic.ICollection<System.Exception>) |
+| SelectTaskIndex | LocalFunctionStatement | L1155–1158 | int SelectTaskIndex(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest) |
+| EndBufferedCommandQueues | MethodDeclaration | L1173–1193 | void Drilling.Common.Interface.CAutomation1Comm.EndBufferedCommandQueues(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>, int, System.Collections.Generic.ICollection<System.Exception>) |
+| ReadCommandQueueCleanupTimeoutMs | MethodDeclaration | L1195–1208 | int Drilling.Common.Interface.CAutomation1Comm.ReadCommandQueueCleanupTimeoutMs(System.Exception?, int) |
+| AddCleanupExceptions | MethodDeclaration | L1210–1223 | void Drilling.Common.Interface.CAutomation1Comm.AddCleanupExceptions(System.Exception, System.Collections.Generic.IReadOnlyCollection<System.Exception>) |
+| SelectMessage | LocalFunctionStatement | L1217–1220 | string SelectMessage(System.Exception) |
+| StopTask | MethodDeclaration | L1225–1230 | string Drilling.Common.Interface.CAutomation1Comm.StopTask(Controller, int) |
+| ReadTaskStatus | MethodDeclaration | L1232–1238 | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskStatus(Controller, int) |
+| ReadTaskLineStatus | MethodDeclaration | L1240–1248 | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskLineStatus(Controller, int) |
+| ExecuteAxisFunction | MethodDeclaration | L1250–1394 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteAxisFunction(Controller, System.Collections.Generic.IReadOnlyList<string>) |
+| ExecuteIntCallback | LocalFunctionStatement | L1263–1266 | void ExecuteIntCallback(int) |
+| ExecuteStringCallback | LocalFunctionStatement | L1268–1271 | void ExecuteStringCallback(string) |
+| ExecuteIntCallback2 | LocalFunctionStatement | L1273–1276 | void ExecuteIntCallback2(int) |
+| ExecuteStringCallback2 | LocalFunctionStatement | L1278–1281 | void ExecuteStringCallback2(string) |
+| ExecuteIntCallback3 | LocalFunctionStatement | L1283–1286 | void ExecuteIntCallback3(int) |
+| ExecuteStringCallback3 | LocalFunctionStatement | L1288–1291 | void ExecuteStringCallback3(string) |
+| ExecuteIntCallback4 | LocalFunctionStatement | L1293–1296 | void ExecuteIntCallback4(int) |
+| ExecuteStringCallback4 | LocalFunctionStatement | L1298–1301 | void ExecuteStringCallback4(string) |
+| ExecuteIntCallback5 | LocalFunctionStatement | L1303–1306 | void ExecuteIntCallback5(int, double, double) |
+| ExecuteStringCallback5 | LocalFunctionStatement | L1308–1311 | void ExecuteStringCallback5(string, double, double) |
+| ExecuteIntCallback6 | LocalFunctionStatement | L1313–1316 | void ExecuteIntCallback6(int, double, double) |
+| ExecuteStringCallback6 | LocalFunctionStatement | L1318–1321 | void ExecuteStringCallback6(string, double, double) |
+| ExecuteIntCallback7 | LocalFunctionStatement | L1323–1326 | void ExecuteIntCallback7(int) |
+| ExecuteStringCallback7 | LocalFunctionStatement | L1328–1331 | void ExecuteStringCallback7(string) |
+| ReadAxisStatus | MethodDeclaration | L1396–1482 | string Drilling.Common.Interface.CAutomation1Comm.ReadAxisStatus(Controller, Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, string, int, bool) |
+| ReadStatusFlag | MethodDeclaration | L1484–1493 | string Drilling.Common.Interface.CAutomation1Comm.ReadStatusFlag(string, long) |
+| ReadMotorTemperatureFromAnalogInput | MethodDeclaration | L1495–1498 | double Drilling.Common.Interface.CAutomation1Comm.ReadMotorTemperatureFromAnalogInput(StatusItemResults, AxisStatusItem, Drilling.Common.Interface.CAutomation1Comm.CAutoAxis) |
+| ReadAxisStatusAnalogInputNo | MethodDeclaration | L1500–1513 | int Drilling.Common.Interface.CAutomation1Comm.ReadAxisStatusAnalogInputNo(System.Collections.Generic.IReadOnlyList<string>, int) |
+| ReadAxisStatusExtendedFlag | MethodDeclaration | L1515–1528 | bool Drilling.Common.Interface.CAutomation1Comm.ReadAxisStatusExtendedFlag(System.Collections.Generic.IReadOnlyList<string>, int) |
+| ReadAnalogInputNo | MethodDeclaration | L1530–1539 | int Drilling.Common.Interface.CAutomation1Comm.ReadAnalogInputNo(string) |
+| ToAnalogInputStatusItem | MethodDeclaration | L1541–1556 | AxisStatusItem Drilling.Common.Interface.CAutomation1Comm.ToAnalogInputStatusItem(int) |
+| CreateAxisReference | MethodDeclaration | L1558–1572 | Drilling.Common.Interface.CAutomation1Comm.CAutoAxis Drilling.Common.Interface.CAutomation1Comm.CreateAxisReference(string) |
+| ExecuteAxis | MethodDeclaration | L1574–1583 | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int>, System.Action<string>) |
+| ExecuteAxis | MethodDeclaration | L1585–1594 | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int, double, double>, System.Action<string, double, double>, double, double) |
+| GetAxisStatusValue | MethodDeclaration | L1596–1599 | object Drilling.Common.Interface.CAutomation1Comm.GetAxisStatusValue(StatusItemResults, AxisStatusItem, Drilling.Common.Interface.CAutomation1Comm.CAutoAxis) |
+| ExecuteIoFunction | MethodDeclaration | L1601–1628 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteIoFunction(Controller, System.Collections.Generic.IReadOnlyList<string>) |
+| ReadIo | MethodDeclaration | L1630–1639 | string Drilling.Common.Interface.CAutomation1Comm.ReadIo(Controller, string, int, int, bool) |
+| ExecuteSystemFunction | MethodDeclaration | L1641–1660 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteSystemFunction(Controller, System.Collections.Generic.IReadOnlyList<string>) |
+| ResetController | MethodDeclaration | L1662–1666 | string Drilling.Common.Interface.CAutomation1Comm.ResetController(Controller) |
+| ReadProcessorUsage | MethodDeclaration | L1668–1675 | string Drilling.Common.Interface.CAutomation1Comm.ReadProcessorUsage(Controller) |
+| ExecuteStatus | MethodDeclaration | L1677–1684 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteStatus(Controller) |
+| EnsureController | MethodDeclaration | L1686–1699 | Controller Drilling.Common.Interface.CAutomation1Comm.EnsureController() |
+| CloseController | MethodDeclaration | L1701–1720 | void Drilling.Common.Interface.CAutomation1Comm.CloseController() |
+| ValidateTask | MethodDeclaration | L1722–1729 | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) |
+| SplitColon | MethodDeclaration | L1731–1734 | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) |
+| SplitPipe | MethodDeclaration | L1736–1739 | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) |
+| ReadInt | MethodDeclaration | L1741–1744 | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(string, string) |
+| ReadInt | MethodDeclaration | L1746–1749 | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) |
+| ReadDouble | MethodDeclaration | L1751–1759 | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) |
+| ReadDouble | MethodDeclaration | L1761–1764 | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, double, string) |
+| ParseIoAddress | MethodDeclaration | L1766–1778 | (int AxisNo, int BitNo, bool IsOutput) Drilling.Common.Interface.CAutomation1Comm.ParseIoAddress(string) |
+| Sanitize | MethodDeclaration | L1780–1783 | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) |
+| CreateErrorResponse | MethodDeclaration | L1785–1788 | string Drilling.Common.Interface.CAutomation1Comm.CreateErrorResponse(System.Exception) |
+| CreateErrorMessage | MethodDeclaration | L1790–1799 | string Drilling.Common.Interface.CAutomation1Comm.CreateErrorMessage(System.Exception) |
+| CommandText | PropertyDeclaration | L1803–1809 | string Drilling.Common.Interface.CAutomation1Comm.CAutoAxis.CommandText |
+| get_CommandText | GetAccessorDeclaration | L1805–1808 | string Drilling.Common.Interface.CAutomation1Comm.CAutoAxis.CommandText.get |
+| FeedComplete | PropertyDeclaration | L1826–1826 | bool Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState.FeedComplete |
+| get_FeedComplete | GetAccessorDeclaration | L1826–1826 | bool Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState.FeedComplete.get |
+| set_FeedComplete | InitAccessorDeclaration | L1826–1826 | void Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState.FeedComplete.init |
+| ExecuteConfiguredHomeSpeedFunction | MethodDeclaration | L1833–1870 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteConfiguredHomeSpeedFunction(Controller, System.Collections.Generic.IReadOnlyList<string>) |
+| ConfiguredHomeSpeedAxis | MethodDeclaration | L1872–1872 | AxisParameterCategory Drilling.Common.Interface.CAutomation1Comm.ConfiguredHomeSpeedAxis(ConfiguredParameters, string) |
+| ValidateConfiguredHomeSpeedAxis | MethodDeclaration | L1873–1881 | string Drilling.Common.Interface.CAutomation1Comm.ValidateConfiguredHomeSpeedAxis(string) |
+| IsMofReadinessReadRequest | MethodDeclaration | L1885–1891 | bool Drilling.Common.Interface.CAutomation1Comm.IsMofReadinessReadRequest(string) |
+| ExecuteVariableFunction | MethodDeclaration | L1893–1909 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteVariableFunction(Controller, string[]) |
+| ExecuteMofReadinessFunction | MethodDeclaration | L1911–1924 | string Drilling.Common.Interface.CAutomation1Comm.ExecuteMofReadinessFunction(string[], int, System.Func<int, long>, System.Action<int, long>) |
 
 ## 멤버별 상세 계약·호출·처리 해설
 
 ### FieldDeclaration `DefaultTaskIndex` · L13–13
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L13-L13)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -186,7 +189,7 @@
 
 ### FieldDeclaration `CommandQueuePollIntervalMs` · L14–14
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L14-L14)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -207,7 +210,7 @@
 
 ### FieldDeclaration `CommandQueueCleanupTimeoutMs` · L15–15
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L15-L15)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -228,7 +231,7 @@
 
 ### FieldDeclaration `_commLock` · L16–16
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L16-L16)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -256,7 +259,7 @@
 
 ### FieldDeclaration `_statusReadLock` · L19–19
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L19-L19)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -284,7 +287,7 @@
 
 ### FieldDeclaration `_activeBufferedRunLock` · L20–20
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L20-L20)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -312,7 +315,7 @@
 
 ### FieldDeclaration `_controller` · L21–21
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L21-L21)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -327,7 +330,7 @@
 
 ### FieldDeclaration `_activeBufferedRunCancellation` · L22–22
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L22-L22)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -342,7 +345,7 @@
 
 ### FieldDeclaration `_bufferedRunChanged` · L23–23
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L23-L23)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -370,7 +373,7 @@
 
 ### FieldDeclaration `_activeBufferedRunTaskStates` · L24–24
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L24-L24)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -398,7 +401,7 @@
 
 ### FieldDeclaration `_activeBufferedRunRequestedTasks` · L25–25
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L25-L25)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -426,7 +429,7 @@
 
 ### FieldDeclaration `_lastTaskStatusResponses` · L26–26
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L26-L26)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -452,9 +455,60 @@
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Connect` · L29–54
+### PropertyDeclaration `AxisValidator` · L27–27
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:29–54](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L29-L54)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L27-L27)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | System.Func<int, System.Collections.Generic.IReadOnlyList<string>, string?>? Drilling.Common.Interface.CAutomation1Comm.AxisValidator |
+| 접근/수식자 | Internal / internal |
+| 반환/값 타입 | System.Func<int, System.Collections.Generic.IReadOnlyList<string>, string?>? |
+| 소속 타입 | source:Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:232:ClassDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### GetAccessorDeclaration `get_AxisValidator` · L27–27
+
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L27-L27)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | System.Func<int, System.Collections.Generic.IReadOnlyList<string>, string?>? Drilling.Common.Interface.CAutomation1Comm.AxisValidator.get |
+| 접근/수식자 | Internal / get |
+| 반환/값 타입 | System.Func<int, System.Collections.Generic.IReadOnlyList<string>, string?>? |
+| 소속 타입 | source:Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:232:ClassDeclaration |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### SetAccessorDeclaration `set_AxisValidator` · L27–27
+
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L27-L27)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | void Drilling.Common.Interface.CAutomation1Comm.AxisValidator.set |
+| 접근/수식자 | Internal / set |
+| 반환/값 타입 | void |
+| 소속 타입 | source:Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:232:ClassDeclaration |
+
+입력 계약:
+
+| 이름 | 타입 | 전달 | 선택/기본값 |
+| --- | --- | --- | --- |
+| value | System.Func<int, System.Collections.Generic.IReadOnlyList<string>, string?>? | None | False /  |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### MethodDeclaration `Connect` · L30–55
+
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:30–55](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L30-L55)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -475,61 +529,64 @@
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 31 | _commLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
-| 35 | _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
-| 35 | _statusReadLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
-| 37 | ConnectLocked | resolved | void Drilling.Common.Interface.CAutomation1Comm.ConnectLocked() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:595 |
-| 45 | CloseController | resolved | void Drilling.Common.Interface.CAutomation1Comm.CloseController() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1689 |
-| 46 | SetError | resolved | void Drilling.Common.Interface.CCommBase.SetError(System.Exception) · Drilling.Common/Interface/CComm.cs:120 |
-| 51 | _statusReadLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
-| 52 | _commLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
+| 32 | _commLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
+| 36 | _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
+| 36 | _statusReadLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
+| 38 | Task.Run(ConnectLocked, cancellationToken).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable<bool> System.Threading.Tasks.Task<bool>.ConfigureAwait(bool) |
+| 38 | Task.Run | resolved | System.Threading.Tasks.Task<bool> System.Threading.Tasks.Task.Run<bool>(System.Func<bool>, System.Threading.CancellationToken) |
+| 46 | CloseController | resolved | void Drilling.Common.Interface.CAutomation1Comm.CloseController() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1701 |
+| 47 | SetError | resolved | void Drilling.Common.Interface.CCommBase.SetError(System.Exception) · Drilling.Common/Interface/CComm.cs:120 |
+| 52 | _statusReadLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
+| 53 | _commLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 31 | await | 비동기 완료를 기다립니다: await _commLock.WaitAsync(cancellationToken) |
-| 31 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _commLock.WaitAsync(cancellationToken) |
-| 32 | local-declaration | 지역 변수를 선언합니다: var statusReadLocked = false; |
-| 32 | variable-initializer | 변수의 초기값을 지정합니다: statusReadLocked = false |
-| 33 | try | 예외 처리 범위입니다: try |
-| 35 | await | 비동기 완료를 기다립니다: await _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait(false) |
-| 35 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait(false) |
-| 35 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync(cancellationToken) |
-| 36 | assignment | 값을 대상에 대입합니다: statusReadLocked = true |
-| 37 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConnectLocked() |
-| 39 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested) |
-| 41 | throw | 예외를 발생/전달합니다: throw; |
-| 43 | catch | 지정 예외를 처리합니다: catch (Exception ex) when (statusReadLocked) |
-| 45 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseController() |
-| 46 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetError(ex) |
-| 48 | finally | 종료 정리 구간입니다: finally |
-| 50 | if | 조건에 따라 분기합니다: if (statusReadLocked) |
-| 51 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.Release() |
-| 52 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _commLock.Release() |
+| 32 | await | 비동기 완료를 기다립니다: await _commLock.WaitAsync(cancellationToken) |
+| 32 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _commLock.WaitAsync(cancellationToken) |
+| 33 | local-declaration | 지역 변수를 선언합니다: var statusReadLocked = false; |
+| 33 | variable-initializer | 변수의 초기값을 지정합니다: statusReadLocked = false |
+| 34 | try | 예외 처리 범위입니다: try |
+| 36 | await | 비동기 완료를 기다립니다: await _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait(false) |
+| 36 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait(false) |
+| 36 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync(cancellationToken) |
+| 37 | assignment | 값을 대상에 대입합니다: statusReadLocked = true |
+| 38 | await | 비동기 완료를 기다립니다: await Task.Run(ConnectLocked, cancellationToken).ConfigureAwait(false) |
+| 38 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(ConnectLocked, cancellationToken).ConfigureAwait(false) |
+| 38 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(ConnectLocked, cancellationToken) |
+| 40 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested) |
+| 42 | throw | 예외를 발생/전달합니다: throw; |
+| 44 | catch | 지정 예외를 처리합니다: catch (Exception ex) when (statusReadLocked) |
+| 46 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseController() |
+| 47 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetError(ex) |
+| 49 | finally | 종료 정리 구간입니다: finally |
+| 51 | if | 조건에 따라 분기합니다: if (statusReadLocked) |
+| 52 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.Release() |
+| 53 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _commLock.Release() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Connect"]
- N0["L33 try"]
+ N0["L34 try"]
  M -->|포함| N0
- N1["L39 catch"]
+ N1["L40 catch"]
  N0 -->|포함| N1
- N2["L43 catch"]
+ N2["L44 catch"]
  N0 -->|포함| N2
- N3["L48 finally"]
+ N3["L49 finally"]
  N0 -->|포함| N3
- N4["L50 if"]
+ N4["L51 if"]
  N3 -->|포함| N4
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Disconnect` · L56–74
+### MethodDeclaration `Disconnect` · L57–75
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:56–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L56-L74)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:57–75](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L57-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -550,54 +607,54 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 58 | CancelActiveBufferedRun | resolved | void Drilling.Common.Interface.CAutomation1Comm.CancelActiveBufferedRun() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:449 |
-| 59 | _commLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
-| 63 | _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
-| 63 | _statusReadLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
-| 65 | CloseController | resolved | void Drilling.Common.Interface.CAutomation1Comm.CloseController() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1689 |
-| 66 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
-| 71 | _statusReadLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
-| 72 | _commLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
+| 59 | CancelActiveBufferedRun | resolved | void Drilling.Common.Interface.CAutomation1Comm.CancelActiveBufferedRun() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:452 |
+| 60 | _commLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
+| 64 | _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
+| 64 | _statusReadLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
+| 66 | CloseController | resolved | void Drilling.Common.Interface.CAutomation1Comm.CloseController() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1701 |
+| 67 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
+| 72 | _statusReadLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
+| 73 | _commLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 58 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelActiveBufferedRun() |
-| 59 | await | 비동기 완료를 기다립니다: await _commLock.WaitAsync(cancellationToken) |
-| 59 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _commLock.WaitAsync(cancellationToken) |
-| 60 | local-declaration | 지역 변수를 선언합니다: var statusReadLocked = false; |
-| 60 | variable-initializer | 변수의 초기값을 지정합니다: statusReadLocked = false |
-| 61 | try | 예외 처리 범위입니다: try |
-| 63 | await | 비동기 완료를 기다립니다: await _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait(false) |
-| 63 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait(false) |
-| 63 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync(cancellationToken) |
-| 64 | assignment | 값을 대상에 대입합니다: statusReadLocked = true |
-| 65 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseController() |
-| 66 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Offline) |
-| 68 | finally | 종료 정리 구간입니다: finally |
-| 70 | if | 조건에 따라 분기합니다: if (statusReadLocked) |
-| 71 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.Release() |
-| 72 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _commLock.Release() |
+| 59 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelActiveBufferedRun() |
+| 60 | await | 비동기 완료를 기다립니다: await _commLock.WaitAsync(cancellationToken) |
+| 60 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _commLock.WaitAsync(cancellationToken) |
+| 61 | local-declaration | 지역 변수를 선언합니다: var statusReadLocked = false; |
+| 61 | variable-initializer | 변수의 초기값을 지정합니다: statusReadLocked = false |
+| 62 | try | 예외 처리 범위입니다: try |
+| 64 | await | 비동기 완료를 기다립니다: await _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait(false) |
+| 64 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait(false) |
+| 64 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync(cancellationToken) |
+| 65 | assignment | 값을 대상에 대입합니다: statusReadLocked = true |
+| 66 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseController() |
+| 67 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Offline) |
+| 69 | finally | 종료 정리 구간입니다: finally |
+| 71 | if | 조건에 따라 분기합니다: if (statusReadLocked) |
+| 72 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.Release() |
+| 73 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _commLock.Release() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Disconnect"]
- N0["L61 try"]
+ N0["L62 try"]
  M -->|포함| N0
- N1["L68 finally"]
+ N1["L69 finally"]
  N0 -->|포함| N1
- N2["L70 if"]
+ N2["L71 if"]
  N1 -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Execute` · L76–159
+### MethodDeclaration `Execute` · L77–162
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:76–159](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L76-L159)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:77–162](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L77-L162)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -619,147 +676,152 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 78 | CancelActiveBufferedRunIfStopCommand | resolved | void Drilling.Common.Interface.CAutomation1Comm.CancelActiveBufferedRunIfStopCommand(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:441 |
-| 79 | AcquireCommandLockOrReadBufferedStatus(function, cancellationToken).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable<string?> System.Threading.Tasks.Task<string?>.ConfigureAwait(bool) |
-| 79 | AcquireCommandLockOrReadBufferedStatus | resolved | System.Threading.Tasks.Task<string?> Drilling.Common.Interface.CAutomation1Comm.AcquireCommandLockOrReadBufferedStatus(string, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:161 |
-| 91 | _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
-| 91 | _statusReadLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
-| 95 | ConnectLocked | resolved | void Drilling.Common.Interface.CAutomation1Comm.ConnectLocked() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:595 |
-| 98 | EnsureController | resolved | Controller Drilling.Common.Interface.CAutomation1Comm.EnsureController() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1674 |
-| 99 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 100 | IsBufferedRunCommand | resolved | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunCommand(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:457 |
-| 102 | CancellationTokenSource.CreateLinkedTokenSource | resolved | System.Threading.CancellationTokenSource System.Threading.CancellationTokenSource.CreateLinkedTokenSource(System.Threading.CancellationToken) |
-| 104 | RegisterActiveBufferedRun | resolved | void Drilling.Common.Interface.CAutomation1Comm.RegisterActiveBufferedRun(System.Threading.CancellationTokenSource, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:214 |
-| 106 | _statusReadLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
-| 115 | Task.Run | resolved | System.Threading.Tasks.Task<string> System.Threading.Tasks.Task.Run<string>(System.Func<string>, System.Threading.CancellationToken) |
-| 116 | RememberTaskStatusResponse | resolved | void Drilling.Common.Interface.CAutomation1Comm.RememberTaskStatusResponse(string, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:423 |
-| 120 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
-| 130 | CreateErrorResponse | candidate | OverloadResolutionFailure |
-| 133 | SetCommandError | resolved | void Drilling.Common.Interface.CCommBase.SetCommandError(string) · Drilling.Common/Interface/CComm.cs:132 |
-| 133 | CreateErrorMessage | candidate | OverloadResolutionFailure |
-| 134 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
-| 139 | CreateErrorResponse | resolved | string Drilling.Common.Interface.CAutomation1Comm.CreateErrorResponse(System.Exception) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1773 |
-| 142 | SetError | resolved | void Drilling.Common.Interface.CCommBase.SetError(System.Exception) · Drilling.Common/Interface/CComm.cs:120 |
-| 150 | _statusReadLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
-| 152 | FinishBufferedRunAfterStatusReads(bufferedRunCancellation).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
-| 152 | FinishBufferedRunAfterStatusReads | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CAutomation1Comm.FinishBufferedRunAfterStatusReads(System.Threading.CancellationTokenSource) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:199 |
-| 156 | _commLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
+| 79 | CancelActiveBufferedRunIfStopCommand | resolved | void Drilling.Common.Interface.CAutomation1Comm.CancelActiveBufferedRunIfStopCommand(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:444 |
+| 80 | AcquireCommandLockOrReadBufferedStatus(function, cancellationToken).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable<string?> System.Threading.Tasks.Task<string?>.ConfigureAwait(bool) |
+| 80 | AcquireCommandLockOrReadBufferedStatus | resolved | System.Threading.Tasks.Task<string?> Drilling.Common.Interface.CAutomation1Comm.AcquireCommandLockOrReadBufferedStatus(string, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:164 |
+| 92 | _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
+| 92 | _statusReadLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
+| 94 | ConnectLocked | resolved | bool Drilling.Common.Interface.CAutomation1Comm.ConnectLocked() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:598 |
+| 97 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
+| 101 | EnsureController | resolved | Controller Drilling.Common.Interface.CAutomation1Comm.EnsureController() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1686 |
+| 102 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 103 | IsBufferedRunCommand | resolved | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunCommand(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:460 |
+| 105 | CancellationTokenSource.CreateLinkedTokenSource | resolved | System.Threading.CancellationTokenSource System.Threading.CancellationTokenSource.CreateLinkedTokenSource(System.Threading.CancellationToken) |
+| 107 | RegisterActiveBufferedRun | resolved | void Drilling.Common.Interface.CAutomation1Comm.RegisterActiveBufferedRun(System.Threading.CancellationTokenSource, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:217 |
+| 109 | _statusReadLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
+| 118 | Task.Run | resolved | System.Threading.Tasks.Task<string> System.Threading.Tasks.Task.Run<string>(System.Func<string>, System.Threading.CancellationToken) |
+| 119 | RememberTaskStatusResponse | resolved | void Drilling.Common.Interface.CAutomation1Comm.RememberTaskStatusResponse(string, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:426 |
+| 123 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
+| 133 | CreateErrorResponse | candidate | OverloadResolutionFailure |
+| 136 | SetCommandError | resolved | void Drilling.Common.Interface.CCommBase.SetCommandError(string) · Drilling.Common/Interface/CComm.cs:132 |
+| 136 | CreateErrorMessage | candidate | OverloadResolutionFailure |
+| 137 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
+| 142 | CreateErrorResponse | resolved | string Drilling.Common.Interface.CAutomation1Comm.CreateErrorResponse(System.Exception) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1785 |
+| 145 | SetError | resolved | void Drilling.Common.Interface.CCommBase.SetError(System.Exception) · Drilling.Common/Interface/CComm.cs:120 |
+| 153 | _statusReadLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
+| 155 | FinishBufferedRunAfterStatusReads(bufferedRunCancellation).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
+| 155 | FinishBufferedRunAfterStatusReads | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CAutomation1Comm.FinishBufferedRunAfterStatusReads(System.Threading.CancellationTokenSource) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:202 |
+| 159 | _commLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 78 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelActiveBufferedRunIfStopCommand(function) |
-| 79 | await | 비동기 완료를 기다립니다: await AcquireCommandLockOrReadBufferedStatus(function, cancellationToken).ConfigureAwait(false) |
-| 79 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AcquireCommandLockOrReadBufferedStatus(function, cancellationToken).ConfigureAwait(false) |
-| 79 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AcquireCommandLockOrReadBufferedStatus(function, cancellationToken) |
-| 79 | local-declaration | 지역 변수를 선언합니다: var activeBufferedRunStatusRead = await AcquireCommandLockOrReadBufferedStatus(function, cancellationToken).ConfigureAwait(false); |
-| 79 | variable-initializer | 변수의 초기값을 지정합니다: activeBufferedRunStatusRead = await AcquireCommandLockOrReadBufferedStatus(function, cancellationToken).ConfigureAwait(false) |
-| 80 | if | 조건에 따라 분기합니다: if (activeBufferedRunStatusRead is not null) |
-| 82 | return | 호출자에게 값 또는 제어를 반환합니다: return activeBufferedRunStatusRead; |
-| 85 | local-declaration | 지역 변수를 선언합니다: CancellationTokenSource? bufferedRunCancellation = null; |
-| 85 | variable-initializer | 변수의 초기값을 지정합니다: bufferedRunCancellation = null |
-| 86 | local-declaration | 지역 변수를 선언합니다: var statusReadLocked = false; |
-| 86 | variable-initializer | 변수의 초기값을 지정합니다: statusReadLocked = false |
-| 87 | local-declaration | 지역 변수를 선언합니다: var executeCancellationToken = cancellationToken; |
-| 87 | variable-initializer | 변수의 초기값을 지정합니다: executeCancellationToken = cancellationToken |
-| 88 | try | 예외 처리 범위입니다: try |
-| 91 | await | 비동기 완료를 기다립니다: await _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait(false) |
-| 91 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait(false) |
-| 91 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync(cancellationToken) |
-| 92 | assignment | 값을 대상에 대입합니다: statusReadLocked = true |
-| 93 | if | 조건에 따라 분기합니다: if (_controller is null &#124;&#124; ConnectionState != EN_COMM_STATE.Online) |
-| 95 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConnectLocked() |
-| 98 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureController() |
-| 98 | local-declaration | 지역 변수를 선언합니다: var controller = EnsureController(); |
-| 98 | variable-initializer | 변수의 초기값을 지정합니다: controller = EnsureController() |
-| 99 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
-| 100 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsBufferedRunCommand(function) |
-| 100 | if | 조건에 따라 분기합니다: if (IsBufferedRunCommand(function)) |
-| 102 | assignment | 값을 대상에 대입합니다: bufferedRunCancellation = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken) |
-| 102 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancellationTokenSource.CreateLinkedTokenSource(cancellationToken) |
-| 103 | assignment | 값을 대상에 대입합니다: executeCancellationToken = bufferedRunCancellation.Token |
-| 104 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RegisterActiveBufferedRun(bufferedRunCancellation, function) |
-| 106 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.Release() |
-| 107 | assignment | 값을 대상에 대입합니다: statusReadLocked = false |
-| 115 | await | 비동기 완료를 기다립니다: await Task.Run(SelectValue, executeCancellationToken) |
-| 115 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(SelectValue, executeCancellationToken) |
-| 115 | local-declaration | 지역 변수를 선언합니다: var response = await Task.Run(SelectValue, executeCancellationToken); |
-| 115 | variable-initializer | 변수의 초기값을 지정합니다: response = await Task.Run(SelectValue, executeCancellationToken) |
-| 116 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RememberTaskStatusResponse(function, response) |
-| 117 | assignment | 값을 대상에 대입합니다: LastSent = function |
-| 118 | assignment | 값을 대상에 대입합니다: LastReceived = response |
-| 119 | assignment | 값을 대상에 대입합니다: LastError = "" |
-| 120 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
-| 121 | return | 호출자에게 값 또는 제어를 반환합니다: return LastReceived; |
-| 123 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) when (executeCancellationToken.IsCancellationRequested) |
-| 125 | assignment | 값을 대상에 대입합니다: LastReceived = "" |
-| 126 | throw | 예외를 발생/전달합니다: throw; |
-| 128 | catch | 지정 예외를 처리합니다: catch (Aerotech.Automation1.ControllerOperationException ex) |
-| 130 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorResponse(ex) |
-| 130 | local-declaration | 지역 변수를 선언합니다: var response = CreateErrorResponse(ex); |
-| 130 | variable-initializer | 변수의 초기값을 지정합니다: response = CreateErrorResponse(ex) |
-| 131 | assignment | 값을 대상에 대입합니다: LastSent = function |
-| 132 | assignment | 값을 대상에 대입합니다: LastReceived = response |
-| 133 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetCommandError(CreateErrorMessage(ex)) |
-| 133 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorMessage(ex) |
-| 134 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
-| 135 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
-| 137 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
-| 139 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorResponse(ex) |
-| 139 | local-declaration | 지역 변수를 선언합니다: var response = CreateErrorResponse(ex); |
-| 139 | variable-initializer | 변수의 초기값을 지정합니다: response = CreateErrorResponse(ex) |
-| 140 | assignment | 값을 대상에 대입합니다: LastSent = function |
-| 141 | assignment | 값을 대상에 대입합니다: LastReceived = response |
-| 142 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetError(ex) |
-| 143 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
-| 145 | finally | 종료 정리 구간입니다: finally |
-| 147 | try | 예외 처리 범위입니다: try |
-| 149 | if | 조건에 따라 분기합니다: if (statusReadLocked) |
-| 150 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.Release() |
-| 151 | if | 조건에 따라 분기합니다: if (bufferedRunCancellation is not null) |
-| 152 | await | 비동기 완료를 기다립니다: await FinishBufferedRunAfterStatusReads(bufferedRunCancellation).ConfigureAwait(false) |
-| 152 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FinishBufferedRunAfterStatusReads(bufferedRunCancellation).ConfigureAwait(false) |
-| 152 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FinishBufferedRunAfterStatusReads(bufferedRunCancellation) |
-| 154 | finally | 종료 정리 구간입니다: finally |
-| 156 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _commLock.Release() |
+| 79 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelActiveBufferedRunIfStopCommand(function) |
+| 80 | await | 비동기 완료를 기다립니다: await AcquireCommandLockOrReadBufferedStatus(function, cancellationToken).ConfigureAwait(false) |
+| 80 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AcquireCommandLockOrReadBufferedStatus(function, cancellationToken).ConfigureAwait(false) |
+| 80 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AcquireCommandLockOrReadBufferedStatus(function, cancellationToken) |
+| 80 | local-declaration | 지역 변수를 선언합니다: var activeBufferedRunStatusRead = await AcquireCommandLockOrReadBufferedStatus(function, cancellationToken).ConfigureAwait(false); |
+| 80 | variable-initializer | 변수의 초기값을 지정합니다: activeBufferedRunStatusRead = await AcquireCommandLockOrReadBufferedStatus(function, cancellationToken).ConfigureAwait(false) |
+| 81 | if | 조건에 따라 분기합니다: if (activeBufferedRunStatusRead is not null) |
+| 83 | return | 호출자에게 값 또는 제어를 반환합니다: return activeBufferedRunStatusRead; |
+| 86 | local-declaration | 지역 변수를 선언합니다: CancellationTokenSource? bufferedRunCancellation = null; |
+| 86 | variable-initializer | 변수의 초기값을 지정합니다: bufferedRunCancellation = null |
+| 87 | local-declaration | 지역 변수를 선언합니다: var statusReadLocked = false; |
+| 87 | variable-initializer | 변수의 초기값을 지정합니다: statusReadLocked = false |
+| 88 | local-declaration | 지역 변수를 선언합니다: var executeCancellationToken = cancellationToken; |
+| 88 | variable-initializer | 변수의 초기값을 지정합니다: executeCancellationToken = cancellationToken |
+| 89 | try | 예외 처리 범위입니다: try |
+| 92 | await | 비동기 완료를 기다립니다: await _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait(false) |
+| 92 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait(false) |
+| 92 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync(cancellationToken) |
+| 93 | assignment | 값을 대상에 대입합니다: statusReadLocked = true |
+| 94 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConnectLocked() |
+| 94 | if | 조건에 따라 분기합니다: if ((_controller is null &#124;&#124; ConnectionState != EN_COMM_STATE.Online) && !ConnectLocked()) |
+| 96 | assignment | 값을 대상에 대입합니다: LastSent = function |
+| 97 | assignment | 값을 대상에 대입합니다: LastReceived = $"ERROR:AUTOMATION1:AXIS_CONFIGURATION:{Sanitize(LastError)}" |
+| 97 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(LastError) |
+| 98 | return | 호출자에게 값 또는 제어를 반환합니다: return LastReceived; |
+| 101 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureController() |
+| 101 | local-declaration | 지역 변수를 선언합니다: var controller = EnsureController(); |
+| 101 | variable-initializer | 변수의 초기값을 지정합니다: controller = EnsureController() |
+| 102 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
+| 103 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsBufferedRunCommand(function) |
+| 103 | if | 조건에 따라 분기합니다: if (IsBufferedRunCommand(function)) |
+| 105 | assignment | 값을 대상에 대입합니다: bufferedRunCancellation = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken) |
+| 105 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancellationTokenSource.CreateLinkedTokenSource(cancellationToken) |
+| 106 | assignment | 값을 대상에 대입합니다: executeCancellationToken = bufferedRunCancellation.Token |
+| 107 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RegisterActiveBufferedRun(bufferedRunCancellation, function) |
+| 109 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.Release() |
+| 110 | assignment | 값을 대상에 대입합니다: statusReadLocked = false |
+| 118 | await | 비동기 완료를 기다립니다: await Task.Run(SelectValue, executeCancellationToken) |
+| 118 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(SelectValue, executeCancellationToken) |
+| 118 | local-declaration | 지역 변수를 선언합니다: var response = await Task.Run(SelectValue, executeCancellationToken); |
+| 118 | variable-initializer | 변수의 초기값을 지정합니다: response = await Task.Run(SelectValue, executeCancellationToken) |
+| 119 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RememberTaskStatusResponse(function, response) |
+| 120 | assignment | 값을 대상에 대입합니다: LastSent = function |
+| 121 | assignment | 값을 대상에 대입합니다: LastReceived = response |
+| 122 | assignment | 값을 대상에 대입합니다: LastError = "" |
+| 123 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
+| 124 | return | 호출자에게 값 또는 제어를 반환합니다: return LastReceived; |
+| 126 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) when (executeCancellationToken.IsCancellationRequested) |
+| 128 | assignment | 값을 대상에 대입합니다: LastReceived = "" |
+| 129 | throw | 예외를 발생/전달합니다: throw; |
+| 131 | catch | 지정 예외를 처리합니다: catch (Aerotech.Automation1.ControllerOperationException ex) |
+| 133 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorResponse(ex) |
+| 133 | local-declaration | 지역 변수를 선언합니다: var response = CreateErrorResponse(ex); |
+| 133 | variable-initializer | 변수의 초기값을 지정합니다: response = CreateErrorResponse(ex) |
+| 134 | assignment | 값을 대상에 대입합니다: LastSent = function |
+| 135 | assignment | 값을 대상에 대입합니다: LastReceived = response |
+| 136 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetCommandError(CreateErrorMessage(ex)) |
+| 136 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorMessage(ex) |
+| 137 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
+| 138 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
+| 140 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
+| 142 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorResponse(ex) |
+| 142 | local-declaration | 지역 변수를 선언합니다: var response = CreateErrorResponse(ex); |
+| 142 | variable-initializer | 변수의 초기값을 지정합니다: response = CreateErrorResponse(ex) |
+| 143 | assignment | 값을 대상에 대입합니다: LastSent = function |
+| 144 | assignment | 값을 대상에 대입합니다: LastReceived = response |
+| 145 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetError(ex) |
+| 146 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
+| 148 | finally | 종료 정리 구간입니다: finally |
+| 150 | try | 예외 처리 범위입니다: try |
+| 152 | if | 조건에 따라 분기합니다: if (statusReadLocked) |
+| 153 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.Release() |
+| 154 | if | 조건에 따라 분기합니다: if (bufferedRunCancellation is not null) |
+| 155 | await | 비동기 완료를 기다립니다: await FinishBufferedRunAfterStatusReads(bufferedRunCancellation).ConfigureAwait(false) |
+| 155 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FinishBufferedRunAfterStatusReads(bufferedRunCancellation).ConfigureAwait(false) |
+| 155 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FinishBufferedRunAfterStatusReads(bufferedRunCancellation) |
+| 157 | finally | 종료 정리 구간입니다: finally |
+| 159 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _commLock.Release() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Execute"]
- N0["L80 if"]
+ N0["L81 if"]
  M -->|포함| N0
- N1["L88 try"]
+ N1["L89 try"]
  M -->|포함| N1
- N2["L93 if"]
+ N2["L94 if"]
  N1 -->|포함| N2
- N3["L100 if"]
+ N3["L103 if"]
  N1 -->|포함| N3
- N4["L123 catch"]
+ N4["L126 catch"]
  N1 -->|포함| N4
- N5["L128 catch"]
+ N5["L131 catch"]
  N1 -->|포함| N5
- N6["L137 catch"]
+ N6["L140 catch"]
  N1 -->|포함| N6
- N7["L145 finally"]
+ N7["L148 finally"]
  N1 -->|포함| N7
- N8["L147 try"]
+ N8["L150 try"]
  N7 -->|포함| N8
- N9["L149 if"]
+ N9["L152 if"]
  N8 -->|포함| N9
- N10["L151 if"]
+ N10["L154 if"]
  N8 -->|포함| N10
- N11["L154 finally"]
+ N11["L157 finally"]
  N8 -->|포함| N11
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectValue` · L110–113
+### LocalFunctionStatement `SelectValue` · L113–116
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:110–113](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L110-L113)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:113–116](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L113-L116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -774,20 +836,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 112 | ExecuteAutomation1Function | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteAutomation1Function(Controller, string, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:639 |
+| 115 | ExecuteAutomation1Function | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteAutomation1Function(Controller, string, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:651 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 112 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAutomation1Function(controller, function, executeCancellationToken) |
-| 112 | return | 호출자에게 값 또는 제어를 반환합니다: return ExecuteAutomation1Function(controller, function, executeCancellationToken); |
+| 115 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAutomation1Function(controller, function, executeCancellationToken) |
+| 115 | return | 호출자에게 값 또는 제어를 반환합니다: return ExecuteAutomation1Function(controller, function, executeCancellationToken); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `AcquireCommandLockOrReadBufferedStatus` · L161–197
+### MethodDeclaration `AcquireCommandLockOrReadBufferedStatus` · L164–200
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:161–197](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L161-L197)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:164–200](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L164-L200)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -807,100 +869,100 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L79-L79) | AcquireCommandLockOrReadBufferedStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L80-L80) | AcquireCommandLockOrReadBufferedStatus | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 163 | IsBufferedRunReadOnlyStatusRequest | resolved | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunReadOnlyStatusRequest(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:371 |
-| 163 | TryReadTaskStatusRequest | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryReadTaskStatusRequest(string, out int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:514 |
-| 165 | _commLock.WaitAsync(token).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
-| 165 | _commLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
-| 171 | token.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 175 | TryReadActiveBufferedRunTaskStatus | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryReadActiveBufferedRunTaskStatus(string, out string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:257 |
-| 177 | TryExecuteActiveBufferedRunStatusRead(function, token).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable<string?> System.Threading.Tasks.Task<string?>.ConfigureAwait(bool) |
-| 177 | TryExecuteActiveBufferedRunStatusRead | resolved | System.Threading.Tasks.Task<string?> Drilling.Common.Interface.CAutomation1Comm.TryExecuteActiveBufferedRunStatusRead(string, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:296 |
-| 183 | CancellationTokenSource.CreateLinkedTokenSource | resolved | System.Threading.CancellationTokenSource System.Threading.CancellationTokenSource.CreateLinkedTokenSource(System.Threading.CancellationToken) |
-| 184 | _commLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
-| 186 | Task.WhenAny(acquired, changed.WaitAsync(wait.Token)).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable<System.Threading.Tasks.Task> System.Threading.Tasks.Task<System.Threading.Tasks.Task>.ConfigureAwait(bool) |
-| 186 | Task.WhenAny | resolved | System.Threading.Tasks.Task<System.Threading.Tasks.Task> System.Threading.Tasks.Task.WhenAny(System.Threading.Tasks.Task, System.Threading.Tasks.Task) |
-| 186 | changed.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.Threading.CancellationToken) |
-| 187 | wait.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
-| 190 | acquired.ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
+| 166 | IsBufferedRunReadOnlyStatusRequest | resolved | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunReadOnlyStatusRequest(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:374 |
+| 166 | TryReadTaskStatusRequest | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryReadTaskStatusRequest(string, out int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:517 |
+| 168 | _commLock.WaitAsync(token).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
+| 168 | _commLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
+| 174 | token.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 178 | TryReadActiveBufferedRunTaskStatus | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryReadActiveBufferedRunTaskStatus(string, out string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:260 |
+| 180 | TryExecuteActiveBufferedRunStatusRead(function, token).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable<string?> System.Threading.Tasks.Task<string?>.ConfigureAwait(bool) |
+| 180 | TryExecuteActiveBufferedRunStatusRead | resolved | System.Threading.Tasks.Task<string?> Drilling.Common.Interface.CAutomation1Comm.TryExecuteActiveBufferedRunStatusRead(string, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:299 |
+| 186 | CancellationTokenSource.CreateLinkedTokenSource | resolved | System.Threading.CancellationTokenSource System.Threading.CancellationTokenSource.CreateLinkedTokenSource(System.Threading.CancellationToken) |
+| 187 | _commLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
+| 189 | Task.WhenAny(acquired, changed.WaitAsync(wait.Token)).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable<System.Threading.Tasks.Task> System.Threading.Tasks.Task<System.Threading.Tasks.Task>.ConfigureAwait(bool) |
+| 189 | Task.WhenAny | resolved | System.Threading.Tasks.Task<System.Threading.Tasks.Task> System.Threading.Tasks.Task.WhenAny(System.Threading.Tasks.Task, System.Threading.Tasks.Task) |
+| 189 | changed.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.Threading.CancellationToken) |
+| 190 | wait.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
+| 193 | acquired.ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 163 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsBufferedRunReadOnlyStatusRequest(function) |
-| 163 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadTaskStatusRequest(function, out _) |
-| 163 | if | 조건에 따라 분기합니다: if (!IsBufferedRunReadOnlyStatusRequest(function) && !TryReadTaskStatusRequest(function, out _)) |
-| 165 | await | 비동기 완료를 기다립니다: await _commLock.WaitAsync(token).ConfigureAwait(false) |
-| 165 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _commLock.WaitAsync(token).ConfigureAwait(false) |
-| 165 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _commLock.WaitAsync(token) |
-| 166 | return | 호출자에게 값 또는 제어를 반환합니다: return null; |
-| 169 | while | 조건을 먼저 확인하며 반복합니다: while (true) |
-| 171 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested() |
-| 172 | local-declaration | 지역 변수를 선언합니다: Task changed; |
-| 173 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_activeBufferedRunLock) |
-| 174 | assignment | 값을 대상에 대입합니다: changed = _bufferedRunChanged.Task |
-| 175 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadActiveBufferedRunTaskStatus(function, out var taskStatus) |
-| 175 | if | 조건에 따라 분기합니다: if (TryReadActiveBufferedRunTaskStatus(function, out var taskStatus)) |
-| 176 | return | 호출자에게 값 또는 제어를 반환합니다: return taskStatus; |
-| 177 | await | 비동기 완료를 기다립니다: await TryExecuteActiveBufferedRunStatusRead(function, token).ConfigureAwait(false) |
-| 177 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryExecuteActiveBufferedRunStatusRead(function, token).ConfigureAwait(false) |
-| 177 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryExecuteActiveBufferedRunStatusRead(function, token) |
-| 177 | local-declaration | 지역 변수를 선언합니다: var status = await TryExecuteActiveBufferedRunStatusRead(function, token).ConfigureAwait(false); |
-| 177 | variable-initializer | 변수의 초기값을 지정합니다: status = await TryExecuteActiveBufferedRunStatusRead(function, token).ConfigureAwait(false) |
-| 178 | if | 조건에 따라 분기합니다: if (status is not null) |
-| 179 | return | 호출자에게 값 또는 제어를 반환합니다: return status; |
-| 183 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancellationTokenSource.CreateLinkedTokenSource(token) |
-| 183 | using-declaration | 정리할 자원을 선언합니다: using var wait = CancellationTokenSource.CreateLinkedTokenSource(token); |
-| 183 | variable-initializer | 변수의 초기값을 지정합니다: wait = CancellationTokenSource.CreateLinkedTokenSource(token) |
-| 184 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _commLock.WaitAsync(wait.Token) |
-| 184 | local-declaration | 지역 변수를 선언합니다: var acquired = _commLock.WaitAsync(wait.Token); |
-| 184 | variable-initializer | 변수의 초기값을 지정합니다: acquired = _commLock.WaitAsync(wait.Token) |
-| 185 | if | 조건에 따라 분기합니다: if (!acquired.IsCompleted) |
-| 186 | await | 비동기 완료를 기다립니다: await Task.WhenAny(acquired, changed.WaitAsync(wait.Token)).ConfigureAwait(false) |
-| 186 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.WhenAny(acquired, changed.WaitAsync(wait.Token)).ConfigureAwait(false) |
-| 186 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.WhenAny(acquired, changed.WaitAsync(wait.Token)) |
-| 186 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: changed.WaitAsync(wait.Token) |
-| 187 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: wait.Cancel() |
-| 188 | try | 예외 처리 범위입니다: try |
-| 190 | await | 비동기 완료를 기다립니다: await acquired.ConfigureAwait(false) |
-| 190 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: acquired.ConfigureAwait(false) |
-| 191 | return | 호출자에게 값 또는 제어를 반환합니다: return null; |
-| 193 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) when (!token.IsCancellationRequested) |
+| 166 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsBufferedRunReadOnlyStatusRequest(function) |
+| 166 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadTaskStatusRequest(function, out _) |
+| 166 | if | 조건에 따라 분기합니다: if (!IsBufferedRunReadOnlyStatusRequest(function) && !TryReadTaskStatusRequest(function, out _)) |
+| 168 | await | 비동기 완료를 기다립니다: await _commLock.WaitAsync(token).ConfigureAwait(false) |
+| 168 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _commLock.WaitAsync(token).ConfigureAwait(false) |
+| 168 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _commLock.WaitAsync(token) |
+| 169 | return | 호출자에게 값 또는 제어를 반환합니다: return null; |
+| 172 | while | 조건을 먼저 확인하며 반복합니다: while (true) |
+| 174 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested() |
+| 175 | local-declaration | 지역 변수를 선언합니다: Task changed; |
+| 176 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_activeBufferedRunLock) |
+| 177 | assignment | 값을 대상에 대입합니다: changed = _bufferedRunChanged.Task |
+| 178 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadActiveBufferedRunTaskStatus(function, out var taskStatus) |
+| 178 | if | 조건에 따라 분기합니다: if (TryReadActiveBufferedRunTaskStatus(function, out var taskStatus)) |
+| 179 | return | 호출자에게 값 또는 제어를 반환합니다: return taskStatus; |
+| 180 | await | 비동기 완료를 기다립니다: await TryExecuteActiveBufferedRunStatusRead(function, token).ConfigureAwait(false) |
+| 180 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryExecuteActiveBufferedRunStatusRead(function, token).ConfigureAwait(false) |
+| 180 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryExecuteActiveBufferedRunStatusRead(function, token) |
+| 180 | local-declaration | 지역 변수를 선언합니다: var status = await TryExecuteActiveBufferedRunStatusRead(function, token).ConfigureAwait(false); |
+| 180 | variable-initializer | 변수의 초기값을 지정합니다: status = await TryExecuteActiveBufferedRunStatusRead(function, token).ConfigureAwait(false) |
+| 181 | if | 조건에 따라 분기합니다: if (status is not null) |
+| 182 | return | 호출자에게 값 또는 제어를 반환합니다: return status; |
+| 186 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancellationTokenSource.CreateLinkedTokenSource(token) |
+| 186 | using-declaration | 정리할 자원을 선언합니다: using var wait = CancellationTokenSource.CreateLinkedTokenSource(token); |
+| 186 | variable-initializer | 변수의 초기값을 지정합니다: wait = CancellationTokenSource.CreateLinkedTokenSource(token) |
+| 187 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _commLock.WaitAsync(wait.Token) |
+| 187 | local-declaration | 지역 변수를 선언합니다: var acquired = _commLock.WaitAsync(wait.Token); |
+| 187 | variable-initializer | 변수의 초기값을 지정합니다: acquired = _commLock.WaitAsync(wait.Token) |
+| 188 | if | 조건에 따라 분기합니다: if (!acquired.IsCompleted) |
+| 189 | await | 비동기 완료를 기다립니다: await Task.WhenAny(acquired, changed.WaitAsync(wait.Token)).ConfigureAwait(false) |
+| 189 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.WhenAny(acquired, changed.WaitAsync(wait.Token)).ConfigureAwait(false) |
+| 189 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.WhenAny(acquired, changed.WaitAsync(wait.Token)) |
+| 189 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: changed.WaitAsync(wait.Token) |
+| 190 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: wait.Cancel() |
+| 191 | try | 예외 처리 범위입니다: try |
+| 193 | await | 비동기 완료를 기다립니다: await acquired.ConfigureAwait(false) |
+| 193 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: acquired.ConfigureAwait(false) |
+| 194 | return | 호출자에게 값 또는 제어를 반환합니다: return null; |
+| 196 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) when (!token.IsCancellationRequested) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["AcquireCommandLockOrReadBufferedStatus"]
- N0["L163 if"]
+ N0["L166 if"]
  M -->|포함| N0
- N1["L169 while"]
+ N1["L172 while"]
  M -->|포함| N1
- N2["L173 lock"]
+ N2["L176 lock"]
  N1 -->|포함| N2
- N3["L175 if"]
+ N3["L178 if"]
  N1 -->|포함| N3
- N4["L178 if"]
+ N4["L181 if"]
  N1 -->|포함| N4
- N5["L185 if"]
+ N5["L188 if"]
  N1 -->|포함| N5
- N6["L188 try"]
+ N6["L191 try"]
  N1 -->|포함| N6
- N7["L193 catch"]
+ N7["L196 catch"]
  N6 -->|포함| N7
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `FinishBufferedRunAfterStatusReads` · L199–212
+### MethodDeclaration `FinishBufferedRunAfterStatusReads` · L202–215
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:199–212](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L199-L212)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:202–215](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L202-L215)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -919,47 +981,47 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L152-L152) | FinishBufferedRunAfterStatusReads | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L155-L155) | FinishBufferedRunAfterStatusReads | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 202 | _statusReadLock.WaitAsync().ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
-| 202 | _statusReadLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync() |
-| 205 | UnregisterActiveBufferedRun | resolved | void Drilling.Common.Interface.CAutomation1Comm.UnregisterActiveBufferedRun(System.Threading.CancellationTokenSource) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:235 |
-| 206 | cancellation.Dispose | resolved | void System.Threading.CancellationTokenSource.Dispose() |
-| 210 | _statusReadLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
+| 205 | _statusReadLock.WaitAsync().ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
+| 205 | _statusReadLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync() |
+| 208 | UnregisterActiveBufferedRun | resolved | void Drilling.Common.Interface.CAutomation1Comm.UnregisterActiveBufferedRun(System.Threading.CancellationTokenSource) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:238 |
+| 209 | cancellation.Dispose | resolved | void System.Threading.CancellationTokenSource.Dispose() |
+| 213 | _statusReadLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 202 | await | 비동기 완료를 기다립니다: await _statusReadLock.WaitAsync().ConfigureAwait(false) |
-| 202 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync().ConfigureAwait(false) |
-| 202 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync() |
-| 203 | try | 예외 처리 범위입니다: try |
-| 205 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: UnregisterActiveBufferedRun(cancellation) |
-| 206 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellation.Dispose() |
-| 208 | finally | 종료 정리 구간입니다: finally |
-| 210 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.Release() |
+| 205 | await | 비동기 완료를 기다립니다: await _statusReadLock.WaitAsync().ConfigureAwait(false) |
+| 205 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync().ConfigureAwait(false) |
+| 205 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync() |
+| 206 | try | 예외 처리 범위입니다: try |
+| 208 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: UnregisterActiveBufferedRun(cancellation) |
+| 209 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellation.Dispose() |
+| 211 | finally | 종료 정리 구간입니다: finally |
+| 213 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.Release() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["FinishBufferedRunAfterStatusReads"]
- N0["L203 try"]
+ N0["L206 try"]
  M -->|포함| N0
- N1["L208 finally"]
+ N1["L211 finally"]
  N0 -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `RegisterActiveBufferedRun` · L214–233
+### MethodDeclaration `RegisterActiveBufferedRun` · L217–236
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:214–233](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L214-L233)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:217–236](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L217-L236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -979,71 +1041,71 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L104-L104) | RegisterActiveBufferedRun | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L107-L107) | RegisterActiveBufferedRun | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 216 | TryGetAutomationBody | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryGetAutomationBody(string, out string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:565 |
-| 217 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1724 |
-| 218 | new HashSet<int> | resolved | System.Collections.Generic.HashSet<int>.HashSet() |
-| 219 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 222 | tasks.Add | resolved | bool System.Collections.Generic.HashSet<int>.Add(int) |
-| 222 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(string, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1729 |
+| 219 | TryGetAutomationBody | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryGetAutomationBody(string, out string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:568 |
+| 220 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1736 |
+| 221 | new HashSet<int> | resolved | System.Collections.Generic.HashSet<int>.HashSet() |
+| 222 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 | 225 | tasks.Add | resolved | bool System.Collections.Generic.HashSet<int>.Add(int) |
-| 225 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1734 |
-| 229 | new Dictionary<int, CBufferedRunTaskState> | resolved | System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>.Dictionary() |
-| 231 | SignalBufferedRunChanged | resolved | void Drilling.Common.Interface.CAutomation1Comm.SignalBufferedRunChanged() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:250 |
+| 225 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(string, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1741 |
+| 228 | tasks.Add | resolved | bool System.Collections.Generic.HashSet<int>.Add(int) |
+| 228 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1746 |
+| 232 | new Dictionary<int, CBufferedRunTaskState> | resolved | System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>.Dictionary() |
+| 234 | SignalBufferedRunChanged | resolved | void Drilling.Common.Interface.CAutomation1Comm.SignalBufferedRunChanged() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:253 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 216 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetAutomationBody(function, out var body) |
-| 217 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
-| 217 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
-| 217 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
-| 218 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<int>() |
-| 218 | local-declaration | 지역 변수를 선언합니다: var tasks = new HashSet<int>(); |
-| 218 | variable-initializer | 변수의 초기값을 지정합니다: tasks = new HashSet<int>() |
-| 219 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("BUFFERED_RUN_GROUP", StringComparison.OrdinalIgnoreCase) |
-| 219 | if | 조건에 따라 분기합니다: if (fields.Length > 1 && fields[1].Equals("BUFFERED_RUN_GROUP", StringComparison.OrdinalIgnoreCase)) |
-| 221 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: index += 2 |
-| 221 | variable-initializer | 변수의 초기값을 지정합니다: index = 5 |
-| 221 | for | 초기화·조건·증감이 있는 반복입니다: for (var index = 5; index + 1 < fields.Length; index += 2) |
-| 222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tasks.Add(ReadInt(fields[index], "TASK")) |
-| 222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields[index], "TASK") |
-| 224 | else | 앞 조건이 거짓인 경로입니다: else |
-| 225 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tasks.Add(ReadInt(fields, 2, DefaultTaskIndex, "TASK")) |
-| 225 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
-| 226 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_activeBufferedRunLock) |
-| 228 | assignment | 값을 대상에 대입합니다: _activeBufferedRunCancellation = cancellation |
-| 229 | assignment | 값을 대상에 대입합니다: _activeBufferedRunTaskStates = new Dictionary<int, CBufferedRunTaskState>() |
-| 229 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int, CBufferedRunTaskState>() |
-| 230 | assignment | 값을 대상에 대입합니다: _activeBufferedRunRequestedTasks = tasks |
-| 231 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SignalBufferedRunChanged() |
+| 219 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetAutomationBody(function, out var body) |
+| 220 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
+| 220 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
+| 220 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
+| 221 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<int>() |
+| 221 | local-declaration | 지역 변수를 선언합니다: var tasks = new HashSet<int>(); |
+| 221 | variable-initializer | 변수의 초기값을 지정합니다: tasks = new HashSet<int>() |
+| 222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("BUFFERED_RUN_GROUP", StringComparison.OrdinalIgnoreCase) |
+| 222 | if | 조건에 따라 분기합니다: if (fields.Length > 1 && fields[1].Equals("BUFFERED_RUN_GROUP", StringComparison.OrdinalIgnoreCase)) |
+| 224 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: index += 2 |
+| 224 | variable-initializer | 변수의 초기값을 지정합니다: index = 5 |
+| 224 | for | 초기화·조건·증감이 있는 반복입니다: for (var index = 5; index + 1 < fields.Length; index += 2) |
+| 225 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tasks.Add(ReadInt(fields[index], "TASK")) |
+| 225 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields[index], "TASK") |
+| 227 | else | 앞 조건이 거짓인 경로입니다: else |
+| 228 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tasks.Add(ReadInt(fields, 2, DefaultTaskIndex, "TASK")) |
+| 228 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
+| 229 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_activeBufferedRunLock) |
+| 231 | assignment | 값을 대상에 대입합니다: _activeBufferedRunCancellation = cancellation |
+| 232 | assignment | 값을 대상에 대입합니다: _activeBufferedRunTaskStates = new Dictionary<int, CBufferedRunTaskState>() |
+| 232 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int, CBufferedRunTaskState>() |
+| 233 | assignment | 값을 대상에 대입합니다: _activeBufferedRunRequestedTasks = tasks |
+| 234 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SignalBufferedRunChanged() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["RegisterActiveBufferedRun"]
- N0["L219 if"]
+ N0["L222 if"]
  M -->|포함| N0
- N1["L221 for"]
+ N1["L224 for"]
  N0 -->|포함| N1
- N2["L224 else"]
+ N2["L227 else"]
  N0 -->|포함| N2
- N3["L226 lock"]
+ N3["L229 lock"]
  M -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `UnregisterActiveBufferedRun` · L235–247
+### MethodDeclaration `UnregisterActiveBufferedRun` · L238–250
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:235–247](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L235-L247)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:238–250](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L238-L250)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1062,47 +1124,47 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L205-L205) | UnregisterActiveBufferedRun | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L208-L208) | UnregisterActiveBufferedRun | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 239 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
-| 242 | new Dictionary<int, CBufferedRunTaskState> | resolved | System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>.Dictionary() |
-| 243 | new HashSet<int> | resolved | System.Collections.Generic.HashSet<int>.HashSet() |
-| 244 | SignalBufferedRunChanged | resolved | void Drilling.Common.Interface.CAutomation1Comm.SignalBufferedRunChanged() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:250 |
+| 242 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
+| 245 | new Dictionary<int, CBufferedRunTaskState> | resolved | System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>.Dictionary() |
+| 246 | new HashSet<int> | resolved | System.Collections.Generic.HashSet<int>.HashSet() |
+| 247 | SignalBufferedRunChanged | resolved | void Drilling.Common.Interface.CAutomation1Comm.SignalBufferedRunChanged() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:253 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 237 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_activeBufferedRunLock) |
-| 239 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_activeBufferedRunCancellation, cancellation) |
-| 239 | if | 조건에 따라 분기합니다: if (ReferenceEquals(_activeBufferedRunCancellation, cancellation)) |
-| 241 | assignment | 값을 대상에 대입합니다: _activeBufferedRunCancellation = null |
-| 242 | assignment | 값을 대상에 대입합니다: _activeBufferedRunTaskStates = new Dictionary<int, CBufferedRunTaskState>() |
-| 242 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int, CBufferedRunTaskState>() |
-| 243 | assignment | 값을 대상에 대입합니다: _activeBufferedRunRequestedTasks = new HashSet<int>() |
-| 243 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<int>() |
-| 244 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SignalBufferedRunChanged() |
+| 240 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_activeBufferedRunLock) |
+| 242 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_activeBufferedRunCancellation, cancellation) |
+| 242 | if | 조건에 따라 분기합니다: if (ReferenceEquals(_activeBufferedRunCancellation, cancellation)) |
+| 244 | assignment | 값을 대상에 대입합니다: _activeBufferedRunCancellation = null |
+| 245 | assignment | 값을 대상에 대입합니다: _activeBufferedRunTaskStates = new Dictionary<int, CBufferedRunTaskState>() |
+| 245 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int, CBufferedRunTaskState>() |
+| 246 | assignment | 값을 대상에 대입합니다: _activeBufferedRunRequestedTasks = new HashSet<int>() |
+| 246 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<int>() |
+| 247 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SignalBufferedRunChanged() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["UnregisterActiveBufferedRun"]
- N0["L237 lock"]
+ N0["L240 lock"]
  M -->|포함| N0
- N1["L239 if"]
+ N1["L242 if"]
  N0 -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SignalBufferedRunChanged` · L250–255
+### MethodDeclaration `SignalBufferedRunChanged` · L253–258
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:250–255](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L250-L255)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:253–258](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L253-L258)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1115,31 +1177,31 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L231-L231) | SignalBufferedRunChanged | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L244-L244) | SignalBufferedRunChanged | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:234–234](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L234-L234) | SignalBufferedRunChanged | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L247-L247) | SignalBufferedRunChanged | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 253 | new | resolved | System.Threading.Tasks.TaskCompletionSource.TaskCompletionSource(System.Threading.Tasks.TaskCreationOptions) |
-| 254 | previous.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
+| 256 | new | resolved | System.Threading.Tasks.TaskCompletionSource.TaskCompletionSource(System.Threading.Tasks.TaskCreationOptions) |
+| 257 | previous.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 252 | local-declaration | 지역 변수를 선언합니다: var previous = _bufferedRunChanged; |
-| 252 | variable-initializer | 변수의 초기값을 지정합니다: previous = _bufferedRunChanged |
-| 253 | assignment | 값을 대상에 대입합니다: _bufferedRunChanged = new(TaskCreationOptions.RunContinuationsAsynchronously) |
-| 253 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(TaskCreationOptions.RunContinuationsAsynchronously) |
-| 254 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: previous.TrySetResult() |
+| 255 | local-declaration | 지역 변수를 선언합니다: var previous = _bufferedRunChanged; |
+| 255 | variable-initializer | 변수의 초기값을 지정합니다: previous = _bufferedRunChanged |
+| 256 | assignment | 값을 대상에 대입합니다: _bufferedRunChanged = new(TaskCreationOptions.RunContinuationsAsynchronously) |
+| 256 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(TaskCreationOptions.RunContinuationsAsynchronously) |
+| 257 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: previous.TrySetResult() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `TryReadActiveBufferedRunTaskStatus` · L257–294
+### MethodDeclaration `TryReadActiveBufferedRunTaskStatus` · L260–297
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:257–294](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L257-L294)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:260–297](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L260-L297)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1159,74 +1221,74 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L175-L175) | TryReadActiveBufferedRunTaskStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:178–178](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L178-L178) | TryReadActiveBufferedRunTaskStatus | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 260 | TryReadTaskStatusRequest | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryReadTaskStatusRequest(string, out int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:514 |
-| 272 | _activeBufferedRunTaskStates.TryGetValue | resolved · 동적 구현 선택 가능 | bool System.Collections.Generic.IReadOnlyDictionary<int, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>.TryGetValue(int, out Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) |
-| 274 | _activeBufferedRunRequestedTasks.Contains | resolved · 동적 구현 선택 가능 | bool System.Collections.Generic.IReadOnlySet<int>.Contains(int) |
-| 274 | _lastTaskStatusResponses.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, string>.TryGetValue(int, out string) |
-| 280 | FormatBufferedRunTaskStatusStarting | resolved | string Drilling.Common.Interface.CAutomation1Comm.FormatBufferedRunTaskStatusStarting(int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1085 |
-| 285 | FormatActiveBufferedRunTaskStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.FormatActiveBufferedRunTaskStatus(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1078 |
+| 263 | TryReadTaskStatusRequest | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryReadTaskStatusRequest(string, out int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:517 |
+| 275 | _activeBufferedRunTaskStates.TryGetValue | resolved · 동적 구현 선택 가능 | bool System.Collections.Generic.IReadOnlyDictionary<int, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>.TryGetValue(int, out Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) |
+| 277 | _activeBufferedRunRequestedTasks.Contains | resolved · 동적 구현 선택 가능 | bool System.Collections.Generic.IReadOnlySet<int>.Contains(int) |
+| 277 | _lastTaskStatusResponses.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, string>.TryGetValue(int, out string) |
+| 283 | FormatBufferedRunTaskStatusStarting | resolved | string Drilling.Common.Interface.CAutomation1Comm.FormatBufferedRunTaskStatusStarting(int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1097 |
+| 288 | FormatActiveBufferedRunTaskStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.FormatActiveBufferedRunTaskStatus(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1090 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 259 | assignment | 값을 대상에 대입합니다: response = "" |
-| 260 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadTaskStatusRequest(function, out var taskIndex) |
-| 260 | if | 조건에 따라 분기합니다: if (!TryReadTaskStatusRequest(function, out var taskIndex)) |
-| 262 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 265 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_activeBufferedRunLock) |
-| 267 | if | 조건에 따라 분기합니다: if (_activeBufferedRunCancellation is null) |
-| 269 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 272 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _activeBufferedRunTaskStates.TryGetValue(taskIndex, out var state) |
-| 272 | if | 조건에 따라 분기합니다: if (!_activeBufferedRunTaskStates.TryGetValue(taskIndex, out var state)) |
-| 274 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _activeBufferedRunRequestedTasks.Contains(taskIndex) |
-| 274 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _lastTaskStatusResponses.TryGetValue(taskIndex, out var lastResponse) |
-| 274 | if | 조건에 따라 분기합니다: if (!_activeBufferedRunRequestedTasks.Contains(taskIndex) && _lastTaskStatusResponses.TryGetValue(taskIndex, out var lastResponse)) |
-| 276 | assignment | 값을 대상에 대입합니다: response = lastResponse |
-| 278 | else | 앞 조건이 거짓인 경로입니다: else |
-| 280 | assignment | 값을 대상에 대입합니다: response = FormatBufferedRunTaskStatusStarting(taskIndex) |
-| 280 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatBufferedRunTaskStatusStarting(taskIndex) |
-| 283 | else | 앞 조건이 거짓인 경로입니다: else |
-| 285 | assignment | 값을 대상에 대입합니다: response = FormatActiveBufferedRunTaskStatus(state) |
-| 285 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatActiveBufferedRunTaskStatus(state) |
-| 286 | assignment | 값을 대상에 대입합니다: _lastTaskStatusResponses[taskIndex] = response |
-| 289 | assignment | 값을 대상에 대입합니다: LastSent = function |
-| 290 | assignment | 값을 대상에 대입합니다: LastReceived = response |
-| 291 | assignment | 값을 대상에 대입합니다: LastError = "" |
-| 292 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 262 | assignment | 값을 대상에 대입합니다: response = "" |
+| 263 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadTaskStatusRequest(function, out var taskIndex) |
+| 263 | if | 조건에 따라 분기합니다: if (!TryReadTaskStatusRequest(function, out var taskIndex)) |
+| 265 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 268 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_activeBufferedRunLock) |
+| 270 | if | 조건에 따라 분기합니다: if (_activeBufferedRunCancellation is null) |
+| 272 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 275 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _activeBufferedRunTaskStates.TryGetValue(taskIndex, out var state) |
+| 275 | if | 조건에 따라 분기합니다: if (!_activeBufferedRunTaskStates.TryGetValue(taskIndex, out var state)) |
+| 277 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _activeBufferedRunRequestedTasks.Contains(taskIndex) |
+| 277 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _lastTaskStatusResponses.TryGetValue(taskIndex, out var lastResponse) |
+| 277 | if | 조건에 따라 분기합니다: if (!_activeBufferedRunRequestedTasks.Contains(taskIndex) && _lastTaskStatusResponses.TryGetValue(taskIndex, out var lastResponse)) |
+| 279 | assignment | 값을 대상에 대입합니다: response = lastResponse |
+| 281 | else | 앞 조건이 거짓인 경로입니다: else |
+| 283 | assignment | 값을 대상에 대입합니다: response = FormatBufferedRunTaskStatusStarting(taskIndex) |
+| 283 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatBufferedRunTaskStatusStarting(taskIndex) |
+| 286 | else | 앞 조건이 거짓인 경로입니다: else |
+| 288 | assignment | 값을 대상에 대입합니다: response = FormatActiveBufferedRunTaskStatus(state) |
+| 288 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatActiveBufferedRunTaskStatus(state) |
+| 289 | assignment | 값을 대상에 대입합니다: _lastTaskStatusResponses[taskIndex] = response |
+| 292 | assignment | 값을 대상에 대입합니다: LastSent = function |
+| 293 | assignment | 값을 대상에 대입합니다: LastReceived = response |
+| 294 | assignment | 값을 대상에 대입합니다: LastError = "" |
+| 295 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["TryReadActiveBufferedRunTaskStatus"]
- N0["L260 if"]
+ N0["L263 if"]
  M -->|포함| N0
- N1["L265 lock"]
+ N1["L268 lock"]
  M -->|포함| N1
- N2["L267 if"]
+ N2["L270 if"]
  N1 -->|포함| N2
- N3["L272 if"]
+ N3["L275 if"]
  N1 -->|포함| N3
- N4["L274 if"]
+ N4["L277 if"]
  N3 -->|포함| N4
- N5["L278 else"]
+ N5["L281 else"]
  N4 -->|포함| N5
- N6["L283 else"]
+ N6["L286 else"]
  N3 -->|포함| N6
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `TryExecuteActiveBufferedRunStatusRead` · L296–354
+### MethodDeclaration `TryExecuteActiveBufferedRunStatusRead` · L299–357
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:296–354](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L296-L354)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:299–357](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L299-L357)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1246,109 +1308,109 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:177–177](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L177-L177) | TryExecuteActiveBufferedRunStatusRead | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:180–180](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L180-L180) | TryExecuteActiveBufferedRunStatusRead | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 298 | IsBufferedRunReadOnlyStatusRequest | resolved | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunReadOnlyStatusRequest(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:371 |
-| 309 | _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
-| 309 | _statusReadLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
-| 314 | TryGetActiveBufferedRunController | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryGetActiveBufferedRunController(out Controller) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:356 |
-| 321 | Task.Run(ReadBufferedRunStatus, cancellationToken).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable<string> System.Threading.Tasks.Task<string>.ConfigureAwait(bool) |
-| 321 | Task.Run | resolved | System.Threading.Tasks.Task<string> System.Threading.Tasks.Task.Run<string>(System.Func<string>, System.Threading.CancellationToken) |
-| 322 | RememberTaskStatusResponse | resolved | void Drilling.Common.Interface.CAutomation1Comm.RememberTaskStatusResponse(string, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:423 |
-| 326 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
-| 335 | CreateErrorResponse | candidate | OverloadResolutionFailure |
-| 338 | SetCommandError | resolved | void Drilling.Common.Interface.CCommBase.SetCommandError(string) · Drilling.Common/Interface/CComm.cs:132 |
-| 338 | CreateErrorMessage | candidate | OverloadResolutionFailure |
-| 339 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
-| 344 | CreateErrorResponse | resolved | string Drilling.Common.Interface.CAutomation1Comm.CreateErrorResponse(System.Exception) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1773 |
-| 347 | SetError | resolved | void Drilling.Common.Interface.CCommBase.SetError(System.Exception) · Drilling.Common/Interface/CComm.cs:120 |
-| 352 | _statusReadLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
+| 301 | IsBufferedRunReadOnlyStatusRequest | resolved | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunReadOnlyStatusRequest(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:374 |
+| 312 | _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
+| 312 | _statusReadLock.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
+| 317 | TryGetActiveBufferedRunController | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryGetActiveBufferedRunController(out Controller) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:359 |
+| 324 | Task.Run(ReadBufferedRunStatus, cancellationToken).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable<string> System.Threading.Tasks.Task<string>.ConfigureAwait(bool) |
+| 324 | Task.Run | resolved | System.Threading.Tasks.Task<string> System.Threading.Tasks.Task.Run<string>(System.Func<string>, System.Threading.CancellationToken) |
+| 325 | RememberTaskStatusResponse | resolved | void Drilling.Common.Interface.CAutomation1Comm.RememberTaskStatusResponse(string, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:426 |
+| 329 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
+| 338 | CreateErrorResponse | candidate | OverloadResolutionFailure |
+| 341 | SetCommandError | resolved | void Drilling.Common.Interface.CCommBase.SetCommandError(string) · Drilling.Common/Interface/CComm.cs:132 |
+| 341 | CreateErrorMessage | candidate | OverloadResolutionFailure |
+| 342 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
+| 347 | CreateErrorResponse | resolved | string Drilling.Common.Interface.CAutomation1Comm.CreateErrorResponse(System.Exception) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1785 |
+| 350 | SetError | resolved | void Drilling.Common.Interface.CCommBase.SetError(System.Exception) · Drilling.Common/Interface/CComm.cs:120 |
+| 355 | _statusReadLock.Release | resolved | int System.Threading.SemaphoreSlim.Release() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 298 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsBufferedRunReadOnlyStatusRequest(function) |
-| 298 | if | 조건에 따라 분기합니다: if (!IsBufferedRunReadOnlyStatusRequest(function)) |
-| 300 | return | 호출자에게 값 또는 제어를 반환합니다: return null; |
-| 303 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_activeBufferedRunLock) |
-| 305 | if | 조건에 따라 분기합니다: if (_activeBufferedRunCancellation is null) |
-| 306 | return | 호출자에게 값 또는 제어를 반환합니다: return null; |
-| 309 | await | 비동기 완료를 기다립니다: await _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait(false) |
-| 309 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait(false) |
-| 309 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync(cancellationToken) |
-| 310 | try | 예외 처리 범위입니다: try |
-| 314 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetActiveBufferedRunController(out var controller) |
-| 314 | if | 조건에 따라 분기합니다: if (!TryGetActiveBufferedRunController(out var controller)) |
-| 315 | return | 호출자에게 값 또는 제어를 반환합니다: return null; |
-| 321 | await | 비동기 완료를 기다립니다: await Task.Run(ReadBufferedRunStatus, cancellationToken).ConfigureAwait(false) |
-| 321 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(ReadBufferedRunStatus, cancellationToken).ConfigureAwait(false) |
-| 321 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(ReadBufferedRunStatus, cancellationToken) |
-| 321 | local-declaration | 지역 변수를 선언합니다: var response = await Task.Run(ReadBufferedRunStatus, cancellationToken).ConfigureAwait(false); |
-| 321 | variable-initializer | 변수의 초기값을 지정합니다: response = await Task.Run(ReadBufferedRunStatus, cancellationToken).ConfigureAwait(false) |
-| 322 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RememberTaskStatusResponse(function, response) |
-| 323 | assignment | 값을 대상에 대입합니다: LastSent = function |
-| 324 | assignment | 값을 대상에 대입합니다: LastReceived = response |
-| 325 | assignment | 값을 대상에 대입합니다: LastError = "" |
-| 326 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
-| 327 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
-| 329 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested) |
-| 331 | throw | 예외를 발생/전달합니다: throw; |
-| 333 | catch | 지정 예외를 처리합니다: catch (Aerotech.Automation1.ControllerOperationException ex) |
-| 335 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorResponse(ex) |
-| 335 | local-declaration | 지역 변수를 선언합니다: var response = CreateErrorResponse(ex); |
-| 335 | variable-initializer | 변수의 초기값을 지정합니다: response = CreateErrorResponse(ex) |
-| 336 | assignment | 값을 대상에 대입합니다: LastSent = function |
-| 337 | assignment | 값을 대상에 대입합니다: LastReceived = response |
-| 338 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetCommandError(CreateErrorMessage(ex)) |
-| 338 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorMessage(ex) |
-| 339 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
-| 340 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
-| 342 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
-| 344 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorResponse(ex) |
-| 344 | local-declaration | 지역 변수를 선언합니다: var response = CreateErrorResponse(ex); |
-| 344 | variable-initializer | 변수의 초기값을 지정합니다: response = CreateErrorResponse(ex) |
-| 345 | assignment | 값을 대상에 대입합니다: LastSent = function |
-| 346 | assignment | 값을 대상에 대입합니다: LastReceived = response |
-| 347 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetError(ex) |
-| 348 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
-| 350 | finally | 종료 정리 구간입니다: finally |
-| 352 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.Release() |
+| 301 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsBufferedRunReadOnlyStatusRequest(function) |
+| 301 | if | 조건에 따라 분기합니다: if (!IsBufferedRunReadOnlyStatusRequest(function)) |
+| 303 | return | 호출자에게 값 또는 제어를 반환합니다: return null; |
+| 306 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_activeBufferedRunLock) |
+| 308 | if | 조건에 따라 분기합니다: if (_activeBufferedRunCancellation is null) |
+| 309 | return | 호출자에게 값 또는 제어를 반환합니다: return null; |
+| 312 | await | 비동기 완료를 기다립니다: await _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait(false) |
+| 312 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync(cancellationToken).ConfigureAwait(false) |
+| 312 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.WaitAsync(cancellationToken) |
+| 313 | try | 예외 처리 범위입니다: try |
+| 317 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetActiveBufferedRunController(out var controller) |
+| 317 | if | 조건에 따라 분기합니다: if (!TryGetActiveBufferedRunController(out var controller)) |
+| 318 | return | 호출자에게 값 또는 제어를 반환합니다: return null; |
+| 324 | await | 비동기 완료를 기다립니다: await Task.Run(ReadBufferedRunStatus, cancellationToken).ConfigureAwait(false) |
+| 324 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(ReadBufferedRunStatus, cancellationToken).ConfigureAwait(false) |
+| 324 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(ReadBufferedRunStatus, cancellationToken) |
+| 324 | local-declaration | 지역 변수를 선언합니다: var response = await Task.Run(ReadBufferedRunStatus, cancellationToken).ConfigureAwait(false); |
+| 324 | variable-initializer | 변수의 초기값을 지정합니다: response = await Task.Run(ReadBufferedRunStatus, cancellationToken).ConfigureAwait(false) |
+| 325 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RememberTaskStatusResponse(function, response) |
+| 326 | assignment | 값을 대상에 대입합니다: LastSent = function |
+| 327 | assignment | 값을 대상에 대입합니다: LastReceived = response |
+| 328 | assignment | 값을 대상에 대입합니다: LastError = "" |
+| 329 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
+| 330 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
+| 332 | catch | 지정 예외를 처리합니다: catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested) |
+| 334 | throw | 예외를 발생/전달합니다: throw; |
+| 336 | catch | 지정 예외를 처리합니다: catch (Aerotech.Automation1.ControllerOperationException ex) |
+| 338 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorResponse(ex) |
+| 338 | local-declaration | 지역 변수를 선언합니다: var response = CreateErrorResponse(ex); |
+| 338 | variable-initializer | 변수의 초기값을 지정합니다: response = CreateErrorResponse(ex) |
+| 339 | assignment | 값을 대상에 대입합니다: LastSent = function |
+| 340 | assignment | 값을 대상에 대입합니다: LastReceived = response |
+| 341 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetCommandError(CreateErrorMessage(ex)) |
+| 341 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorMessage(ex) |
+| 342 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
+| 343 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
+| 345 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
+| 347 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorResponse(ex) |
+| 347 | local-declaration | 지역 변수를 선언합니다: var response = CreateErrorResponse(ex); |
+| 347 | variable-initializer | 변수의 초기값을 지정합니다: response = CreateErrorResponse(ex) |
+| 348 | assignment | 값을 대상에 대입합니다: LastSent = function |
+| 349 | assignment | 값을 대상에 대입합니다: LastReceived = response |
+| 350 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetError(ex) |
+| 351 | return | 호출자에게 값 또는 제어를 반환합니다: return response; |
+| 353 | finally | 종료 정리 구간입니다: finally |
+| 355 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReadLock.Release() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["TryExecuteActiveBufferedRunStatusRead"]
- N0["L298 if"]
+ N0["L301 if"]
  M -->|포함| N0
- N1["L303 lock"]
+ N1["L306 lock"]
  M -->|포함| N1
- N2["L305 if"]
+ N2["L308 if"]
  N1 -->|포함| N2
- N3["L310 try"]
+ N3["L313 try"]
  M -->|포함| N3
- N4["L314 if"]
+ N4["L317 if"]
  N3 -->|포함| N4
- N5["L329 catch"]
+ N5["L332 catch"]
  N3 -->|포함| N5
- N6["L333 catch"]
+ N6["L336 catch"]
  N3 -->|포함| N6
- N7["L342 catch"]
+ N7["L345 catch"]
  N3 -->|포함| N7
- N8["L350 finally"]
+ N8["L353 finally"]
  N3 -->|포함| N8
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ReadBufferedRunStatus` · L316–319
+### LocalFunctionStatement `ReadBufferedRunStatus` · L319–322
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:316–319](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L316-L319)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:319–322](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L319-L322)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1363,20 +1425,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 318 | ExecuteAutomation1Function | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteAutomation1Function(Controller, string, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:639 |
+| 321 | ExecuteAutomation1Function | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteAutomation1Function(Controller, string, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:651 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 318 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAutomation1Function(controller, function, cancellationToken) |
-| 318 | return | 호출자에게 값 또는 제어를 반환합니다: return ExecuteAutomation1Function(controller, function, cancellationToken); |
+| 321 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAutomation1Function(controller, function, cancellationToken) |
+| 321 | return | 호출자에게 값 또는 제어를 반환합니다: return ExecuteAutomation1Function(controller, function, cancellationToken); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `TryGetActiveBufferedRunController` · L356–369
+### MethodDeclaration `TryGetActiveBufferedRunController` · L359–372
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:356–369](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L356-L369)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:359–372](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L359-L372)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1395,35 +1457,35 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:314–314](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L314-L314) | TryGetActiveBufferedRunController | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:317–317](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L317-L317) | TryGetActiveBufferedRunController | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 358 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_activeBufferedRunLock) |
-| 360 | if | 조건에 따라 분기합니다: if (_activeBufferedRunCancellation is null &#124;&#124; _controller is null &#124;&#124; ConnectionState != EN_COMM_STATE.Online) |
-| 362 | assignment | 값을 대상에 대입합니다: controller = null ! |
-| 363 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 366 | assignment | 값을 대상에 대입합니다: controller = _controller |
-| 367 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 361 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_activeBufferedRunLock) |
+| 363 | if | 조건에 따라 분기합니다: if (_activeBufferedRunCancellation is null &#124;&#124; _controller is null &#124;&#124; ConnectionState != EN_COMM_STATE.Online) |
+| 365 | assignment | 값을 대상에 대입합니다: controller = null ! |
+| 366 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 369 | assignment | 값을 대상에 대입합니다: controller = _controller |
+| 370 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["TryGetActiveBufferedRunController"]
- N0["L358 lock"]
+ N0["L361 lock"]
  M -->|포함| N0
- N1["L360 if"]
+ N1["L363 if"]
  N0 -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `IsBufferedRunReadOnlyStatusRequest` · L371–421
+### MethodDeclaration `IsBufferedRunReadOnlyStatusRequest` · L374–424
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:371–421](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L371-L421)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:374–424](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L374-L424)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1442,122 +1504,122 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L163-L163) | IsBufferedRunReadOnlyStatusRequest | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L298-L298) | IsBufferedRunReadOnlyStatusRequest | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L166-L166) | IsBufferedRunReadOnlyStatusRequest | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L301-L301) | IsBufferedRunReadOnlyStatusRequest | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 373 | TryGetAutomationBody | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryGetAutomationBody(string, out string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:565 |
-| 378 | ReadAutomationSection | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadAutomationSection(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:589 |
-| 379 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 381 | IsMofReadinessReadRequest | resolved | bool Drilling.Common.Interface.CAutomation1Comm.IsMofReadinessReadRequest(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1873 |
-| 384 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 386 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1724 |
-| 387 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 390 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 392 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1719 |
-| 393 | tokens[2].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 396 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 398 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1719 |
-| 399 | tokens[2].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 402 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 404 | body.Contains | resolved | bool string.Contains(char, System.StringComparison) |
-| 406 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1724 |
-| 407 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 410 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1719 |
-| 411 | tokens[2].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 414 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 416 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1719 |
-| 417 | tokens[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 376 | TryGetAutomationBody | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryGetAutomationBody(string, out string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:568 |
+| 381 | ReadAutomationSection | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadAutomationSection(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:592 |
+| 382 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 384 | IsMofReadinessReadRequest | resolved | bool Drilling.Common.Interface.CAutomation1Comm.IsMofReadinessReadRequest(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1885 |
+| 387 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 389 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1736 |
+| 390 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 393 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 395 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1731 |
+| 396 | tokens[2].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 399 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 401 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1731 |
+| 402 | tokens[2].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 405 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 407 | body.Contains | resolved | bool string.Contains(char, System.StringComparison) |
+| 409 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1736 |
+| 410 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 413 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1731 |
+| 414 | tokens[2].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 417 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 419 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1731 |
+| 420 | tokens[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 373 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetAutomationBody(function, out var body) |
-| 373 | if | 조건에 따라 분기합니다: if (!TryGetAutomationBody(function, out var body)) |
-| 375 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 378 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadAutomationSection(body) |
-| 378 | local-declaration | 지역 변수를 선언합니다: var section = ReadAutomationSection(body); |
-| 378 | variable-initializer | 변수의 초기값을 지정합니다: section = ReadAutomationSection(body) |
-| 379 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("VARIABLE", StringComparison.OrdinalIgnoreCase) |
-| 379 | if | 조건에 따라 분기합니다: if (section.Equals("VARIABLE", StringComparison.OrdinalIgnoreCase)) |
-| 381 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsMofReadinessReadRequest(function) |
-| 381 | return | 호출자에게 값 또는 제어를 반환합니다: return IsMofReadinessReadRequest(function); |
-| 384 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("FEEDBACK", StringComparison.OrdinalIgnoreCase) |
-| 384 | if | 조건에 따라 분기합니다: if (section.Equals("FEEDBACK", StringComparison.OrdinalIgnoreCase)) |
-| 386 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
-| 386 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
-| 386 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
-| 387 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("READ_AUX", StringComparison.OrdinalIgnoreCase) |
-| 387 | return | 호출자에게 값 또는 제어를 반환합니다: return fields.Length >= 2 && fields[1].Equals("READ_AUX", StringComparison.OrdinalIgnoreCase); |
-| 390 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("AXIS", StringComparison.OrdinalIgnoreCase) |
-| 390 | if | 조건에 따라 분기합니다: if (section.Equals("AXIS", StringComparison.OrdinalIgnoreCase)) |
-| 392 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
-| 392 | local-declaration | 지역 변수를 선언합니다: var tokens = SplitColon(body); |
-| 392 | variable-initializer | 변수의 초기값을 지정합니다: tokens = SplitColon(body) |
-| 393 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Equals("READ", StringComparison.OrdinalIgnoreCase) |
-| 393 | return | 호출자에게 값 또는 제어를 반환합니다: return tokens.Length >= 3 && tokens[2].Equals("READ", StringComparison.OrdinalIgnoreCase); |
-| 396 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("IO", StringComparison.OrdinalIgnoreCase) |
-| 396 | if | 조건에 따라 분기합니다: if (section.Equals("IO", StringComparison.OrdinalIgnoreCase)) |
-| 398 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
-| 398 | local-declaration | 지역 변수를 선언합니다: var tokens = SplitColon(body); |
-| 398 | variable-initializer | 변수의 초기값을 지정합니다: tokens = SplitColon(body) |
-| 399 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Equals("READ", StringComparison.OrdinalIgnoreCase) |
-| 399 | return | 호출자에게 값 또는 제어를 반환합니다: return tokens.Length >= 3 && tokens[2].Equals("READ", StringComparison.OrdinalIgnoreCase); |
-| 402 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("TASK", StringComparison.OrdinalIgnoreCase) |
-| 402 | if | 조건에 따라 분기합니다: if (section.Equals("TASK", StringComparison.OrdinalIgnoreCase)) |
-| 404 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: body.Contains('&#124;', StringComparison.Ordinal) |
-| 404 | if | 조건에 따라 분기합니다: if (body.Contains('&#124;', StringComparison.Ordinal)) |
-| 406 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
-| 406 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
-| 406 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
-| 407 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("LINE_STATUS", StringComparison.OrdinalIgnoreCase) |
-| 407 | return | 호출자에게 값 또는 제어를 반환합니다: return fields.Length >= 2 && fields[1].Equals("LINE_STATUS", StringComparison.OrdinalIgnoreCase); |
-| 410 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
-| 410 | local-declaration | 지역 변수를 선언합니다: var tokens = SplitColon(body); |
-| 410 | variable-initializer | 변수의 초기값을 지정합니다: tokens = SplitColon(body) |
-| 411 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Equals("LINE_STATUS", StringComparison.OrdinalIgnoreCase) |
-| 411 | return | 호출자에게 값 또는 제어를 반환합니다: return tokens.Length >= 3 && tokens[2].Equals("LINE_STATUS", StringComparison.OrdinalIgnoreCase); |
-| 414 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("SYSTEM", StringComparison.OrdinalIgnoreCase) |
-| 414 | if | 조건에 따라 분기합니다: if (section.Equals("SYSTEM", StringComparison.OrdinalIgnoreCase)) |
-| 416 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
-| 416 | local-declaration | 지역 변수를 선언합니다: var tokens = SplitColon(body); |
-| 416 | variable-initializer | 변수의 초기값을 지정합니다: tokens = SplitColon(body) |
-| 417 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[1].Equals("PROCESSOR_USAGE", StringComparison.OrdinalIgnoreCase) |
-| 417 | return | 호출자에게 값 또는 제어를 반환합니다: return tokens.Length >= 2 && tokens[1].Equals("PROCESSOR_USAGE", StringComparison.OrdinalIgnoreCase); |
-| 420 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 376 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetAutomationBody(function, out var body) |
+| 376 | if | 조건에 따라 분기합니다: if (!TryGetAutomationBody(function, out var body)) |
+| 378 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 381 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadAutomationSection(body) |
+| 381 | local-declaration | 지역 변수를 선언합니다: var section = ReadAutomationSection(body); |
+| 381 | variable-initializer | 변수의 초기값을 지정합니다: section = ReadAutomationSection(body) |
+| 382 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("VARIABLE", StringComparison.OrdinalIgnoreCase) |
+| 382 | if | 조건에 따라 분기합니다: if (section.Equals("VARIABLE", StringComparison.OrdinalIgnoreCase)) |
+| 384 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsMofReadinessReadRequest(function) |
+| 384 | return | 호출자에게 값 또는 제어를 반환합니다: return IsMofReadinessReadRequest(function); |
+| 387 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("FEEDBACK", StringComparison.OrdinalIgnoreCase) |
+| 387 | if | 조건에 따라 분기합니다: if (section.Equals("FEEDBACK", StringComparison.OrdinalIgnoreCase)) |
+| 389 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
+| 389 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
+| 389 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
+| 390 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("READ_AUX", StringComparison.OrdinalIgnoreCase) |
+| 390 | return | 호출자에게 값 또는 제어를 반환합니다: return fields.Length >= 2 && fields[1].Equals("READ_AUX", StringComparison.OrdinalIgnoreCase); |
+| 393 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("AXIS", StringComparison.OrdinalIgnoreCase) |
+| 393 | if | 조건에 따라 분기합니다: if (section.Equals("AXIS", StringComparison.OrdinalIgnoreCase)) |
+| 395 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
+| 395 | local-declaration | 지역 변수를 선언합니다: var tokens = SplitColon(body); |
+| 395 | variable-initializer | 변수의 초기값을 지정합니다: tokens = SplitColon(body) |
+| 396 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Equals("READ", StringComparison.OrdinalIgnoreCase) |
+| 396 | return | 호출자에게 값 또는 제어를 반환합니다: return tokens.Length >= 3 && tokens[2].Equals("READ", StringComparison.OrdinalIgnoreCase); |
+| 399 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("IO", StringComparison.OrdinalIgnoreCase) |
+| 399 | if | 조건에 따라 분기합니다: if (section.Equals("IO", StringComparison.OrdinalIgnoreCase)) |
+| 401 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
+| 401 | local-declaration | 지역 변수를 선언합니다: var tokens = SplitColon(body); |
+| 401 | variable-initializer | 변수의 초기값을 지정합니다: tokens = SplitColon(body) |
+| 402 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Equals("READ", StringComparison.OrdinalIgnoreCase) |
+| 402 | return | 호출자에게 값 또는 제어를 반환합니다: return tokens.Length >= 3 && tokens[2].Equals("READ", StringComparison.OrdinalIgnoreCase); |
+| 405 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("TASK", StringComparison.OrdinalIgnoreCase) |
+| 405 | if | 조건에 따라 분기합니다: if (section.Equals("TASK", StringComparison.OrdinalIgnoreCase)) |
+| 407 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: body.Contains('&#124;', StringComparison.Ordinal) |
+| 407 | if | 조건에 따라 분기합니다: if (body.Contains('&#124;', StringComparison.Ordinal)) |
+| 409 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
+| 409 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
+| 409 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
+| 410 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("LINE_STATUS", StringComparison.OrdinalIgnoreCase) |
+| 410 | return | 호출자에게 값 또는 제어를 반환합니다: return fields.Length >= 2 && fields[1].Equals("LINE_STATUS", StringComparison.OrdinalIgnoreCase); |
+| 413 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
+| 413 | local-declaration | 지역 변수를 선언합니다: var tokens = SplitColon(body); |
+| 413 | variable-initializer | 변수의 초기값을 지정합니다: tokens = SplitColon(body) |
+| 414 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Equals("LINE_STATUS", StringComparison.OrdinalIgnoreCase) |
+| 414 | return | 호출자에게 값 또는 제어를 반환합니다: return tokens.Length >= 3 && tokens[2].Equals("LINE_STATUS", StringComparison.OrdinalIgnoreCase); |
+| 417 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("SYSTEM", StringComparison.OrdinalIgnoreCase) |
+| 417 | if | 조건에 따라 분기합니다: if (section.Equals("SYSTEM", StringComparison.OrdinalIgnoreCase)) |
+| 419 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
+| 419 | local-declaration | 지역 변수를 선언합니다: var tokens = SplitColon(body); |
+| 419 | variable-initializer | 변수의 초기값을 지정합니다: tokens = SplitColon(body) |
+| 420 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[1].Equals("PROCESSOR_USAGE", StringComparison.OrdinalIgnoreCase) |
+| 420 | return | 호출자에게 값 또는 제어를 반환합니다: return tokens.Length >= 2 && tokens[1].Equals("PROCESSOR_USAGE", StringComparison.OrdinalIgnoreCase); |
+| 423 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["IsBufferedRunReadOnlyStatusRequest"]
- N0["L373 if"]
+ N0["L376 if"]
  M -->|포함| N0
- N1["L379 if"]
+ N1["L382 if"]
  M -->|포함| N1
- N2["L384 if"]
+ N2["L387 if"]
  M -->|포함| N2
- N3["L390 if"]
+ N3["L393 if"]
  M -->|포함| N3
- N4["L396 if"]
+ N4["L399 if"]
  M -->|포함| N4
- N5["L402 if"]
+ N5["L405 if"]
  M -->|포함| N5
- N6["L404 if"]
+ N6["L407 if"]
  N5 -->|포함| N6
- N7["L414 if"]
+ N7["L417 if"]
  M -->|포함| N7
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `RememberTaskStatusResponse` · L423–439
+### MethodDeclaration `RememberTaskStatusResponse` · L426–442
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:423–439](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L423-L439)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:426–442](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L426-L442)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1577,47 +1639,47 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L116-L116) | RememberTaskStatusResponse | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:322–322](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L322-L322) | RememberTaskStatusResponse | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L119-L119) | RememberTaskStatusResponse | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:325–325](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L325-L325) | RememberTaskStatusResponse | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 425 | TryReadTaskStatusRequest | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryReadTaskStatusRequest(string, out int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:514 |
-| 430 | response.StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
+| 428 | TryReadTaskStatusRequest | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryReadTaskStatusRequest(string, out int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:517 |
+| 433 | response.StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 425 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadTaskStatusRequest(function, out var taskIndex) |
-| 425 | if | 조건에 따라 분기합니다: if (!TryReadTaskStatusRequest(function, out var taskIndex)) |
-| 427 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 430 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: response.StartsWith("OK:TASK:", StringComparison.OrdinalIgnoreCase) |
-| 430 | if | 조건에 따라 분기합니다: if (!response.StartsWith("OK:TASK:", StringComparison.OrdinalIgnoreCase)) |
-| 432 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 435 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_activeBufferedRunLock) |
-| 437 | assignment | 값을 대상에 대입합니다: _lastTaskStatusResponses[taskIndex] = response |
+| 428 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryReadTaskStatusRequest(function, out var taskIndex) |
+| 428 | if | 조건에 따라 분기합니다: if (!TryReadTaskStatusRequest(function, out var taskIndex)) |
+| 430 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 433 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: response.StartsWith("OK:TASK:", StringComparison.OrdinalIgnoreCase) |
+| 433 | if | 조건에 따라 분기합니다: if (!response.StartsWith("OK:TASK:", StringComparison.OrdinalIgnoreCase)) |
+| 435 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 438 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_activeBufferedRunLock) |
+| 440 | assignment | 값을 대상에 대입합니다: _lastTaskStatusResponses[taskIndex] = response |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["RememberTaskStatusResponse"]
- N0["L425 if"]
+ N0["L428 if"]
  M -->|포함| N0
- N1["L430 if"]
+ N1["L433 if"]
  M -->|포함| N1
- N2["L435 lock"]
+ N2["L438 lock"]
  M -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CancelActiveBufferedRunIfStopCommand` · L441–447
+### MethodDeclaration `CancelActiveBufferedRunIfStopCommand` · L444–450
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:441–447](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L441-L447)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:444–450](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L444-L450)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1636,37 +1698,37 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L78-L78) | CancelActiveBufferedRunIfStopCommand | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L79-L79) | CancelActiveBufferedRunIfStopCommand | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 443 | IsBufferedRunStopCommand | resolved | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunStopCommand(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:474 |
-| 445 | CancelActiveBufferedRun | resolved | void Drilling.Common.Interface.CAutomation1Comm.CancelActiveBufferedRun() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:449 |
+| 446 | IsBufferedRunStopCommand | resolved | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunStopCommand(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:477 |
+| 448 | CancelActiveBufferedRun | resolved | void Drilling.Common.Interface.CAutomation1Comm.CancelActiveBufferedRun() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:452 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 443 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsBufferedRunStopCommand(function) |
-| 443 | if | 조건에 따라 분기합니다: if (IsBufferedRunStopCommand(function)) |
-| 445 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelActiveBufferedRun() |
+| 446 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsBufferedRunStopCommand(function) |
+| 446 | if | 조건에 따라 분기합니다: if (IsBufferedRunStopCommand(function)) |
+| 448 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CancelActiveBufferedRun() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["CancelActiveBufferedRunIfStopCommand"]
- N0["L443 if"]
+ N0["L446 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CancelActiveBufferedRun` · L449–455
+### MethodDeclaration `CancelActiveBufferedRun` · L452–458
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:449–455](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L449-L455)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:452–458](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L452-L458)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1679,36 +1741,36 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L58-L58) | CancelActiveBufferedRun | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:445–445](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L445-L445) | CancelActiveBufferedRun | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L59-L59) | CancelActiveBufferedRun | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L448-L448) | CancelActiveBufferedRun | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 453 | .Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
+| 456 | .Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 451 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_activeBufferedRunLock) |
-| 453 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Cancel() |
+| 454 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_activeBufferedRunLock) |
+| 456 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Cancel() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["CancelActiveBufferedRun"]
- N0["L451 lock"]
+ N0["L454 lock"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `IsBufferedRunCommand` · L457–472
+### MethodDeclaration `IsBufferedRunCommand` · L460–475
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:457–472](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L457-L472)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:460–475](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L460-L475)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1727,55 +1789,55 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L100-L100) | IsBufferedRunCommand | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L103-L103) | IsBufferedRunCommand | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 459 | TryGetAutomationBody | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryGetAutomationBody(string, out string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:565 |
-| 464 | ReadAutomationSection | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadAutomationSection(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:589 |
-| 465 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 470 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1724 |
-| 471 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 471 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 462 | TryGetAutomationBody | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryGetAutomationBody(string, out string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:568 |
+| 467 | ReadAutomationSection | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadAutomationSection(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:592 |
+| 468 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 473 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1736 |
+| 474 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 474 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 459 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetAutomationBody(function, out var body) |
-| 459 | if | 조건에 따라 분기합니다: if (!TryGetAutomationBody(function, out var body)) |
-| 461 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 464 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadAutomationSection(body) |
-| 464 | local-declaration | 지역 변수를 선언합니다: var section = ReadAutomationSection(body); |
-| 464 | variable-initializer | 변수의 초기값을 지정합니다: section = ReadAutomationSection(body) |
-| 465 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("SCRIPT", StringComparison.OrdinalIgnoreCase) |
-| 465 | if | 조건에 따라 분기합니다: if (!section.Equals("SCRIPT", StringComparison.OrdinalIgnoreCase)) |
-| 467 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 470 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
-| 470 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
-| 470 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
-| 471 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("BUFFERED_RUN", StringComparison.OrdinalIgnoreCase) |
-| 471 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("BUFFERED_RUN_GROUP", StringComparison.OrdinalIgnoreCase) |
-| 471 | return | 호출자에게 값 또는 제어를 반환합니다: return fields.Length >= 2 && (fields[1].Equals("BUFFERED_RUN", StringComparison.OrdinalIgnoreCase) &#124;&#124; fields[1].Equals("BUFFERED_RUN_GROUP", StringComparison.OrdinalIgnoreCase)); |
+| 462 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetAutomationBody(function, out var body) |
+| 462 | if | 조건에 따라 분기합니다: if (!TryGetAutomationBody(function, out var body)) |
+| 464 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 467 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadAutomationSection(body) |
+| 467 | local-declaration | 지역 변수를 선언합니다: var section = ReadAutomationSection(body); |
+| 467 | variable-initializer | 변수의 초기값을 지정합니다: section = ReadAutomationSection(body) |
+| 468 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("SCRIPT", StringComparison.OrdinalIgnoreCase) |
+| 468 | if | 조건에 따라 분기합니다: if (!section.Equals("SCRIPT", StringComparison.OrdinalIgnoreCase)) |
+| 470 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 473 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
+| 473 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
+| 473 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
+| 474 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("BUFFERED_RUN", StringComparison.OrdinalIgnoreCase) |
+| 474 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("BUFFERED_RUN_GROUP", StringComparison.OrdinalIgnoreCase) |
+| 474 | return | 호출자에게 값 또는 제어를 반환합니다: return fields.Length >= 2 && (fields[1].Equals("BUFFERED_RUN", StringComparison.OrdinalIgnoreCase) &#124;&#124; fields[1].Equals("BUFFERED_RUN_GROUP", StringComparison.OrdinalIgnoreCase)); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["IsBufferedRunCommand"]
- N0["L459 if"]
+ N0["L462 if"]
  M -->|포함| N0
- N1["L465 if"]
+ N1["L468 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `IsBufferedRunStopCommand` · L474–500
+### MethodDeclaration `IsBufferedRunStopCommand` · L477–503
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:474–500](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L474-L500)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:477–503](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L477-L503)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1794,73 +1856,73 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:443–443](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L443-L443) | IsBufferedRunStopCommand | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:446–446](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L446-L446) | IsBufferedRunStopCommand | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 476 | TryGetAutomationBody | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryGetAutomationBody(string, out string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:565 |
-| 481 | ReadAutomationSection | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadAutomationSection(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:589 |
-| 482 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 484 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1724 |
-| 485 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 488 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 490 | IsTaskStopCommand | resolved | bool Drilling.Common.Interface.CAutomation1Comm.IsTaskStopCommand(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:502 |
-| 493 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 495 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1719 |
-| 496 | tokens[2].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 479 | TryGetAutomationBody | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryGetAutomationBody(string, out string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:568 |
+| 484 | ReadAutomationSection | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadAutomationSection(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:592 |
+| 485 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 487 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1736 |
+| 488 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 491 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 493 | IsTaskStopCommand | resolved | bool Drilling.Common.Interface.CAutomation1Comm.IsTaskStopCommand(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:505 |
+| 496 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 498 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1731 |
+| 499 | tokens[2].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 476 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetAutomationBody(function, out var body) |
-| 476 | if | 조건에 따라 분기합니다: if (!TryGetAutomationBody(function, out var body)) |
-| 478 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 481 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadAutomationSection(body) |
-| 481 | local-declaration | 지역 변수를 선언합니다: var section = ReadAutomationSection(body); |
-| 481 | variable-initializer | 변수의 초기값을 지정합니다: section = ReadAutomationSection(body) |
-| 482 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("SCRIPT", StringComparison.OrdinalIgnoreCase) |
-| 482 | if | 조건에 따라 분기합니다: if (section.Equals("SCRIPT", StringComparison.OrdinalIgnoreCase)) |
-| 484 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
-| 484 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
-| 484 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
-| 485 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("STOP", StringComparison.OrdinalIgnoreCase) |
-| 485 | return | 호출자에게 값 또는 제어를 반환합니다: return fields.Length >= 2 && fields[1].Equals("STOP", StringComparison.OrdinalIgnoreCase); |
-| 488 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("TASK", StringComparison.OrdinalIgnoreCase) |
-| 488 | if | 조건에 따라 분기합니다: if (section.Equals("TASK", StringComparison.OrdinalIgnoreCase)) |
-| 490 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsTaskStopCommand(body) |
-| 490 | return | 호출자에게 값 또는 제어를 반환합니다: return IsTaskStopCommand(body); |
-| 493 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("AXIS", StringComparison.OrdinalIgnoreCase) |
-| 493 | if | 조건에 따라 분기합니다: if (section.Equals("AXIS", StringComparison.OrdinalIgnoreCase)) |
-| 495 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
-| 495 | local-declaration | 지역 변수를 선언합니다: var tokens = SplitColon(body); |
-| 495 | variable-initializer | 변수의 초기값을 지정합니다: tokens = SplitColon(body) |
-| 496 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Equals("STOP", StringComparison.OrdinalIgnoreCase) |
-| 496 | return | 호출자에게 값 또는 제어를 반환합니다: return tokens.Length >= 3 && tokens[2].Equals("STOP", StringComparison.OrdinalIgnoreCase); |
-| 499 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 479 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetAutomationBody(function, out var body) |
+| 479 | if | 조건에 따라 분기합니다: if (!TryGetAutomationBody(function, out var body)) |
+| 481 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 484 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadAutomationSection(body) |
+| 484 | local-declaration | 지역 변수를 선언합니다: var section = ReadAutomationSection(body); |
+| 484 | variable-initializer | 변수의 초기값을 지정합니다: section = ReadAutomationSection(body) |
+| 485 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("SCRIPT", StringComparison.OrdinalIgnoreCase) |
+| 485 | if | 조건에 따라 분기합니다: if (section.Equals("SCRIPT", StringComparison.OrdinalIgnoreCase)) |
+| 487 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
+| 487 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
+| 487 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
+| 488 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("STOP", StringComparison.OrdinalIgnoreCase) |
+| 488 | return | 호출자에게 값 또는 제어를 반환합니다: return fields.Length >= 2 && fields[1].Equals("STOP", StringComparison.OrdinalIgnoreCase); |
+| 491 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("TASK", StringComparison.OrdinalIgnoreCase) |
+| 491 | if | 조건에 따라 분기합니다: if (section.Equals("TASK", StringComparison.OrdinalIgnoreCase)) |
+| 493 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsTaskStopCommand(body) |
+| 493 | return | 호출자에게 값 또는 제어를 반환합니다: return IsTaskStopCommand(body); |
+| 496 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("AXIS", StringComparison.OrdinalIgnoreCase) |
+| 496 | if | 조건에 따라 분기합니다: if (section.Equals("AXIS", StringComparison.OrdinalIgnoreCase)) |
+| 498 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
+| 498 | local-declaration | 지역 변수를 선언합니다: var tokens = SplitColon(body); |
+| 498 | variable-initializer | 변수의 초기값을 지정합니다: tokens = SplitColon(body) |
+| 499 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Equals("STOP", StringComparison.OrdinalIgnoreCase) |
+| 499 | return | 호출자에게 값 또는 제어를 반환합니다: return tokens.Length >= 3 && tokens[2].Equals("STOP", StringComparison.OrdinalIgnoreCase); |
+| 502 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["IsBufferedRunStopCommand"]
- N0["L476 if"]
+ N0["L479 if"]
  M -->|포함| N0
- N1["L482 if"]
+ N1["L485 if"]
  M -->|포함| N1
- N2["L488 if"]
+ N2["L491 if"]
  M -->|포함| N2
- N3["L493 if"]
+ N3["L496 if"]
  M -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `IsTaskStopCommand` · L502–512
+### MethodDeclaration `IsTaskStopCommand` · L505–515
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:502–512](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L502-L512)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:505–515](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L505-L515)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1879,49 +1941,49 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:490–490](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L490-L490) | IsTaskStopCommand | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:493–493](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L493-L493) | IsTaskStopCommand | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 504 | body.Contains | resolved | bool string.Contains(char, System.StringComparison) |
-| 506 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1724 |
-| 507 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 510 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1719 |
-| 511 | tokens[2].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 507 | body.Contains | resolved | bool string.Contains(char, System.StringComparison) |
+| 509 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1736 |
+| 510 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 513 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1731 |
+| 514 | tokens[2].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 504 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: body.Contains('&#124;', StringComparison.Ordinal) |
-| 504 | if | 조건에 따라 분기합니다: if (body.Contains('&#124;', StringComparison.Ordinal)) |
-| 506 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
-| 506 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
-| 506 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
-| 507 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("STOP", StringComparison.OrdinalIgnoreCase) |
-| 507 | return | 호출자에게 값 또는 제어를 반환합니다: return fields.Length >= 2 && fields[1].Equals("STOP", StringComparison.OrdinalIgnoreCase); |
-| 510 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
-| 510 | local-declaration | 지역 변수를 선언합니다: var tokens = SplitColon(body); |
-| 510 | variable-initializer | 변수의 초기값을 지정합니다: tokens = SplitColon(body) |
-| 511 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Equals("STOP", StringComparison.OrdinalIgnoreCase) |
-| 511 | return | 호출자에게 값 또는 제어를 반환합니다: return tokens.Length >= 3 && tokens[2].Equals("STOP", StringComparison.OrdinalIgnoreCase); |
+| 507 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: body.Contains('&#124;', StringComparison.Ordinal) |
+| 507 | if | 조건에 따라 분기합니다: if (body.Contains('&#124;', StringComparison.Ordinal)) |
+| 509 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
+| 509 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
+| 509 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
+| 510 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("STOP", StringComparison.OrdinalIgnoreCase) |
+| 510 | return | 호출자에게 값 또는 제어를 반환합니다: return fields.Length >= 2 && fields[1].Equals("STOP", StringComparison.OrdinalIgnoreCase); |
+| 513 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
+| 513 | local-declaration | 지역 변수를 선언합니다: var tokens = SplitColon(body); |
+| 513 | variable-initializer | 변수의 초기값을 지정합니다: tokens = SplitColon(body) |
+| 514 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Equals("STOP", StringComparison.OrdinalIgnoreCase) |
+| 514 | return | 호출자에게 값 또는 제어를 반환합니다: return tokens.Length >= 3 && tokens[2].Equals("STOP", StringComparison.OrdinalIgnoreCase); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["IsTaskStopCommand"]
- N0["L504 if"]
+ N0["L507 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `TryReadTaskStatusRequest` · L514–563
+### MethodDeclaration `TryReadTaskStatusRequest` · L517–566
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:514–563](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L514-L563)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:517–566](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L517-L566)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1941,108 +2003,108 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L163-L163) | TryReadTaskStatusRequest | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L260-L260) | TryReadTaskStatusRequest | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:425–425](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L425-L425) | TryReadTaskStatusRequest | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L166-L166) | TryReadTaskStatusRequest | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L263-L263) | TryReadTaskStatusRequest | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:428–428](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L428-L428) | TryReadTaskStatusRequest | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 517 | TryGetAutomationBody | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryGetAutomationBody(string, out string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:565 |
-| 524 | ReadAutomationSection | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadAutomationSection(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:589 |
-| 525 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 527 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1724 |
-| 528 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 530 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1734 |
-| 535 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 537 | body.Contains | resolved | bool string.Contains(char, System.StringComparison) |
-| 539 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1724 |
-| 540 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 542 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1734 |
-| 548 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1719 |
-| 549 | tokens[2].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 551 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(string, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1729 |
+| 520 | TryGetAutomationBody | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryGetAutomationBody(string, out string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:568 |
+| 527 | ReadAutomationSection | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadAutomationSection(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:592 |
+| 528 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 530 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1736 |
+| 531 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 533 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1746 |
+| 538 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 540 | body.Contains | resolved | bool string.Contains(char, System.StringComparison) |
+| 542 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1736 |
+| 543 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 545 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1746 |
+| 551 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1731 |
+| 552 | tokens[2].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 554 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(string, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1741 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 516 | assignment | 값을 대상에 대입합니다: taskIndex = DefaultTaskIndex |
-| 517 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetAutomationBody(function, out var body) |
-| 517 | if | 조건에 따라 분기합니다: if (!TryGetAutomationBody(function, out var body)) |
-| 519 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 522 | try | 예외 처리 범위입니다: try |
-| 524 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadAutomationSection(body) |
-| 524 | local-declaration | 지역 변수를 선언합니다: var section = ReadAutomationSection(body); |
-| 524 | variable-initializer | 변수의 초기값을 지정합니다: section = ReadAutomationSection(body) |
-| 525 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("SCRIPT", StringComparison.OrdinalIgnoreCase) |
-| 525 | if | 조건에 따라 분기합니다: if (section.Equals("SCRIPT", StringComparison.OrdinalIgnoreCase)) |
-| 527 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
-| 527 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
-| 527 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
-| 528 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("STATUS", StringComparison.OrdinalIgnoreCase) |
-| 528 | if | 조건에 따라 분기합니다: if (fields.Length >= 2 && fields[1].Equals("STATUS", StringComparison.OrdinalIgnoreCase)) |
-| 530 | assignment | 값을 대상에 대입합니다: taskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
-| 530 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
-| 531 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
-| 535 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("TASK", StringComparison.OrdinalIgnoreCase) |
-| 535 | if | 조건에 따라 분기합니다: if (section.Equals("TASK", StringComparison.OrdinalIgnoreCase)) |
-| 537 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: body.Contains('&#124;', StringComparison.Ordinal) |
-| 537 | if | 조건에 따라 분기합니다: if (body.Contains('&#124;', StringComparison.Ordinal)) |
-| 539 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
-| 539 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
-| 539 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
-| 540 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("STATUS", StringComparison.OrdinalIgnoreCase) |
-| 540 | if | 조건에 따라 분기합니다: if (fields.Length >= 2 && fields[1].Equals("STATUS", StringComparison.OrdinalIgnoreCase)) |
-| 542 | assignment | 값을 대상에 대입합니다: taskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
-| 542 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
-| 543 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
-| 546 | else | 앞 조건이 거짓인 경로입니다: else |
-| 548 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
-| 548 | local-declaration | 지역 변수를 선언합니다: var tokens = SplitColon(body); |
-| 548 | variable-initializer | 변수의 초기값을 지정합니다: tokens = SplitColon(body) |
-| 549 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Equals("STATUS", StringComparison.OrdinalIgnoreCase) |
-| 549 | if | 조건에 따라 분기합니다: if (tokens.Length >= 3 && tokens[2].Equals("STATUS", StringComparison.OrdinalIgnoreCase)) |
-| 551 | assignment | 값을 대상에 대입합니다: taskIndex = ReadInt(tokens[1], "TASK") |
-| 551 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(tokens[1], "TASK") |
-| 552 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
-| 557 | catch | 지정 예외를 처리합니다: catch (InvalidOperationException) |
-| 559 | assignment | 값을 대상에 대입합니다: taskIndex = DefaultTaskIndex |
-| 562 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 519 | assignment | 값을 대상에 대입합니다: taskIndex = DefaultTaskIndex |
+| 520 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetAutomationBody(function, out var body) |
+| 520 | if | 조건에 따라 분기합니다: if (!TryGetAutomationBody(function, out var body)) |
+| 522 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 525 | try | 예외 처리 범위입니다: try |
+| 527 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadAutomationSection(body) |
+| 527 | local-declaration | 지역 변수를 선언합니다: var section = ReadAutomationSection(body); |
+| 527 | variable-initializer | 변수의 초기값을 지정합니다: section = ReadAutomationSection(body) |
+| 528 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("SCRIPT", StringComparison.OrdinalIgnoreCase) |
+| 528 | if | 조건에 따라 분기합니다: if (section.Equals("SCRIPT", StringComparison.OrdinalIgnoreCase)) |
+| 530 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
+| 530 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
+| 530 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
+| 531 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("STATUS", StringComparison.OrdinalIgnoreCase) |
+| 531 | if | 조건에 따라 분기합니다: if (fields.Length >= 2 && fields[1].Equals("STATUS", StringComparison.OrdinalIgnoreCase)) |
+| 533 | assignment | 값을 대상에 대입합니다: taskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
+| 533 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
+| 534 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 538 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("TASK", StringComparison.OrdinalIgnoreCase) |
+| 538 | if | 조건에 따라 분기합니다: if (section.Equals("TASK", StringComparison.OrdinalIgnoreCase)) |
+| 540 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: body.Contains('&#124;', StringComparison.Ordinal) |
+| 540 | if | 조건에 따라 분기합니다: if (body.Contains('&#124;', StringComparison.Ordinal)) |
+| 542 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
+| 542 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
+| 542 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
+| 543 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("STATUS", StringComparison.OrdinalIgnoreCase) |
+| 543 | if | 조건에 따라 분기합니다: if (fields.Length >= 2 && fields[1].Equals("STATUS", StringComparison.OrdinalIgnoreCase)) |
+| 545 | assignment | 값을 대상에 대입합니다: taskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
+| 545 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
+| 546 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 549 | else | 앞 조건이 거짓인 경로입니다: else |
+| 551 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
+| 551 | local-declaration | 지역 변수를 선언합니다: var tokens = SplitColon(body); |
+| 551 | variable-initializer | 변수의 초기값을 지정합니다: tokens = SplitColon(body) |
+| 552 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Equals("STATUS", StringComparison.OrdinalIgnoreCase) |
+| 552 | if | 조건에 따라 분기합니다: if (tokens.Length >= 3 && tokens[2].Equals("STATUS", StringComparison.OrdinalIgnoreCase)) |
+| 554 | assignment | 값을 대상에 대입합니다: taskIndex = ReadInt(tokens[1], "TASK") |
+| 554 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(tokens[1], "TASK") |
+| 555 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 560 | catch | 지정 예외를 처리합니다: catch (InvalidOperationException) |
+| 562 | assignment | 값을 대상에 대입합니다: taskIndex = DefaultTaskIndex |
+| 565 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["TryReadTaskStatusRequest"]
- N0["L517 if"]
+ N0["L520 if"]
  M -->|포함| N0
- N1["L522 try"]
+ N1["L525 try"]
  M -->|포함| N1
- N2["L525 if"]
+ N2["L528 if"]
  N1 -->|포함| N2
- N3["L528 if"]
+ N3["L531 if"]
  N2 -->|포함| N3
- N4["L535 if"]
+ N4["L538 if"]
  N1 -->|포함| N4
- N5["L537 if"]
+ N5["L540 if"]
  N4 -->|포함| N5
- N6["L540 if"]
+ N6["L543 if"]
  N5 -->|포함| N6
- N7["L546 else"]
+ N7["L549 else"]
  N5 -->|포함| N7
- N8["L549 if"]
+ N8["L552 if"]
  N7 -->|포함| N8
- N9["L557 catch"]
+ N9["L560 catch"]
  N1 -->|포함| N9
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `TryGetAutomationBody` · L565–587
+### MethodDeclaration `TryGetAutomationBody` · L568–590
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:565–587](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L565-L587)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:568–590](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L568-L590)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2062,64 +2124,64 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L216-L216) | TryGetAutomationBody | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:373–373](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L373-L373) | TryGetAutomationBody | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L459-L459) | TryGetAutomationBody | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:476–476](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L476-L476) | TryGetAutomationBody | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:517–517](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L517-L517) | TryGetAutomationBody | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1875–1875](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1875-L1875) | TryGetAutomationBody | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L219-L219) | TryGetAutomationBody | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:376–376](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L376-L376) | TryGetAutomationBody | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:462–462](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L462-L462) | TryGetAutomationBody | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:479–479](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L479-L479) | TryGetAutomationBody | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:520–520](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L520-L520) | TryGetAutomationBody | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1887–1887](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1887-L1887) | TryGetAutomationBody | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 568 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 573 | function.Trim | resolved | string string.Trim() |
-| 574 | command.StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
-| 574 | command.StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
-| 579 | command.IndexOf | resolved | int string.IndexOf(char, System.StringComparison) |
+| 571 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 576 | function.Trim | resolved | string string.Trim() |
+| 577 | command.StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
+| 577 | command.StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
+| 582 | command.IndexOf | resolved | int string.IndexOf(char, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 567 | assignment | 값을 대상에 대입합니다: body = "" |
-| 568 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(function) |
-| 568 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(function)) |
-| 570 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 573 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: function.Trim() |
-| 573 | local-declaration | 지역 변수를 선언합니다: var command = function.Trim(); |
-| 573 | variable-initializer | 변수의 초기값을 지정합니다: command = function.Trim() |
-| 574 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.StartsWith("AUTOMATION1:", StringComparison.OrdinalIgnoreCase) |
-| 574 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.StartsWith("A1:", StringComparison.OrdinalIgnoreCase) |
-| 574 | if | 조건에 따라 분기합니다: if (!command.StartsWith("AUTOMATION1:", StringComparison.OrdinalIgnoreCase) && !command.StartsWith("A1:", StringComparison.OrdinalIgnoreCase)) |
-| 576 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 579 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.IndexOf(':', StringComparison.Ordinal) |
-| 579 | local-declaration | 지역 변수를 선언합니다: var prefixEnd = command.IndexOf(':', StringComparison.Ordinal); |
-| 579 | variable-initializer | 변수의 초기값을 지정합니다: prefixEnd = command.IndexOf(':', StringComparison.Ordinal) |
-| 580 | if | 조건에 따라 분기합니다: if (prefixEnd < 0 &#124;&#124; prefixEnd + 1 >= command.Length) |
-| 582 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 585 | assignment | 값을 대상에 대입합니다: body = command[(prefixEnd + 1)..] |
-| 586 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 570 | assignment | 값을 대상에 대입합니다: body = "" |
+| 571 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(function) |
+| 571 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(function)) |
+| 573 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 576 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: function.Trim() |
+| 576 | local-declaration | 지역 변수를 선언합니다: var command = function.Trim(); |
+| 576 | variable-initializer | 변수의 초기값을 지정합니다: command = function.Trim() |
+| 577 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.StartsWith("AUTOMATION1:", StringComparison.OrdinalIgnoreCase) |
+| 577 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.StartsWith("A1:", StringComparison.OrdinalIgnoreCase) |
+| 577 | if | 조건에 따라 분기합니다: if (!command.StartsWith("AUTOMATION1:", StringComparison.OrdinalIgnoreCase) && !command.StartsWith("A1:", StringComparison.OrdinalIgnoreCase)) |
+| 579 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 582 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.IndexOf(':', StringComparison.Ordinal) |
+| 582 | local-declaration | 지역 변수를 선언합니다: var prefixEnd = command.IndexOf(':', StringComparison.Ordinal); |
+| 582 | variable-initializer | 변수의 초기값을 지정합니다: prefixEnd = command.IndexOf(':', StringComparison.Ordinal) |
+| 583 | if | 조건에 따라 분기합니다: if (prefixEnd < 0 &#124;&#124; prefixEnd + 1 >= command.Length) |
+| 585 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 588 | assignment | 값을 대상에 대입합니다: body = command[(prefixEnd + 1)..] |
+| 589 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["TryGetAutomationBody"]
- N0["L568 if"]
+ N0["L571 if"]
  M -->|포함| N0
- N1["L574 if"]
+ N1["L577 if"]
  M -->|포함| N1
- N2["L580 if"]
+ N2["L583 if"]
  M -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadAutomationSection` · L589–593
+### MethodDeclaration `ReadAutomationSection` · L592–596
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:589–593](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L589-L593)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:592–596](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L592-L596)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2138,105 +2200,120 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:378–378](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L378-L378) | ReadAutomationSection | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:464–464](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L464-L464) | ReadAutomationSection | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:481–481](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L481-L481) | ReadAutomationSection | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:524–524](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L524-L524) | ReadAutomationSection | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:381–381](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L381-L381) | ReadAutomationSection | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:467–467](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L467-L467) | ReadAutomationSection | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:484–484](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L484-L484) | ReadAutomationSection | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:527–527](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L527-L527) | ReadAutomationSection | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 591 | body.IndexOfAny | resolved | int string.IndexOfAny(char[]) |
+| 594 | body.IndexOfAny | resolved | int string.IndexOfAny(char[]) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 591 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: body.IndexOfAny([':', '&#124;']) |
-| 591 | local-declaration | 지역 변수를 선언합니다: var sectionEnd = body.IndexOfAny([':', '&#124;']); |
-| 591 | variable-initializer | 변수의 초기값을 지정합니다: sectionEnd = body.IndexOfAny([':', '&#124;']) |
-| 592 | conditional-expression | 조건에 따라 결과식을 선택합니다: sectionEnd >= 0 ? body[..sectionEnd] : body |
-| 592 | return | 호출자에게 값 또는 제어를 반환합니다: return sectionEnd >= 0 ? body[..sectionEnd] : body; |
+| 594 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: body.IndexOfAny([':', '&#124;']) |
+| 594 | local-declaration | 지역 변수를 선언합니다: var sectionEnd = body.IndexOfAny([':', '&#124;']); |
+| 594 | variable-initializer | 변수의 초기값을 지정합니다: sectionEnd = body.IndexOfAny([':', '&#124;']) |
+| 595 | conditional-expression | 조건에 따라 결과식을 선택합니다: sectionEnd >= 0 ? body[..sectionEnd] : body |
+| 595 | return | 호출자에게 값 또는 제어를 반환합니다: return sectionEnd >= 0 ? body[..sectionEnd] : body; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ConnectLocked` · L595–622
+### MethodDeclaration `ConnectLocked` · L598–634
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:595–622](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L595-L622)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:598–634](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L598-L634)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
-| 서명 | void Drilling.Common.Interface.CAutomation1Comm.ConnectLocked() |
+| 서명 | bool Drilling.Common.Interface.CAutomation1Comm.ConnectLocked() |
 | 접근/수식자 | Private / private |
-| 반환/값 타입 | void |
+| 반환/값 타입 | bool |
 | 소속 타입 | source:Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:232:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L37-L37) | ConnectLocked | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L95-L95) | ConnectLocked | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L94-L94) | ConnectLocked | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 597 | CloseController | resolved | void Drilling.Common.Interface.CAutomation1Comm.CloseController() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1689 |
-| 598 | Math.Max | resolved | int System.Math.Max(int, int) |
-| 604 | ConnectController | resolved | Controller Drilling.Common.Interface.CAutomation1Comm.ConnectController() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:624 |
-| 607 | _controller.Start | unresolved | None |
-| 611 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
-| 617 | CloseController | resolved | void Drilling.Common.Interface.CAutomation1Comm.CloseController() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1689 |
-| 621 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?, System.Exception?) |
+| 600 | CloseController | resolved | void Drilling.Common.Interface.CAutomation1Comm.CloseController() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1701 |
+| 601 | Math.Max | resolved | int System.Math.Max(int, int) |
+| 607 | ConnectController | resolved | Controller Drilling.Common.Interface.CAutomation1Comm.ConnectController() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:636 |
+| 610 | _controller.Start | unresolved | None |
+| 614 | .Invoke | candidate | OverloadResolutionFailure |
+| 614 | _controller.Runtime.Axes.Select(axis => axis.AxisName).ToArray | unresolved | None |
+| 614 | _controller.Runtime.Axes.Select | unresolved | None |
+| 617 | CloseController | resolved | void Drilling.Common.Interface.CAutomation1Comm.CloseController() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1701 |
+| 618 | SetError | candidate | OverloadResolutionFailure |
+| 623 | SetState | resolved | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) · Drilling.Common/Interface/CComm.cs:114 |
+| 629 | CloseController | resolved | void Drilling.Common.Interface.CAutomation1Comm.CloseController() · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1701 |
+| 633 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?, System.Exception?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 597 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseController() |
-| 598 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, Option.RetryCount) |
-| 598 | local-declaration | 지역 변수를 선언합니다: var retryCount = Math.Max(1, Option.RetryCount); |
-| 598 | variable-initializer | 변수의 초기값을 지정합니다: retryCount = Math.Max(1, Option.RetryCount) |
-| 599 | local-declaration | 지역 변수를 선언합니다: Exception? lastException = null; |
-| 599 | variable-initializer | 변수의 초기값을 지정합니다: lastException = null |
-| 600 | variable-initializer | 변수의 초기값을 지정합니다: tryNo = 0 |
-| 600 | for | 초기화·조건·증감이 있는 반복입니다: for (var tryNo = 0; tryNo < retryCount; tryNo++) |
-| 602 | try | 예외 처리 범위입니다: try |
-| 604 | assignment | 값을 대상에 대입합니다: _controller = ConnectController() |
-| 604 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConnectController() |
-| 605 | if | 조건에 따라 분기합니다: if (!_controller.IsRunning) |
-| 607 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _controller.Start() |
-| 610 | assignment | 값을 대상에 대입합니다: LastError = "" |
-| 611 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
-| 612 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 614 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
-| 616 | assignment | 값을 대상에 대입합니다: lastException = ex |
+| 600 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseController() |
+| 601 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, Option.RetryCount) |
+| 601 | local-declaration | 지역 변수를 선언합니다: var retryCount = Math.Max(1, Option.RetryCount); |
+| 601 | variable-initializer | 변수의 초기값을 지정합니다: retryCount = Math.Max(1, Option.RetryCount) |
+| 602 | local-declaration | 지역 변수를 선언합니다: Exception? lastException = null; |
+| 602 | variable-initializer | 변수의 초기값을 지정합니다: lastException = null |
+| 603 | variable-initializer | 변수의 초기값을 지정합니다: tryNo = 0 |
+| 603 | for | 초기화·조건·증감이 있는 반복입니다: for (var tryNo = 0; tryNo < retryCount; tryNo++) |
+| 605 | try | 예외 처리 범위입니다: try |
+| 607 | assignment | 값을 대상에 대입합니다: _controller = ConnectController() |
+| 607 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConnectController() |
+| 608 | if | 조건에 따라 분기합니다: if (!_controller.IsRunning) |
+| 610 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _controller.Start() |
+| 614 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(Data.Number, _controller.Runtime.Axes.Select(axis => axis.AxisName).ToArray()) |
+| 614 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _controller.Runtime.Axes.Select(axis => axis.AxisName).ToArray() |
+| 614 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _controller.Runtime.Axes.Select(axis => axis.AxisName) |
+| 614 | local-declaration | 지역 변수를 선언합니다: var mismatch = AxisValidator?.Invoke(Data.Number, _controller.Runtime.Axes.Select(axis => axis.AxisName).ToArray()); |
+| 614 | variable-initializer | 변수의 초기값을 지정합니다: mismatch = AxisValidator?.Invoke(Data.Number, _controller.Runtime.Axes.Select(axis => axis.AxisName).ToArray()) |
+| 615 | if | 조건에 따라 분기합니다: if (mismatch is not null) |
 | 617 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseController() |
-| 621 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 connection failed. Endpoint={Option.Endpoint}", lastException) |
-| 621 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 connection failed. Endpoint={Option.Endpoint}", lastException); |
+| 618 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetError(mismatch) |
+| 619 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 622 | assignment | 값을 대상에 대입합니다: LastError = "" |
+| 623 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetState(EN_COMM_STATE.Online) |
+| 624 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 626 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
+| 628 | assignment | 값을 대상에 대입합니다: lastException = ex |
+| 629 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CloseController() |
+| 633 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 connection failed. Endpoint={Option.Endpoint}", lastException) |
+| 633 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 connection failed. Endpoint={Option.Endpoint}", lastException); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ConnectLocked"]
- N0["L600 for"]
+ N0["L603 for"]
  M -->|포함| N0
- N1["L602 try"]
+ N1["L605 try"]
  N0 -->|포함| N1
- N2["L605 if"]
+ N2["L608 if"]
  N1 -->|포함| N2
- N3["L614 catch"]
+ N3["L615 if"]
  N1 -->|포함| N3
+ N4["L626 catch"]
+ N1 -->|포함| N4
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ConnectController` · L624–637
+### MethodDeclaration `ConnectController` · L636–649
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:624–637](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L624-L637)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:636–649](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L636-L649)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2249,51 +2326,51 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:604–604](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L604-L604) | ConnectController | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:607–607](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L607-L607) | ConnectController | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 626 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 626 | Option.RemoteAddress.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 626 | Option.RemoteAddress.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 628 | Controller.Connect | unresolved | None |
-| 633 | Controller.Connect | unresolved | None |
-| 636 | Controller.Connect | unresolved | None |
+| 638 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 638 | Option.RemoteAddress.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 638 | Option.RemoteAddress.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 640 | Controller.Connect | unresolved | None |
+| 645 | Controller.Connect | unresolved | None |
+| 648 | Controller.Connect | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 626 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(Option.RemoteAddress) |
-| 626 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Option.RemoteAddress.Equals("LOCAL", StringComparison.OrdinalIgnoreCase) |
-| 626 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Option.RemoteAddress.Equals("DEFAULT", StringComparison.OrdinalIgnoreCase) |
-| 626 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(Option.RemoteAddress) &#124;&#124; Option.RemoteAddress.Equals("LOCAL", StringComparison.OrdinalIgnoreCase) &#124;&#124; Option.RemoteAddress.Equals("DEFAULT", StringComparison.OrdinalIgnoreCase)) |
-| 628 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Controller.Connect() |
-| 628 | return | 호출자에게 값 또는 제어를 반환합니다: return Controller.Connect(); |
-| 631 | if | 조건에 따라 분기합니다: if (Option.Port <= 0) |
-| 633 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Controller.Connect(Option.RemoteAddress) |
-| 633 | return | 호출자에게 값 또는 제어를 반환합니다: return Controller.Connect(Option.RemoteAddress); |
-| 636 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Controller.Connect(Option.RemoteAddress, Option.Port) |
-| 636 | return | 호출자에게 값 또는 제어를 반환합니다: return Controller.Connect(Option.RemoteAddress, Option.Port); |
+| 638 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(Option.RemoteAddress) |
+| 638 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Option.RemoteAddress.Equals("LOCAL", StringComparison.OrdinalIgnoreCase) |
+| 638 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Option.RemoteAddress.Equals("DEFAULT", StringComparison.OrdinalIgnoreCase) |
+| 638 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(Option.RemoteAddress) &#124;&#124; Option.RemoteAddress.Equals("LOCAL", StringComparison.OrdinalIgnoreCase) &#124;&#124; Option.RemoteAddress.Equals("DEFAULT", StringComparison.OrdinalIgnoreCase)) |
+| 640 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Controller.Connect() |
+| 640 | return | 호출자에게 값 또는 제어를 반환합니다: return Controller.Connect(); |
+| 643 | if | 조건에 따라 분기합니다: if (Option.Port <= 0) |
+| 645 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Controller.Connect(Option.RemoteAddress) |
+| 645 | return | 호출자에게 값 또는 제어를 반환합니다: return Controller.Connect(Option.RemoteAddress); |
+| 648 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Controller.Connect(Option.RemoteAddress, Option.Port) |
+| 648 | return | 호출자에게 값 또는 제어를 반환합니다: return Controller.Connect(Option.RemoteAddress, Option.Port); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ConnectController"]
- N0["L626 if"]
+ N0["L638 if"]
  M -->|포함| N0
- N1["L631 if"]
+ N1["L643 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteAutomation1Function` · L639–674
+### MethodDeclaration `ExecuteAutomation1Function` · L651–686
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:639–674](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L639-L674)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:651–686](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L651-L686)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2314,115 +2391,115 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L112-L112) | ExecuteAutomation1Function | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L318-L318) | ExecuteAutomation1Function | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L115-L115) | ExecuteAutomation1Function | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:321–321](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L321-L321) | ExecuteAutomation1Function | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 641 | function.Trim | resolved | string string.Trim() |
-| 642 | command.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 642 | command.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 644 | ExecuteStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteStatus(Controller) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1665 |
-| 647 | command.StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
-| 647 | command.StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
-| 649 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 650 | controller.Runtime.Commands.Execute | unresolved | None |
-| 654 | command.IndexOf | resolved | int string.IndexOf(char, System.StringComparison) |
-| 656 | body.IndexOfAny | resolved | int string.IndexOfAny(char[]) |
-| 658 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 660 | ExecuteSystemFunction | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteSystemFunction(Controller, System.Collections.Generic.IReadOnlyList<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1629 |
-| 660 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1719 |
-| 663 | section.ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 665 | ExecuteScriptFunction | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteScriptFunction(Controller, string, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:696 |
-| 666 | ExecuteTaskFunction | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteTaskFunction(Controller, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:718 |
-| 667 | ExecuteCommandFunction | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteCommandFunction(Controller, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:754 |
-| 668 | ExecuteAxisFunction | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteAxisFunction(Controller, System.Collections.Generic.IReadOnlyList<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1238 |
-| 668 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1719 |
-| 669 | ExecuteConfiguredHomeSpeedFunction | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteConfiguredHomeSpeedFunction(Controller, System.Collections.Generic.IReadOnlyList<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1821 |
-| 669 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1719 |
-| 670 | ExecuteFeedbackFunction | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteFeedbackFunction(Controller, string[]) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:676 |
-| 670 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1724 |
-| 671 | ExecuteVariableFunction | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteVariableFunction(Controller, string[]) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1881 |
-| 671 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1724 |
-| 672 | ExecuteIoFunction | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteIoFunction(Controller, System.Collections.Generic.IReadOnlyList<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1589 |
-| 672 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1719 |
-| 673 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 653 | function.Trim | resolved | string string.Trim() |
+| 654 | command.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 654 | command.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 656 | ExecuteStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteStatus(Controller) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1677 |
+| 659 | command.StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
+| 659 | command.StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
+| 661 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 662 | controller.Runtime.Commands.Execute | unresolved | None |
+| 666 | command.IndexOf | resolved | int string.IndexOf(char, System.StringComparison) |
+| 668 | body.IndexOfAny | resolved | int string.IndexOfAny(char[]) |
+| 670 | section.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 672 | ExecuteSystemFunction | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteSystemFunction(Controller, System.Collections.Generic.IReadOnlyList<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1641 |
+| 672 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1731 |
+| 675 | section.ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 677 | ExecuteScriptFunction | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteScriptFunction(Controller, string, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:708 |
+| 678 | ExecuteTaskFunction | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteTaskFunction(Controller, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:730 |
+| 679 | ExecuteCommandFunction | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteCommandFunction(Controller, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:766 |
+| 680 | ExecuteAxisFunction | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteAxisFunction(Controller, System.Collections.Generic.IReadOnlyList<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1250 |
+| 680 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1731 |
+| 681 | ExecuteConfiguredHomeSpeedFunction | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteConfiguredHomeSpeedFunction(Controller, System.Collections.Generic.IReadOnlyList<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1833 |
+| 681 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1731 |
+| 682 | ExecuteFeedbackFunction | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteFeedbackFunction(Controller, string[]) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:688 |
+| 682 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1736 |
+| 683 | ExecuteVariableFunction | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteVariableFunction(Controller, string[]) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1893 |
+| 683 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1736 |
+| 684 | ExecuteIoFunction | resolved | string Drilling.Common.Interface.CAutomation1Comm.ExecuteIoFunction(Controller, System.Collections.Generic.IReadOnlyList<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1601 |
+| 684 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1731 |
+| 685 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 641 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: function.Trim() |
-| 641 | local-declaration | 지역 변수를 선언합니다: var command = function.Trim(); |
-| 641 | variable-initializer | 변수의 초기값을 지정합니다: command = function.Trim() |
-| 642 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.Equals("STATUS", StringComparison.OrdinalIgnoreCase) |
-| 642 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.Equals("AUTOMATION1:STATUS", StringComparison.OrdinalIgnoreCase) |
-| 642 | if | 조건에 따라 분기합니다: if (command.Equals("STATUS", StringComparison.OrdinalIgnoreCase) &#124;&#124; command.Equals("AUTOMATION1:STATUS", StringComparison.OrdinalIgnoreCase)) |
-| 644 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteStatus(controller) |
-| 644 | return | 호출자에게 값 또는 제어를 반환합니다: return ExecuteStatus(controller); |
-| 647 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.StartsWith("AUTOMATION1:", StringComparison.OrdinalIgnoreCase) |
-| 647 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.StartsWith("A1:", StringComparison.OrdinalIgnoreCase) |
-| 647 | if | 조건에 따라 분기합니다: if (!command.StartsWith("AUTOMATION1:", StringComparison.OrdinalIgnoreCase) && !command.StartsWith("A1:", StringComparison.OrdinalIgnoreCase)) |
-| 649 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
-| 650 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Execute(command, DefaultTaskIndex) |
-| 651 | return | 호출자에게 값 또는 제어를 반환합니다: return "OK:COMMAND"; |
-| 654 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.IndexOf(':', StringComparison.Ordinal) |
-| 654 | local-declaration | 지역 변수를 선언합니다: var prefixEnd = command.IndexOf(':', StringComparison.Ordinal); |
-| 654 | variable-initializer | 변수의 초기값을 지정합니다: prefixEnd = command.IndexOf(':', StringComparison.Ordinal) |
-| 655 | local-declaration | 지역 변수를 선언합니다: var body = command[(prefixEnd + 1)..]; |
-| 655 | variable-initializer | 변수의 초기값을 지정합니다: body = command[(prefixEnd + 1)..] |
-| 656 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: body.IndexOfAny([':', '&#124;']) |
-| 656 | local-declaration | 지역 변수를 선언합니다: var sectionEnd = body.IndexOfAny([':', '&#124;']); |
-| 656 | variable-initializer | 변수의 초기값을 지정합니다: sectionEnd = body.IndexOfAny([':', '&#124;']) |
-| 657 | conditional-expression | 조건에 따라 결과식을 선택합니다: sectionEnd >= 0 ? body[..sectionEnd] : body |
-| 657 | local-declaration | 지역 변수를 선언합니다: var section = sectionEnd >= 0 ? body[..sectionEnd] : body; |
-| 657 | variable-initializer | 변수의 초기값을 지정합니다: section = sectionEnd >= 0 ? body[..sectionEnd] : body |
-| 658 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("SYSTEM", StringComparison.OrdinalIgnoreCase) |
-| 658 | if | 조건에 따라 분기합니다: if (section.Equals("SYSTEM", StringComparison.OrdinalIgnoreCase)) |
-| 660 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteSystemFunction(controller, SplitColon(body)) |
-| 660 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
-| 660 | return | 호출자에게 값 또는 제어를 반환합니다: return ExecuteSystemFunction(controller, SplitColon(body)); |
-| 663 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.ToUpperInvariant() |
-| 663 | return | 호출자에게 값 또는 제어를 반환합니다: return section.ToUpperInvariant() switch { "SCRIPT" => ExecuteScriptFunction(controller, body, cancellationToken), "TASK" => ExecuteTaskFunction(controller, body), "COMMAND" => ExecuteCommandFunction(controller, body), "AXIS" => E |
-| 663 | switch-expression | 값별 결과식을 선택합니다: section.ToUpperInvariant() switch { "SCRIPT" => ExecuteScriptFunction(controller, body, cancellationToken), "TASK" => ExecuteTaskFunction(controller, body), "COMMAND" => ExecuteCommandFunction(controller, body), "AXIS" => ExecuteA |
-| 665 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteScriptFunction(controller, body, cancellationToken) |
-| 666 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteTaskFunction(controller, body) |
-| 667 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteCommandFunction(controller, body) |
-| 668 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxisFunction(controller, SplitColon(body)) |
-| 668 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
-| 669 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteConfiguredHomeSpeedFunction(controller, SplitColon(body)) |
-| 669 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
-| 670 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteFeedbackFunction(controller, SplitPipe(body)) |
-| 670 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
-| 671 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteVariableFunction(controller, SplitPipe(body)) |
-| 671 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
-| 672 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteIoFunction(controller, SplitColon(body)) |
+| 653 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: function.Trim() |
+| 653 | local-declaration | 지역 변수를 선언합니다: var command = function.Trim(); |
+| 653 | variable-initializer | 변수의 초기값을 지정합니다: command = function.Trim() |
+| 654 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.Equals("STATUS", StringComparison.OrdinalIgnoreCase) |
+| 654 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.Equals("AUTOMATION1:STATUS", StringComparison.OrdinalIgnoreCase) |
+| 654 | if | 조건에 따라 분기합니다: if (command.Equals("STATUS", StringComparison.OrdinalIgnoreCase) &#124;&#124; command.Equals("AUTOMATION1:STATUS", StringComparison.OrdinalIgnoreCase)) |
+| 656 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteStatus(controller) |
+| 656 | return | 호출자에게 값 또는 제어를 반환합니다: return ExecuteStatus(controller); |
+| 659 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.StartsWith("AUTOMATION1:", StringComparison.OrdinalIgnoreCase) |
+| 659 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.StartsWith("A1:", StringComparison.OrdinalIgnoreCase) |
+| 659 | if | 조건에 따라 분기합니다: if (!command.StartsWith("AUTOMATION1:", StringComparison.OrdinalIgnoreCase) && !command.StartsWith("A1:", StringComparison.OrdinalIgnoreCase)) |
+| 661 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
+| 662 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Execute(command, DefaultTaskIndex) |
+| 663 | return | 호출자에게 값 또는 제어를 반환합니다: return "OK:COMMAND"; |
+| 666 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.IndexOf(':', StringComparison.Ordinal) |
+| 666 | local-declaration | 지역 변수를 선언합니다: var prefixEnd = command.IndexOf(':', StringComparison.Ordinal); |
+| 666 | variable-initializer | 변수의 초기값을 지정합니다: prefixEnd = command.IndexOf(':', StringComparison.Ordinal) |
+| 667 | local-declaration | 지역 변수를 선언합니다: var body = command[(prefixEnd + 1)..]; |
+| 667 | variable-initializer | 변수의 초기값을 지정합니다: body = command[(prefixEnd + 1)..] |
+| 668 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: body.IndexOfAny([':', '&#124;']) |
+| 668 | local-declaration | 지역 변수를 선언합니다: var sectionEnd = body.IndexOfAny([':', '&#124;']); |
+| 668 | variable-initializer | 변수의 초기값을 지정합니다: sectionEnd = body.IndexOfAny([':', '&#124;']) |
+| 669 | conditional-expression | 조건에 따라 결과식을 선택합니다: sectionEnd >= 0 ? body[..sectionEnd] : body |
+| 669 | local-declaration | 지역 변수를 선언합니다: var section = sectionEnd >= 0 ? body[..sectionEnd] : body; |
+| 669 | variable-initializer | 변수의 초기값을 지정합니다: section = sectionEnd >= 0 ? body[..sectionEnd] : body |
+| 670 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.Equals("SYSTEM", StringComparison.OrdinalIgnoreCase) |
+| 670 | if | 조건에 따라 분기합니다: if (section.Equals("SYSTEM", StringComparison.OrdinalIgnoreCase)) |
+| 672 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteSystemFunction(controller, SplitColon(body)) |
 | 672 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
-| 673 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 command is unknown: {function}") |
-| 673 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 command is unknown: {function}") |
+| 672 | return | 호출자에게 값 또는 제어를 반환합니다: return ExecuteSystemFunction(controller, SplitColon(body)); |
+| 675 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: section.ToUpperInvariant() |
+| 675 | return | 호출자에게 값 또는 제어를 반환합니다: return section.ToUpperInvariant() switch { "SCRIPT" => ExecuteScriptFunction(controller, body, cancellationToken), "TASK" => ExecuteTaskFunction(controller, body), "COMMAND" => ExecuteCommandFunction(controller, body), "AXIS" => E |
+| 675 | switch-expression | 값별 결과식을 선택합니다: section.ToUpperInvariant() switch { "SCRIPT" => ExecuteScriptFunction(controller, body, cancellationToken), "TASK" => ExecuteTaskFunction(controller, body), "COMMAND" => ExecuteCommandFunction(controller, body), "AXIS" => ExecuteA |
+| 677 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteScriptFunction(controller, body, cancellationToken) |
+| 678 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteTaskFunction(controller, body) |
+| 679 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteCommandFunction(controller, body) |
+| 680 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxisFunction(controller, SplitColon(body)) |
+| 680 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
+| 681 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteConfiguredHomeSpeedFunction(controller, SplitColon(body)) |
+| 681 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
+| 682 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteFeedbackFunction(controller, SplitPipe(body)) |
+| 682 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
+| 683 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteVariableFunction(controller, SplitPipe(body)) |
+| 683 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
+| 684 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteIoFunction(controller, SplitColon(body)) |
+| 684 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
+| 685 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 command is unknown: {function}") |
+| 685 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 command is unknown: {function}") |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteAutomation1Function"]
- N0["L642 if"]
+ N0["L654 if"]
  M -->|포함| N0
- N1["L647 if"]
+ N1["L659 if"]
  M -->|포함| N1
- N2["L658 if"]
+ N2["L670 if"]
  M -->|포함| N2
- N3["L663 switch-expression"]
+ N3["L675 switch-expression"]
  M -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteFeedbackFunction` · L676–694
+### MethodDeclaration `ExecuteFeedbackFunction` · L688–706
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:676–694](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L676-L694)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:688–706](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L688-L706)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2442,75 +2519,75 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:670–670](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L670-L670) | ExecuteFeedbackFunction | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:682–682](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L682-L682) | ExecuteFeedbackFunction | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 678 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 679 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 683 | new StatusItemConfiguration | unresolved | None |
-| 684 | configuration.Axis.Add | unresolved | None |
-| 685 | controller.Runtime.Status.GetStatusItems | unresolved | None |
-| 686 | Convert.ToDouble | resolved | double System.Convert.ToDouble(object?, System.IFormatProvider?) |
-| 686 | GetAxisStatusValue | candidate | OverloadResolutionFailure |
-| 686 | new CAutoAxis | resolved | Drilling.Common.Interface.CAutomation1Comm.CAutoAxis.CAutoAxis(string, int?) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1789 |
-| 687 | value.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 690 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
 | 691 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 692 | controller.Runtime.Commands.Device.DriveSetEncoderPosition | unresolved | None |
-| 692 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(string, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1729 |
+| 695 | new StatusItemConfiguration | unresolved | None |
+| 696 | configuration.Axis.Add | unresolved | None |
+| 697 | controller.Runtime.Status.GetStatusItems | unresolved | None |
+| 698 | Convert.ToDouble | resolved | double System.Convert.ToDouble(object?, System.IFormatProvider?) |
+| 698 | GetAxisStatusValue | candidate | OverloadResolutionFailure |
+| 698 | new CAutoAxis | resolved | Drilling.Common.Interface.CAutomation1Comm.CAutoAxis.CAutoAxis(string, int?) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1801 |
+| 699 | value.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 703 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 704 | controller.Runtime.Commands.Device.DriveSetEncoderPosition | unresolved | None |
+| 704 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(string, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1741 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 678 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(fields[2]) |
-| 678 | if | 조건에 따라 분기합니다: if (fields.Length < 3 &#124;&#124; string.IsNullOrWhiteSpace(fields[2])) |
-| 679 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Auxiliary feedback command requires an axis.") |
-| 679 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Auxiliary feedback command requires an axis."); |
-| 680 | local-declaration | 지역 변수를 선언합니다: var axis = fields[2]; |
-| 680 | variable-initializer | 변수의 초기값을 지정합니다: axis = fields[2] |
-| 681 | if | 조건에 따라 분기합니다: if (fields[1] == "READ_AUX") |
-| 683 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new StatusItemConfiguration() |
-| 683 | local-declaration | 지역 변수를 선언합니다: var configuration = new StatusItemConfiguration(); |
-| 683 | variable-initializer | 변수의 초기값을 지정합니다: configuration = new StatusItemConfiguration() |
-| 684 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.AuxiliaryFeedback, axis) |
-| 685 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Status.GetStatusItems(configuration) |
-| 685 | local-declaration | 지역 변수를 선언합니다: var results = controller.Runtime.Status.GetStatusItems(configuration); |
-| 685 | variable-initializer | 변수의 초기값을 지정합니다: results = controller.Runtime.Status.GetStatusItems(configuration) |
-| 686 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.AuxiliaryFeedback, new CAutoAxis(axis, null)), CultureInfo.InvariantCulture) |
-| 686 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, AxisStatusItem.AuxiliaryFeedback, new CAutoAxis(axis, null)) |
-| 686 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CAutoAxis(axis, null) |
-| 686 | local-declaration | 지역 변수를 선언합니다: var value = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.AuxiliaryFeedback, new CAutoAxis(axis, null)), CultureInfo.InvariantCulture); |
-| 686 | variable-initializer | 변수의 초기값을 지정합니다: value = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.AuxiliaryFeedback, new CAutoAxis(axis, null)), CultureInfo.InvariantCulture) |
-| 687 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString("R", CultureInfo.InvariantCulture) |
-| 687 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AUX:{value.ToString("R", CultureInfo.InvariantCulture)}"; |
-| 690 | if | 조건에 따라 분기합니다: if (fields[1] != "ZERO_AUX" &#124;&#124; fields.Length != 4) |
-| 691 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Unknown auxiliary feedback command.") |
-| 691 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Unknown auxiliary feedback command."); |
-| 692 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Device.DriveSetEncoderPosition(axis, DriveEncoderChannel.AuxiliaryEncoder, 0, ReadInt(fields[3], "TASK")) |
-| 692 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields[3], "TASK") |
-| 693 | return | 호출자에게 값 또는 제어를 반환합니다: return "OK:AUX_ZERO"; |
+| 690 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(fields[2]) |
+| 690 | if | 조건에 따라 분기합니다: if (fields.Length < 3 &#124;&#124; string.IsNullOrWhiteSpace(fields[2])) |
+| 691 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Auxiliary feedback command requires an axis.") |
+| 691 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Auxiliary feedback command requires an axis."); |
+| 692 | local-declaration | 지역 변수를 선언합니다: var axis = fields[2]; |
+| 692 | variable-initializer | 변수의 초기값을 지정합니다: axis = fields[2] |
+| 693 | if | 조건에 따라 분기합니다: if (fields[1] == "READ_AUX") |
+| 695 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new StatusItemConfiguration() |
+| 695 | local-declaration | 지역 변수를 선언합니다: var configuration = new StatusItemConfiguration(); |
+| 695 | variable-initializer | 변수의 초기값을 지정합니다: configuration = new StatusItemConfiguration() |
+| 696 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.AuxiliaryFeedback, axis) |
+| 697 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Status.GetStatusItems(configuration) |
+| 697 | local-declaration | 지역 변수를 선언합니다: var results = controller.Runtime.Status.GetStatusItems(configuration); |
+| 697 | variable-initializer | 변수의 초기값을 지정합니다: results = controller.Runtime.Status.GetStatusItems(configuration) |
+| 698 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.AuxiliaryFeedback, new CAutoAxis(axis, null)), CultureInfo.InvariantCulture) |
+| 698 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, AxisStatusItem.AuxiliaryFeedback, new CAutoAxis(axis, null)) |
+| 698 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CAutoAxis(axis, null) |
+| 698 | local-declaration | 지역 변수를 선언합니다: var value = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.AuxiliaryFeedback, new CAutoAxis(axis, null)), CultureInfo.InvariantCulture); |
+| 698 | variable-initializer | 변수의 초기값을 지정합니다: value = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.AuxiliaryFeedback, new CAutoAxis(axis, null)), CultureInfo.InvariantCulture) |
+| 699 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString("R", CultureInfo.InvariantCulture) |
+| 699 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AUX:{value.ToString("R", CultureInfo.InvariantCulture)}"; |
+| 702 | if | 조건에 따라 분기합니다: if (fields[1] != "ZERO_AUX" &#124;&#124; fields.Length != 4) |
+| 703 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Unknown auxiliary feedback command.") |
+| 703 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Unknown auxiliary feedback command."); |
+| 704 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Device.DriveSetEncoderPosition(axis, DriveEncoderChannel.AuxiliaryEncoder, 0, ReadInt(fields[3], "TASK")) |
+| 704 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields[3], "TASK") |
+| 705 | return | 호출자에게 값 또는 제어를 반환합니다: return "OK:AUX_ZERO"; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteFeedbackFunction"]
- N0["L678 if"]
+ N0["L690 if"]
  M -->|포함| N0
- N1["L681 if"]
+ N1["L693 if"]
  M -->|포함| N1
- N2["L690 if"]
+ N2["L702 if"]
  M -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteScriptFunction` · L696–716
+### MethodDeclaration `ExecuteScriptFunction` · L708–728
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:696–716](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L696-L716)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:708–728](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L708-L728)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2531,71 +2608,71 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:665–665](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L665-L665) | ExecuteScriptFunction | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:677–677](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L677-L677) | ExecuteScriptFunction | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 698 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1724 |
-| 701 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 704 | fields[1].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 707 | UploadScript | resolved | string Drilling.Common.Interface.CAutomation1Comm.UploadScript(Controller, System.Collections.Generic.IReadOnlyList<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:769 |
-| 708 | RunControllerScript | resolved | string Drilling.Common.Interface.CAutomation1Comm.RunControllerScript(Controller, System.Collections.Generic.IReadOnlyList<string>, bool) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:782 |
-| 709 | RunControllerScript | resolved | string Drilling.Common.Interface.CAutomation1Comm.RunControllerScript(Controller, System.Collections.Generic.IReadOnlyList<string>, bool) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:782 |
-| 710 | RunLocalScript | resolved | string Drilling.Common.Interface.CAutomation1Comm.RunLocalScript(Controller, System.Collections.Generic.IReadOnlyList<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:805 |
-| 711 | RunBufferedScript | resolved | string Drilling.Common.Interface.CAutomation1Comm.RunBufferedScript(Controller, System.Collections.Generic.IReadOnlyList<string>, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:822 |
-| 712 | RunBufferedScriptGroup | resolved | string Drilling.Common.Interface.CAutomation1Comm.RunBufferedScriptGroup(Controller, System.Collections.Generic.IReadOnlyList<string>, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:838 |
-| 713 | StopTask | resolved | string Drilling.Common.Interface.CAutomation1Comm.StopTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1213 |
-| 713 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1734 |
-| 714 | ReadTaskStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskStatus(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1220 |
-| 714 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1734 |
-| 715 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 710 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1736 |
+| 713 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 716 | fields[1].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 719 | UploadScript | resolved | string Drilling.Common.Interface.CAutomation1Comm.UploadScript(Controller, System.Collections.Generic.IReadOnlyList<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:781 |
+| 720 | RunControllerScript | resolved | string Drilling.Common.Interface.CAutomation1Comm.RunControllerScript(Controller, System.Collections.Generic.IReadOnlyList<string>, bool) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:794 |
+| 721 | RunControllerScript | resolved | string Drilling.Common.Interface.CAutomation1Comm.RunControllerScript(Controller, System.Collections.Generic.IReadOnlyList<string>, bool) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:794 |
+| 722 | RunLocalScript | resolved | string Drilling.Common.Interface.CAutomation1Comm.RunLocalScript(Controller, System.Collections.Generic.IReadOnlyList<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:817 |
+| 723 | RunBufferedScript | resolved | string Drilling.Common.Interface.CAutomation1Comm.RunBufferedScript(Controller, System.Collections.Generic.IReadOnlyList<string>, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:834 |
+| 724 | RunBufferedScriptGroup | resolved | string Drilling.Common.Interface.CAutomation1Comm.RunBufferedScriptGroup(Controller, System.Collections.Generic.IReadOnlyList<string>, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:850 |
+| 725 | StopTask | resolved | string Drilling.Common.Interface.CAutomation1Comm.StopTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1225 |
+| 725 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1746 |
+| 726 | ReadTaskStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskStatus(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1232 |
+| 726 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1746 |
+| 727 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 698 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
-| 698 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
-| 698 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
-| 699 | if | 조건에 따라 분기합니다: if (fields.Length < 2) |
-| 701 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 script command is invalid.") |
-| 701 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 script command is invalid."); |
-| 704 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].ToUpperInvariant() |
-| 704 | local-declaration | 지역 변수를 선언합니다: var command = fields[1].ToUpperInvariant(); |
-| 704 | variable-initializer | 변수의 초기값을 지정합니다: command = fields[1].ToUpperInvariant() |
-| 705 | return | 호출자에게 값 또는 제어를 반환합니다: return command switch { "UPLOAD" => UploadScript(controller, fields), "RUN" => RunControllerScript(controller, fields), "RUN_IF_IDLE" => RunControllerScript(controller, fields, requireIdle: true), "RUN_LOCAL" => RunLocalScript(con |
-| 705 | switch-expression | 값별 결과식을 선택합니다: command switch { "UPLOAD" => UploadScript(controller, fields), "RUN" => RunControllerScript(controller, fields), "RUN_IF_IDLE" => RunControllerScript(controller, fields, requireIdle: true), "RUN_LOCAL" => RunLocalScript(controller |
-| 707 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: UploadScript(controller, fields) |
-| 708 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RunControllerScript(controller, fields) |
-| 709 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RunControllerScript(controller, fields, requireIdle: true) |
-| 710 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RunLocalScript(controller, fields) |
-| 711 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RunBufferedScript(controller, fields, cancellationToken) |
-| 712 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RunBufferedScriptGroup(controller, fields, cancellationToken) |
-| 713 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopTask(controller, ReadInt(fields, 2, DefaultTaskIndex, "TASK")) |
-| 713 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
-| 714 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTaskStatus(controller, ReadInt(fields, 2, DefaultTaskIndex, "TASK")) |
-| 714 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
-| 715 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 script command is unknown: {command}") |
-| 715 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 script command is unknown: {command}") |
+| 710 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
+| 710 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
+| 710 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
+| 711 | if | 조건에 따라 분기합니다: if (fields.Length < 2) |
+| 713 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 script command is invalid.") |
+| 713 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 script command is invalid."); |
+| 716 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].ToUpperInvariant() |
+| 716 | local-declaration | 지역 변수를 선언합니다: var command = fields[1].ToUpperInvariant(); |
+| 716 | variable-initializer | 변수의 초기값을 지정합니다: command = fields[1].ToUpperInvariant() |
+| 717 | return | 호출자에게 값 또는 제어를 반환합니다: return command switch { "UPLOAD" => UploadScript(controller, fields), "RUN" => RunControllerScript(controller, fields), "RUN_IF_IDLE" => RunControllerScript(controller, fields, requireIdle: true), "RUN_LOCAL" => RunLocalScript(con |
+| 717 | switch-expression | 값별 결과식을 선택합니다: command switch { "UPLOAD" => UploadScript(controller, fields), "RUN" => RunControllerScript(controller, fields), "RUN_IF_IDLE" => RunControllerScript(controller, fields, requireIdle: true), "RUN_LOCAL" => RunLocalScript(controller |
+| 719 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: UploadScript(controller, fields) |
+| 720 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RunControllerScript(controller, fields) |
+| 721 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RunControllerScript(controller, fields, requireIdle: true) |
+| 722 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RunLocalScript(controller, fields) |
+| 723 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RunBufferedScript(controller, fields, cancellationToken) |
+| 724 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RunBufferedScriptGroup(controller, fields, cancellationToken) |
+| 725 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopTask(controller, ReadInt(fields, 2, DefaultTaskIndex, "TASK")) |
+| 725 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
+| 726 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTaskStatus(controller, ReadInt(fields, 2, DefaultTaskIndex, "TASK")) |
+| 726 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
+| 727 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 script command is unknown: {command}") |
+| 727 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 script command is unknown: {command}") |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteScriptFunction"]
- N0["L699 if"]
+ N0["L711 if"]
  M -->|포함| N0
- N1["L705 switch-expression"]
+ N1["L717 switch-expression"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteTaskFunction` · L718–752
+### MethodDeclaration `ExecuteTaskFunction` · L730–764
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:718–752](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L718-L752)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:730–764](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L730-L764)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2615,97 +2692,97 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:666–666](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L666-L666) | ExecuteTaskFunction | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:678–678](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L678-L678) | ExecuteTaskFunction | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 720 | body.Contains | resolved | bool string.Contains(char, System.StringComparison) |
-| 722 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1724 |
-| 725 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 728 | fields[1].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 729 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1734 |
-| 732 | ReadTaskStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskStatus(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1220 |
-| 733 | ReadTaskLineStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskLineStatus(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1228 |
-| 734 | StopTask | resolved | string Drilling.Common.Interface.CAutomation1Comm.StopTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1213 |
-| 735 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 738 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1719 |
-| 741 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 744 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(string, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1729 |
-| 745 | tokens[2].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 748 | ReadTaskStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskStatus(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1220 |
-| 749 | ReadTaskLineStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskLineStatus(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1228 |
-| 750 | StopTask | resolved | string Drilling.Common.Interface.CAutomation1Comm.StopTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1213 |
-| 751 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 732 | body.Contains | resolved | bool string.Contains(char, System.StringComparison) |
+| 734 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1736 |
+| 737 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 740 | fields[1].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 741 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1746 |
+| 744 | ReadTaskStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskStatus(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1232 |
+| 745 | ReadTaskLineStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskLineStatus(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1240 |
+| 746 | StopTask | resolved | string Drilling.Common.Interface.CAutomation1Comm.StopTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1225 |
+| 747 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 750 | SplitColon | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitColon(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1731 |
+| 753 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 756 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(string, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1741 |
+| 757 | tokens[2].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 760 | ReadTaskStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskStatus(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1232 |
+| 761 | ReadTaskLineStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskLineStatus(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1240 |
+| 762 | StopTask | resolved | string Drilling.Common.Interface.CAutomation1Comm.StopTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1225 |
+| 763 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 720 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: body.Contains('&#124;', StringComparison.Ordinal) |
-| 720 | if | 조건에 따라 분기합니다: if (body.Contains('&#124;', StringComparison.Ordinal)) |
-| 722 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
-| 722 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
-| 722 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
-| 723 | if | 조건에 따라 분기합니다: if (fields.Length < 2) |
-| 725 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 task command is invalid.") |
-| 725 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 task command is invalid."); |
-| 728 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].ToUpperInvariant() |
-| 728 | local-declaration | 지역 변수를 선언합니다: var pipeCommand = fields[1].ToUpperInvariant(); |
-| 728 | variable-initializer | 변수의 초기값을 지정합니다: pipeCommand = fields[1].ToUpperInvariant() |
-| 729 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
-| 729 | local-declaration | 지역 변수를 선언합니다: var pipeTaskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK"); |
-| 729 | variable-initializer | 변수의 초기값을 지정합니다: pipeTaskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
-| 730 | return | 호출자에게 값 또는 제어를 반환합니다: return pipeCommand switch { "STATUS" => ReadTaskStatus(controller, pipeTaskIndex), "LINE_STATUS" => ReadTaskLineStatus(controller, pipeTaskIndex), "STOP" => StopTask(controller, pipeTaskIndex), _ => throw new InvalidOperationExcep |
-| 730 | switch-expression | 값별 결과식을 선택합니다: pipeCommand switch { "STATUS" => ReadTaskStatus(controller, pipeTaskIndex), "LINE_STATUS" => ReadTaskLineStatus(controller, pipeTaskIndex), "STOP" => StopTask(controller, pipeTaskIndex), _ => throw new InvalidOperationException($" |
-| 732 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTaskStatus(controller, pipeTaskIndex) |
-| 733 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTaskLineStatus(controller, pipeTaskIndex) |
-| 734 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopTask(controller, pipeTaskIndex) |
-| 735 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 task command is unknown: {pipeCommand}") |
-| 735 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 task command is unknown: {pipeCommand}") |
-| 738 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
-| 738 | local-declaration | 지역 변수를 선언합니다: var tokens = SplitColon(body); |
-| 738 | variable-initializer | 변수의 초기값을 지정합니다: tokens = SplitColon(body) |
-| 739 | if | 조건에 따라 분기합니다: if (tokens.Length < 3) |
-| 741 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 task command is invalid.") |
-| 741 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 task command is invalid."); |
-| 744 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(tokens[1], "TASK") |
-| 744 | local-declaration | 지역 변수를 선언합니다: var taskIndex = ReadInt(tokens[1], "TASK"); |
-| 744 | variable-initializer | 변수의 초기값을 지정합니다: taskIndex = ReadInt(tokens[1], "TASK") |
-| 745 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].ToUpperInvariant() |
-| 745 | local-declaration | 지역 변수를 선언합니다: var command = tokens[2].ToUpperInvariant(); |
-| 745 | variable-initializer | 변수의 초기값을 지정합니다: command = tokens[2].ToUpperInvariant() |
-| 746 | return | 호출자에게 값 또는 제어를 반환합니다: return command switch { "STATUS" => ReadTaskStatus(controller, taskIndex), "LINE_STATUS" => ReadTaskLineStatus(controller, taskIndex), "STOP" => StopTask(controller, taskIndex), _ => throw new InvalidOperationException($"Automatio |
-| 746 | switch-expression | 값별 결과식을 선택합니다: command switch { "STATUS" => ReadTaskStatus(controller, taskIndex), "LINE_STATUS" => ReadTaskLineStatus(controller, taskIndex), "STOP" => StopTask(controller, taskIndex), _ => throw new InvalidOperationException($"Automation1 task |
-| 748 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTaskStatus(controller, taskIndex) |
-| 749 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTaskLineStatus(controller, taskIndex) |
-| 750 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopTask(controller, taskIndex) |
-| 751 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 task command is unknown: {command}") |
-| 751 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 task command is unknown: {command}") |
+| 732 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: body.Contains('&#124;', StringComparison.Ordinal) |
+| 732 | if | 조건에 따라 분기합니다: if (body.Contains('&#124;', StringComparison.Ordinal)) |
+| 734 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
+| 734 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
+| 734 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
+| 735 | if | 조건에 따라 분기합니다: if (fields.Length < 2) |
+| 737 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 task command is invalid.") |
+| 737 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 task command is invalid."); |
+| 740 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].ToUpperInvariant() |
+| 740 | local-declaration | 지역 변수를 선언합니다: var pipeCommand = fields[1].ToUpperInvariant(); |
+| 740 | variable-initializer | 변수의 초기값을 지정합니다: pipeCommand = fields[1].ToUpperInvariant() |
+| 741 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
+| 741 | local-declaration | 지역 변수를 선언합니다: var pipeTaskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK"); |
+| 741 | variable-initializer | 변수의 초기값을 지정합니다: pipeTaskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
+| 742 | return | 호출자에게 값 또는 제어를 반환합니다: return pipeCommand switch { "STATUS" => ReadTaskStatus(controller, pipeTaskIndex), "LINE_STATUS" => ReadTaskLineStatus(controller, pipeTaskIndex), "STOP" => StopTask(controller, pipeTaskIndex), _ => throw new InvalidOperationExcep |
+| 742 | switch-expression | 값별 결과식을 선택합니다: pipeCommand switch { "STATUS" => ReadTaskStatus(controller, pipeTaskIndex), "LINE_STATUS" => ReadTaskLineStatus(controller, pipeTaskIndex), "STOP" => StopTask(controller, pipeTaskIndex), _ => throw new InvalidOperationException($" |
+| 744 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTaskStatus(controller, pipeTaskIndex) |
+| 745 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTaskLineStatus(controller, pipeTaskIndex) |
+| 746 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopTask(controller, pipeTaskIndex) |
+| 747 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 task command is unknown: {pipeCommand}") |
+| 747 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 task command is unknown: {pipeCommand}") |
+| 750 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitColon(body) |
+| 750 | local-declaration | 지역 변수를 선언합니다: var tokens = SplitColon(body); |
+| 750 | variable-initializer | 변수의 초기값을 지정합니다: tokens = SplitColon(body) |
+| 751 | if | 조건에 따라 분기합니다: if (tokens.Length < 3) |
+| 753 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 task command is invalid.") |
+| 753 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 task command is invalid."); |
+| 756 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(tokens[1], "TASK") |
+| 756 | local-declaration | 지역 변수를 선언합니다: var taskIndex = ReadInt(tokens[1], "TASK"); |
+| 756 | variable-initializer | 변수의 초기값을 지정합니다: taskIndex = ReadInt(tokens[1], "TASK") |
+| 757 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].ToUpperInvariant() |
+| 757 | local-declaration | 지역 변수를 선언합니다: var command = tokens[2].ToUpperInvariant(); |
+| 757 | variable-initializer | 변수의 초기값을 지정합니다: command = tokens[2].ToUpperInvariant() |
+| 758 | return | 호출자에게 값 또는 제어를 반환합니다: return command switch { "STATUS" => ReadTaskStatus(controller, taskIndex), "LINE_STATUS" => ReadTaskLineStatus(controller, taskIndex), "STOP" => StopTask(controller, taskIndex), _ => throw new InvalidOperationException($"Automatio |
+| 758 | switch-expression | 값별 결과식을 선택합니다: command switch { "STATUS" => ReadTaskStatus(controller, taskIndex), "LINE_STATUS" => ReadTaskLineStatus(controller, taskIndex), "STOP" => StopTask(controller, taskIndex), _ => throw new InvalidOperationException($"Automation1 task |
+| 760 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTaskStatus(controller, taskIndex) |
+| 761 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTaskLineStatus(controller, taskIndex) |
+| 762 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopTask(controller, taskIndex) |
+| 763 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 task command is unknown: {command}") |
+| 763 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 task command is unknown: {command}") |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteTaskFunction"]
- N0["L720 if"]
+ N0["L732 if"]
  M -->|포함| N0
- N1["L723 if"]
+ N1["L735 if"]
  N0 -->|포함| N1
- N2["L730 switch-expression"]
+ N2["L742 switch-expression"]
  N0 -->|포함| N2
- N3["L739 if"]
+ N3["L751 if"]
  M -->|포함| N3
- N4["L746 switch-expression"]
+ N4["L758 switch-expression"]
  M -->|포함| N4
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteCommandFunction` · L754–767
+### MethodDeclaration `ExecuteCommandFunction` · L766–779
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:754–767](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L754-L767)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:766–779](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L766-L779)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2725,51 +2802,51 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:667–667](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L667-L667) | ExecuteCommandFunction | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:679–679](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L679-L679) | ExecuteCommandFunction | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 756 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1724 |
-| 759 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 762 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1734 |
-| 764 | ValidateTask | resolved | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1710 |
-| 765 | controller.Runtime.Commands.Execute | unresolved | None |
+| 768 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1736 |
+| 771 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 774 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1746 |
+| 776 | ValidateTask | resolved | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1722 |
+| 777 | controller.Runtime.Commands.Execute | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 756 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
-| 756 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
-| 756 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
-| 757 | if | 조건에 따라 분기합니다: if (fields.Length < 3) |
-| 759 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 direct command is invalid. Use AUTOMATION1:COMMAND&#124;task&#124;aeroscript.") |
-| 759 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 direct command is invalid. Use AUTOMATION1:COMMAND&#124;task&#124;aeroscript."); |
-| 762 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 1, DefaultTaskIndex, "TASK") |
-| 762 | local-declaration | 지역 변수를 선언합니다: var taskIndex = ReadInt(fields, 1, DefaultTaskIndex, "TASK"); |
-| 762 | variable-initializer | 변수의 초기값을 지정합니다: taskIndex = ReadInt(fields, 1, DefaultTaskIndex, "TASK") |
-| 763 | local-declaration | 지역 변수를 선언합니다: var aeroScript = fields[2]; |
-| 763 | variable-initializer | 변수의 초기값을 지정합니다: aeroScript = fields[2] |
-| 764 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateTask(controller, taskIndex) |
-| 765 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Execute(aeroScript, taskIndex) |
-| 766 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:COMMAND:{taskIndex}"; |
+| 768 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
+| 768 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
+| 768 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
+| 769 | if | 조건에 따라 분기합니다: if (fields.Length < 3) |
+| 771 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 direct command is invalid. Use AUTOMATION1:COMMAND&#124;task&#124;aeroscript.") |
+| 771 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 direct command is invalid. Use AUTOMATION1:COMMAND&#124;task&#124;aeroscript."); |
+| 774 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 1, DefaultTaskIndex, "TASK") |
+| 774 | local-declaration | 지역 변수를 선언합니다: var taskIndex = ReadInt(fields, 1, DefaultTaskIndex, "TASK"); |
+| 774 | variable-initializer | 변수의 초기값을 지정합니다: taskIndex = ReadInt(fields, 1, DefaultTaskIndex, "TASK") |
+| 775 | local-declaration | 지역 변수를 선언합니다: var aeroScript = fields[2]; |
+| 775 | variable-initializer | 변수의 초기값을 지정합니다: aeroScript = fields[2] |
+| 776 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateTask(controller, taskIndex) |
+| 777 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Execute(aeroScript, taskIndex) |
+| 778 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:COMMAND:{taskIndex}"; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteCommandFunction"]
- N0["L757 if"]
+ N0["L769 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `UploadScript` · L769–780
+### MethodDeclaration `UploadScript` · L781–792
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:769–780](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L769-L780)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:781–792](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L781-L792)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2789,45 +2866,45 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:707–707](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L707-L707) | UploadScript | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:719–719](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L719-L719) | UploadScript | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 773 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 778 | controller.Files.Upload | unresolved | None |
-| 779 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
+| 785 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 790 | controller.Files.Upload | unresolved | None |
+| 791 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 771 | if | 조건에 따라 분기합니다: if (fields.Count < 4) |
-| 773 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 script upload command is invalid. Use AUTOMATION1:SCRIPT&#124;UPLOAD&#124;localPath&#124;controllerFile.") |
-| 773 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 script upload command is invalid. Use AUTOMATION1:SCRIPT&#124;UPLOAD&#124;localPath&#124;controllerFile."); |
-| 776 | local-declaration | 지역 변수를 선언합니다: var localPath = fields[2]; |
-| 776 | variable-initializer | 변수의 초기값을 지정합니다: localPath = fields[2] |
-| 777 | local-declaration | 지역 변수를 선언합니다: var controllerFile = fields[3]; |
-| 777 | variable-initializer | 변수의 초기값을 지정합니다: controllerFile = fields[3] |
-| 778 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Files.Upload(localPath, controllerFile) |
-| 779 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(controllerFile) |
-| 779 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:SCRIPT:UPLOAD:{Sanitize(controllerFile)}"; |
+| 783 | if | 조건에 따라 분기합니다: if (fields.Count < 4) |
+| 785 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 script upload command is invalid. Use AUTOMATION1:SCRIPT&#124;UPLOAD&#124;localPath&#124;controllerFile.") |
+| 785 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 script upload command is invalid. Use AUTOMATION1:SCRIPT&#124;UPLOAD&#124;localPath&#124;controllerFile."); |
+| 788 | local-declaration | 지역 변수를 선언합니다: var localPath = fields[2]; |
+| 788 | variable-initializer | 변수의 초기값을 지정합니다: localPath = fields[2] |
+| 789 | local-declaration | 지역 변수를 선언합니다: var controllerFile = fields[3]; |
+| 789 | variable-initializer | 변수의 초기값을 지정합니다: controllerFile = fields[3] |
+| 790 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Files.Upload(localPath, controllerFile) |
+| 791 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(controllerFile) |
+| 791 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:SCRIPT:UPLOAD:{Sanitize(controllerFile)}"; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["UploadScript"]
- N0["L771 if"]
+ N0["L783 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `RunControllerScript` · L782–803
+### MethodDeclaration `RunControllerScript` · L794–815
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:782–803](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L782-L803)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:794–815](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L794-L815)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2848,75 +2925,75 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:708–708](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L708-L708) | RunControllerScript | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:709–709](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L709-L709) | RunControllerScript | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:720–720](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L720-L720) | RunControllerScript | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:721–721](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L721-L721) | RunControllerScript | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 786 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 789 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1734 |
-| 791 | ValidateTask | resolved | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1710 |
-| 792 | controller.Compiler.CompileControllerFile | unresolved | None |
-| 795 | ReadTaskStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskStatus(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1220 |
-| 796 | status.Split | resolved | string[] string.Split(char, System.StringSplitOptions) |
-| 797 | state.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 797 | state.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 | 798 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 801 | controller.Runtime.Tasks[taskIndex].Program.Run | unresolved | None |
-| 802 | ReadTaskStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskStatus(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1220 |
+| 801 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1746 |
+| 803 | ValidateTask | resolved | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1722 |
+| 804 | controller.Compiler.CompileControllerFile | unresolved | None |
+| 807 | ReadTaskStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskStatus(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1232 |
+| 808 | status.Split | resolved | string[] string.Split(char, System.StringSplitOptions) |
+| 809 | state.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 809 | state.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 810 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 813 | controller.Runtime.Tasks[taskIndex].Program.Run | unresolved | None |
+| 814 | ReadTaskStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskStatus(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1232 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 784 | if | 조건에 따라 분기합니다: if (fields.Count < 4) |
-| 786 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 script run command is invalid. Use AUTOMATION1:SCRIPT&#124;RUN&#124;task&#124;controllerFile.") |
-| 786 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 script run command is invalid. Use AUTOMATION1:SCRIPT&#124;RUN&#124;task&#124;controllerFile."); |
-| 789 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
-| 789 | local-declaration | 지역 변수를 선언합니다: var taskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK"); |
-| 789 | variable-initializer | 변수의 초기값을 지정합니다: taskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
-| 790 | local-declaration | 지역 변수를 선언합니다: var controllerFile = fields[3]; |
-| 790 | variable-initializer | 변수의 초기값을 지정합니다: controllerFile = fields[3] |
-| 791 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateTask(controller, taskIndex) |
-| 792 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Compiler.CompileControllerFile(controllerFile, compileWithDebugInformation: true) |
-| 792 | local-declaration | 지역 변수를 선언합니다: var compiled = controller.Compiler.CompileControllerFile(controllerFile, compileWithDebugInformation: true); |
-| 792 | variable-initializer | 변수의 초기값을 지정합니다: compiled = controller.Compiler.CompileControllerFile(controllerFile, compileWithDebugInformation: true) |
-| 793 | if | 조건에 따라 분기합니다: if (requireIdle) |
-| 795 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTaskStatus(controller, taskIndex) |
-| 795 | local-declaration | 지역 변수를 선언합니다: var status = ReadTaskStatus(controller, taskIndex); |
-| 795 | variable-initializer | 변수의 초기값을 지정합니다: status = ReadTaskStatus(controller, taskIndex) |
-| 796 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: status.Split(':') |
-| 796 | local-declaration | 지역 변수를 선언합니다: var state = status.Split(':')[3]; |
-| 796 | variable-initializer | 변수의 초기값을 지정합니다: state = status.Split(':')[3] |
-| 797 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: state.Equals("Idle", StringComparison.OrdinalIgnoreCase) |
-| 797 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: state.Equals("ProgramComplete", StringComparison.OrdinalIgnoreCase) |
-| 797 | if | 조건에 따라 분기합니다: if (!state.Equals("Idle", StringComparison.OrdinalIgnoreCase) && !state.Equals("ProgramComplete", StringComparison.OrdinalIgnoreCase)) |
-| 798 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Task {taskIndex} is not idle: {state}") |
-| 798 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Task {taskIndex} is not idle: {state}"); |
-| 801 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Tasks[taskIndex].Program.Run(compiled) |
-| 802 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTaskStatus(controller, taskIndex) |
-| 802 | return | 호출자에게 값 또는 제어를 반환합니다: return ReadTaskStatus(controller, taskIndex); |
+| 796 | if | 조건에 따라 분기합니다: if (fields.Count < 4) |
+| 798 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 script run command is invalid. Use AUTOMATION1:SCRIPT&#124;RUN&#124;task&#124;controllerFile.") |
+| 798 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 script run command is invalid. Use AUTOMATION1:SCRIPT&#124;RUN&#124;task&#124;controllerFile."); |
+| 801 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
+| 801 | local-declaration | 지역 변수를 선언합니다: var taskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK"); |
+| 801 | variable-initializer | 변수의 초기값을 지정합니다: taskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
+| 802 | local-declaration | 지역 변수를 선언합니다: var controllerFile = fields[3]; |
+| 802 | variable-initializer | 변수의 초기값을 지정합니다: controllerFile = fields[3] |
+| 803 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateTask(controller, taskIndex) |
+| 804 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Compiler.CompileControllerFile(controllerFile, compileWithDebugInformation: true) |
+| 804 | local-declaration | 지역 변수를 선언합니다: var compiled = controller.Compiler.CompileControllerFile(controllerFile, compileWithDebugInformation: true); |
+| 804 | variable-initializer | 변수의 초기값을 지정합니다: compiled = controller.Compiler.CompileControllerFile(controllerFile, compileWithDebugInformation: true) |
+| 805 | if | 조건에 따라 분기합니다: if (requireIdle) |
+| 807 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTaskStatus(controller, taskIndex) |
+| 807 | local-declaration | 지역 변수를 선언합니다: var status = ReadTaskStatus(controller, taskIndex); |
+| 807 | variable-initializer | 변수의 초기값을 지정합니다: status = ReadTaskStatus(controller, taskIndex) |
+| 808 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: status.Split(':') |
+| 808 | local-declaration | 지역 변수를 선언합니다: var state = status.Split(':')[3]; |
+| 808 | variable-initializer | 변수의 초기값을 지정합니다: state = status.Split(':')[3] |
+| 809 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: state.Equals("Idle", StringComparison.OrdinalIgnoreCase) |
+| 809 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: state.Equals("ProgramComplete", StringComparison.OrdinalIgnoreCase) |
+| 809 | if | 조건에 따라 분기합니다: if (!state.Equals("Idle", StringComparison.OrdinalIgnoreCase) && !state.Equals("ProgramComplete", StringComparison.OrdinalIgnoreCase)) |
+| 810 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Task {taskIndex} is not idle: {state}") |
+| 810 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Task {taskIndex} is not idle: {state}"); |
+| 813 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Tasks[taskIndex].Program.Run(compiled) |
+| 814 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTaskStatus(controller, taskIndex) |
+| 814 | return | 호출자에게 값 또는 제어를 반환합니다: return ReadTaskStatus(controller, taskIndex); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["RunControllerScript"]
- N0["L784 if"]
+ N0["L796 if"]
  M -->|포함| N0
- N1["L793 if"]
+ N1["L805 if"]
  M -->|포함| N1
- N2["L797 if"]
+ N2["L809 if"]
  N1 -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `RunLocalScript` · L805–820
+### MethodDeclaration `RunLocalScript` · L817–832
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:805–820](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L805-L820)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:817–832](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L817-L832)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2936,57 +3013,57 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:710–710](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L710-L710) | RunLocalScript | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:722–722](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L722-L722) | RunLocalScript | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 809 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 812 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1734 |
-| 815 | ValidateTask | resolved | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1710 |
-| 816 | controller.Files.Upload | unresolved | None |
-| 817 | controller.Compiler.CompileControllerFile | unresolved | None |
-| 818 | controller.Runtime.Tasks[taskIndex].Program.Run | unresolved | None |
-| 819 | ReadTaskStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskStatus(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1220 |
+| 821 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 824 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1746 |
+| 827 | ValidateTask | resolved | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1722 |
+| 828 | controller.Files.Upload | unresolved | None |
+| 829 | controller.Compiler.CompileControllerFile | unresolved | None |
+| 830 | controller.Runtime.Tasks[taskIndex].Program.Run | unresolved | None |
+| 831 | ReadTaskStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskStatus(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1232 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 807 | if | 조건에 따라 분기합니다: if (fields.Count < 5) |
-| 809 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 local script run command is invalid. Use AUTOMATION1:SCRIPT&#124;RUN_LOCAL&#124;task&#124;localPath&#124;controllerFile.") |
-| 809 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 local script run command is invalid. Use AUTOMATION1:SCRIPT&#124;RUN_LOCAL&#124;task&#124;localPath&#124;controllerFile."); |
-| 812 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
-| 812 | local-declaration | 지역 변수를 선언합니다: var taskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK"); |
-| 812 | variable-initializer | 변수의 초기값을 지정합니다: taskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
-| 813 | local-declaration | 지역 변수를 선언합니다: var localPath = fields[3]; |
-| 813 | variable-initializer | 변수의 초기값을 지정합니다: localPath = fields[3] |
-| 814 | local-declaration | 지역 변수를 선언합니다: var controllerFile = fields[4]; |
-| 814 | variable-initializer | 변수의 초기값을 지정합니다: controllerFile = fields[4] |
-| 815 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateTask(controller, taskIndex) |
-| 816 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Files.Upload(localPath, controllerFile) |
-| 817 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Compiler.CompileControllerFile(controllerFile, compileWithDebugInformation: true) |
-| 817 | local-declaration | 지역 변수를 선언합니다: var compiled = controller.Compiler.CompileControllerFile(controllerFile, compileWithDebugInformation: true); |
-| 817 | variable-initializer | 변수의 초기값을 지정합니다: compiled = controller.Compiler.CompileControllerFile(controllerFile, compileWithDebugInformation: true) |
-| 818 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Tasks[taskIndex].Program.Run(compiled) |
-| 819 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTaskStatus(controller, taskIndex) |
-| 819 | return | 호출자에게 값 또는 제어를 반환합니다: return ReadTaskStatus(controller, taskIndex); |
+| 819 | if | 조건에 따라 분기합니다: if (fields.Count < 5) |
+| 821 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 local script run command is invalid. Use AUTOMATION1:SCRIPT&#124;RUN_LOCAL&#124;task&#124;localPath&#124;controllerFile.") |
+| 821 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 local script run command is invalid. Use AUTOMATION1:SCRIPT&#124;RUN_LOCAL&#124;task&#124;localPath&#124;controllerFile."); |
+| 824 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
+| 824 | local-declaration | 지역 변수를 선언합니다: var taskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK"); |
+| 824 | variable-initializer | 변수의 초기값을 지정합니다: taskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
+| 825 | local-declaration | 지역 변수를 선언합니다: var localPath = fields[3]; |
+| 825 | variable-initializer | 변수의 초기값을 지정합니다: localPath = fields[3] |
+| 826 | local-declaration | 지역 변수를 선언합니다: var controllerFile = fields[4]; |
+| 826 | variable-initializer | 변수의 초기값을 지정합니다: controllerFile = fields[4] |
+| 827 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateTask(controller, taskIndex) |
+| 828 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Files.Upload(localPath, controllerFile) |
+| 829 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Compiler.CompileControllerFile(controllerFile, compileWithDebugInformation: true) |
+| 829 | local-declaration | 지역 변수를 선언합니다: var compiled = controller.Compiler.CompileControllerFile(controllerFile, compileWithDebugInformation: true); |
+| 829 | variable-initializer | 변수의 초기값을 지정합니다: compiled = controller.Compiler.CompileControllerFile(controllerFile, compileWithDebugInformation: true) |
+| 830 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Tasks[taskIndex].Program.Run(compiled) |
+| 831 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTaskStatus(controller, taskIndex) |
+| 831 | return | 호출자에게 값 또는 제어를 반환합니다: return ReadTaskStatus(controller, taskIndex); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["RunLocalScript"]
- N0["L807 if"]
+ N0["L819 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `RunBufferedScript` · L822–836
+### MethodDeclaration `RunBufferedScript` · L834–848
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:822–836](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L822-L836)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:834–848](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L834-L848)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3007,67 +3084,67 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:711–711](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L711-L711) | RunBufferedScript | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:723–723](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L723-L723) | RunBufferedScript | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 826 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 829 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1734 |
-| 831 | Math.Max | resolved | int System.Math.Max(int, int) |
-| 831 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1734 |
-| 832 | Math.Max | resolved | int System.Math.Max(int, int) |
-| 832 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1734 |
-| 833 | Math.Max | resolved | int System.Math.Max(int, int) |
-| 833 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1734 |
-| 834 | ValidateTask | resolved | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1710 |
-| 835 | RunBufferedControllerFiles | resolved | string Drilling.Common.Interface.CAutomation1Comm.RunBufferedControllerFiles(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>, int, int, int, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:866 |
-| 835 | new CBufferedRunRequest | resolved | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest.CBufferedRunRequest(int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1800 |
+| 838 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 841 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1746 |
+| 843 | Math.Max | resolved | int System.Math.Max(int, int) |
+| 843 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1746 |
+| 844 | Math.Max | resolved | int System.Math.Max(int, int) |
+| 844 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1746 |
+| 845 | Math.Max | resolved | int System.Math.Max(int, int) |
+| 845 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1746 |
+| 846 | ValidateTask | resolved | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1722 |
+| 847 | RunBufferedControllerFiles | resolved | string Drilling.Common.Interface.CAutomation1Comm.RunBufferedControllerFiles(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>, int, int, int, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:878 |
+| 847 | new CBufferedRunRequest | resolved | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest.CBufferedRunRequest(int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1812 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 824 | if | 조건에 따라 분기합니다: if (fields.Count < 7) |
-| 826 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 buffered run command is invalid. Use AUTOMATION1:SCRIPT&#124;BUFFERED_RUN&#124;task&#124;controllerFile&#124;queueSize&#124;linesPerCommand&#124;timeoutMs.") |
-| 826 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 buffered run command is invalid. Use AUTOMATION1:SCRIPT&#124;BUFFERED_RUN&#124;task&#124;controllerFile&#124;queueSize&#124;linesPerCommand&#124;timeoutMs."); |
-| 829 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
-| 829 | local-declaration | 지역 변수를 선언합니다: var taskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK"); |
-| 829 | variable-initializer | 변수의 초기값을 지정합니다: taskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
-| 830 | local-declaration | 지역 변수를 선언합니다: var controllerFile = fields[3]; |
-| 830 | variable-initializer | 변수의 초기값을 지정합니다: controllerFile = fields[3] |
-| 831 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, ReadInt(fields, 4, 100, "QUEUE_SIZE")) |
-| 831 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 4, 100, "QUEUE_SIZE") |
-| 831 | local-declaration | 지역 변수를 선언합니다: var queueSize = Math.Max(1, ReadInt(fields, 4, 100, "QUEUE_SIZE")); |
-| 831 | variable-initializer | 변수의 초기값을 지정합니다: queueSize = Math.Max(1, ReadInt(fields, 4, 100, "QUEUE_SIZE")) |
-| 832 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(2, ReadInt(fields, 5, 1000, "LINES_PER_COMMAND")) |
-| 832 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 5, 1000, "LINES_PER_COMMAND") |
-| 832 | local-declaration | 지역 변수를 선언합니다: var linesPerCommand = Math.Max(2, ReadInt(fields, 5, 1000, "LINES_PER_COMMAND")); |
-| 832 | variable-initializer | 변수의 초기값을 지정합니다: linesPerCommand = Math.Max(2, ReadInt(fields, 5, 1000, "LINES_PER_COMMAND")) |
-| 833 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, ReadInt(fields, 6, 600000, "TIMEOUT_MS")) |
-| 833 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 6, 600000, "TIMEOUT_MS") |
-| 833 | local-declaration | 지역 변수를 선언합니다: var timeoutMs = Math.Max(0, ReadInt(fields, 6, 600000, "TIMEOUT_MS")); |
-| 833 | variable-initializer | 변수의 초기값을 지정합니다: timeoutMs = Math.Max(0, ReadInt(fields, 6, 600000, "TIMEOUT_MS")) |
-| 834 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateTask(controller, taskIndex) |
-| 835 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RunBufferedControllerFiles(controller, [new CBufferedRunRequest(taskIndex, controllerFile)], queueSize, linesPerCommand, timeoutMs, cancellationToken) |
-| 835 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CBufferedRunRequest(taskIndex, controllerFile) |
-| 835 | return | 호출자에게 값 또는 제어를 반환합니다: return RunBufferedControllerFiles(controller, [new CBufferedRunRequest(taskIndex, controllerFile)], queueSize, linesPerCommand, timeoutMs, cancellationToken); |
+| 836 | if | 조건에 따라 분기합니다: if (fields.Count < 7) |
+| 838 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 buffered run command is invalid. Use AUTOMATION1:SCRIPT&#124;BUFFERED_RUN&#124;task&#124;controllerFile&#124;queueSize&#124;linesPerCommand&#124;timeoutMs.") |
+| 838 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 buffered run command is invalid. Use AUTOMATION1:SCRIPT&#124;BUFFERED_RUN&#124;task&#124;controllerFile&#124;queueSize&#124;linesPerCommand&#124;timeoutMs."); |
+| 841 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
+| 841 | local-declaration | 지역 변수를 선언합니다: var taskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK"); |
+| 841 | variable-initializer | 변수의 초기값을 지정합니다: taskIndex = ReadInt(fields, 2, DefaultTaskIndex, "TASK") |
+| 842 | local-declaration | 지역 변수를 선언합니다: var controllerFile = fields[3]; |
+| 842 | variable-initializer | 변수의 초기값을 지정합니다: controllerFile = fields[3] |
+| 843 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, ReadInt(fields, 4, 100, "QUEUE_SIZE")) |
+| 843 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 4, 100, "QUEUE_SIZE") |
+| 843 | local-declaration | 지역 변수를 선언합니다: var queueSize = Math.Max(1, ReadInt(fields, 4, 100, "QUEUE_SIZE")); |
+| 843 | variable-initializer | 변수의 초기값을 지정합니다: queueSize = Math.Max(1, ReadInt(fields, 4, 100, "QUEUE_SIZE")) |
+| 844 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(2, ReadInt(fields, 5, 1000, "LINES_PER_COMMAND")) |
+| 844 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 5, 1000, "LINES_PER_COMMAND") |
+| 844 | local-declaration | 지역 변수를 선언합니다: var linesPerCommand = Math.Max(2, ReadInt(fields, 5, 1000, "LINES_PER_COMMAND")); |
+| 844 | variable-initializer | 변수의 초기값을 지정합니다: linesPerCommand = Math.Max(2, ReadInt(fields, 5, 1000, "LINES_PER_COMMAND")) |
+| 845 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, ReadInt(fields, 6, 600000, "TIMEOUT_MS")) |
+| 845 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 6, 600000, "TIMEOUT_MS") |
+| 845 | local-declaration | 지역 변수를 선언합니다: var timeoutMs = Math.Max(0, ReadInt(fields, 6, 600000, "TIMEOUT_MS")); |
+| 845 | variable-initializer | 변수의 초기값을 지정합니다: timeoutMs = Math.Max(0, ReadInt(fields, 6, 600000, "TIMEOUT_MS")) |
+| 846 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateTask(controller, taskIndex) |
+| 847 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RunBufferedControllerFiles(controller, [new CBufferedRunRequest(taskIndex, controllerFile)], queueSize, linesPerCommand, timeoutMs, cancellationToken) |
+| 847 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CBufferedRunRequest(taskIndex, controllerFile) |
+| 847 | return | 호출자에게 값 또는 제어를 반환합니다: return RunBufferedControllerFiles(controller, [new CBufferedRunRequest(taskIndex, controllerFile)], queueSize, linesPerCommand, timeoutMs, cancellationToken); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["RunBufferedScript"]
- N0["L824 if"]
+ N0["L836 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `RunBufferedScriptGroup` · L838–864
+### MethodDeclaration `RunBufferedScriptGroup` · L850–876
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:838–864](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L838-L864)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:850–876](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L850-L876)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3088,90 +3165,90 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:712–712](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L712-L712) | RunBufferedScriptGroup | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:724–724](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L724-L724) | RunBufferedScriptGroup | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 842 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 845 | Math.Max | resolved | int System.Math.Max(int, int) |
-| 845 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1734 |
-| 846 | Math.Max | resolved | int System.Math.Max(int, int) |
-| 846 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1734 |
-| 847 | Math.Max | resolved | int System.Math.Max(int, int) |
-| 847 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1734 |
-| 848 | new List<CBufferedRunRequest> | resolved | System.Collections.Generic.List<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>.List() |
-| 849 | new HashSet<int> | resolved | System.Collections.Generic.HashSet<int>.HashSet() |
-| 852 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1734 |
-| 854 | taskIndexes.Add | resolved | bool System.Collections.Generic.HashSet<int>.Add(int) |
-| 856 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 859 | ValidateTask | resolved | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1710 |
-| 860 | requests.Add | resolved | void System.Collections.Generic.List<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>.Add(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest) |
-| 860 | new CBufferedRunRequest | resolved | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest.CBufferedRunRequest(int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1800 |
-| 863 | RunBufferedControllerFiles | resolved | string Drilling.Common.Interface.CAutomation1Comm.RunBufferedControllerFiles(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>, int, int, int, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:866 |
+| 854 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 857 | Math.Max | resolved | int System.Math.Max(int, int) |
+| 857 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1746 |
+| 858 | Math.Max | resolved | int System.Math.Max(int, int) |
+| 858 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1746 |
+| 859 | Math.Max | resolved | int System.Math.Max(int, int) |
+| 859 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1746 |
+| 860 | new List<CBufferedRunRequest> | resolved | System.Collections.Generic.List<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>.List() |
+| 861 | new HashSet<int> | resolved | System.Collections.Generic.HashSet<int>.HashSet() |
+| 864 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(System.Collections.Generic.IReadOnlyList<string>, int, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1746 |
+| 866 | taskIndexes.Add | resolved | bool System.Collections.Generic.HashSet<int>.Add(int) |
+| 868 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 871 | ValidateTask | resolved | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1722 |
+| 872 | requests.Add | resolved | void System.Collections.Generic.List<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>.Add(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest) |
+| 872 | new CBufferedRunRequest | resolved | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest.CBufferedRunRequest(int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1812 |
+| 875 | RunBufferedControllerFiles | resolved | string Drilling.Common.Interface.CAutomation1Comm.RunBufferedControllerFiles(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>, int, int, int, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:878 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 840 | if | 조건에 따라 분기합니다: if (fields.Count < 7 &#124;&#124; (fields.Count - 5) % 2 != 0) |
-| 842 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 buffered run group command is invalid. Use AUTOMATION1:SCRIPT&#124;BUFFERED_RUN_GROUP&#124;queueSize&#124;linesPerCommand&#124;timeoutMs&#124;task&#124;controllerFile...") |
-| 842 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 buffered run group command is invalid. Use AUTOMATION1:SCRIPT&#124;BUFFERED_RUN_GROUP&#124;queueSize&#124;linesPerCommand&#124;timeoutMs&#124;task&#124;controllerFile..."); |
-| 845 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, ReadInt(fields, 2, 100, "QUEUE_SIZE")) |
-| 845 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, 100, "QUEUE_SIZE") |
-| 845 | local-declaration | 지역 변수를 선언합니다: var queueSize = Math.Max(1, ReadInt(fields, 2, 100, "QUEUE_SIZE")); |
-| 845 | variable-initializer | 변수의 초기값을 지정합니다: queueSize = Math.Max(1, ReadInt(fields, 2, 100, "QUEUE_SIZE")) |
-| 846 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(2, ReadInt(fields, 3, 1000, "LINES_PER_COMMAND")) |
-| 846 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 3, 1000, "LINES_PER_COMMAND") |
-| 846 | local-declaration | 지역 변수를 선언합니다: var linesPerCommand = Math.Max(2, ReadInt(fields, 3, 1000, "LINES_PER_COMMAND")); |
-| 846 | variable-initializer | 변수의 초기값을 지정합니다: linesPerCommand = Math.Max(2, ReadInt(fields, 3, 1000, "LINES_PER_COMMAND")) |
-| 847 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, ReadInt(fields, 4, 600000, "TIMEOUT_MS")) |
-| 847 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 4, 600000, "TIMEOUT_MS") |
-| 847 | local-declaration | 지역 변수를 선언합니다: var timeoutMs = Math.Max(0, ReadInt(fields, 4, 600000, "TIMEOUT_MS")); |
-| 847 | variable-initializer | 변수의 초기값을 지정합니다: timeoutMs = Math.Max(0, ReadInt(fields, 4, 600000, "TIMEOUT_MS")) |
-| 848 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<CBufferedRunRequest>() |
-| 848 | local-declaration | 지역 변수를 선언합니다: var requests = new List<CBufferedRunRequest>(); |
-| 848 | variable-initializer | 변수의 초기값을 지정합니다: requests = new List<CBufferedRunRequest>() |
-| 849 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<int>() |
-| 849 | local-declaration | 지역 변수를 선언합니다: var taskIndexes = new HashSet<int>(); |
-| 849 | variable-initializer | 변수의 초기값을 지정합니다: taskIndexes = new HashSet<int>() |
-| 850 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: index += 2 |
-| 850 | variable-initializer | 변수의 초기값을 지정합니다: index = 5 |
-| 850 | for | 초기화·조건·증감이 있는 반복입니다: for (var index = 5; index + 1 < fields.Count; index += 2) |
-| 852 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, index, DefaultTaskIndex, "TASK") |
-| 852 | local-declaration | 지역 변수를 선언합니다: var taskIndex = ReadInt(fields, index, DefaultTaskIndex, "TASK"); |
-| 852 | variable-initializer | 변수의 초기값을 지정합니다: taskIndex = ReadInt(fields, index, DefaultTaskIndex, "TASK") |
-| 853 | local-declaration | 지역 변수를 선언합니다: var controllerFile = fields[index + 1]; |
-| 853 | variable-initializer | 변수의 초기값을 지정합니다: controllerFile = fields[index + 1] |
-| 854 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: taskIndexes.Add(taskIndex) |
-| 854 | if | 조건에 따라 분기합니다: if (!taskIndexes.Add(taskIndex)) |
-| 856 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 buffered run group has duplicated task: {taskIndex}") |
-| 856 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 buffered run group has duplicated task: {taskIndex}"); |
-| 859 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateTask(controller, taskIndex) |
-| 860 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: requests.Add(new CBufferedRunRequest(taskIndex, controllerFile)) |
-| 860 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CBufferedRunRequest(taskIndex, controllerFile) |
-| 863 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RunBufferedControllerFiles(controller, requests, queueSize, linesPerCommand, timeoutMs, cancellationToken) |
-| 863 | return | 호출자에게 값 또는 제어를 반환합니다: return RunBufferedControllerFiles(controller, requests, queueSize, linesPerCommand, timeoutMs, cancellationToken); |
+| 852 | if | 조건에 따라 분기합니다: if (fields.Count < 7 &#124;&#124; (fields.Count - 5) % 2 != 0) |
+| 854 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 buffered run group command is invalid. Use AUTOMATION1:SCRIPT&#124;BUFFERED_RUN_GROUP&#124;queueSize&#124;linesPerCommand&#124;timeoutMs&#124;task&#124;controllerFile...") |
+| 854 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 buffered run group command is invalid. Use AUTOMATION1:SCRIPT&#124;BUFFERED_RUN_GROUP&#124;queueSize&#124;linesPerCommand&#124;timeoutMs&#124;task&#124;controllerFile..."); |
+| 857 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, ReadInt(fields, 2, 100, "QUEUE_SIZE")) |
+| 857 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 2, 100, "QUEUE_SIZE") |
+| 857 | local-declaration | 지역 변수를 선언합니다: var queueSize = Math.Max(1, ReadInt(fields, 2, 100, "QUEUE_SIZE")); |
+| 857 | variable-initializer | 변수의 초기값을 지정합니다: queueSize = Math.Max(1, ReadInt(fields, 2, 100, "QUEUE_SIZE")) |
+| 858 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(2, ReadInt(fields, 3, 1000, "LINES_PER_COMMAND")) |
+| 858 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 3, 1000, "LINES_PER_COMMAND") |
+| 858 | local-declaration | 지역 변수를 선언합니다: var linesPerCommand = Math.Max(2, ReadInt(fields, 3, 1000, "LINES_PER_COMMAND")); |
+| 858 | variable-initializer | 변수의 초기값을 지정합니다: linesPerCommand = Math.Max(2, ReadInt(fields, 3, 1000, "LINES_PER_COMMAND")) |
+| 859 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, ReadInt(fields, 4, 600000, "TIMEOUT_MS")) |
+| 859 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, 4, 600000, "TIMEOUT_MS") |
+| 859 | local-declaration | 지역 변수를 선언합니다: var timeoutMs = Math.Max(0, ReadInt(fields, 4, 600000, "TIMEOUT_MS")); |
+| 859 | variable-initializer | 변수의 초기값을 지정합니다: timeoutMs = Math.Max(0, ReadInt(fields, 4, 600000, "TIMEOUT_MS")) |
+| 860 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<CBufferedRunRequest>() |
+| 860 | local-declaration | 지역 변수를 선언합니다: var requests = new List<CBufferedRunRequest>(); |
+| 860 | variable-initializer | 변수의 초기값을 지정합니다: requests = new List<CBufferedRunRequest>() |
+| 861 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<int>() |
+| 861 | local-declaration | 지역 변수를 선언합니다: var taskIndexes = new HashSet<int>(); |
+| 861 | variable-initializer | 변수의 초기값을 지정합니다: taskIndexes = new HashSet<int>() |
+| 862 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: index += 2 |
+| 862 | variable-initializer | 변수의 초기값을 지정합니다: index = 5 |
+| 862 | for | 초기화·조건·증감이 있는 반복입니다: for (var index = 5; index + 1 < fields.Count; index += 2) |
+| 864 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(fields, index, DefaultTaskIndex, "TASK") |
+| 864 | local-declaration | 지역 변수를 선언합니다: var taskIndex = ReadInt(fields, index, DefaultTaskIndex, "TASK"); |
+| 864 | variable-initializer | 변수의 초기값을 지정합니다: taskIndex = ReadInt(fields, index, DefaultTaskIndex, "TASK") |
+| 865 | local-declaration | 지역 변수를 선언합니다: var controllerFile = fields[index + 1]; |
+| 865 | variable-initializer | 변수의 초기값을 지정합니다: controllerFile = fields[index + 1] |
+| 866 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: taskIndexes.Add(taskIndex) |
+| 866 | if | 조건에 따라 분기합니다: if (!taskIndexes.Add(taskIndex)) |
+| 868 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 buffered run group has duplicated task: {taskIndex}") |
+| 868 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 buffered run group has duplicated task: {taskIndex}"); |
+| 871 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateTask(controller, taskIndex) |
+| 872 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: requests.Add(new CBufferedRunRequest(taskIndex, controllerFile)) |
+| 872 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CBufferedRunRequest(taskIndex, controllerFile) |
+| 875 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: RunBufferedControllerFiles(controller, requests, queueSize, linesPerCommand, timeoutMs, cancellationToken) |
+| 875 | return | 호출자에게 값 또는 제어를 반환합니다: return RunBufferedControllerFiles(controller, requests, queueSize, linesPerCommand, timeoutMs, cancellationToken); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["RunBufferedScriptGroup"]
- N0["L840 if"]
+ N0["L852 if"]
  M -->|포함| N0
- N1["L850 for"]
+ N1["L862 for"]
  M -->|포함| N1
- N2["L854 if"]
+ N2["L866 if"]
  N1 -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `RunBufferedControllerFiles` · L866–918
+### MethodDeclaration `RunBufferedControllerFiles` · L878–930
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:866–918](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L866-L918)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:878–930](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L878-L930)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3195,115 +3272,115 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:835–835](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L835-L835) | RunBufferedControllerFiles | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:863–863](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L863-L863) | RunBufferedControllerFiles | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:847–847](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L847-L847) | RunBufferedControllerFiles | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:875–875](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L875-L875) | RunBufferedControllerFiles | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 868 | new List<CBufferedRunQueue> | resolved | System.Collections.Generic.List<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>.List() |
-| 869 | new List<Exception> | resolved | System.Collections.Generic.List<System.Exception>.List() |
-| 875 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 876 | controller.Runtime.Commands.BeginCommandQueue | unresolved | None |
-| 877 | new CBufferedRunQueue | candidate | OverloadResolutionFailure |
-| 878 | commandQueues.Add | resolved | void System.Collections.Generic.List<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>.Add(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue) |
-| 885 | UpdateActiveBufferedRunTaskStates | resolved | void Drilling.Common.Interface.CAutomation1Comm.UpdateActiveBufferedRunTaskStates(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1050 |
-| 888 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 889 | item.Queue.Commands.ExecuteFromControllerFile | unresolved | None |
-| 892 | UpdateActiveBufferedRunTaskStates | resolved | void Drilling.Common.Interface.CAutomation1Comm.UpdateActiveBufferedRunTaskStates(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1050 |
-| 893 | WaitForBufferedRunTasksComplete | resolved | void Drilling.Common.Interface.CAutomation1Comm.WaitForBufferedRunTasksComplete(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>, int, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:920 |
-| 898 | StopBufferedRunTasks | resolved | void Drilling.Common.Interface.CAutomation1Comm.StopBufferedRunTasks(Controller, System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>, System.Collections.Generic.ICollection<System.Exception>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1141 |
-| 898 | ReadBufferedRunRequests | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest> Drilling.Common.Interface.CAutomation1Comm.ReadBufferedRunRequests(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1039 |
-| 902 | ReadCommandQueueCleanupTimeoutMs | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadCommandQueueCleanupTimeoutMs(System.Exception?, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1183 |
-| 903 | EndBufferedCommandQueues | resolved | void Drilling.Common.Interface.CAutomation1Comm.EndBufferedCommandQueues(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>, int, System.Collections.Generic.ICollection<System.Exception>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1161 |
-| 908 | AddCleanupExceptions | resolved | void Drilling.Common.Interface.CAutomation1Comm.AddCleanupExceptions(System.Exception, System.Collections.Generic.IReadOnlyCollection<System.Exception>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1198 |
-| 909 | ExceptionDispatchInfo.Capture(runException).Throw | resolved | void System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw() |
-| 909 | ExceptionDispatchInfo.Capture | resolved | System.Runtime.ExceptionServices.ExceptionDispatchInfo System.Runtime.ExceptionServices.ExceptionDispatchInfo.Capture(System.Exception) |
-| 914 | new AggregateException | resolved | System.AggregateException.AggregateException(string?, System.Collections.Generic.IEnumerable<System.Exception>) |
-| 917 | string.Join | resolved | string string.Join(string?, params System.ReadOnlySpan<string?>) |
-| 917 | requests.Count.ToString | resolved | string int.ToString(System.IFormatProvider?) |
-| 917 | queueSize.ToString | resolved | string int.ToString(System.IFormatProvider?) |
-| 917 | linesPerCommand.ToString | resolved | string int.ToString(System.IFormatProvider?) |
+| 880 | new List<CBufferedRunQueue> | resolved | System.Collections.Generic.List<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>.List() |
+| 881 | new List<Exception> | resolved | System.Collections.Generic.List<System.Exception>.List() |
+| 887 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 888 | controller.Runtime.Commands.BeginCommandQueue | unresolved | None |
+| 889 | new CBufferedRunQueue | candidate | OverloadResolutionFailure |
+| 890 | commandQueues.Add | resolved | void System.Collections.Generic.List<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>.Add(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue) |
+| 897 | UpdateActiveBufferedRunTaskStates | resolved | void Drilling.Common.Interface.CAutomation1Comm.UpdateActiveBufferedRunTaskStates(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1062 |
+| 900 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 901 | item.Queue.Commands.ExecuteFromControllerFile | unresolved | None |
+| 904 | UpdateActiveBufferedRunTaskStates | resolved | void Drilling.Common.Interface.CAutomation1Comm.UpdateActiveBufferedRunTaskStates(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1062 |
+| 905 | WaitForBufferedRunTasksComplete | resolved | void Drilling.Common.Interface.CAutomation1Comm.WaitForBufferedRunTasksComplete(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>, int, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:932 |
+| 910 | StopBufferedRunTasks | resolved | void Drilling.Common.Interface.CAutomation1Comm.StopBufferedRunTasks(Controller, System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>, System.Collections.Generic.ICollection<System.Exception>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1153 |
+| 910 | ReadBufferedRunRequests | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest> Drilling.Common.Interface.CAutomation1Comm.ReadBufferedRunRequests(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1051 |
+| 914 | ReadCommandQueueCleanupTimeoutMs | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadCommandQueueCleanupTimeoutMs(System.Exception?, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1195 |
+| 915 | EndBufferedCommandQueues | resolved | void Drilling.Common.Interface.CAutomation1Comm.EndBufferedCommandQueues(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>, int, System.Collections.Generic.ICollection<System.Exception>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1173 |
+| 920 | AddCleanupExceptions | resolved | void Drilling.Common.Interface.CAutomation1Comm.AddCleanupExceptions(System.Exception, System.Collections.Generic.IReadOnlyCollection<System.Exception>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1210 |
+| 921 | ExceptionDispatchInfo.Capture(runException).Throw | resolved | void System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw() |
+| 921 | ExceptionDispatchInfo.Capture | resolved | System.Runtime.ExceptionServices.ExceptionDispatchInfo System.Runtime.ExceptionServices.ExceptionDispatchInfo.Capture(System.Exception) |
+| 926 | new AggregateException | resolved | System.AggregateException.AggregateException(string?, System.Collections.Generic.IEnumerable<System.Exception>) |
+| 929 | string.Join | resolved | string string.Join(string?, params System.ReadOnlySpan<string?>) |
+| 929 | requests.Count.ToString | resolved | string int.ToString(System.IFormatProvider?) |
+| 929 | queueSize.ToString | resolved | string int.ToString(System.IFormatProvider?) |
+| 929 | linesPerCommand.ToString | resolved | string int.ToString(System.IFormatProvider?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 868 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<CBufferedRunQueue>() |
-| 868 | local-declaration | 지역 변수를 선언합니다: var commandQueues = new List<CBufferedRunQueue>(); |
-| 868 | variable-initializer | 변수의 초기값을 지정합니다: commandQueues = new List<CBufferedRunQueue>() |
-| 869 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<Exception>() |
-| 869 | local-declaration | 지역 변수를 선언합니다: var cleanupExceptions = new List<Exception>(); |
-| 869 | variable-initializer | 변수의 초기값을 지정합니다: cleanupExceptions = new List<Exception>() |
-| 870 | local-declaration | 지역 변수를 선언합니다: Exception? runException = null; |
-| 870 | variable-initializer | 변수의 초기값을 지정합니다: runException = null |
-| 871 | try | 예외 처리 범위입니다: try |
-| 873 | foreach | 컬렉션 요소를 순회합니다: foreach (var request in requests) |
-| 875 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
-| 876 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.BeginCommandQueue(request.TaskIndex, queueSize, shouldBlockIfFull: false) |
-| 876 | local-declaration | 지역 변수를 선언합니다: var commandQueue = controller.Runtime.Commands.BeginCommandQueue(request.TaskIndex, queueSize, shouldBlockIfFull: false); |
-| 876 | variable-initializer | 변수의 초기값을 지정합니다: commandQueue = controller.Runtime.Commands.BeginCommandQueue(request.TaskIndex, queueSize, shouldBlockIfFull: false) |
-| 877 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CBufferedRunQueue(request, commandQueue, 0) |
-| 877 | local-declaration | 지역 변수를 선언합니다: var commandQueueEntry = new CBufferedRunQueue(request, commandQueue, 0); |
-| 877 | variable-initializer | 변수의 초기값을 지정합니다: commandQueueEntry = new CBufferedRunQueue(request, commandQueue, 0) |
-| 878 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: commandQueues.Add(commandQueueEntry) |
-| 879 | assignment | 값을 대상에 대입합니다: commandQueues[^1] = commandQueueEntry with { InitialNumberOfTimesEmptied = commandQueue.Status.NumberOfTimesEmptied } |
-| 881 | assignment | 값을 대상에 대입합니다: InitialNumberOfTimesEmptied = commandQueue.Status.NumberOfTimesEmptied |
-| 885 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: UpdateActiveBufferedRunTaskStates(controller, commandQueues) |
-| 886 | foreach | 컬렉션 요소를 순회합니다: foreach (var item in commandQueues) |
-| 888 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
-| 889 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Queue.Commands.ExecuteFromControllerFile(item.Request.ControllerFile, linesPerCommand) |
-| 892 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: UpdateActiveBufferedRunTaskStates(controller, commandQueues) |
-| 893 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitForBufferedRunTasksComplete(controller, commandQueues, timeoutMs, cancellationToken) |
-| 895 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
-| 897 | assignment | 값을 대상에 대입합니다: runException = ex |
-| 898 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopBufferedRunTasks(controller, ReadBufferedRunRequests(commandQueues), cleanupExceptions) |
-| 898 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBufferedRunRequests(commandQueues) |
-| 900 | finally | 종료 정리 구간입니다: finally |
-| 902 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadCommandQueueCleanupTimeoutMs(runException, timeoutMs) |
-| 902 | local-declaration | 지역 변수를 선언합니다: var cleanupTimeoutMs = ReadCommandQueueCleanupTimeoutMs(runException, timeoutMs); |
-| 902 | variable-initializer | 변수의 초기값을 지정합니다: cleanupTimeoutMs = ReadCommandQueueCleanupTimeoutMs(runException, timeoutMs) |
-| 903 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: EndBufferedCommandQueues(controller, commandQueues, cleanupTimeoutMs, cleanupExceptions) |
-| 906 | if | 조건에 따라 분기합니다: if (runException is not null) |
-| 908 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AddCleanupExceptions(runException, cleanupExceptions) |
-| 909 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExceptionDispatchInfo.Capture(runException).Throw() |
-| 909 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExceptionDispatchInfo.Capture(runException) |
-| 912 | if | 조건에 따라 분기합니다: if (cleanupExceptions.Count > 0) |
-| 914 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new AggregateException("Automation1 buffered run cleanup failed.", cleanupExceptions) |
-| 914 | throw | 예외를 발생/전달합니다: throw new AggregateException("Automation1 buffered run cleanup failed.", cleanupExceptions); |
-| 917 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(":", "OK", "SCRIPT", "BUFFERED_RUN", requests.Count.ToString(CultureInfo.InvariantCulture), queueSize.ToString(CultureInfo.InvariantCulture), linesPerCommand.ToString(CultureInfo.InvariantCulture)) |
-| 917 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: requests.Count.ToString(CultureInfo.InvariantCulture) |
-| 917 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: queueSize.ToString(CultureInfo.InvariantCulture) |
-| 917 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: linesPerCommand.ToString(CultureInfo.InvariantCulture) |
-| 917 | return | 호출자에게 값 또는 제어를 반환합니다: return string.Join(":", "OK", "SCRIPT", "BUFFERED_RUN", requests.Count.ToString(CultureInfo.InvariantCulture), queueSize.ToString(CultureInfo.InvariantCulture), linesPerCommand.ToString(CultureInfo.InvariantCulture)); |
+| 880 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<CBufferedRunQueue>() |
+| 880 | local-declaration | 지역 변수를 선언합니다: var commandQueues = new List<CBufferedRunQueue>(); |
+| 880 | variable-initializer | 변수의 초기값을 지정합니다: commandQueues = new List<CBufferedRunQueue>() |
+| 881 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<Exception>() |
+| 881 | local-declaration | 지역 변수를 선언합니다: var cleanupExceptions = new List<Exception>(); |
+| 881 | variable-initializer | 변수의 초기값을 지정합니다: cleanupExceptions = new List<Exception>() |
+| 882 | local-declaration | 지역 변수를 선언합니다: Exception? runException = null; |
+| 882 | variable-initializer | 변수의 초기값을 지정합니다: runException = null |
+| 883 | try | 예외 처리 범위입니다: try |
+| 885 | foreach | 컬렉션 요소를 순회합니다: foreach (var request in requests) |
+| 887 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
+| 888 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.BeginCommandQueue(request.TaskIndex, queueSize, shouldBlockIfFull: false) |
+| 888 | local-declaration | 지역 변수를 선언합니다: var commandQueue = controller.Runtime.Commands.BeginCommandQueue(request.TaskIndex, queueSize, shouldBlockIfFull: false); |
+| 888 | variable-initializer | 변수의 초기값을 지정합니다: commandQueue = controller.Runtime.Commands.BeginCommandQueue(request.TaskIndex, queueSize, shouldBlockIfFull: false) |
+| 889 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CBufferedRunQueue(request, commandQueue, 0) |
+| 889 | local-declaration | 지역 변수를 선언합니다: var commandQueueEntry = new CBufferedRunQueue(request, commandQueue, 0); |
+| 889 | variable-initializer | 변수의 초기값을 지정합니다: commandQueueEntry = new CBufferedRunQueue(request, commandQueue, 0) |
+| 890 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: commandQueues.Add(commandQueueEntry) |
+| 891 | assignment | 값을 대상에 대입합니다: commandQueues[^1] = commandQueueEntry with { InitialNumberOfTimesEmptied = commandQueue.Status.NumberOfTimesEmptied } |
+| 893 | assignment | 값을 대상에 대입합니다: InitialNumberOfTimesEmptied = commandQueue.Status.NumberOfTimesEmptied |
+| 897 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: UpdateActiveBufferedRunTaskStates(controller, commandQueues) |
+| 898 | foreach | 컬렉션 요소를 순회합니다: foreach (var item in commandQueues) |
+| 900 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
+| 901 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Queue.Commands.ExecuteFromControllerFile(item.Request.ControllerFile, linesPerCommand) |
+| 904 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: UpdateActiveBufferedRunTaskStates(controller, commandQueues) |
+| 905 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitForBufferedRunTasksComplete(controller, commandQueues, timeoutMs, cancellationToken) |
+| 907 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
+| 909 | assignment | 값을 대상에 대입합니다: runException = ex |
+| 910 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: StopBufferedRunTasks(controller, ReadBufferedRunRequests(commandQueues), cleanupExceptions) |
+| 910 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBufferedRunRequests(commandQueues) |
+| 912 | finally | 종료 정리 구간입니다: finally |
+| 914 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadCommandQueueCleanupTimeoutMs(runException, timeoutMs) |
+| 914 | local-declaration | 지역 변수를 선언합니다: var cleanupTimeoutMs = ReadCommandQueueCleanupTimeoutMs(runException, timeoutMs); |
+| 914 | variable-initializer | 변수의 초기값을 지정합니다: cleanupTimeoutMs = ReadCommandQueueCleanupTimeoutMs(runException, timeoutMs) |
+| 915 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: EndBufferedCommandQueues(controller, commandQueues, cleanupTimeoutMs, cleanupExceptions) |
+| 918 | if | 조건에 따라 분기합니다: if (runException is not null) |
+| 920 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AddCleanupExceptions(runException, cleanupExceptions) |
+| 921 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExceptionDispatchInfo.Capture(runException).Throw() |
+| 921 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExceptionDispatchInfo.Capture(runException) |
+| 924 | if | 조건에 따라 분기합니다: if (cleanupExceptions.Count > 0) |
+| 926 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new AggregateException("Automation1 buffered run cleanup failed.", cleanupExceptions) |
+| 926 | throw | 예외를 발생/전달합니다: throw new AggregateException("Automation1 buffered run cleanup failed.", cleanupExceptions); |
+| 929 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(":", "OK", "SCRIPT", "BUFFERED_RUN", requests.Count.ToString(CultureInfo.InvariantCulture), queueSize.ToString(CultureInfo.InvariantCulture), linesPerCommand.ToString(CultureInfo.InvariantCulture)) |
+| 929 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: requests.Count.ToString(CultureInfo.InvariantCulture) |
+| 929 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: queueSize.ToString(CultureInfo.InvariantCulture) |
+| 929 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: linesPerCommand.ToString(CultureInfo.InvariantCulture) |
+| 929 | return | 호출자에게 값 또는 제어를 반환합니다: return string.Join(":", "OK", "SCRIPT", "BUFFERED_RUN", requests.Count.ToString(CultureInfo.InvariantCulture), queueSize.ToString(CultureInfo.InvariantCulture), linesPerCommand.ToString(CultureInfo.InvariantCulture)); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["RunBufferedControllerFiles"]
- N0["L871 try"]
+ N0["L883 try"]
  M -->|포함| N0
- N1["L873 foreach"]
+ N1["L885 foreach"]
  N0 -->|포함| N1
- N2["L886 foreach"]
+ N2["L898 foreach"]
  N0 -->|포함| N2
- N3["L895 catch"]
+ N3["L907 catch"]
  N0 -->|포함| N3
- N4["L900 finally"]
+ N4["L912 finally"]
  N0 -->|포함| N4
- N5["L906 if"]
+ N5["L918 if"]
  M -->|포함| N5
- N6["L912 if"]
+ N6["L924 if"]
  M -->|포함| N6
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `WaitForBufferedRunTasksComplete` · L920–944
+### MethodDeclaration `WaitForBufferedRunTasksComplete` · L932–956
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:920–944](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L920-L944)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:932–956](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L932-L956)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3325,72 +3402,72 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:893–893](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L893-L893) | WaitForBufferedRunTasksComplete | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:905–905](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L905-L905) | WaitForBufferedRunTasksComplete | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 922 | commandQueues.ToArray | resolved | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue[] System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>.ToArray<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>() |
-| 926 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 928 | ReadBufferedRunTaskStates(controller, queueList).Select(state => state with { FeedComplete = true }).ToArray | resolved | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState[] System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>.ToArray<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>() |
-| 928 | ReadBufferedRunTaskStates(controller, queueList).Select | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>.Select<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>(System.Func<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) |
-| 928 | ReadBufferedRunTaskStates | resolved | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState[] Drilling.Common.Interface.CAutomation1Comm.ReadBufferedRunTaskStates(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:965 |
-| 929 | SetActiveBufferedRunTaskStates | resolved | void Drilling.Common.Interface.CAutomation1Comm.SetActiveBufferedRunTaskStates(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1061 |
-| 930 | FindBufferedRunErrorState | resolved | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState? Drilling.Common.Interface.CAutomation1Comm.FindBufferedRunErrorState(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:976 |
-| 933 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 936 | AreBufferedRunQueuesComplete | resolved | bool Drilling.Common.Interface.CAutomation1Comm.AreBufferedRunQueuesComplete(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:989 |
-| 941 | ThrowIfBufferedRunTimeout | resolved | void Drilling.Common.Interface.CAutomation1Comm.ThrowIfBufferedRunTimeout(long, int, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1002 |
-| 942 | WaitBufferedRunPollInterval | resolved | void Drilling.Common.Interface.CAutomation1Comm.WaitBufferedRunPollInterval(long, int, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1016 |
+| 934 | commandQueues.ToArray | resolved | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue[] System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>.ToArray<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>() |
+| 938 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
+| 940 | ReadBufferedRunTaskStates(controller, queueList).Select(state => state with { FeedComplete = true }).ToArray | resolved | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState[] System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>.ToArray<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>() |
+| 940 | ReadBufferedRunTaskStates(controller, queueList).Select | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>.Select<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>(System.Func<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) |
+| 940 | ReadBufferedRunTaskStates | resolved | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState[] Drilling.Common.Interface.CAutomation1Comm.ReadBufferedRunTaskStates(Controller, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:977 |
+| 941 | SetActiveBufferedRunTaskStates | resolved | void Drilling.Common.Interface.CAutomation1Comm.SetActiveBufferedRunTaskStates(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1073 |
+| 942 | FindBufferedRunErrorState | resolved | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState? Drilling.Common.Interface.CAutomation1Comm.FindBufferedRunErrorState(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:988 |
+| 945 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 948 | AreBufferedRunQueuesComplete | resolved | bool Drilling.Common.Interface.CAutomation1Comm.AreBufferedRunQueuesComplete(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1001 |
+| 953 | ThrowIfBufferedRunTimeout | resolved | void Drilling.Common.Interface.CAutomation1Comm.ThrowIfBufferedRunTimeout(long, int, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1014 |
+| 954 | WaitBufferedRunPollInterval | resolved | void Drilling.Common.Interface.CAutomation1Comm.WaitBufferedRunPollInterval(long, int, System.Threading.CancellationToken) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1028 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 922 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: commandQueues.ToArray() |
-| 922 | local-declaration | 지역 변수를 선언합니다: var queueList = commandQueues.ToArray(); |
-| 922 | variable-initializer | 변수의 초기값을 지정합니다: queueList = commandQueues.ToArray() |
-| 923 | local-declaration | 지역 변수를 선언합니다: var startedAt = Environment.TickCount64; |
-| 923 | variable-initializer | 변수의 초기값을 지정합니다: startedAt = Environment.TickCount64 |
-| 924 | while | 조건을 먼저 확인하며 반복합니다: while (true) |
-| 926 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
-| 928 | assignment | 값을 대상에 대입합니다: FeedComplete = true |
-| 928 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBufferedRunTaskStates(controller, queueList).Select(state => state with { FeedComplete = true }).ToArray() |
-| 928 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBufferedRunTaskStates(controller, queueList).Select(state => state with { FeedComplete = true }) |
-| 928 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBufferedRunTaskStates(controller, queueList) |
-| 928 | local-declaration | 지역 변수를 선언합니다: var states = ReadBufferedRunTaskStates(controller, queueList).Select(state => state with { FeedComplete = true }).ToArray(); |
-| 928 | variable-initializer | 변수의 초기값을 지정합니다: states = ReadBufferedRunTaskStates(controller, queueList).Select(state => state with { FeedComplete = true }).ToArray() |
-| 929 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetActiveBufferedRunTaskStates(states) |
-| 930 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FindBufferedRunErrorState(states) |
-| 930 | local-declaration | 지역 변수를 선언합니다: var errorState = FindBufferedRunErrorState(states); |
-| 930 | variable-initializer | 변수의 초기값을 지정합니다: errorState = FindBufferedRunErrorState(states) |
-| 931 | if | 조건에 따라 분기합니다: if (errorState is not null) |
-| 933 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 buffered run task error. Task={errorState.TaskIndex}, Error={errorState.Error}") |
-| 933 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 buffered run task error. Task={errorState.TaskIndex}, Error={errorState.Error}"); |
-| 936 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AreBufferedRunQueuesComplete(states) |
-| 936 | if | 조건에 따라 분기합니다: if (AreBufferedRunQueuesComplete(states)) |
-| 938 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 941 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ThrowIfBufferedRunTimeout(startedAt, timeoutMs, states) |
-| 942 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitBufferedRunPollInterval(startedAt, timeoutMs, cancellationToken) |
+| 934 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: commandQueues.ToArray() |
+| 934 | local-declaration | 지역 변수를 선언합니다: var queueList = commandQueues.ToArray(); |
+| 934 | variable-initializer | 변수의 초기값을 지정합니다: queueList = commandQueues.ToArray() |
+| 935 | local-declaration | 지역 변수를 선언합니다: var startedAt = Environment.TickCount64; |
+| 935 | variable-initializer | 변수의 초기값을 지정합니다: startedAt = Environment.TickCount64 |
+| 936 | while | 조건을 먼저 확인하며 반복합니다: while (true) |
+| 938 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested() |
+| 940 | assignment | 값을 대상에 대입합니다: FeedComplete = true |
+| 940 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBufferedRunTaskStates(controller, queueList).Select(state => state with { FeedComplete = true }).ToArray() |
+| 940 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBufferedRunTaskStates(controller, queueList).Select(state => state with { FeedComplete = true }) |
+| 940 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBufferedRunTaskStates(controller, queueList) |
+| 940 | local-declaration | 지역 변수를 선언합니다: var states = ReadBufferedRunTaskStates(controller, queueList).Select(state => state with { FeedComplete = true }).ToArray(); |
+| 940 | variable-initializer | 변수의 초기값을 지정합니다: states = ReadBufferedRunTaskStates(controller, queueList).Select(state => state with { FeedComplete = true }).ToArray() |
+| 941 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetActiveBufferedRunTaskStates(states) |
+| 942 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FindBufferedRunErrorState(states) |
+| 942 | local-declaration | 지역 변수를 선언합니다: var errorState = FindBufferedRunErrorState(states); |
+| 942 | variable-initializer | 변수의 초기값을 지정합니다: errorState = FindBufferedRunErrorState(states) |
+| 943 | if | 조건에 따라 분기합니다: if (errorState is not null) |
+| 945 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 buffered run task error. Task={errorState.TaskIndex}, Error={errorState.Error}") |
+| 945 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 buffered run task error. Task={errorState.TaskIndex}, Error={errorState.Error}"); |
+| 948 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AreBufferedRunQueuesComplete(states) |
+| 948 | if | 조건에 따라 분기합니다: if (AreBufferedRunQueuesComplete(states)) |
+| 950 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 953 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ThrowIfBufferedRunTimeout(startedAt, timeoutMs, states) |
+| 954 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitBufferedRunPollInterval(startedAt, timeoutMs, cancellationToken) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["WaitForBufferedRunTasksComplete"]
- N0["L924 while"]
+ N0["L936 while"]
  M -->|포함| N0
- N1["L931 if"]
+ N1["L943 if"]
  N0 -->|포함| N1
- N2["L936 if"]
+ N2["L948 if"]
  N0 -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadBufferedRunTaskState` · L946–963
+### MethodDeclaration `ReadBufferedRunTaskState` · L958–975
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:946–963](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L946-L963)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:958–975](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L958-L975)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3410,37 +3487,37 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:970–970](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L970-L970) | ReadBufferedRunTaskState | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1055–1055](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1055-L1055) | ReadBufferedRunTaskState | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:982–982](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L982-L982) | ReadBufferedRunTaskState | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1067–1067](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1067-L1067) | ReadBufferedRunTaskState | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 949 | ValidateTask | resolved | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1710 |
-| 952 | new CBufferedRunTaskState | candidate | OverloadResolutionFailure |
-| 961 | .ToString | unresolved | None |
+| 961 | ValidateTask | resolved | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1722 |
+| 964 | new CBufferedRunTaskState | candidate | OverloadResolutionFailure |
+| 973 | .ToString | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 948 | local-declaration | 지역 변수를 선언합니다: var request = commandQueue.Request; |
-| 948 | variable-initializer | 변수의 초기값을 지정합니다: request = commandQueue.Request |
-| 949 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateTask(controller, request.TaskIndex) |
-| 950 | local-declaration | 지역 변수를 선언합니다: var taskStatus = controller.Runtime.Tasks[request.TaskIndex].Status; |
-| 950 | variable-initializer | 변수의 초기값을 지정합니다: taskStatus = controller.Runtime.Tasks[request.TaskIndex].Status |
-| 951 | local-declaration | 지역 변수를 선언합니다: var queueStatus = commandQueue.Queue.Status; |
-| 951 | variable-initializer | 변수의 초기값을 지정합니다: queueStatus = commandQueue.Queue.Status |
-| 952 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CBufferedRunTaskState( request.TaskIndex, request.ControllerFile, taskStatus.TaskState, queueStatus.NumberOfTimesEmptied, commandQueue.InitialNumberOfTimesEmptied, queueStatus.NumberOfExecutedCommands, queueStatus.Nu… |
-| 952 | return | 호출자에게 값 또는 제어를 반환합니다: return new CBufferedRunTaskState( request.TaskIndex, request.ControllerFile, taskStatus.TaskState, queueStatus.NumberOfTimesEmptied, commandQueue.InitialNumberOfTimesEmptied, queueStatus.NumberOfExecutedCommands, queueStatus.Numbe |
-| 961 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() |
+| 960 | local-declaration | 지역 변수를 선언합니다: var request = commandQueue.Request; |
+| 960 | variable-initializer | 변수의 초기값을 지정합니다: request = commandQueue.Request |
+| 961 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateTask(controller, request.TaskIndex) |
+| 962 | local-declaration | 지역 변수를 선언합니다: var taskStatus = controller.Runtime.Tasks[request.TaskIndex].Status; |
+| 962 | variable-initializer | 변수의 초기값을 지정합니다: taskStatus = controller.Runtime.Tasks[request.TaskIndex].Status |
+| 963 | local-declaration | 지역 변수를 선언합니다: var queueStatus = commandQueue.Queue.Status; |
+| 963 | variable-initializer | 변수의 초기값을 지정합니다: queueStatus = commandQueue.Queue.Status |
+| 964 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CBufferedRunTaskState( request.TaskIndex, request.ControllerFile, taskStatus.TaskState, queueStatus.NumberOfTimesEmptied, commandQueue.InitialNumberOfTimesEmptied, queueStatus.NumberOfExecutedCommands, queueStatus.Nu… |
+| 964 | return | 호출자에게 값 또는 제어를 반환합니다: return new CBufferedRunTaskState( request.TaskIndex, request.ControllerFile, taskStatus.TaskState, queueStatus.NumberOfTimesEmptied, commandQueue.InitialNumberOfTimesEmptied, queueStatus.NumberOfExecutedCommands, queueStatus.Numbe |
+| 973 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadBufferedRunTaskStates` · L965–974
+### MethodDeclaration `ReadBufferedRunTaskStates` · L977–986
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:965–974](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L965-L974)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:977–986](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L977-L986)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3460,40 +3537,40 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:928–928](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L928-L928) | ReadBufferedRunTaskStates | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:940–940](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L940-L940) | ReadBufferedRunTaskStates | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 970 | ReadBufferedRunTaskState | resolved | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState Drilling.Common.Interface.CAutomation1Comm.ReadBufferedRunTaskState(Controller, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:946 |
+| 982 | ReadBufferedRunTaskState | resolved | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState Drilling.Common.Interface.CAutomation1Comm.ReadBufferedRunTaskState(Controller, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:958 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 967 | local-declaration | 지역 변수를 선언합니다: var states = new CBufferedRunTaskState[commandQueues.Count]; |
-| 967 | variable-initializer | 변수의 초기값을 지정합니다: states = new CBufferedRunTaskState[commandQueues.Count] |
-| 968 | variable-initializer | 변수의 초기값을 지정합니다: index = 0 |
-| 968 | for | 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < commandQueues.Count; index++) |
-| 970 | assignment | 값을 대상에 대입합니다: states[index] = ReadBufferedRunTaskState(controller, commandQueues[index]) |
-| 970 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBufferedRunTaskState(controller, commandQueues[index]) |
-| 973 | return | 호출자에게 값 또는 제어를 반환합니다: return states; |
+| 979 | local-declaration | 지역 변수를 선언합니다: var states = new CBufferedRunTaskState[commandQueues.Count]; |
+| 979 | variable-initializer | 변수의 초기값을 지정합니다: states = new CBufferedRunTaskState[commandQueues.Count] |
+| 980 | variable-initializer | 변수의 초기값을 지정합니다: index = 0 |
+| 980 | for | 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < commandQueues.Count; index++) |
+| 982 | assignment | 값을 대상에 대입합니다: states[index] = ReadBufferedRunTaskState(controller, commandQueues[index]) |
+| 982 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBufferedRunTaskState(controller, commandQueues[index]) |
+| 985 | return | 호출자에게 값 또는 제어를 반환합니다: return states; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReadBufferedRunTaskStates"]
- N0["L968 for"]
+ N0["L980 for"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `FindBufferedRunErrorState` · L976–987
+### MethodDeclaration `FindBufferedRunErrorState` · L988–999
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:976–987](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L976-L987)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:988–999](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L988-L999)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3512,33 +3589,33 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:930–930](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L930-L930) | FindBufferedRunErrorState | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:942–942](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L942-L942) | FindBufferedRunErrorState | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 978 | foreach | 컬렉션 요소를 순회합니다: foreach (var state in states) |
-| 980 | if | 조건에 따라 분기합니다: if (state.State == TaskState.Error) |
-| 982 | return | 호출자에게 값 또는 제어를 반환합니다: return state; |
-| 986 | return | 호출자에게 값 또는 제어를 반환합니다: return null; |
+| 990 | foreach | 컬렉션 요소를 순회합니다: foreach (var state in states) |
+| 992 | if | 조건에 따라 분기합니다: if (state.State == TaskState.Error) |
+| 994 | return | 호출자에게 값 또는 제어를 반환합니다: return state; |
+| 998 | return | 호출자에게 값 또는 제어를 반환합니다: return null; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["FindBufferedRunErrorState"]
- N0["L978 foreach"]
+ N0["L990 foreach"]
  M -->|포함| N0
- N1["L980 if"]
+ N1["L992 if"]
  N0 -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `AreBufferedRunQueuesComplete` · L989–1000
+### MethodDeclaration `AreBufferedRunQueuesComplete` · L1001–1012
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:989–1000](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L989-L1000)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1001–1012](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1001-L1012)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3557,40 +3634,40 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:936–936](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L936-L936) | AreBufferedRunQueuesComplete | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:948–948](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L948-L948) | AreBufferedRunQueuesComplete | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 993 | IsBufferedRunQueueComplete | resolved | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunQueueComplete(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1119 |
+| 1005 | IsBufferedRunQueueComplete | resolved | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunQueueComplete(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1131 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 991 | foreach | 컬렉션 요소를 순회합니다: foreach (var state in states) |
-| 993 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsBufferedRunQueueComplete(state) |
-| 993 | if | 조건에 따라 분기합니다: if (!IsBufferedRunQueueComplete(state)) |
-| 995 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 999 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 1003 | foreach | 컬렉션 요소를 순회합니다: foreach (var state in states) |
+| 1005 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsBufferedRunQueueComplete(state) |
+| 1005 | if | 조건에 따라 분기합니다: if (!IsBufferedRunQueueComplete(state)) |
+| 1007 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 1011 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["AreBufferedRunQueuesComplete"]
- N0["L991 foreach"]
+ N0["L1003 foreach"]
  M -->|포함| N0
- N1["L993 if"]
+ N1["L1005 if"]
  N0 -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ThrowIfBufferedRunTimeout` · L1002–1014
+### MethodDeclaration `ThrowIfBufferedRunTimeout` · L1014–1026
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1002–1014](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1002-L1014)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1014–1026](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1014-L1026)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3611,44 +3688,44 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:941–941](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L941-L941) | ThrowIfBufferedRunTimeout | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:953–953](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L953-L953) | ThrowIfBufferedRunTimeout | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1012 | new TimeoutException | resolved | System.TimeoutException.TimeoutException(string?) |
-| 1012 | FormatBufferedRunTaskStates | resolved | string Drilling.Common.Interface.CAutomation1Comm.FormatBufferedRunTaskStates(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1130 |
+| 1024 | new TimeoutException | resolved | System.TimeoutException.TimeoutException(string?) |
+| 1024 | FormatBufferedRunTaskStates | resolved | string Drilling.Common.Interface.CAutomation1Comm.FormatBufferedRunTaskStates(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1142 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1004 | if | 조건에 따라 분기합니다: if (timeoutMs <= 0) |
-| 1006 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 1009 | local-declaration | 지역 변수를 선언합니다: var elapsedMs = Environment.TickCount64 - startedAt; |
-| 1009 | variable-initializer | 변수의 초기값을 지정합니다: elapsedMs = Environment.TickCount64 - startedAt |
-| 1010 | if | 조건에 따라 분기합니다: if (elapsedMs >= timeoutMs) |
-| 1012 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException($"Automation1 buffered run task queue drain timeout. TimeoutMs={timeoutMs}, States={FormatBufferedRunTaskStates(states)}") |
-| 1012 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatBufferedRunTaskStates(states) |
-| 1012 | throw | 예외를 발생/전달합니다: throw new TimeoutException($"Automation1 buffered run task queue drain timeout. TimeoutMs={timeoutMs}, States={FormatBufferedRunTaskStates(states)}"); |
+| 1016 | if | 조건에 따라 분기합니다: if (timeoutMs <= 0) |
+| 1018 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 1021 | local-declaration | 지역 변수를 선언합니다: var elapsedMs = Environment.TickCount64 - startedAt; |
+| 1021 | variable-initializer | 변수의 초기값을 지정합니다: elapsedMs = Environment.TickCount64 - startedAt |
+| 1022 | if | 조건에 따라 분기합니다: if (elapsedMs >= timeoutMs) |
+| 1024 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException($"Automation1 buffered run task queue drain timeout. TimeoutMs={timeoutMs}, States={FormatBufferedRunTaskStates(states)}") |
+| 1024 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatBufferedRunTaskStates(states) |
+| 1024 | throw | 예외를 발생/전달합니다: throw new TimeoutException($"Automation1 buffered run task queue drain timeout. TimeoutMs={timeoutMs}, States={FormatBufferedRunTaskStates(states)}"); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ThrowIfBufferedRunTimeout"]
- N0["L1004 if"]
+ N0["L1016 if"]
  M -->|포함| N0
- N1["L1010 if"]
+ N1["L1022 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `WaitBufferedRunPollInterval` · L1016–1037
+### MethodDeclaration `WaitBufferedRunPollInterval` · L1028–1049
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1016–1037](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1016-L1037)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1028–1049](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1028-L1049)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3669,52 +3746,52 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:942–942](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L942-L942) | WaitBufferedRunPollInterval | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:954–954](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L954-L954) | WaitBufferedRunPollInterval | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1028 | Math.Min | resolved | long System.Math.Min(long, long) |
-| 1036 | cancellationToken.WaitHandle.WaitOne | resolved · 동적 구현 선택 가능 | bool System.Threading.WaitHandle.WaitOne(int) |
+| 1040 | Math.Min | resolved | long System.Math.Min(long, long) |
+| 1048 | cancellationToken.WaitHandle.WaitOne | resolved · 동적 구현 선택 가능 | bool System.Threading.WaitHandle.WaitOne(int) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1018 | local-declaration | 지역 변수를 선언합니다: var waitMs = CommandQueuePollIntervalMs; |
-| 1018 | variable-initializer | 변수의 초기값을 지정합니다: waitMs = CommandQueuePollIntervalMs |
-| 1019 | if | 조건에 따라 분기합니다: if (timeoutMs > 0) |
-| 1021 | local-declaration | 지역 변수를 선언합니다: var elapsedMs = Environment.TickCount64 - startedAt; |
-| 1021 | variable-initializer | 변수의 초기값을 지정합니다: elapsedMs = Environment.TickCount64 - startedAt |
-| 1022 | local-declaration | 지역 변수를 선언합니다: var remainingMs = timeoutMs - elapsedMs; |
-| 1022 | variable-initializer | 변수의 초기값을 지정합니다: remainingMs = timeoutMs - elapsedMs |
-| 1023 | if | 조건에 따라 분기합니다: if (remainingMs <= 0) |
-| 1025 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 1028 | assignment | 값을 대상에 대입합니다: waitMs = (int)Math.Min(waitMs, remainingMs) |
-| 1028 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(waitMs, remainingMs) |
-| 1031 | if | 조건에 따라 분기합니다: if (waitMs <= 0) |
-| 1033 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 1036 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.WaitHandle.WaitOne(waitMs) |
+| 1030 | local-declaration | 지역 변수를 선언합니다: var waitMs = CommandQueuePollIntervalMs; |
+| 1030 | variable-initializer | 변수의 초기값을 지정합니다: waitMs = CommandQueuePollIntervalMs |
+| 1031 | if | 조건에 따라 분기합니다: if (timeoutMs > 0) |
+| 1033 | local-declaration | 지역 변수를 선언합니다: var elapsedMs = Environment.TickCount64 - startedAt; |
+| 1033 | variable-initializer | 변수의 초기값을 지정합니다: elapsedMs = Environment.TickCount64 - startedAt |
+| 1034 | local-declaration | 지역 변수를 선언합니다: var remainingMs = timeoutMs - elapsedMs; |
+| 1034 | variable-initializer | 변수의 초기값을 지정합니다: remainingMs = timeoutMs - elapsedMs |
+| 1035 | if | 조건에 따라 분기합니다: if (remainingMs <= 0) |
+| 1037 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 1040 | assignment | 값을 대상에 대입합니다: waitMs = (int)Math.Min(waitMs, remainingMs) |
+| 1040 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(waitMs, remainingMs) |
+| 1043 | if | 조건에 따라 분기합니다: if (waitMs <= 0) |
+| 1045 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 1048 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.WaitHandle.WaitOne(waitMs) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["WaitBufferedRunPollInterval"]
- N0["L1019 if"]
+ N0["L1031 if"]
  M -->|포함| N0
- N1["L1023 if"]
+ N1["L1035 if"]
  N0 -->|포함| N1
- N2["L1031 if"]
+ N2["L1043 if"]
  M -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadBufferedRunRequests` · L1039–1048
+### MethodDeclaration `ReadBufferedRunRequests` · L1051–1060
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1039–1048](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1039-L1048)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1051–1060](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1051-L1060)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3733,40 +3810,40 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:898–898](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L898-L898) | ReadBufferedRunRequests | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:910–910](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L910-L910) | ReadBufferedRunRequests | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1041 | new List<CBufferedRunRequest> | resolved | System.Collections.Generic.List<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>.List(int) |
-| 1044 | requests.Add | resolved | void System.Collections.Generic.List<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>.Add(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest) |
+| 1053 | new List<CBufferedRunRequest> | resolved | System.Collections.Generic.List<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>.List(int) |
+| 1056 | requests.Add | resolved | void System.Collections.Generic.List<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>.Add(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1041 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<CBufferedRunRequest>(commandQueues.Count) |
-| 1041 | local-declaration | 지역 변수를 선언합니다: var requests = new List<CBufferedRunRequest>(commandQueues.Count); |
-| 1041 | variable-initializer | 변수의 초기값을 지정합니다: requests = new List<CBufferedRunRequest>(commandQueues.Count) |
-| 1042 | foreach | 컬렉션 요소를 순회합니다: foreach (var item in commandQueues) |
-| 1044 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: requests.Add(item.Request) |
-| 1047 | return | 호출자에게 값 또는 제어를 반환합니다: return requests; |
+| 1053 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<CBufferedRunRequest>(commandQueues.Count) |
+| 1053 | local-declaration | 지역 변수를 선언합니다: var requests = new List<CBufferedRunRequest>(commandQueues.Count); |
+| 1053 | variable-initializer | 변수의 초기값을 지정합니다: requests = new List<CBufferedRunRequest>(commandQueues.Count) |
+| 1054 | foreach | 컬렉션 요소를 순회합니다: foreach (var item in commandQueues) |
+| 1056 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: requests.Add(item.Request) |
+| 1059 | return | 호출자에게 값 또는 제어를 반환합니다: return requests; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReadBufferedRunRequests"]
- N0["L1042 foreach"]
+ N0["L1054 foreach"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `UpdateActiveBufferedRunTaskStates` · L1050–1059
+### MethodDeclaration `UpdateActiveBufferedRunTaskStates` · L1062–1071
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1050–1059](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1050-L1059)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1062–1071](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1062-L1071)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3786,42 +3863,42 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:885–885](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L885-L885) | UpdateActiveBufferedRunTaskStates | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:892–892](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L892-L892) | UpdateActiveBufferedRunTaskStates | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:897–897](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L897-L897) | UpdateActiveBufferedRunTaskStates | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:904–904](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L904-L904) | UpdateActiveBufferedRunTaskStates | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1055 | ReadBufferedRunTaskState | resolved | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState Drilling.Common.Interface.CAutomation1Comm.ReadBufferedRunTaskState(Controller, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:946 |
-| 1058 | SetActiveBufferedRunTaskStates | resolved | void Drilling.Common.Interface.CAutomation1Comm.SetActiveBufferedRunTaskStates(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1061 |
+| 1067 | ReadBufferedRunTaskState | resolved | Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState Drilling.Common.Interface.CAutomation1Comm.ReadBufferedRunTaskState(Controller, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:958 |
+| 1070 | SetActiveBufferedRunTaskStates | resolved | void Drilling.Common.Interface.CAutomation1Comm.SetActiveBufferedRunTaskStates(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1073 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1052 | local-declaration | 지역 변수를 선언합니다: var states = new CBufferedRunTaskState[commandQueues.Count]; |
-| 1052 | variable-initializer | 변수의 초기값을 지정합니다: states = new CBufferedRunTaskState[commandQueues.Count] |
-| 1053 | variable-initializer | 변수의 초기값을 지정합니다: index = 0 |
-| 1053 | for | 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < commandQueues.Count; index++) |
-| 1055 | assignment | 값을 대상에 대입합니다: states[index] = ReadBufferedRunTaskState(controller, commandQueues[index]) |
-| 1055 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBufferedRunTaskState(controller, commandQueues[index]) |
-| 1058 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetActiveBufferedRunTaskStates(states) |
+| 1064 | local-declaration | 지역 변수를 선언합니다: var states = new CBufferedRunTaskState[commandQueues.Count]; |
+| 1064 | variable-initializer | 변수의 초기값을 지정합니다: states = new CBufferedRunTaskState[commandQueues.Count] |
+| 1065 | variable-initializer | 변수의 초기값을 지정합니다: index = 0 |
+| 1065 | for | 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < commandQueues.Count; index++) |
+| 1067 | assignment | 값을 대상에 대입합니다: states[index] = ReadBufferedRunTaskState(controller, commandQueues[index]) |
+| 1067 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadBufferedRunTaskState(controller, commandQueues[index]) |
+| 1070 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SetActiveBufferedRunTaskStates(states) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["UpdateActiveBufferedRunTaskStates"]
- N0["L1053 for"]
+ N0["L1065 for"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SetActiveBufferedRunTaskStates` · L1061–1076
+### MethodDeclaration `SetActiveBufferedRunTaskStates` · L1073–1088
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1061–1076](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1061-L1076)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1073–1088](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1073-L1088)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3840,46 +3917,46 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:929–929](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L929-L929) | SetActiveBufferedRunTaskStates | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1058–1058](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1058-L1058) | SetActiveBufferedRunTaskStates | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:941–941](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L941-L941) | SetActiveBufferedRunTaskStates | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1070–1070](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1070-L1070) | SetActiveBufferedRunTaskStates | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1063 | new Dictionary<int, CBufferedRunTaskState> | resolved | System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>.Dictionary() |
+| 1075 | new Dictionary<int, CBufferedRunTaskState> | resolved | System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState>.Dictionary() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1063 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int, CBufferedRunTaskState>() |
-| 1063 | local-declaration | 지역 변수를 선언합니다: var nextStates = new Dictionary<int, CBufferedRunTaskState>(); |
-| 1063 | variable-initializer | 변수의 초기값을 지정합니다: nextStates = new Dictionary<int, CBufferedRunTaskState>() |
-| 1064 | foreach | 컬렉션 요소를 순회합니다: foreach (var state in states) |
-| 1066 | assignment | 값을 대상에 대입합니다: nextStates[state.TaskIndex] = state |
-| 1069 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_activeBufferedRunLock) |
-| 1071 | if | 조건에 따라 분기합니다: if (_activeBufferedRunCancellation is not null) |
-| 1073 | assignment | 값을 대상에 대입합니다: _activeBufferedRunTaskStates = nextStates |
+| 1075 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int, CBufferedRunTaskState>() |
+| 1075 | local-declaration | 지역 변수를 선언합니다: var nextStates = new Dictionary<int, CBufferedRunTaskState>(); |
+| 1075 | variable-initializer | 변수의 초기값을 지정합니다: nextStates = new Dictionary<int, CBufferedRunTaskState>() |
+| 1076 | foreach | 컬렉션 요소를 순회합니다: foreach (var state in states) |
+| 1078 | assignment | 값을 대상에 대입합니다: nextStates[state.TaskIndex] = state |
+| 1081 | lock | 공유 상태의 임계 구역에 진입합니다: lock (_activeBufferedRunLock) |
+| 1083 | if | 조건에 따라 분기합니다: if (_activeBufferedRunCancellation is not null) |
+| 1085 | assignment | 값을 대상에 대입합니다: _activeBufferedRunTaskStates = nextStates |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["SetActiveBufferedRunTaskStates"]
- N0["L1064 foreach"]
+ N0["L1076 foreach"]
  M -->|포함| N0
- N1["L1069 lock"]
+ N1["L1081 lock"]
  M -->|포함| N1
- N2["L1071 if"]
+ N2["L1083 if"]
  N1 -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `FormatActiveBufferedRunTaskStatus` · L1078–1083
+### MethodDeclaration `FormatActiveBufferedRunTaskStatus` · L1090–1095
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1078–1083](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1078-L1083)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1090–1095](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1090-L1095)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3898,47 +3975,47 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L285-L285) | FormatActiveBufferedRunTaskStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L288-L288) | FormatActiveBufferedRunTaskStatus | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1080 | FormatActiveBufferedRunTaskState | resolved | string Drilling.Common.Interface.CAutomation1Comm.FormatActiveBufferedRunTaskState(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1090 |
-| 1081 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 1081 | state.NumberOfExecutedCommands.ToString | resolved | string int.ToString(System.IFormatProvider?) |
-| 1081 | state.NumberOfUnexecutedCommands.ToString | resolved | string int.ToString(System.IFormatProvider?) |
-| 1082 | string.Join | resolved | string string.Join(string?, params System.ReadOnlySpan<string?>) |
-| 1082 | state.TaskIndex.ToString | resolved | string int.ToString(System.IFormatProvider?) |
-| 1082 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
-| 1082 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
-| 1082 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
+| 1092 | FormatActiveBufferedRunTaskState | resolved | string Drilling.Common.Interface.CAutomation1Comm.FormatActiveBufferedRunTaskState(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1102 |
+| 1093 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 1093 | state.NumberOfExecutedCommands.ToString | resolved | string int.ToString(System.IFormatProvider?) |
+| 1093 | state.NumberOfUnexecutedCommands.ToString | resolved | string int.ToString(System.IFormatProvider?) |
+| 1094 | string.Join | resolved | string string.Join(string?, params System.ReadOnlySpan<string?>) |
+| 1094 | state.TaskIndex.ToString | resolved | string int.ToString(System.IFormatProvider?) |
+| 1094 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
+| 1094 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
+| 1094 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1080 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatActiveBufferedRunTaskState(state) |
-| 1080 | local-declaration | 지역 변수를 선언합니다: var taskState = FormatActiveBufferedRunTaskState(state); |
-| 1080 | variable-initializer | 변수의 초기값을 지정합니다: taskState = FormatActiveBufferedRunTaskState(state) |
-| 1081 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(state.Error) |
-| 1081 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: state.NumberOfExecutedCommands.ToString(CultureInfo.InvariantCulture) |
-| 1081 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: state.NumberOfUnexecutedCommands.ToString(CultureInfo.InvariantCulture) |
-| 1081 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(state.Error) ? $"QueueEmpty={state.IsQueueEmpty}, QueueExecuted={state.NumberOfExecutedCommands.ToString(CultureInfo.InvariantCulture)}, QueuePending={state.NumberOfUnexecutedCommands.ToString(CultureInfo |
-| 1081 | local-declaration | 지역 변수를 선언합니다: var detail = string.IsNullOrWhiteSpace(state.Error) ? $"QueueEmpty={state.IsQueueEmpty}, QueueExecuted={state.NumberOfExecutedCommands.ToString(CultureInfo.InvariantCulture)}, QueuePending={state.NumberOfUnexecutedCommands.ToStrin |
-| 1081 | variable-initializer | 변수의 초기값을 지정합니다: detail = string.IsNullOrWhiteSpace(state.Error) ? $"QueueEmpty={state.IsQueueEmpty}, QueueExecuted={state.NumberOfExecutedCommands.ToString(CultureInfo.InvariantCulture)}, QueuePending={state.NumberOfUnexecutedCommands.ToString(Cu |
-| 1082 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(":", "OK", "TASK", state.TaskIndex.ToString(CultureInfo.InvariantCulture), Sanitize(taskState), Sanitize(state.SourceFile), Sanitize(detail)) |
-| 1082 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: state.TaskIndex.ToString(CultureInfo.InvariantCulture) |
-| 1082 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(taskState) |
-| 1082 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(state.SourceFile) |
-| 1082 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(detail) |
-| 1082 | return | 호출자에게 값 또는 제어를 반환합니다: return string.Join(":", "OK", "TASK", state.TaskIndex.ToString(CultureInfo.InvariantCulture), Sanitize(taskState), Sanitize(state.SourceFile), Sanitize(detail)); |
+| 1092 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatActiveBufferedRunTaskState(state) |
+| 1092 | local-declaration | 지역 변수를 선언합니다: var taskState = FormatActiveBufferedRunTaskState(state); |
+| 1092 | variable-initializer | 변수의 초기값을 지정합니다: taskState = FormatActiveBufferedRunTaskState(state) |
+| 1093 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(state.Error) |
+| 1093 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: state.NumberOfExecutedCommands.ToString(CultureInfo.InvariantCulture) |
+| 1093 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: state.NumberOfUnexecutedCommands.ToString(CultureInfo.InvariantCulture) |
+| 1093 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(state.Error) ? $"QueueEmpty={state.IsQueueEmpty}, QueueExecuted={state.NumberOfExecutedCommands.ToString(CultureInfo.InvariantCulture)}, QueuePending={state.NumberOfUnexecutedCommands.ToString(CultureInfo |
+| 1093 | local-declaration | 지역 변수를 선언합니다: var detail = string.IsNullOrWhiteSpace(state.Error) ? $"QueueEmpty={state.IsQueueEmpty}, QueueExecuted={state.NumberOfExecutedCommands.ToString(CultureInfo.InvariantCulture)}, QueuePending={state.NumberOfUnexecutedCommands.ToStrin |
+| 1093 | variable-initializer | 변수의 초기값을 지정합니다: detail = string.IsNullOrWhiteSpace(state.Error) ? $"QueueEmpty={state.IsQueueEmpty}, QueueExecuted={state.NumberOfExecutedCommands.ToString(CultureInfo.InvariantCulture)}, QueuePending={state.NumberOfUnexecutedCommands.ToString(Cu |
+| 1094 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(":", "OK", "TASK", state.TaskIndex.ToString(CultureInfo.InvariantCulture), Sanitize(taskState), Sanitize(state.SourceFile), Sanitize(detail)) |
+| 1094 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: state.TaskIndex.ToString(CultureInfo.InvariantCulture) |
+| 1094 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(taskState) |
+| 1094 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(state.SourceFile) |
+| 1094 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(detail) |
+| 1094 | return | 호출자에게 값 또는 제어를 반환합니다: return string.Join(":", "OK", "TASK", state.TaskIndex.ToString(CultureInfo.InvariantCulture), Sanitize(taskState), Sanitize(state.SourceFile), Sanitize(detail)); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `FormatBufferedRunTaskStatusStarting` · L1085–1088
+### MethodDeclaration `FormatBufferedRunTaskStatusStarting` · L1097–1100
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1085–1088](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1085-L1088)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1097–1100](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1097-L1100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3957,28 +4034,28 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:280–280](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L280-L280) | FormatBufferedRunTaskStatusStarting | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:283–283](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L283-L283) | FormatBufferedRunTaskStatusStarting | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1087 | string.Join | resolved | string string.Join(string?, params System.ReadOnlySpan<string?>) |
-| 1087 | taskIndex.ToString | resolved | string int.ToString(System.IFormatProvider?) |
+| 1099 | string.Join | resolved | string string.Join(string?, params System.ReadOnlySpan<string?>) |
+| 1099 | taskIndex.ToString | resolved | string int.ToString(System.IFormatProvider?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1087 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(":", "OK", "TASK", taskIndex.ToString(CultureInfo.InvariantCulture), "QueuePending", "", "Waiting for buffered queue status") |
-| 1087 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: taskIndex.ToString(CultureInfo.InvariantCulture) |
-| 1087 | return | 호출자에게 값 또는 제어를 반환합니다: return string.Join(":", "OK", "TASK", taskIndex.ToString(CultureInfo.InvariantCulture), "QueuePending", "", "Waiting for buffered queue status"); |
+| 1099 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(":", "OK", "TASK", taskIndex.ToString(CultureInfo.InvariantCulture), "QueuePending", "", "Waiting for buffered queue status") |
+| 1099 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: taskIndex.ToString(CultureInfo.InvariantCulture) |
+| 1099 | return | 호출자에게 값 또는 제어를 반환합니다: return string.Join(":", "OK", "TASK", taskIndex.ToString(CultureInfo.InvariantCulture), "QueuePending", "", "Waiting for buffered queue status"); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `FormatActiveBufferedRunTaskState` · L1090–1112
+### MethodDeclaration `FormatActiveBufferedRunTaskState` · L1102–1124
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1090–1112](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1090-L1112)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1102–1124](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1102-L1124)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3997,61 +4074,61 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1080–1080](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1080-L1080) | FormatActiveBufferedRunTaskState | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1092–1092](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1092-L1092) | FormatActiveBufferedRunTaskState | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1094 | state.State.ToString | unresolved | None |
-| 1097 | IsBufferedRunQueueComplete | resolved | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunQueueComplete(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1119 |
-| 1103 | state.State.ToString | unresolved | None |
-| 1106 | IsBufferedRunQueueComplete | resolved | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunQueueComplete(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1119 |
-| 1106 | HasBufferedRunQueueActivity | resolved | bool Drilling.Common.Interface.CAutomation1Comm.HasBufferedRunQueueActivity(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1114 |
+| 1106 | state.State.ToString | unresolved | None |
+| 1109 | IsBufferedRunQueueComplete | resolved | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunQueueComplete(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1131 |
+| 1115 | state.State.ToString | unresolved | None |
+| 1118 | IsBufferedRunQueueComplete | resolved | bool Drilling.Common.Interface.CAutomation1Comm.IsBufferedRunQueueComplete(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1131 |
+| 1118 | HasBufferedRunQueueActivity | resolved | bool Drilling.Common.Interface.CAutomation1Comm.HasBufferedRunQueueActivity(Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1126 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1092 | if | 조건에 따라 분기합니다: if (state.State is TaskState.Error or TaskState.Inactive or TaskState.Unavailable) |
-| 1094 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: state.State.ToString() |
-| 1094 | return | 호출자에게 값 또는 제어를 반환합니다: return state.State.ToString(); |
-| 1097 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsBufferedRunQueueComplete(state) |
-| 1097 | if | 조건에 따라 분기합니다: if (IsBufferedRunQueueComplete(state)) |
-| 1098 | return | 호출자에게 값 또는 제어를 반환합니다: return "QueueComplete"; |
-| 1099 | if | 조건에 따라 분기합니다: if (state.State == TaskState.QueueRunning) |
-| 1100 | return | 호출자에게 값 또는 제어를 반환합니다: return "QueueRunning"; |
-| 1101 | if | 조건에 따라 분기합니다: if (state.State == TaskState.ProgramRunning) |
-| 1103 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: state.State.ToString() |
-| 1103 | return | 호출자에게 값 또는 제어를 반환합니다: return state.State.ToString(); |
-| 1106 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsBufferedRunQueueComplete(state) |
-| 1106 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: HasBufferedRunQueueActivity(state) |
-| 1106 | if | 조건에 따라 분기합니다: if (!IsBufferedRunQueueComplete(state) && HasBufferedRunQueueActivity(state)) |
-| 1108 | return | 호출자에게 값 또는 제어를 반환합니다: return "QueueRunning"; |
-| 1111 | return | 호출자에게 값 또는 제어를 반환합니다: return "QueuePending"; |
+| 1104 | if | 조건에 따라 분기합니다: if (state.State is TaskState.Error or TaskState.Inactive or TaskState.Unavailable) |
+| 1106 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: state.State.ToString() |
+| 1106 | return | 호출자에게 값 또는 제어를 반환합니다: return state.State.ToString(); |
+| 1109 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsBufferedRunQueueComplete(state) |
+| 1109 | if | 조건에 따라 분기합니다: if (IsBufferedRunQueueComplete(state)) |
+| 1110 | return | 호출자에게 값 또는 제어를 반환합니다: return "QueueComplete"; |
+| 1111 | if | 조건에 따라 분기합니다: if (state.State == TaskState.QueueRunning) |
+| 1112 | return | 호출자에게 값 또는 제어를 반환합니다: return "QueueRunning"; |
+| 1113 | if | 조건에 따라 분기합니다: if (state.State == TaskState.ProgramRunning) |
+| 1115 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: state.State.ToString() |
+| 1115 | return | 호출자에게 값 또는 제어를 반환합니다: return state.State.ToString(); |
+| 1118 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: IsBufferedRunQueueComplete(state) |
+| 1118 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: HasBufferedRunQueueActivity(state) |
+| 1118 | if | 조건에 따라 분기합니다: if (!IsBufferedRunQueueComplete(state) && HasBufferedRunQueueActivity(state)) |
+| 1120 | return | 호출자에게 값 또는 제어를 반환합니다: return "QueueRunning"; |
+| 1123 | return | 호출자에게 값 또는 제어를 반환합니다: return "QueuePending"; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["FormatActiveBufferedRunTaskState"]
- N0["L1092 if"]
+ N0["L1104 if"]
  M -->|포함| N0
- N1["L1097 if"]
+ N1["L1109 if"]
  M -->|포함| N1
- N2["L1099 if"]
+ N2["L1111 if"]
  M -->|포함| N2
- N3["L1101 if"]
+ N3["L1113 if"]
  M -->|포함| N3
- N4["L1106 if"]
+ N4["L1118 if"]
  M -->|포함| N4
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `HasBufferedRunQueueActivity` · L1114–1117
+### MethodDeclaration `HasBufferedRunQueueActivity` · L1126–1129
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1114–1117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1114-L1117)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1126–1129](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1126-L1129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4070,19 +4147,19 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1106–1106](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1106-L1106) | HasBufferedRunQueueActivity | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1118–1118](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1118-L1118) | HasBufferedRunQueueActivity | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1116 | return | 호출자에게 값 또는 제어를 반환합니다: return !state.IsQueueEmpty &#124;&#124; state.NumberOfExecutedCommands > 0 &#124;&#124; state.NumberOfUnexecutedCommands > 0 &#124;&#124; state.NumberOfTimesEmptied > state.InitialNumberOfTimesEmptied; |
+| 1128 | return | 호출자에게 값 또는 제어를 반환합니다: return !state.IsQueueEmpty &#124;&#124; state.NumberOfExecutedCommands > 0 &#124;&#124; state.NumberOfUnexecutedCommands > 0 &#124;&#124; state.NumberOfTimesEmptied > state.InitialNumberOfTimesEmptied; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `IsBufferedRunQueueComplete` · L1119–1128
+### MethodDeclaration `IsBufferedRunQueueComplete` · L1131–1140
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1119–1128](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1119-L1128)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1131–1140](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1131-L1140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4101,32 +4178,32 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:993–993](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L993-L993) | IsBufferedRunQueueComplete | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1097–1097](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1097-L1097) | IsBufferedRunQueueComplete | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1106–1106](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1106-L1106) | IsBufferedRunQueueComplete | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1005–1005](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1005-L1005) | IsBufferedRunQueueComplete | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1109–1109](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1109-L1109) | IsBufferedRunQueueComplete | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1118–1118](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1118-L1118) | IsBufferedRunQueueComplete | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1121 | if | 조건에 따라 분기합니다: if (state.State is TaskState.Error or TaskState.Inactive or TaskState.Unavailable) |
-| 1123 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 1127 | return | 호출자에게 값 또는 제어를 반환합니다: return state.FeedComplete && state.IsQueueEmpty && state.NumberOfUnexecutedCommands == 0 && state.NumberOfExecutedCommands > 0; |
+| 1133 | if | 조건에 따라 분기합니다: if (state.State is TaskState.Error or TaskState.Inactive or TaskState.Unavailable) |
+| 1135 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 1139 | return | 호출자에게 값 또는 제어를 반환합니다: return state.FeedComplete && state.IsQueueEmpty && state.NumberOfUnexecutedCommands == 0 && state.NumberOfExecutedCommands > 0; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["IsBufferedRunQueueComplete"]
- N0["L1121 if"]
+ N0["L1133 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `FormatBufferedRunTaskStates` · L1130–1139
+### MethodDeclaration `FormatBufferedRunTaskStates` · L1142–1151
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1130–1139](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1130-L1139)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1142–1151](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1142-L1151)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4145,45 +4222,45 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1012–1012](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1012-L1012) | FormatBufferedRunTaskStates | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1024–1024](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1024-L1024) | FormatBufferedRunTaskStates | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1132 | new List<string> | resolved | System.Collections.Generic.List<string>.List(int) |
-| 1135 | details.Add | resolved | void System.Collections.Generic.List<string>.Add(string) |
-| 1135 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 1138 | string.Join | resolved | string string.Join(string?, System.Collections.Generic.IEnumerable<string?>) |
+| 1144 | new List<string> | resolved | System.Collections.Generic.List<string>.List(int) |
+| 1147 | details.Add | resolved | void System.Collections.Generic.List<string>.Add(string) |
+| 1147 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 1150 | string.Join | resolved | string string.Join(string?, System.Collections.Generic.IEnumerable<string?>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1132 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string>(states.Count) |
-| 1132 | local-declaration | 지역 변수를 선언합니다: var details = new List<string>(states.Count); |
-| 1132 | variable-initializer | 변수의 초기값을 지정합니다: details = new List<string>(states.Count) |
-| 1133 | foreach | 컬렉션 요소를 순회합니다: foreach (var state in states) |
-| 1135 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: details.Add($"T{state.TaskIndex}={state.State}/QueueEmpty={state.IsQueueEmpty}/QueueEmptied={state.NumberOfTimesEmptied}/Initial={state.InitialNumberOfTimesEmptied}/Executed={state.NumberOfExecutedCommands}/Pending={stat… |
-| 1135 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(state.Error) |
-| 1135 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(state.Error) ? "" : $"/{state.Error}" |
-| 1138 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(", ", details) |
-| 1138 | return | 호출자에게 값 또는 제어를 반환합니다: return string.Join(", ", details); |
+| 1144 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string>(states.Count) |
+| 1144 | local-declaration | 지역 변수를 선언합니다: var details = new List<string>(states.Count); |
+| 1144 | variable-initializer | 변수의 초기값을 지정합니다: details = new List<string>(states.Count) |
+| 1145 | foreach | 컬렉션 요소를 순회합니다: foreach (var state in states) |
+| 1147 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: details.Add($"T{state.TaskIndex}={state.State}/QueueEmpty={state.IsQueueEmpty}/QueueEmptied={state.NumberOfTimesEmptied}/Initial={state.InitialNumberOfTimesEmptied}/Executed={state.NumberOfExecutedCommands}/Pending={stat… |
+| 1147 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(state.Error) |
+| 1147 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(state.Error) ? "" : $"/{state.Error}" |
+| 1150 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(", ", details) |
+| 1150 | return | 호출자에게 값 또는 제어를 반환합니다: return string.Join(", ", details); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["FormatBufferedRunTaskStates"]
- N0["L1133 foreach"]
+ N0["L1145 foreach"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `StopBufferedRunTasks` · L1141–1159
+### MethodDeclaration `StopBufferedRunTasks` · L1153–1171
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1141–1159](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1141-L1159)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1153–1171](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1153-L1171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4204,49 +4281,49 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:898–898](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L898-L898) | StopBufferedRunTasks | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:910–910](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L910-L910) | StopBufferedRunTasks | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1148 | requests.Select(SelectTaskIndex).Distinct | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Distinct<int>() |
-| 1148 | requests.Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>.Select<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest, int>(System.Func<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest, int>) |
-| 1152 | controller.Runtime.Tasks[taskIndex].Program.Stop | unresolved | None |
-| 1156 | cleanupExceptions.Add | resolved · 동적 구현 선택 가능 | void System.Collections.Generic.ICollection<System.Exception>.Add(System.Exception) |
-| 1156 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?, System.Exception?) |
+| 1160 | requests.Select(SelectTaskIndex).Distinct | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Distinct<int>() |
+| 1160 | requests.Select | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest>.Select<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest, int>(System.Func<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunRequest, int>) |
+| 1164 | controller.Runtime.Tasks[taskIndex].Program.Stop | unresolved | None |
+| 1168 | cleanupExceptions.Add | resolved · 동적 구현 선택 가능 | void System.Collections.Generic.ICollection<System.Exception>.Add(System.Exception) |
+| 1168 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?, System.Exception?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1148 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: requests.Select(SelectTaskIndex).Distinct() |
-| 1148 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: requests.Select(SelectTaskIndex) |
-| 1148 | foreach | 컬렉션 요소를 순회합니다: foreach (var taskIndex in requests.Select(SelectTaskIndex).Distinct()) |
-| 1150 | try | 예외 처리 범위입니다: try |
-| 1152 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Tasks[taskIndex].Program.Stop(5000) |
-| 1154 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
-| 1156 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cleanupExceptions.Add(new InvalidOperationException($"Automation1 buffered run task stop failed. Task={taskIndex}", ex)) |
-| 1156 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 buffered run task stop failed. Task={taskIndex}", ex) |
+| 1160 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: requests.Select(SelectTaskIndex).Distinct() |
+| 1160 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: requests.Select(SelectTaskIndex) |
+| 1160 | foreach | 컬렉션 요소를 순회합니다: foreach (var taskIndex in requests.Select(SelectTaskIndex).Distinct()) |
+| 1162 | try | 예외 처리 범위입니다: try |
+| 1164 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Tasks[taskIndex].Program.Stop(5000) |
+| 1166 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
+| 1168 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cleanupExceptions.Add(new InvalidOperationException($"Automation1 buffered run task stop failed. Task={taskIndex}", ex)) |
+| 1168 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 buffered run task stop failed. Task={taskIndex}", ex) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["StopBufferedRunTasks"]
- N0["L1148 foreach"]
+ N0["L1160 foreach"]
  M -->|포함| N0
- N1["L1150 try"]
+ N1["L1162 try"]
  N0 -->|포함| N1
- N2["L1154 catch"]
+ N2["L1166 catch"]
  N1 -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectTaskIndex` · L1143–1146
+### LocalFunctionStatement `SelectTaskIndex` · L1155–1158
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1143–1146](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1143-L1146)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1155–1158](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1155-L1158)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4267,13 +4344,13 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1145 | return | 호출자에게 값 또는 제어를 반환합니다: return request.TaskIndex; |
+| 1157 | return | 호출자에게 값 또는 제어를 반환합니다: return request.TaskIndex; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `EndBufferedCommandQueues` · L1161–1181
+### MethodDeclaration `EndBufferedCommandQueues` · L1173–1193
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1161–1181](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1161-L1181)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1173–1193](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1173-L1193)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4295,57 +4372,57 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:903–903](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L903-L903) | EndBufferedCommandQueues | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:915–915](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L915-L915) | EndBufferedCommandQueues | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1163 | commandQueues.AsEnumerable().Reverse | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>.Reverse<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>() |
-| 1163 | commandQueues.AsEnumerable | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>.AsEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>() |
-| 1169 | controller.Runtime.Commands.EndCommandQueue | unresolved | None |
-| 1173 | controller.Runtime.Commands.EndCommandQueue | unresolved | None |
-| 1178 | cleanupExceptions.Add | resolved · 동적 구현 선택 가능 | void System.Collections.Generic.ICollection<System.Exception>.Add(System.Exception) |
-| 1178 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?, System.Exception?) |
+| 1175 | commandQueues.AsEnumerable().Reverse | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>.Reverse<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>() |
+| 1175 | commandQueues.AsEnumerable | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>.AsEnumerable<Drilling.Common.Interface.CAutomation1Comm.CBufferedRunQueue>() |
+| 1181 | controller.Runtime.Commands.EndCommandQueue | unresolved | None |
+| 1185 | controller.Runtime.Commands.EndCommandQueue | unresolved | None |
+| 1190 | cleanupExceptions.Add | resolved · 동적 구현 선택 가능 | void System.Collections.Generic.ICollection<System.Exception>.Add(System.Exception) |
+| 1190 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?, System.Exception?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1163 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: commandQueues.AsEnumerable().Reverse() |
-| 1163 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: commandQueues.AsEnumerable() |
-| 1163 | foreach | 컬렉션 요소를 순회합니다: foreach (var item in commandQueues.AsEnumerable().Reverse()) |
-| 1165 | try | 예외 처리 범위입니다: try |
-| 1167 | if | 조건에 따라 분기합니다: if (timeoutMs <= 0) |
-| 1169 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.EndCommandQueue(item.Queue) |
-| 1171 | else | 앞 조건이 거짓인 경로입니다: else |
-| 1173 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.EndCommandQueue(item.Queue, timeoutMs) |
-| 1176 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
-| 1178 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cleanupExceptions.Add(new InvalidOperationException($"Automation1 command queue end failed. Task={item.Request.TaskIndex}", ex)) |
-| 1178 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 command queue end failed. Task={item.Request.TaskIndex}", ex) |
+| 1175 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: commandQueues.AsEnumerable().Reverse() |
+| 1175 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: commandQueues.AsEnumerable() |
+| 1175 | foreach | 컬렉션 요소를 순회합니다: foreach (var item in commandQueues.AsEnumerable().Reverse()) |
+| 1177 | try | 예외 처리 범위입니다: try |
+| 1179 | if | 조건에 따라 분기합니다: if (timeoutMs <= 0) |
+| 1181 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.EndCommandQueue(item.Queue) |
+| 1183 | else | 앞 조건이 거짓인 경로입니다: else |
+| 1185 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.EndCommandQueue(item.Queue, timeoutMs) |
+| 1188 | catch | 지정 예외를 처리합니다: catch (Exception ex) |
+| 1190 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cleanupExceptions.Add(new InvalidOperationException($"Automation1 command queue end failed. Task={item.Request.TaskIndex}", ex)) |
+| 1190 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 command queue end failed. Task={item.Request.TaskIndex}", ex) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["EndBufferedCommandQueues"]
- N0["L1163 foreach"]
+ N0["L1175 foreach"]
  M -->|포함| N0
- N1["L1165 try"]
+ N1["L1177 try"]
  N0 -->|포함| N1
- N2["L1167 if"]
+ N2["L1179 if"]
  N1 -->|포함| N2
- N3["L1171 else"]
+ N3["L1183 else"]
  N2 -->|포함| N3
- N4["L1176 catch"]
+ N4["L1188 catch"]
  N1 -->|포함| N4
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadCommandQueueCleanupTimeoutMs` · L1183–1196
+### MethodDeclaration `ReadCommandQueueCleanupTimeoutMs` · L1195–1208
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1183–1196](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1183-L1196)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1195–1208](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1195-L1208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4365,41 +4442,41 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:902–902](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L902-L902) | ReadCommandQueueCleanupTimeoutMs | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:914–914](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L914-L914) | ReadCommandQueueCleanupTimeoutMs | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1195 | Math.Min | resolved | int System.Math.Min(int, int) |
+| 1207 | Math.Min | resolved | int System.Math.Min(int, int) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1185 | if | 조건에 따라 분기합니다: if (runException is null) |
-| 1187 | return | 호출자에게 값 또는 제어를 반환합니다: return timeoutMs; |
-| 1190 | if | 조건에 따라 분기합니다: if (timeoutMs <= 0) |
-| 1192 | return | 호출자에게 값 또는 제어를 반환합니다: return CommandQueueCleanupTimeoutMs; |
-| 1195 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(timeoutMs, CommandQueueCleanupTimeoutMs) |
-| 1195 | return | 호출자에게 값 또는 제어를 반환합니다: return Math.Min(timeoutMs, CommandQueueCleanupTimeoutMs); |
+| 1197 | if | 조건에 따라 분기합니다: if (runException is null) |
+| 1199 | return | 호출자에게 값 또는 제어를 반환합니다: return timeoutMs; |
+| 1202 | if | 조건에 따라 분기합니다: if (timeoutMs <= 0) |
+| 1204 | return | 호출자에게 값 또는 제어를 반환합니다: return CommandQueueCleanupTimeoutMs; |
+| 1207 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(timeoutMs, CommandQueueCleanupTimeoutMs) |
+| 1207 | return | 호출자에게 값 또는 제어를 반환합니다: return Math.Min(timeoutMs, CommandQueueCleanupTimeoutMs); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReadCommandQueueCleanupTimeoutMs"]
- N0["L1185 if"]
+ N0["L1197 if"]
  M -->|포함| N0
- N1["L1190 if"]
+ N1["L1202 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `AddCleanupExceptions` · L1198–1211
+### MethodDeclaration `AddCleanupExceptions` · L1210–1223
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1198–1211](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1198-L1211)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1210–1223](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1210-L1223)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4419,39 +4496,39 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:908–908](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L908-L908) | AddCleanupExceptions | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:920–920](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L920-L920) | AddCleanupExceptions | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1210 | string.Join | resolved | string string.Join(string?, System.Collections.Generic.IEnumerable<string?>) |
-| 1210 | cleanupExceptions.Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<System.Exception>.Select<System.Exception, string>(System.Func<System.Exception, string>) |
+| 1222 | string.Join | resolved | string string.Join(string?, System.Collections.Generic.IEnumerable<string?>) |
+| 1222 | cleanupExceptions.Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<System.Exception>.Select<System.Exception, string>(System.Func<System.Exception, string>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1200 | if | 조건에 따라 분기합니다: if (cleanupExceptions.Count == 0) |
-| 1202 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 1210 | assignment | 값을 대상에 대입합니다: exception.Data["Automation1BufferedRunCleanupErrors"] = string.Join(Environment.NewLine, cleanupExceptions.Select(SelectMessage)) |
-| 1210 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(Environment.NewLine, cleanupExceptions.Select(SelectMessage)) |
-| 1210 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cleanupExceptions.Select(SelectMessage) |
+| 1212 | if | 조건에 따라 분기합니다: if (cleanupExceptions.Count == 0) |
+| 1214 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 1222 | assignment | 값을 대상에 대입합니다: exception.Data["Automation1BufferedRunCleanupErrors"] = string.Join(Environment.NewLine, cleanupExceptions.Select(SelectMessage)) |
+| 1222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(Environment.NewLine, cleanupExceptions.Select(SelectMessage)) |
+| 1222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cleanupExceptions.Select(SelectMessage) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["AddCleanupExceptions"]
- N0["L1200 if"]
+ N0["L1212 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `SelectMessage` · L1205–1208
+### LocalFunctionStatement `SelectMessage` · L1217–1220
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1205–1208](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1205-L1208)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1217–1220](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1217-L1220)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4472,13 +4549,13 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1207 | return | 호출자에게 값 또는 제어를 반환합니다: return error.Message; |
+| 1219 | return | 호출자에게 값 또는 제어를 반환합니다: return error.Message; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `StopTask` · L1213–1218
+### MethodDeclaration `StopTask` · L1225–1230
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1213–1218](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1213-L1218)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1225–1230](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1225-L1230)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4498,32 +4575,32 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:713–713](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L713-L713) | StopTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:734–734](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L734-L734) | StopTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:750–750](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L750-L750) | StopTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:725–725](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L725-L725) | StopTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:746–746](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L746-L746) | StopTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:762–762](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L762-L762) | StopTask | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1215 | ValidateTask | resolved | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1710 |
-| 1216 | controller.Runtime.Tasks[taskIndex].Program.Stop | unresolved | None |
-| 1217 | ReadTaskStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskStatus(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1220 |
+| 1227 | ValidateTask | resolved | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1722 |
+| 1228 | controller.Runtime.Tasks[taskIndex].Program.Stop | unresolved | None |
+| 1229 | ReadTaskStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadTaskStatus(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1232 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1215 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateTask(controller, taskIndex) |
-| 1216 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Tasks[taskIndex].Program.Stop(5000) |
-| 1217 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTaskStatus(controller, taskIndex) |
-| 1217 | return | 호출자에게 값 또는 제어를 반환합니다: return ReadTaskStatus(controller, taskIndex); |
+| 1227 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateTask(controller, taskIndex) |
+| 1228 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Tasks[taskIndex].Program.Stop(5000) |
+| 1229 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadTaskStatus(controller, taskIndex) |
+| 1229 | return | 호출자에게 값 또는 제어를 반환합니다: return ReadTaskStatus(controller, taskIndex); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadTaskStatus` · L1220–1226
+### MethodDeclaration `ReadTaskStatus` · L1232–1238
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1220–1226](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1220-L1226)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1232–1238](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1232-L1238)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4543,50 +4620,50 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:714–714](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L714-L714) | ReadTaskStatus | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:732–732](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L732-L732) | ReadTaskStatus | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:748–748](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L748-L748) | ReadTaskStatus | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:795–795](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L795-L795) | ReadTaskStatus | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:802–802](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L802-L802) | ReadTaskStatus | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:819–819](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L819-L819) | ReadTaskStatus | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1217–1217](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1217-L1217) | ReadTaskStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:726–726](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L726-L726) | ReadTaskStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:744–744](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L744-L744) | ReadTaskStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:760–760](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L760-L760) | ReadTaskStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:807–807](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L807-L807) | ReadTaskStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:814–814](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L814-L814) | ReadTaskStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:831–831](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L831-L831) | ReadTaskStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1229–1229](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1229-L1229) | ReadTaskStatus | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1222 | ValidateTask | resolved | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1710 |
-| 1224 | .ToString | unresolved | None |
-| 1225 | string.Join | resolved | string string.Join(string?, params System.ReadOnlySpan<string?>) |
-| 1225 | taskIndex.ToString | resolved | string int.ToString(System.IFormatProvider?) |
-| 1225 | Sanitize | candidate | OverloadResolutionFailure |
-| 1225 | status.TaskState.ToString | unresolved | None |
-| 1225 | Sanitize | candidate | OverloadResolutionFailure |
-| 1225 | Sanitize | candidate | OverloadResolutionFailure |
+| 1234 | ValidateTask | resolved | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1722 |
+| 1236 | .ToString | unresolved | None |
+| 1237 | string.Join | resolved | string string.Join(string?, params System.ReadOnlySpan<string?>) |
+| 1237 | taskIndex.ToString | resolved | string int.ToString(System.IFormatProvider?) |
+| 1237 | Sanitize | candidate | OverloadResolutionFailure |
+| 1237 | status.TaskState.ToString | unresolved | None |
+| 1237 | Sanitize | candidate | OverloadResolutionFailure |
+| 1237 | Sanitize | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateTask(controller, taskIndex) |
-| 1223 | local-declaration | 지역 변수를 선언합니다: var status = controller.Runtime.Tasks[taskIndex].Status; |
-| 1223 | variable-initializer | 변수의 초기값을 지정합니다: status = controller.Runtime.Tasks[taskIndex].Status |
-| 1224 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() |
-| 1224 | local-declaration | 지역 변수를 선언합니다: var error = status.Error?.ToString() ?? ""; |
-| 1224 | variable-initializer | 변수의 초기값을 지정합니다: error = status.Error?.ToString() ?? "" |
-| 1225 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(":", "OK", "TASK", taskIndex.ToString(CultureInfo.InvariantCulture), Sanitize(status.TaskState.ToString()), Sanitize(status.AeroScriptSourceFileName ?? ""), Sanitize(error)) |
-| 1225 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: taskIndex.ToString(CultureInfo.InvariantCulture) |
-| 1225 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(status.TaskState.ToString()) |
-| 1225 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: status.TaskState.ToString() |
-| 1225 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(status.AeroScriptSourceFileName ?? "") |
-| 1225 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(error) |
-| 1225 | return | 호출자에게 값 또는 제어를 반환합니다: return string.Join(":", "OK", "TASK", taskIndex.ToString(CultureInfo.InvariantCulture), Sanitize(status.TaskState.ToString()), Sanitize(status.AeroScriptSourceFileName ?? ""), Sanitize(error)); |
+| 1234 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateTask(controller, taskIndex) |
+| 1235 | local-declaration | 지역 변수를 선언합니다: var status = controller.Runtime.Tasks[taskIndex].Status; |
+| 1235 | variable-initializer | 변수의 초기값을 지정합니다: status = controller.Runtime.Tasks[taskIndex].Status |
+| 1236 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() |
+| 1236 | local-declaration | 지역 변수를 선언합니다: var error = status.Error?.ToString() ?? ""; |
+| 1236 | variable-initializer | 변수의 초기값을 지정합니다: error = status.Error?.ToString() ?? "" |
+| 1237 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(":", "OK", "TASK", taskIndex.ToString(CultureInfo.InvariantCulture), Sanitize(status.TaskState.ToString()), Sanitize(status.AeroScriptSourceFileName ?? ""), Sanitize(error)) |
+| 1237 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: taskIndex.ToString(CultureInfo.InvariantCulture) |
+| 1237 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(status.TaskState.ToString()) |
+| 1237 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: status.TaskState.ToString() |
+| 1237 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(status.AeroScriptSourceFileName ?? "") |
+| 1237 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(error) |
+| 1237 | return | 호출자에게 값 또는 제어를 반환합니다: return string.Join(":", "OK", "TASK", taskIndex.ToString(CultureInfo.InvariantCulture), Sanitize(status.TaskState.ToString()), Sanitize(status.AeroScriptSourceFileName ?? ""), Sanitize(error)); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadTaskLineStatus` · L1228–1236
+### MethodDeclaration `ReadTaskLineStatus` · L1240–1248
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1228–1236](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1228-L1236)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1240–1248](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1240-L1248)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4606,47 +4683,47 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:733–733](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L733-L733) | ReadTaskLineStatus | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:749–749](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L749-L749) | ReadTaskLineStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:745–745](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L745-L745) | ReadTaskLineStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:761–761](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L761-L761) | ReadTaskLineStatus | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1230 | ValidateTask | resolved | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1710 |
-| 1231 | new StatusItemConfiguration | unresolved | None |
-| 1232 | configuration.Task.Add | unresolved | None |
-| 1233 | controller.Runtime.Status.GetStatusItems | unresolved | None |
-| 1234 | Convert.ToInt32 | candidate | OverloadResolutionFailure |
-| 1235 | string.Join | resolved | string string.Join(string?, params System.ReadOnlySpan<string?>) |
-| 1235 | taskIndex.ToString | resolved | string int.ToString(System.IFormatProvider?) |
-| 1235 | currentLine.ToString | resolved | string int.ToString(System.IFormatProvider?) |
+| 1242 | ValidateTask | resolved | void Drilling.Common.Interface.CAutomation1Comm.ValidateTask(Controller, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1722 |
+| 1243 | new StatusItemConfiguration | unresolved | None |
+| 1244 | configuration.Task.Add | unresolved | None |
+| 1245 | controller.Runtime.Status.GetStatusItems | unresolved | None |
+| 1246 | Convert.ToInt32 | candidate | OverloadResolutionFailure |
+| 1247 | string.Join | resolved | string string.Join(string?, params System.ReadOnlySpan<string?>) |
+| 1247 | taskIndex.ToString | resolved | string int.ToString(System.IFormatProvider?) |
+| 1247 | currentLine.ToString | resolved | string int.ToString(System.IFormatProvider?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1230 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateTask(controller, taskIndex) |
-| 1231 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new StatusItemConfiguration() |
-| 1231 | local-declaration | 지역 변수를 선언합니다: var configuration = new StatusItemConfiguration(); |
-| 1231 | variable-initializer | 변수의 초기값을 지정합니다: configuration = new StatusItemConfiguration() |
-| 1232 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Task.Add(TaskStatusItem.ProgramLineNumber, taskIndex) |
-| 1233 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Status.GetStatusItems(configuration) |
-| 1233 | local-declaration | 지역 변수를 선언합니다: var results = controller.Runtime.Status.GetStatusItems(configuration); |
-| 1233 | variable-initializer | 변수의 초기값을 지정합니다: results = controller.Runtime.Status.GetStatusItems(configuration) |
-| 1234 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToInt32(results.Task[TaskStatusItem.ProgramLineNumber, taskIndex].Value, CultureInfo.InvariantCulture) |
-| 1234 | local-declaration | 지역 변수를 선언합니다: var currentLine = Convert.ToInt32(results.Task[TaskStatusItem.ProgramLineNumber, taskIndex].Value, CultureInfo.InvariantCulture); |
-| 1234 | variable-initializer | 변수의 초기값을 지정합니다: currentLine = Convert.ToInt32(results.Task[TaskStatusItem.ProgramLineNumber, taskIndex].Value, CultureInfo.InvariantCulture) |
-| 1235 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(":", "OK", "TASK_LINE", taskIndex.ToString(CultureInfo.InvariantCulture), currentLine.ToString(CultureInfo.InvariantCulture)) |
-| 1235 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: taskIndex.ToString(CultureInfo.InvariantCulture) |
-| 1235 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: currentLine.ToString(CultureInfo.InvariantCulture) |
-| 1235 | return | 호출자에게 값 또는 제어를 반환합니다: return string.Join(":", "OK", "TASK_LINE", taskIndex.ToString(CultureInfo.InvariantCulture), currentLine.ToString(CultureInfo.InvariantCulture)); |
+| 1242 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateTask(controller, taskIndex) |
+| 1243 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new StatusItemConfiguration() |
+| 1243 | local-declaration | 지역 변수를 선언합니다: var configuration = new StatusItemConfiguration(); |
+| 1243 | variable-initializer | 변수의 초기값을 지정합니다: configuration = new StatusItemConfiguration() |
+| 1244 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Task.Add(TaskStatusItem.ProgramLineNumber, taskIndex) |
+| 1245 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Status.GetStatusItems(configuration) |
+| 1245 | local-declaration | 지역 변수를 선언합니다: var results = controller.Runtime.Status.GetStatusItems(configuration); |
+| 1245 | variable-initializer | 변수의 초기값을 지정합니다: results = controller.Runtime.Status.GetStatusItems(configuration) |
+| 1246 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToInt32(results.Task[TaskStatusItem.ProgramLineNumber, taskIndex].Value, CultureInfo.InvariantCulture) |
+| 1246 | local-declaration | 지역 변수를 선언합니다: var currentLine = Convert.ToInt32(results.Task[TaskStatusItem.ProgramLineNumber, taskIndex].Value, CultureInfo.InvariantCulture); |
+| 1246 | variable-initializer | 변수의 초기값을 지정합니다: currentLine = Convert.ToInt32(results.Task[TaskStatusItem.ProgramLineNumber, taskIndex].Value, CultureInfo.InvariantCulture) |
+| 1247 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(":", "OK", "TASK_LINE", taskIndex.ToString(CultureInfo.InvariantCulture), currentLine.ToString(CultureInfo.InvariantCulture)) |
+| 1247 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: taskIndex.ToString(CultureInfo.InvariantCulture) |
+| 1247 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: currentLine.ToString(CultureInfo.InvariantCulture) |
+| 1247 | return | 호출자에게 값 또는 제어를 반환합니다: return string.Join(":", "OK", "TASK_LINE", taskIndex.ToString(CultureInfo.InvariantCulture), currentLine.ToString(CultureInfo.InvariantCulture)); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteAxisFunction` · L1238–1382
+### MethodDeclaration `ExecuteAxisFunction` · L1250–1394
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1238–1382](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1238-L1382)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1250–1394](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1250-L1394)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4666,198 +4743,198 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:668–668](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L668-L668) | ExecuteAxisFunction | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:680–680](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L680-L680) | ExecuteAxisFunction | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1242 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 1245 | CreateAxisReference | resolved | Drilling.Common.Interface.CAutomation1Comm.CAutoAxis Drilling.Common.Interface.CAutomation1Comm.CreateAxisReference(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1546 |
-| 1249 | tokens[commandIndex].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 1250 | tokens[^2].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 1250 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(string, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1729 |
-| 1326 | controller.Runtime.Commands.Galvo.IfovOff | unresolved | None |
-| 1327 | controller.Runtime.Commands.MotionSetup.SetupTaskDistanceUnits | unresolved | None |
-| 1328 | controller.Runtime.Commands.MotionSetup.SetupTaskTimeUnits | unresolved | None |
-| 1331 | ReadDouble | resolved | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1739 |
-| 1332 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int>, System.Action<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1562 |
-| 1332 | controller.Runtime.Commands.Motion.MoveFreerun | unresolved | None |
-| 1332 | controller.Runtime.Commands.Motion.MoveFreerun | unresolved | None |
-| 1336 | ReadDouble | resolved | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1739 |
-| 1337 | ReadDouble | resolved | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1739 |
-| 1339 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int, double, double>, System.Action<string, double, double>, double, double) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1573 |
-| 1341 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int, double, double>, System.Action<string, double, double>, double, double) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1573 |
-| 1344 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
-| 1346 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int>, System.Action<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1562 |
-| 1346 | controller.Runtime.Commands.Motion.MoveFreerunStop | unresolved | None |
-| 1346 | controller.Runtime.Commands.Motion.MoveFreerunStop | unresolved | None |
-| 1347 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
-| 1349 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int>, System.Action<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1562 |
-| 1349 | controller.Runtime.Commands.Motion.Abort | unresolved | None |
-| 1349 | controller.Runtime.Commands.Motion.Abort | unresolved | None |
-| 1350 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
-| 1352 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int>, System.Action<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1562 |
-| 1353 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
-| 1355 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int>, System.Action<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1562 |
-| 1356 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
-| 1358 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int>, System.Action<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1562 |
-| 1359 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
-| 1361 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int>, System.Action<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1562 |
-| 1362 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
-| 1364 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int, double, double>, System.Action<string, double, double>, double, double) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1573 |
-| 1364 | ReadDouble | resolved | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1739 |
-| 1364 | ReadDouble | resolved | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, double, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1749 |
-| 1365 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
-| 1367 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int, double, double>, System.Action<string, double, double>, double, double) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1573 |
-| 1367 | ReadDouble | resolved | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1739 |
-| 1367 | ReadDouble | resolved | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, double, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1749 |
-| 1368 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
-| 1370 | controller.Runtime.Commands.Execute | unresolved | None |
-| 1371 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
-| 1373 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int>, System.Action<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1562 |
-| 1374 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
-| 1376 | ReadAxisStatusAnalogInputNo | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadAxisStatusAnalogInputNo(System.Collections.Generic.IReadOnlyList<string>, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1488 |
-| 1377 | ReadAxisStatusExtendedFlag | resolved | bool Drilling.Common.Interface.CAutomation1Comm.ReadAxisStatusExtendedFlag(System.Collections.Generic.IReadOnlyList<string>, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1503 |
-| 1378 | ReadAxisStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadAxisStatus(Controller, Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, string, int, bool) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1384 |
-| 1380 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1254 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1257 | CreateAxisReference | resolved | Drilling.Common.Interface.CAutomation1Comm.CAutoAxis Drilling.Common.Interface.CAutomation1Comm.CreateAxisReference(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1558 |
+| 1261 | tokens[commandIndex].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 1262 | tokens[^2].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 1262 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(string, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1741 |
+| 1338 | controller.Runtime.Commands.Galvo.IfovOff | unresolved | None |
+| 1339 | controller.Runtime.Commands.MotionSetup.SetupTaskDistanceUnits | unresolved | None |
+| 1340 | controller.Runtime.Commands.MotionSetup.SetupTaskTimeUnits | unresolved | None |
+| 1343 | ReadDouble | resolved | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1751 |
+| 1344 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int>, System.Action<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1574 |
+| 1344 | controller.Runtime.Commands.Motion.MoveFreerun | unresolved | None |
+| 1344 | controller.Runtime.Commands.Motion.MoveFreerun | unresolved | None |
+| 1348 | ReadDouble | resolved | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1751 |
+| 1349 | ReadDouble | resolved | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1751 |
+| 1351 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int, double, double>, System.Action<string, double, double>, double, double) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1585 |
+| 1353 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int, double, double>, System.Action<string, double, double>, double, double) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1585 |
+| 1356 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
+| 1358 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int>, System.Action<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1574 |
+| 1358 | controller.Runtime.Commands.Motion.MoveFreerunStop | unresolved | None |
+| 1358 | controller.Runtime.Commands.Motion.MoveFreerunStop | unresolved | None |
+| 1359 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
+| 1361 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int>, System.Action<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1574 |
+| 1361 | controller.Runtime.Commands.Motion.Abort | unresolved | None |
+| 1361 | controller.Runtime.Commands.Motion.Abort | unresolved | None |
+| 1362 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
+| 1364 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int>, System.Action<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1574 |
+| 1365 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
+| 1367 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int>, System.Action<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1574 |
+| 1368 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
+| 1370 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int>, System.Action<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1574 |
+| 1371 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
+| 1373 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int>, System.Action<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1574 |
+| 1374 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
+| 1376 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int, double, double>, System.Action<string, double, double>, double, double) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1585 |
+| 1376 | ReadDouble | resolved | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1751 |
+| 1376 | ReadDouble | resolved | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, double, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1761 |
+| 1377 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
+| 1379 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int, double, double>, System.Action<string, double, double>, double, double) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1585 |
+| 1379 | ReadDouble | resolved | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1751 |
+| 1379 | ReadDouble | resolved | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, double, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1761 |
+| 1380 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
+| 1382 | controller.Runtime.Commands.Execute | unresolved | None |
+| 1383 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
+| 1385 | ExecuteAxis | resolved | void Drilling.Common.Interface.CAutomation1Comm.ExecuteAxis(Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, System.Action<int>, System.Action<string>) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1574 |
+| 1386 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
+| 1388 | ReadAxisStatusAnalogInputNo | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadAxisStatusAnalogInputNo(System.Collections.Generic.IReadOnlyList<string>, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1500 |
+| 1389 | ReadAxisStatusExtendedFlag | resolved | bool Drilling.Common.Interface.CAutomation1Comm.ReadAxisStatusExtendedFlag(System.Collections.Generic.IReadOnlyList<string>, int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1515 |
+| 1390 | ReadAxisStatus | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadAxisStatus(Controller, Drilling.Common.Interface.CAutomation1Comm.CAutoAxis, string, int, bool) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1396 |
+| 1392 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1240 | if | 조건에 따라 분기합니다: if (tokens.Count < 3) |
-| 1242 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 axis command is invalid.") |
-| 1242 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 axis command is invalid."); |
-| 1245 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateAxisReference(tokens[1]) |
-| 1245 | local-declaration | 지역 변수를 선언합니다: var axis = CreateAxisReference(tokens[1]); |
-| 1245 | variable-initializer | 변수의 초기값을 지정합니다: axis = CreateAxisReference(tokens[1]) |
-| 1246 | local-declaration | 지역 변수를 선언합니다: var axisName = tokens[1]; |
-| 1246 | variable-initializer | 변수의 초기값을 지정합니다: axisName = tokens[1] |
-| 1247 | local-declaration | 지역 변수를 선언합니다: const int commandIndex = 2; |
-| 1247 | variable-initializer | 변수의 초기값을 지정합니다: commandIndex = 2 |
-| 1248 | local-declaration | 지역 변수를 선언합니다: var valueIndex = commandIndex + 1; |
-| 1248 | variable-initializer | 변수의 초기값을 지정합니다: valueIndex = commandIndex + 1 |
-| 1249 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[commandIndex].ToUpperInvariant() |
-| 1249 | local-declaration | 지역 변수를 선언합니다: var command = tokens[commandIndex].ToUpperInvariant(); |
-| 1249 | variable-initializer | 변수의 초기값을 지정합니다: command = tokens[commandIndex].ToUpperInvariant() |
-| 1250 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[^2].Equals("TASK", StringComparison.OrdinalIgnoreCase) |
-| 1250 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(tokens[^1], "TASK") |
-| 1250 | conditional-expression | 조건에 따라 결과식을 선택합니다: tokens.Count > valueIndex + 1 && tokens[^2].Equals("TASK", StringComparison.OrdinalIgnoreCase) ? ReadInt(tokens[^1], "TASK") : DefaultTaskIndex |
-| 1250 | local-declaration | 지역 변수를 선언합니다: var taskIndex = tokens.Count > valueIndex + 1 && tokens[^2].Equals("TASK", StringComparison.OrdinalIgnoreCase) ? ReadInt(tokens[^1], "TASK") : DefaultTaskIndex; |
-| 1250 | variable-initializer | 변수의 초기값을 지정합니다: taskIndex = tokens.Count > valueIndex + 1 && tokens[^2].Equals("TASK", StringComparison.OrdinalIgnoreCase) ? ReadInt(tokens[^1], "TASK") : DefaultTaskIndex |
-| 1321 | switch | 값에 따라 분기합니다: switch (command) |
-| 1323 | case | 분기값/패턴의 구간입니다: case "MANUAL_ABS": |
-| 1324 | case | 분기값/패턴의 구간입니다: case "MANUAL_REL": |
-| 1325 | case | 분기값/패턴의 구간입니다: case "JOG_START": |
-| 1326 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Galvo.IfovOff(taskIndex) |
-| 1327 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.MotionSetup.SetupTaskDistanceUnits(DistanceUnits.Primary, taskIndex) |
-| 1328 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.MotionSetup.SetupTaskTimeUnits(TimeUnits.Seconds, taskIndex) |
-| 1329 | if | 조건에 따라 분기합니다: if (command == "JOG_START") |
-| 1331 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, valueIndex, "VELOCITY") |
-| 1331 | local-declaration | 지역 변수를 선언합니다: var speed = ReadDouble(tokens, valueIndex, "VELOCITY"); |
-| 1331 | variable-initializer | 변수의 초기값을 지정합니다: speed = ReadDouble(tokens, valueIndex, "VELOCITY") |
-| 1332 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, n => controller.Runtime.Commands.Motion.MoveFreerun(n, speed, taskIndex), name => controller.Runtime.Commands.Motion.MoveFreerun(name, speed, taskIndex)) |
-| 1332 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.MoveFreerun(n, speed, taskIndex) |
-| 1332 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.MoveFreerun(name, speed, taskIndex) |
-| 1334 | else | 앞 조건이 거짓인 경로입니다: else |
-| 1336 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, valueIndex, "POSITION") |
-| 1336 | local-declaration | 지역 변수를 선언합니다: var value = ReadDouble(tokens, valueIndex, "POSITION"); |
-| 1336 | variable-initializer | 변수의 초기값을 지정합니다: value = ReadDouble(tokens, valueIndex, "POSITION") |
-| 1337 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, valueIndex + 1, "VELOCITY") |
-| 1337 | local-declaration | 지역 변수를 선언합니다: var speed = ReadDouble(tokens, valueIndex + 1, "VELOCITY"); |
-| 1337 | variable-initializer | 변수의 초기값을 지정합니다: speed = ReadDouble(tokens, valueIndex + 1, "VELOCITY") |
-| 1338 | if | 조건에 따라 분기합니다: if (command == "MANUAL_ABS") |
-| 1339 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, ExecuteIntCallback5, ExecuteStringCallback5, value, speed) |
-| 1340 | else | 앞 조건이 거짓인 경로입니다: else |
-| 1341 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, ExecuteIntCallback6, ExecuteStringCallback6, value, speed) |
-| 1344 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisName) |
-| 1344 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:{command}"; |
-| 1345 | case | 분기값/패턴의 구간입니다: case "JOG_STOP": |
-| 1346 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, n => controller.Runtime.Commands.Motion.MoveFreerunStop(n, taskIndex), name => controller.Runtime.Commands.Motion.MoveFreerunStop(name, taskIndex)) |
-| 1346 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.MoveFreerunStop(n, taskIndex) |
-| 1346 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.MoveFreerunStop(name, taskIndex) |
-| 1347 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisName) |
-| 1347 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:JOG_STOP"; |
-| 1348 | case | 분기값/패턴의 구간입니다: case "ABORT_MOTION": |
-| 1349 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, n => controller.Runtime.Commands.Motion.Abort(n), name => controller.Runtime.Commands.Motion.Abort(name)) |
-| 1349 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.Abort(n) |
-| 1349 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.Abort(name) |
-| 1350 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisName) |
-| 1350 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:ABORT_MOTION"; |
-| 1351 | case | 분기값/패턴의 구간입니다: case "SERVO_ON": |
-| 1352 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, ExecuteIntCallback, ExecuteStringCallback) |
-| 1353 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisName) |
-| 1353 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:SERVO_ON"; |
-| 1354 | case | 분기값/패턴의 구간입니다: case "SERVO_OFF": |
-| 1355 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, ExecuteIntCallback2, ExecuteStringCallback2) |
+| 1252 | if | 조건에 따라 분기합니다: if (tokens.Count < 3) |
+| 1254 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 axis command is invalid.") |
+| 1254 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 axis command is invalid."); |
+| 1257 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateAxisReference(tokens[1]) |
+| 1257 | local-declaration | 지역 변수를 선언합니다: var axis = CreateAxisReference(tokens[1]); |
+| 1257 | variable-initializer | 변수의 초기값을 지정합니다: axis = CreateAxisReference(tokens[1]) |
+| 1258 | local-declaration | 지역 변수를 선언합니다: var axisName = tokens[1]; |
+| 1258 | variable-initializer | 변수의 초기값을 지정합니다: axisName = tokens[1] |
+| 1259 | local-declaration | 지역 변수를 선언합니다: const int commandIndex = 2; |
+| 1259 | variable-initializer | 변수의 초기값을 지정합니다: commandIndex = 2 |
+| 1260 | local-declaration | 지역 변수를 선언합니다: var valueIndex = commandIndex + 1; |
+| 1260 | variable-initializer | 변수의 초기값을 지정합니다: valueIndex = commandIndex + 1 |
+| 1261 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[commandIndex].ToUpperInvariant() |
+| 1261 | local-declaration | 지역 변수를 선언합니다: var command = tokens[commandIndex].ToUpperInvariant(); |
+| 1261 | variable-initializer | 변수의 초기값을 지정합니다: command = tokens[commandIndex].ToUpperInvariant() |
+| 1262 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[^2].Equals("TASK", StringComparison.OrdinalIgnoreCase) |
+| 1262 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(tokens[^1], "TASK") |
+| 1262 | conditional-expression | 조건에 따라 결과식을 선택합니다: tokens.Count > valueIndex + 1 && tokens[^2].Equals("TASK", StringComparison.OrdinalIgnoreCase) ? ReadInt(tokens[^1], "TASK") : DefaultTaskIndex |
+| 1262 | local-declaration | 지역 변수를 선언합니다: var taskIndex = tokens.Count > valueIndex + 1 && tokens[^2].Equals("TASK", StringComparison.OrdinalIgnoreCase) ? ReadInt(tokens[^1], "TASK") : DefaultTaskIndex; |
+| 1262 | variable-initializer | 변수의 초기값을 지정합니다: taskIndex = tokens.Count > valueIndex + 1 && tokens[^2].Equals("TASK", StringComparison.OrdinalIgnoreCase) ? ReadInt(tokens[^1], "TASK") : DefaultTaskIndex |
+| 1333 | switch | 값에 따라 분기합니다: switch (command) |
+| 1335 | case | 분기값/패턴의 구간입니다: case "MANUAL_ABS": |
+| 1336 | case | 분기값/패턴의 구간입니다: case "MANUAL_REL": |
+| 1337 | case | 분기값/패턴의 구간입니다: case "JOG_START": |
+| 1338 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Galvo.IfovOff(taskIndex) |
+| 1339 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.MotionSetup.SetupTaskDistanceUnits(DistanceUnits.Primary, taskIndex) |
+| 1340 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.MotionSetup.SetupTaskTimeUnits(TimeUnits.Seconds, taskIndex) |
+| 1341 | if | 조건에 따라 분기합니다: if (command == "JOG_START") |
+| 1343 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, valueIndex, "VELOCITY") |
+| 1343 | local-declaration | 지역 변수를 선언합니다: var speed = ReadDouble(tokens, valueIndex, "VELOCITY"); |
+| 1343 | variable-initializer | 변수의 초기값을 지정합니다: speed = ReadDouble(tokens, valueIndex, "VELOCITY") |
+| 1344 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, n => controller.Runtime.Commands.Motion.MoveFreerun(n, speed, taskIndex), name => controller.Runtime.Commands.Motion.MoveFreerun(name, speed, taskIndex)) |
+| 1344 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.MoveFreerun(n, speed, taskIndex) |
+| 1344 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.MoveFreerun(name, speed, taskIndex) |
+| 1346 | else | 앞 조건이 거짓인 경로입니다: else |
+| 1348 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, valueIndex, "POSITION") |
+| 1348 | local-declaration | 지역 변수를 선언합니다: var value = ReadDouble(tokens, valueIndex, "POSITION"); |
+| 1348 | variable-initializer | 변수의 초기값을 지정합니다: value = ReadDouble(tokens, valueIndex, "POSITION") |
+| 1349 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, valueIndex + 1, "VELOCITY") |
+| 1349 | local-declaration | 지역 변수를 선언합니다: var speed = ReadDouble(tokens, valueIndex + 1, "VELOCITY"); |
+| 1349 | variable-initializer | 변수의 초기값을 지정합니다: speed = ReadDouble(tokens, valueIndex + 1, "VELOCITY") |
+| 1350 | if | 조건에 따라 분기합니다: if (command == "MANUAL_ABS") |
+| 1351 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, ExecuteIntCallback5, ExecuteStringCallback5, value, speed) |
+| 1352 | else | 앞 조건이 거짓인 경로입니다: else |
+| 1353 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, ExecuteIntCallback6, ExecuteStringCallback6, value, speed) |
 | 1356 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisName) |
-| 1356 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:SERVO_OFF"; |
-| 1357 | case | 분기값/패턴의 구간입니다: case "HOME": |
-| 1358 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, ExecuteIntCallback3, ExecuteStringCallback3) |
+| 1356 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:{command}"; |
+| 1357 | case | 분기값/패턴의 구간입니다: case "JOG_STOP": |
+| 1358 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, n => controller.Runtime.Commands.Motion.MoveFreerunStop(n, taskIndex), name => controller.Runtime.Commands.Motion.MoveFreerunStop(name, taskIndex)) |
+| 1358 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.MoveFreerunStop(n, taskIndex) |
+| 1358 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.MoveFreerunStop(name, taskIndex) |
 | 1359 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisName) |
-| 1359 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:HOME"; |
-| 1360 | case | 분기값/패턴의 구간입니다: case "HOME_ASYNC": |
-| 1361 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, ExecuteIntCallback4, ExecuteStringCallback4) |
+| 1359 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:JOG_STOP"; |
+| 1360 | case | 분기값/패턴의 구간입니다: case "ABORT_MOTION": |
+| 1361 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, n => controller.Runtime.Commands.Motion.Abort(n), name => controller.Runtime.Commands.Motion.Abort(name)) |
+| 1361 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.Abort(n) |
+| 1361 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.Abort(name) |
 | 1362 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisName) |
-| 1362 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:HOME_ASYNC"; |
-| 1363 | case | 분기값/패턴의 구간입니다: case "MOVE_ABS": |
-| 1364 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, ExecuteIntCallback5, ExecuteStringCallback5, ReadDouble(tokens, valueIndex, "MOVE_ABS"), ReadDouble(tokens, valueIndex + 1, 100.0, "VELOCITY")) |
-| 1364 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, valueIndex, "MOVE_ABS") |
-| 1364 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, valueIndex + 1, 100.0, "VELOCITY") |
+| 1362 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:ABORT_MOTION"; |
+| 1363 | case | 분기값/패턴의 구간입니다: case "SERVO_ON": |
+| 1364 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, ExecuteIntCallback, ExecuteStringCallback) |
 | 1365 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisName) |
-| 1365 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:MOVE_ABS"; |
-| 1366 | case | 분기값/패턴의 구간입니다: case "MOVE_REL": |
-| 1367 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, ExecuteIntCallback6, ExecuteStringCallback6, ReadDouble(tokens, valueIndex, "MOVE_REL"), ReadDouble(tokens, valueIndex + 1, 100.0, "VELOCITY")) |
-| 1367 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, valueIndex, "MOVE_REL") |
-| 1367 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, valueIndex + 1, 100.0, "VELOCITY") |
+| 1365 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:SERVO_ON"; |
+| 1366 | case | 분기값/패턴의 구간입니다: case "SERVO_OFF": |
+| 1367 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, ExecuteIntCallback2, ExecuteStringCallback2) |
 | 1368 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisName) |
-| 1368 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:MOVE_REL"; |
-| 1369 | case | 분기값/패턴의 구간입니다: case "STOP": |
-| 1370 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Execute($"Abort({axis.CommandText})", taskIndex) |
+| 1368 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:SERVO_OFF"; |
+| 1369 | case | 분기값/패턴의 구간입니다: case "HOME": |
+| 1370 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, ExecuteIntCallback3, ExecuteStringCallback3) |
 | 1371 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisName) |
-| 1371 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:STOP"; |
-| 1372 | case | 분기값/패턴의 구간입니다: case "RESET_ALARM": |
-| 1373 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, ExecuteIntCallback7, ExecuteStringCallback7) |
+| 1371 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:HOME"; |
+| 1372 | case | 분기값/패턴의 구간입니다: case "HOME_ASYNC": |
+| 1373 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, ExecuteIntCallback4, ExecuteStringCallback4) |
 | 1374 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisName) |
-| 1374 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:RESET_ALARM"; |
-| 1375 | case | 분기값/패턴의 구간입니다: case "READ": |
-| 1376 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadAxisStatusAnalogInputNo(tokens, valueIndex) |
-| 1376 | local-declaration | 지역 변수를 선언합니다: var analogInputNo = ReadAxisStatusAnalogInputNo(tokens, valueIndex); |
-| 1376 | variable-initializer | 변수의 초기값을 지정합니다: analogInputNo = ReadAxisStatusAnalogInputNo(tokens, valueIndex) |
-| 1377 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadAxisStatusExtendedFlag(tokens, valueIndex + 1) |
-| 1377 | local-declaration | 지역 변수를 선언합니다: var readExtendedStatus = ReadAxisStatusExtendedFlag(tokens, valueIndex + 1); |
-| 1377 | variable-initializer | 변수의 초기값을 지정합니다: readExtendedStatus = ReadAxisStatusExtendedFlag(tokens, valueIndex + 1) |
-| 1378 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadAxisStatus(controller, axis, axisName, analogInputNo, readExtendedStatus) |
-| 1378 | return | 호출자에게 값 또는 제어를 반환합니다: return ReadAxisStatus(controller, axis, axisName, analogInputNo, readExtendedStatus); |
-| 1379 | case | 분기값/패턴의 구간입니다: default: |
-| 1380 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 axis command is unknown: {command}") |
-| 1380 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 axis command is unknown: {command}"); |
+| 1374 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:HOME_ASYNC"; |
+| 1375 | case | 분기값/패턴의 구간입니다: case "MOVE_ABS": |
+| 1376 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, ExecuteIntCallback5, ExecuteStringCallback5, ReadDouble(tokens, valueIndex, "MOVE_ABS"), ReadDouble(tokens, valueIndex + 1, 100.0, "VELOCITY")) |
+| 1376 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, valueIndex, "MOVE_ABS") |
+| 1376 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, valueIndex + 1, 100.0, "VELOCITY") |
+| 1377 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisName) |
+| 1377 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:MOVE_ABS"; |
+| 1378 | case | 분기값/패턴의 구간입니다: case "MOVE_REL": |
+| 1379 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, ExecuteIntCallback6, ExecuteStringCallback6, ReadDouble(tokens, valueIndex, "MOVE_REL"), ReadDouble(tokens, valueIndex + 1, 100.0, "VELOCITY")) |
+| 1379 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, valueIndex, "MOVE_REL") |
+| 1379 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, valueIndex + 1, 100.0, "VELOCITY") |
+| 1380 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisName) |
+| 1380 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:MOVE_REL"; |
+| 1381 | case | 분기값/패턴의 구간입니다: case "STOP": |
+| 1382 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Execute($"Abort({axis.CommandText})", taskIndex) |
+| 1383 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisName) |
+| 1383 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:STOP"; |
+| 1384 | case | 분기값/패턴의 구간입니다: case "RESET_ALARM": |
+| 1385 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteAxis(axis, ExecuteIntCallback7, ExecuteStringCallback7) |
+| 1386 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisName) |
+| 1386 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:AXIS:{Sanitize(axisName)}:RESET_ALARM"; |
+| 1387 | case | 분기값/패턴의 구간입니다: case "READ": |
+| 1388 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadAxisStatusAnalogInputNo(tokens, valueIndex) |
+| 1388 | local-declaration | 지역 변수를 선언합니다: var analogInputNo = ReadAxisStatusAnalogInputNo(tokens, valueIndex); |
+| 1388 | variable-initializer | 변수의 초기값을 지정합니다: analogInputNo = ReadAxisStatusAnalogInputNo(tokens, valueIndex) |
+| 1389 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadAxisStatusExtendedFlag(tokens, valueIndex + 1) |
+| 1389 | local-declaration | 지역 변수를 선언합니다: var readExtendedStatus = ReadAxisStatusExtendedFlag(tokens, valueIndex + 1); |
+| 1389 | variable-initializer | 변수의 초기값을 지정합니다: readExtendedStatus = ReadAxisStatusExtendedFlag(tokens, valueIndex + 1) |
+| 1390 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadAxisStatus(controller, axis, axisName, analogInputNo, readExtendedStatus) |
+| 1390 | return | 호출자에게 값 또는 제어를 반환합니다: return ReadAxisStatus(controller, axis, axisName, analogInputNo, readExtendedStatus); |
+| 1391 | case | 분기값/패턴의 구간입니다: default: |
+| 1392 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 axis command is unknown: {command}") |
+| 1392 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 axis command is unknown: {command}"); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteAxisFunction"]
- N0["L1240 if"]
+ N0["L1252 if"]
  M -->|포함| N0
- N1["L1321 switch"]
+ N1["L1333 switch"]
  M -->|포함| N1
- N2["L1329 if"]
+ N2["L1341 if"]
  N1 -->|포함| N2
- N3["L1334 else"]
+ N3["L1346 else"]
  N2 -->|포함| N3
- N4["L1338 if"]
+ N4["L1350 if"]
  N3 -->|포함| N4
- N5["L1340 else"]
+ N5["L1352 else"]
  N4 -->|포함| N5
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ExecuteIntCallback` · L1251–1254
+### LocalFunctionStatement `ExecuteIntCallback` · L1263–1266
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1251–1254](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1251-L1254)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1263–1266](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1263-L1266)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4878,19 +4955,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1253 | controller.Runtime.Commands.Motion.Enable | unresolved | None |
+| 1265 | controller.Runtime.Commands.Motion.Enable | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1253 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.Enable(axisNo) |
+| 1265 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.Enable(axisNo) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ExecuteStringCallback` · L1256–1259
+### LocalFunctionStatement `ExecuteStringCallback` · L1268–1271
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1256–1259](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1256-L1259)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1268–1271](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1268-L1271)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4911,19 +4988,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1258 | controller.Runtime.Commands.Motion.Enable | unresolved | None |
+| 1270 | controller.Runtime.Commands.Motion.Enable | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1258 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.Enable(axisText) |
+| 1270 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.Enable(axisText) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ExecuteIntCallback2` · L1261–1264
+### LocalFunctionStatement `ExecuteIntCallback2` · L1273–1276
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1261–1264](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1261-L1264)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1273–1276](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1273-L1276)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4944,19 +5021,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1263 | controller.Runtime.Commands.Motion.Disable | unresolved | None |
+| 1275 | controller.Runtime.Commands.Motion.Disable | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1263 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.Disable(axisNo) |
+| 1275 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.Disable(axisNo) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ExecuteStringCallback2` · L1266–1269
+### LocalFunctionStatement `ExecuteStringCallback2` · L1278–1281
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1266–1269](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1266-L1269)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1278–1281](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1278-L1281)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4977,19 +5054,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1268 | controller.Runtime.Commands.Motion.Disable | unresolved | None |
+| 1280 | controller.Runtime.Commands.Motion.Disable | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1268 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.Disable(axisText) |
+| 1280 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.Disable(axisText) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ExecuteIntCallback3` · L1271–1274
+### LocalFunctionStatement `ExecuteIntCallback3` · L1283–1286
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1271–1274](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1271-L1274)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1283–1286](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1283-L1286)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5010,19 +5087,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1273 | controller.Runtime.Commands.Motion.Home | unresolved | None |
+| 1285 | controller.Runtime.Commands.Motion.Home | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1273 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.Home(axisNo) |
+| 1285 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.Home(axisNo) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ExecuteStringCallback3` · L1276–1279
+### LocalFunctionStatement `ExecuteStringCallback3` · L1288–1291
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1276–1279](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1276-L1279)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1288–1291](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1288-L1291)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5043,19 +5120,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1278 | controller.Runtime.Commands.Motion.Home | unresolved | None |
+| 1290 | controller.Runtime.Commands.Motion.Home | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1278 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.Home(axisText) |
+| 1290 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.Home(axisText) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ExecuteIntCallback4` · L1281–1284
+### LocalFunctionStatement `ExecuteIntCallback4` · L1293–1296
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1281–1284](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1281-L1284)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1293–1296](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1293-L1296)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5076,19 +5153,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1283 | controller.Runtime.Commands.Motion.HomeAsync | unresolved | None |
+| 1295 | controller.Runtime.Commands.Motion.HomeAsync | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1283 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.HomeAsync(axisNo) |
+| 1295 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.HomeAsync(axisNo) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ExecuteStringCallback4` · L1286–1289
+### LocalFunctionStatement `ExecuteStringCallback4` · L1298–1301
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1286–1289](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1286-L1289)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1298–1301](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1298-L1301)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5109,19 +5186,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1288 | controller.Runtime.Commands.Motion.HomeAsync | unresolved | None |
+| 1300 | controller.Runtime.Commands.Motion.HomeAsync | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1288 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.HomeAsync(axisText) |
+| 1300 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.HomeAsync(axisText) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ExecuteIntCallback5` · L1291–1294
+### LocalFunctionStatement `ExecuteIntCallback5` · L1303–1306
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1291–1294](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1291-L1294)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1303–1306](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1303-L1306)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5144,19 +5221,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1293 | controller.Runtime.Commands.Motion.MoveAbsolute | unresolved | None |
+| 1305 | controller.Runtime.Commands.Motion.MoveAbsolute | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1293 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.MoveAbsolute(axisNo, position, velocity) |
+| 1305 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.MoveAbsolute(axisNo, position, velocity) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ExecuteStringCallback5` · L1296–1299
+### LocalFunctionStatement `ExecuteStringCallback5` · L1308–1311
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1296–1299](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1296-L1299)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1308–1311](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1308-L1311)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5179,19 +5256,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1298 | controller.Runtime.Commands.Motion.MoveAbsolute | unresolved | None |
+| 1310 | controller.Runtime.Commands.Motion.MoveAbsolute | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1298 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.MoveAbsolute(axisText, position, velocity) |
+| 1310 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.MoveAbsolute(axisText, position, velocity) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ExecuteIntCallback6` · L1301–1304
+### LocalFunctionStatement `ExecuteIntCallback6` · L1313–1316
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1301–1304](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1301-L1304)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1313–1316](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1313-L1316)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5214,19 +5291,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1303 | controller.Runtime.Commands.Motion.MoveIncremental | unresolved | None |
+| 1315 | controller.Runtime.Commands.Motion.MoveIncremental | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1303 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.MoveIncremental(axisNo, distance, velocity) |
+| 1315 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.MoveIncremental(axisNo, distance, velocity) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ExecuteStringCallback6` · L1306–1309
+### LocalFunctionStatement `ExecuteStringCallback6` · L1318–1321
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1306–1309](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1306-L1309)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1318–1321](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1318-L1321)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5249,19 +5326,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1308 | controller.Runtime.Commands.Motion.MoveIncremental | unresolved | None |
+| 1320 | controller.Runtime.Commands.Motion.MoveIncremental | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1308 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.MoveIncremental(axisText, distance, velocity) |
+| 1320 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.Motion.MoveIncremental(axisText, distance, velocity) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ExecuteIntCallback7` · L1311–1314
+### LocalFunctionStatement `ExecuteIntCallback7` · L1323–1326
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1311–1314](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1311-L1314)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1323–1326](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1323-L1326)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5282,19 +5359,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1313 | controller.Runtime.Commands.FaultAndError.FaultAcknowledge | unresolved | None |
+| 1325 | controller.Runtime.Commands.FaultAndError.FaultAcknowledge | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1313 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.FaultAndError.FaultAcknowledge(axisNo) |
+| 1325 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.FaultAndError.FaultAcknowledge(axisNo) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `ExecuteStringCallback7` · L1316–1319
+### LocalFunctionStatement `ExecuteStringCallback7` · L1328–1331
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1316–1319](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1316-L1319)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1328–1331](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1328-L1331)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5315,19 +5392,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1318 | controller.Runtime.Commands.FaultAndError.FaultAcknowledge | unresolved | None |
+| 1330 | controller.Runtime.Commands.FaultAndError.FaultAcknowledge | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1318 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.FaultAndError.FaultAcknowledge(axisText) |
+| 1330 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.FaultAndError.FaultAcknowledge(axisText) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadAxisStatus` · L1384–1470
+### MethodDeclaration `ReadAxisStatus` · L1396–1482
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1384–1470](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1384-L1470)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1396–1482](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1396-L1482)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5350,182 +5427,182 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1378–1378](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1378-L1378) | ReadAxisStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1390–1390](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1390-L1390) | ReadAxisStatus | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1386 | new StatusItemConfiguration | unresolved | None |
-| 1387 | ToAnalogInputStatusItem | resolved | AxisStatusItem Drilling.Common.Interface.CAutomation1Comm.ToAnalogInputStatusItem(int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1529 |
-| 1390 | configuration.Axis.Add | unresolved | None |
-| 1391 | configuration.Axis.Add | unresolved | None |
-| 1394 | configuration.Axis.Add | unresolved | None |
-| 1395 | configuration.Axis.Add | unresolved | None |
-| 1396 | configuration.Axis.Add | unresolved | None |
-| 1397 | configuration.Axis.Add | unresolved | None |
-| 1400 | configuration.Axis.Add | unresolved | None |
-| 1401 | configuration.Axis.Add | unresolved | None |
+| 1398 | new StatusItemConfiguration | unresolved | None |
+| 1399 | ToAnalogInputStatusItem | resolved | AxisStatusItem Drilling.Common.Interface.CAutomation1Comm.ToAnalogInputStatusItem(int) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1541 |
 | 1402 | configuration.Axis.Add | unresolved | None |
+| 1403 | configuration.Axis.Add | unresolved | None |
 | 1406 | configuration.Axis.Add | unresolved | None |
 | 1407 | configuration.Axis.Add | unresolved | None |
-| 1410 | configuration.Axis.Add | unresolved | None |
-| 1411 | configuration.Axis.Add | unresolved | None |
+| 1408 | configuration.Axis.Add | unresolved | None |
+| 1409 | configuration.Axis.Add | unresolved | None |
 | 1412 | configuration.Axis.Add | unresolved | None |
 | 1413 | configuration.Axis.Add | unresolved | None |
-| 1416 | configuration.Axis.Add | unresolved | None |
-| 1417 | configuration.Axis.Add | unresolved | None |
+| 1414 | configuration.Axis.Add | unresolved | None |
 | 1418 | configuration.Axis.Add | unresolved | None |
-| 1421 | controller.Runtime.Status.GetStatusItems | unresolved | None |
-| 1422 | Convert.ToDouble | resolved | double System.Convert.ToDouble(object?, System.IFormatProvider?) |
-| 1422 | GetAxisStatusValue | candidate | OverloadResolutionFailure |
-| 1423 | Convert.ToDouble | resolved | double System.Convert.ToDouble(object?, System.IFormatProvider?) |
-| 1423 | GetAxisStatusValue | candidate | OverloadResolutionFailure |
-| 1424 | Convert.ToString | resolved | string? System.Convert.ToString(object?, System.IFormatProvider?) |
-| 1424 | GetAxisStatusValue | candidate | OverloadResolutionFailure |
-| 1425 | Convert.ToInt64 | resolved | long System.Convert.ToInt64(object?, System.IFormatProvider?) |
-| 1425 | GetAxisStatusValue | candidate | OverloadResolutionFailure |
-| 1426 | Convert.ToString | resolved | string? System.Convert.ToString(object?, System.IFormatProvider?) |
-| 1426 | GetAxisStatusValue | candidate | OverloadResolutionFailure |
-| 1427 | new List<string> | resolved | System.Collections.Generic.List<string>.List() |
-| 1431 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
-| 1433 | feedback.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 1435 | command.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 1439 | Convert.ToDouble | resolved | double System.Convert.ToDouble(object?, System.IFormatProvider?) |
-| 1439 | GetAxisStatusValue | candidate | OverloadResolutionFailure |
-| 1440 | Convert.ToDouble | resolved | double System.Convert.ToDouble(object?, System.IFormatProvider?) |
-| 1440 | GetAxisStatusValue | candidate | OverloadResolutionFailure |
-| 1441 | Convert.ToDouble | resolved | double System.Convert.ToDouble(object?, System.IFormatProvider?) |
-| 1441 | GetAxisStatusValue | candidate | OverloadResolutionFailure |
-| 1442 | ReadMotorTemperatureFromAnalogInput | candidate | OverloadResolutionFailure |
-| 1443 | fields.AddRange | resolved | void System.Collections.Generic.List<string>.AddRange(System.Collections.Generic.IEnumerable<string>) |
-| 1445 | auxiliaryFeedback.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 1447 | currentFeedback.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 1449 | galvoLaserOutputRaw.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 1451 | analogInputNo.ToString | resolved | string int.ToString(System.IFormatProvider?) |
-| 1453 | motorTemperature.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 1457 | fields.AddRange | resolved | void System.Collections.Generic.List<string>.AddRange(System.Collections.Generic.IEnumerable<string>) |
-| 1459 | Sanitize | candidate | OverloadResolutionFailure |
-| 1461 | fault.ToString | resolved | string long.ToString(System.IFormatProvider?) |
-| 1463 | Sanitize | candidate | OverloadResolutionFailure |
-| 1465 | ReadStatusFlag | candidate | OverloadResolutionFailure |
-| 1467 | ReadStatusFlag | candidate | OverloadResolutionFailure |
-| 1469 | string.Join | resolved | string string.Join(string?, System.Collections.Generic.IEnumerable<string?>) |
+| 1419 | configuration.Axis.Add | unresolved | None |
+| 1422 | configuration.Axis.Add | unresolved | None |
+| 1423 | configuration.Axis.Add | unresolved | None |
+| 1424 | configuration.Axis.Add | unresolved | None |
+| 1425 | configuration.Axis.Add | unresolved | None |
+| 1428 | configuration.Axis.Add | unresolved | None |
+| 1429 | configuration.Axis.Add | unresolved | None |
+| 1430 | configuration.Axis.Add | unresolved | None |
+| 1433 | controller.Runtime.Status.GetStatusItems | unresolved | None |
+| 1434 | Convert.ToDouble | resolved | double System.Convert.ToDouble(object?, System.IFormatProvider?) |
+| 1434 | GetAxisStatusValue | candidate | OverloadResolutionFailure |
+| 1435 | Convert.ToDouble | resolved | double System.Convert.ToDouble(object?, System.IFormatProvider?) |
+| 1435 | GetAxisStatusValue | candidate | OverloadResolutionFailure |
+| 1436 | Convert.ToString | resolved | string? System.Convert.ToString(object?, System.IFormatProvider?) |
+| 1436 | GetAxisStatusValue | candidate | OverloadResolutionFailure |
+| 1437 | Convert.ToInt64 | resolved | long System.Convert.ToInt64(object?, System.IFormatProvider?) |
+| 1437 | GetAxisStatusValue | candidate | OverloadResolutionFailure |
+| 1438 | Convert.ToString | resolved | string? System.Convert.ToString(object?, System.IFormatProvider?) |
+| 1438 | GetAxisStatusValue | candidate | OverloadResolutionFailure |
+| 1439 | new List<string> | resolved | System.Collections.Generic.List<string>.List() |
+| 1443 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
+| 1445 | feedback.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 1447 | command.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 1451 | Convert.ToDouble | resolved | double System.Convert.ToDouble(object?, System.IFormatProvider?) |
+| 1451 | GetAxisStatusValue | candidate | OverloadResolutionFailure |
+| 1452 | Convert.ToDouble | resolved | double System.Convert.ToDouble(object?, System.IFormatProvider?) |
+| 1452 | GetAxisStatusValue | candidate | OverloadResolutionFailure |
+| 1453 | Convert.ToDouble | resolved | double System.Convert.ToDouble(object?, System.IFormatProvider?) |
+| 1453 | GetAxisStatusValue | candidate | OverloadResolutionFailure |
+| 1454 | ReadMotorTemperatureFromAnalogInput | candidate | OverloadResolutionFailure |
+| 1455 | fields.AddRange | resolved | void System.Collections.Generic.List<string>.AddRange(System.Collections.Generic.IEnumerable<string>) |
+| 1457 | auxiliaryFeedback.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 1459 | currentFeedback.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 1461 | galvoLaserOutputRaw.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 1463 | analogInputNo.ToString | resolved | string int.ToString(System.IFormatProvider?) |
+| 1465 | motorTemperature.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 1469 | fields.AddRange | resolved | void System.Collections.Generic.List<string>.AddRange(System.Collections.Generic.IEnumerable<string>) |
+| 1471 | Sanitize | candidate | OverloadResolutionFailure |
+| 1473 | fault.ToString | resolved | string long.ToString(System.IFormatProvider?) |
+| 1475 | Sanitize | candidate | OverloadResolutionFailure |
+| 1477 | ReadStatusFlag | candidate | OverloadResolutionFailure |
+| 1479 | ReadStatusFlag | candidate | OverloadResolutionFailure |
+| 1481 | string.Join | resolved | string string.Join(string?, System.Collections.Generic.IEnumerable<string?>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1386 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new StatusItemConfiguration() |
-| 1386 | local-declaration | 지역 변수를 선언합니다: var configuration = new StatusItemConfiguration(); |
-| 1386 | variable-initializer | 변수의 초기값을 지정합니다: configuration = new StatusItemConfiguration() |
-| 1387 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToAnalogInputStatusItem(analogInputNo) |
-| 1387 | local-declaration | 지역 변수를 선언합니다: var analogInputItem = ToAnalogInputStatusItem(analogInputNo); |
-| 1387 | variable-initializer | 변수의 초기값을 지정합니다: analogInputItem = ToAnalogInputStatusItem(analogInputNo) |
-| 1388 | if | 조건에 따라 분기합니다: if (axis.AxisNo.HasValue) |
-| 1390 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.PositionFeedback, axis.AxisNo.Value) |
-| 1391 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.PositionCommand, axis.AxisNo.Value) |
-| 1392 | if | 조건에 따라 분기합니다: if (readExtendedStatus) |
-| 1394 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.AuxiliaryFeedback, axis.AxisNo.Value) |
-| 1395 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.CurrentFeedback, axis.AxisNo.Value) |
-| 1396 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.GalvoLaserOutputRaw, axis.AxisNo.Value) |
-| 1397 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(analogInputItem, axis.AxisNo.Value) |
-| 1400 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.DriveStatus, axis.AxisNo.Value) |
-| 1401 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.AxisFault, axis.AxisNo.Value) |
-| 1402 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.AxisStatus, axis.AxisNo.Value) |
-| 1404 | else | 앞 조건이 거짓인 경로입니다: else |
-| 1406 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.PositionFeedback, axis.AxisName) |
-| 1407 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.PositionCommand, axis.AxisName) |
-| 1408 | if | 조건에 따라 분기합니다: if (readExtendedStatus) |
-| 1410 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.AuxiliaryFeedback, axis.AxisName) |
-| 1411 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.CurrentFeedback, axis.AxisName) |
-| 1412 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.GalvoLaserOutputRaw, axis.AxisName) |
-| 1413 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(analogInputItem, axis.AxisName) |
-| 1416 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.DriveStatus, axis.AxisName) |
-| 1417 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.AxisFault, axis.AxisName) |
-| 1418 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.AxisStatus, axis.AxisName) |
-| 1421 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Status.GetStatusItems(configuration) |
-| 1421 | local-declaration | 지역 변수를 선언합니다: var results = controller.Runtime.Status.GetStatusItems(configuration); |
-| 1421 | variable-initializer | 변수의 초기값을 지정합니다: results = controller.Runtime.Status.GetStatusItems(configuration) |
-| 1422 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.PositionFeedback, axis), CultureInfo.InvariantCulture) |
-| 1422 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, AxisStatusItem.PositionFeedback, axis) |
-| 1422 | local-declaration | 지역 변수를 선언합니다: var feedback = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.PositionFeedback, axis), CultureInfo.InvariantCulture); |
-| 1422 | variable-initializer | 변수의 초기값을 지정합니다: feedback = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.PositionFeedback, axis), CultureInfo.InvariantCulture) |
-| 1423 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.PositionCommand, axis), CultureInfo.InvariantCulture) |
-| 1423 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, AxisStatusItem.PositionCommand, axis) |
-| 1423 | local-declaration | 지역 변수를 선언합니다: var command = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.PositionCommand, axis), CultureInfo.InvariantCulture); |
-| 1423 | variable-initializer | 변수의 초기값을 지정합니다: command = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.PositionCommand, axis), CultureInfo.InvariantCulture) |
-| 1424 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToString(GetAxisStatusValue(results, AxisStatusItem.DriveStatus, axis), CultureInfo.InvariantCulture) |
-| 1424 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, AxisStatusItem.DriveStatus, axis) |
-| 1424 | local-declaration | 지역 변수를 선언합니다: var driveStatus = Convert.ToString(GetAxisStatusValue(results, AxisStatusItem.DriveStatus, axis), CultureInfo.InvariantCulture) ?? ""; |
-| 1424 | variable-initializer | 변수의 초기값을 지정합니다: driveStatus = Convert.ToString(GetAxisStatusValue(results, AxisStatusItem.DriveStatus, axis), CultureInfo.InvariantCulture) ?? "" |
-| 1425 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToInt64(GetAxisStatusValue(results, AxisStatusItem.AxisFault, axis), CultureInfo.InvariantCulture) |
-| 1425 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, AxisStatusItem.AxisFault, axis) |
-| 1425 | local-declaration | 지역 변수를 선언합니다: var fault = Convert.ToInt64(GetAxisStatusValue(results, AxisStatusItem.AxisFault, axis), CultureInfo.InvariantCulture); |
-| 1425 | variable-initializer | 변수의 초기값을 지정합니다: fault = Convert.ToInt64(GetAxisStatusValue(results, AxisStatusItem.AxisFault, axis), CultureInfo.InvariantCulture) |
-| 1426 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToString(GetAxisStatusValue(results, AxisStatusItem.AxisStatus, axis), CultureInfo.InvariantCulture) |
-| 1426 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, AxisStatusItem.AxisStatus, axis) |
-| 1426 | local-declaration | 지역 변수를 선언합니다: var axisStatus = Convert.ToString(GetAxisStatusValue(results, AxisStatusItem.AxisStatus, axis), CultureInfo.InvariantCulture) ?? ""; |
-| 1426 | variable-initializer | 변수의 초기값을 지정합니다: axisStatus = Convert.ToString(GetAxisStatusValue(results, AxisStatusItem.AxisStatus, axis), CultureInfo.InvariantCulture) ?? "" |
-| 1427 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string> { "OK", "AXIS", Sanitize(axisName), "FPOS", feedback.ToString("F6", CultureInfo.InvariantCulture), "CPOS", command.ToString("F6", CultureInfo.InvariantCulture) } |
-| 1427 | local-declaration | 지역 변수를 선언합니다: var fields = new List<string> { "OK", "AXIS", Sanitize(axisName), "FPOS", feedback.ToString("F6", CultureInfo.InvariantCulture), "CPOS", command.ToString("F6", CultureInfo.InvariantCulture) }; |
-| 1427 | variable-initializer | 변수의 초기값을 지정합니다: fields = new List<string> { "OK", "AXIS", Sanitize(axisName), "FPOS", feedback.ToString("F6", CultureInfo.InvariantCulture), "CPOS", command.ToString("F6", CultureInfo.InvariantCulture) } |
-| 1431 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisName) |
-| 1433 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: feedback.ToString("F6", CultureInfo.InvariantCulture) |
-| 1435 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.ToString("F6", CultureInfo.InvariantCulture) |
-| 1437 | if | 조건에 따라 분기합니다: if (readExtendedStatus) |
-| 1439 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.AuxiliaryFeedback, axis), CultureInfo.InvariantCulture) |
-| 1439 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, AxisStatusItem.AuxiliaryFeedback, axis) |
-| 1439 | local-declaration | 지역 변수를 선언합니다: var auxiliaryFeedback = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.AuxiliaryFeedback, axis), CultureInfo.InvariantCulture); |
-| 1439 | variable-initializer | 변수의 초기값을 지정합니다: auxiliaryFeedback = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.AuxiliaryFeedback, axis), CultureInfo.InvariantCulture) |
-| 1440 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.CurrentFeedback, axis), CultureInfo.InvariantCulture) |
-| 1440 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, AxisStatusItem.CurrentFeedback, axis) |
-| 1440 | local-declaration | 지역 변수를 선언합니다: var currentFeedback = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.CurrentFeedback, axis), CultureInfo.InvariantCulture); |
-| 1440 | variable-initializer | 변수의 초기값을 지정합니다: currentFeedback = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.CurrentFeedback, axis), CultureInfo.InvariantCulture) |
-| 1441 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.GalvoLaserOutputRaw, axis), CultureInfo.InvariantCulture) |
-| 1441 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, AxisStatusItem.GalvoLaserOutputRaw, axis) |
-| 1441 | local-declaration | 지역 변수를 선언합니다: var galvoLaserOutputRaw = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.GalvoLaserOutputRaw, axis), CultureInfo.InvariantCulture); |
-| 1441 | variable-initializer | 변수의 초기값을 지정합니다: galvoLaserOutputRaw = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.GalvoLaserOutputRaw, axis), CultureInfo.InvariantCulture) |
-| 1442 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadMotorTemperatureFromAnalogInput(results, analogInputItem, axis) |
-| 1442 | local-declaration | 지역 변수를 선언합니다: var motorTemperature = ReadMotorTemperatureFromAnalogInput(results, analogInputItem, axis); |
-| 1442 | variable-initializer | 변수의 초기값을 지정합니다: motorTemperature = ReadMotorTemperatureFromAnalogInput(results, analogInputItem, axis) |
-| 1443 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields.AddRange([ "AUX", auxiliaryFeedback.ToString("F6", CultureInfo.InvariantCulture), "CURRENT", currentFeedback.ToString("F6", CultureInfo.InvariantCulture), "LASER_RAW", galvoLaserOutputRaw.ToString("F6", CultureInf… |
-| 1445 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: auxiliaryFeedback.ToString("F6", CultureInfo.InvariantCulture) |
-| 1447 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: currentFeedback.ToString("F6", CultureInfo.InvariantCulture) |
-| 1449 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: galvoLaserOutputRaw.ToString("F6", CultureInfo.InvariantCulture) |
-| 1451 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: analogInputNo.ToString(CultureInfo.InvariantCulture) |
-| 1453 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: motorTemperature.ToString("F6", CultureInfo.InvariantCulture) |
-| 1457 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields.AddRange([ "DRIVE", Sanitize(driveStatus), "FAULT", fault.ToString(CultureInfo.InvariantCulture), "HOME", Sanitize(axisStatus), "IN_POSITION", ReadStatusFlag(driveStatus, (long)DriveStatus.InPosition), "MOTION_DON… |
-| 1459 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(driveStatus) |
-| 1461 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fault.ToString(CultureInfo.InvariantCulture) |
-| 1463 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisStatus) |
-| 1465 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadStatusFlag(driveStatus, (long)DriveStatus.InPosition) |
-| 1467 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadStatusFlag(axisStatus, (long)AxisStatus.MotionDone) |
-| 1469 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(":", fields) |
-| 1469 | return | 호출자에게 값 또는 제어를 반환합니다: return string.Join(":", fields); |
+| 1398 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new StatusItemConfiguration() |
+| 1398 | local-declaration | 지역 변수를 선언합니다: var configuration = new StatusItemConfiguration(); |
+| 1398 | variable-initializer | 변수의 초기값을 지정합니다: configuration = new StatusItemConfiguration() |
+| 1399 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ToAnalogInputStatusItem(analogInputNo) |
+| 1399 | local-declaration | 지역 변수를 선언합니다: var analogInputItem = ToAnalogInputStatusItem(analogInputNo); |
+| 1399 | variable-initializer | 변수의 초기값을 지정합니다: analogInputItem = ToAnalogInputStatusItem(analogInputNo) |
+| 1400 | if | 조건에 따라 분기합니다: if (axis.AxisNo.HasValue) |
+| 1402 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.PositionFeedback, axis.AxisNo.Value) |
+| 1403 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.PositionCommand, axis.AxisNo.Value) |
+| 1404 | if | 조건에 따라 분기합니다: if (readExtendedStatus) |
+| 1406 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.AuxiliaryFeedback, axis.AxisNo.Value) |
+| 1407 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.CurrentFeedback, axis.AxisNo.Value) |
+| 1408 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.GalvoLaserOutputRaw, axis.AxisNo.Value) |
+| 1409 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(analogInputItem, axis.AxisNo.Value) |
+| 1412 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.DriveStatus, axis.AxisNo.Value) |
+| 1413 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.AxisFault, axis.AxisNo.Value) |
+| 1414 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.AxisStatus, axis.AxisNo.Value) |
+| 1416 | else | 앞 조건이 거짓인 경로입니다: else |
+| 1418 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.PositionFeedback, axis.AxisName) |
+| 1419 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.PositionCommand, axis.AxisName) |
+| 1420 | if | 조건에 따라 분기합니다: if (readExtendedStatus) |
+| 1422 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.AuxiliaryFeedback, axis.AxisName) |
+| 1423 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.CurrentFeedback, axis.AxisName) |
+| 1424 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.GalvoLaserOutputRaw, axis.AxisName) |
+| 1425 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(analogInputItem, axis.AxisName) |
+| 1428 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.DriveStatus, axis.AxisName) |
+| 1429 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.AxisFault, axis.AxisName) |
+| 1430 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(AxisStatusItem.AxisStatus, axis.AxisName) |
+| 1433 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Status.GetStatusItems(configuration) |
+| 1433 | local-declaration | 지역 변수를 선언합니다: var results = controller.Runtime.Status.GetStatusItems(configuration); |
+| 1433 | variable-initializer | 변수의 초기값을 지정합니다: results = controller.Runtime.Status.GetStatusItems(configuration) |
+| 1434 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.PositionFeedback, axis), CultureInfo.InvariantCulture) |
+| 1434 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, AxisStatusItem.PositionFeedback, axis) |
+| 1434 | local-declaration | 지역 변수를 선언합니다: var feedback = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.PositionFeedback, axis), CultureInfo.InvariantCulture); |
+| 1434 | variable-initializer | 변수의 초기값을 지정합니다: feedback = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.PositionFeedback, axis), CultureInfo.InvariantCulture) |
+| 1435 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.PositionCommand, axis), CultureInfo.InvariantCulture) |
+| 1435 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, AxisStatusItem.PositionCommand, axis) |
+| 1435 | local-declaration | 지역 변수를 선언합니다: var command = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.PositionCommand, axis), CultureInfo.InvariantCulture); |
+| 1435 | variable-initializer | 변수의 초기값을 지정합니다: command = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.PositionCommand, axis), CultureInfo.InvariantCulture) |
+| 1436 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToString(GetAxisStatusValue(results, AxisStatusItem.DriveStatus, axis), CultureInfo.InvariantCulture) |
+| 1436 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, AxisStatusItem.DriveStatus, axis) |
+| 1436 | local-declaration | 지역 변수를 선언합니다: var driveStatus = Convert.ToString(GetAxisStatusValue(results, AxisStatusItem.DriveStatus, axis), CultureInfo.InvariantCulture) ?? ""; |
+| 1436 | variable-initializer | 변수의 초기값을 지정합니다: driveStatus = Convert.ToString(GetAxisStatusValue(results, AxisStatusItem.DriveStatus, axis), CultureInfo.InvariantCulture) ?? "" |
+| 1437 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToInt64(GetAxisStatusValue(results, AxisStatusItem.AxisFault, axis), CultureInfo.InvariantCulture) |
+| 1437 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, AxisStatusItem.AxisFault, axis) |
+| 1437 | local-declaration | 지역 변수를 선언합니다: var fault = Convert.ToInt64(GetAxisStatusValue(results, AxisStatusItem.AxisFault, axis), CultureInfo.InvariantCulture); |
+| 1437 | variable-initializer | 변수의 초기값을 지정합니다: fault = Convert.ToInt64(GetAxisStatusValue(results, AxisStatusItem.AxisFault, axis), CultureInfo.InvariantCulture) |
+| 1438 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToString(GetAxisStatusValue(results, AxisStatusItem.AxisStatus, axis), CultureInfo.InvariantCulture) |
+| 1438 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, AxisStatusItem.AxisStatus, axis) |
+| 1438 | local-declaration | 지역 변수를 선언합니다: var axisStatus = Convert.ToString(GetAxisStatusValue(results, AxisStatusItem.AxisStatus, axis), CultureInfo.InvariantCulture) ?? ""; |
+| 1438 | variable-initializer | 변수의 초기값을 지정합니다: axisStatus = Convert.ToString(GetAxisStatusValue(results, AxisStatusItem.AxisStatus, axis), CultureInfo.InvariantCulture) ?? "" |
+| 1439 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string> { "OK", "AXIS", Sanitize(axisName), "FPOS", feedback.ToString("F6", CultureInfo.InvariantCulture), "CPOS", command.ToString("F6", CultureInfo.InvariantCulture) } |
+| 1439 | local-declaration | 지역 변수를 선언합니다: var fields = new List<string> { "OK", "AXIS", Sanitize(axisName), "FPOS", feedback.ToString("F6", CultureInfo.InvariantCulture), "CPOS", command.ToString("F6", CultureInfo.InvariantCulture) }; |
+| 1439 | variable-initializer | 변수의 초기값을 지정합니다: fields = new List<string> { "OK", "AXIS", Sanitize(axisName), "FPOS", feedback.ToString("F6", CultureInfo.InvariantCulture), "CPOS", command.ToString("F6", CultureInfo.InvariantCulture) } |
+| 1443 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisName) |
+| 1445 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: feedback.ToString("F6", CultureInfo.InvariantCulture) |
+| 1447 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: command.ToString("F6", CultureInfo.InvariantCulture) |
+| 1449 | if | 조건에 따라 분기합니다: if (readExtendedStatus) |
+| 1451 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.AuxiliaryFeedback, axis), CultureInfo.InvariantCulture) |
+| 1451 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, AxisStatusItem.AuxiliaryFeedback, axis) |
+| 1451 | local-declaration | 지역 변수를 선언합니다: var auxiliaryFeedback = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.AuxiliaryFeedback, axis), CultureInfo.InvariantCulture); |
+| 1451 | variable-initializer | 변수의 초기값을 지정합니다: auxiliaryFeedback = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.AuxiliaryFeedback, axis), CultureInfo.InvariantCulture) |
+| 1452 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.CurrentFeedback, axis), CultureInfo.InvariantCulture) |
+| 1452 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, AxisStatusItem.CurrentFeedback, axis) |
+| 1452 | local-declaration | 지역 변수를 선언합니다: var currentFeedback = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.CurrentFeedback, axis), CultureInfo.InvariantCulture); |
+| 1452 | variable-initializer | 변수의 초기값을 지정합니다: currentFeedback = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.CurrentFeedback, axis), CultureInfo.InvariantCulture) |
+| 1453 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.GalvoLaserOutputRaw, axis), CultureInfo.InvariantCulture) |
+| 1453 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, AxisStatusItem.GalvoLaserOutputRaw, axis) |
+| 1453 | local-declaration | 지역 변수를 선언합니다: var galvoLaserOutputRaw = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.GalvoLaserOutputRaw, axis), CultureInfo.InvariantCulture); |
+| 1453 | variable-initializer | 변수의 초기값을 지정합니다: galvoLaserOutputRaw = Convert.ToDouble(GetAxisStatusValue(results, AxisStatusItem.GalvoLaserOutputRaw, axis), CultureInfo.InvariantCulture) |
+| 1454 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadMotorTemperatureFromAnalogInput(results, analogInputItem, axis) |
+| 1454 | local-declaration | 지역 변수를 선언합니다: var motorTemperature = ReadMotorTemperatureFromAnalogInput(results, analogInputItem, axis); |
+| 1454 | variable-initializer | 변수의 초기값을 지정합니다: motorTemperature = ReadMotorTemperatureFromAnalogInput(results, analogInputItem, axis) |
+| 1455 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields.AddRange([ "AUX", auxiliaryFeedback.ToString("F6", CultureInfo.InvariantCulture), "CURRENT", currentFeedback.ToString("F6", CultureInfo.InvariantCulture), "LASER_RAW", galvoLaserOutputRaw.ToString("F6", CultureInf… |
+| 1457 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: auxiliaryFeedback.ToString("F6", CultureInfo.InvariantCulture) |
+| 1459 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: currentFeedback.ToString("F6", CultureInfo.InvariantCulture) |
+| 1461 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: galvoLaserOutputRaw.ToString("F6", CultureInfo.InvariantCulture) |
+| 1463 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: analogInputNo.ToString(CultureInfo.InvariantCulture) |
+| 1465 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: motorTemperature.ToString("F6", CultureInfo.InvariantCulture) |
+| 1469 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields.AddRange([ "DRIVE", Sanitize(driveStatus), "FAULT", fault.ToString(CultureInfo.InvariantCulture), "HOME", Sanitize(axisStatus), "IN_POSITION", ReadStatusFlag(driveStatus, (long)DriveStatus.InPosition), "MOTION_DON… |
+| 1471 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(driveStatus) |
+| 1473 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fault.ToString(CultureInfo.InvariantCulture) |
+| 1475 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(axisStatus) |
+| 1477 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadStatusFlag(driveStatus, (long)DriveStatus.InPosition) |
+| 1479 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadStatusFlag(axisStatus, (long)AxisStatus.MotionDone) |
+| 1481 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(":", fields) |
+| 1481 | return | 호출자에게 값 또는 제어를 반환합니다: return string.Join(":", fields); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReadAxisStatus"]
- N0["L1388 if"]
+ N0["L1400 if"]
  M -->|포함| N0
- N1["L1392 if"]
+ N1["L1404 if"]
  N0 -->|포함| N1
- N2["L1404 else"]
+ N2["L1416 else"]
  N0 -->|포함| N2
- N3["L1408 if"]
+ N3["L1420 if"]
  N2 -->|포함| N3
- N4["L1437 if"]
+ N4["L1449 if"]
  M -->|포함| N4
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadStatusFlag` · L1472–1481
+### MethodDeclaration `ReadStatusFlag` · L1484–1493
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1472–1481](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1472-L1481)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1484–1493](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1484-L1493)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5547,46 +5624,46 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1474 | long.TryParse | resolved | bool long.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out long) |
-| 1476 | Enum.TryParse<DriveStatus> | resolved | bool System.Enum.TryParse<DriveStatus>(string?, out DriveStatus) |
-| 1478 | Enum.TryParse<AxisStatus> | resolved | bool System.Enum.TryParse<AxisStatus>(string?, out AxisStatus) |
+| 1486 | long.TryParse | resolved | bool long.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out long) |
+| 1488 | Enum.TryParse<DriveStatus> | resolved | bool System.Enum.TryParse<DriveStatus>(string?, out DriveStatus) |
+| 1490 | Enum.TryParse<AxisStatus> | resolved | bool System.Enum.TryParse<AxisStatus>(string?, out AxisStatus) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1474 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: long.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var numeric) |
-| 1474 | if | 조건에 따라 분기합니다: if (long.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var numeric)) |
-| 1475 | conditional-expression | 조건에 따라 결과식을 선택합니다: (numeric & mask) == mask ? "1" : "0" |
-| 1475 | return | 호출자에게 값 또는 제어를 반환합니다: return (numeric & mask) == mask ? "1" : "0"; |
-| 1476 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Enum.TryParse<DriveStatus>(value, out var drive) |
-| 1476 | if | 조건에 따라 분기합니다: if (Enum.TryParse<DriveStatus>(value, out var drive) && mask == (long)DriveStatus.InPosition) |
-| 1477 | conditional-expression | 조건에 따라 결과식을 선택합니다: ((long)drive & mask) == mask ? "1" : "0" |
-| 1477 | return | 호출자에게 값 또는 제어를 반환합니다: return ((long)drive & mask) == mask ? "1" : "0"; |
-| 1478 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Enum.TryParse<AxisStatus>(value, out var axis) |
-| 1478 | if | 조건에 따라 분기합니다: if (Enum.TryParse<AxisStatus>(value, out var axis) && mask == (long)AxisStatus.MotionDone) |
-| 1479 | conditional-expression | 조건에 따라 결과식을 선택합니다: ((long)axis & mask) == mask ? "1" : "0" |
-| 1479 | return | 호출자에게 값 또는 제어를 반환합니다: return ((long)axis & mask) == mask ? "1" : "0"; |
-| 1480 | return | 호출자에게 값 또는 제어를 반환합니다: return "UNKNOWN"; |
+| 1486 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: long.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var numeric) |
+| 1486 | if | 조건에 따라 분기합니다: if (long.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var numeric)) |
+| 1487 | conditional-expression | 조건에 따라 결과식을 선택합니다: (numeric & mask) == mask ? "1" : "0" |
+| 1487 | return | 호출자에게 값 또는 제어를 반환합니다: return (numeric & mask) == mask ? "1" : "0"; |
+| 1488 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Enum.TryParse<DriveStatus>(value, out var drive) |
+| 1488 | if | 조건에 따라 분기합니다: if (Enum.TryParse<DriveStatus>(value, out var drive) && mask == (long)DriveStatus.InPosition) |
+| 1489 | conditional-expression | 조건에 따라 결과식을 선택합니다: ((long)drive & mask) == mask ? "1" : "0" |
+| 1489 | return | 호출자에게 값 또는 제어를 반환합니다: return ((long)drive & mask) == mask ? "1" : "0"; |
+| 1490 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Enum.TryParse<AxisStatus>(value, out var axis) |
+| 1490 | if | 조건에 따라 분기합니다: if (Enum.TryParse<AxisStatus>(value, out var axis) && mask == (long)AxisStatus.MotionDone) |
+| 1491 | conditional-expression | 조건에 따라 결과식을 선택합니다: ((long)axis & mask) == mask ? "1" : "0" |
+| 1491 | return | 호출자에게 값 또는 제어를 반환합니다: return ((long)axis & mask) == mask ? "1" : "0"; |
+| 1492 | return | 호출자에게 값 또는 제어를 반환합니다: return "UNKNOWN"; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReadStatusFlag"]
- N0["L1474 if"]
+ N0["L1486 if"]
  M -->|포함| N0
- N1["L1476 if"]
+ N1["L1488 if"]
  M -->|포함| N1
- N2["L1478 if"]
+ N2["L1490 if"]
  M -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadMotorTemperatureFromAnalogInput` · L1483–1486
+### MethodDeclaration `ReadMotorTemperatureFromAnalogInput` · L1495–1498
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1483–1486](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1483-L1486)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1495–1498](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1495-L1498)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5609,22 +5686,22 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1485 | Convert.ToDouble | resolved | double System.Convert.ToDouble(object?, System.IFormatProvider?) |
-| 1485 | GetAxisStatusValue | resolved | object Drilling.Common.Interface.CAutomation1Comm.GetAxisStatusValue(StatusItemResults, AxisStatusItem, Drilling.Common.Interface.CAutomation1Comm.CAutoAxis) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1584 |
+| 1497 | Convert.ToDouble | resolved | double System.Convert.ToDouble(object?, System.IFormatProvider?) |
+| 1497 | GetAxisStatusValue | resolved | object Drilling.Common.Interface.CAutomation1Comm.GetAxisStatusValue(StatusItemResults, AxisStatusItem, Drilling.Common.Interface.CAutomation1Comm.CAutoAxis) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1596 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1485 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(GetAxisStatusValue(results, analogInputItem, axis), CultureInfo.InvariantCulture) |
-| 1485 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, analogInputItem, axis) |
-| 1485 | return | 호출자에게 값 또는 제어를 반환합니다: return Convert.ToDouble(GetAxisStatusValue(results, analogInputItem, axis), CultureInfo.InvariantCulture); |
+| 1497 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(GetAxisStatusValue(results, analogInputItem, axis), CultureInfo.InvariantCulture) |
+| 1497 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetAxisStatusValue(results, analogInputItem, axis) |
+| 1497 | return | 호출자에게 값 또는 제어를 반환합니다: return Convert.ToDouble(GetAxisStatusValue(results, analogInputItem, axis), CultureInfo.InvariantCulture); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadAxisStatusAnalogInputNo` · L1488–1501
+### MethodDeclaration `ReadAxisStatusAnalogInputNo` · L1500–1513
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1488–1501](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1488-L1501)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1500–1513](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1500-L1513)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5644,43 +5721,43 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1376–1376](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1376-L1376) | ReadAxisStatusAnalogInputNo | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1388–1388](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1388-L1388) | ReadAxisStatusAnalogInputNo | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1495 | tokens[valueIndex].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 1500 | ReadAnalogInputNo | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadAnalogInputNo(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1518 |
+| 1507 | tokens[valueIndex].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 1512 | ReadAnalogInputNo | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadAnalogInputNo(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1530 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1490 | if | 조건에 따라 분기합니다: if (tokens.Count <= valueIndex) |
-| 1492 | return | 호출자에게 값 또는 제어를 반환합니다: return 0; |
-| 1495 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[valueIndex].Equals("TASK", StringComparison.OrdinalIgnoreCase) |
-| 1495 | if | 조건에 따라 분기합니다: if (tokens[valueIndex].Equals("TASK", StringComparison.OrdinalIgnoreCase)) |
-| 1497 | return | 호출자에게 값 또는 제어를 반환합니다: return 0; |
-| 1500 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadAnalogInputNo(tokens[valueIndex]) |
-| 1500 | return | 호출자에게 값 또는 제어를 반환합니다: return ReadAnalogInputNo(tokens[valueIndex]); |
+| 1502 | if | 조건에 따라 분기합니다: if (tokens.Count <= valueIndex) |
+| 1504 | return | 호출자에게 값 또는 제어를 반환합니다: return 0; |
+| 1507 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[valueIndex].Equals("TASK", StringComparison.OrdinalIgnoreCase) |
+| 1507 | if | 조건에 따라 분기합니다: if (tokens[valueIndex].Equals("TASK", StringComparison.OrdinalIgnoreCase)) |
+| 1509 | return | 호출자에게 값 또는 제어를 반환합니다: return 0; |
+| 1512 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadAnalogInputNo(tokens[valueIndex]) |
+| 1512 | return | 호출자에게 값 또는 제어를 반환합니다: return ReadAnalogInputNo(tokens[valueIndex]); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReadAxisStatusAnalogInputNo"]
- N0["L1490 if"]
+ N0["L1502 if"]
  M -->|포함| N0
- N1["L1495 if"]
+ N1["L1507 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadAxisStatusExtendedFlag` · L1503–1516
+### MethodDeclaration `ReadAxisStatusExtendedFlag` · L1515–1528
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1503–1516](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1503-L1516)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1515–1528](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1515-L1528)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5700,41 +5777,41 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1377–1377](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1377-L1377) | ReadAxisStatusExtendedFlag | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1389–1389](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1389-L1389) | ReadAxisStatusExtendedFlag | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1510 | tokens[valueIndex].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 1522 | tokens[valueIndex].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1505 | if | 조건에 따라 분기합니다: if (tokens.Count <= valueIndex) |
-| 1507 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
-| 1510 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[valueIndex].Equals("BASIC", StringComparison.OrdinalIgnoreCase) |
-| 1510 | if | 조건에 따라 분기합니다: if (tokens[valueIndex].Equals("BASIC", StringComparison.OrdinalIgnoreCase)) |
-| 1512 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 1515 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 1517 | if | 조건에 따라 분기합니다: if (tokens.Count <= valueIndex) |
+| 1519 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
+| 1522 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[valueIndex].Equals("BASIC", StringComparison.OrdinalIgnoreCase) |
+| 1522 | if | 조건에 따라 분기합니다: if (tokens[valueIndex].Equals("BASIC", StringComparison.OrdinalIgnoreCase)) |
+| 1524 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 1527 | return | 호출자에게 값 또는 제어를 반환합니다: return true; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReadAxisStatusExtendedFlag"]
- N0["L1505 if"]
+ N0["L1517 if"]
  M -->|포함| N0
- N1["L1510 if"]
+ N1["L1522 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadAnalogInputNo` · L1518–1527
+### MethodDeclaration `ReadAnalogInputNo` · L1530–1539
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1518–1527](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1518-L1527)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1530–1539](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1530-L1539)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5753,41 +5830,41 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1500–1500](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1500-L1500) | ReadAnalogInputNo | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1512–1512](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1512-L1512) | ReadAnalogInputNo | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1520 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(string, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1729 |
-| 1523 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1532 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(string, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1741 |
+| 1535 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1520 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(value, "AIO") |
-| 1520 | local-declaration | 지역 변수를 선언합니다: var analogInputNo = ReadInt(value, "AIO"); |
-| 1520 | variable-initializer | 변수의 초기값을 지정합니다: analogInputNo = ReadInt(value, "AIO") |
-| 1521 | if | 조건에 따라 분기합니다: if (analogInputNo < 0 &#124;&#124; analogInputNo > 3) |
-| 1523 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 analog input number is out of range. AIO={analogInputNo}, Range=0~3") |
-| 1523 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 analog input number is out of range. AIO={analogInputNo}, Range=0~3"); |
-| 1526 | return | 호출자에게 값 또는 제어를 반환합니다: return analogInputNo; |
+| 1532 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(value, "AIO") |
+| 1532 | local-declaration | 지역 변수를 선언합니다: var analogInputNo = ReadInt(value, "AIO"); |
+| 1532 | variable-initializer | 변수의 초기값을 지정합니다: analogInputNo = ReadInt(value, "AIO") |
+| 1533 | if | 조건에 따라 분기합니다: if (analogInputNo < 0 &#124;&#124; analogInputNo > 3) |
+| 1535 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 analog input number is out of range. AIO={analogInputNo}, Range=0~3") |
+| 1535 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 analog input number is out of range. AIO={analogInputNo}, Range=0~3"); |
+| 1538 | return | 호출자에게 값 또는 제어를 반환합니다: return analogInputNo; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReadAnalogInputNo"]
- N0["L1521 if"]
+ N0["L1533 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ToAnalogInputStatusItem` · L1529–1544
+### MethodDeclaration `ToAnalogInputStatusItem` · L1541–1556
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1529–1544](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1529-L1544)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1541–1556](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1541-L1556)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5806,45 +5883,45 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1387–1387](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1387-L1387) | ToAnalogInputStatusItem | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1399–1399](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1399-L1399) | ToAnalogInputStatusItem | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1542 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1554 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1531 | switch | 값에 따라 분기합니다: switch (analogInputNo) |
-| 1533 | case | 분기값/패턴의 구간입니다: case 0: |
-| 1534 | return | 호출자에게 값 또는 제어를 반환합니다: return AxisStatusItem.AnalogInput0; |
-| 1535 | case | 분기값/패턴의 구간입니다: case 1: |
-| 1536 | return | 호출자에게 값 또는 제어를 반환합니다: return AxisStatusItem.AnalogInput1; |
-| 1537 | case | 분기값/패턴의 구간입니다: case 2: |
-| 1538 | return | 호출자에게 값 또는 제어를 반환합니다: return AxisStatusItem.AnalogInput2; |
-| 1539 | case | 분기값/패턴의 구간입니다: case 3: |
-| 1540 | return | 호출자에게 값 또는 제어를 반환합니다: return AxisStatusItem.AnalogInput3; |
-| 1541 | case | 분기값/패턴의 구간입니다: default: |
-| 1542 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 analog input number is out of range. AIO={analogInputNo}, Range=0~3") |
-| 1542 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 analog input number is out of range. AIO={analogInputNo}, Range=0~3"); |
+| 1543 | switch | 값에 따라 분기합니다: switch (analogInputNo) |
+| 1545 | case | 분기값/패턴의 구간입니다: case 0: |
+| 1546 | return | 호출자에게 값 또는 제어를 반환합니다: return AxisStatusItem.AnalogInput0; |
+| 1547 | case | 분기값/패턴의 구간입니다: case 1: |
+| 1548 | return | 호출자에게 값 또는 제어를 반환합니다: return AxisStatusItem.AnalogInput1; |
+| 1549 | case | 분기값/패턴의 구간입니다: case 2: |
+| 1550 | return | 호출자에게 값 또는 제어를 반환합니다: return AxisStatusItem.AnalogInput2; |
+| 1551 | case | 분기값/패턴의 구간입니다: case 3: |
+| 1552 | return | 호출자에게 값 또는 제어를 반환합니다: return AxisStatusItem.AnalogInput3; |
+| 1553 | case | 분기값/패턴의 구간입니다: default: |
+| 1554 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 analog input number is out of range. AIO={analogInputNo}, Range=0~3") |
+| 1554 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 analog input number is out of range. AIO={analogInputNo}, Range=0~3"); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ToAnalogInputStatusItem"]
- N0["L1531 switch"]
+ N0["L1543 switch"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CreateAxisReference` · L1546–1560
+### MethodDeclaration `CreateAxisReference` · L1558–1572
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1546–1560](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1546-L1560)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1558–1572](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1558-L1572)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5863,53 +5940,53 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1245–1245](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1245-L1245) | CreateAxisReference | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1257–1257](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1257-L1257) | CreateAxisReference | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1548 | value.Trim | resolved | string string.Trim() |
-| 1549 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
-| 1551 | new CAutoAxis | resolved | Drilling.Common.Interface.CAutomation1Comm.CAutoAxis.CAutoAxis(string, int?) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1789 |
-| 1554 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 1556 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 1559 | new CAutoAxis | resolved | Drilling.Common.Interface.CAutomation1Comm.CAutoAxis.CAutoAxis(string, int?) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1789 |
+| 1560 | value.Trim | resolved | string string.Trim() |
+| 1561 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
+| 1563 | new CAutoAxis | resolved | Drilling.Common.Interface.CAutomation1Comm.CAutoAxis.CAutoAxis(string, int?) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1801 |
+| 1566 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 1568 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1571 | new CAutoAxis | resolved | Drilling.Common.Interface.CAutomation1Comm.CAutoAxis.CAutoAxis(string, int?) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1801 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1548 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
-| 1548 | local-declaration | 지역 변수를 선언합니다: var axisName = value.Trim(); |
-| 1548 | variable-initializer | 변수의 초기값을 지정합니다: axisName = value.Trim() |
-| 1549 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(axisName, NumberStyles.Integer, CultureInfo.InvariantCulture, out var axisNo) |
-| 1549 | if | 조건에 따라 분기합니다: if (int.TryParse(axisName, NumberStyles.Integer, CultureInfo.InvariantCulture, out var axisNo)) |
-| 1551 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CAutoAxis(axisName, axisNo) |
-| 1551 | return | 호출자에게 값 또는 제어를 반환합니다: return new CAutoAxis(axisName, axisNo); |
-| 1554 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(axisName) |
-| 1554 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(axisName)) |
-| 1556 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 axis name is empty.") |
-| 1556 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 axis name is empty."); |
-| 1559 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CAutoAxis(axisName, null) |
-| 1559 | return | 호출자에게 값 또는 제어를 반환합니다: return new CAutoAxis(axisName, null); |
+| 1560 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
+| 1560 | local-declaration | 지역 변수를 선언합니다: var axisName = value.Trim(); |
+| 1560 | variable-initializer | 변수의 초기값을 지정합니다: axisName = value.Trim() |
+| 1561 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(axisName, NumberStyles.Integer, CultureInfo.InvariantCulture, out var axisNo) |
+| 1561 | if | 조건에 따라 분기합니다: if (int.TryParse(axisName, NumberStyles.Integer, CultureInfo.InvariantCulture, out var axisNo)) |
+| 1563 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CAutoAxis(axisName, axisNo) |
+| 1563 | return | 호출자에게 값 또는 제어를 반환합니다: return new CAutoAxis(axisName, axisNo); |
+| 1566 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(axisName) |
+| 1566 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(axisName)) |
+| 1568 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 axis name is empty.") |
+| 1568 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 axis name is empty."); |
+| 1571 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CAutoAxis(axisName, null) |
+| 1571 | return | 호출자에게 값 또는 제어를 반환합니다: return new CAutoAxis(axisName, null); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["CreateAxisReference"]
- N0["L1549 if"]
+ N0["L1561 if"]
  M -->|포함| N0
- N1["L1554 if"]
+ N1["L1566 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteAxis` · L1562–1571
+### MethodDeclaration `ExecuteAxis` · L1574–1583
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1562–1571](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1562-L1571)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1574–1583](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1574-L1583)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5930,45 +6007,45 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1332–1332](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1332-L1332) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1346–1346](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1346-L1346) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1349–1349](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1349-L1349) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1352–1352](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1352-L1352) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1355–1355](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1355-L1355) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1358–1358](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1358-L1358) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1361–1361](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1361-L1361) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1373–1373](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1373-L1373) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1344–1344](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1344-L1344) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1358–1358](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1358-L1358) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1361–1361](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1361-L1361) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1364–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1364-L1364) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1367–1367](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1367-L1367) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1370–1370](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1370-L1370) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1373–1373](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1373-L1373) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1385–1385](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1385-L1385) | ExecuteAxis | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1566 | byNumber | resolved · 동적 구현 선택 가능 | void System.Action<int>.Invoke(int) |
-| 1570 | byName | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
+| 1578 | byNumber | resolved · 동적 구현 선택 가능 | void System.Action<int>.Invoke(int) |
+| 1582 | byName | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1564 | if | 조건에 따라 분기합니다: if (axis.AxisNo.HasValue) |
-| 1566 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: byNumber(axis.AxisNo.Value) |
-| 1567 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 1570 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: byName(axis.AxisName) |
+| 1576 | if | 조건에 따라 분기합니다: if (axis.AxisNo.HasValue) |
+| 1578 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: byNumber(axis.AxisNo.Value) |
+| 1579 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 1582 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: byName(axis.AxisName) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteAxis"]
- N0["L1564 if"]
+ N0["L1576 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteAxis` · L1573–1582
+### MethodDeclaration `ExecuteAxis` · L1585–1594
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1573–1582](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1573-L1582)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1585–1594](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1585-L1594)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5991,41 +6068,41 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1339–1339](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1339-L1339) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1341–1341](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1341-L1341) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1364–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1364-L1364) | ExecuteAxis | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1367–1367](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1367-L1367) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1351–1351](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1351-L1351) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1353–1353](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1353-L1353) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1376–1376](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1376-L1376) | ExecuteAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1379–1379](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1379-L1379) | ExecuteAxis | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1577 | byNumber | resolved · 동적 구현 선택 가능 | void System.Action<int, double, double>.Invoke(int, double, double) |
-| 1581 | byName | resolved · 동적 구현 선택 가능 | void System.Action<string, double, double>.Invoke(string, double, double) |
+| 1589 | byNumber | resolved · 동적 구현 선택 가능 | void System.Action<int, double, double>.Invoke(int, double, double) |
+| 1593 | byName | resolved · 동적 구현 선택 가능 | void System.Action<string, double, double>.Invoke(string, double, double) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1575 | if | 조건에 따라 분기합니다: if (axis.AxisNo.HasValue) |
-| 1577 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: byNumber(axis.AxisNo.Value, value, velocity) |
-| 1578 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 1581 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: byName(axis.AxisName, value, velocity) |
+| 1587 | if | 조건에 따라 분기합니다: if (axis.AxisNo.HasValue) |
+| 1589 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: byNumber(axis.AxisNo.Value, value, velocity) |
+| 1590 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 1593 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: byName(axis.AxisName, value, velocity) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteAxis"]
- N0["L1575 if"]
+ N0["L1587 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetAxisStatusValue` · L1584–1587
+### MethodDeclaration `GetAxisStatusValue` · L1596–1599
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1584–1587](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1584-L1587)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1596–1599](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1596-L1599)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6046,20 +6123,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1485–1485](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1485-L1485) | GetAxisStatusValue | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1497–1497](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1497-L1497) | GetAxisStatusValue | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1586 | conditional-expression | 조건에 따라 결과식을 선택합니다: axis.AxisNo.HasValue ? results.Axis[item, axis.AxisNo.Value].Value : results.Axis[item, axis.AxisName].Value |
-| 1586 | return | 호출자에게 값 또는 제어를 반환합니다: return axis.AxisNo.HasValue ? results.Axis[item, axis.AxisNo.Value].Value : results.Axis[item, axis.AxisName].Value; |
+| 1598 | conditional-expression | 조건에 따라 결과식을 선택합니다: axis.AxisNo.HasValue ? results.Axis[item, axis.AxisNo.Value].Value : results.Axis[item, axis.AxisName].Value |
+| 1598 | return | 호출자에게 값 또는 제어를 반환합니다: return axis.AxisNo.HasValue ? results.Axis[item, axis.AxisNo.Value].Value : results.Axis[item, axis.AxisName].Value; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteIoFunction` · L1589–1616
+### MethodDeclaration `ExecuteIoFunction` · L1601–1628
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1589–1616](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1589-L1616)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1601–1628](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1601-L1628)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6079,69 +6156,69 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:672–672](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L672-L672) | ExecuteIoFunction | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:684–684](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L684-L684) | ExecuteIoFunction | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1593 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 1597 | ParseIoAddress | resolved | (int AxisNo, int BitNo, bool IsOutput) Drilling.Common.Interface.CAutomation1Comm.ParseIoAddress(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1754 |
-| 1598 | tokens[2].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 1601 | ReadIo | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadIo(Controller, string, int, int, bool) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1618 |
-| 1606 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 1611 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 1614 | controller.Runtime.Commands.IO.DigitalOutputSet | unresolved | None |
-| 1615 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
+| 1605 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1609 | ParseIoAddress | resolved | (int AxisNo, int BitNo, bool IsOutput) Drilling.Common.Interface.CAutomation1Comm.ParseIoAddress(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1766 |
+| 1610 | tokens[2].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 1613 | ReadIo | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadIo(Controller, string, int, int, bool) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1630 |
+| 1618 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1623 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1626 | controller.Runtime.Commands.IO.DigitalOutputSet | unresolved | None |
+| 1627 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1591 | if | 조건에 따라 분기합니다: if (tokens.Count < 3) |
-| 1593 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 IO command is invalid.") |
-| 1593 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 IO command is invalid."); |
-| 1596 | local-declaration | 지역 변수를 선언합니다: var address = tokens[1]; |
-| 1596 | variable-initializer | 변수의 초기값을 지정합니다: address = tokens[1] |
-| 1597 | assignment | 값을 대상에 대입합니다: var(axisNo, bitNo, isOutput) = ParseIoAddress(address) |
-| 1597 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseIoAddress(address) |
-| 1598 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].ToUpperInvariant() |
-| 1598 | local-declaration | 지역 변수를 선언합니다: var command = tokens[2].ToUpperInvariant(); |
-| 1598 | variable-initializer | 변수의 초기값을 지정합니다: command = tokens[2].ToUpperInvariant() |
-| 1599 | if | 조건에 따라 분기합니다: if (command == "READ") |
-| 1601 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadIo(controller, address, axisNo, bitNo, isOutput) |
-| 1601 | return | 호출자에게 값 또는 제어를 반환합니다: return ReadIo(controller, address, axisNo, bitNo, isOutput); |
-| 1604 | if | 조건에 따라 분기합니다: if (command is not ("ON" or "OFF")) |
-| 1606 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 IO command is unknown: {command}") |
-| 1606 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 IO command is unknown: {command}"); |
-| 1609 | if | 조건에 따라 분기합니다: if (!isOutput) |
-| 1611 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 IO output command can use DO/Y address only: {address}") |
-| 1611 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 IO output command can use DO/Y address only: {address}"); |
-| 1614 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.IO.DigitalOutputSet(axisNo, bitNo, command == "ON" ? 1 : 0) |
-| 1614 | conditional-expression | 조건에 따라 결과식을 선택합니다: command == "ON" ? 1 : 0 |
-| 1615 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(address) |
-| 1615 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:IO:{Sanitize(address)}:{command}"; |
+| 1603 | if | 조건에 따라 분기합니다: if (tokens.Count < 3) |
+| 1605 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 IO command is invalid.") |
+| 1605 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 IO command is invalid."); |
+| 1608 | local-declaration | 지역 변수를 선언합니다: var address = tokens[1]; |
+| 1608 | variable-initializer | 변수의 초기값을 지정합니다: address = tokens[1] |
+| 1609 | assignment | 값을 대상에 대입합니다: var(axisNo, bitNo, isOutput) = ParseIoAddress(address) |
+| 1609 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseIoAddress(address) |
+| 1610 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].ToUpperInvariant() |
+| 1610 | local-declaration | 지역 변수를 선언합니다: var command = tokens[2].ToUpperInvariant(); |
+| 1610 | variable-initializer | 변수의 초기값을 지정합니다: command = tokens[2].ToUpperInvariant() |
+| 1611 | if | 조건에 따라 분기합니다: if (command == "READ") |
+| 1613 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadIo(controller, address, axisNo, bitNo, isOutput) |
+| 1613 | return | 호출자에게 값 또는 제어를 반환합니다: return ReadIo(controller, address, axisNo, bitNo, isOutput); |
+| 1616 | if | 조건에 따라 분기합니다: if (command is not ("ON" or "OFF")) |
+| 1618 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 IO command is unknown: {command}") |
+| 1618 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 IO command is unknown: {command}"); |
+| 1621 | if | 조건에 따라 분기합니다: if (!isOutput) |
+| 1623 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 IO output command can use DO/Y address only: {address}") |
+| 1623 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 IO output command can use DO/Y address only: {address}"); |
+| 1626 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Commands.IO.DigitalOutputSet(axisNo, bitNo, command == "ON" ? 1 : 0) |
+| 1626 | conditional-expression | 조건에 따라 결과식을 선택합니다: command == "ON" ? 1 : 0 |
+| 1627 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(address) |
+| 1627 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:IO:{Sanitize(address)}:{command}"; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteIoFunction"]
- N0["L1591 if"]
+ N0["L1603 if"]
  M -->|포함| N0
- N1["L1599 if"]
+ N1["L1611 if"]
  M -->|포함| N1
- N2["L1604 if"]
+ N2["L1616 if"]
  M -->|포함| N2
- N3["L1609 if"]
+ N3["L1621 if"]
  M -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadIo` · L1618–1627
+### MethodDeclaration `ReadIo` · L1630–1639
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1618–1627](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1618-L1627)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1630–1639](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1630-L1639)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6164,46 +6241,46 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1601–1601](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1601-L1601) | ReadIo | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1613–1613](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1613-L1613) | ReadIo | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1621 | new StatusItemConfiguration | unresolved | None |
-| 1622 | configuration.Axis.Add | unresolved | None |
-| 1623 | controller.Runtime.Status.GetStatusItems | unresolved | None |
-| 1624 | Convert.ToInt64 | candidate | OverloadResolutionFailure |
-| 1626 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
+| 1633 | new StatusItemConfiguration | unresolved | None |
+| 1634 | configuration.Axis.Add | unresolved | None |
+| 1635 | controller.Runtime.Status.GetStatusItems | unresolved | None |
+| 1636 | Convert.ToInt64 | candidate | OverloadResolutionFailure |
+| 1638 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1620 | conditional-expression | 조건에 따라 결과식을 선택합니다: isOutput ? AxisStatusItem.DigitalOutput : AxisStatusItem.DigitalInput |
-| 1620 | local-declaration | 지역 변수를 선언합니다: var statusItem = isOutput ? AxisStatusItem.DigitalOutput : AxisStatusItem.DigitalInput; |
-| 1620 | variable-initializer | 변수의 초기값을 지정합니다: statusItem = isOutput ? AxisStatusItem.DigitalOutput : AxisStatusItem.DigitalInput |
-| 1621 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new StatusItemConfiguration() |
-| 1621 | local-declaration | 지역 변수를 선언합니다: var configuration = new StatusItemConfiguration(); |
-| 1621 | variable-initializer | 변수의 초기값을 지정합니다: configuration = new StatusItemConfiguration() |
-| 1622 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(statusItem, axisNo) |
-| 1623 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Status.GetStatusItems(configuration) |
-| 1623 | local-declaration | 지역 변수를 선언합니다: var results = controller.Runtime.Status.GetStatusItems(configuration); |
-| 1623 | variable-initializer | 변수의 초기값을 지정합니다: results = controller.Runtime.Status.GetStatusItems(configuration) |
-| 1624 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToInt64(results.Axis[statusItem, axisNo].Value, CultureInfo.InvariantCulture) |
-| 1624 | local-declaration | 지역 변수를 선언합니다: var maskValue = Convert.ToInt64(results.Axis[statusItem, axisNo].Value, CultureInfo.InvariantCulture); |
-| 1624 | variable-initializer | 변수의 초기값을 지정합니다: maskValue = Convert.ToInt64(results.Axis[statusItem, axisNo].Value, CultureInfo.InvariantCulture) |
-| 1625 | local-declaration | 지역 변수를 선언합니다: var isOn = (maskValue & (1L << bitNo)) != 0; |
-| 1625 | variable-initializer | 변수의 초기값을 지정합니다: isOn = (maskValue & (1L << bitNo)) != 0 |
-| 1626 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(address) |
-| 1626 | conditional-expression | 조건에 따라 결과식을 선택합니다: isOn ? "ON" : "OFF" |
-| 1626 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:IO:{Sanitize(address)}:{(isOn ? "ON" : "OFF")}"; |
+| 1632 | conditional-expression | 조건에 따라 결과식을 선택합니다: isOutput ? AxisStatusItem.DigitalOutput : AxisStatusItem.DigitalInput |
+| 1632 | local-declaration | 지역 변수를 선언합니다: var statusItem = isOutput ? AxisStatusItem.DigitalOutput : AxisStatusItem.DigitalInput; |
+| 1632 | variable-initializer | 변수의 초기값을 지정합니다: statusItem = isOutput ? AxisStatusItem.DigitalOutput : AxisStatusItem.DigitalInput |
+| 1633 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new StatusItemConfiguration() |
+| 1633 | local-declaration | 지역 변수를 선언합니다: var configuration = new StatusItemConfiguration(); |
+| 1633 | variable-initializer | 변수의 초기값을 지정합니다: configuration = new StatusItemConfiguration() |
+| 1634 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.Axis.Add(statusItem, axisNo) |
+| 1635 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Status.GetStatusItems(configuration) |
+| 1635 | local-declaration | 지역 변수를 선언합니다: var results = controller.Runtime.Status.GetStatusItems(configuration); |
+| 1635 | variable-initializer | 변수의 초기값을 지정합니다: results = controller.Runtime.Status.GetStatusItems(configuration) |
+| 1636 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToInt64(results.Axis[statusItem, axisNo].Value, CultureInfo.InvariantCulture) |
+| 1636 | local-declaration | 지역 변수를 선언합니다: var maskValue = Convert.ToInt64(results.Axis[statusItem, axisNo].Value, CultureInfo.InvariantCulture); |
+| 1636 | variable-initializer | 변수의 초기값을 지정합니다: maskValue = Convert.ToInt64(results.Axis[statusItem, axisNo].Value, CultureInfo.InvariantCulture) |
+| 1637 | local-declaration | 지역 변수를 선언합니다: var isOn = (maskValue & (1L << bitNo)) != 0; |
+| 1637 | variable-initializer | 변수의 초기값을 지정합니다: isOn = (maskValue & (1L << bitNo)) != 0 |
+| 1638 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(address) |
+| 1638 | conditional-expression | 조건에 따라 결과식을 선택합니다: isOn ? "ON" : "OFF" |
+| 1638 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:IO:{Sanitize(address)}:{(isOn ? "ON" : "OFF")}"; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteSystemFunction` · L1629–1648
+### MethodDeclaration `ExecuteSystemFunction` · L1641–1660
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1629–1648](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1629-L1648)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1641–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1641-L1660)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6223,63 +6300,63 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:660–660](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L660-L660) | ExecuteSystemFunction | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:672–672](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L672-L672) | ExecuteSystemFunction | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1633 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 1636 | tokens[1].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 1640 | string.Join | candidate | OverloadResolutionFailure |
-| 1640 | controller.Runtime.Axes.Select | unresolved | None |
-| 1640 | Uri.EscapeDataString | candidate | OverloadResolutionFailure |
-| 1642 | ReadProcessorUsage | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadProcessorUsage(Controller) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1656 |
-| 1644 | ResetController | resolved | string Drilling.Common.Interface.CAutomation1Comm.ResetController(Controller) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1650 |
-| 1646 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1645 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1648 | tokens[1].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 1652 | string.Join | candidate | OverloadResolutionFailure |
+| 1652 | controller.Runtime.Axes.Select | unresolved | None |
+| 1652 | Uri.EscapeDataString | candidate | OverloadResolutionFailure |
+| 1654 | ReadProcessorUsage | resolved | string Drilling.Common.Interface.CAutomation1Comm.ReadProcessorUsage(Controller) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1668 |
+| 1656 | ResetController | resolved | string Drilling.Common.Interface.CAutomation1Comm.ResetController(Controller) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1662 |
+| 1658 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1631 | if | 조건에 따라 분기합니다: if (tokens.Count < 2) |
-| 1633 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 system command is invalid.") |
-| 1633 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 system command is invalid."); |
-| 1636 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[1].ToUpperInvariant() |
-| 1636 | local-declaration | 지역 변수를 선언합니다: var command = tokens[1].ToUpperInvariant(); |
-| 1636 | variable-initializer | 변수의 초기값을 지정합니다: command = tokens[1].ToUpperInvariant() |
-| 1637 | switch | 값에 따라 분기합니다: switch (command) |
-| 1639 | case | 분기값/패턴의 구간입니다: case "AXES": |
-| 1640 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(",", controller.Runtime.Axes.Select(axis => Uri.EscapeDataString(axis.AxisName))) |
-| 1640 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Axes.Select(axis => Uri.EscapeDataString(axis.AxisName)) |
-| 1640 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Uri.EscapeDataString(axis.AxisName) |
-| 1640 | return | 호출자에게 값 또는 제어를 반환합니다: return "OK:AXES:" + string.Join(",", controller.Runtime.Axes.Select(axis => Uri.EscapeDataString(axis.AxisName))); |
-| 1641 | case | 분기값/패턴의 구간입니다: case "PROCESSOR_USAGE": |
-| 1642 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadProcessorUsage(controller) |
-| 1642 | return | 호출자에게 값 또는 제어를 반환합니다: return ReadProcessorUsage(controller); |
-| 1643 | case | 분기값/패턴의 구간입니다: case "RESET": |
-| 1644 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ResetController(controller) |
-| 1644 | return | 호출자에게 값 또는 제어를 반환합니다: return ResetController(controller); |
-| 1645 | case | 분기값/패턴의 구간입니다: default: |
-| 1646 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 system command is unknown: {command}") |
-| 1646 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 system command is unknown: {command}"); |
+| 1643 | if | 조건에 따라 분기합니다: if (tokens.Count < 2) |
+| 1645 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 system command is invalid.") |
+| 1645 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 system command is invalid."); |
+| 1648 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[1].ToUpperInvariant() |
+| 1648 | local-declaration | 지역 변수를 선언합니다: var command = tokens[1].ToUpperInvariant(); |
+| 1648 | variable-initializer | 변수의 초기값을 지정합니다: command = tokens[1].ToUpperInvariant() |
+| 1649 | switch | 값에 따라 분기합니다: switch (command) |
+| 1651 | case | 분기값/패턴의 구간입니다: case "AXES": |
+| 1652 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(",", controller.Runtime.Axes.Select(axis => Uri.EscapeDataString(axis.AxisName))) |
+| 1652 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Axes.Select(axis => Uri.EscapeDataString(axis.AxisName)) |
+| 1652 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Uri.EscapeDataString(axis.AxisName) |
+| 1652 | return | 호출자에게 값 또는 제어를 반환합니다: return "OK:AXES:" + string.Join(",", controller.Runtime.Axes.Select(axis => Uri.EscapeDataString(axis.AxisName))); |
+| 1653 | case | 분기값/패턴의 구간입니다: case "PROCESSOR_USAGE": |
+| 1654 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadProcessorUsage(controller) |
+| 1654 | return | 호출자에게 값 또는 제어를 반환합니다: return ReadProcessorUsage(controller); |
+| 1655 | case | 분기값/패턴의 구간입니다: case "RESET": |
+| 1656 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ResetController(controller) |
+| 1656 | return | 호출자에게 값 또는 제어를 반환합니다: return ResetController(controller); |
+| 1657 | case | 분기값/패턴의 구간입니다: default: |
+| 1658 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 system command is unknown: {command}") |
+| 1658 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 system command is unknown: {command}"); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteSystemFunction"]
- N0["L1631 if"]
+ N0["L1643 if"]
  M -->|포함| N0
- N1["L1637 switch"]
+ N1["L1649 switch"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ResetController` · L1650–1654
+### MethodDeclaration `ResetController` · L1662–1666
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1650–1654](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1650-L1654)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1662–1666](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1662-L1666)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6298,26 +6375,26 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1644–1644](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1644-L1644) | ResetController | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1656–1656](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1656-L1656) | ResetController | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1652 | controller.Reset | unresolved | None |
+| 1664 | controller.Reset | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1652 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Reset() |
-| 1653 | return | 호출자에게 값 또는 제어를 반환합니다: return "OK:SYSTEM:RESET"; |
+| 1664 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Reset() |
+| 1665 | return | 호출자에게 값 또는 제어를 반환합니다: return "OK:SYSTEM:RESET"; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadProcessorUsage` · L1656–1663
+### MethodDeclaration `ReadProcessorUsage` · L1668–1675
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1656–1663](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1656-L1663)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1668–1675](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1668-L1675)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6336,40 +6413,40 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1642–1642](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1642-L1642) | ReadProcessorUsage | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1654–1654](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1654-L1654) | ReadProcessorUsage | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1658 | new StatusItemConfiguration | unresolved | None |
-| 1659 | configuration.System.Add | unresolved | None |
-| 1660 | controller.Runtime.Status.GetStatusItems | unresolved | None |
-| 1661 | Convert.ToDouble | candidate | OverloadResolutionFailure |
-| 1662 | usage.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
+| 1670 | new StatusItemConfiguration | unresolved | None |
+| 1671 | configuration.System.Add | unresolved | None |
+| 1672 | controller.Runtime.Status.GetStatusItems | unresolved | None |
+| 1673 | Convert.ToDouble | candidate | OverloadResolutionFailure |
+| 1674 | usage.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1658 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new StatusItemConfiguration() |
-| 1658 | local-declaration | 지역 변수를 선언합니다: var configuration = new StatusItemConfiguration(); |
-| 1658 | variable-initializer | 변수의 초기값을 지정합니다: configuration = new StatusItemConfiguration() |
-| 1659 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.System.Add(SystemStatusItem.EstimatedProcessorUsage) |
-| 1660 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Status.GetStatusItems(configuration) |
-| 1660 | local-declaration | 지역 변수를 선언합니다: var results = controller.Runtime.Status.GetStatusItems(configuration); |
-| 1660 | variable-initializer | 변수의 초기값을 지정합니다: results = controller.Runtime.Status.GetStatusItems(configuration) |
-| 1661 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(results.System[SystemStatusItem.EstimatedProcessorUsage].Value, CultureInfo.InvariantCulture) |
-| 1661 | local-declaration | 지역 변수를 선언합니다: var usage = Convert.ToDouble(results.System[SystemStatusItem.EstimatedProcessorUsage].Value, CultureInfo.InvariantCulture); |
-| 1661 | variable-initializer | 변수의 초기값을 지정합니다: usage = Convert.ToDouble(results.System[SystemStatusItem.EstimatedProcessorUsage].Value, CultureInfo.InvariantCulture) |
-| 1662 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: usage.ToString("F3", CultureInfo.InvariantCulture) |
-| 1662 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:SYSTEM:PROCESSOR_USAGE:{usage.ToString("F3", CultureInfo.InvariantCulture)}"; |
+| 1670 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new StatusItemConfiguration() |
+| 1670 | local-declaration | 지역 변수를 선언합니다: var configuration = new StatusItemConfiguration(); |
+| 1670 | variable-initializer | 변수의 초기값을 지정합니다: configuration = new StatusItemConfiguration() |
+| 1671 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: configuration.System.Add(SystemStatusItem.EstimatedProcessorUsage) |
+| 1672 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Status.GetStatusItems(configuration) |
+| 1672 | local-declaration | 지역 변수를 선언합니다: var results = controller.Runtime.Status.GetStatusItems(configuration); |
+| 1672 | variable-initializer | 변수의 초기값을 지정합니다: results = controller.Runtime.Status.GetStatusItems(configuration) |
+| 1673 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(results.System[SystemStatusItem.EstimatedProcessorUsage].Value, CultureInfo.InvariantCulture) |
+| 1673 | local-declaration | 지역 변수를 선언합니다: var usage = Convert.ToDouble(results.System[SystemStatusItem.EstimatedProcessorUsage].Value, CultureInfo.InvariantCulture); |
+| 1673 | variable-initializer | 변수의 초기값을 지정합니다: usage = Convert.ToDouble(results.System[SystemStatusItem.EstimatedProcessorUsage].Value, CultureInfo.InvariantCulture) |
+| 1674 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: usage.ToString("F3", CultureInfo.InvariantCulture) |
+| 1674 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:SYSTEM:PROCESSOR_USAGE:{usage.ToString("F3", CultureInfo.InvariantCulture)}"; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteStatus` · L1665–1672
+### MethodDeclaration `ExecuteStatus` · L1677–1684
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1665–1672](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1665-L1672)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1677–1684](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1677-L1684)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6388,36 +6465,36 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:644–644](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L644-L644) | ExecuteStatus | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:656–656](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L656-L656) | ExecuteStatus | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1671 | Sanitize | candidate | OverloadResolutionFailure |
+| 1683 | Sanitize | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1667 | local-declaration | 지역 변수를 선언합니다: var host = controller.Information.Host ?? ""; |
-| 1667 | variable-initializer | 변수의 초기값을 지정합니다: host = controller.Information.Host ?? "" |
-| 1668 | local-declaration | 지역 변수를 선언합니다: var port = controller.Information.Port; |
-| 1668 | variable-initializer | 변수의 초기값을 지정합니다: port = controller.Information.Port |
-| 1669 | conditional-expression | 조건에 따라 결과식을 선택합니다: controller.IsRunning ? controller.Runtime.Tasks.Count : 0 |
-| 1669 | local-declaration | 지역 변수를 선언합니다: var taskCount = controller.IsRunning ? controller.Runtime.Tasks.Count : 0; |
-| 1669 | variable-initializer | 변수의 초기값을 지정합니다: taskCount = controller.IsRunning ? controller.Runtime.Tasks.Count : 0 |
-| 1670 | conditional-expression | 조건에 따라 결과식을 선택합니다: controller.IsRunning ? controller.Runtime.Axes.Count : 0 |
-| 1670 | local-declaration | 지역 변수를 선언합니다: var axisCount = controller.IsRunning ? controller.Runtime.Axes.Count : 0; |
-| 1670 | variable-initializer | 변수의 초기값을 지정합니다: axisCount = controller.IsRunning ? controller.Runtime.Axes.Count : 0 |
-| 1671 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(host) |
-| 1671 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:STATUS:{Sanitize(host)}:{port}:{controller.IsRunning}:{taskCount}:{axisCount}"; |
+| 1679 | local-declaration | 지역 변수를 선언합니다: var host = controller.Information.Host ?? ""; |
+| 1679 | variable-initializer | 변수의 초기값을 지정합니다: host = controller.Information.Host ?? "" |
+| 1680 | local-declaration | 지역 변수를 선언합니다: var port = controller.Information.Port; |
+| 1680 | variable-initializer | 변수의 초기값을 지정합니다: port = controller.Information.Port |
+| 1681 | conditional-expression | 조건에 따라 결과식을 선택합니다: controller.IsRunning ? controller.Runtime.Tasks.Count : 0 |
+| 1681 | local-declaration | 지역 변수를 선언합니다: var taskCount = controller.IsRunning ? controller.Runtime.Tasks.Count : 0; |
+| 1681 | variable-initializer | 변수의 초기값을 지정합니다: taskCount = controller.IsRunning ? controller.Runtime.Tasks.Count : 0 |
+| 1682 | conditional-expression | 조건에 따라 결과식을 선택합니다: controller.IsRunning ? controller.Runtime.Axes.Count : 0 |
+| 1682 | local-declaration | 지역 변수를 선언합니다: var axisCount = controller.IsRunning ? controller.Runtime.Axes.Count : 0; |
+| 1682 | variable-initializer | 변수의 초기값을 지정합니다: axisCount = controller.IsRunning ? controller.Runtime.Axes.Count : 0 |
+| 1683 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(host) |
+| 1683 | return | 호출자에게 값 또는 제어를 반환합니다: return $"OK:STATUS:{Sanitize(host)}:{port}:{controller.IsRunning}:{taskCount}:{axisCount}"; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `EnsureController` · L1674–1687
+### MethodDeclaration `EnsureController` · L1686–1699
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1674–1687](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1674-L1687)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1686–1699](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1686-L1699)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6430,43 +6507,43 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L98-L98) | EnsureController | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L101-L101) | EnsureController | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1678 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 1683 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1690 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1695 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1676 | if | 조건에 따라 분기합니다: if (_controller is null) |
-| 1678 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 is not connected.") |
-| 1678 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 is not connected."); |
-| 1681 | if | 조건에 따라 분기합니다: if (!_controller.IsRunning) |
-| 1683 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 controller is not running.") |
-| 1683 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 controller is not running."); |
-| 1686 | return | 호출자에게 값 또는 제어를 반환합니다: return _controller; |
+| 1688 | if | 조건에 따라 분기합니다: if (_controller is null) |
+| 1690 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 is not connected.") |
+| 1690 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 is not connected."); |
+| 1693 | if | 조건에 따라 분기합니다: if (!_controller.IsRunning) |
+| 1695 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 controller is not running.") |
+| 1695 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 controller is not running."); |
+| 1698 | return | 호출자에게 값 또는 제어를 반환합니다: return _controller; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["EnsureController"]
- N0["L1676 if"]
+ N0["L1688 if"]
  M -->|포함| N0
- N1["L1681 if"]
+ N1["L1693 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CloseController` · L1689–1708
+### MethodDeclaration `CloseController` · L1701–1720
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1689–1708](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1689-L1708)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1701–1720](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1701-L1720)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6479,49 +6556,50 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L45-L45) | CloseController | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L65-L65) | CloseController | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:597–597](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L597-L597) | CloseController | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:617–617](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L617-L617) | CloseController | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L46-L46) | CloseController | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L66-L66) | CloseController | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:600–600](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L600-L600) | CloseController | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:617–617](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L617-L617) | CloseController | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:629–629](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L629-L629) | CloseController | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1698 | _controller.Disconnect | unresolved | None |
+| 1710 | _controller.Disconnect | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1691 | if | 조건에 따라 분기합니다: if (_controller is null) |
-| 1693 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 1696 | try | 예외 처리 범위입니다: try |
-| 1698 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _controller.Disconnect() |
-| 1700 | catch | 지정 예외를 처리합니다: catch  |
-| 1704 | finally | 종료 정리 구간입니다: finally |
-| 1706 | assignment | 값을 대상에 대입합니다: _controller = null |
+| 1703 | if | 조건에 따라 분기합니다: if (_controller is null) |
+| 1705 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 1708 | try | 예외 처리 범위입니다: try |
+| 1710 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _controller.Disconnect() |
+| 1712 | catch | 지정 예외를 처리합니다: catch  |
+| 1716 | finally | 종료 정리 구간입니다: finally |
+| 1718 | assignment | 값을 대상에 대입합니다: _controller = null |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["CloseController"]
- N0["L1691 if"]
+ N0["L1703 if"]
  M -->|포함| N0
- N1["L1696 try"]
+ N1["L1708 try"]
  M -->|포함| N1
- N2["L1700 catch"]
+ N2["L1712 catch"]
  N1 -->|포함| N2
- N3["L1704 finally"]
+ N3["L1716 finally"]
  N1 -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ValidateTask` · L1710–1717
+### MethodDeclaration `ValidateTask` · L1722–1729
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1710–1717](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1710-L1717)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1722–1729](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1722-L1729)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6541,46 +6619,46 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:764–764](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L764-L764) | ValidateTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:791–791](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L791-L791) | ValidateTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:815–815](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L815-L815) | ValidateTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:834–834](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L834-L834) | ValidateTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:859–859](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L859-L859) | ValidateTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:949–949](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L949-L949) | ValidateTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1215–1215](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1215-L1215) | ValidateTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1222–1222](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1222-L1222) | ValidateTask | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1230–1230](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1230-L1230) | ValidateTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:776–776](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L776-L776) | ValidateTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:803–803](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L803-L803) | ValidateTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:827–827](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L827-L827) | ValidateTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:846–846](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L846-L846) | ValidateTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:871–871](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L871-L871) | ValidateTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:961–961](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L961-L961) | ValidateTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1227–1227](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1227-L1227) | ValidateTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1234–1234](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1234-L1234) | ValidateTask | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1242–1242](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1242-L1242) | ValidateTask | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1715 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1727 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1712 | local-declaration | 지역 변수를 선언합니다: var taskCount = controller.Runtime.Tasks.Count; |
-| 1712 | variable-initializer | 변수의 초기값을 지정합니다: taskCount = controller.Runtime.Tasks.Count |
-| 1713 | if | 조건에 따라 분기합니다: if (taskIndex <= 0 &#124;&#124; taskIndex > taskCount) |
-| 1715 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 task index is out of range. Task={taskIndex}, Range=1~{taskCount}") |
-| 1715 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 task index is out of range. Task={taskIndex}, Range=1~{taskCount}"); |
+| 1724 | local-declaration | 지역 변수를 선언합니다: var taskCount = controller.Runtime.Tasks.Count; |
+| 1724 | variable-initializer | 변수의 초기값을 지정합니다: taskCount = controller.Runtime.Tasks.Count |
+| 1725 | if | 조건에 따라 분기합니다: if (taskIndex <= 0 &#124;&#124; taskIndex > taskCount) |
+| 1727 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 task index is out of range. Task={taskIndex}, Range=1~{taskCount}") |
+| 1727 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 task index is out of range. Task={taskIndex}, Range=1~{taskCount}"); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ValidateTask"]
- N0["L1713 if"]
+ N0["L1725 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SplitColon` · L1719–1722
+### MethodDeclaration `SplitColon` · L1731–1734
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1719–1722](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1719-L1722)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1731–1734](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1731-L1734)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6599,37 +6677,37 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:392–392](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L392-L392) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:398–398](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L398-L398) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:410–410](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L410-L410) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:416–416](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L416-L416) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L495-L495) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:510–510](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L510-L510) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:548–548](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L548-L548) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:660–660](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L660-L660) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:668–668](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L668-L668) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:669–669](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L669-L669) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:672–672](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L672-L672) | SplitColon | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:738–738](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L738-L738) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L395-L395) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:401–401](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L401-L401) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:413–413](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L413-L413) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:419–419](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L419-L419) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:498–498](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L498-L498) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:513–513](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L513-L513) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:551–551](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L551-L551) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:672–672](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L672-L672) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:680–680](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L680-L680) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:681–681](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L681-L681) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:684–684](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L684-L684) | SplitColon | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:750–750](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L750-L750) | SplitColon | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1721 | value.Split | resolved | string[] string.Split(char, System.StringSplitOptions) |
+| 1733 | value.Split | resolved | string[] string.Split(char, System.StringSplitOptions) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1721 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Split(':', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries) |
-| 1721 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Split(':', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries); |
+| 1733 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Split(':', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries) |
+| 1733 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Split(':', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SplitPipe` · L1724–1727
+### MethodDeclaration `SplitPipe` · L1736–1739
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1724–1727](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1724-L1727)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1736–1739](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1736-L1739)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6648,39 +6726,39 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L217-L217) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L386-L386) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:406–406](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L406-L406) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:470–470](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L470-L470) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:484–484](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L484-L484) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:506–506](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L506-L506) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:527–527](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L527-L527) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:539–539](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L539-L539) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:670–670](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L670-L670) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:671–671](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L671-L671) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:698–698](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L698-L698) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:722–722](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L722-L722) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:756–756](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L756-L756) | SplitPipe | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1877–1877](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1877-L1877) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L220-L220) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:389–389](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L389-L389) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:409–409](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L409-L409) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:473–473](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L473-L473) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:487–487](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L487-L487) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:509–509](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L509-L509) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:530–530](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L530-L530) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:542–542](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L542-L542) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:682–682](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L682-L682) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:683–683](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L683-L683) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:710–710](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L710-L710) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:734–734](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L734-L734) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:768–768](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L768-L768) | SplitPipe | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1889–1889](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1889-L1889) | SplitPipe | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1726 | value.Split | resolved | string[] string.Split(char, System.StringSplitOptions) |
+| 1738 | value.Split | resolved | string[] string.Split(char, System.StringSplitOptions) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1726 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Split('&#124;', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries) |
-| 1726 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Split('&#124;', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries); |
+| 1738 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Split('&#124;', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries) |
+| 1738 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Split('&#124;', StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadInt` · L1729–1732
+### MethodDeclaration `ReadInt` · L1741–1744
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1729–1732](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1729-L1732)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1741–1744](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1741-L1744)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6700,36 +6778,36 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:222–222](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L222-L222) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:551–551](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L551-L551) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:692–692](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L692-L692) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:744–744](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L744-L744) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1250–1250](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1250-L1250) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1520–1520](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1520-L1520) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1736–1736](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1736-L1736) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L225-L225) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:554–554](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L554-L554) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:704–704](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L704-L704) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:756–756](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L756-L756) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1262–1262](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1262-L1262) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1532–1532](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1532-L1532) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1748–1748](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1748-L1748) | ReadInt | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1731 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
-| 1731 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1743 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
+| 1743 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1731 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var result) |
-| 1731 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 {fieldName} value is invalid: {value}") |
-| 1731 | conditional-expression | 조건에 따라 결과식을 선택합니다: int.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var result) ? result : throw new InvalidOperationException($"Automation1 {fieldName} value is invalid: {value}") |
-| 1731 | return | 호출자에게 값 또는 제어를 반환합니다: return int.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var result) ? result : throw new InvalidOperationException($"Automation1 {fieldName} value is invalid: {value}"); |
-| 1731 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 {fieldName} value is invalid: {value}") |
+| 1743 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var result) |
+| 1743 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 {fieldName} value is invalid: {value}") |
+| 1743 | conditional-expression | 조건에 따라 결과식을 선택합니다: int.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var result) ? result : throw new InvalidOperationException($"Automation1 {fieldName} value is invalid: {value}") |
+| 1743 | return | 호출자에게 값 또는 제어를 반환합니다: return int.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var result) ? result : throw new InvalidOperationException($"Automation1 {fieldName} value is invalid: {value}"); |
+| 1743 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 {fieldName} value is invalid: {value}") |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadInt` · L1734–1737
+### MethodDeclaration `ReadInt` · L1746–1749
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1734–1737](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1734-L1737)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1746–1749](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1746-L1749)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6751,45 +6829,45 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L225-L225) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:530–530](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L530-L530) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:542–542](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L542-L542) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:713–713](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L713-L713) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:714–714](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L714-L714) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:729–729](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L729-L729) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:762–762](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L762-L762) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:789–789](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L789-L789) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:812–812](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L812-L812) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:829–829](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L829-L829) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:831–831](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L831-L831) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:832–832](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L832-L832) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:833–833](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L833-L833) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:845–845](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L845-L845) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:846–846](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L846-L846) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:847–847](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L847-L847) | ReadInt | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:852–852](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L852-L852) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:228–228](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L228-L228) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:533–533](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L533-L533) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:545–545](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L545-L545) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:725–725](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L725-L725) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:726–726](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L726-L726) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:741–741](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L741-L741) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:774–774](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L774-L774) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:801–801](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L801-L801) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:824–824](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L824-L824) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:841–841](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L841-L841) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:843–843](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L843-L843) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:844–844](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L844-L844) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:845–845](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L845-L845) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:857–857](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L857-L857) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:858–858](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L858-L858) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:859–859](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L859-L859) | ReadInt | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:864–864](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L864-L864) | ReadInt | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1736 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 1736 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(string, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1729 |
+| 1748 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 1748 | ReadInt | resolved | int Drilling.Common.Interface.CAutomation1Comm.ReadInt(string, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1741 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1736 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(values[index]) |
-| 1736 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(values[index], fieldName) |
-| 1736 | conditional-expression | 조건에 따라 결과식을 선택합니다: values.Count <= index &#124;&#124; string.IsNullOrWhiteSpace(values[index]) ? defaultValue : ReadInt(values[index], fieldName) |
-| 1736 | return | 호출자에게 값 또는 제어를 반환합니다: return values.Count <= index &#124;&#124; string.IsNullOrWhiteSpace(values[index]) ? defaultValue : ReadInt(values[index], fieldName); |
+| 1748 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(values[index]) |
+| 1748 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadInt(values[index], fieldName) |
+| 1748 | conditional-expression | 조건에 따라 결과식을 선택합니다: values.Count <= index &#124;&#124; string.IsNullOrWhiteSpace(values[index]) ? defaultValue : ReadInt(values[index], fieldName) |
+| 1748 | return | 호출자에게 값 또는 제어를 반환합니다: return values.Count <= index &#124;&#124; string.IsNullOrWhiteSpace(values[index]) ? defaultValue : ReadInt(values[index], fieldName); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadDouble` · L1739–1747
+### MethodDeclaration `ReadDouble` · L1751–1759
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1739–1747](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1739-L1747)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1751–1759](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1751-L1759)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6810,45 +6888,45 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1331–1331](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1331-L1331) | ReadDouble | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1336–1336](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1336-L1336) | ReadDouble | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1337–1337](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1337-L1337) | ReadDouble | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1364–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1364-L1364) | ReadDouble | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1367–1367](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1367-L1367) | ReadDouble | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1751–1751](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1751-L1751) | ReadDouble | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1842–1842](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1842-L1842) | ReadDouble | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1343–1343](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1343-L1343) | ReadDouble | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1348–1348](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1348-L1348) | ReadDouble | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1349–1349](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1349-L1349) | ReadDouble | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1376–1376](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1376-L1376) | ReadDouble | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1379–1379](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1379-L1379) | ReadDouble | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1763–1763](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1763-L1763) | ReadDouble | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1854–1854](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1854-L1854) | ReadDouble | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1741 | double.TryParse | resolved | bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
-| 1743 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1753 | double.TryParse | resolved | bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
+| 1755 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1741 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(values[index], NumberStyles.Float, CultureInfo.InvariantCulture, out var result) |
-| 1741 | if | 조건에 따라 분기합니다: if (values.Count <= index &#124;&#124; !double.TryParse(values[index], NumberStyles.Float, CultureInfo.InvariantCulture, out var result)) |
-| 1743 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 {fieldName} value is invalid.") |
-| 1743 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 {fieldName} value is invalid."); |
-| 1746 | return | 호출자에게 값 또는 제어를 반환합니다: return result; |
+| 1753 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(values[index], NumberStyles.Float, CultureInfo.InvariantCulture, out var result) |
+| 1753 | if | 조건에 따라 분기합니다: if (values.Count <= index &#124;&#124; !double.TryParse(values[index], NumberStyles.Float, CultureInfo.InvariantCulture, out var result)) |
+| 1755 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 {fieldName} value is invalid.") |
+| 1755 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 {fieldName} value is invalid."); |
+| 1758 | return | 호출자에게 값 또는 제어를 반환합니다: return result; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ReadDouble"]
- N0["L1741 if"]
+ N0["L1753 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ReadDouble` · L1749–1752
+### MethodDeclaration `ReadDouble` · L1761–1764
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1749–1752](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1749-L1752)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1761–1764](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1761-L1764)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6870,30 +6948,30 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1364–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1364-L1364) | ReadDouble | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1367–1367](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1367-L1367) | ReadDouble | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1376–1376](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1376-L1376) | ReadDouble | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1379–1379](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1379-L1379) | ReadDouble | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1751 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 1751 | ReadDouble | resolved | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1739 |
+| 1763 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 1763 | ReadDouble | resolved | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1751 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1751 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(values[index]) |
-| 1751 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(values, index, fieldName) |
-| 1751 | conditional-expression | 조건에 따라 결과식을 선택합니다: values.Count <= index &#124;&#124; string.IsNullOrWhiteSpace(values[index]) ? defaultValue : ReadDouble(values, index, fieldName) |
-| 1751 | return | 호출자에게 값 또는 제어를 반환합니다: return values.Count <= index &#124;&#124; string.IsNullOrWhiteSpace(values[index]) ? defaultValue : ReadDouble(values, index, fieldName); |
+| 1763 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(values[index]) |
+| 1763 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(values, index, fieldName) |
+| 1763 | conditional-expression | 조건에 따라 결과식을 선택합니다: values.Count <= index &#124;&#124; string.IsNullOrWhiteSpace(values[index]) ? defaultValue : ReadDouble(values, index, fieldName) |
+| 1763 | return | 호출자에게 값 또는 제어를 반환합니다: return values.Count <= index &#124;&#124; string.IsNullOrWhiteSpace(values[index]) ? defaultValue : ReadDouble(values, index, fieldName); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ParseIoAddress` · L1754–1766
+### MethodDeclaration `ParseIoAddress` · L1766–1778
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1754–1766](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1754-L1766)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1766–1778](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1766-L1778)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6912,70 +6990,70 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1597–1597](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1597-L1597) | ParseIoAddress | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1609–1609](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1609-L1609) | ParseIoAddress | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1756 | address.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 1756 | address.Trim | resolved | string string.Trim() |
-| 1757 | normalized.StartsWith | resolved | bool string.StartsWith(char) |
-| 1757 | normalized.Contains | resolved | bool string.Contains(string, System.StringComparison) |
-| 1758 | normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase).Replace("DO", "", StringComparison.OrdinalIgnoreCase).Replace("DI", "", StringComparison.OrdinalIgnoreCase).Replace("Y", "", StringComparison.OrdinalIgnoreCase).Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
-| 1758 | normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase).Replace("DO", "", StringComparison.OrdinalIgnoreCase).Replace("DI", "", StringComparison.OrdinalIgnoreCase).Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
-| 1758 | normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase).Replace("DO", "", StringComparison.OrdinalIgnoreCase).Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
-| 1758 | normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase).Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
-| 1758 | normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
-| 1758 | normalized.Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
-| 1759 | normalized.Split | resolved | string[] string.Split(char[]?, System.StringSplitOptions) |
-| 1760 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
-| 1760 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
-| 1762 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1768 | address.Trim().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 1768 | address.Trim | resolved | string string.Trim() |
+| 1769 | normalized.StartsWith | resolved | bool string.StartsWith(char) |
+| 1769 | normalized.Contains | resolved | bool string.Contains(string, System.StringComparison) |
+| 1770 | normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase).Replace("DO", "", StringComparison.OrdinalIgnoreCase).Replace("DI", "", StringComparison.OrdinalIgnoreCase).Replace("Y", "", StringComparison.OrdinalIgnoreCase).Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
+| 1770 | normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase).Replace("DO", "", StringComparison.OrdinalIgnoreCase).Replace("DI", "", StringComparison.OrdinalIgnoreCase).Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
+| 1770 | normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase).Replace("DO", "", StringComparison.OrdinalIgnoreCase).Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
+| 1770 | normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase).Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
+| 1770 | normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
+| 1770 | normalized.Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
+| 1771 | normalized.Split | resolved | string[] string.Split(char[]?, System.StringSplitOptions) |
+| 1772 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
+| 1772 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
+| 1774 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1756 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: address.Trim().ToUpperInvariant() |
-| 1756 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: address.Trim() |
-| 1756 | local-declaration | 지역 변수를 선언합니다: var normalized = address.Trim().ToUpperInvariant(); |
-| 1756 | variable-initializer | 변수의 초기값을 지정합니다: normalized = address.Trim().ToUpperInvariant() |
-| 1757 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.StartsWith('Y') |
-| 1757 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Contains("DO", StringComparison.Ordinal) |
-| 1757 | local-declaration | 지역 변수를 선언합니다: var isOutput = normalized.StartsWith('Y') &#124;&#124; normalized.Contains("DO", StringComparison.Ordinal); |
-| 1757 | variable-initializer | 변수의 초기값을 지정합니다: isOutput = normalized.StartsWith('Y') &#124;&#124; normalized.Contains("DO", StringComparison.Ordinal) |
-| 1758 | assignment | 값을 대상에 대입합니다: normalized = normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase).Replace("DO", "", StringComparison.OrdinalIgnoreCase).Replace("DI", "", StringComparison.OrdinalI |
-| 1758 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase).Replace("DO", "", StringComparison.OrdinalIgnoreCase).Replace("DI", "", StringComparison.OrdinalIgno… |
-| 1758 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase).Replace("DO", "", StringComparison.OrdinalIgnoreCase).Replace("DI", "", StringComparison.OrdinalIgno… |
-| 1758 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase).Replace("DO", "", StringComparison.OrdinalIgnoreCase).Replace("DI", "", StringComparison.OrdinalIgno… |
-| 1758 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase).Replace("DO", "", StringComparison.OrdinalIgnoreCase) |
-| 1758 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase) |
-| 1758 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase) |
-| 1759 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Split(['.', ':', '/', ','], StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries) |
-| 1759 | local-declaration | 지역 변수를 선언합니다: var parts = normalized.Split(['.', ':', '/', ','], StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries); |
-| 1759 | variable-initializer | 변수의 초기값을 지정합니다: parts = normalized.Split(['.', ':', '/', ','], StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries) |
-| 1760 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(parts[0], NumberStyles.Integer, CultureInfo.InvariantCulture, out var axisNo) |
-| 1760 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(parts[1], NumberStyles.Integer, CultureInfo.InvariantCulture, out var bitNo) |
-| 1760 | if | 조건에 따라 분기합니다: if (parts.Length < 2 &#124;&#124; !int.TryParse(parts[0], NumberStyles.Integer, CultureInfo.InvariantCulture, out var axisNo) &#124;&#124; !int.TryParse(parts[1], NumberStyles.Integer, CultureInfo.InvariantCulture, out var bitNo) &#124;&#124; axisNo < 0 …) |
-| 1762 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 IO address is invalid: {address}. Use A0.DO1, A0.DI1, 0.1, or 0:1.") |
-| 1762 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 IO address is invalid: {address}. Use A0.DO1, A0.DI1, 0.1, or 0:1."); |
-| 1765 | return | 호출자에게 값 또는 제어를 반환합니다: return (axisNo, bitNo, isOutput); |
+| 1768 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: address.Trim().ToUpperInvariant() |
+| 1768 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: address.Trim() |
+| 1768 | local-declaration | 지역 변수를 선언합니다: var normalized = address.Trim().ToUpperInvariant(); |
+| 1768 | variable-initializer | 변수의 초기값을 지정합니다: normalized = address.Trim().ToUpperInvariant() |
+| 1769 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.StartsWith('Y') |
+| 1769 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Contains("DO", StringComparison.Ordinal) |
+| 1769 | local-declaration | 지역 변수를 선언합니다: var isOutput = normalized.StartsWith('Y') &#124;&#124; normalized.Contains("DO", StringComparison.Ordinal); |
+| 1769 | variable-initializer | 변수의 초기값을 지정합니다: isOutput = normalized.StartsWith('Y') &#124;&#124; normalized.Contains("DO", StringComparison.Ordinal) |
+| 1770 | assignment | 값을 대상에 대입합니다: normalized = normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase).Replace("DO", "", StringComparison.OrdinalIgnoreCase).Replace("DI", "", StringComparison.OrdinalI |
+| 1770 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase).Replace("DO", "", StringComparison.OrdinalIgnoreCase).Replace("DI", "", StringComparison.OrdinalIgno… |
+| 1770 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase).Replace("DO", "", StringComparison.OrdinalIgnoreCase).Replace("DI", "", StringComparison.OrdinalIgno… |
+| 1770 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase).Replace("DO", "", StringComparison.OrdinalIgnoreCase).Replace("DI", "", StringComparison.OrdinalIgno… |
+| 1770 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase).Replace("DO", "", StringComparison.OrdinalIgnoreCase) |
+| 1770 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase).Replace("A", "", StringComparison.OrdinalIgnoreCase) |
+| 1770 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Replace("AXIS", "", StringComparison.OrdinalIgnoreCase) |
+| 1771 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: normalized.Split(['.', ':', '/', ','], StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries) |
+| 1771 | local-declaration | 지역 변수를 선언합니다: var parts = normalized.Split(['.', ':', '/', ','], StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries); |
+| 1771 | variable-initializer | 변수의 초기값을 지정합니다: parts = normalized.Split(['.', ':', '/', ','], StringSplitOptions.TrimEntries &#124; StringSplitOptions.RemoveEmptyEntries) |
+| 1772 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(parts[0], NumberStyles.Integer, CultureInfo.InvariantCulture, out var axisNo) |
+| 1772 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(parts[1], NumberStyles.Integer, CultureInfo.InvariantCulture, out var bitNo) |
+| 1772 | if | 조건에 따라 분기합니다: if (parts.Length < 2 &#124;&#124; !int.TryParse(parts[0], NumberStyles.Integer, CultureInfo.InvariantCulture, out var axisNo) &#124;&#124; !int.TryParse(parts[1], NumberStyles.Integer, CultureInfo.InvariantCulture, out var bitNo) &#124;&#124; axisNo < 0 …) |
+| 1774 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 IO address is invalid: {address}. Use A0.DO1, A0.DI1, 0.1, or 0:1.") |
+| 1774 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 IO address is invalid: {address}. Use A0.DO1, A0.DI1, 0.1, or 0:1."); |
+| 1777 | return | 호출자에게 값 또는 제어를 반환합니다: return (axisNo, bitNo, isOutput); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ParseIoAddress"]
- N0["L1760 if"]
+ N0["L1772 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Sanitize` · L1768–1771
+### MethodDeclaration `Sanitize` · L1780–1783
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768–1771](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1768-L1771)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780–1783](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1780-L1783)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6994,51 +7072,52 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:779–779](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L779-L779) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1082–1082](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1082-L1082) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1082–1082](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1082-L1082) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1082–1082](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1082-L1082) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1344–1344](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1344-L1344) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1347–1347](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1347-L1347) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1350–1350](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1350-L1350) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1353–1353](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1353-L1353) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1356–1356](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1356-L1356) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1359–1359](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1359-L1359) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1362–1362](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1362-L1362) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1365–1365](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1365-L1365) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1368–1368](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1368-L1368) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1371–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1371-L1371) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1374–1374](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1374-L1374) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1431–1431](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1431-L1431) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1615–1615](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1615-L1615) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1626–1626](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1626-L1626) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1775–1775](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1775-L1775) | Sanitize | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1775–1775](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1775-L1775) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L97-L97) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:791–791](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L791-L791) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1094–1094](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1094-L1094) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1094–1094](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1094-L1094) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1094–1094](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1094-L1094) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1356–1356](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1356-L1356) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1359–1359](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1359-L1359) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1362–1362](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1362-L1362) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1365–1365](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1365-L1365) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1368–1368](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1368-L1368) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1371–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1371-L1371) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1374–1374](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1374-L1374) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1377–1377](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1377-L1377) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1380–1380](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1380-L1380) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1383–1383](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1383-L1383) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1386–1386](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1386-L1386) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1443–1443](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1443-L1443) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1627–1627](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1627-L1627) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1638–1638](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1638-L1638) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1787–1787](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1787-L1787) | Sanitize | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1787–1787](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1787-L1787) | Sanitize | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1770 | value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal).Trim | resolved | string string.Trim() |
-| 1770 | value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
-| 1770 | value.Replace(":", " ", StringComparison.Ordinal).Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
-| 1770 | value.Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
+| 1782 | value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal).Trim | resolved | string string.Trim() |
+| 1782 | value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
+| 1782 | value.Replace(":", " ", StringComparison.Ordinal).Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
+| 1782 | value.Replace | resolved | string string.Replace(string, string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1770 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal).Trim() |
-| 1770 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal) |
-| 1770 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal) |
-| 1770 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace(":", " ", StringComparison.Ordinal) |
-| 1770 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal).Trim(); |
+| 1782 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal).Trim() |
+| 1782 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal) |
+| 1782 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal) |
+| 1782 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Replace(":", " ", StringComparison.Ordinal) |
+| 1782 | return | 호출자에게 값 또는 제어를 반환합니다: return value.Replace(":", " ", StringComparison.Ordinal).Replace("\r", " ", StringComparison.Ordinal).Replace("\n", " ", StringComparison.Ordinal).Trim(); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CreateErrorResponse` · L1773–1776
+### MethodDeclaration `CreateErrorResponse` · L1785–1788
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1773–1776](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1773-L1776)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1785–1788](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1785-L1788)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7057,35 +7136,35 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L139-L139) | CreateErrorResponse | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L344-L344) | CreateErrorResponse | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L142-L142) | CreateErrorResponse | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:347–347](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L347-L347) | CreateErrorResponse | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1775 | string.Join | resolved | string string.Join(string?, params System.ReadOnlySpan<string?>) |
-| 1775 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
-| 1775 | exception.GetType | resolved | System.Type System.Exception.GetType() |
-| 1775 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1768 |
-| 1775 | CreateErrorMessage | resolved | string Drilling.Common.Interface.CAutomation1Comm.CreateErrorMessage(System.Exception) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1778 |
+| 1787 | string.Join | resolved | string string.Join(string?, params System.ReadOnlySpan<string?>) |
+| 1787 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
+| 1787 | exception.GetType | resolved | System.Type System.Exception.GetType() |
+| 1787 | Sanitize | resolved | string Drilling.Common.Interface.CAutomation1Comm.Sanitize(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1780 |
+| 1787 | CreateErrorMessage | resolved | string Drilling.Common.Interface.CAutomation1Comm.CreateErrorMessage(System.Exception) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1790 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1775 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(":", "ERROR", "AUTOMATION1", Sanitize(exception.GetType().Name), Sanitize(CreateErrorMessage(exception))) |
-| 1775 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(exception.GetType().Name) |
-| 1775 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: exception.GetType() |
-| 1775 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(CreateErrorMessage(exception)) |
-| 1775 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorMessage(exception) |
-| 1775 | return | 호출자에게 값 또는 제어를 반환합니다: return string.Join(":", "ERROR", "AUTOMATION1", Sanitize(exception.GetType().Name), Sanitize(CreateErrorMessage(exception))); |
+| 1787 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(":", "ERROR", "AUTOMATION1", Sanitize(exception.GetType().Name), Sanitize(CreateErrorMessage(exception))) |
+| 1787 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(exception.GetType().Name) |
+| 1787 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: exception.GetType() |
+| 1787 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Sanitize(CreateErrorMessage(exception)) |
+| 1787 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateErrorMessage(exception) |
+| 1787 | return | 호출자에게 값 또는 제어를 반환합니다: return string.Join(":", "ERROR", "AUTOMATION1", Sanitize(exception.GetType().Name), Sanitize(CreateErrorMessage(exception))); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CreateErrorMessage` · L1778–1787
+### MethodDeclaration `CreateErrorMessage` · L1790–1799
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1778–1787](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1778-L1787)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1790–1799](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1790-L1799)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7104,70 +7183,70 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1775–1775](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1775-L1775) | CreateErrorMessage | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1787–1787](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1787-L1787) | CreateErrorMessage | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1781 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 1783 | exception.GetBaseException | resolved · 동적 구현 선택 가능 | System.Exception System.Exception.GetBaseException() |
-| 1786 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
-| 1786 | exception.GetType | resolved | System.Type System.Exception.GetType() |
-| 1786 | message.Trim | resolved | string string.Trim() |
+| 1793 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 1795 | exception.GetBaseException | resolved · 동적 구현 선택 가능 | System.Exception System.Exception.GetBaseException() |
+| 1798 | string.IsNullOrWhiteSpace | resolved | bool string.IsNullOrWhiteSpace(string?) |
+| 1798 | exception.GetType | resolved | System.Type System.Exception.GetType() |
+| 1798 | message.Trim | resolved | string string.Trim() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1780 | local-declaration | 지역 변수를 선언합니다: var message = exception.Message; |
-| 1780 | variable-initializer | 변수의 초기값을 지정합니다: message = exception.Message |
-| 1781 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(message) |
-| 1781 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(message)) |
-| 1783 | assignment | 값을 대상에 대입합니다: message = exception.GetBaseException().Message |
-| 1783 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: exception.GetBaseException() |
-| 1786 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(message) |
-| 1786 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: exception.GetType() |
-| 1786 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: message.Trim() |
-| 1786 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(message) ? exception.GetType().Name : message.Trim() |
-| 1786 | return | 호출자에게 값 또는 제어를 반환합니다: return string.IsNullOrWhiteSpace(message) ? exception.GetType().Name : message.Trim(); |
+| 1792 | local-declaration | 지역 변수를 선언합니다: var message = exception.Message; |
+| 1792 | variable-initializer | 변수의 초기값을 지정합니다: message = exception.Message |
+| 1793 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(message) |
+| 1793 | if | 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(message)) |
+| 1795 | assignment | 값을 대상에 대입합니다: message = exception.GetBaseException().Message |
+| 1795 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: exception.GetBaseException() |
+| 1798 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(message) |
+| 1798 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: exception.GetType() |
+| 1798 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: message.Trim() |
+| 1798 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(message) ? exception.GetType().Name : message.Trim() |
+| 1798 | return | 호출자에게 값 또는 제어를 반환합니다: return string.IsNullOrWhiteSpace(message) ? exception.GetType().Name : message.Trim(); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["CreateErrorMessage"]
- N0["L1781 if"]
+ N0["L1793 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `CommandText` · L1791–1797
+### PropertyDeclaration `CommandText` · L1803–1809
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1791–1797](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1791-L1797)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1803–1809](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1803-L1809)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CAutomation1Comm.CAutoAxis.CommandText |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:79445:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:80215:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_CommandText` · L1793–1796
+### GetAccessorDeclaration `get_CommandText` · L1805–1808
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1793–1796](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1793-L1796)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1805–1808](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1805-L1808)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CAutomation1Comm.CAutoAxis.CommandText.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:79445:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:80215:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -7175,58 +7254,58 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1795 | AxisNo.Value.ToString | resolved | string int.ToString(System.IFormatProvider?) |
+| 1807 | AxisNo.Value.ToString | resolved | string int.ToString(System.IFormatProvider?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1795 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisNo.Value.ToString(CultureInfo.InvariantCulture) |
-| 1795 | conditional-expression | 조건에 따라 결과식을 선택합니다: AxisNo.HasValue ? AxisNo.Value.ToString(CultureInfo.InvariantCulture) : AxisName |
-| 1795 | return | 호출자에게 값 또는 제어를 반환합니다: return AxisNo.HasValue ? AxisNo.Value.ToString(CultureInfo.InvariantCulture) : AxisName; |
+| 1807 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: AxisNo.Value.ToString(CultureInfo.InvariantCulture) |
+| 1807 | conditional-expression | 조건에 따라 결과식을 선택합니다: AxisNo.HasValue ? AxisNo.Value.ToString(CultureInfo.InvariantCulture) : AxisName |
+| 1807 | return | 호출자에게 값 또는 제어를 반환합니다: return AxisNo.HasValue ? AxisNo.Value.ToString(CultureInfo.InvariantCulture) : AxisName; |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `FeedComplete` · L1814–1814
+### PropertyDeclaration `FeedComplete` · L1826–1826
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1814–1814](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1814-L1814)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1826–1826](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1826-L1826)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState.FeedComplete |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:80000:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:80770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_FeedComplete` · L1814–1814
+### GetAccessorDeclaration `get_FeedComplete` · L1826–1826
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1814–1814](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1814-L1814)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1826–1826](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1826-L1826)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState.FeedComplete.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:80000:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:80770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_FeedComplete` · L1814–1814
+### InitAccessorDeclaration `set_FeedComplete` · L1826–1826
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1814–1814](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1814-L1814)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1826–1826](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1826-L1826)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CAutomation1Comm.CBufferedRunTaskState.FeedComplete.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:80000:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:80770:RecordDeclaration |
 
 입력 계약:
 
@@ -7238,9 +7317,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteConfiguredHomeSpeedFunction` · L1821–1858
+### MethodDeclaration `ExecuteConfiguredHomeSpeedFunction` · L1833–1870
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1821–1858](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1821-L1858)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1833–1870](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1833-L1870)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7260,132 +7339,132 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:669–669](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L669-L669) | ExecuteConfiguredHomeSpeedFunction | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:681–681](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L681-L681) | ExecuteConfiguredHomeSpeedFunction | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1824 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 1825 | tokens[1].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 1828 | tokens[2].Split(',', StringSplitOptions.None).Select(ValidateConfiguredHomeSpeedAxis).Distinct(StringComparer.OrdinalIgnoreCase).ToArray | resolved | string[] System.Collections.Generic.IEnumerable<string>.ToArray<string>() |
-| 1828 | tokens[2].Split(',', StringSplitOptions.None).Select(ValidateConfiguredHomeSpeedAxis).Distinct | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Distinct<string>(System.Collections.Generic.IEqualityComparer<string>?) |
-| 1828 | tokens[2].Split(',', StringSplitOptions.None).Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Select<string, string>(System.Func<string, string>) |
-| 1828 | tokens[2].Split | resolved | string[] string.Split(char, System.StringSplitOptions) |
-| 1829 | controller.Configuration.Parameters.GetConfiguration | unresolved | None |
-| 1830 | axes.ToDictionary | resolved | System.Collections.Generic.Dictionary<string, > System.Collections.Generic.IEnumerable<string>.ToDictionary<string, string, >(System.Func<string, string>, System.Func<string, >, System.Collections.Generic.IEqualityComparer<string>?) |
-| 1830 | ConfiguredHomeSpeedAxis | candidate | OverloadResolutionFailure |
-| 1831 | axes.ToDictionary | resolved | System.Collections.Generic.Dictionary<string, string> System.Collections.Generic.IEnumerable<string>.ToDictionary<string, string, string>(System.Func<string, string>, System.Func<string, string>, System.Collections.Generic.IEqualityComparer<string>?) |
-| 1833 | ConfiguredHomeSpeedAxis | candidate | OverloadResolutionFailure |
-| 1833 | .Trim | unresolved | None |
-| 1834 | string.IsNullOrEmpty | candidate | OverloadResolutionFailure |
-| 1836 | JsonSerializer.Serialize | resolved | string System.Text.Json.JsonSerializer.Serialize<<anonymous type: System.Collections.Generic.Dictionary<string, > Values, System.Collections.Generic.Dictionary<string, string> Units>>(<anonymous type: System.Collections.Generic.Dictionary<string, > Values, System.Collections.Generic.Dictionary<string, string> Units>, System.Text.Json.JsonSerializerOptions?) |
-| 1841 | ValidateConfiguredHomeSpeedAxis | resolved | string Drilling.Common.Interface.CAutomation1Comm.ValidateConfiguredHomeSpeedAxis(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1861 |
-| 1842 | ReadDouble | resolved | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1739 |
-| 1843 | double.IsFinite | resolved | bool double.IsFinite(double) |
-| 1844 | new ArgumentOutOfRangeException | resolved | System.ArgumentOutOfRangeException.ArgumentOutOfRangeException(string?, string?) |
-| 1844 | nameof | unresolved | None |
-| 1847 | controller.Configuration.Parameters.GetConfiguration | unresolved | None |
-| 1848 | ConfiguredHomeSpeedAxis | candidate | OverloadResolutionFailure |
-| 1849 | controller.Configuration.Parameters.SetConfiguration | unresolved | None |
-| 1850 | controller.Configuration.Parameters.GetConfiguration | unresolved | None |
-| 1851 | ConfiguredHomeSpeedAxis | candidate | OverloadResolutionFailure |
-| 1852 | double.IsFinite | candidate | OverloadResolutionFailure |
-| 1853 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 1854 | saved.ToString | unresolved | None |
-| 1857 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1836 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1837 | tokens[1].ToUpperInvariant | resolved | string string.ToUpperInvariant() |
+| 1840 | tokens[2].Split(',', StringSplitOptions.None).Select(ValidateConfiguredHomeSpeedAxis).Distinct(StringComparer.OrdinalIgnoreCase).ToArray | resolved | string[] System.Collections.Generic.IEnumerable<string>.ToArray<string>() |
+| 1840 | tokens[2].Split(',', StringSplitOptions.None).Select(ValidateConfiguredHomeSpeedAxis).Distinct | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Distinct<string>(System.Collections.Generic.IEqualityComparer<string>?) |
+| 1840 | tokens[2].Split(',', StringSplitOptions.None).Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<string>.Select<string, string>(System.Func<string, string>) |
+| 1840 | tokens[2].Split | resolved | string[] string.Split(char, System.StringSplitOptions) |
+| 1841 | controller.Configuration.Parameters.GetConfiguration | unresolved | None |
+| 1842 | axes.ToDictionary | resolved | System.Collections.Generic.Dictionary<string, > System.Collections.Generic.IEnumerable<string>.ToDictionary<string, string, >(System.Func<string, string>, System.Func<string, >, System.Collections.Generic.IEqualityComparer<string>?) |
+| 1842 | ConfiguredHomeSpeedAxis | candidate | OverloadResolutionFailure |
+| 1843 | axes.ToDictionary | resolved | System.Collections.Generic.Dictionary<string, string> System.Collections.Generic.IEnumerable<string>.ToDictionary<string, string, string>(System.Func<string, string>, System.Func<string, string>, System.Collections.Generic.IEqualityComparer<string>?) |
+| 1845 | ConfiguredHomeSpeedAxis | candidate | OverloadResolutionFailure |
+| 1845 | .Trim | unresolved | None |
+| 1846 | string.IsNullOrEmpty | candidate | OverloadResolutionFailure |
+| 1848 | JsonSerializer.Serialize | resolved | string System.Text.Json.JsonSerializer.Serialize<<anonymous type: System.Collections.Generic.Dictionary<string, > Values, System.Collections.Generic.Dictionary<string, string> Units>>(<anonymous type: System.Collections.Generic.Dictionary<string, > Values, System.Collections.Generic.Dictionary<string, string> Units>, System.Text.Json.JsonSerializerOptions?) |
+| 1853 | ValidateConfiguredHomeSpeedAxis | resolved | string Drilling.Common.Interface.CAutomation1Comm.ValidateConfiguredHomeSpeedAxis(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1873 |
+| 1854 | ReadDouble | resolved | double Drilling.Common.Interface.CAutomation1Comm.ReadDouble(System.Collections.Generic.IReadOnlyList<string>, int, string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1751 |
+| 1855 | double.IsFinite | resolved | bool double.IsFinite(double) |
+| 1856 | new ArgumentOutOfRangeException | resolved | System.ArgumentOutOfRangeException.ArgumentOutOfRangeException(string?, string?) |
+| 1856 | nameof | unresolved | None |
+| 1859 | controller.Configuration.Parameters.GetConfiguration | unresolved | None |
+| 1860 | ConfiguredHomeSpeedAxis | candidate | OverloadResolutionFailure |
+| 1861 | controller.Configuration.Parameters.SetConfiguration | unresolved | None |
+| 1862 | controller.Configuration.Parameters.GetConfiguration | unresolved | None |
+| 1863 | ConfiguredHomeSpeedAxis | candidate | OverloadResolutionFailure |
+| 1864 | double.IsFinite | candidate | OverloadResolutionFailure |
+| 1865 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1866 | saved.ToString | unresolved | None |
+| 1869 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1823 | if | 조건에 따라 분기합니다: if (tokens.Count < 3) |
-| 1824 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 saved HomeSpeed command is invalid.") |
-| 1824 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 saved HomeSpeed command is invalid."); |
-| 1825 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[1].ToUpperInvariant() |
-| 1825 | local-declaration | 지역 변수를 선언합니다: var command = tokens[1].ToUpperInvariant(); |
-| 1825 | variable-initializer | 변수의 초기값을 지정합니다: command = tokens[1].ToUpperInvariant() |
-| 1826 | if | 조건에 따라 분기합니다: if (command == "HOME_SPEEDS" && tokens.Count == 3) |
-| 1828 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Split(',', StringSplitOptions.None).Select(ValidateConfiguredHomeSpeedAxis).Distinct(StringComparer.OrdinalIgnoreCase).ToArray() |
-| 1828 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Split(',', StringSplitOptions.None).Select(ValidateConfiguredHomeSpeedAxis).Distinct(StringComparer.OrdinalIgnoreCase) |
-| 1828 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Split(',', StringSplitOptions.None).Select(ValidateConfiguredHomeSpeedAxis) |
-| 1828 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Split(',', StringSplitOptions.None) |
-| 1828 | local-declaration | 지역 변수를 선언합니다: var axes = tokens[2].Split(',', StringSplitOptions.None).Select(ValidateConfiguredHomeSpeedAxis).Distinct(StringComparer.OrdinalIgnoreCase).ToArray(); |
-| 1828 | variable-initializer | 변수의 초기값을 지정합니다: axes = tokens[2].Split(',', StringSplitOptions.None).Select(ValidateConfiguredHomeSpeedAxis).Distinct(StringComparer.OrdinalIgnoreCase).ToArray() |
-| 1829 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Configuration.Parameters.GetConfiguration() |
-| 1829 | local-declaration | 지역 변수를 선언합니다: var configuration = controller.Configuration.Parameters.GetConfiguration(); |
-| 1829 | variable-initializer | 변수의 초기값을 지정합니다: configuration = controller.Configuration.Parameters.GetConfiguration() |
-| 1830 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: axes.ToDictionary(axis => axis, axis => ConfiguredHomeSpeedAxis(configuration, axis).Homing.HomeSpeed.Value, StringComparer.OrdinalIgnoreCase) |
-| 1830 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfiguredHomeSpeedAxis(configuration, axis) |
-| 1830 | local-declaration | 지역 변수를 선언합니다: var values = axes.ToDictionary(axis => axis, axis => ConfiguredHomeSpeedAxis(configuration, axis).Homing.HomeSpeed.Value, StringComparer.OrdinalIgnoreCase); |
-| 1830 | variable-initializer | 변수의 초기값을 지정합니다: values = axes.ToDictionary(axis => axis, axis => ConfiguredHomeSpeedAxis(configuration, axis).Homing.HomeSpeed.Value, StringComparer.OrdinalIgnoreCase) |
-| 1831 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: axes.ToDictionary(axis => axis, axis => { var primaryUnits = ConfiguredHomeSpeedAxis(configuration, axis).Units.UnitsName.Value?.Trim(); return string.IsNullOrEmpty(primaryUnits) ? string.Empty : $"{primaryUnits}/sec"; }… |
-| 1831 | local-declaration | 지역 변수를 선언합니다: var units = axes.ToDictionary(axis => axis, axis => { var primaryUnits = ConfiguredHomeSpeedAxis(configuration, axis).Units.UnitsName.Value?.Trim(); return string.IsNullOrEmpty(primaryUnits) ? string.Empty : $"{primaryUnits}/sec"; |
-| 1831 | variable-initializer | 변수의 초기값을 지정합니다: units = axes.ToDictionary(axis => axis, axis => { var primaryUnits = ConfiguredHomeSpeedAxis(configuration, axis).Units.UnitsName.Value?.Trim(); return string.IsNullOrEmpty(primaryUnits) ? string.Empty : $"{primaryUnits}/sec"; },  |
-| 1833 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfiguredHomeSpeedAxis(configuration, axis) |
-| 1833 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Trim() |
-| 1833 | local-declaration | 지역 변수를 선언합니다: var primaryUnits = ConfiguredHomeSpeedAxis(configuration, axis).Units.UnitsName.Value?.Trim(); |
-| 1833 | variable-initializer | 변수의 초기값을 지정합니다: primaryUnits = ConfiguredHomeSpeedAxis(configuration, axis).Units.UnitsName.Value?.Trim() |
-| 1834 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrEmpty(primaryUnits) |
-| 1834 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrEmpty(primaryUnits) ? string.Empty : $"{primaryUnits}/sec" |
-| 1834 | return | 호출자에게 값 또는 제어를 반환합니다: return string.IsNullOrEmpty(primaryUnits) ? string.Empty : $"{primaryUnits}/sec"; |
-| 1836 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(new { Values = values, Units = units }) |
-| 1836 | return | 호출자에게 값 또는 제어를 반환합니다: return "OK:CONFIG_HOME_SPEEDS:" + JsonSerializer.Serialize(new { Values = values, Units = units }); |
-| 1839 | if | 조건에 따라 분기합니다: if (command == "HOME_SPEED" && tokens.Count == 4) |
-| 1841 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateConfiguredHomeSpeedAxis(tokens[2]) |
-| 1841 | local-declaration | 지역 변수를 선언합니다: var axis = ValidateConfiguredHomeSpeedAxis(tokens[2]); |
-| 1841 | variable-initializer | 변수의 초기값을 지정합니다: axis = ValidateConfiguredHomeSpeedAxis(tokens[2]) |
-| 1842 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, 3, "HOME_SPEED") |
-| 1842 | local-declaration | 지역 변수를 선언합니다: var speed = ReadDouble(tokens, 3, "HOME_SPEED"); |
-| 1842 | variable-initializer | 변수의 초기값을 지정합니다: speed = ReadDouble(tokens, 3, "HOME_SPEED") |
-| 1843 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(speed) |
-| 1843 | if | 조건에 따라 분기합니다: if (!double.IsFinite(speed) &#124;&#124; speed <= 0) |
-| 1844 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(speed), "Home speed must be finite and greater than zero.") |
-| 1844 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(speed) |
-| 1844 | throw | 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(speed), "Home speed must be finite and greater than zero."); |
-| 1847 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Configuration.Parameters.GetConfiguration() |
-| 1847 | local-declaration | 지역 변수를 선언합니다: var configuration = controller.Configuration.Parameters.GetConfiguration(); |
-| 1847 | variable-initializer | 변수의 초기값을 지정합니다: configuration = controller.Configuration.Parameters.GetConfiguration() |
-| 1848 | assignment | 값을 대상에 대입합니다: ConfiguredHomeSpeedAxis(configuration, axis).Homing.HomeSpeed.Value = speed |
-| 1848 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfiguredHomeSpeedAxis(configuration, axis) |
-| 1849 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Configuration.Parameters.SetConfiguration(configuration) |
-| 1850 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Configuration.Parameters.GetConfiguration() |
-| 1850 | local-declaration | 지역 변수를 선언합니다: var readback = controller.Configuration.Parameters.GetConfiguration(); |
-| 1850 | variable-initializer | 변수의 초기값을 지정합니다: readback = controller.Configuration.Parameters.GetConfiguration() |
-| 1851 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfiguredHomeSpeedAxis(readback, axis) |
-| 1851 | local-declaration | 지역 변수를 선언합니다: var saved = ConfiguredHomeSpeedAxis(readback, axis).Homing.HomeSpeed.Value; |
-| 1851 | variable-initializer | 변수의 초기값을 지정합니다: saved = ConfiguredHomeSpeedAxis(readback, axis).Homing.HomeSpeed.Value |
-| 1852 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(saved) |
-| 1852 | if | 조건에 따라 분기합니다: if (!double.IsFinite(saved) &#124;&#124; saved != speed) |
-| 1853 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Saved HomeSpeed did not match the requested value. Axis={axis}") |
-| 1853 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Saved HomeSpeed did not match the requested value. Axis={axis}"); |
-| 1854 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: saved.ToString("R", CultureInfo.InvariantCulture) |
-| 1854 | return | 호출자에게 값 또는 제어를 반환합니다: return "OK:CONFIG_HOME_SPEED:" + saved.ToString("R", CultureInfo.InvariantCulture); |
-| 1857 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 saved HomeSpeed command is unknown: {command}") |
-| 1857 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 saved HomeSpeed command is unknown: {command}"); |
+| 1835 | if | 조건에 따라 분기합니다: if (tokens.Count < 3) |
+| 1836 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Automation1 saved HomeSpeed command is invalid.") |
+| 1836 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Automation1 saved HomeSpeed command is invalid."); |
+| 1837 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[1].ToUpperInvariant() |
+| 1837 | local-declaration | 지역 변수를 선언합니다: var command = tokens[1].ToUpperInvariant(); |
+| 1837 | variable-initializer | 변수의 초기값을 지정합니다: command = tokens[1].ToUpperInvariant() |
+| 1838 | if | 조건에 따라 분기합니다: if (command == "HOME_SPEEDS" && tokens.Count == 3) |
+| 1840 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Split(',', StringSplitOptions.None).Select(ValidateConfiguredHomeSpeedAxis).Distinct(StringComparer.OrdinalIgnoreCase).ToArray() |
+| 1840 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Split(',', StringSplitOptions.None).Select(ValidateConfiguredHomeSpeedAxis).Distinct(StringComparer.OrdinalIgnoreCase) |
+| 1840 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Split(',', StringSplitOptions.None).Select(ValidateConfiguredHomeSpeedAxis) |
+| 1840 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: tokens[2].Split(',', StringSplitOptions.None) |
+| 1840 | local-declaration | 지역 변수를 선언합니다: var axes = tokens[2].Split(',', StringSplitOptions.None).Select(ValidateConfiguredHomeSpeedAxis).Distinct(StringComparer.OrdinalIgnoreCase).ToArray(); |
+| 1840 | variable-initializer | 변수의 초기값을 지정합니다: axes = tokens[2].Split(',', StringSplitOptions.None).Select(ValidateConfiguredHomeSpeedAxis).Distinct(StringComparer.OrdinalIgnoreCase).ToArray() |
+| 1841 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Configuration.Parameters.GetConfiguration() |
+| 1841 | local-declaration | 지역 변수를 선언합니다: var configuration = controller.Configuration.Parameters.GetConfiguration(); |
+| 1841 | variable-initializer | 변수의 초기값을 지정합니다: configuration = controller.Configuration.Parameters.GetConfiguration() |
+| 1842 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: axes.ToDictionary(axis => axis, axis => ConfiguredHomeSpeedAxis(configuration, axis).Homing.HomeSpeed.Value, StringComparer.OrdinalIgnoreCase) |
+| 1842 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfiguredHomeSpeedAxis(configuration, axis) |
+| 1842 | local-declaration | 지역 변수를 선언합니다: var values = axes.ToDictionary(axis => axis, axis => ConfiguredHomeSpeedAxis(configuration, axis).Homing.HomeSpeed.Value, StringComparer.OrdinalIgnoreCase); |
+| 1842 | variable-initializer | 변수의 초기값을 지정합니다: values = axes.ToDictionary(axis => axis, axis => ConfiguredHomeSpeedAxis(configuration, axis).Homing.HomeSpeed.Value, StringComparer.OrdinalIgnoreCase) |
+| 1843 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: axes.ToDictionary(axis => axis, axis => { var primaryUnits = ConfiguredHomeSpeedAxis(configuration, axis).Units.UnitsName.Value?.Trim(); return string.IsNullOrEmpty(primaryUnits) ? string.Empty : $"{primaryUnits}/sec"; }… |
+| 1843 | local-declaration | 지역 변수를 선언합니다: var units = axes.ToDictionary(axis => axis, axis => { var primaryUnits = ConfiguredHomeSpeedAxis(configuration, axis).Units.UnitsName.Value?.Trim(); return string.IsNullOrEmpty(primaryUnits) ? string.Empty : $"{primaryUnits}/sec"; |
+| 1843 | variable-initializer | 변수의 초기값을 지정합니다: units = axes.ToDictionary(axis => axis, axis => { var primaryUnits = ConfiguredHomeSpeedAxis(configuration, axis).Units.UnitsName.Value?.Trim(); return string.IsNullOrEmpty(primaryUnits) ? string.Empty : $"{primaryUnits}/sec"; },  |
+| 1845 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfiguredHomeSpeedAxis(configuration, axis) |
+| 1845 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .Trim() |
+| 1845 | local-declaration | 지역 변수를 선언합니다: var primaryUnits = ConfiguredHomeSpeedAxis(configuration, axis).Units.UnitsName.Value?.Trim(); |
+| 1845 | variable-initializer | 변수의 초기값을 지정합니다: primaryUnits = ConfiguredHomeSpeedAxis(configuration, axis).Units.UnitsName.Value?.Trim() |
+| 1846 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrEmpty(primaryUnits) |
+| 1846 | conditional-expression | 조건에 따라 결과식을 선택합니다: string.IsNullOrEmpty(primaryUnits) ? string.Empty : $"{primaryUnits}/sec" |
+| 1846 | return | 호출자에게 값 또는 제어를 반환합니다: return string.IsNullOrEmpty(primaryUnits) ? string.Empty : $"{primaryUnits}/sec"; |
+| 1848 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(new { Values = values, Units = units }) |
+| 1848 | return | 호출자에게 값 또는 제어를 반환합니다: return "OK:CONFIG_HOME_SPEEDS:" + JsonSerializer.Serialize(new { Values = values, Units = units }); |
+| 1851 | if | 조건에 따라 분기합니다: if (command == "HOME_SPEED" && tokens.Count == 4) |
+| 1853 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateConfiguredHomeSpeedAxis(tokens[2]) |
+| 1853 | local-declaration | 지역 변수를 선언합니다: var axis = ValidateConfiguredHomeSpeedAxis(tokens[2]); |
+| 1853 | variable-initializer | 변수의 초기값을 지정합니다: axis = ValidateConfiguredHomeSpeedAxis(tokens[2]) |
+| 1854 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadDouble(tokens, 3, "HOME_SPEED") |
+| 1854 | local-declaration | 지역 변수를 선언합니다: var speed = ReadDouble(tokens, 3, "HOME_SPEED"); |
+| 1854 | variable-initializer | 변수의 초기값을 지정합니다: speed = ReadDouble(tokens, 3, "HOME_SPEED") |
+| 1855 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(speed) |
+| 1855 | if | 조건에 따라 분기합니다: if (!double.IsFinite(speed) &#124;&#124; speed <= 0) |
+| 1856 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentOutOfRangeException(nameof(speed), "Home speed must be finite and greater than zero.") |
+| 1856 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(speed) |
+| 1856 | throw | 예외를 발생/전달합니다: throw new ArgumentOutOfRangeException(nameof(speed), "Home speed must be finite and greater than zero."); |
+| 1859 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Configuration.Parameters.GetConfiguration() |
+| 1859 | local-declaration | 지역 변수를 선언합니다: var configuration = controller.Configuration.Parameters.GetConfiguration(); |
+| 1859 | variable-initializer | 변수의 초기값을 지정합니다: configuration = controller.Configuration.Parameters.GetConfiguration() |
+| 1860 | assignment | 값을 대상에 대입합니다: ConfiguredHomeSpeedAxis(configuration, axis).Homing.HomeSpeed.Value = speed |
+| 1860 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfiguredHomeSpeedAxis(configuration, axis) |
+| 1861 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Configuration.Parameters.SetConfiguration(configuration) |
+| 1862 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Configuration.Parameters.GetConfiguration() |
+| 1862 | local-declaration | 지역 변수를 선언합니다: var readback = controller.Configuration.Parameters.GetConfiguration(); |
+| 1862 | variable-initializer | 변수의 초기값을 지정합니다: readback = controller.Configuration.Parameters.GetConfiguration() |
+| 1863 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfiguredHomeSpeedAxis(readback, axis) |
+| 1863 | local-declaration | 지역 변수를 선언합니다: var saved = ConfiguredHomeSpeedAxis(readback, axis).Homing.HomeSpeed.Value; |
+| 1863 | variable-initializer | 변수의 초기값을 지정합니다: saved = ConfiguredHomeSpeedAxis(readback, axis).Homing.HomeSpeed.Value |
+| 1864 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(saved) |
+| 1864 | if | 조건에 따라 분기합니다: if (!double.IsFinite(saved) &#124;&#124; saved != speed) |
+| 1865 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Saved HomeSpeed did not match the requested value. Axis={axis}") |
+| 1865 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Saved HomeSpeed did not match the requested value. Axis={axis}"); |
+| 1866 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: saved.ToString("R", CultureInfo.InvariantCulture) |
+| 1866 | return | 호출자에게 값 또는 제어를 반환합니다: return "OK:CONFIG_HOME_SPEED:" + saved.ToString("R", CultureInfo.InvariantCulture); |
+| 1869 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 saved HomeSpeed command is unknown: {command}") |
+| 1869 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 saved HomeSpeed command is unknown: {command}"); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteConfiguredHomeSpeedFunction"]
- N0["L1823 if"]
+ N0["L1835 if"]
  M -->|포함| N0
- N1["L1826 if"]
+ N1["L1838 if"]
  M -->|포함| N1
- N2["L1839 if"]
+ N2["L1851 if"]
  M -->|포함| N2
- N3["L1843 if"]
+ N3["L1855 if"]
  N2 -->|포함| N3
- N4["L1852 if"]
+ N4["L1864 if"]
  N2 -->|포함| N4
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ConfiguredHomeSpeedAxis` · L1860–1860
+### MethodDeclaration `ConfiguredHomeSpeedAxis` · L1872–1872
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1860–1860](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1860-L1860)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1872–1872](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1872-L1872)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7407,20 +7486,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1860 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
+| 1872 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1860 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(axis, NumberStyles.None, CultureInfo.InvariantCulture, out var number) |
-| 1860 | conditional-expression | 조건에 따라 결과식을 선택합니다: int.TryParse(axis, NumberStyles.None, CultureInfo.InvariantCulture, out var number) ? configuration.Axes[number] : configuration.Axes[axis] |
+| 1872 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(axis, NumberStyles.None, CultureInfo.InvariantCulture, out var number) |
+| 1872 | conditional-expression | 조건에 따라 결과식을 선택합니다: int.TryParse(axis, NumberStyles.None, CultureInfo.InvariantCulture, out var number) ? configuration.Axes[number] : configuration.Axes[axis] |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ValidateConfiguredHomeSpeedAxis` · L1861–1869
+### MethodDeclaration `ValidateConfiguredHomeSpeedAxis` · L1873–1881
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1861–1869](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1861-L1869)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1873–1881](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1873-L1881)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7439,55 +7518,55 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1841–1841](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1841-L1841) | ValidateConfiguredHomeSpeedAxis | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1853–1853](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1853-L1853) | ValidateConfiguredHomeSpeedAxis | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1863 | value.Trim | resolved | string string.Trim() |
-| 1864 | axis.All | resolved | bool System.Collections.Generic.IEnumerable<char>.All<char>(System.Func<char, bool>) |
-| 1865 | char.IsAsciiLetter | resolved | bool char.IsAsciiLetter(char) |
-| 1865 | axis.All | resolved | bool System.Collections.Generic.IEnumerable<char>.All<char>(System.Func<char, bool>) |
-| 1865 | char.IsAsciiLetterOrDigit | resolved | bool char.IsAsciiLetterOrDigit(char) |
-| 1866 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
-| 1867 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1875 | value.Trim | resolved | string string.Trim() |
+| 1876 | axis.All | resolved | bool System.Collections.Generic.IEnumerable<char>.All<char>(System.Func<char, bool>) |
+| 1877 | char.IsAsciiLetter | resolved | bool char.IsAsciiLetter(char) |
+| 1877 | axis.All | resolved | bool System.Collections.Generic.IEnumerable<char>.All<char>(System.Func<char, bool>) |
+| 1877 | char.IsAsciiLetterOrDigit | resolved | bool char.IsAsciiLetterOrDigit(char) |
+| 1878 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
+| 1879 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1863 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
-| 1863 | local-declaration | 지역 변수를 선언합니다: var axis = value.Trim(); |
-| 1863 | variable-initializer | 변수의 초기값을 지정합니다: axis = value.Trim() |
-| 1864 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: axis.All(char.IsAsciiDigit) |
-| 1864 | local-declaration | 지역 변수를 선언합니다: var isNumber = axis.Length > 0 && axis.All(char.IsAsciiDigit); |
-| 1864 | variable-initializer | 변수의 초기값을 지정합니다: isNumber = axis.Length > 0 && axis.All(char.IsAsciiDigit) |
-| 1865 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsAsciiLetter(axis[0]) |
-| 1865 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: axis.All(character => char.IsAsciiLetterOrDigit(character) &#124;&#124; character == '_') |
-| 1865 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsAsciiLetterOrDigit(character) |
-| 1865 | local-declaration | 지역 변수를 선언합니다: var isName = axis.Length > 0 && char.IsAsciiLetter(axis[0]) && axis.All(character => char.IsAsciiLetterOrDigit(character) &#124;&#124; character == '_'); |
-| 1865 | variable-initializer | 변수의 초기값을 지정합니다: isName = axis.Length > 0 && char.IsAsciiLetter(axis[0]) && axis.All(character => char.IsAsciiLetterOrDigit(character) &#124;&#124; character == '_') |
-| 1866 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(axis, NumberStyles.None, CultureInfo.InvariantCulture, out _) |
-| 1866 | if | 조건에 따라 분기합니다: if (!isNumber && !isName &#124;&#124; isNumber && !int.TryParse(axis, NumberStyles.None, CultureInfo.InvariantCulture, out _)) |
-| 1867 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 configured axis reference is invalid: {value}") |
-| 1867 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 configured axis reference is invalid: {value}"); |
-| 1868 | return | 호출자에게 값 또는 제어를 반환합니다: return axis; |
+| 1875 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() |
+| 1875 | local-declaration | 지역 변수를 선언합니다: var axis = value.Trim(); |
+| 1875 | variable-initializer | 변수의 초기값을 지정합니다: axis = value.Trim() |
+| 1876 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: axis.All(char.IsAsciiDigit) |
+| 1876 | local-declaration | 지역 변수를 선언합니다: var isNumber = axis.Length > 0 && axis.All(char.IsAsciiDigit); |
+| 1876 | variable-initializer | 변수의 초기값을 지정합니다: isNumber = axis.Length > 0 && axis.All(char.IsAsciiDigit) |
+| 1877 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsAsciiLetter(axis[0]) |
+| 1877 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: axis.All(character => char.IsAsciiLetterOrDigit(character) &#124;&#124; character == '_') |
+| 1877 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsAsciiLetterOrDigit(character) |
+| 1877 | local-declaration | 지역 변수를 선언합니다: var isName = axis.Length > 0 && char.IsAsciiLetter(axis[0]) && axis.All(character => char.IsAsciiLetterOrDigit(character) &#124;&#124; character == '_'); |
+| 1877 | variable-initializer | 변수의 초기값을 지정합니다: isName = axis.Length > 0 && char.IsAsciiLetter(axis[0]) && axis.All(character => char.IsAsciiLetterOrDigit(character) &#124;&#124; character == '_') |
+| 1878 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(axis, NumberStyles.None, CultureInfo.InvariantCulture, out _) |
+| 1878 | if | 조건에 따라 분기합니다: if (!isNumber && !isName &#124;&#124; isNumber && !int.TryParse(axis, NumberStyles.None, CultureInfo.InvariantCulture, out _)) |
+| 1879 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Automation1 configured axis reference is invalid: {value}") |
+| 1879 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Automation1 configured axis reference is invalid: {value}"); |
+| 1880 | return | 호출자에게 값 또는 제어를 반환합니다: return axis; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ValidateConfiguredHomeSpeedAxis"]
- N0["L1866 if"]
+ N0["L1878 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `IsMofReadinessReadRequest` · L1873–1879
+### MethodDeclaration `IsMofReadinessReadRequest` · L1885–1891
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1873–1879](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1873-L1879)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1885–1891](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1885-L1891)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7506,47 +7585,47 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:381–381](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L381-L381) | IsMofReadinessReadRequest | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:384–384](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L384-L384) | IsMofReadinessReadRequest | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1875 | TryGetAutomationBody | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryGetAutomationBody(string, out string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:565 |
-| 1877 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1724 |
-| 1878 | fields[0].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 1878 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 1878 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 1887 | TryGetAutomationBody | resolved | bool Drilling.Common.Interface.CAutomation1Comm.TryGetAutomationBody(string, out string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:568 |
+| 1889 | SplitPipe | resolved | string[] Drilling.Common.Interface.CAutomation1Comm.SplitPipe(string) · Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1736 |
+| 1890 | fields[0].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 1890 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
+| 1890 | fields[1].Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1875 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetAutomationBody(function, out var body) |
-| 1875 | if | 조건에 따라 분기합니다: if (!TryGetAutomationBody(function, out var body)) |
-| 1876 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
-| 1877 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
-| 1877 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
-| 1877 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
-| 1878 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[0].Equals("VARIABLE", StringComparison.OrdinalIgnoreCase) |
-| 1878 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("GET_GLOBAL_INTEGER", StringComparison.OrdinalIgnoreCase) |
-| 1878 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("GET_MOF_READINESS", StringComparison.OrdinalIgnoreCase) |
-| 1878 | return | 호출자에게 값 또는 제어를 반환합니다: return fields.Length == 3 && fields[0].Equals("VARIABLE", StringComparison.OrdinalIgnoreCase) && (fields[1].Equals("GET_GLOBAL_INTEGER", StringComparison.OrdinalIgnoreCase) &#124;&#124; fields[1].Equals("GET_MOF_READINESS", StringComparison |
+| 1887 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: TryGetAutomationBody(function, out var body) |
+| 1887 | if | 조건에 따라 분기합니다: if (!TryGetAutomationBody(function, out var body)) |
+| 1888 | return | 호출자에게 값 또는 제어를 반환합니다: return false; |
+| 1889 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: SplitPipe(body) |
+| 1889 | local-declaration | 지역 변수를 선언합니다: var fields = SplitPipe(body); |
+| 1889 | variable-initializer | 변수의 초기값을 지정합니다: fields = SplitPipe(body) |
+| 1890 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[0].Equals("VARIABLE", StringComparison.OrdinalIgnoreCase) |
+| 1890 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("GET_GLOBAL_INTEGER", StringComparison.OrdinalIgnoreCase) |
+| 1890 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: fields[1].Equals("GET_MOF_READINESS", StringComparison.OrdinalIgnoreCase) |
+| 1890 | return | 호출자에게 값 또는 제어를 반환합니다: return fields.Length == 3 && fields[0].Equals("VARIABLE", StringComparison.OrdinalIgnoreCase) && (fields[1].Equals("GET_GLOBAL_INTEGER", StringComparison.OrdinalIgnoreCase) &#124;&#124; fields[1].Equals("GET_MOF_READINESS", StringComparison |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["IsMofReadinessReadRequest"]
- N0["L1875 if"]
+ N0["L1887 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteVariableFunction` · L1881–1897
+### MethodDeclaration `ExecuteVariableFunction` · L1893–1909
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1881–1897](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1881-L1897)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1893–1909](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1893-L1909)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7566,69 +7645,69 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:671–671](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L671-L671) | ExecuteVariableFunction | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:683–683](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L683-L683) | ExecuteVariableFunction | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1884 | ExecuteMofReadinessFunction | candidate | OverloadResolutionFailure |
-| 1884 | controller.Runtime.Variables.Global.GetInteger | unresolved | None |
-| 1884 | controller.Runtime.Variables.Global.SetInteger | unresolved | None |
-| 1885 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
-| 1886 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 1889 | controller.Runtime.Variables.Global.GetInteger | unresolved | None |
-| 1890 | FormattableString.Invariant | resolved | string System.FormattableString.Invariant(System.FormattableString) |
-| 1893 | long.TryParse | resolved | bool long.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out long) |
-| 1894 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 1895 | controller.Runtime.Variables.Global.SetInteger | unresolved | None |
+| 1896 | ExecuteMofReadinessFunction | candidate | OverloadResolutionFailure |
+| 1896 | controller.Runtime.Variables.Global.GetInteger | unresolved | None |
+| 1896 | controller.Runtime.Variables.Global.SetInteger | unresolved | None |
+| 1897 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
+| 1898 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1901 | controller.Runtime.Variables.Global.GetInteger | unresolved | None |
+| 1902 | FormattableString.Invariant | resolved | string System.FormattableString.Invariant(System.FormattableString) |
+| 1905 | long.TryParse | resolved | bool long.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out long) |
+| 1906 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1907 | controller.Runtime.Variables.Global.SetInteger | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1883 | if | 조건에 따라 분기합니다: if (fields.Length >= 2 && fields[1] is "GET_MOF_READINESS" or "SET_MOF_READINESS") |
-| 1884 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteMofReadinessFunction(fields, controller.Runtime.Tasks.Count, index => controller.Runtime.Variables.Global.GetInteger(index), (index, value) => controller.Runtime.Variables.Global.SetInteger(index, value)) |
-| 1884 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Variables.Global.GetInteger(index) |
-| 1884 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Variables.Global.SetInteger(index, value) |
-| 1884 | return | 호출자에게 값 또는 제어를 반환합니다: return ExecuteMofReadinessFunction(fields, controller.Runtime.Tasks.Count, index => controller.Runtime.Variables.Global.GetInteger(index), (index, value) => controller.Runtime.Variables.Global.SetInteger(index, value)); |
-| 1885 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(fields[2], NumberStyles.Integer, CultureInfo.InvariantCulture, out var index) |
-| 1885 | if | 조건에 따라 분기합니다: if (fields.Length < 3 &#124;&#124; !int.TryParse(fields[2], NumberStyles.Integer, CultureInfo.InvariantCulture, out var index) &#124;&#124; index < 0) |
-| 1886 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("A non-negative controller global integer index is required.") |
-| 1886 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("A non-negative controller global integer index is required."); |
-| 1887 | if | 조건에 따라 분기합니다: if (fields.Length == 3 && fields[1] == "GET_GLOBAL_INTEGER") |
-| 1889 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Variables.Global.GetInteger(index) |
-| 1889 | local-declaration | 지역 변수를 선언합니다: var value = controller.Runtime.Variables.Global.GetInteger(index); |
-| 1889 | variable-initializer | 변수의 초기값을 지정합니다: value = controller.Runtime.Variables.Global.GetInteger(index) |
-| 1890 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormattableString.Invariant($"OK:GLOBAL_INTEGER:{index}:{value}") |
-| 1890 | return | 호출자에게 값 또는 제어를 반환합니다: return FormattableString.Invariant($"OK:GLOBAL_INTEGER:{index}:{value}"); |
-| 1893 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: long.TryParse(fields[3], NumberStyles.Integer, CultureInfo.InvariantCulture, out var written) |
-| 1893 | if | 조건에 따라 분기합니다: if (fields.Length != 4 &#124;&#124; fields[1] != "SET_GLOBAL_INTEGER" &#124;&#124; !long.TryParse(fields[3], NumberStyles.Integer, CultureInfo.InvariantCulture, out var written)) |
-| 1894 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Invalid controller global integer command.") |
-| 1894 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Invalid controller global integer command."); |
-| 1895 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Variables.Global.SetInteger(index, written) |
-| 1896 | return | 호출자에게 값 또는 제어를 반환합니다: return "OK:GLOBAL_INTEGER_WRITE"; |
+| 1895 | if | 조건에 따라 분기합니다: if (fields.Length >= 2 && fields[1] is "GET_MOF_READINESS" or "SET_MOF_READINESS") |
+| 1896 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteMofReadinessFunction(fields, controller.Runtime.Tasks.Count, index => controller.Runtime.Variables.Global.GetInteger(index), (index, value) => controller.Runtime.Variables.Global.SetInteger(index, value)) |
+| 1896 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Variables.Global.GetInteger(index) |
+| 1896 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Variables.Global.SetInteger(index, value) |
+| 1896 | return | 호출자에게 값 또는 제어를 반환합니다: return ExecuteMofReadinessFunction(fields, controller.Runtime.Tasks.Count, index => controller.Runtime.Variables.Global.GetInteger(index), (index, value) => controller.Runtime.Variables.Global.SetInteger(index, value)); |
+| 1897 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(fields[2], NumberStyles.Integer, CultureInfo.InvariantCulture, out var index) |
+| 1897 | if | 조건에 따라 분기합니다: if (fields.Length < 3 &#124;&#124; !int.TryParse(fields[2], NumberStyles.Integer, CultureInfo.InvariantCulture, out var index) &#124;&#124; index < 0) |
+| 1898 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("A non-negative controller global integer index is required.") |
+| 1898 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("A non-negative controller global integer index is required."); |
+| 1899 | if | 조건에 따라 분기합니다: if (fields.Length == 3 && fields[1] == "GET_GLOBAL_INTEGER") |
+| 1901 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Variables.Global.GetInteger(index) |
+| 1901 | local-declaration | 지역 변수를 선언합니다: var value = controller.Runtime.Variables.Global.GetInteger(index); |
+| 1901 | variable-initializer | 변수의 초기값을 지정합니다: value = controller.Runtime.Variables.Global.GetInteger(index) |
+| 1902 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormattableString.Invariant($"OK:GLOBAL_INTEGER:{index}:{value}") |
+| 1902 | return | 호출자에게 값 또는 제어를 반환합니다: return FormattableString.Invariant($"OK:GLOBAL_INTEGER:{index}:{value}"); |
+| 1905 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: long.TryParse(fields[3], NumberStyles.Integer, CultureInfo.InvariantCulture, out var written) |
+| 1905 | if | 조건에 따라 분기합니다: if (fields.Length != 4 &#124;&#124; fields[1] != "SET_GLOBAL_INTEGER" &#124;&#124; !long.TryParse(fields[3], NumberStyles.Integer, CultureInfo.InvariantCulture, out var written)) |
+| 1906 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Invalid controller global integer command.") |
+| 1906 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Invalid controller global integer command."); |
+| 1907 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Runtime.Variables.Global.SetInteger(index, written) |
+| 1908 | return | 호출자에게 값 또는 제어를 반환합니다: return "OK:GLOBAL_INTEGER_WRITE"; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteVariableFunction"]
- N0["L1883 if"]
+ N0["L1895 if"]
  M -->|포함| N0
- N1["L1885 if"]
+ N1["L1897 if"]
  M -->|포함| N1
- N2["L1887 if"]
+ N2["L1899 if"]
  M -->|포함| N2
- N3["L1893 if"]
+ N3["L1905 if"]
  M -->|포함| N3
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ExecuteMofReadinessFunction` · L1899–1912
+### MethodDeclaration `ExecuteMofReadinessFunction` · L1911–1924
 
-[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1899–1912](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1899-L1912)
+[Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:1911–1924](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L1911-L1924)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7652,47 +7731,47 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1901 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
-| 1902 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 1905 | CMofReadiness.VariableIndex | resolved | int Drilling.Common.Automation.CMofReadiness.VariableIndex(int, int) · Drilling.Common/Automation/CAutomationManager.cs:1785 |
-| 1907 | FormattableString.Invariant | resolved | string System.FormattableString.Invariant(System.FormattableString) |
-| 1907 | read | resolved · 동적 구현 선택 가능 | long System.Func<int, long>.Invoke(int) |
-| 1908 | long.TryParse | resolved | bool long.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out long) |
-| 1909 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 1910 | write | resolved · 동적 구현 선택 가능 | void System.Action<int, long>.Invoke(int, long) |
+| 1913 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
+| 1914 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1917 | CMofReadiness.VariableIndex | resolved | int Drilling.Common.Automation.CMofReadiness.VariableIndex(int, int) · Drilling.Common/Automation/CAutomationManager.cs:1785 |
+| 1919 | FormattableString.Invariant | resolved | string System.FormattableString.Invariant(System.FormattableString) |
+| 1919 | read | resolved · 동적 구현 선택 가능 | long System.Func<int, long>.Invoke(int) |
+| 1920 | long.TryParse | resolved | bool long.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out long) |
+| 1921 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 1922 | write | resolved · 동적 구현 선택 가능 | void System.Action<int, long>.Invoke(int, long) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 1901 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(fields[2], NumberStyles.Integer, CultureInfo.InvariantCulture, out var task) |
-| 1901 | if | 조건에 따라 분기합니다: if (fields.Length < 3 &#124;&#124; !int.TryParse(fields[2], NumberStyles.Integer, CultureInfo.InvariantCulture, out var task)) |
-| 1902 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("MOF readiness requires an Automation1 Task number.") |
-| 1902 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("MOF readiness requires an Automation1 Task number."); |
-| 1905 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CMofReadiness.VariableIndex(task, taskCount) |
-| 1905 | local-declaration | 지역 변수를 선언합니다: var index = CMofReadiness.VariableIndex(task, taskCount); |
-| 1905 | variable-initializer | 변수의 초기값을 지정합니다: index = CMofReadiness.VariableIndex(task, taskCount) |
-| 1906 | if | 조건에 따라 분기합니다: if (fields.Length == 3 && fields[1] == "GET_MOF_READINESS") |
-| 1907 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormattableString.Invariant($"OK:GLOBAL_INTEGER:{index}:{read(index)}") |
-| 1907 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: read(index) |
-| 1907 | return | 호출자에게 값 또는 제어를 반환합니다: return FormattableString.Invariant($"OK:GLOBAL_INTEGER:{index}:{read(index)}"); |
-| 1908 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: long.TryParse(fields[3], NumberStyles.Integer, CultureInfo.InvariantCulture, out var value) |
-| 1908 | if | 조건에 따라 분기합니다: if (fields.Length != 4 &#124;&#124; fields[1] != "SET_MOF_READINESS" &#124;&#124; !long.TryParse(fields[3], NumberStyles.Integer, CultureInfo.InvariantCulture, out var value)) |
-| 1909 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Invalid MOF readiness command.") |
-| 1909 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Invalid MOF readiness command."); |
-| 1910 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: write(index, value) |
-| 1911 | return | 호출자에게 값 또는 제어를 반환합니다: return "OK:GLOBAL_INTEGER_WRITE"; |
+| 1913 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: int.TryParse(fields[2], NumberStyles.Integer, CultureInfo.InvariantCulture, out var task) |
+| 1913 | if | 조건에 따라 분기합니다: if (fields.Length < 3 &#124;&#124; !int.TryParse(fields[2], NumberStyles.Integer, CultureInfo.InvariantCulture, out var task)) |
+| 1914 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("MOF readiness requires an Automation1 Task number.") |
+| 1914 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("MOF readiness requires an Automation1 Task number."); |
+| 1917 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CMofReadiness.VariableIndex(task, taskCount) |
+| 1917 | local-declaration | 지역 변수를 선언합니다: var index = CMofReadiness.VariableIndex(task, taskCount); |
+| 1917 | variable-initializer | 변수의 초기값을 지정합니다: index = CMofReadiness.VariableIndex(task, taskCount) |
+| 1918 | if | 조건에 따라 분기합니다: if (fields.Length == 3 && fields[1] == "GET_MOF_READINESS") |
+| 1919 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FormattableString.Invariant($"OK:GLOBAL_INTEGER:{index}:{read(index)}") |
+| 1919 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: read(index) |
+| 1919 | return | 호출자에게 값 또는 제어를 반환합니다: return FormattableString.Invariant($"OK:GLOBAL_INTEGER:{index}:{read(index)}"); |
+| 1920 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: long.TryParse(fields[3], NumberStyles.Integer, CultureInfo.InvariantCulture, out var value) |
+| 1920 | if | 조건에 따라 분기합니다: if (fields.Length != 4 &#124;&#124; fields[1] != "SET_MOF_READINESS" &#124;&#124; !long.TryParse(fields[3], NumberStyles.Integer, CultureInfo.InvariantCulture, out var value)) |
+| 1921 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Invalid MOF readiness command.") |
+| 1921 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("Invalid MOF readiness command."); |
+| 1922 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: write(index, value) |
+| 1923 | return | 호출자에게 값 또는 제어를 반환합니다: return "OK:GLOBAL_INTEGER_WRITE"; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ExecuteMofReadinessFunction"]
- N0["L1901 if"]
+ N0["L1913 if"]
  M -->|포함| N0
- N1["L1906 if"]
+ N1["L1918 if"]
  M -->|포함| N1
- N2["L1908 if"]
+ N2["L1920 if"]
  M -->|포함| N2
 ```
 

@@ -1,8 +1,17 @@
 # Masking·Sampling·IOF: 검사점 제외와 실제 이동을 구별하기
 
-> **2026-12-08 현행 확인 · 문서12.08.0:** master `c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9` · 프로그램 Ver12.7.0 · 비교 `1ae1e0ec14397888be6f3d084c575f7c210c34af` 한 Commit. 아래 첫 현행 절이 이번 변경을 설명하며 이전 날짜의 절은 연혁입니다. 현재 Git에는 Config/Data가 추적되지 않습니다. CSV/JSON 설명은 코드의 외부파일 계약이며 실제 운영 파일 존재·복구·실기 정상 동작의 증거가 아닙니다. 이번 순수 수치 회귀20건과 이전 PASS 기록을 구분하고 설비 정식 빌드·장비 실행은 하지 않았습니다.
+> 최신 원본 기준: 2026-12-11 · 문서12.11.1 · master Ver12.9.0 · 9864b096b93ac57652014d5b64393d6f3bd50097 · 정적 검토/실기 미실행.
 
-## 12/08 현재: MASKING 없는 행을 선택하고 부족하면 준비를 막습니다
+## 12.11.1 현행 · 계산과 표시 모집단
+
+Masking/Sampling/Fine 보간기 자체는 이번 diff 밖입니다. 새 직접검사 분류는 편집/선택 대상을 정하며 계산 helper 전체의 새 실측 필터와 동일하지 않습니다. [Native 방식·DESIGN 단위](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L34-L83) [출처 분류](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L397-L430) [표시와 쓰기 분리](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1200-L1235)
+
+---
+
+
+> **이전 2026-12-08 확인 기록 · 문서12.08.0:** master `c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9` · 프로그램 Ver12.7.0 · 비교 `1ae1e0ec14397888be6f3d084c575f7c210c34af` 한 Commit. 12/08 도입 절과 당시 시험 기록은 연혁이며, 맨 위 12.11.1 절이 이번 변경을 설명합니다. 현재 Git에는 Config/Data가 추적되지 않습니다. CSV/JSON 설명은 코드의 외부파일 계약이며 실제 운영 파일 존재·복구·실기 정상 동작의 증거가 아닙니다. 당시 순수 수치 회귀20건은 이번에 재실행하지 않았으며 새 PASS에 합산하지 않습니다. 본 담당의 이번 설비 정식 빌드·장비 실행은0입니다.
+
+## 12/08 도입 · 현재 유지 계약: MASKING 없는 행을 선택하고 부족하면 준비를 막습니다
 
 ![Fine 행 선택과 후속 분기](diagrams/review-02.svg)
 
@@ -15,9 +24,9 @@
 | 실제 대상 | 선택 row의 점 가운데 Use·Head·제외 조건을 소비자에서 다시 필터 | 선택 row 수와 촬영점 수는 다름 |
 | ZeroLine 후속 | IsZeroLineFollowUp이면 BuildUnshiftedFine | 일반 Fine의 mask-free 선택을 강제로 적용하지 않음 |
 
-근거: [선택·부족·행 구성](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L343-L443), [종전 후속 선택](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L269-L281), [표시·실제 대상 필터](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L326-L354), [AUTO 후속 분기·최종 대상](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L252-L285)
+근거: [선택·부족·행 구성](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L343-L443), [종전 후속 선택](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L269-L281), [표시·실제 대상 필터](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L326-L354), [AUTO 후속 분기·최종 대상](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L252-L285)
 
-검증 실패는 Sample preview와 화면 안내, START 전과 확인 후 재검증, 기존 수동 Fine 준비, AUTO 계획의 예외로 전파됩니다. 안내가 보이는 것과 실제 Stage/카메라 시험 통과는 다릅니다. [검증 메시지 계약](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L72-L80), [시작 전 거부](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L25-L35), [확인 후 재검증](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L231-L244), [수동 Fine의 빈 상태](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6474-L6489), [화면 안내](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1275-L1290)
+검증 실패는 Sample preview와 화면 안내, START 전과 확인 후 재검증, 기존 수동 Fine 준비, AUTO 계획의 예외로 전파됩니다. 안내가 보이는 것과 실제 Stage/카메라 시험 통과는 다릅니다. [검증 메시지 계약](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs#L88-L96), [시작 전 거부](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L25-L35), [확인 후 재검증](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L231-L244), [수동 Fine의 빈 상태](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6474-L6489), [화면 안내](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1339-L1354)
 
 ```mermaid
 flowchart LR
@@ -35,8 +44,6 @@ flowchart LR
 
 > **이전 2026-12-04 확인 기록:** master `1ae1e0ec14397888be6f3d084c575f7c210c34af` · 원본 UI Version `2026.12.3.0` · 비교 `20f78e62955134bfb69f97bca39bf93ccfaaa30f`. 표시 캐시와 실제 적용 읽기는 [04장](04_ReviewOffset_적용과_롤백.md), Sample 표시 범위는 [08장](08_ManualInspection_최종보정_연결.md)을 따릅니다. 이전 날짜의 설명은 검토 연혁으로 보존합니다.
 
-> 최신 원본 기준: **2026-12-08 · master Ver12.7.0 · `c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9`**. 아래 수동 소스 추적과 자동 구문 설명을 구분합니다.
-
 ![오프라인 흐름 그림](diagrams/review-02.svg)
 
 
@@ -48,7 +55,7 @@ flowchart LR
 
 ## 1. 서로 다른 세 가지 문제
 
-**Masking 판정**은 어느 설계 Shot이 사용 금지 영역과 겹치는지 정하는 문제입니다. **Sampling**은 사용 가능한 Shot 중 어느 줄·점을 검사할지 고르는 문제입니다. **IOF 준비**는 선택된 순서의 위치를 Stage에 넘겨 Trigger 동작을 준비하는 문제입니다. 세 기능의 입력과 출력이 다르므로 “Masking 반영됨”이라는 한 문장만으로 실제 경로가 마스크를 물리적으로 지나지 않는다고 판단하면 안 됩니다. [CShotCoordinatePlanBuilder.cs:876–933](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L876-L933) [CReviewRulePlanBuilder.cs:343–443](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L343-L443) [CStageReviewSequences.cs:752–812](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStageReviewSequences.cs#L752-L812)
+**Masking 판정**은 어느 설계 Shot이 사용 금지 영역과 겹치는지 정하는 문제입니다. **Sampling**은 사용 가능한 Shot 중 어느 줄·점을 검사할지 고르는 문제입니다. **IOF 준비**는 선택된 순서의 위치를 Stage에 넘겨 Trigger 동작을 준비하는 문제입니다. 세 기능의 입력과 출력이 다르므로 “Masking 반영됨”이라는 한 문장만으로 실제 경로가 마스크를 물리적으로 지나지 않는다고 판단하면 안 됩니다. [CShotCoordinatePlanBuilder.cs:876–933](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L876-L933) [CReviewRulePlanBuilder.cs:343–443](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L343-L443) [CStageReviewSequences.cs:752–812](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStageReviewSequences.cs#L752-L812)
 
 ```mermaid
 flowchart TD
@@ -63,9 +70,9 @@ flowchart TD
 
 ## 2. Masking이 참조하는 기준 좌표
 
-`CRecipeShotMaskingPlan.Build`는 모델별 Pixel 크기, ProcessPitch, 분기 수, Masking hole, edge 조건을 준비합니다. 코드 상수는 모델 최대 5종, hole 최대 3개입니다. 그룹 피치와 Beam 피치는 `groupPitch = pixelSize × ProcessPitch`, `beamPitch = groupPitch / splitBeamCount`로 계산합니다. 이 수치는 실제 광학 측정 피치가 아니라 Recipe에서 구성한 footprint입니다. [CShotCoordinatePlanBuilder.cs:811–873](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L811-L873)
+`CRecipeShotMaskingPlan.Build`는 모델별 Pixel 크기, ProcessPitch, 분기 수, Masking hole, edge 조건을 준비합니다. 코드 상수는 모델 최대 5종, hole 최대 3개입니다. 그룹 피치와 Beam 피치는 `groupPitch = pixelSize × ProcessPitch`, `beamPitch = groupPitch / splitBeamCount`로 계산합니다. 이 수치는 실제 광학 측정 피치가 아니라 Recipe에서 구성한 footprint입니다. [CShotCoordinatePlanBuilder.cs:811–873](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L811-L873)
 
-`EvaluateShot`의 핵심은 **설계 좌표 기준 불변성**입니다. Recipe/Default/FirstBeam/Align/Review/Shift의 보정값이나 Head flip을 바꿨다고 동일 Shot의 Masking 결과가 달라지면 안 된다는 주석이 있습니다. local 중심은 `GroupColumn × GroupPitch`, `GroupRow × GroupPitch`입니다. 각 Beam을 작은 사각 footprint로 만들고 hole과의 교차 또는 edge 이탈을 검사합니다. [CShotCoordinatePlanBuilder.cs:876–933](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L876-L933)
+`EvaluateShot`의 핵심은 **설계 좌표 기준 불변성**입니다. Recipe/Default/FirstBeam/Align/Review/Shift의 보정값이나 Head flip을 바꿨다고 동일 Shot의 Masking 결과가 달라지면 안 된다는 주석이 있습니다. local 중심은 `GroupColumn × GroupPitch`, `GroupRow × GroupPitch`입니다. 각 Beam을 작은 사각 footprint로 만들고 hole과의 교차 또는 edge 이탈을 검사합니다. [CShotCoordinatePlanBuilder.cs:876–933](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L876-L933)
 
 | 입력 | 실제 사용 목적 | 혼동하면 안 되는 것 |
 |---|---|---|
@@ -75,23 +82,23 @@ flowchart TD
 | `CHESS` / `CHESS_TYPE` | 그룹 row/column의 주기적인 사용 여부 | Masking hole과는 별도 제외 이유다. |
 | `BeamNumbers` | 마스크와 겹친 Beam 번호 목록 | 이번 Review에서 고른 Beam11 하나만의 결과가 아니다. |
 
-필드의 계산 근거는 모델 구성과 Beam 루프, CHESS 판정입니다. [CShotCoordinatePlanBuilder.cs:836–873](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L836-L873) [CShotCoordinatePlanBuilder.cs:904–970](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L904-L970)
+필드의 계산 근거는 모델 구성과 Beam 루프, CHESS 판정입니다. [CShotCoordinatePlanBuilder.cs:836–873](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L836-L873) [CShotCoordinatePlanBuilder.cs:904–970](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L904-L970)
 
 ## 3. 한 Beam이라도 겹치면 Shot 사용은 어떻게 되는가
 
-`ST_RECIPE_SHOT_MASKING_RESULT.IsMasked`는 `BeamNumbers.Count > 0`이고, `ShouldSkipLaser`는 `IsMasked || IsChessSkipped`입니다. AUTO Review 계획은 이 값이 참인 Shot을 사용하지 않습니다. 따라서 현재 이 경로의 Review 제외 기준은 “검사 Beam11의 중심만 hole 밖이면 허용”이 아니라 **Shot footprint 평가 결과 전체**입니다. [CShotCoordinatePlanBuilder.cs:790–808](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L790-L808) [CAutoFineReviewCoordinator.cs:230–285](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L230-L285)
+`ST_RECIPE_SHOT_MASKING_RESULT.IsMasked`는 `BeamNumbers.Count > 0`이고, `ShouldSkipLaser`는 `IsMasked || IsChessSkipped`입니다. AUTO Review 계획은 이 값이 참인 Shot을 사용하지 않습니다. 따라서 현재 이 경로의 Review 제외 기준은 “검사 Beam11의 중심만 hole 밖이면 허용”이 아니라 **Shot footprint 평가 결과 전체**입니다. [CShotCoordinatePlanBuilder.cs:790–808](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L790-L808) [CAutoFineReviewCoordinator.cs:230–285](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L230-L285)
 
-**검토 포인트:** HIAA/Round라는 현장 용어 자체가 임의 원형 path solver를 뜻하지 않습니다. 현재 검토한 evaluator는 모델 hole 사각형과 edge 구성을 이용합니다. 현장에 필요한 곡선 경계가 해당 Recipe 표현으로 충분한지, 실제 Masking 도형이 어떤 키로 전달되는지는 별도 설계 확인이 필요합니다. 원·곡선 장애물을 정확히 따라 피해가는 알고리즘이 구현되었다고 확대 설명하지 않습니다. [CShotCoordinatePlanBuilder.cs:951–997](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L951-L997)
+**검토 포인트:** HIAA/Round라는 현장 용어 자체가 임의 원형 path solver를 뜻하지 않습니다. 현재 검토한 evaluator는 모델 hole 사각형과 edge 구성을 이용합니다. 현장에 필요한 곡선 경계가 해당 Recipe 표현으로 충분한지, 실제 Masking 도형이 어떤 키로 전달되는지는 별도 설계 확인이 필요합니다. 원·곡선 장애물을 정확히 따라 피해가는 알고리즘이 구현되었다고 확대 설명하지 않습니다. [CShotCoordinatePlanBuilder.cs:951–997](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L951-L997)
 
-잘못된 hole 크기나 유한하지 않은 값은 `BuildModel`에서 건너뛰는 분기가 있습니다. 데이터 오입력으로 의도한 마스크가 사라지는 상황을 잡으려면 UI 또는 Recipe 검증에서 별도 오류 표시가 필요한지 검토해야 합니다. “무시됨”은 “안전하게 전부 차단됨”과 다릅니다. [CShotCoordinatePlanBuilder.cs:951–970](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L951-L970)
+잘못된 hole 크기나 유한하지 않은 값은 `BuildModel`에서 건너뛰는 분기가 있습니다. 데이터 오입력으로 의도한 마스크가 사라지는 상황을 잡으려면 UI 또는 Recipe 검증에서 별도 오류 표시가 필요한지 검토해야 합니다. “무시됨”은 “안전하게 전부 차단됨”과 다릅니다. [CShotCoordinatePlanBuilder.cs:951–970](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L951-L970)
 
 ## 4. FINE 줄 선택의 실제 단위
 
-`BuildFineFromCellSource`를 설명했던 이전 기록은 현재 BuildFine/EnumerateFineCells 경로로 대체합니다. 일반 Fine은 행 전체의 MASKING 없음과 유효 실행점 존재를 확인하고, 요청1..7개의 서로 다른 깨끗한 행을 고릅니다. 부족한 Cell에 Head 할당점이 있으면 빈 계획과 ValidationMessage를 반환합니다. 실제 실행점은 소비자가 Use/Head/제외 조건으로 다시 거릅니다. 이는 점 선택의 정책이며 임의 곡선을 따라 이동 경로를 우회하는 기능은 아닙니다. [현재 선택 원문](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L343-L443).
+`BuildFineFromCellSource`를 설명했던 이전 기록은 현재 BuildFine/EnumerateFineCells 경로로 대체합니다. 일반 Fine은 행 전체의 MASKING 없음과 유효 실행점 존재를 확인하고, 요청1..7개의 서로 다른 깨끗한 행을 고릅니다. 부족한 Cell에 Head 할당점이 있으면 빈 계획과 ValidationMessage를 반환합니다. 실제 실행점은 소비자가 Use/Head/제외 조건으로 다시 거릅니다. 이는 점 선택의 정책이며 임의 곡선을 따라 이동 경로를 우회하는 기능은 아닙니다. [현재 선택 원문](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L343-L443).
 
 ## 5. IOF에 보내는 위치는 Vision의 1001 식별자와 다르다
 
-`CStageReviewSequences.PrepareIof`의 입력은 **순서가 있는 `ST_STAGE_IOF_POINT` 목록**입니다. 빈 배열, 비유한 X/Y, 일반 IOF 500점 초과를 거부합니다. zero-line은 점 수가 2 또는 4여야 합니다. Review X 전용 motion owner가 IOF buffer를 쓰는 것도 금지합니다. [CStageReviewSequences.cs:752–770](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStageReviewSequences.cs#L752-L770)
+`CStageReviewSequences.PrepareIof`의 입력은 **순서가 있는 `ST_STAGE_IOF_POINT` 목록**입니다. 빈 배열, 비유한 X/Y, 일반 IOF 500점 초과를 거부합니다. zero-line은 점 수가 2 또는 4여야 합니다. Review X 전용 motion owner가 IOF buffer를 쓰는 것도 금지합니다. [CStageReviewSequences.cs:752–770](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStageReviewSequences.cs#L752-L770)
 
 | 준비 단계 | 코드가 하는 일 | 왜 필요한가 |
 |---|---|---|
@@ -102,13 +109,13 @@ flowchart TD
 | readback | 기록 값과 읽은 값의 오차가 `0.000051`보다 크면 실패 | 쓰기 함수 호출 성공과 실제 데이터 확인을 구분한다. |
 | Start 요청 | 동결한 계획을 소유 상태로 보관하고 요청·완료 wait | 그 시도의 순서와 데이터가 끝까지 같은지 보장한다. |
 
-표의 논리 이름과 검증 수치는 소스의 현재 구현 기준입니다. 실제 현장 주소는 해당 버전의 MELSEC map과 장비 사양을 같이 확인해야 합니다. 소스 주석에는 요청 `W8238`, 완료 `WC13C`, ACK `W823A`가 나오지만 주소 고정 사실을 모든 설비에 일반화하지 않습니다. [CStageReviewSequences.cs:763–812](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStageReviewSequences.cs#L763-L812)
+표의 논리 이름과 검증 수치는 소스의 현재 구현 기준입니다. 실제 현장 주소는 해당 버전의 MELSEC map과 장비 사양을 같이 확인해야 합니다. 소스 주석에는 요청 `W8238`, 완료 `WC13C`, ACK `W823A`가 나오지만 주소 고정 사실을 모든 설비에 일반화하지 않습니다. [CStageReviewSequences.cs:763–812](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStageReviewSequences.cs#L763-L812)
 
 ## 6. 재시도 때 배열과 결과를 맞추는 방법
 
-Fine flying은 시도마다 새 `triggerBuffer`를 만듭니다. 해당 배열로 IOF를 준비하고, 같은 순서로 `FLYING_READY`를 전송한 뒤 끝점으로 이동합니다. `FLYING_MOVE_DONE`의 count mismatch가 발생하면 허용된 조건에서 순서를 뒤집어 재시도합니다. 이때 실패 시도의 `1003`을 요청하지 않는 분기가 있습니다. [CReviewManager.cs:2858–2909](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L2858-L2909)
+Fine flying은 시도마다 새 `triggerBuffer`를 만듭니다. 해당 배열로 IOF를 준비하고, 같은 순서로 `FLYING_READY`를 전송한 뒤 끝점으로 이동합니다. `FLYING_MOVE_DONE`의 count mismatch가 발생하면 허용된 조건에서 순서를 뒤집어 재시도합니다. 이때 실패 시도의 `1003`을 요청하지 않는 분기가 있습니다. [CReviewManager.cs:2858–2909](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewManager.cs#L2858-L2909)
 
-수신 결과 개수는 그 시도의 frozen buffer 개수와 일치해야 합니다. 측정 결과를 현재 화면 정렬이나 Recipe 전체 목록에 순서대로 붙이면 재시도 후 다른 Shot에 오차를 넣을 수 있습니다. 저장 전에는 coordinator가 식별자 집합을 다시 검증합니다. [CReviewManager.cs:2912–2943](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L2912-L2943) [CAutoFineReviewCoordinator.cs:173–200](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L173-L200)
+수신 결과 개수는 그 시도의 frozen buffer 개수와 일치해야 합니다. 측정 결과를 현재 화면 정렬이나 Recipe 전체 목록에 순서대로 붙이면 재시도 후 다른 Shot에 오차를 넣을 수 있습니다. 저장 전에는 coordinator가 식별자 집합을 다시 검증합니다. [CReviewManager.cs:2912–2943](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewManager.cs#L2912-L2943) [CAutoFineReviewCoordinator.cs:173–200](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L173-L200)
 
 ## 7. 원하는 개선사항을 검증 가능한 요구로 바꾸기
 
@@ -133,7 +140,7 @@ Fine flying은 시도마다 새 `triggerBuffer`를 만듭니다. 해당 배열�
 
 ## 9. 새 ONE LINE과 기존 FINE Sampling의 경계
 
-ONE LINE은 사용자가 Shot 하나를 골라 **Glass 설계 Y가 같은 실행 가능한 줄**을 선택하는 기능입니다. FINE은 Cell별로 여러 row를 샘플링하고 같은 열의 보정값을 계산하기 위한 기능입니다. 화면에서 둘 다 줄처럼 보여도 선택 기준과 결과 소비자가 다릅니다. CreateIofLines의 줄 허용차는 0.001 mm이며 줄의 시작 기준 Y와 비교해 묶습니다. 인접 두 점만의 차이가 작은지를 계속 이어 붙이는 방식으로 해석하면 안 됩니다. [CReviewManager.cs:28–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L28-L34) [CReviewManager.cs:215–250](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L215-L250) [CReviewManager.cs:2212–2230](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L2212-L2230)
+ONE LINE은 사용자가 Shot 하나를 골라 **Glass 설계 Y가 같은 실행 가능한 줄**을 선택하는 기능입니다. FINE은 Cell별로 여러 row를 샘플링하고 같은 열의 보정값을 계산하기 위한 기능입니다. 화면에서 둘 다 줄처럼 보여도 선택 기준과 결과 소비자가 다릅니다. CreateIofLines의 줄 허용차는 0.001 mm이며 줄의 시작 기준 Y와 비교해 묶습니다. 인접 두 점만의 차이가 작은지를 계속 이어 붙이는 방식으로 해석하면 안 됩니다. [CReviewManager.cs:28–34](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewManager.cs#L28-L34) [CReviewManager.cs:215–250](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewManager.cs#L215-L250) [CReviewManager.cs:2212–2230](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewManager.cs#L2212-L2230)
 
 | 확인할 상황 | ONE LINE의 코드 경계 | 검증할 관찰값 |
 |---|---|---|
@@ -143,13 +150,13 @@ ONE LINE은 사용자가 Shot 하나를 골라 **Glass 설계 Y가 같은 실행
 | Mask 영역 위를 Stage가 지나감 | 검사점 제외와 이동선분은 다른 문제 | 실제 시작/끝·가감속·Trigger window를 별도 검증 |
 | ONE LINE을 FINE 결과로 취급 | ResultType=ONE_LINE, DIRECT_LINE으로 동일Shot OK만 누적 | FINE 보간과 구분하고 ONE_LINE 직접 적용을 확인 |
 
-설계 Masking 판정 함수는 유지되지만 현재 Fine row 선택은 위12/08 절의 mask-free 조건·부족 거부로 바뀌었습니다. 수동 ONE LINE의 기존 IOF 줄 묶음 재사용은 11.13.0에도 있던 기능이며 이번에도 유지합니다. 따라서 “Masking 형상을 피해 Stage 경로까지 자동 우회”하는 기능으로 확대하지 않습니다. 가려진 행을 피할 깨끗한 행이 부족하면 요청 개수를 줄이는 대신 준비를 거부합니다. [CMenuReview.cs:1437–1471](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.cs#L1437-L1471) [CMenuCorrection.ReviewData.Offset.cs:288–297](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L288-L297)
+설계 Masking 판정 함수는 유지되지만 현재 Fine row 선택은 위12/08 절의 mask-free 조건·부족 거부로 바뀌었습니다. 수동 ONE LINE의 기존 IOF 줄 묶음 재사용은 11.13.0에도 있던 기능이며 이번에도 유지합니다. 따라서 “Masking 형상을 피해 Stage 경로까지 자동 우회”하는 기능으로 확대하지 않습니다. 가려진 행을 피할 깨끗한 행이 부족하면 요청 개수를 줄이는 대신 준비를 거부합니다. [CMenuReview.cs:1437–1471](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.cs#L1437-L1471) [CMenuCorrection.ReviewData.Offset.cs:288–297](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L288-L297)
 
 ## 10. 11.17 검토 연혁과12/08의 행 선택 정정
 
-11.17에서는 표시 변경을 검토했습니다. 이번12/08은 RulePlanBuilder의 Fine 선택이 실제로 바뀌었으며 Stage/Shot 마스크 수식과 IOF 물리 경로는 별도입니다. ShotMap의 빨간 X는 제외 상태를 더 명확하게 그리는 **표시 변경**입니다. 물리 경로 우회 완료를 뜻하지 않습니다. [CReviewShotMapControl.cs:262–302](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CReviewShotMapControl.cs#L262-L302)
+11.17에서는 표시 변경을 검토했습니다. 이번12/08은 RulePlanBuilder의 Fine 선택이 실제로 바뀌었으며 Stage/Shot 마스크 수식과 IOF 물리 경로는 별도입니다. ShotMap의 빨간 X는 제외 상태를 더 명확하게 그리는 **표시 변경**입니다. 물리 경로 우회 완료를 뜻하지 않습니다. [CReviewShotMapControl.cs:262–302](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CReviewShotMapControl.cs#L262-L302)
 
-이전에는 기하학 행을 먼저 고른 뒤 제외점을 제거했습니다. 현재 일반 Fine은 행 안에 MASKING이 한 점이라도 있으면 다른 깨끗한 행을 선택하며, 그 행이 요청 수보다 적으면 검증 실패로 중단합니다. CHESS 제외점이 일부 있더라도 실행점이 남은 행은 후보가 될 수 있습니다. 행 선택과 실제 촬영점 수를 함께 확인합니다. [현재 선택 조건](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L353-L378).
+이전에는 기하학 행을 먼저 고른 뒤 제외점을 제거했습니다. 현재 일반 Fine은 행 안에 MASKING이 한 점이라도 있으면 다른 깨끗한 행을 선택하며, 그 행이 요청 수보다 적으면 검증 실패로 중단합니다. CHESS 제외점이 일부 있더라도 실행점이 남은 행은 후보가 될 수 있습니다. 행 선택과 실제 촬영점 수를 함께 확인합니다. [현재 선택 조건](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L353-L378).
 
 | 조건 | 확인 결과 | 해석 |
 |---|---|---|
@@ -163,8 +170,8 @@ ONE LINE은 사용자가 Shot 하나를 골라 **Glass 설계 Y가 같은 실행
 
 ## 13. ONE LINE 보정 추가와 여전히 남는 Masking 경계
 
-이전021은 ONE LINE을 `DIRECT_LINE`으로 구분했습니다. 현행20f는 SELECT/ONE_SHOT/ONE_LINE을 `DIRECT_SELECT`로 묶어 같은 Shot의 OK 오차만 직접 누적합니다. 전체 Cell이나 주변 라인으로 자동 보간하는 동작이 아닙니다. 이 ResultData Offset 적용 분기에는 BEAM_INSPECTION이 없으므로 해당 파일 형식을 여기서 직접 보정하는 것은 지원하지 않습니다. 새 Manual Inspection의 별도 측정/보정 흐름과는 구분합니다. [CMenuCorrection.ReviewData.Offset.cs:288–297](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L288-L297) [CMenuCorrection.ReviewData.Offset.cs:523–539](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L523-L539) [CMenuCorrection.ReviewData.cs:90–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs#L90-L98)
+이전021은 ONE LINE을 `DIRECT_LINE`으로 구분했습니다. 현행20f는 SELECT/ONE_SHOT/ONE_LINE을 `DIRECT_SELECT`로 묶어 같은 Shot의 OK 오차만 직접 누적합니다. 전체 Cell이나 주변 라인으로 자동 보간하는 동작이 아닙니다. 이 ResultData Offset 적용 분기에는 BEAM_INSPECTION이 없으므로 해당 파일 형식을 여기서 직접 보정하는 것은 지원하지 않습니다. 새 Manual Inspection의 별도 측정/보정 흐름과는 구분합니다. [CMenuCorrection.ReviewData.Offset.cs:288–297](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L288-L297) [CMenuCorrection.ReviewData.Offset.cs:523–539](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L523-L539) [CMenuCorrection.ReviewData.cs:90–98](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs#L90-L98)
 
-Fine의 줄 선정은 이번12/08에서 바뀌었습니다. 마스크 없는 행을 확보하는 조건은 일반 Fine에 적용하고 ZeroLine 후속은 명시 flag로 기존 선택을 사용합니다. 마스크 evaluator/물리 IOF 우회와는 별도이며 실제 촬영점 수·동일Y·회전 조건을 따로 검증합니다. [일반/후속 분기](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L4-L18).
+Fine의 줄 선정은 이번12/08에서 바뀌었습니다. 마스크 없는 행을 확보하는 조건은 일반 Fine에 적용하고 ZeroLine 후속은 명시 flag로 기존 선택을 사용합니다. 마스크 evaluator/물리 IOF 우회와는 별도이며 실제 촬영점 수·동일Y·회전 조건을 따로 검증합니다. [일반/후속 분기](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L4-L18).
 
-Stage·Vision 통신 파일의 이번 변경은 주로 보호 주석입니다. 점의 Trigger를 빼는 것과 물리 이동 선분이 HIAA/Round 영역을 우회하는 것은 별개이며, 원본 코드에 우회 경로가 새로 생긴 것으로 설명하지 않습니다. 취소·Count 불일치·Trigger 누락·역방향 재시도는 실제 Peer와의 연동 시험이 남습니다. [CReviewManager.cs:1978–2000](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CReviewManager.cs#L1978-L2000) [CStageReviewSequences.cs:752–776](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStageReviewSequences.cs#L752-L776)
+Stage·Vision 통신 파일의 이번 변경은 주로 보호 주석입니다. 점의 Trigger를 빼는 것과 물리 이동 선분이 HIAA/Round 영역을 우회하는 것은 별개이며, 원본 코드에 우회 경로가 새로 생긴 것으로 설명하지 않습니다. 취소·Count 불일치·Trigger 누락·역방향 재시도는 실제 Peer와의 연동 시험이 남습니다. [CReviewManager.cs:1978–2000](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewManager.cs#L1978-L2000) [CStageReviewSequences.cs:752–776](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStageReviewSequences.cs#L752-L776)

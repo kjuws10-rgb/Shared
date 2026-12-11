@@ -1,11 +1,11 @@
-# A3 LD Code Ref · source c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+# A3 LD Code Ref · source 9864b096b93ac57652014d5b64393d6f3bd50097
 
 구문 근거와 해설을 실행 지시로 취급하지 않습니다. 실제 source path/Commit/SHA/단위를 재확인하세요. `L번호 |`는 원본 행 번호이며 행 끝의 `⟦EOL⟧`은 원문 밖의 경계표시입니다.
 
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-side-panels-results.json
 source_sha256: 6fa6c331d3fb5388020dfbf61b05fff032df5e0062437c7a2242c4f68ed4a472
 source_lines: 73–108
@@ -53,7 +53,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-side-panels-results.json
 source_sha256: 6fa6c331d3fb5388020dfbf61b05fff032df5e0062437c7a2242c4f68ed4a472
 source_lines: 109–144
@@ -101,7 +101,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-side-panels-results.json
 source_sha256: 6fa6c331d3fb5388020dfbf61b05fff032df5e0062437c7a2242c4f68ed4a472
 source_lines: 145–180
@@ -149,7 +149,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-side-panels-results.json
 source_sha256: 6fa6c331d3fb5388020dfbf61b05fff032df5e0062437c7a2242c4f68ed4a472
 source_lines: 181–216
@@ -197,7 +197,7 @@ L216 |     { ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-side-panels-results.json
 source_sha256: 6fa6c331d3fb5388020dfbf61b05fff032df5e0062437c7a2242c4f68ed4a472
 source_lines: 217–252
@@ -245,7 +245,7 @@ L252 |       "name": "side_panels_scatter_axis_controls_remain_reachable_dpi125"
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-side-panels-results.json
 source_sha256: 6fa6c331d3fb5388020dfbf61b05fff032df5e0062437c7a2242c4f68ed4a472
 source_lines: 253–288
@@ -293,7 +293,7 @@ L288 |       "passed": true, ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-side-panels-results.json
 source_sha256: 6fa6c331d3fb5388020dfbf61b05fff032df5e0062437c7a2242c4f68ed4a472
 source_lines: 289–324
@@ -341,7 +341,7 @@ L324 |       "details": null ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-side-panels-results.json
 source_sha256: 6fa6c331d3fb5388020dfbf61b05fff032df5e0062437c7a2242c4f68ed4a472
 source_lines: 325–360
@@ -389,7 +389,7 @@ L360 |     }, ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-side-panels-results.json
 source_sha256: 6fa6c331d3fb5388020dfbf61b05fff032df5e0062437c7a2242c4f68ed4a472
 source_lines: 361–396
@@ -437,7 +437,7 @@ L396 |     { ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-side-panels-results.json
 source_sha256: 6fa6c331d3fb5388020dfbf61b05fff032df5e0062437c7a2242c4f68ed4a472
 source_lines: 397–432
@@ -485,7 +485,7 @@ L432 |       "name": "side_panels_legacy_correction_expansion_opens_right_correc
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-side-panels-results.json
 source_sha256: 6fa6c331d3fb5388020dfbf61b05fff032df5e0062437c7a2242c4f68ed4a472
 source_lines: 433–468
@@ -533,7 +533,7 @@ L468 |       "passed": true, ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-side-panels-results.json
 source_sha256: 6fa6c331d3fb5388020dfbf61b05fff032df5e0062437c7a2242c4f68ed4a472
 source_lines: 469–504
@@ -581,7 +581,7 @@ L504 |       "kind": "side-layout", ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-side-panels-results.json
 source_sha256: 6fa6c331d3fb5388020dfbf61b05fff032df5e0062437c7a2242c4f68ed4a472
 source_lines: 505–540
@@ -629,7 +629,7 @@ L540 | } ⟦EOL⟧
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-summary.json
 source_sha256: ec2725ab691fe2c50271bb41c6554e6ffceda9c278ac1a13d3c3741a550a90db
 source_lines: 1–36
@@ -677,7 +677,7 @@ L36 |     "Drilling.UI/Views/CManualInspectionUiContract.cs": "94c07c0d7faed6504
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-summary.json
 source_sha256: ec2725ab691fe2c50271bb41c6554e6ffceda9c278ac1a13d3c3741a550a90db
 source_lines: 37–72
@@ -725,7 +725,7 @@ L72 |       "mode": "cell-overview", ⟦EOL⟧
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-summary.json
 source_sha256: ec2725ab691fe2c50271bb41c6554e6ffceda9c278ac1a13d3c3741a550a90db
 source_lines: 73–108
@@ -773,7 +773,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-summary.json
 source_sha256: ec2725ab691fe2c50271bb41c6554e6ffceda9c278ac1a13d3c3741a550a90db
 source_lines: 109–144
@@ -821,7 +821,7 @@ L144 |       "count": 48, ⟦EOL⟧
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-summary.json
 source_sha256: ec2725ab691fe2c50271bb41c6554e6ffceda9c278ac1a13d3c3741a550a90db
 source_lines: 145–180
@@ -869,7 +869,7 @@ L180 |       "path": "validation/11.24.8/ui-visual-usability-results.json", ⟦E
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-summary.json
 source_sha256: ec2725ab691fe2c50271bb41c6554e6ffceda9c278ac1a13d3c3741a550a90db
 source_lines: 181–201
@@ -902,7 +902,7 @@ L201 | } ⟦EOL⟧
 ## ui-sync-levels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-sync-levels-results.json
 source_sha256: 4ab280e0f9f412eb7e0f495abb759f908e57fe7f0c8ff9280a10e6e19d761ffa
 source_lines: 1–36
@@ -950,7 +950,7 @@ L36 |       "details": null ⟦EOL⟧
 ## ui-sync-levels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-sync-levels-results.json
 source_sha256: 4ab280e0f9f412eb7e0f495abb759f908e57fe7f0c8ff9280a10e6e19d761ffa
 source_lines: 37–72
@@ -998,7 +998,7 @@ L72 |     }, ⟦EOL⟧
 ## ui-sync-levels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-sync-levels-results.json
 source_sha256: 4ab280e0f9f412eb7e0f495abb759f908e57fe7f0c8ff9280a10e6e19d761ffa
 source_lines: 73–108
@@ -1046,7 +1046,7 @@ L108 |     { ⟦EOL⟧
 ## ui-sync-levels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-sync-levels-results.json
 source_sha256: 4ab280e0f9f412eb7e0f495abb759f908e57fe7f0c8ff9280a10e6e19d761ffa
 source_lines: 109–144
@@ -1094,7 +1094,7 @@ L144 |       "name": "retry_description_no_implicit_correction", ⟦EOL⟧
 ## ui-sync-levels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-sync-levels-results.json
 source_sha256: 4ab280e0f9f412eb7e0f495abb759f908e57fe7f0c8ff9280a10e6e19d761ffa
 source_lines: 145–179
@@ -1141,7 +1141,7 @@ L179 | } ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 1–36
@@ -1189,7 +1189,7 @@ L36 |       "details": null ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 37–72
@@ -1237,7 +1237,7 @@ L72 |         "examined": 15 ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 73–108
@@ -1285,7 +1285,7 @@ L108 |       "details": null ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 109–144
@@ -1333,7 +1333,7 @@ L144 |     }, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 145–180
@@ -1381,7 +1381,7 @@ L180 |     { ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 181–216
@@ -1429,7 +1429,7 @@ L216 |       "name": "visual_progress_only_snapshot_preserves_selection_without_
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 217–252
@@ -1477,7 +1477,7 @@ L252 |       "passed": true, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 253–288
@@ -1525,7 +1525,7 @@ L288 |       "details": null ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 289–324
@@ -1573,7 +1573,7 @@ L324 |     { ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 325–360
@@ -1621,7 +1621,7 @@ L360 |       "passed": true, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 361–396
@@ -1669,7 +1669,7 @@ L396 |     }, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 397–432
@@ -1717,7 +1717,7 @@ L432 |         "inspectorScroll": 0, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 433–468
@@ -1765,7 +1765,7 @@ L468 |       } ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 469–504
@@ -1813,7 +1813,7 @@ L504 |     { ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 505–540
@@ -1861,7 +1861,7 @@ L540 |       "name": "visual_preview_scenes_never_dispatch_controller_work", ⟦
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 541–576
@@ -1909,7 +1909,7 @@ L576 |       "theme": "Light", ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 577–612
@@ -1957,7 +1957,7 @@ L612 |       "ActualWidth": 920.8000000000001, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 613–648
@@ -2005,7 +2005,7 @@ L648 |       "mapHeight": 608.24, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json
 source_sha256: 99ca28635c0a88af43f266d80596150e7dee1722755e51be37264a1a05b253ad
 source_lines: 649–669
@@ -2038,7 +2038,7 @@ L669 | } ⟦EOL⟧
 ## .gitattributes
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/.gitattributes
 source_sha256: de257d8942a83ed933e227adb1cd24309617a6565bac0e6eeebd6ef3068b1b74
 source_lines: 1–2
@@ -2052,7 +2052,7 @@ L2 | *.json -text whitespace=cr-at-eol ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 1–36
@@ -2100,7 +2100,7 @@ L36 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 37–72
@@ -2148,7 +2148,7 @@ L72 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 73–108
@@ -2196,7 +2196,7 @@ L108 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 109–144
@@ -2244,7 +2244,7 @@ L144 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 145–180
@@ -2292,7 +2292,7 @@ L180 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 181–216
@@ -2340,7 +2340,7 @@ L216 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 217–252
@@ -2388,7 +2388,7 @@ L252 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 253–288
@@ -2436,7 +2436,7 @@ L288 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 289–324
@@ -2484,7 +2484,7 @@ L324 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 325–360
@@ -2532,7 +2532,7 @@ L360 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 361–396
@@ -2580,7 +2580,7 @@ L396 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 397–432
@@ -2628,7 +2628,7 @@ L432 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 433–468
@@ -2676,7 +2676,7 @@ L468 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 469–504
@@ -2724,7 +2724,7 @@ L504 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 505–540
@@ -2772,7 +2772,7 @@ L540 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 541–576
@@ -2820,7 +2820,7 @@ L576 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 577–612
@@ -2868,7 +2868,7 @@ L612 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 613–648
@@ -2916,7 +2916,7 @@ L648 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 649–684
@@ -2964,7 +2964,7 @@ L684 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 685–720
@@ -3012,7 +3012,7 @@ L720 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 721–756
@@ -3060,7 +3060,7 @@ L756 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/backend-read.json
 source_sha256: 67876e4d78235cd9c978afa51aa00f4f783bce91513523501d4670f8d784993e
 source_lines: 757–774
@@ -3090,7 +3090,7 @@ L774 | } ⟦EOL⟧
 ## baseline-compile-documents.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-compile-documents.json
 source_sha256: fa0311c260bf4fb984aa24b556ffdf3683b7ed6e5a51cf364fc5af2b60ac2eb0
 source_lines: 1–36
@@ -3138,7 +3138,7 @@ L36 |     "sha256": "422f30502a1d904f47df7a864d87f98527217f30a9359f82f75962303a6
 ## baseline-compile-documents.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-compile-documents.json
 source_sha256: fa0311c260bf4fb984aa24b556ffdf3683b7ed6e5a51cf364fc5af2b60ac2eb0
 source_lines: 37–50
@@ -3164,7 +3164,7 @@ L50 | ] ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1–36
@@ -3212,7 +3212,7 @@ L36 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 37–72
@@ -3260,7 +3260,7 @@ L72 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 73–108
@@ -3308,7 +3308,7 @@ L108 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 109–144
@@ -3356,7 +3356,7 @@ L144 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 145–180
@@ -3404,7 +3404,7 @@ L180 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 181–216
@@ -3452,7 +3452,7 @@ L216 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 217–252
@@ -3500,7 +3500,7 @@ L252 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 253–288
@@ -3548,7 +3548,7 @@ L288 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 289–324
@@ -3596,7 +3596,7 @@ L324 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 325–360
@@ -3644,7 +3644,7 @@ L360 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 361–396
@@ -3692,7 +3692,7 @@ L396 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 397–432
@@ -3740,7 +3740,7 @@ L432 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 433–468
@@ -3788,7 +3788,7 @@ L468 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 469–504
@@ -3836,7 +3836,7 @@ L504 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 505–540
@@ -3884,7 +3884,7 @@ L540 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 541–576
@@ -3932,7 +3932,7 @@ L576 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 577–612
@@ -3980,7 +3980,7 @@ L612 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 613–648
@@ -4028,7 +4028,7 @@ L648 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 649–684
@@ -4076,7 +4076,7 @@ L684 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 685–720
@@ -4124,7 +4124,7 @@ L720 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 721–756
@@ -4172,7 +4172,7 @@ L756 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 757–792
@@ -4220,7 +4220,7 @@ L792 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 793–828
@@ -4268,7 +4268,7 @@ L828 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 829–864
@@ -4316,7 +4316,7 @@ L864 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 865–900
@@ -4364,7 +4364,7 @@ L900 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 901–936
@@ -4412,7 +4412,7 @@ L936 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 937–972
@@ -4460,7 +4460,7 @@ L972 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 973–1008
@@ -4508,7 +4508,7 @@ L1008 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1009–1044
@@ -4556,7 +4556,7 @@ L1044 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1045–1080
@@ -4604,7 +4604,7 @@ L1080 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1081–1116
@@ -4652,7 +4652,7 @@ L1116 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1117–1152
@@ -4700,7 +4700,7 @@ L1152 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1153–1188
@@ -4748,7 +4748,7 @@ L1188 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1189–1224
@@ -4796,7 +4796,7 @@ L1224 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1225–1260
@@ -4844,7 +4844,7 @@ L1260 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1261–1296
@@ -4892,7 +4892,7 @@ L1296 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1297–1332
@@ -4940,7 +4940,7 @@ L1332 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1333–1368
@@ -4988,7 +4988,7 @@ L1368 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1369–1404
@@ -5036,7 +5036,7 @@ L1404 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1405–1440
@@ -5084,7 +5084,7 @@ L1440 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1441–1476
@@ -5132,7 +5132,7 @@ L1476 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1477–1512
@@ -5180,7 +5180,7 @@ L1512 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1513–1548
@@ -5228,7 +5228,7 @@ L1548 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1549–1584
@@ -5276,7 +5276,7 @@ L1584 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1585–1620
@@ -5324,7 +5324,7 @@ L1620 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1621–1656
@@ -5372,7 +5372,7 @@ L1656 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1657–1692
@@ -5420,7 +5420,7 @@ L1692 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1693–1728
@@ -5468,7 +5468,7 @@ L1728 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1729–1764
@@ -5516,7 +5516,7 @@ L1764 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1765–1800
@@ -5564,7 +5564,7 @@ L1800 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1801–1836
@@ -5612,7 +5612,7 @@ L1836 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1837–1872
@@ -5660,7 +5660,7 @@ L1872 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1873–1908
@@ -5708,7 +5708,7 @@ L1908 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1909–1944
@@ -5756,7 +5756,7 @@ L1944 |     { ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1945–1980
@@ -5804,7 +5804,7 @@ L1980 |   ] ⟦EOL⟧
 ## baseline-source-manifest-root.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json
 source_sha256: 02b8a5c328b7a2f4095677a7cf930e53136a377b961a2233fd291969b1bacbe7
 source_lines: 1981–1981
@@ -5817,7 +5817,7 @@ L1981 | } ⟦EOL⟧
 ## benchmark-baseline-byte-policy.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/benchmark-baseline-byte-policy.json
 source_sha256: 61fc01401583f569039966a2aed674b077c29d721a77904d29983286f2afc9e1
 source_lines: 1–36
@@ -5865,7 +5865,7 @@ L36 |       "hasCrLf": false ⟦EOL⟧
 ## benchmark-baseline-byte-policy.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/benchmark-baseline-byte-policy.json
 source_sha256: 61fc01401583f569039966a2aed674b077c29d721a77904d29983286f2afc9e1
 source_lines: 37–72
@@ -5913,7 +5913,7 @@ L72 |     "path": "baseline-compile-documents.json", ⟦EOL⟧
 ## benchmark-baseline-byte-policy.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/benchmark-baseline-byte-policy.json
 source_sha256: 61fc01401583f569039966a2aed674b077c29d721a77904d29983286f2afc9e1
 source_lines: 73–108
@@ -5961,7 +5961,7 @@ L108 |         "matches": true ⟦EOL⟧
 ## benchmark-baseline-byte-policy.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/benchmark-baseline-byte-policy.json
 source_sha256: 61fc01401583f569039966a2aed674b077c29d721a77904d29983286f2afc9e1
 source_lines: 109–133
@@ -5998,7 +5998,7 @@ L133 | } ⟦EOL⟧
 ## controller-checkpoint-due-after.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-checkpoint-due-after.json
 source_sha256: da1bfa52347de4a736c059aea268d956a5051647fc800e0df2a7da402e297464
 source_lines: 1–36
@@ -6046,7 +6046,7 @@ L36 |         "MaxDispatcherGapMs": 33.3988, ⟦EOL⟧
 ## controller-checkpoint-due-after.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-checkpoint-due-after.json
 source_sha256: da1bfa52347de4a736c059aea268d956a5051647fc800e0df2a7da402e297464
 source_lines: 37–72
@@ -6094,7 +6094,7 @@ L72 |       "backendSaves": 0, ⟦EOL⟧
 ## controller-checkpoint-due-after.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-checkpoint-due-after.json
 source_sha256: da1bfa52347de4a736c059aea268d956a5051647fc800e0df2a7da402e297464
 source_lines: 73–108
@@ -6142,7 +6142,7 @@ L108 |   "process64Bit": true, ⟦EOL⟧
 ## controller-checkpoint-due-after.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-checkpoint-due-after.json
 source_sha256: da1bfa52347de4a736c059aea268d956a5051647fc800e0df2a7da402e297464
 source_lines: 109–116
@@ -6162,7 +6162,7 @@ L116 | } ⟦EOL⟧
 ## controller-checkpoint-due-before.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-checkpoint-due-before.json
 source_sha256: 7ce98953e63a3e3d08c68c670da140de79db30a076189cb0e0f1ed23175d797b
 source_lines: 1–36
@@ -6210,7 +6210,7 @@ L36 |         "MaxDispatcherGapMs": 1215.5788, ⟦EOL⟧
 ## controller-checkpoint-due-before.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-checkpoint-due-before.json
 source_sha256: 7ce98953e63a3e3d08c68c670da140de79db30a076189cb0e0f1ed23175d797b
 source_lines: 37–72
@@ -6258,7 +6258,7 @@ L72 |       "backendSaves": 0, ⟦EOL⟧
 ## controller-checkpoint-due-before.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-checkpoint-due-before.json
 source_sha256: 7ce98953e63a3e3d08c68c670da140de79db30a076189cb0e0f1ed23175d797b
 source_lines: 73–108
@@ -6306,7 +6306,7 @@ L108 |   "process64Bit": true, ⟦EOL⟧
 ## controller-checkpoint-due-before.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-checkpoint-due-before.json
 source_sha256: 7ce98953e63a3e3d08c68c670da140de79db30a076189cb0e0f1ed23175d797b
 source_lines: 109–116
@@ -6326,7 +6326,7 @@ L116 | } ⟦EOL⟧
 ## controller-performance-after.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-after.json
 source_sha256: 0656ea9c5d61d6327f085cbcd520d0eb4f197e23f19817f8a77d8f426dbc3965
 source_lines: 1–36
@@ -6374,7 +6374,7 @@ L36 |       "timing": { ⟦EOL⟧
 ## controller-performance-after.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-after.json
 source_sha256: 0656ea9c5d61d6327f085cbcd520d0eb4f197e23f19817f8a77d8f426dbc3965
 source_lines: 37–72
@@ -6422,7 +6422,7 @@ L72 |       "pointsRebuilt": 1, ⟦EOL⟧
 ## controller-performance-after.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-after.json
 source_sha256: 0656ea9c5d61d6327f085cbcd520d0eb4f197e23f19817f8a77d8f426dbc3965
 source_lines: 73–108
@@ -6470,7 +6470,7 @@ L108 |         "MaxDispatcherQueueDelayMs": 45.9302, ⟦EOL⟧
 ## controller-performance-after.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-after.json
 source_sha256: 0656ea9c5d61d6327f085cbcd520d0eb4f197e23f19817f8a77d8f426dbc3965
 source_lines: 109–144
@@ -6518,7 +6518,7 @@ L144 |       "count": 10000, ⟦EOL⟧
 ## controller-performance-after.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-after.json
 source_sha256: 0656ea9c5d61d6327f085cbcd520d0eb4f197e23f19817f8a77d8f426dbc3965
 source_lines: 145–180
@@ -6566,7 +6566,7 @@ L180 |       }, ⟦EOL⟧
 ## controller-performance-after.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-after.json
 source_sha256: 0656ea9c5d61d6327f085cbcd520d0eb4f197e23f19817f8a77d8f426dbc3965
 source_lines: 181–216
@@ -6614,7 +6614,7 @@ L216 |         "TotalAllocatedBytes": 48147592, ⟦EOL⟧
 ## controller-performance-after.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-after.json
 source_sha256: 0656ea9c5d61d6327f085cbcd520d0eb4f197e23f19817f8a77d8f426dbc3965
 source_lines: 217–252
@@ -6662,7 +6662,7 @@ L252 |     { ⟦EOL⟧
 ## controller-performance-after.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-after.json
 source_sha256: 0656ea9c5d61d6327f085cbcd520d0eb4f197e23f19817f8a77d8f426dbc3965
 source_lines: 253–288
@@ -6710,7 +6710,7 @@ L288 |         "Gen2": 3 ⟦EOL⟧
 ## controller-performance-after.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-after.json
 source_sha256: 0656ea9c5d61d6327f085cbcd520d0eb4f197e23f19817f8a77d8f426dbc3965
 source_lines: 289–324
@@ -6758,7 +6758,7 @@ L324 |         "MaxDispatcherQueueDelayMs": 2.9769, ⟦EOL⟧
 ## controller-performance-after.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-after.json
 source_sha256: 0656ea9c5d61d6327f085cbcd520d0eb4f197e23f19817f8a77d8f426dbc3965
 source_lines: 325–360
@@ -6806,7 +6806,7 @@ L360 |       "passed": true ⟦EOL⟧
 ## controller-performance-after.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-after.json
 source_sha256: 0656ea9c5d61d6327f085cbcd520d0eb4f197e23f19817f8a77d8f426dbc3965
 source_lines: 361–380
@@ -6838,7 +6838,7 @@ L380 | } ⟦EOL⟧
 ## controller-performance-before.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-before.json
 source_sha256: b7c94c81699fe7a5d06e94d19664dcfdfdfda1657fa10be4fc3fc744278a8acf
 source_lines: 1–36
@@ -6886,7 +6886,7 @@ L36 |       "timing": { ⟦EOL⟧
 ## controller-performance-before.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-before.json
 source_sha256: b7c94c81699fe7a5d06e94d19664dcfdfdfda1657fa10be4fc3fc744278a8acf
 source_lines: 37–72
@@ -6934,7 +6934,7 @@ L72 |       "pointsRebuilt": 4, ⟦EOL⟧
 ## controller-performance-before.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-before.json
 source_sha256: b7c94c81699fe7a5d06e94d19664dcfdfdfda1657fa10be4fc3fc744278a8acf
 source_lines: 73–108
@@ -6982,7 +6982,7 @@ L108 |         "MaxDispatcherQueueDelayMs": 195.5025, ⟦EOL⟧
 ## controller-performance-before.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-before.json
 source_sha256: b7c94c81699fe7a5d06e94d19664dcfdfdfda1657fa10be4fc3fc744278a8acf
 source_lines: 109–144
@@ -7030,7 +7030,7 @@ L144 |       "count": 10000, ⟦EOL⟧
 ## controller-performance-before.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-before.json
 source_sha256: b7c94c81699fe7a5d06e94d19664dcfdfdfda1657fa10be4fc3fc744278a8acf
 source_lines: 145–180
@@ -7078,7 +7078,7 @@ L180 |       }, ⟦EOL⟧
 ## controller-performance-before.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-before.json
 source_sha256: b7c94c81699fe7a5d06e94d19664dcfdfdfda1657fa10be4fc3fc744278a8acf
 source_lines: 181–216
@@ -7126,7 +7126,7 @@ L216 |         "TotalAllocatedBytes": 338003664, ⟦EOL⟧
 ## controller-performance-before.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-before.json
 source_sha256: b7c94c81699fe7a5d06e94d19664dcfdfdfda1657fa10be4fc3fc744278a8acf
 source_lines: 217–252
@@ -7174,7 +7174,7 @@ L252 |     { ⟦EOL⟧
 ## controller-performance-before.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-before.json
 source_sha256: b7c94c81699fe7a5d06e94d19664dcfdfdfda1657fa10be4fc3fc744278a8acf
 source_lines: 253–288
@@ -7222,7 +7222,7 @@ L288 |         "Gen2": 2 ⟦EOL⟧
 ## controller-performance-before.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-before.json
 source_sha256: b7c94c81699fe7a5d06e94d19664dcfdfdfda1657fa10be4fc3fc744278a8acf
 source_lines: 289–324
@@ -7270,7 +7270,7 @@ L324 |         "MaxDispatcherQueueDelayMs": 1096.2194, ⟦EOL⟧
 ## controller-performance-before.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-before.json
 source_sha256: b7c94c81699fe7a5d06e94d19664dcfdfdfda1657fa10be4fc3fc744278a8acf
 source_lines: 325–360
@@ -7318,7 +7318,7 @@ L360 |       "passed": true ⟦EOL⟧
 ## controller-performance-before.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-before.json
 source_sha256: b7c94c81699fe7a5d06e94d19664dcfdfdfda1657fa10be4fc3fc744278a8acf
 source_lines: 361–380
@@ -7350,7 +7350,7 @@ L380 | } ⟦EOL⟧
 ## controller-performance-comparison.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-comparison.json
 source_sha256: 2b4a6aadd7a29e08be00ce4ecb4dd1d9c5c8efdee17e0c0027f9e993669b5c56
 source_lines: 1–36
@@ -7398,7 +7398,7 @@ L36 |         "10000": { ⟦EOL⟧
 ## controller-performance-comparison.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-comparison.json
 source_sha256: 2b4a6aadd7a29e08be00ce4ecb4dd1d9c5c8efdee17e0c0027f9e993669b5c56
 source_lines: 37–72
@@ -7446,7 +7446,7 @@ L72 |           "medianAllocatedBytes": 451852424, ⟦EOL⟧
 ## controller-performance-comparison.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-comparison.json
 source_sha256: 2b4a6aadd7a29e08be00ce4ecb4dd1d9c5c8efdee17e0c0027f9e993669b5c56
 source_lines: 73–108
@@ -7494,7 +7494,7 @@ L108 |         "20000": { ⟦EOL⟧
 ## controller-performance-comparison.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-comparison.json
 source_sha256: 2b4a6aadd7a29e08be00ce4ecb4dd1d9c5c8efdee17e0c0027f9e993669b5c56
 source_lines: 109–144
@@ -7542,7 +7542,7 @@ L144 |             1215.6126, ⟦EOL⟧
 ## controller-performance-comparison.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-comparison.json
 source_sha256: 2b4a6aadd7a29e08be00ce4ecb4dd1d9c5c8efdee17e0c0027f9e993669b5c56
 source_lines: 145–180
@@ -7590,7 +7590,7 @@ L180 |     "normalBeforeMedianDispatcherGapMs": 1071.6746, ⟦EOL⟧
 ## controller-performance-comparison.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-performance-comparison.json
 source_sha256: 2b4a6aadd7a29e08be00ce4ecb4dd1d9c5c8efdee17e0c0027f9e993669b5c56
 source_lines: 181–195
@@ -7617,7 +7617,7 @@ L195 | } ⟦EOL⟧
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 1–36
@@ -7665,7 +7665,7 @@ L36 |       "name": "changed_backend_context_prevents_save", ⟦EOL⟧
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 37–72
@@ -7713,7 +7713,7 @@ L72 |       "name": "partial_error_preserves_remaining_and_blocks_old_candidate"
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 73–108
@@ -7761,7 +7761,7 @@ L108 |       "name": "rollback_creates_new_revision_and_restores_base", ⟦EOL�
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 109–144
@@ -7809,7 +7809,7 @@ L144 |       "name": "initial_session_write_failure_releases_operation_and_keeps
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 145–180
@@ -7857,7 +7857,7 @@ L180 |       "name": "cancelled_sync_retries_current_context_without_permanent_r
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 181–216
@@ -7905,7 +7905,7 @@ L216 |       "name": "representative_copy_colors_target_cells_only_after_actual_
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 217–252
@@ -7953,7 +7953,7 @@ L252 |       "name": "file_monitor_observes_whole_result_directory_moves", ⟦EO
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 253–288
@@ -8001,7 +8001,7 @@ L288 |       "name": "final_saved_empty_init_and_real_zero_remain_distinct", ⟦
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 289–324
@@ -8049,7 +8049,7 @@ L324 |       "name": "final_own_save_waits_for_old_inflight_read_then_reloads_co
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 325–360
@@ -8097,7 +8097,7 @@ L360 |       "name": "coverage_export_keeps_original_raw_columns_and_adds_displa
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 361–396
@@ -8145,7 +8145,7 @@ L396 |       "name": "hardening_throwing_changed_subscriber_does_not_leak_comman
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 397–432
@@ -8193,7 +8193,7 @@ L432 |       "name": "hardening_beam_growth_preserves_native_raw_and_shared_offs
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 433–468
@@ -8241,7 +8241,7 @@ L468 |       "name": "file_workspace_reconnects_legacy_source_and_requires_fresh
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 469–504
@@ -8289,7 +8289,7 @@ L504 |       "name": "file_apply_does_not_make_old_native_hole_measurement_fresh
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 505–540
@@ -8337,7 +8337,7 @@ L540 |       "name": "offset_init_pending_blocks_movement_new_measurement_copy_c
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 541–576
@@ -8385,7 +8385,7 @@ L576 |       "name": "reconnect_preserves_and_restores_target_frame_pending_cand
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 577–612
@@ -8433,7 +8433,7 @@ L612 |       "name": "scoped_init_save_failure_preserves_native_baseline_and_dra
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 613–648
@@ -8481,7 +8481,7 @@ L648 |       "name": "refresh_and_existing_file_import_do_not_advance_actual_mea
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 649–684
@@ -8529,7 +8529,7 @@ L684 |       "name": "undo_redo_are_bounded_at_ten_and_never_pass_either_end", �
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 685–720
@@ -8577,7 +8577,7 @@ L720 |       "name": "fresh_model_without_measured_offset_accepts_move_then_meas
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 721–756
@@ -8625,7 +8625,7 @@ L756 |       "name": "draft_recovery_backup_failure_never_overwrites_original_ch
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 757–792
@@ -8673,7 +8673,7 @@ L792 |       "name": "pending_init_save_revalidates_after_limits_change_without_
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 793–828
@@ -8721,7 +8721,7 @@ L828 |       "name": "retry_failed_queue_does_not_force_old_remaining_when_new_p
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 829–864
@@ -8769,7 +8769,7 @@ L864 |       "name": "active_flying_failure_clears_line_then_new_p2p_selection_i
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 865–900
@@ -8817,7 +8817,7 @@ L900 |       "name": "first_load_auto_incomplete_recovery_backs_up_exact_bytes_a
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 901–936
@@ -8865,7 +8865,7 @@ L936 |       "name": "first_load_file_return_after_other_shot_save_keeps_capture
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 937–972
@@ -8913,7 +8913,7 @@ L972 |       "name": "init_recovery_controller_all_init_saves_large_negative_bas
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 973–1008
@@ -8961,7 +8961,7 @@ L1008 |       "name": "startup_preload_reads_resolved_recipe_final_without_guard
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 1009–1044
@@ -9009,7 +9009,7 @@ L1044 |       "name": "operator_ng_raw_is_preserved_while_manual_ok_is_separatel
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 1045–1080
@@ -9057,7 +9057,7 @@ L1080 |       "name": "bulk_final_followup_revision_is_reported_as_superseded_wi
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 1081–1116
@@ -9105,7 +9105,7 @@ L1116 |       "name": "representative_residual_adds_once_to_each_nonzero_target_
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 1117–1152
@@ -9153,7 +9153,7 @@ L1152 |       "name": "manual_legacy_save_endpoints_require_explicit_cell_and_fo
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 1153–1188
@@ -9201,7 +9201,7 @@ L1188 |       "name": "generic_sta_application_and_no_loaded_vendor_assemblies",
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/controller-production.json
 source_sha256: 8b905ae0cc7fe4dbe1ec9b536d120f331a66818ef59c858f83e555125bac377e
 source_lines: 1189–1206
@@ -9231,7 +9231,7 @@ L1206 | } ⟦EOL⟧
 ## core-controller-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-controller-review.json
 source_sha256: 5d0b99597001e8ce66f1f806b035811b0d1ddbf9df0f96b73ea02eba07846ba4
 source_lines: 1–36
@@ -9279,7 +9279,7 @@ L36 |         "failed": 0, ⟦EOL⟧
 ## core-controller-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-controller-review.json
 source_sha256: 5d0b99597001e8ce66f1f806b035811b0d1ddbf9df0f96b73ea02eba07846ba4
 source_lines: 37–72
@@ -9327,7 +9327,7 @@ L72 |           "path": "D:\\CodexWork\\A3_Manual_Inspection_20261120\\repositor
 ## core-controller-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-controller-review.json
 source_sha256: 5d0b99597001e8ce66f1f806b035811b0d1ddbf9df0f96b73ea02eba07846ba4
 source_lines: 73–108
@@ -9375,7 +9375,7 @@ L108 |         "dueAfterMedianDispatcherGapMs": 26.9058, ⟦EOL⟧
 ## core-controller-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-controller-review.json
 source_sha256: 5d0b99597001e8ce66f1f806b035811b0d1ddbf9df0f96b73ea02eba07846ba4
 source_lines: 109–144
@@ -9423,7 +9423,7 @@ L144 |       "priority": "verified", ⟦EOL⟧
 ## core-controller-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-controller-review.json
 source_sha256: 5d0b99597001e8ce66f1f806b035811b0d1ddbf9df0f96b73ea02eba07846ba4
 source_lines: 145–180
@@ -9471,7 +9471,7 @@ L180 |       "kind": "measured_rejected_experiment", ⟦EOL⟧
 ## core-controller-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-controller-review.json
 source_sha256: 5d0b99597001e8ce66f1f806b035811b0d1ddbf9df0f96b73ea02eba07846ba4
 source_lines: 181–216
@@ -9519,7 +9519,7 @@ L216 |       "reportSha256": "6af6eb882a37e534d431db987182c04a6cba4cd6a77fd85a29
 ## core-controller-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-controller-review.json
 source_sha256: 5d0b99597001e8ce66f1f806b035811b0d1ddbf9df0f96b73ea02eba07846ba4
 source_lines: 217–252
@@ -9567,7 +9567,7 @@ L252 |     { ⟦EOL⟧
 ## core-controller-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-controller-review.json
 source_sha256: 5d0b99597001e8ce66f1f806b035811b0d1ddbf9df0f96b73ea02eba07846ba4
 source_lines: 253–288
@@ -9615,7 +9615,7 @@ L288 |       "bytes": 11420 ⟦EOL⟧
 ## core-controller-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-controller-review.json
 source_sha256: 5d0b99597001e8ce66f1f806b035811b0d1ddbf9df0f96b73ea02eba07846ba4
 source_lines: 289–324
@@ -9663,7 +9663,7 @@ L324 |       "bytes": 15757 ⟦EOL⟧
 ## core-controller-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-controller-review.json
 source_sha256: 5d0b99597001e8ce66f1f806b035811b0d1ddbf9df0f96b73ea02eba07846ba4
 source_lines: 325–344
@@ -9695,7 +9695,7 @@ L344 | } ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 1–36
@@ -9743,7 +9743,7 @@ L36 |       "name": "masked_measurement_rejected", ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 37–72
@@ -9791,7 +9791,7 @@ L72 |       "name": "copy_preview_rejects_changed_measurement", ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 73–108
@@ -9839,7 +9839,7 @@ L108 |       "name": "delta_limit_is_inclusive_at_boundary", ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 109–144
@@ -9887,7 +9887,7 @@ L144 |       "name": "apply_updates_unselected_beam_sibling_base", ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 145–180
@@ -9935,7 +9935,7 @@ L180 |       "name": "rollback_write_failure_preserves_current", ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 181–216
@@ -9983,7 +9983,7 @@ L216 |       "name": "move_only_does_not_modify_measurement", ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 217–252
@@ -10031,7 +10031,7 @@ L252 |       "name": "ten_thousand_points_no_implicit_record_limit", ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 253–288
@@ -10079,7 +10079,7 @@ L288 |       "name": "session_proxy_error_original_is_valid_not_invented", ⟦EO
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 289–324
@@ -10127,7 +10127,7 @@ L324 |       "name": "restored_measured_delta_cannot_override_raw_error", ⟦EOL
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 325–360
@@ -10175,7 +10175,7 @@ L360 |       "name": "actual_writer_values_beyond_quantization_tolerance_are_rej
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 361–396
@@ -10223,7 +10223,7 @@ L396 |       "name": "copy_to_different_groups_keeps_same_unconsumed_reference_f
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 397–432
@@ -10271,7 +10271,7 @@ L432 |       "name": "session_keeps_all_consumed_raw_not_only_latest", ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 433–468
@@ -10319,7 +10319,7 @@ L468 |       "name": "offset_init_can_remove_large_legacy_base_but_still_uses_to
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 469–504
@@ -10367,7 +10367,7 @@ L504 |       "name": "offset_replacement_import_still_enforces_delta_limit", ⟦
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 505–540
@@ -10415,7 +10415,7 @@ L540 |       "name": "scoped_init_commit_gray_metadata_propagates_across_head_si
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 541–576
@@ -10463,7 +10463,7 @@ L576 |       "name": "valid_measured_zero_initial_load_is_not_classified_as_expl
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 577–612
@@ -10511,7 +10511,7 @@ L612 |       "name": "legacy_measured_zero_session_without_init_metadata_remains
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 613–648
@@ -10559,7 +10559,7 @@ L648 |       "name": "bulk_consistent_beams_share_one_written_offset", ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 649–684
@@ -10607,7 +10607,7 @@ L684 |       "name": "history_changed_basis_clears_unsaved_residual_and_reserves
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 685–720
@@ -10655,7 +10655,7 @@ L720 |       "name": "history_reserved_write_blocks_other_undo_redo_or_measureme
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 721–756
@@ -10703,7 +10703,7 @@ L756 |       "name": "proxy_reference_is_flattened_and_keeps_frozen_final_after_
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 757–792
@@ -10751,7 +10751,7 @@ L792 |       "name": "saved_measurement_init_undo_redo_keep_authoritative_base_e
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 793–828
@@ -10799,7 +10799,7 @@ L828 |       "name": "retry_session_missing_before_versions_is_rejected_instead_
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 829–864
@@ -10847,7 +10847,7 @@ L864 |       "name": "state_copy_old_and_equal_time_external_sync_cannot_resurre
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 865–900
@@ -10895,7 +10895,7 @@ L900 |       "name": "init_recovery_head_scope_includes_shared_shot_siblings_but
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 901–936
@@ -10943,7 +10943,7 @@ L936 |       "name": "init_recovery_limit_edit_revalidates_current_absolute_draf
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 937–972
@@ -10991,7 +10991,7 @@ L972 |       "name": "operator_consumed_raw_and_repeated_explicit_input_never_re
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 973–1008
@@ -11039,7 +11039,7 @@ L1008 |       "name": "measured_representative_review_final_replaces_nonzero_tar
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 1009–1044
@@ -11087,7 +11087,7 @@ L1044 |       "name": "manual_policy_preserves_valid_accumulation_but_rejects_ol
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 1045–1080
@@ -11135,7 +11135,7 @@ L1080 |       "name": "already_applied_legacy_operator_requires_explicit_reackno
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 1081–1116
@@ -11183,7 +11183,7 @@ L1116 |       "name": "fresh_representative_raw_allows_one_new_increment_after_o
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 1117–1152
@@ -11231,7 +11231,7 @@ L1152 |       "name": "operation_preview_is_local_to_workspace_even_for_identica
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 1153–1188
@@ -11279,7 +11279,7 @@ L1188 |     }, ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/core-results.json
 source_sha256: c7201a3b4546f7d19cd09c1450741bc2a139314b4719226874a5cfa947d4e28f
 source_lines: 1189–1199
@@ -11302,7 +11302,7 @@ L1199 | } ⟦EOL⟧
 ## final-benchmark-inputs.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/final-benchmark-inputs.json
 source_sha256: f91e9c16d328e7be7f6aa9ba34782a2be4bcf6b66b203a8ecd1e6056db9cf5ff
 source_lines: 1–25
@@ -11339,7 +11339,7 @@ L25 | } ⟦EOL⟧
 ## incremental-loop.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/incremental-loop.json
 source_sha256: 7b4e551e3c792b2254f56c42da58ac1debcdfdf0413e000ed5c922734dfdd600
 source_lines: 1–36
@@ -11387,7 +11387,7 @@ L36 |     { ⟦EOL⟧
 ## incremental-loop.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/incremental-loop.json
 source_sha256: 7b4e551e3c792b2254f56c42da58ac1debcdfdf0413e000ed5c922734dfdd600
 source_lines: 37–72
@@ -11435,7 +11435,7 @@ L72 |     { ⟦EOL⟧
 ## incremental-loop.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/incremental-loop.json
 source_sha256: 7b4e551e3c792b2254f56c42da58ac1debcdfdf0413e000ed5c922734dfdd600
 source_lines: 73–97
@@ -11472,7 +11472,7 @@ L97 | } ⟦EOL⟧
 ## legacy-serialization.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/legacy-serialization.json
 source_sha256: 2050efee50c3e3d6135a94b3d3ef1b7934991b660528c38675be15e596769204
 source_lines: 1–36
@@ -11520,7 +11520,7 @@ L36 |       "mode": "proxy", ⟦EOL⟧
 ## legacy-serialization.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/legacy-serialization.json
 source_sha256: 2050efee50c3e3d6135a94b3d3ef1b7934991b660528c38675be15e596769204
 source_lines: 37–72
@@ -11568,7 +11568,7 @@ L72 |       "check": "current base10 plus raw3 becomes13 without adding captured
 ## legacy-serialization.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/legacy-serialization.json
 source_sha256: 2050efee50c3e3d6135a94b3d3ef1b7934991b660528c38675be15e596769204
 source_lines: 73–108
@@ -11616,7 +11616,7 @@ L108 |       "passed": true ⟦EOL⟧
 ## legacy-serialization.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/legacy-serialization.json
 source_sha256: 2050efee50c3e3d6135a94b3d3ef1b7934991b660528c38675be15e596769204
 source_lines: 109–144
@@ -11664,7 +11664,7 @@ L144 |     }, ⟦EOL⟧
 ## legacy-serialization.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/legacy-serialization.json
 source_sha256: 2050efee50c3e3d6135a94b3d3ef1b7934991b660528c38675be15e596769204
 source_lines: 145–180
@@ -11712,7 +11712,7 @@ L180 |     { ⟦EOL⟧
 ## legacy-serialization.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/legacy-serialization.json
 source_sha256: 2050efee50c3e3d6135a94b3d3ef1b7934991b660528c38675be15e596769204
 source_lines: 181–207
@@ -11751,7 +11751,7 @@ L207 | } ⟦EOL⟧
 ## qa-performance-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/qa-performance-review.json
 source_sha256: f775dacf66dc4973e506fd27cc9b0c74fcdf92247971a330ef0307ba31c756bb
 source_lines: 1–36
@@ -11799,7 +11799,7 @@ L36 |       "finding": "Unchanged UiPoint records still caused new outer lists d
 ## qa-performance-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/qa-performance-review.json
 source_sha256: f775dacf66dc4973e506fd27cc9b0c74fcdf92247971a330ef0307ba31c756bb
 source_lines: 37–72
@@ -11847,7 +11847,7 @@ L72 |     "controller-checkpoint-due-preflight.json": { ⟦EOL⟧
 ## qa-performance-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/qa-performance-review.json
 source_sha256: f775dacf66dc4973e506fd27cc9b0c74fcdf92247971a330ef0307ba31c756bb
 source_lines: 73–108
@@ -11895,7 +11895,7 @@ L108 |           "medianWallMs": 1138.6737, ⟦EOL⟧
 ## qa-performance-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/qa-performance-review.json
 source_sha256: f775dacf66dc4973e506fd27cc9b0c74fcdf92247971a330ef0307ba31c756bb
 source_lines: 109–144
@@ -11943,7 +11943,7 @@ L144 |         "native_worker_io_error_is_not_cached_and_same_path_same_stamp_ch
 ## qa-performance-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/qa-performance-review.json
 source_sha256: f775dacf66dc4973e506fd27cc9b0c74fcdf92247971a330ef0307ba31c756bb
 source_lines: 145–180
@@ -11991,7 +11991,7 @@ L180 |   "finalControllerBenchmark": { ⟦EOL⟧
 ## qa-performance-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/qa-performance-review.json
 source_sha256: f775dacf66dc4973e506fd27cc9b0c74fcdf92247971a330ef0307ba31c756bb
 source_lines: 181–216
@@ -12039,7 +12039,7 @@ L216 |     "controller-production.json": { ⟦EOL⟧
 ## qa-performance-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/qa-performance-review.json
 source_sha256: f775dacf66dc4973e506fd27cc9b0c74fcdf92247971a330ef0307ba31c756bb
 source_lines: 217–252
@@ -12087,7 +12087,7 @@ L252 |   "actualControllerLoadedVendorAssemblies": [], ⟦EOL⟧
 ## qa-performance-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/qa-performance-review.json
 source_sha256: f775dacf66dc4973e506fd27cc9b0c74fcdf92247971a330ef0307ba31c756bb
 source_lines: 253–271
@@ -12118,7 +12118,7 @@ L271 | } ⟦EOL⟧
 ## root-integration-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/root-integration-review.json
 source_sha256: 7d54705ba00aed308d6a01cc744a2e2562a334ff183b70a4e7a33259702d5059
 source_lines: 1–36
@@ -12166,7 +12166,7 @@ L36 |       "sha256": "2050efee50c3e3d6135a94b3d3ef1b7934991b660528c38675be15e59
 ## root-integration-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/root-integration-review.json
 source_sha256: 7d54705ba00aed308d6a01cc744a2e2562a334ff183b70a4e7a33259702d5059
 source_lines: 37–72
@@ -12214,7 +12214,7 @@ L72 |     "Drilling.UI/Menu/Menus/CMenuRecipe.cs": "5c3d300be071074a77763e5ae1d8
 ## root-integration-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/root-integration-review.json
 source_sha256: 7d54705ba00aed308d6a01cc744a2e2562a334ff183b70a4e7a33259702d5059
 source_lines: 73–92
@@ -12246,7 +12246,7 @@ L92 | } ⟦EOL⟧
 ## scope-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/scope-results.json
 source_sha256: 409e2dd7aac4dbb1cc19ecdefa1aed1c8bf64aa83f0649eb935ecc1277e4e25e
 source_lines: 1–36
@@ -12294,7 +12294,7 @@ L36 |     }, ⟦EOL⟧
 ## scope-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/scope-results.json
 source_sha256: 409e2dd7aac4dbb1cc19ecdefa1aed1c8bf64aa83f0649eb935ecc1277e4e25e
 source_lines: 37–72
@@ -12342,7 +12342,7 @@ L72 |     }, ⟦EOL⟧
 ## scope-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/scope-results.json
 source_sha256: 409e2dd7aac4dbb1cc19ecdefa1aed1c8bf64aa83f0649eb935ecc1277e4e25e
 source_lines: 73–108
@@ -12390,7 +12390,7 @@ L108 |     }, ⟦EOL⟧
 ## scope-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/scope-results.json
 source_sha256: 409e2dd7aac4dbb1cc19ecdefa1aed1c8bf64aa83f0649eb935ecc1277e4e25e
 source_lines: 109–144
@@ -12438,7 +12438,7 @@ L144 |     }, ⟦EOL⟧
 ## scope-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/scope-results.json
 source_sha256: 409e2dd7aac4dbb1cc19ecdefa1aed1c8bf64aa83f0649eb935ecc1277e4e25e
 source_lines: 145–180
@@ -12486,7 +12486,7 @@ L180 |     "docs/ManualInspection/validation/11.25.0/legacy-serialization.json",
 ## scope-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/scope-results.json
 source_sha256: 409e2dd7aac4dbb1cc19ecdefa1aed1c8bf64aa83f0649eb935ecc1277e4e25e
 source_lines: 181–216
@@ -12534,7 +12534,7 @@ L216 |     "tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases
 ## scope-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/scope-results.json
 source_sha256: 409e2dd7aac4dbb1cc19ecdefa1aed1c8bf64aa83f0649eb935ecc1277e4e25e
 source_lines: 217–252
@@ -12582,7 +12582,7 @@ L252 |     "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs": "d8d2
 ## scope-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/scope-results.json
 source_sha256: 409e2dd7aac4dbb1cc19ecdefa1aed1c8bf64aa83f0649eb935ecc1277e4e25e
 source_lines: 253–268
@@ -12610,7 +12610,7 @@ L268 | } ⟦EOL⟧
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-bulk-final-consistency-results.json
 source_sha256: 5c0a0868e19fb673ed6d0334727eb5ae9a89e8df712ccac182e26c138f25c601
 source_lines: 1–36
@@ -12658,7 +12658,7 @@ L36 |     { ⟦EOL⟧
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-bulk-final-consistency-results.json
 source_sha256: 5c0a0868e19fb673ed6d0334727eb5ae9a89e8df712ccac182e26c138f25c601
 source_lines: 37–72
@@ -12706,7 +12706,7 @@ L72 |       "name": "bulk_final_apply_changes_display_basis_without_rewriting_ra
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-bulk-final-consistency-results.json
 source_sha256: 5c0a0868e19fb673ed6d0334727eb5ae9a89e8df712ccac182e26c138f25c601
 source_lines: 73–108
@@ -12754,7 +12754,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-bulk-final-consistency-results.json
 source_sha256: 5c0a0868e19fb673ed6d0334727eb5ae9a89e8df712ccac182e26c138f25c601
 source_lines: 109–144
@@ -12802,7 +12802,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-bulk-final-consistency-results.json
 source_sha256: 5c0a0868e19fb673ed6d0334727eb5ae9a89e8df712ccac182e26c138f25c601
 source_lines: 145–180
@@ -12850,7 +12850,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-bulk-final-consistency-results.json
 source_sha256: 5c0a0868e19fb673ed6d0334727eb5ae9a89e8df712ccac182e26c138f25c601
 source_lines: 181–216
@@ -12898,7 +12898,7 @@ L216 |     { ⟦EOL⟧
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-bulk-final-consistency-results.json
 source_sha256: 5c0a0868e19fb673ed6d0334727eb5ae9a89e8df712ccac182e26c138f25c601
 source_lines: 217–252
@@ -12946,7 +12946,7 @@ L252 |   "observations": [ ⟦EOL⟧
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-bulk-final-consistency-results.json
 source_sha256: 5c0a0868e19fb673ed6d0334727eb5ae9a89e8df712ccac182e26c138f25c601
 source_lines: 253–288
@@ -12994,7 +12994,7 @@ L288 |       "currentMode": "level" ⟦EOL⟧
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-bulk-final-consistency-results.json
 source_sha256: 5c0a0868e19fb673ed6d0334727eb5ae9a89e8df712ccac182e26c138f25c601
 source_lines: 289–324
@@ -13042,7 +13042,7 @@ L324 |       "ActualHeight": 444.20000000000005, ⟦EOL⟧
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-bulk-final-consistency-results.json
 source_sha256: 5c0a0868e19fb673ed6d0334727eb5ae9a89e8df712ccac182e26c138f25c601
 source_lines: 325–357
@@ -13087,7 +13087,7 @@ L357 | } ⟦EOL⟧
 ## ui-bulk-history-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-bulk-history-results.json
 source_sha256: da844ce423a0c30c57640d29b2360ffac6b44a18c837f2a813ece6c2a1183a10
 source_lines: 1–36
@@ -13135,7 +13135,7 @@ L36 |     { ⟦EOL⟧
 ## ui-bulk-history-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-bulk-history-results.json
 source_sha256: da844ce423a0c30c57640d29b2360ffac6b44a18c837f2a813ece6c2a1183a10
 source_lines: 37–72
@@ -13183,7 +13183,7 @@ L72 |       "name": "bulk_ui_lost_eligibility_during_confirmation_cannot_apply",
 ## ui-bulk-history-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-bulk-history-results.json
 source_sha256: da844ce423a0c30c57640d29b2360ffac6b44a18c837f2a813ece6c2a1183a10
 source_lines: 73–108
@@ -13231,7 +13231,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-bulk-history-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-bulk-history-results.json
 source_sha256: da844ce423a0c30c57640d29b2360ffac6b44a18c837f2a813ece6c2a1183a10
 source_lines: 109–144
@@ -13279,7 +13279,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-bulk-history-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-bulk-history-results.json
 source_sha256: da844ce423a0c30c57640d29b2360ffac6b44a18c837f2a813ece6c2a1183a10
 source_lines: 145–180
@@ -13327,7 +13327,7 @@ L180 |     } ⟦EOL⟧
 ## ui-bulk-history-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-bulk-history-results.json
 source_sha256: da844ce423a0c30c57640d29b2360ffac6b44a18c837f2a813ece6c2a1183a10
 source_lines: 181–190
@@ -13349,7 +13349,7 @@ L190 | } ⟦EOL⟧
 ## ui-cell-csv-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-csv-workflow-results.json
 source_sha256: effdce4a14b0f9b4fd5300b28295dd8eddef24f286da43a7f133517d28f4550c
 source_lines: 1–36
@@ -13397,7 +13397,7 @@ L36 |     { ⟦EOL⟧
 ## ui-cell-csv-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-csv-workflow-results.json
 source_sha256: effdce4a14b0f9b4fd5300b28295dd8eddef24f286da43a7f133517d28f4550c
 source_lines: 37–72
@@ -13445,7 +13445,7 @@ L72 |       "name": "cell_csv_incomplete_measurement_blocks_import_only_Light", 
 ## ui-cell-csv-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-csv-workflow-results.json
 source_sha256: effdce4a14b0f9b4fd5300b28295dd8eddef24f286da43a7f133517d28f4550c
 source_lines: 73–108
@@ -13493,7 +13493,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-cell-csv-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-csv-workflow-results.json
 source_sha256: effdce4a14b0f9b4fd5300b28295dd8eddef24f286da43a7f133517d28f4550c
 source_lines: 109–144
@@ -13541,7 +13541,7 @@ L144 |       "theme": "Dark", ⟦EOL⟧
 ## ui-cell-csv-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-csv-workflow-results.json
 source_sha256: effdce4a14b0f9b4fd5300b28295dd8eddef24f286da43a7f133517d28f4550c
 source_lines: 145–178
@@ -13587,7 +13587,7 @@ L178 | } ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 1–36
@@ -13635,7 +13635,7 @@ L36 |     { ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 37–72
@@ -13683,7 +13683,7 @@ L72 |       "name": "scatter_invalid_fixed_half_range_rejected_-1", ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 73–108
@@ -13731,7 +13731,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 109–144
@@ -13779,7 +13779,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 145–180
@@ -13827,7 +13827,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 181–216
@@ -13875,7 +13875,7 @@ L216 |     { ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 217–252
@@ -13923,7 +13923,7 @@ L252 |       "name": "scatter_range_UI_fixes_equal_symmetric_axes", ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 253–288
@@ -13971,7 +13971,7 @@ L288 |       "passed": true, ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 289–324
@@ -14019,7 +14019,7 @@ L324 |       "details": null ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 325–360
@@ -14067,7 +14067,7 @@ L360 |     { ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 361–396
@@ -14115,7 +14115,7 @@ L396 |       "passed": true, ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 397–432
@@ -14163,7 +14163,7 @@ L432 |       "details": null ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 433–468
@@ -14211,7 +14211,7 @@ L468 |     }, ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 469–504
@@ -14259,7 +14259,7 @@ L504 |     { ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 505–540
@@ -14307,7 +14307,7 @@ L540 |       "name": "overview_missing_recipe_geometry_keeps_logical_cell_naviga
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 541–576
@@ -14355,7 +14355,7 @@ L576 |       "passed": true, ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 577–612
@@ -14403,7 +14403,7 @@ L612 |       "details": null ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 613–648
@@ -14451,7 +14451,7 @@ L648 |     }, ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 649–684
@@ -14499,7 +14499,7 @@ L684 |     { ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 685–720
@@ -14547,7 +14547,7 @@ L720 |       "name": "map_keyboard_space_opens_existing_action_context_menu_with
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 721–756
@@ -14595,7 +14595,7 @@ L756 |       "passed": true, ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 757–792
@@ -14643,7 +14643,7 @@ L792 |       "details": null ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 793–828
@@ -14691,7 +14691,7 @@ L828 |     }, ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 829–864
@@ -14739,7 +14739,7 @@ L864 |     { ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 865–900
@@ -14787,7 +14787,7 @@ L900 |       "name": "measurement_blink_hidden_surface_stops_timer", ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 901–936
@@ -14835,7 +14835,7 @@ L936 |     { ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 937–972
@@ -14883,7 +14883,7 @@ L972 |         { ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 973–1008
@@ -14931,7 +14931,7 @@ L1008 |       "fontRangeDip": { ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json
 source_sha256: 6a50120b6119a2cd25b733746190a4e428db339de5fe958e6ad8787426c87b12
 source_lines: 1009–1032
@@ -14967,7 +14967,7 @@ L1032 | } ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 1–36
@@ -15015,7 +15015,7 @@ L36 |       "details": null ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 37–72
@@ -15063,7 +15063,7 @@ L72 |     }, ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 73–108
@@ -15111,7 +15111,7 @@ L108 |     { ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 109–144
@@ -15159,7 +15159,7 @@ L144 |       "passed": true, ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 145–180
@@ -15207,7 +15207,7 @@ L180 |     { ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 181–216
@@ -15255,7 +15255,7 @@ L216 |         "slots": 240, ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 217–252
@@ -15303,7 +15303,7 @@ L252 |       "passed": true, ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 253–288
@@ -15351,7 +15351,7 @@ L288 |         "ViewportHeight": 0, ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 289–324
@@ -15399,7 +15399,7 @@ L324 |       "details": { ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 325–360
@@ -15447,7 +15447,7 @@ L360 |         "ActualHeight": 604.2 ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 361–396
@@ -15495,7 +15495,7 @@ L396 |         "mapHeight": 444.20000000000005, ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 397–432
@@ -15543,7 +15543,7 @@ L432 |       "passed": true, ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 433–466
@@ -15589,7 +15589,7 @@ L466 | } ⟦EOL⟧
 ## ui-cross-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cross-review.json
 source_sha256: b71ff23d21264684c8ba47d9bab83ef2ad80c466ac9628309027440c977bae99
 source_lines: 1–36
@@ -15637,7 +15637,7 @@ L36 |     "tests/ManualInspection/UiHarness/PerformanceProgressCases.cs": "37647
 ## ui-cross-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cross-review.json
 source_sha256: b71ff23d21264684c8ba47d9bab83ef2ad80c466ac9628309027440c977bae99
 source_lines: 37–72
@@ -15685,7 +15685,7 @@ L72 |     }, ⟦EOL⟧
 ## ui-cross-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cross-review.json
 source_sha256: b71ff23d21264684c8ba47d9bab83ef2ad80c466ac9628309027440c977bae99
 source_lines: 73–108
@@ -15733,7 +15733,7 @@ L108 |       "status": "source_traced", ⟦EOL⟧
 ## ui-cross-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cross-review.json
 source_sha256: b71ff23d21264684c8ba47d9bab83ef2ad80c466ac9628309027440c977bae99
 source_lines: 109–144
@@ -15781,7 +15781,7 @@ L144 |   ], ⟦EOL⟧
 ## ui-cross-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cross-review.json
 source_sha256: b71ff23d21264684c8ba47d9bab83ef2ad80c466ac9628309027440c977bae99
 source_lines: 145–180
@@ -15829,7 +15829,7 @@ L180 |     { ⟦EOL⟧
 ## ui-cross-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-cross-review.json
 source_sha256: b71ff23d21264684c8ba47d9bab83ef2ad80c466ac9628309027440c977bae99
 source_lines: 181–210
@@ -15871,7 +15871,7 @@ L210 | } ⟦EOL⟧
 ## ui-existing-final-csv-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-existing-final-csv-results.json
 source_sha256: e4cf61b94ef83ed31eff7ce4a2144905af3f54ee96a3d4114e3d672379c7d535
 source_lines: 1–36
@@ -15919,7 +15919,7 @@ L36 |     { ⟦EOL⟧
 ## ui-existing-final-csv-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-existing-final-csv-results.json
 source_sha256: e4cf61b94ef83ed31eff7ce4a2144905af3f54ee96a3d4114e3d672379c7d535
 source_lines: 37–72
@@ -15967,7 +15967,7 @@ L72 |       "name": "existing_csv_theme_keeps_fixed_measurement_view_Darknoteboo
 ## ui-existing-final-csv-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-existing-final-csv-results.json
 source_sha256: e4cf61b94ef83ed31eff7ce4a2144905af3f54ee96a3d4114e3d672379c7d535
 source_lines: 73–108
@@ -16015,7 +16015,7 @@ L108 |     { ⟦EOL⟧
 ## ui-existing-final-csv-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-existing-final-csv-results.json
 source_sha256: e4cf61b94ef83ed31eff7ce4a2144905af3f54ee96a3d4114e3d672379c7d535
 source_lines: 109–144
@@ -16063,7 +16063,7 @@ L144 |   "scope": "Actual source-linked WPF control constructed directly, defaul
 ## ui-existing-final-csv-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-existing-final-csv-results.json
 source_sha256: e4cf61b94ef83ed31eff7ce4a2144905af3f54ee96a3d4114e3d672379c7d535
 source_lines: 145–145
@@ -16076,7 +16076,7 @@ L145 | } ⟦EOL⟧
 ## ui-final-offsets-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-final-offsets-results.json
 source_sha256: 904b6332ac9caf789be77dd20614ff3f42a1398527b7bcfe74a4df7839cfb8a6
 source_lines: 1–36
@@ -16124,7 +16124,7 @@ L36 |     { ⟦EOL⟧
 ## ui-final-offsets-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-final-offsets-results.json
 source_sha256: 904b6332ac9caf789be77dd20614ff3f42a1398527b7bcfe74a4df7839cfb8a6
 source_lines: 37–72
@@ -16172,7 +16172,7 @@ L72 |       "name": "final_metadata_does_not_add_another_action_Lightnotebook", 
 ## ui-final-offsets-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-final-offsets-results.json
 source_sha256: 904b6332ac9caf789be77dd20614ff3f42a1398527b7bcfe74a4df7839cfb8a6
 source_lines: 73–108
@@ -16220,7 +16220,7 @@ L108 |       "ActualHeight": 444.20000000000005 ⟦EOL⟧
 ## ui-final-offsets-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-final-offsets-results.json
 source_sha256: 904b6332ac9caf789be77dd20614ff3f42a1398527b7bcfe74a4df7839cfb8a6
 source_lines: 109–125
@@ -16249,7 +16249,7 @@ L125 | } ⟦EOL⟧
 ## ui-hardening-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-hardening-results.json
 source_sha256: e9d5eb815c775ae4f806faf63b3a1dbfe685a11f2372869bed8a2d082325b048
 source_lines: 1–36
@@ -16297,7 +16297,7 @@ L36 |       "details": null ⟦EOL⟧
 ## ui-hardening-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-hardening-results.json
 source_sha256: e9d5eb815c775ae4f806faf63b3a1dbfe685a11f2372869bed8a2d082325b048
 source_lines: 37–72
@@ -16345,7 +16345,7 @@ L72 |     }, ⟦EOL⟧
 ## ui-hardening-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-hardening-results.json
 source_sha256: e9d5eb815c775ae4f806faf63b3a1dbfe685a11f2372869bed8a2d082325b048
 source_lines: 73–108
@@ -16393,7 +16393,7 @@ L108 |     { ⟦EOL⟧
 ## ui-hardening-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-hardening-results.json
 source_sha256: e9d5eb815c775ae4f806faf63b3a1dbfe685a11f2372869bed8a2d082325b048
 source_lines: 109–144
@@ -16441,7 +16441,7 @@ L144 |       "name": "stop_bypasses_busy_readonly_and_stale_guards", ⟦EOL⟧
 ## ui-hardening-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-hardening-results.json
 source_sha256: e9d5eb815c775ae4f806faf63b3a1dbfe685a11f2372869bed8a2d082325b048
 source_lines: 145–159
@@ -16468,7 +16468,7 @@ L159 | } ⟦EOL⟧
 ## ui-integration-impact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-integration-impact-results.json
 source_sha256: e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2
 source_lines: 1–36
@@ -16516,7 +16516,7 @@ L36 |       "details": null ⟦EOL⟧
 ## ui-integration-impact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-integration-impact-results.json
 source_sha256: e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2
 source_lines: 37–72
@@ -16564,7 +16564,7 @@ L72 |     }, ⟦EOL⟧
 ## ui-integration-impact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-integration-impact-results.json
 source_sha256: e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2
 source_lines: 73–108
@@ -16612,7 +16612,7 @@ L108 |     { ⟦EOL⟧
 ## ui-integration-impact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-integration-impact-results.json
 source_sha256: e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2
 source_lines: 109–124
@@ -16640,7 +16640,7 @@ L124 | } ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-map-first-results.json
 source_sha256: 46e2b4e4d54c35f24830b5063c0527970900bfb0b4020e3e8ea9664b38b58505
 source_lines: 1–36
@@ -16688,7 +16688,7 @@ L36 |     }, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-map-first-results.json
 source_sha256: 46e2b4e4d54c35f24830b5063c0527970900bfb0b4020e3e8ea9664b38b58505
 source_lines: 37–72
@@ -16736,7 +16736,7 @@ L72 |     }, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-map-first-results.json
 source_sha256: 46e2b4e4d54c35f24830b5063c0527970900bfb0b4020e3e8ea9664b38b58505
 source_lines: 73–108
@@ -16784,7 +16784,7 @@ L108 |     }, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-map-first-results.json
 source_sha256: 46e2b4e4d54c35f24830b5063c0527970900bfb0b4020e3e8ea9664b38b58505
 source_lines: 109–144
@@ -16832,7 +16832,7 @@ L144 |     }, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-map-first-results.json
 source_sha256: 46e2b4e4d54c35f24830b5063c0527970900bfb0b4020e3e8ea9664b38b58505
 source_lines: 145–180
@@ -16880,7 +16880,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-map-first-results.json
 source_sha256: 46e2b4e4d54c35f24830b5063c0527970900bfb0b4020e3e8ea9664b38b58505
 source_lines: 181–216
@@ -16928,7 +16928,7 @@ L216 |     }, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-map-first-results.json
 source_sha256: 46e2b4e4d54c35f24830b5063c0527970900bfb0b4020e3e8ea9664b38b58505
 source_lines: 217–252
@@ -16976,7 +16976,7 @@ L252 |     }, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-map-first-results.json
 source_sha256: 46e2b4e4d54c35f24830b5063c0527970900bfb0b4020e3e8ea9664b38b58505
 source_lines: 253–288
@@ -17024,7 +17024,7 @@ L288 |     }, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-map-first-results.json
 source_sha256: 46e2b4e4d54c35f24830b5063c0527970900bfb0b4020e3e8ea9664b38b58505
 source_lines: 289–324
@@ -17072,7 +17072,7 @@ L324 |       "passed": true, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-map-first-results.json
 source_sha256: 46e2b4e4d54c35f24830b5063c0527970900bfb0b4020e3e8ea9664b38b58505
 source_lines: 325–360
@@ -17120,7 +17120,7 @@ L360 |       "details": null ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-map-first-results.json
 source_sha256: 46e2b4e4d54c35f24830b5063c0527970900bfb0b4020e3e8ea9664b38b58505
 source_lines: 361–396
@@ -17168,7 +17168,7 @@ L396 |         "ratio": 0.9779817323390548, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-map-first-results.json
 source_sha256: 46e2b4e4d54c35f24830b5063c0527970900bfb0b4020e3e8ea9664b38b58505
 source_lines: 397–432
@@ -17216,7 +17216,7 @@ L432 |       "details": null ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-map-first-results.json
 source_sha256: 46e2b4e4d54c35f24830b5063c0527970900bfb0b4020e3e8ea9664b38b58505
 source_lines: 433–468
@@ -17264,7 +17264,7 @@ L468 |       "viewHeight": 707.2, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-map-first-results.json
 source_sha256: 46e2b4e4d54c35f24830b5063c0527970900bfb0b4020e3e8ea9664b38b58505
 source_lines: 469–504
@@ -17312,7 +17312,7 @@ L504 |       "ScrollableHeight": 0, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-map-first-results.json
 source_sha256: 46e2b4e4d54c35f24830b5063c0527970900bfb0b4020e3e8ea9664b38b58505
 source_lines: 505–540
@@ -17360,7 +17360,7 @@ L540 |     }, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-map-first-results.json
 source_sha256: 46e2b4e4d54c35f24830b5063c0527970900bfb0b4020e3e8ea9664b38b58505
 source_lines: 541–559
@@ -17391,7 +17391,7 @@ L559 | } ⟦EOL⟧
 ## ui-measurement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-measurement-workflow-results.json
 source_sha256: 34059c2c50fea09dc3a5e93d5f872eaaad9e29452167b3f0f9282032c4de2054
 source_lines: 1–36
@@ -17439,7 +17439,7 @@ L36 |     { ⟦EOL⟧
 ## ui-measurement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-measurement-workflow-results.json
 source_sha256: 34059c2c50fea09dc3a5e93d5f872eaaad9e29452167b3f0f9282032c4de2054
 source_lines: 37–72
@@ -17487,7 +17487,7 @@ L72 |       "name": "workflow_ng_always_red_Dark_25", ⟦EOL⟧
 ## ui-measurement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-measurement-workflow-results.json
 source_sha256: 34059c2c50fea09dc3a5e93d5f872eaaad9e29452167b3f0f9282032c4de2054
 source_lines: 73–108
@@ -17535,7 +17535,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-measurement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-measurement-workflow-results.json
 source_sha256: 34059c2c50fea09dc3a5e93d5f872eaaad9e29452167b3f0f9282032c4de2054
 source_lines: 109–144
@@ -17583,7 +17583,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-measurement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-measurement-workflow-results.json
 source_sha256: 34059c2c50fea09dc3a5e93d5f872eaaad9e29452167b3f0f9282032c4de2054
 source_lines: 145–180
@@ -17631,7 +17631,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-measurement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-measurement-workflow-results.json
 source_sha256: 34059c2c50fea09dc3a5e93d5f872eaaad9e29452167b3f0f9282032c4de2054
 source_lines: 181–216
@@ -17679,7 +17679,7 @@ L216 |           "X": 3, ⟦EOL⟧
 ## ui-measurement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-measurement-workflow-results.json
 source_sha256: 34059c2c50fea09dc3a5e93d5f872eaaad9e29452167b3f0f9282032c4de2054
 source_lines: 217–252
@@ -17727,7 +17727,7 @@ L252 |       "passed": true, ⟦EOL⟧
 ## ui-measurement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-measurement-workflow-results.json
 source_sha256: 34059c2c50fea09dc3a5e93d5f872eaaad9e29452167b3f0f9282032c4de2054
 source_lines: 253–288
@@ -17775,7 +17775,7 @@ L288 |           } ⟦EOL⟧
 ## ui-measurement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-measurement-workflow-results.json
 source_sha256: 34059c2c50fea09dc3a5e93d5f872eaaad9e29452167b3f0f9282032c4de2054
 source_lines: 289–303
@@ -17802,7 +17802,7 @@ L303 | } ⟦EOL⟧
 ## ui-offset-init-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-offset-init-results.json
 source_sha256: 0cbaa83cb68b568ebcbe204861b6663116a1607562da12deb35c563b1c16eea2
 source_lines: 1–36
@@ -17850,7 +17850,7 @@ L36 |     { ⟦EOL⟧
 ## ui-offset-init-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-offset-init-results.json
 source_sha256: 0cbaa83cb68b568ebcbe204861b6663116a1607562da12deb35c563b1c16eea2
 source_lines: 37–72
@@ -17898,7 +17898,7 @@ L72 |       "name": "scatter_selected_cells_use_complete_current_populations", �
 ## ui-offset-init-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-offset-init-results.json
 source_sha256: 0cbaa83cb68b568ebcbe204861b6663116a1607562da12deb35c563b1c16eea2
 source_lines: 73–108
@@ -17946,7 +17946,7 @@ L108 |     "Views/CManualInspectionScatterControl.cs": "1cc3fb7be94547c2e714d880
 ## ui-offset-init-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-offset-init-results.json
 source_sha256: 0cbaa83cb68b568ebcbe204861b6663116a1607562da12deb35c563b1c16eea2
 source_lines: 109–111
@@ -17961,7 +17961,7 @@ L111 | } ⟦EOL⟧
 ## ui-performance-progress-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-performance-progress-results.json
 source_sha256: a55660485dd3c5dda778d22d37530d26a0de89761aca1b1cb2ed4d7124e46373
 source_lines: 1–36
@@ -18009,7 +18009,7 @@ L36 |     { ⟦EOL⟧
 ## ui-performance-progress-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-performance-progress-results.json
 source_sha256: a55660485dd3c5dda778d22d37530d26a0de89761aca1b1cb2ed4d7124e46373
 source_lines: 37–72
@@ -18057,7 +18057,7 @@ L72 |       "name": "performance_real_data_change_reaches_latest_map_point", ⟦
 ## ui-performance-progress-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-performance-progress-results.json
 source_sha256: a55660485dd3c5dda778d22d37530d26a0de89761aca1b1cb2ed4d7124e46373
 source_lines: 73–108
@@ -18105,7 +18105,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-performance-progress-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-performance-progress-results.json
 source_sha256: a55660485dd3c5dda778d22d37530d26a0de89761aca1b1cb2ed4d7124e46373
 source_lines: 109–144
@@ -18153,7 +18153,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-performance-progress-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-performance-progress-results.json
 source_sha256: a55660485dd3c5dda778d22d37530d26a0de89761aca1b1cb2ed4d7124e46373
 source_lines: 145–180
@@ -18201,7 +18201,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-performance-progress-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-performance-progress-results.json
 source_sha256: a55660485dd3c5dda778d22d37530d26a0de89761aca1b1cb2ed4d7124e46373
 source_lines: 181–216
@@ -18249,7 +18249,7 @@ L216 |     { ⟦EOL⟧
 ## ui-performance-progress-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-performance-progress-results.json
 source_sha256: a55660485dd3c5dda778d22d37530d26a0de89761aca1b1cb2ed4d7124e46373
 source_lines: 217–252
@@ -18297,7 +18297,7 @@ L252 |       "ActualWidth": 1407.68, ⟦EOL⟧
 ## ui-performance-progress-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-performance-progress-results.json
 source_sha256: a55660485dd3c5dda778d22d37530d26a0de89761aca1b1cb2ed4d7124e46373
 source_lines: 253–265
@@ -18322,7 +18322,7 @@ L265 | } ⟦EOL⟧
 ## ui-presentation-baseline.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-presentation-baseline.json
 source_sha256: 6596e0fcc1e3a5c1d0526bd708c6e1b73e6779d73d390935ff1307d3d7b6cf18
 source_lines: 1–36
@@ -18370,7 +18370,7 @@ L36 |         "allocatedBytes": 4132784 ⟦EOL⟧
 ## ui-presentation-baseline.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-presentation-baseline.json
 source_sha256: 6596e0fcc1e3a5c1d0526bd708c6e1b73e6779d73d390935ff1307d3d7b6cf18
 source_lines: 37–72
@@ -18418,7 +18418,7 @@ L72 |         "allocatedBytes": 4128752 ⟦EOL⟧
 ## ui-presentation-baseline.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-presentation-baseline.json
 source_sha256: 6596e0fcc1e3a5c1d0526bd708c6e1b73e6779d73d390935ff1307d3d7b6cf18
 source_lines: 73–108
@@ -18466,7 +18466,7 @@ L108 |         "allocatedBytes": 4108560 ⟦EOL⟧
 ## ui-presentation-baseline.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-presentation-baseline.json
 source_sha256: 6596e0fcc1e3a5c1d0526bd708c6e1b73e6779d73d390935ff1307d3d7b6cf18
 source_lines: 109–144
@@ -18514,7 +18514,7 @@ L144 |         "allocatedBytes": 4618400 ⟦EOL⟧
 ## ui-presentation-baseline.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-presentation-baseline.json
 source_sha256: 6596e0fcc1e3a5c1d0526bd708c6e1b73e6779d73d390935ff1307d3d7b6cf18
 source_lines: 145–178
@@ -18560,7 +18560,7 @@ L178 | } ⟦EOL⟧
 ## ui-presentation-candidate.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-presentation-candidate.json
 source_sha256: a763d99c17577afee12c4f9f3e1347649b8ba2d2d6a560867d408b2c256b9c95
 source_lines: 1–36
@@ -18608,7 +18608,7 @@ L36 |         "allocatedBytes": 58192 ⟦EOL⟧
 ## ui-presentation-candidate.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-presentation-candidate.json
 source_sha256: a763d99c17577afee12c4f9f3e1347649b8ba2d2d6a560867d408b2c256b9c95
 source_lines: 37–72
@@ -18656,7 +18656,7 @@ L72 |         "allocatedBytes": 35312 ⟦EOL⟧
 ## ui-presentation-candidate.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-presentation-candidate.json
 source_sha256: a763d99c17577afee12c4f9f3e1347649b8ba2d2d6a560867d408b2c256b9c95
 source_lines: 73–108
@@ -18704,7 +18704,7 @@ L108 |         "allocatedBytes": 35312 ⟦EOL⟧
 ## ui-presentation-candidate.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-presentation-candidate.json
 source_sha256: a763d99c17577afee12c4f9f3e1347649b8ba2d2d6a560867d408b2c256b9c95
 source_lines: 109–144
@@ -18752,7 +18752,7 @@ L144 |         "allocatedBytes": 2926168 ⟦EOL⟧
 ## ui-presentation-candidate.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-presentation-candidate.json
 source_sha256: a763d99c17577afee12c4f9f3e1347649b8ba2d2d6a560867d408b2c256b9c95
 source_lines: 145–178
@@ -18798,7 +18798,7 @@ L178 | } ⟦EOL⟧
 ## ui-presentation-comparison.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-presentation-comparison.json
 source_sha256: 7793edbb618150ac757aa7454dbfb1df2d930f5411f055832f75dee5dd163caa
 source_lines: 1–36
@@ -18846,7 +18846,7 @@ L36 |         "sampleCount": 24, ⟦EOL⟧
 ## ui-presentation-comparison.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-presentation-comparison.json
 source_sha256: 7793edbb618150ac757aa7454dbfb1df2d930f5411f055832f75dee5dd163caa
 source_lines: 37–52
@@ -18874,7 +18874,7 @@ L52 | } ⟦EOL⟧
 ## ui-replacement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-replacement-workflow-results.json
 source_sha256: f56db68641c8cac99bf931df5a376daec39c577414fb3513d48ef8d6a72fc54a
 source_lines: 1–36
@@ -18922,7 +18922,7 @@ L36 |     { ⟦EOL⟧
 ## ui-replacement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-replacement-workflow-results.json
 source_sha256: f56db68641c8cac99bf931df5a376daec39c577414fb3513d48ef8d6a72fc54a
 source_lines: 37–72
@@ -18970,7 +18970,7 @@ L72 |       "name": "replacement_removed_control_ResultOffsetColumn", ⟦EOL⟧
 ## ui-replacement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-replacement-workflow-results.json
 source_sha256: f56db68641c8cac99bf931df5a376daec39c577414fb3513d48ef8d6a72fc54a
 source_lines: 73–108
@@ -19018,7 +19018,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-replacement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-replacement-workflow-results.json
 source_sha256: f56db68641c8cac99bf931df5a376daec39c577414fb3513d48ef8d6a72fc54a
 source_lines: 109–144
@@ -19066,7 +19066,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-replacement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-replacement-workflow-results.json
 source_sha256: f56db68641c8cac99bf931df5a376daec39c577414fb3513d48ef8d6a72fc54a
 source_lines: 145–180
@@ -19114,7 +19114,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-replacement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-replacement-workflow-results.json
 source_sha256: f56db68641c8cac99bf931df5a376daec39c577414fb3513d48ef8d6a72fc54a
 source_lines: 181–216
@@ -19162,7 +19162,7 @@ L216 |     { ⟦EOL⟧
 ## ui-replacement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-replacement-workflow-results.json
 source_sha256: f56db68641c8cac99bf931df5a376daec39c577414fb3513d48ef8d6a72fc54a
 source_lines: 217–252
@@ -19210,7 +19210,7 @@ L252 |         "ORIGINAL" ⟦EOL⟧
 ## ui-replacement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-replacement-workflow-results.json
 source_sha256: f56db68641c8cac99bf931df5a376daec39c577414fb3513d48ef8d6a72fc54a
 source_lines: 253–288
@@ -19258,7 +19258,7 @@ L288 |     "Views/CManualInspectionView.xaml.cs": "2152d59aa5cf19c09776f1ddafc1f
 ## ui-replacement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-replacement-workflow-results.json
 source_sha256: f56db68641c8cac99bf931df5a376daec39c577414fb3513d48ef8d6a72fc54a
 source_lines: 289–294
@@ -19276,7 +19276,7 @@ L294 | } ⟦EOL⟧
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-representative-apply-results.json
 source_sha256: a0a40b8235d54dddc40e8b4e6e296fe9d0a5d0e56d22faa8bc57fc83ef36f9dd
 source_lines: 1–36
@@ -19324,7 +19324,7 @@ L36 |     { ⟦EOL⟧
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-representative-apply-results.json
 source_sha256: a0a40b8235d54dddc40e8b4e6e296fe9d0a5d0e56d22faa8bc57fc83ef36f9dd
 source_lines: 37–72
@@ -19372,7 +19372,7 @@ L72 |       "name": "real_copy_confirmation_cancel_never_dispatches_or_edits_Dar
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-representative-apply-results.json
 source_sha256: a0a40b8235d54dddc40e8b4e6e296fe9d0a5d0e56d22faa8bc57fc83ef36f9dd
 source_lines: 73–108
@@ -19420,7 +19420,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-representative-apply-results.json
 source_sha256: a0a40b8235d54dddc40e8b4e6e296fe9d0a5d0e56d22faa8bc57fc83ef36f9dd
 source_lines: 109–144
@@ -19468,7 +19468,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-representative-apply-results.json
 source_sha256: a0a40b8235d54dddc40e8b4e6e296fe9d0a5d0e56d22faa8bc57fc83ef36f9dd
 source_lines: 145–180
@@ -19516,7 +19516,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-representative-apply-results.json
 source_sha256: a0a40b8235d54dddc40e8b4e6e296fe9d0a5d0e56d22faa8bc57fc83ef36f9dd
 source_lines: 181–216
@@ -19564,7 +19564,7 @@ L216 |     { ⟦EOL⟧
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-representative-apply-results.json
 source_sha256: a0a40b8235d54dddc40e8b4e6e296fe9d0a5d0e56d22faa8bc57fc83ef36f9dd
 source_lines: 217–252
@@ -19612,7 +19612,7 @@ L252 |       "name": "overview_double_click_keeps_fit_without_numeric_input", �
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-representative-apply-results.json
 source_sha256: a0a40b8235d54dddc40e8b4e6e296fe9d0a5d0e56d22faa8bc57fc83ef36f9dd
 source_lines: 253–288
@@ -19660,7 +19660,7 @@ L288 |       "passed": true, ⟦EOL⟧
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-representative-apply-results.json
 source_sha256: a0a40b8235d54dddc40e8b4e6e296fe9d0a5d0e56d22faa8bc57fc83ef36f9dd
 source_lines: 289–324
@@ -19708,7 +19708,7 @@ L324 |     "Views/CManualInspectionMapControl.cs": "62842962f1d82f111ebaa84dcf85
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-representative-apply-results.json
 source_sha256: a0a40b8235d54dddc40e8b4e6e296fe9d0a5d0e56d22faa8bc57fc83ef36f9dd
 source_lines: 325–331
@@ -19727,7 +19727,7 @@ L331 | } ⟦EOL⟧
 ## ui-representative-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-representative-results.json
 source_sha256: f8c6bb60aad1ebfe3b4b6f6d80c9eceae9eb9a909a4cc212ff44149e80214619
 source_lines: 1–36
@@ -19775,7 +19775,7 @@ L36 |     { ⟦EOL⟧
 ## ui-representative-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-representative-results.json
 source_sha256: f8c6bb60aad1ebfe3b4b6f6d80c9eceae9eb9a909a4cc212ff44149e80214619
 source_lines: 37–72
@@ -19823,7 +19823,7 @@ L72 |       "name": "any_point_reference_button_enabled_unadopted_file", ⟦EOL�
 ## ui-representative-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-representative-results.json
 source_sha256: f8c6bb60aad1ebfe3b4b6f6d80c9eceae9eb9a909a4cc212ff44149e80214619
 source_lines: 73–108
@@ -19871,7 +19871,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-representative-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-representative-results.json
 source_sha256: f8c6bb60aad1ebfe3b4b6f6d80c9eceae9eb9a909a4cc212ff44149e80214619
 source_lines: 109–144
@@ -19919,7 +19919,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-representative-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-representative-results.json
 source_sha256: f8c6bb60aad1ebfe3b4b6f6d80c9eceae9eb9a909a4cc212ff44149e80214619
 source_lines: 145–180
@@ -19967,7 +19967,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-representative-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-representative-results.json
 source_sha256: f8c6bb60aad1ebfe3b4b6f6d80c9eceae9eb9a909a4cc212ff44149e80214619
 source_lines: 181–216
@@ -20015,7 +20015,7 @@ L216 |     { ⟦EOL⟧
 ## ui-representative-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-representative-results.json
 source_sha256: f8c6bb60aad1ebfe3b4b6f6d80c9eceae9eb9a909a4cc212ff44149e80214619
 source_lines: 217–252
@@ -20063,7 +20063,7 @@ L252 |       "name": "model_change_clears_old_representative", ⟦EOL⟧
 ## ui-representative-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-representative-results.json
 source_sha256: f8c6bb60aad1ebfe3b4b6f6d80c9eceae9eb9a909a4cc212ff44149e80214619
 source_lines: 253–285
@@ -20108,7 +20108,7 @@ L285 | } ⟦EOL⟧
 ## ui-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-results.json
 source_sha256: 7c474021e22b96991d8cf1e54cf01a905e2a557cbb3a736e767cd4de18803fb2
 source_lines: 1–36
@@ -20156,7 +20156,7 @@ L36 |       "details": null ⟦EOL⟧
 ## ui-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-results.json
 source_sha256: 7c474021e22b96991d8cf1e54cf01a905e2a557cbb3a736e767cd4de18803fb2
 source_lines: 37–72
@@ -20204,7 +20204,7 @@ L72 |     }, ⟦EOL⟧
 ## ui-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-results.json
 source_sha256: 7c474021e22b96991d8cf1e54cf01a905e2a557cbb3a736e767cd4de18803fb2
 source_lines: 73–108
@@ -20252,7 +20252,7 @@ L108 |     { ⟦EOL⟧
 ## ui-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-results.json
 source_sha256: 7c474021e22b96991d8cf1e54cf01a905e2a557cbb3a736e767cd4de18803fb2
 source_lines: 109–144
@@ -20300,7 +20300,7 @@ L144 |       "name": "head_scope_across_cells", ⟦EOL⟧
 ## ui-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-results.json
 source_sha256: 7c474021e22b96991d8cf1e54cf01a905e2a557cbb3a736e767cd4de18803fb2
 source_lines: 145–180
@@ -20348,7 +20348,7 @@ L180 |       "passed": true, ⟦EOL⟧
 ## ui-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-results.json
 source_sha256: 7c474021e22b96991d8cf1e54cf01a905e2a557cbb3a736e767cd4de18803fb2
 source_lines: 181–216
@@ -20396,7 +20396,7 @@ L216 |       "details": null ⟦EOL⟧
 ## ui-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-results.json
 source_sha256: 7c474021e22b96991d8cf1e54cf01a905e2a557cbb3a736e767cd4de18803fb2
 source_lines: 217–252
@@ -20444,7 +20444,7 @@ L252 |     { ⟦EOL⟧
 ## ui-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-results.json
 source_sha256: 7c474021e22b96991d8cf1e54cf01a905e2a557cbb3a736e767cd4de18803fb2
 source_lines: 253–258
@@ -20462,7 +20462,7 @@ L258 | } ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-side-panels-results.json
 source_sha256: 59de045176b647d9200fd9d0c319536ad199c62eb5ebfd80022dfcfa3fe4cb1b
 source_lines: 1–36
@@ -20510,7 +20510,7 @@ L36 |     { ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-side-panels-results.json
 source_sha256: 59de045176b647d9200fd9d0c319536ad199c62eb5ebfd80022dfcfa3fe4cb1b
 source_lines: 37–72
@@ -20558,7 +20558,7 @@ L72 |       "name": "side_panels_level_settings_build_compact_reachable_page_not
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-side-panels-results.json
 source_sha256: 59de045176b647d9200fd9d0c319536ad199c62eb5ebfd80022dfcfa3fe4cb1b
 source_lines: 73–108
@@ -20606,7 +20606,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-side-panels-results.json
 source_sha256: 59de045176b647d9200fd9d0c319536ad199c62eb5ebfd80022dfcfa3fe4cb1b
 source_lines: 109–144
@@ -20654,7 +20654,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-side-panels-results.json
 source_sha256: 59de045176b647d9200fd9d0c319536ad199c62eb5ebfd80022dfcfa3fe4cb1b
 source_lines: 145–180
@@ -20702,7 +20702,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-side-panels-results.json
 source_sha256: 59de045176b647d9200fd9d0c319536ad199c62eb5ebfd80022dfcfa3fe4cb1b
 source_lines: 181–216
@@ -20750,7 +20750,7 @@ L216 |     { ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-side-panels-results.json
 source_sha256: 59de045176b647d9200fd9d0c319536ad199c62eb5ebfd80022dfcfa3fe4cb1b
 source_lines: 217–252
@@ -20798,7 +20798,7 @@ L252 |       "name": "side_panels_scatter_axis_controls_remain_reachable_dpi125"
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-side-panels-results.json
 source_sha256: 59de045176b647d9200fd9d0c319536ad199c62eb5ebfd80022dfcfa3fe4cb1b
 source_lines: 253–288
@@ -20846,7 +20846,7 @@ L288 |       "passed": true, ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-side-panels-results.json
 source_sha256: 59de045176b647d9200fd9d0c319536ad199c62eb5ebfd80022dfcfa3fe4cb1b
 source_lines: 289–324
@@ -20894,7 +20894,7 @@ L324 |       "details": null ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-side-panels-results.json
 source_sha256: 59de045176b647d9200fd9d0c319536ad199c62eb5ebfd80022dfcfa3fe4cb1b
 source_lines: 325–360
@@ -20942,7 +20942,7 @@ L360 |     }, ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-side-panels-results.json
 source_sha256: 59de045176b647d9200fd9d0c319536ad199c62eb5ebfd80022dfcfa3fe4cb1b
 source_lines: 361–396
@@ -20990,7 +20990,7 @@ L396 |     { ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-side-panels-results.json
 source_sha256: 59de045176b647d9200fd9d0c319536ad199c62eb5ebfd80022dfcfa3fe4cb1b
 source_lines: 397–432
@@ -21038,7 +21038,7 @@ L432 |       "name": "side_panels_legacy_correction_expansion_opens_right_correc
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-side-panels-results.json
 source_sha256: 59de045176b647d9200fd9d0c319536ad199c62eb5ebfd80022dfcfa3fe4cb1b
 source_lines: 433–468
@@ -21086,7 +21086,7 @@ L468 |       "passed": true, ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-side-panels-results.json
 source_sha256: 59de045176b647d9200fd9d0c319536ad199c62eb5ebfd80022dfcfa3fe4cb1b
 source_lines: 469–504
@@ -21134,7 +21134,7 @@ L504 |       "kind": "side-layout", ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-side-panels-results.json
 source_sha256: 59de045176b647d9200fd9d0c319536ad199c62eb5ebfd80022dfcfa3fe4cb1b
 source_lines: 505–540
@@ -21182,7 +21182,7 @@ L540 | } ⟦EOL⟧
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-summary.json
 source_sha256: f75ba364ef9aeffe42373588563f12e44e4a056dcf73d767943e7438c30ba80f
 source_lines: 1–36
@@ -21230,7 +21230,7 @@ L36 |     "tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs": "c11b2
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-summary.json
 source_sha256: f75ba364ef9aeffe42373588563f12e44e4a056dcf73d767943e7438c30ba80f
 source_lines: 37–72
@@ -21278,7 +21278,7 @@ L72 |     }, ⟦EOL⟧
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-summary.json
 source_sha256: f75ba364ef9aeffe42373588563f12e44e4a056dcf73d767943e7438c30ba80f
 source_lines: 73–108
@@ -21326,7 +21326,7 @@ L108 |     { ⟦EOL⟧
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-summary.json
 source_sha256: f75ba364ef9aeffe42373588563f12e44e4a056dcf73d767943e7438c30ba80f
 source_lines: 109–144
@@ -21374,7 +21374,7 @@ L144 |       "mode": "replacement-workflow", ⟦EOL⟧
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-summary.json
 source_sha256: f75ba364ef9aeffe42373588563f12e44e4a056dcf73d767943e7438c30ba80f
 source_lines: 145–180
@@ -21422,7 +21422,7 @@ L180 |       "passed": true, ⟦EOL⟧
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-summary.json
 source_sha256: f75ba364ef9aeffe42373588563f12e44e4a056dcf73d767943e7438c30ba80f
 source_lines: 181–204
@@ -21458,7 +21458,7 @@ L204 | } ⟦EOL⟧
 ## ui-sync-levels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-sync-levels-results.json
 source_sha256: 4ab280e0f9f412eb7e0f495abb759f908e57fe7f0c8ff9280a10e6e19d761ffa
 source_lines: 1–36
@@ -21506,7 +21506,7 @@ L36 |       "details": null ⟦EOL⟧
 ## ui-sync-levels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-sync-levels-results.json
 source_sha256: 4ab280e0f9f412eb7e0f495abb759f908e57fe7f0c8ff9280a10e6e19d761ffa
 source_lines: 37–72
@@ -21554,7 +21554,7 @@ L72 |     }, ⟦EOL⟧
 ## ui-sync-levels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-sync-levels-results.json
 source_sha256: 4ab280e0f9f412eb7e0f495abb759f908e57fe7f0c8ff9280a10e6e19d761ffa
 source_lines: 73–108
@@ -21602,7 +21602,7 @@ L108 |     { ⟦EOL⟧
 ## ui-sync-levels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-sync-levels-results.json
 source_sha256: 4ab280e0f9f412eb7e0f495abb759f908e57fe7f0c8ff9280a10e6e19d761ffa
 source_lines: 109–144
@@ -21650,7 +21650,7 @@ L144 |       "name": "retry_description_no_implicit_correction", ⟦EOL⟧
 ## ui-sync-levels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-sync-levels-results.json
 source_sha256: 4ab280e0f9f412eb7e0f495abb759f908e57fe7f0c8ff9280a10e6e19d761ffa
 source_lines: 145–179
@@ -21697,7 +21697,7 @@ L179 | } ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 1–36
@@ -21745,7 +21745,7 @@ L36 |       "details": null ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 37–72
@@ -21793,7 +21793,7 @@ L72 |         "examined": 15 ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 73–108
@@ -21841,7 +21841,7 @@ L108 |       "details": null ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 109–144
@@ -21889,7 +21889,7 @@ L144 |     }, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 145–180
@@ -21937,7 +21937,7 @@ L180 |     { ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 181–216
@@ -21985,7 +21985,7 @@ L216 |       "name": "visual_progress_only_snapshot_preserves_selection_without_
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 217–252
@@ -22033,7 +22033,7 @@ L252 |       "passed": true, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 253–288
@@ -22081,7 +22081,7 @@ L288 |       "details": null ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 289–324
@@ -22129,7 +22129,7 @@ L324 |     { ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 325–360
@@ -22177,7 +22177,7 @@ L360 |       "passed": true, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 361–396
@@ -22225,7 +22225,7 @@ L396 |     }, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 397–432
@@ -22273,7 +22273,7 @@ L432 |         "inspectorScroll": 0, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 433–468
@@ -22321,7 +22321,7 @@ L468 |       } ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 469–504
@@ -22369,7 +22369,7 @@ L504 |     { ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 505–540
@@ -22417,7 +22417,7 @@ L540 |       "name": "visual_preview_scenes_never_dispatch_controller_work", ⟦
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 541–576
@@ -22465,7 +22465,7 @@ L576 |       "theme": "Light", ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 577–612
@@ -22513,7 +22513,7 @@ L612 |       "ActualWidth": 920.8000000000001, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 613–648
@@ -22561,7 +22561,7 @@ L648 |       "mapHeight": 604.2, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json
 source_sha256: 485e087e6ca0eba56e68580f075d9bd9486fa8ab07791e9ec0b99020804f5f13
 source_lines: 649–669
@@ -22594,7 +22594,7 @@ L669 | } ⟦EOL⟧
 ## .gitattributes
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/.gitattributes
 source_sha256: ac906ae462798f719b3ffb9a3c15bb327c2d2b7697d8b73d896d4c651bb9e601
 source_lines: 1–2
@@ -22608,7 +22608,7 @@ L2 | *.json -text whitespace=cr-at-eol ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 1–36
@@ -22656,7 +22656,7 @@ L36 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 37–72
@@ -22704,7 +22704,7 @@ L72 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 73–108
@@ -22752,7 +22752,7 @@ L108 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 109–144
@@ -22800,7 +22800,7 @@ L144 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 145–180
@@ -22848,7 +22848,7 @@ L180 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 181–216
@@ -22896,7 +22896,7 @@ L216 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 217–252
@@ -22944,7 +22944,7 @@ L252 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 253–288
@@ -22992,7 +22992,7 @@ L288 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 289–324
@@ -23040,7 +23040,7 @@ L324 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 325–360
@@ -23088,7 +23088,7 @@ L360 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 361–396
@@ -23136,7 +23136,7 @@ L396 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 397–432
@@ -23184,7 +23184,7 @@ L432 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 433–468
@@ -23232,7 +23232,7 @@ L468 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 469–504
@@ -23280,7 +23280,7 @@ L504 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 505–540
@@ -23328,7 +23328,7 @@ L540 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 541–576
@@ -23376,7 +23376,7 @@ L576 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 577–612
@@ -23424,7 +23424,7 @@ L612 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 613–648
@@ -23472,7 +23472,7 @@ L648 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 649–684
@@ -23520,7 +23520,7 @@ L684 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 685–720
@@ -23568,7 +23568,7 @@ L720 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 721–756
@@ -23616,7 +23616,7 @@ L756 |       "passed": true ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 757–792
@@ -23664,7 +23664,7 @@ L792 |   }, ⟦EOL⟧
 ## backend-read.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/backend-read.json
 source_sha256: 611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5
 source_lines: 793–794
@@ -23678,7 +23678,7 @@ L794 | } ⟦EOL⟧
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 1–36
@@ -23726,7 +23726,7 @@ L36 |       "name": "changed_backend_context_prevents_save", ⟦EOL⟧
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 37–72
@@ -23774,7 +23774,7 @@ L72 |       "name": "partial_error_preserves_remaining_and_blocks_old_candidate"
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 73–108
@@ -23822,7 +23822,7 @@ L108 |       "name": "rollback_creates_new_revision_and_restores_base", ⟦EOL�
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 109–144
@@ -23870,7 +23870,7 @@ L144 |       "name": "initial_session_write_failure_releases_operation_and_keeps
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 145–180
@@ -23918,7 +23918,7 @@ L180 |       "name": "cancelled_sync_retries_current_context_without_permanent_r
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 181–216
@@ -23966,7 +23966,7 @@ L216 |       "name": "representative_copy_colors_target_cells_only_after_actual_
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 217–252
@@ -24014,7 +24014,7 @@ L252 |       "name": "file_monitor_observes_whole_result_directory_moves", ⟦EO
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 253–288
@@ -24062,7 +24062,7 @@ L288 |       "name": "final_saved_empty_init_and_real_zero_remain_distinct", ⟦
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 289–324
@@ -24110,7 +24110,7 @@ L324 |       "name": "final_own_save_waits_for_old_inflight_read_then_reloads_co
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 325–360
@@ -24158,7 +24158,7 @@ L360 |       "name": "coverage_export_keeps_original_raw_columns_and_adds_displa
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 361–396
@@ -24206,7 +24206,7 @@ L396 |       "name": "hardening_throwing_changed_subscriber_does_not_leak_comman
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 397–432
@@ -24254,7 +24254,7 @@ L432 |       "name": "hardening_beam_growth_preserves_native_raw_and_shared_offs
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 433–468
@@ -24302,7 +24302,7 @@ L468 |       "name": "file_workspace_reconnects_legacy_source_and_requires_fresh
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 469–504
@@ -24350,7 +24350,7 @@ L504 |       "name": "file_apply_does_not_make_old_native_hole_measurement_fresh
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 505–540
@@ -24398,7 +24398,7 @@ L540 |       "name": "offset_init_pending_blocks_movement_new_measurement_copy_c
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 541–576
@@ -24446,7 +24446,7 @@ L576 |       "name": "reconnect_preserves_and_restores_target_frame_pending_cand
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 577–612
@@ -24494,7 +24494,7 @@ L612 |       "name": "scoped_init_save_failure_preserves_native_baseline_and_dra
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 613–648
@@ -24542,7 +24542,7 @@ L648 |       "name": "refresh_and_existing_file_import_do_not_advance_actual_mea
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 649–684
@@ -24590,7 +24590,7 @@ L684 |       "name": "undo_redo_are_bounded_at_ten_and_never_pass_either_end", �
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 685–720
@@ -24638,7 +24638,7 @@ L720 |       "name": "fresh_model_without_measured_offset_accepts_move_then_meas
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 721–756
@@ -24686,7 +24686,7 @@ L756 |       "name": "draft_recovery_backup_failure_never_overwrites_original_ch
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 757–792
@@ -24734,7 +24734,7 @@ L792 |       "name": "pending_init_save_revalidates_after_limits_change_without_
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 793–828
@@ -24782,7 +24782,7 @@ L828 |       "name": "retry_failed_queue_does_not_force_old_remaining_when_new_p
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 829–864
@@ -24830,7 +24830,7 @@ L864 |       "name": "active_flying_failure_clears_line_then_new_p2p_selection_i
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 865–900
@@ -24878,7 +24878,7 @@ L900 |       "name": "first_load_auto_incomplete_recovery_backs_up_exact_bytes_a
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 901–936
@@ -24926,7 +24926,7 @@ L936 |       "name": "first_load_file_return_after_other_shot_save_keeps_capture
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 937–972
@@ -24974,7 +24974,7 @@ L972 |       "name": "init_recovery_controller_all_init_saves_large_negative_bas
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 973–1008
@@ -25022,7 +25022,7 @@ L1008 |       "name": "startup_preload_reads_resolved_recipe_final_without_guard
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 1009–1044
@@ -25070,7 +25070,7 @@ L1044 |       "name": "operator_ng_raw_is_preserved_while_manual_ok_is_separatel
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 1045–1080
@@ -25118,7 +25118,7 @@ L1080 |       "name": "bulk_final_followup_revision_is_reported_as_superseded_wi
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 1081–1116
@@ -25166,7 +25166,7 @@ L1116 |       "name": "representative_residual_adds_once_to_each_nonzero_target_
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 1117–1152
@@ -25214,7 +25214,7 @@ L1152 |       "name": "manual_legacy_save_endpoints_require_explicit_cell_and_fo
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 1153–1188
@@ -25262,7 +25262,7 @@ L1188 |       "name": "refresh_scope_clean_tab_entry_checks_current_authority_wi
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 1189–1224
@@ -25310,7 +25310,7 @@ L1224 |       "name": "refresh_scope_dirty_notification_does_not_bypass_required
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 1225–1260
@@ -25358,7 +25358,7 @@ L1260 |       "name": "overview_single_explicit_cell_does_not_expand_to_selected
 ## controller-production.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/controller-production.json
 source_sha256: 0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b
 source_lines: 1261–1294
@@ -25404,7 +25404,7 @@ L1294 | } ⟦EOL⟧
 ## core-multicell-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-multicell-review.json
 source_sha256: 7c42a5b76f843b22f1dfdb40cc9e227fdd35e7c71d1d7824eab646f305bcf5c6
 source_lines: 1–36
@@ -25452,7 +25452,7 @@ L36 |   "sourceFiles": [ ⟦EOL⟧
 ## core-multicell-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-multicell-review.json
 source_sha256: 7c42a5b76f843b22f1dfdb40cc9e227fdd35e7c71d1d7824eab646f305bcf5c6
 source_lines: 37–72
@@ -25500,7 +25500,7 @@ L72 |     "log": { ⟦EOL⟧
 ## core-multicell-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-multicell-review.json
 source_sha256: 7c42a5b76f843b22f1dfdb40cc9e227fdd35e7c71d1d7824eab646f305bcf5c6
 source_lines: 73–108
@@ -25548,7 +25548,7 @@ L108 |     ], ⟦EOL⟧
 ## core-multicell-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-multicell-review.json
 source_sha256: 7c42a5b76f843b22f1dfdb40cc9e227fdd35e7c71d1d7824eab646f305bcf5c6
 source_lines: 109–144
@@ -25596,7 +25596,7 @@ L144 |       "warnings": 0, ⟦EOL⟧
 ## core-multicell-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-multicell-review.json
 source_sha256: 7c42a5b76f843b22f1dfdb40cc9e227fdd35e7c71d1d7824eab646f305bcf5c6
 source_lines: 145–180
@@ -25644,7 +25644,7 @@ L180 |       "sourceLinkedStandaloneWpf": true ⟦EOL⟧
 ## core-multicell-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-multicell-review.json
 source_sha256: 7c42a5b76f843b22f1dfdb40cc9e227fdd35e7c71d1d7824eab646f305bcf5c6
 source_lines: 181–216
@@ -25692,7 +25692,7 @@ L216 |       "bytes": 2227 ⟦EOL⟧
 ## core-multicell-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-multicell-review.json
 source_sha256: 7c42a5b76f843b22f1dfdb40cc9e227fdd35e7c71d1d7824eab646f305bcf5c6
 source_lines: 217–252
@@ -25740,7 +25740,7 @@ L252 |       "passed": true ⟦EOL⟧
 ## core-multicell-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-multicell-review.json
 source_sha256: 7c42a5b76f843b22f1dfdb40cc9e227fdd35e7c71d1d7824eab646f305bcf5c6
 source_lines: 253–275
@@ -25775,7 +25775,7 @@ L275 | } ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 1–36
@@ -25823,7 +25823,7 @@ L36 |       "name": "masked_measurement_rejected", ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 37–72
@@ -25871,7 +25871,7 @@ L72 |       "name": "copy_preview_rejects_changed_measurement", ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 73–108
@@ -25919,7 +25919,7 @@ L108 |       "name": "delta_limit_is_inclusive_at_boundary", ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 109–144
@@ -25967,7 +25967,7 @@ L144 |       "name": "apply_updates_unselected_beam_sibling_base", ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 145–180
@@ -26015,7 +26015,7 @@ L180 |       "name": "rollback_write_failure_preserves_current", ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 181–216
@@ -26063,7 +26063,7 @@ L216 |       "name": "move_only_does_not_modify_measurement", ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 217–252
@@ -26111,7 +26111,7 @@ L252 |       "name": "ten_thousand_points_no_implicit_record_limit", ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 253–288
@@ -26159,7 +26159,7 @@ L288 |       "name": "session_proxy_error_original_is_valid_not_invented", ⟦EO
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 289–324
@@ -26207,7 +26207,7 @@ L324 |       "name": "restored_measured_delta_cannot_override_raw_error", ⟦EOL
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 325–360
@@ -26255,7 +26255,7 @@ L360 |       "name": "actual_writer_values_beyond_quantization_tolerance_are_rej
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 361–396
@@ -26303,7 +26303,7 @@ L396 |       "name": "copy_to_different_groups_keeps_same_unconsumed_reference_f
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 397–432
@@ -26351,7 +26351,7 @@ L432 |       "name": "session_keeps_all_consumed_raw_not_only_latest", ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 433–468
@@ -26399,7 +26399,7 @@ L468 |       "name": "offset_init_can_remove_large_legacy_base_but_still_uses_to
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 469–504
@@ -26447,7 +26447,7 @@ L504 |       "name": "offset_replacement_import_still_enforces_delta_limit", ⟦
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 505–540
@@ -26495,7 +26495,7 @@ L540 |       "name": "scoped_init_commit_gray_metadata_propagates_across_head_si
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 541–576
@@ -26543,7 +26543,7 @@ L576 |       "name": "valid_measured_zero_initial_load_is_not_classified_as_expl
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 577–612
@@ -26591,7 +26591,7 @@ L612 |       "name": "legacy_measured_zero_session_without_init_metadata_remains
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 613–648
@@ -26639,7 +26639,7 @@ L648 |       "name": "bulk_consistent_beams_share_one_written_offset", ⟦EOL⟧
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 649–684
@@ -26687,7 +26687,7 @@ L684 |       "name": "history_changed_basis_clears_unsaved_residual_and_reserves
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 685–720
@@ -26735,7 +26735,7 @@ L720 |       "name": "history_reserved_write_blocks_other_undo_redo_or_measureme
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 721–756
@@ -26783,7 +26783,7 @@ L756 |       "name": "proxy_reference_is_flattened_and_keeps_frozen_final_after_
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 757–792
@@ -26831,7 +26831,7 @@ L792 |       "name": "saved_measurement_init_undo_redo_keep_authoritative_base_e
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 793–828
@@ -26879,7 +26879,7 @@ L828 |       "name": "retry_session_missing_before_versions_is_rejected_instead_
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 829–864
@@ -26927,7 +26927,7 @@ L864 |       "name": "state_copy_old_and_equal_time_external_sync_cannot_resurre
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 865–900
@@ -26975,7 +26975,7 @@ L900 |       "name": "init_recovery_head_scope_includes_shared_shot_siblings_but
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 901–936
@@ -27023,7 +27023,7 @@ L936 |       "name": "init_recovery_limit_edit_revalidates_current_absolute_draf
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 937–972
@@ -27071,7 +27071,7 @@ L972 |       "name": "operator_consumed_raw_and_repeated_explicit_input_never_re
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 973–1008
@@ -27119,7 +27119,7 @@ L1008 |       "name": "measured_representative_review_final_replaces_nonzero_tar
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 1009–1044
@@ -27167,7 +27167,7 @@ L1044 |       "name": "manual_policy_preserves_valid_accumulation_but_rejects_ol
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 1045–1080
@@ -27215,7 +27215,7 @@ L1080 |       "name": "already_applied_legacy_operator_requires_explicit_reackno
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 1081–1116
@@ -27263,7 +27263,7 @@ L1116 |       "name": "fresh_representative_raw_allows_one_new_increment_after_o
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 1117–1152
@@ -27311,7 +27311,7 @@ L1152 |       "name": "operation_preview_is_local_to_workspace_even_for_identica
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 1153–1188
@@ -27359,7 +27359,7 @@ L1188 |       "name": "multi_cell_population_excludes_ng_empty_masked_and_numeri
 ## core-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/core-results.json
 source_sha256: f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819
 source_lines: 1189–1223
@@ -27406,7 +27406,7 @@ L1223 | } ⟦EOL⟧
 ## incremental-loop.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/incremental-loop.json
 source_sha256: 7b4e551e3c792b2254f56c42da58ac1debcdfdf0413e000ed5c922734dfdd600
 source_lines: 1–36
@@ -27454,7 +27454,7 @@ L36 |     { ⟦EOL⟧
 ## incremental-loop.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/incremental-loop.json
 source_sha256: 7b4e551e3c792b2254f56c42da58ac1debcdfdf0413e000ed5c922734dfdd600
 source_lines: 37–72
@@ -27502,7 +27502,7 @@ L72 |     { ⟦EOL⟧
 ## incremental-loop.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/incremental-loop.json
 source_sha256: 7b4e551e3c792b2254f56c42da58ac1debcdfdf0413e000ed5c922734dfdd600
 source_lines: 73–97
@@ -27539,7 +27539,7 @@ L97 | } ⟦EOL⟧
 ## legacy-serialization.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/legacy-serialization.json
 source_sha256: e4315554e30ea6b8597e43faf374403b5b5c8088f914e3d7b77d585785acaf78
 source_lines: 1–36
@@ -27587,7 +27587,7 @@ L36 |       "mode": "proxy", ⟦EOL⟧
 ## legacy-serialization.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/legacy-serialization.json
 source_sha256: e4315554e30ea6b8597e43faf374403b5b5c8088f914e3d7b77d585785acaf78
 source_lines: 37–72
@@ -27635,7 +27635,7 @@ L72 |       "check": "current base10 plus raw3 becomes13 without adding captured
 ## legacy-serialization.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/legacy-serialization.json
 source_sha256: e4315554e30ea6b8597e43faf374403b5b5c8088f914e3d7b77d585785acaf78
 source_lines: 73–108
@@ -27683,7 +27683,7 @@ L108 |       "passed": true ⟦EOL⟧
 ## legacy-serialization.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/legacy-serialization.json
 source_sha256: e4315554e30ea6b8597e43faf374403b5b5c8088f914e3d7b77d585785acaf78
 source_lines: 109–144
@@ -27731,7 +27731,7 @@ L144 |     }, ⟦EOL⟧
 ## legacy-serialization.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/legacy-serialization.json
 source_sha256: e4315554e30ea6b8597e43faf374403b5b5c8088f914e3d7b77d585785acaf78
 source_lines: 145–180
@@ -27779,7 +27779,7 @@ L180 |     { ⟦EOL⟧
 ## legacy-serialization.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/legacy-serialization.json
 source_sha256: e4315554e30ea6b8597e43faf374403b5b5c8088f914e3d7b77d585785acaf78
 source_lines: 181–207
@@ -27818,7 +27818,7 @@ L207 | } ⟦EOL⟧
 ## qa-refresh-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/qa-refresh-review.json
 source_sha256: 6ca9cf8599cc136b056e920ade6cbe2d4ee91a8b18b130361b65a4ed7ec24d4e
 source_lines: 1–36
@@ -27866,7 +27866,7 @@ L36 |       "required Current authority/CSV SHA safety remains" ⟦EOL⟧
 ## qa-refresh-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/qa-refresh-review.json
 source_sha256: 6ca9cf8599cc136b056e920ade6cbe2d4ee91a8b18b130361b65a4ed7ec24d4e
 source_lines: 37–72
@@ -27914,7 +27914,7 @@ L72 |           "sha256": "87113c68fb3bc156016e2d8b616a591a84805a94f668155f8bacd
 ## qa-refresh-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/qa-refresh-review.json
 source_sha256: 6ca9cf8599cc136b056e920ade6cbe2d4ee91a8b18b130361b65a4ed7ec24d4e
 source_lines: 73–108
@@ -27962,7 +27962,7 @@ L108 |       "report": "core-results.json", ⟦EOL⟧
 ## qa-refresh-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/qa-refresh-review.json
 source_sha256: 6ca9cf8599cc136b056e920ade6cbe2d4ee91a8b18b130361b65a4ed7ec24d4e
 source_lines: 109–144
@@ -28010,7 +28010,7 @@ L144 |       "actualBackend": 194, ⟦EOL⟧
 ## qa-refresh-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/qa-refresh-review.json
 source_sha256: 6ca9cf8599cc136b056e920ade6cbe2d4ee91a8b18b130361b65a4ed7ec24d4e
 source_lines: 145–180
@@ -28058,7 +28058,7 @@ L180 |     "controllerWriterThenNewMonitor": "ReplacementWorkflowCsvCases.cs:29-
 ## qa-refresh-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/qa-refresh-review.json
 source_sha256: 6ca9cf8599cc136b056e920ade6cbe2d4ee91a8b18b130361b65a4ed7ec24d4e
 source_lines: 181–216
@@ -28106,7 +28106,7 @@ L216 |       "diagnostic": "CS0117 direct internal method access in CurrentPosit
 ## qa-refresh-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/qa-refresh-review.json
 source_sha256: 6ca9cf8599cc136b056e920ade6cbe2d4ee91a8b18b130361b65a4ed7ec24d4e
 source_lines: 217–223
@@ -28125,7 +28125,7 @@ L223 | } ⟦EOL⟧
 ## root-integration-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/root-integration-review.json
 source_sha256: bce5a27f28a2dcf7ca3042a90302075f9b791d2489dde1b4d18b624652b3f7b7
 source_lines: 1–36
@@ -28173,7 +28173,7 @@ L36 |     "core-results.json": { ⟦EOL⟧
 ## root-integration-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/root-integration-review.json
 source_sha256: bce5a27f28a2dcf7ca3042a90302075f9b791d2489dde1b4d18b624652b3f7b7
 source_lines: 37–72
@@ -28221,7 +28221,7 @@ L72 |     "Drilling.UI/Menu/Menus/CManualInspectionController.cs": "5677d618a3d0
 ## root-integration-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/root-integration-review.json
 source_sha256: bce5a27f28a2dcf7ca3042a90302075f9b791d2489dde1b4d18b624652b3f7b7
 source_lines: 73–107
@@ -28268,7 +28268,7 @@ L107 | } ⟦EOL⟧
 ## scope-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/scope-results.json
 source_sha256: 241516f391eb5901600c6a867f51fafc86124c79b97a7b43d38ac98cd16090d3
 source_lines: 1–36
@@ -28316,7 +28316,7 @@ L36 |     }, ⟦EOL⟧
 ## scope-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/scope-results.json
 source_sha256: 241516f391eb5901600c6a867f51fafc86124c79b97a7b43d38ac98cd16090d3
 source_lines: 37–72
@@ -28364,7 +28364,7 @@ L72 |     }, ⟦EOL⟧
 ## scope-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/scope-results.json
 source_sha256: 241516f391eb5901600c6a867f51fafc86124c79b97a7b43d38ac98cd16090d3
 source_lines: 73–108
@@ -28412,7 +28412,7 @@ L108 |     }, ⟦EOL⟧
 ## scope-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/scope-results.json
 source_sha256: 241516f391eb5901600c6a867f51fafc86124c79b97a7b43d38ac98cd16090d3
 source_lines: 109–144
@@ -28460,7 +28460,7 @@ L144 |     }, ⟦EOL⟧
 ## scope-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/scope-results.json
 source_sha256: 241516f391eb5901600c6a867f51fafc86124c79b97a7b43d38ac98cd16090d3
 source_lines: 145–180
@@ -28508,7 +28508,7 @@ L180 |     "docs/ManualInspection/validation/11.25.1/core-results.json", ⟦EOL�
 ## scope-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/scope-results.json
 source_sha256: 241516f391eb5901600c6a867f51fafc86124c79b97a7b43d38ac98cd16090d3
 source_lines: 181–216
@@ -28556,7 +28556,7 @@ L216 |     "tests/ManualInspection/BackendReadHarness/Program.cs", ⟦EOL⟧
 ## scope-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/scope-results.json
 source_sha256: 241516f391eb5901600c6a867f51fafc86124c79b97a7b43d38ac98cd16090d3
 source_lines: 217–252
@@ -28604,7 +28604,7 @@ L252 |     "Drilling.UI/Drilling.UI.csproj": "9f14877c389172800de4d3cab365f884a4
 ## scope-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/scope-results.json
 source_sha256: 241516f391eb5901600c6a867f51fafc86124c79b97a7b43d38ac98cd16090d3
 source_lines: 253–275
@@ -28639,7 +28639,7 @@ L275 | } ⟦EOL⟧
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-bulk-final-consistency-results.json
 source_sha256: e9dce5d5cc13047197f4e240b9f2d193ed15cd903f5c969432076c7e8981bc9a
 source_lines: 1–36
@@ -28687,7 +28687,7 @@ L36 |     { ⟦EOL⟧
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-bulk-final-consistency-results.json
 source_sha256: e9dce5d5cc13047197f4e240b9f2d193ed15cd903f5c969432076c7e8981bc9a
 source_lines: 37–72
@@ -28735,7 +28735,7 @@ L72 |       "name": "bulk_final_apply_changes_display_basis_without_rewriting_ra
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-bulk-final-consistency-results.json
 source_sha256: e9dce5d5cc13047197f4e240b9f2d193ed15cd903f5c969432076c7e8981bc9a
 source_lines: 73–108
@@ -28783,7 +28783,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-bulk-final-consistency-results.json
 source_sha256: e9dce5d5cc13047197f4e240b9f2d193ed15cd903f5c969432076c7e8981bc9a
 source_lines: 109–144
@@ -28831,7 +28831,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-bulk-final-consistency-results.json
 source_sha256: e9dce5d5cc13047197f4e240b9f2d193ed15cd903f5c969432076c7e8981bc9a
 source_lines: 145–180
@@ -28879,7 +28879,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-bulk-final-consistency-results.json
 source_sha256: e9dce5d5cc13047197f4e240b9f2d193ed15cd903f5c969432076c7e8981bc9a
 source_lines: 181–216
@@ -28927,7 +28927,7 @@ L216 |     { ⟦EOL⟧
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-bulk-final-consistency-results.json
 source_sha256: e9dce5d5cc13047197f4e240b9f2d193ed15cd903f5c969432076c7e8981bc9a
 source_lines: 217–252
@@ -28975,7 +28975,7 @@ L252 |   "observations": [ ⟦EOL⟧
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-bulk-final-consistency-results.json
 source_sha256: e9dce5d5cc13047197f4e240b9f2d193ed15cd903f5c969432076c7e8981bc9a
 source_lines: 253–288
@@ -29023,7 +29023,7 @@ L288 |       "currentMode": "level" ⟦EOL⟧
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-bulk-final-consistency-results.json
 source_sha256: e9dce5d5cc13047197f4e240b9f2d193ed15cd903f5c969432076c7e8981bc9a
 source_lines: 289–324
@@ -29071,7 +29071,7 @@ L324 |       "ActualHeight": 444.20000000000005, ⟦EOL⟧
 ## ui-bulk-final-consistency-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-bulk-final-consistency-results.json
 source_sha256: e9dce5d5cc13047197f4e240b9f2d193ed15cd903f5c969432076c7e8981bc9a
 source_lines: 325–357
@@ -29116,7 +29116,7 @@ L357 | } ⟦EOL⟧
 ## ui-bulk-history-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-bulk-history-results.json
 source_sha256: 6589637a7075a6874eaebd79508cacd8fce21166560d0f9b2be8b2ed5a4224a5
 source_lines: 1–36
@@ -29164,7 +29164,7 @@ L36 |     { ⟦EOL⟧
 ## ui-bulk-history-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-bulk-history-results.json
 source_sha256: 6589637a7075a6874eaebd79508cacd8fce21166560d0f9b2be8b2ed5a4224a5
 source_lines: 37–72
@@ -29212,7 +29212,7 @@ L72 |       "name": "bulk_ui_lost_eligibility_during_confirmation_cannot_apply",
 ## ui-bulk-history-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-bulk-history-results.json
 source_sha256: 6589637a7075a6874eaebd79508cacd8fce21166560d0f9b2be8b2ed5a4224a5
 source_lines: 73–108
@@ -29260,7 +29260,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-bulk-history-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-bulk-history-results.json
 source_sha256: 6589637a7075a6874eaebd79508cacd8fce21166560d0f9b2be8b2ed5a4224a5
 source_lines: 109–144
@@ -29308,7 +29308,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-bulk-history-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-bulk-history-results.json
 source_sha256: 6589637a7075a6874eaebd79508cacd8fce21166560d0f9b2be8b2ed5a4224a5
 source_lines: 145–180
@@ -29356,7 +29356,7 @@ L180 |     } ⟦EOL⟧
 ## ui-bulk-history-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-bulk-history-results.json
 source_sha256: 6589637a7075a6874eaebd79508cacd8fce21166560d0f9b2be8b2ed5a4224a5
 source_lines: 181–190
@@ -29378,7 +29378,7 @@ L190 | } ⟦EOL⟧
 ## ui-cell-csv-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-csv-workflow-results.json
 source_sha256: 4e08b6330b1161b91715797559bce477e250902bdbb8427121528b8fdc6ace0a
 source_lines: 1–36
@@ -29426,7 +29426,7 @@ L36 |     { ⟦EOL⟧
 ## ui-cell-csv-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-csv-workflow-results.json
 source_sha256: 4e08b6330b1161b91715797559bce477e250902bdbb8427121528b8fdc6ace0a
 source_lines: 37–72
@@ -29474,7 +29474,7 @@ L72 |       "name": "cell_csv_incomplete_measurement_blocks_import_only_Light", 
 ## ui-cell-csv-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-csv-workflow-results.json
 source_sha256: 4e08b6330b1161b91715797559bce477e250902bdbb8427121528b8fdc6ace0a
 source_lines: 73–108
@@ -29522,7 +29522,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-cell-csv-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-csv-workflow-results.json
 source_sha256: 4e08b6330b1161b91715797559bce477e250902bdbb8427121528b8fdc6ace0a
 source_lines: 109–144
@@ -29570,7 +29570,7 @@ L144 |       "theme": "Dark", ⟦EOL⟧
 ## ui-cell-csv-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-csv-workflow-results.json
 source_sha256: 4e08b6330b1161b91715797559bce477e250902bdbb8427121528b8fdc6ace0a
 source_lines: 145–178
@@ -29616,7 +29616,7 @@ L178 | } ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 1–36
@@ -29664,7 +29664,7 @@ L36 |     { ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 37–72
@@ -29712,7 +29712,7 @@ L72 |       "name": "scatter_invalid_fixed_half_range_rejected_-1", ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 73–108
@@ -29760,7 +29760,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 109–144
@@ -29808,7 +29808,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 145–180
@@ -29856,7 +29856,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 181–216
@@ -29904,7 +29904,7 @@ L216 |     { ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 217–252
@@ -29952,7 +29952,7 @@ L252 |       "name": "scatter_range_UI_fixes_equal_symmetric_axes", ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 253–288
@@ -30000,7 +30000,7 @@ L288 |       "passed": true, ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 289–324
@@ -30048,7 +30048,7 @@ L324 |       "details": null ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 325–360
@@ -30096,7 +30096,7 @@ L360 |     { ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 361–396
@@ -30144,7 +30144,7 @@ L396 |       "passed": true, ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 397–432
@@ -30192,7 +30192,7 @@ L432 |       "details": null ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 433–468
@@ -30240,7 +30240,7 @@ L468 |     }, ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 469–504
@@ -30288,7 +30288,7 @@ L504 |     { ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 505–540
@@ -30336,7 +30336,7 @@ L540 |       "name": "overview_missing_recipe_geometry_keeps_logical_cell_naviga
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 541–576
@@ -30384,7 +30384,7 @@ L576 |       "passed": true, ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 577–612
@@ -30432,7 +30432,7 @@ L612 |       "details": null ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 613–648
@@ -30480,7 +30480,7 @@ L648 |     }, ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 649–684
@@ -30528,7 +30528,7 @@ L684 |     { ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 685–720
@@ -30576,7 +30576,7 @@ L720 |       "name": "map_keyboard_space_opens_existing_action_context_menu_with
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 721–756
@@ -30624,7 +30624,7 @@ L756 |       "passed": true, ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 757–792
@@ -30672,7 +30672,7 @@ L792 |       "details": null ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 793–828
@@ -30720,7 +30720,7 @@ L828 |     }, ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 829–864
@@ -30768,7 +30768,7 @@ L864 |     { ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 865–900
@@ -30816,7 +30816,7 @@ L900 |       "name": "measurement_blink_hidden_surface_stops_timer", ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 901–936
@@ -30864,7 +30864,7 @@ L936 |     { ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 937–972
@@ -30912,7 +30912,7 @@ L972 |         { ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 973–1008
@@ -30960,7 +30960,7 @@ L1008 |       "fontRangeDip": { ⟦EOL⟧
 ## ui-cell-overview-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json
 source_sha256: 498ed1affe46a3bc83d4d96dd1a798bb605705c7546f4a0d944b7e6e06721644
 source_lines: 1009–1032
@@ -30996,7 +30996,7 @@ L1032 | } ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 1–36
@@ -31044,7 +31044,7 @@ L36 |       "details": null ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 37–72
@@ -31092,7 +31092,7 @@ L72 |     }, ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 73–108
@@ -31140,7 +31140,7 @@ L108 |     { ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 109–144
@@ -31188,7 +31188,7 @@ L144 |       "passed": true, ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 145–180
@@ -31236,7 +31236,7 @@ L180 |     { ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 181–216
@@ -31284,7 +31284,7 @@ L216 |         "slots": 240, ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 217–252
@@ -31332,7 +31332,7 @@ L252 |       "passed": true, ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 253–288
@@ -31380,7 +31380,7 @@ L288 |         "ViewportHeight": 0, ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 289–324
@@ -31428,7 +31428,7 @@ L324 |       "details": { ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 325–360
@@ -31476,7 +31476,7 @@ L360 |         "ActualHeight": 604.2 ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 361–396
@@ -31524,7 +31524,7 @@ L396 |         "mapHeight": 444.20000000000005, ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 397–432
@@ -31572,7 +31572,7 @@ L432 |       "passed": true, ⟦EOL⟧
 ## ui-coverage-compact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-coverage-compact-results.json
 source_sha256: 6c563041a8baaa369362597f8ea1a3820d0ecb9563a919fa15df54b4a4376349
 source_lines: 433–466
@@ -31618,7 +31618,7 @@ L466 | } ⟦EOL⟧
 ## ui-cross-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cross-review.json
 source_sha256: 5ac81ff506fa21e6d0b7fc97b0542ab4f72fa1ce0649177e786d55c06bb69f6a
 source_lines: 1–36
@@ -31666,7 +31666,7 @@ L36 |     } ⟦EOL⟧
 ## ui-cross-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cross-review.json
 source_sha256: 5ac81ff506fa21e6d0b7fc97b0542ab4f72fa1ce0649177e786d55c06bb69f6a
 source_lines: 37–72
@@ -31714,7 +31714,7 @@ L72 |     { ⟦EOL⟧
 ## ui-cross-review.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-cross-review.json
 source_sha256: 5ac81ff506fa21e6d0b7fc97b0542ab4f72fa1ce0649177e786d55c06bb69f6a
 source_lines: 73–91
@@ -31745,7 +31745,7 @@ L91 | } ⟦EOL⟧
 ## ui-existing-final-csv-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-existing-final-csv-results.json
 source_sha256: a62cb36a192c514a577d773863ce0830192e67db20a4d39373d8db17b68e79b5
 source_lines: 1–36
@@ -31793,7 +31793,7 @@ L36 |     { ⟦EOL⟧
 ## ui-existing-final-csv-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-existing-final-csv-results.json
 source_sha256: a62cb36a192c514a577d773863ce0830192e67db20a4d39373d8db17b68e79b5
 source_lines: 37–72
@@ -31841,7 +31841,7 @@ L72 |       "name": "existing_csv_theme_keeps_fixed_measurement_view_Darknoteboo
 ## ui-existing-final-csv-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-existing-final-csv-results.json
 source_sha256: a62cb36a192c514a577d773863ce0830192e67db20a4d39373d8db17b68e79b5
 source_lines: 73–108
@@ -31889,7 +31889,7 @@ L108 |     { ⟦EOL⟧
 ## ui-existing-final-csv-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-existing-final-csv-results.json
 source_sha256: a62cb36a192c514a577d773863ce0830192e67db20a4d39373d8db17b68e79b5
 source_lines: 109–144
@@ -31937,7 +31937,7 @@ L144 |   "scope": "Actual source-linked WPF control constructed directly, defaul
 ## ui-existing-final-csv-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-existing-final-csv-results.json
 source_sha256: a62cb36a192c514a577d773863ce0830192e67db20a4d39373d8db17b68e79b5
 source_lines: 145–145
@@ -31950,7 +31950,7 @@ L145 | } ⟦EOL⟧
 ## ui-final-offsets-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-final-offsets-results.json
 source_sha256: 2ae164f487f2d36db93469c74e1e600bc50500b09b01c1cad1c96461cab40ea5
 source_lines: 1–36
@@ -31998,7 +31998,7 @@ L36 |     { ⟦EOL⟧
 ## ui-final-offsets-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-final-offsets-results.json
 source_sha256: 2ae164f487f2d36db93469c74e1e600bc50500b09b01c1cad1c96461cab40ea5
 source_lines: 37–72
@@ -32046,7 +32046,7 @@ L72 |       "name": "final_metadata_does_not_add_another_action_Lightnotebook", 
 ## ui-final-offsets-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-final-offsets-results.json
 source_sha256: 2ae164f487f2d36db93469c74e1e600bc50500b09b01c1cad1c96461cab40ea5
 source_lines: 73–108
@@ -32094,7 +32094,7 @@ L108 |       "ActualHeight": 444.20000000000005 ⟦EOL⟧
 ## ui-final-offsets-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-final-offsets-results.json
 source_sha256: 2ae164f487f2d36db93469c74e1e600bc50500b09b01c1cad1c96461cab40ea5
 source_lines: 109–125
@@ -32123,7 +32123,7 @@ L125 | } ⟦EOL⟧
 ## ui-hardening-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-hardening-results.json
 source_sha256: e9d5eb815c775ae4f806faf63b3a1dbfe685a11f2372869bed8a2d082325b048
 source_lines: 1–36
@@ -32171,7 +32171,7 @@ L36 |       "details": null ⟦EOL⟧
 ## ui-hardening-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-hardening-results.json
 source_sha256: e9d5eb815c775ae4f806faf63b3a1dbfe685a11f2372869bed8a2d082325b048
 source_lines: 37–72
@@ -32219,7 +32219,7 @@ L72 |     }, ⟦EOL⟧
 ## ui-hardening-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-hardening-results.json
 source_sha256: e9d5eb815c775ae4f806faf63b3a1dbfe685a11f2372869bed8a2d082325b048
 source_lines: 73–108
@@ -32267,7 +32267,7 @@ L108 |     { ⟦EOL⟧
 ## ui-hardening-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-hardening-results.json
 source_sha256: e9d5eb815c775ae4f806faf63b3a1dbfe685a11f2372869bed8a2d082325b048
 source_lines: 109–144
@@ -32315,7 +32315,7 @@ L144 |       "name": "stop_bypasses_busy_readonly_and_stale_guards", ⟦EOL⟧
 ## ui-hardening-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-hardening-results.json
 source_sha256: e9d5eb815c775ae4f806faf63b3a1dbfe685a11f2372869bed8a2d082325b048
 source_lines: 145–159
@@ -32342,7 +32342,7 @@ L159 | } ⟦EOL⟧
 ## ui-integration-impact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-integration-impact-results.json
 source_sha256: e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2
 source_lines: 1–36
@@ -32390,7 +32390,7 @@ L36 |       "details": null ⟦EOL⟧
 ## ui-integration-impact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-integration-impact-results.json
 source_sha256: e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2
 source_lines: 37–72
@@ -32438,7 +32438,7 @@ L72 |     }, ⟦EOL⟧
 ## ui-integration-impact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-integration-impact-results.json
 source_sha256: e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2
 source_lines: 73–108
@@ -32486,7 +32486,7 @@ L108 |     { ⟦EOL⟧
 ## ui-integration-impact-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-integration-impact-results.json
 source_sha256: e371fced562983b3ec0800d69aa8765abfbae0f4cd4e67c80fe3ebedd730e4f2
 source_lines: 109–124
@@ -32514,7 +32514,7 @@ L124 | } ⟦EOL⟧
 ## ui-locate-cell-bulk-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-locate-cell-bulk-results.json
 source_sha256: e4d3758c97855d7932085ff9ad85f16a94941b09b906aa9f6d4cf00c0a8a48a5
 source_lines: 1–36
@@ -32562,7 +32562,7 @@ L36 |     { ⟦EOL⟧
 ## ui-locate-cell-bulk-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-locate-cell-bulk-results.json
 source_sha256: e4d3758c97855d7932085ff9ad85f16a94941b09b906aa9f6d4cf00c0a8a48a5
 source_lines: 37–72
@@ -32610,7 +32610,7 @@ L72 |       "name": "locate_Dark_busy_button_disabled", ⟦EOL⟧
 ## ui-locate-cell-bulk-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-locate-cell-bulk-results.json
 source_sha256: e4d3758c97855d7932085ff9ad85f16a94941b09b906aa9f6d4cf00c0a8a48a5
 source_lines: 73–108
@@ -32658,7 +32658,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-locate-cell-bulk-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-locate-cell-bulk-results.json
 source_sha256: e4d3758c97855d7932085ff9ad85f16a94941b09b906aa9f6d4cf00c0a8a48a5
 source_lines: 109–144
@@ -32706,7 +32706,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-locate-cell-bulk-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-locate-cell-bulk-results.json
 source_sha256: e4d3758c97855d7932085ff9ad85f16a94941b09b906aa9f6d4cf00c0a8a48a5
 source_lines: 145–180
@@ -32754,7 +32754,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-locate-cell-bulk-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-locate-cell-bulk-results.json
 source_sha256: e4d3758c97855d7932085ff9ad85f16a94941b09b906aa9f6d4cf00c0a8a48a5
 source_lines: 181–216
@@ -32802,7 +32802,7 @@ L216 |     { ⟦EOL⟧
 ## ui-locate-cell-bulk-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-locate-cell-bulk-results.json
 source_sha256: e4d3758c97855d7932085ff9ad85f16a94941b09b906aa9f6d4cf00c0a8a48a5
 source_lines: 217–252
@@ -32850,7 +32850,7 @@ L252 |       "name": "overview_bulk_cancel_never_dispatches", ⟦EOL⟧
 ## ui-locate-cell-bulk-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-locate-cell-bulk-results.json
 source_sha256: e4d3758c97855d7932085ff9ad85f16a94941b09b906aa9f6d4cf00c0a8a48a5
 source_lines: 253–288
@@ -32898,7 +32898,7 @@ L288 |       "passed": true, ⟦EOL⟧
 ## ui-locate-cell-bulk-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-locate-cell-bulk-results.json
 source_sha256: e4d3758c97855d7932085ff9ad85f16a94941b09b906aa9f6d4cf00c0a8a48a5
 source_lines: 289–324
@@ -32946,7 +32946,7 @@ L324 |       "details": null ⟦EOL⟧
 ## ui-locate-cell-bulk-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-locate-cell-bulk-results.json
 source_sha256: e4d3758c97855d7932085ff9ad85f16a94941b09b906aa9f6d4cf00c0a8a48a5
 source_lines: 325–360
@@ -32994,7 +32994,7 @@ L360 |     "Views/CManualInspectionUiContract.cs": "aa0371384c0ff175919f55eaaf82
 ## ui-locate-cell-bulk-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-locate-cell-bulk-results.json
 source_sha256: e4d3758c97855d7932085ff9ad85f16a94941b09b906aa9f6d4cf00c0a8a48a5
 source_lines: 361–365
@@ -33011,7 +33011,7 @@ L365 | } ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-map-first-results.json
 source_sha256: 529e7024bf8d4034cd5e9cc48e44dddd54630848024ce5a29cd6a764297368c5
 source_lines: 1–36
@@ -33059,7 +33059,7 @@ L36 |     }, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-map-first-results.json
 source_sha256: 529e7024bf8d4034cd5e9cc48e44dddd54630848024ce5a29cd6a764297368c5
 source_lines: 37–72
@@ -33107,7 +33107,7 @@ L72 |     }, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-map-first-results.json
 source_sha256: 529e7024bf8d4034cd5e9cc48e44dddd54630848024ce5a29cd6a764297368c5
 source_lines: 73–108
@@ -33155,7 +33155,7 @@ L108 |     }, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-map-first-results.json
 source_sha256: 529e7024bf8d4034cd5e9cc48e44dddd54630848024ce5a29cd6a764297368c5
 source_lines: 109–144
@@ -33203,7 +33203,7 @@ L144 |     }, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-map-first-results.json
 source_sha256: 529e7024bf8d4034cd5e9cc48e44dddd54630848024ce5a29cd6a764297368c5
 source_lines: 145–180
@@ -33251,7 +33251,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-map-first-results.json
 source_sha256: 529e7024bf8d4034cd5e9cc48e44dddd54630848024ce5a29cd6a764297368c5
 source_lines: 181–216
@@ -33299,7 +33299,7 @@ L216 |     }, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-map-first-results.json
 source_sha256: 529e7024bf8d4034cd5e9cc48e44dddd54630848024ce5a29cd6a764297368c5
 source_lines: 217–252
@@ -33347,7 +33347,7 @@ L252 |     }, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-map-first-results.json
 source_sha256: 529e7024bf8d4034cd5e9cc48e44dddd54630848024ce5a29cd6a764297368c5
 source_lines: 253–288
@@ -33395,7 +33395,7 @@ L288 |     }, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-map-first-results.json
 source_sha256: 529e7024bf8d4034cd5e9cc48e44dddd54630848024ce5a29cd6a764297368c5
 source_lines: 289–324
@@ -33443,7 +33443,7 @@ L324 |       "passed": true, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-map-first-results.json
 source_sha256: 529e7024bf8d4034cd5e9cc48e44dddd54630848024ce5a29cd6a764297368c5
 source_lines: 325–360
@@ -33491,7 +33491,7 @@ L360 |       "details": null ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-map-first-results.json
 source_sha256: 529e7024bf8d4034cd5e9cc48e44dddd54630848024ce5a29cd6a764297368c5
 source_lines: 361–396
@@ -33539,7 +33539,7 @@ L396 |         "ratio": 0.9779817323390548, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-map-first-results.json
 source_sha256: 529e7024bf8d4034cd5e9cc48e44dddd54630848024ce5a29cd6a764297368c5
 source_lines: 397–432
@@ -33587,7 +33587,7 @@ L432 |       "details": null ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-map-first-results.json
 source_sha256: 529e7024bf8d4034cd5e9cc48e44dddd54630848024ce5a29cd6a764297368c5
 source_lines: 433–468
@@ -33635,7 +33635,7 @@ L468 |       "viewHeight": 707.2, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-map-first-results.json
 source_sha256: 529e7024bf8d4034cd5e9cc48e44dddd54630848024ce5a29cd6a764297368c5
 source_lines: 469–504
@@ -33683,7 +33683,7 @@ L504 |       "ScrollableHeight": 0, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-map-first-results.json
 source_sha256: 529e7024bf8d4034cd5e9cc48e44dddd54630848024ce5a29cd6a764297368c5
 source_lines: 505–540
@@ -33731,7 +33731,7 @@ L540 |     }, ⟦EOL⟧
 ## ui-map-first-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-map-first-results.json
 source_sha256: 529e7024bf8d4034cd5e9cc48e44dddd54630848024ce5a29cd6a764297368c5
 source_lines: 541–559
@@ -33762,7 +33762,7 @@ L559 | } ⟦EOL⟧
 ## ui-measurement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-measurement-workflow-results.json
 source_sha256: 39dab9c024b1fd5fbccc494ab4d3b39a5fc6d75bf1f52b10609f6635c941ce07
 source_lines: 1–36
@@ -33810,7 +33810,7 @@ L36 |     { ⟦EOL⟧
 ## ui-measurement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-measurement-workflow-results.json
 source_sha256: 39dab9c024b1fd5fbccc494ab4d3b39a5fc6d75bf1f52b10609f6635c941ce07
 source_lines: 37–72
@@ -33858,7 +33858,7 @@ L72 |       "name": "workflow_ng_always_red_Dark_25", ⟦EOL⟧
 ## ui-measurement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-measurement-workflow-results.json
 source_sha256: 39dab9c024b1fd5fbccc494ab4d3b39a5fc6d75bf1f52b10609f6635c941ce07
 source_lines: 73–108
@@ -33906,7 +33906,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-measurement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-measurement-workflow-results.json
 source_sha256: 39dab9c024b1fd5fbccc494ab4d3b39a5fc6d75bf1f52b10609f6635c941ce07
 source_lines: 109–144
@@ -33954,7 +33954,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-measurement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-measurement-workflow-results.json
 source_sha256: 39dab9c024b1fd5fbccc494ab4d3b39a5fc6d75bf1f52b10609f6635c941ce07
 source_lines: 145–180
@@ -34002,7 +34002,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-measurement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-measurement-workflow-results.json
 source_sha256: 39dab9c024b1fd5fbccc494ab4d3b39a5fc6d75bf1f52b10609f6635c941ce07
 source_lines: 181–216
@@ -34050,7 +34050,7 @@ L216 |           "X": 3, ⟦EOL⟧
 ## ui-measurement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-measurement-workflow-results.json
 source_sha256: 39dab9c024b1fd5fbccc494ab4d3b39a5fc6d75bf1f52b10609f6635c941ce07
 source_lines: 217–252
@@ -34098,7 +34098,7 @@ L252 |       "passed": true, ⟦EOL⟧
 ## ui-measurement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-measurement-workflow-results.json
 source_sha256: 39dab9c024b1fd5fbccc494ab4d3b39a5fc6d75bf1f52b10609f6635c941ce07
 source_lines: 253–288
@@ -34146,7 +34146,7 @@ L288 |           } ⟦EOL⟧
 ## ui-measurement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-measurement-workflow-results.json
 source_sha256: 39dab9c024b1fd5fbccc494ab4d3b39a5fc6d75bf1f52b10609f6635c941ce07
 source_lines: 289–303
@@ -34173,7 +34173,7 @@ L303 | } ⟦EOL⟧
 ## ui-offset-init-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-offset-init-results.json
 source_sha256: 2e63bef9d8fbcb21992775f247b9f533b9a7022085c67913acff5656c457ff40
 source_lines: 1–36
@@ -34221,7 +34221,7 @@ L36 |     { ⟦EOL⟧
 ## ui-offset-init-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-offset-init-results.json
 source_sha256: 2e63bef9d8fbcb21992775f247b9f533b9a7022085c67913acff5656c457ff40
 source_lines: 37–72
@@ -34269,7 +34269,7 @@ L72 |       "name": "scatter_selected_cells_use_complete_current_populations", �
 ## ui-offset-init-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-offset-init-results.json
 source_sha256: 2e63bef9d8fbcb21992775f247b9f533b9a7022085c67913acff5656c457ff40
 source_lines: 73–108
@@ -34317,7 +34317,7 @@ L108 |     "Views/CManualInspectionScatterControl.cs": "1cc3fb7be94547c2e714d880
 ## ui-offset-init-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-offset-init-results.json
 source_sha256: 2e63bef9d8fbcb21992775f247b9f533b9a7022085c67913acff5656c457ff40
 source_lines: 109–111
@@ -34332,7 +34332,7 @@ L111 | } ⟦EOL⟧
 ## ui-performance-progress-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-performance-progress-results.json
 source_sha256: 19d2cc9aa874dc263de01d6983424170e64b799c58097bd9b3a3f5793ed8eb13
 source_lines: 1–36
@@ -34380,7 +34380,7 @@ L36 |     { ⟦EOL⟧
 ## ui-performance-progress-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-performance-progress-results.json
 source_sha256: 19d2cc9aa874dc263de01d6983424170e64b799c58097bd9b3a3f5793ed8eb13
 source_lines: 37–72
@@ -34428,7 +34428,7 @@ L72 |       "name": "performance_real_data_change_reaches_latest_map_point", ⟦
 ## ui-performance-progress-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-performance-progress-results.json
 source_sha256: 19d2cc9aa874dc263de01d6983424170e64b799c58097bd9b3a3f5793ed8eb13
 source_lines: 73–108
@@ -34476,7 +34476,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-performance-progress-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-performance-progress-results.json
 source_sha256: 19d2cc9aa874dc263de01d6983424170e64b799c58097bd9b3a3f5793ed8eb13
 source_lines: 109–144
@@ -34524,7 +34524,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-performance-progress-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-performance-progress-results.json
 source_sha256: 19d2cc9aa874dc263de01d6983424170e64b799c58097bd9b3a3f5793ed8eb13
 source_lines: 145–180
@@ -34572,7 +34572,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-performance-progress-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-performance-progress-results.json
 source_sha256: 19d2cc9aa874dc263de01d6983424170e64b799c58097bd9b3a3f5793ed8eb13
 source_lines: 181–216
@@ -34620,7 +34620,7 @@ L216 |     { ⟦EOL⟧
 ## ui-performance-progress-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-performance-progress-results.json
 source_sha256: 19d2cc9aa874dc263de01d6983424170e64b799c58097bd9b3a3f5793ed8eb13
 source_lines: 217–252
@@ -34668,7 +34668,7 @@ L252 |       "ActualWidth": 1407.68, ⟦EOL⟧
 ## ui-performance-progress-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-performance-progress-results.json
 source_sha256: 19d2cc9aa874dc263de01d6983424170e64b799c58097bd9b3a3f5793ed8eb13
 source_lines: 253–265
@@ -34693,7 +34693,7 @@ L265 | } ⟦EOL⟧
 ## ui-replacement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-replacement-workflow-results.json
 source_sha256: 61d808db5a1552c47a367ef4c38e7b30072410517dd9403039a4858a217ffc71
 source_lines: 1–36
@@ -34741,7 +34741,7 @@ L36 |     { ⟦EOL⟧
 ## ui-replacement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-replacement-workflow-results.json
 source_sha256: 61d808db5a1552c47a367ef4c38e7b30072410517dd9403039a4858a217ffc71
 source_lines: 37–72
@@ -34789,7 +34789,7 @@ L72 |       "name": "replacement_removed_control_ResultOffsetColumn", ⟦EOL⟧
 ## ui-replacement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-replacement-workflow-results.json
 source_sha256: 61d808db5a1552c47a367ef4c38e7b30072410517dd9403039a4858a217ffc71
 source_lines: 73–108
@@ -34837,7 +34837,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-replacement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-replacement-workflow-results.json
 source_sha256: 61d808db5a1552c47a367ef4c38e7b30072410517dd9403039a4858a217ffc71
 source_lines: 109–144
@@ -34885,7 +34885,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-replacement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-replacement-workflow-results.json
 source_sha256: 61d808db5a1552c47a367ef4c38e7b30072410517dd9403039a4858a217ffc71
 source_lines: 145–180
@@ -34933,7 +34933,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-replacement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-replacement-workflow-results.json
 source_sha256: 61d808db5a1552c47a367ef4c38e7b30072410517dd9403039a4858a217ffc71
 source_lines: 181–216
@@ -34981,7 +34981,7 @@ L216 |     { ⟦EOL⟧
 ## ui-replacement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-replacement-workflow-results.json
 source_sha256: 61d808db5a1552c47a367ef4c38e7b30072410517dd9403039a4858a217ffc71
 source_lines: 217–252
@@ -35029,7 +35029,7 @@ L252 |         "ORIGINAL" ⟦EOL⟧
 ## ui-replacement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-replacement-workflow-results.json
 source_sha256: 61d808db5a1552c47a367ef4c38e7b30072410517dd9403039a4858a217ffc71
 source_lines: 253–288
@@ -35077,7 +35077,7 @@ L288 |     "Views/CManualInspectionView.xaml.cs": "52be416cb1f654c0cb1957a73e584
 ## ui-replacement-workflow-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-replacement-workflow-results.json
 source_sha256: 61d808db5a1552c47a367ef4c38e7b30072410517dd9403039a4858a217ffc71
 source_lines: 289–294
@@ -35095,7 +35095,7 @@ L294 | } ⟦EOL⟧
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-representative-apply-results.json
 source_sha256: 48a8bfc628b22935b79350326f3c1f36ed438375d3e55bb07e1fb49f7b7b8d29
 source_lines: 1–36
@@ -35143,7 +35143,7 @@ L36 |     { ⟦EOL⟧
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-representative-apply-results.json
 source_sha256: 48a8bfc628b22935b79350326f3c1f36ed438375d3e55bb07e1fb49f7b7b8d29
 source_lines: 37–72
@@ -35191,7 +35191,7 @@ L72 |       "name": "real_copy_confirmation_cancel_never_dispatches_or_edits_Dar
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-representative-apply-results.json
 source_sha256: 48a8bfc628b22935b79350326f3c1f36ed438375d3e55bb07e1fb49f7b7b8d29
 source_lines: 73–108
@@ -35239,7 +35239,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-representative-apply-results.json
 source_sha256: 48a8bfc628b22935b79350326f3c1f36ed438375d3e55bb07e1fb49f7b7b8d29
 source_lines: 109–144
@@ -35287,7 +35287,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-representative-apply-results.json
 source_sha256: 48a8bfc628b22935b79350326f3c1f36ed438375d3e55bb07e1fb49f7b7b8d29
 source_lines: 145–180
@@ -35335,7 +35335,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-representative-apply-results.json
 source_sha256: 48a8bfc628b22935b79350326f3c1f36ed438375d3e55bb07e1fb49f7b7b8d29
 source_lines: 181–216
@@ -35383,7 +35383,7 @@ L216 |     { ⟦EOL⟧
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-representative-apply-results.json
 source_sha256: 48a8bfc628b22935b79350326f3c1f36ed438375d3e55bb07e1fb49f7b7b8d29
 source_lines: 217–252
@@ -35431,7 +35431,7 @@ L252 |       "name": "overview_double_click_keeps_fit_without_numeric_input", �
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-representative-apply-results.json
 source_sha256: 48a8bfc628b22935b79350326f3c1f36ed438375d3e55bb07e1fb49f7b7b8d29
 source_lines: 253–288
@@ -35479,7 +35479,7 @@ L288 |       "passed": true, ⟦EOL⟧
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-representative-apply-results.json
 source_sha256: 48a8bfc628b22935b79350326f3c1f36ed438375d3e55bb07e1fb49f7b7b8d29
 source_lines: 289–324
@@ -35527,7 +35527,7 @@ L324 |     "Views/CManualInspectionMapControl.cs": "841ea3de05f846ae4379f8322f84
 ## ui-representative-apply-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-representative-apply-results.json
 source_sha256: 48a8bfc628b22935b79350326f3c1f36ed438375d3e55bb07e1fb49f7b7b8d29
 source_lines: 325–331
@@ -35546,7 +35546,7 @@ L331 | } ⟦EOL⟧
 ## ui-representative-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-representative-results.json
 source_sha256: 81b70f88d2eaf61992a17c5cebaece238c828622a856ecdba932fd04df08c5e9
 source_lines: 1–36
@@ -35594,7 +35594,7 @@ L36 |     { ⟦EOL⟧
 ## ui-representative-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-representative-results.json
 source_sha256: 81b70f88d2eaf61992a17c5cebaece238c828622a856ecdba932fd04df08c5e9
 source_lines: 37–72
@@ -35642,7 +35642,7 @@ L72 |       "name": "any_point_reference_button_enabled_unadopted_file", ⟦EOL�
 ## ui-representative-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-representative-results.json
 source_sha256: 81b70f88d2eaf61992a17c5cebaece238c828622a856ecdba932fd04df08c5e9
 source_lines: 73–108
@@ -35690,7 +35690,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-representative-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-representative-results.json
 source_sha256: 81b70f88d2eaf61992a17c5cebaece238c828622a856ecdba932fd04df08c5e9
 source_lines: 109–144
@@ -35738,7 +35738,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-representative-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-representative-results.json
 source_sha256: 81b70f88d2eaf61992a17c5cebaece238c828622a856ecdba932fd04df08c5e9
 source_lines: 145–180
@@ -35786,7 +35786,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-representative-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-representative-results.json
 source_sha256: 81b70f88d2eaf61992a17c5cebaece238c828622a856ecdba932fd04df08c5e9
 source_lines: 181–216
@@ -35834,7 +35834,7 @@ L216 |     { ⟦EOL⟧
 ## ui-representative-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-representative-results.json
 source_sha256: 81b70f88d2eaf61992a17c5cebaece238c828622a856ecdba932fd04df08c5e9
 source_lines: 217–252
@@ -35882,7 +35882,7 @@ L252 |       "name": "model_change_clears_old_representative", ⟦EOL⟧
 ## ui-representative-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-representative-results.json
 source_sha256: 81b70f88d2eaf61992a17c5cebaece238c828622a856ecdba932fd04df08c5e9
 source_lines: 253–285
@@ -35927,7 +35927,7 @@ L285 | } ⟦EOL⟧
 ## ui-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-results.json
 source_sha256: bd0ade37d07a890aca30993335303ac17d16b7e1ea5c2f9a8b40de98ce5b60a3
 source_lines: 1–36
@@ -35975,7 +35975,7 @@ L36 |       "details": null ⟦EOL⟧
 ## ui-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-results.json
 source_sha256: bd0ade37d07a890aca30993335303ac17d16b7e1ea5c2f9a8b40de98ce5b60a3
 source_lines: 37–72
@@ -36023,7 +36023,7 @@ L72 |     }, ⟦EOL⟧
 ## ui-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-results.json
 source_sha256: bd0ade37d07a890aca30993335303ac17d16b7e1ea5c2f9a8b40de98ce5b60a3
 source_lines: 73–108
@@ -36071,7 +36071,7 @@ L108 |     { ⟦EOL⟧
 ## ui-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-results.json
 source_sha256: bd0ade37d07a890aca30993335303ac17d16b7e1ea5c2f9a8b40de98ce5b60a3
 source_lines: 109–144
@@ -36119,7 +36119,7 @@ L144 |       "name": "head_scope_across_cells", ⟦EOL⟧
 ## ui-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-results.json
 source_sha256: bd0ade37d07a890aca30993335303ac17d16b7e1ea5c2f9a8b40de98ce5b60a3
 source_lines: 145–180
@@ -36167,7 +36167,7 @@ L180 |       "passed": true, ⟦EOL⟧
 ## ui-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-results.json
 source_sha256: bd0ade37d07a890aca30993335303ac17d16b7e1ea5c2f9a8b40de98ce5b60a3
 source_lines: 181–216
@@ -36215,7 +36215,7 @@ L216 |       "details": null ⟦EOL⟧
 ## ui-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-results.json
 source_sha256: bd0ade37d07a890aca30993335303ac17d16b7e1ea5c2f9a8b40de98ce5b60a3
 source_lines: 217–252
@@ -36263,7 +36263,7 @@ L252 |     { ⟦EOL⟧
 ## ui-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-results.json
 source_sha256: bd0ade37d07a890aca30993335303ac17d16b7e1ea5c2f9a8b40de98ce5b60a3
 source_lines: 253–258
@@ -36281,7 +36281,7 @@ L258 | } ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-side-panels-results.json
 source_sha256: 9cd3a2987308ff5ee7d188886f4da00301c7ed930c943686444119ea5746aaa1
 source_lines: 1–36
@@ -36329,7 +36329,7 @@ L36 |     { ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-side-panels-results.json
 source_sha256: 9cd3a2987308ff5ee7d188886f4da00301c7ed930c943686444119ea5746aaa1
 source_lines: 37–72
@@ -36377,7 +36377,7 @@ L72 |       "name": "side_panels_level_settings_build_compact_reachable_page_not
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-side-panels-results.json
 source_sha256: 9cd3a2987308ff5ee7d188886f4da00301c7ed930c943686444119ea5746aaa1
 source_lines: 73–108
@@ -36425,7 +36425,7 @@ L108 |       "passed": true, ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-side-panels-results.json
 source_sha256: 9cd3a2987308ff5ee7d188886f4da00301c7ed930c943686444119ea5746aaa1
 source_lines: 109–144
@@ -36473,7 +36473,7 @@ L144 |       "details": null ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-side-panels-results.json
 source_sha256: 9cd3a2987308ff5ee7d188886f4da00301c7ed930c943686444119ea5746aaa1
 source_lines: 145–180
@@ -36521,7 +36521,7 @@ L180 |     }, ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-side-panels-results.json
 source_sha256: 9cd3a2987308ff5ee7d188886f4da00301c7ed930c943686444119ea5746aaa1
 source_lines: 181–216
@@ -36569,7 +36569,7 @@ L216 |     { ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-side-panels-results.json
 source_sha256: 9cd3a2987308ff5ee7d188886f4da00301c7ed930c943686444119ea5746aaa1
 source_lines: 217–252
@@ -36617,7 +36617,7 @@ L252 |       "name": "side_panels_scatter_axis_controls_remain_reachable_dpi125"
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-side-panels-results.json
 source_sha256: 9cd3a2987308ff5ee7d188886f4da00301c7ed930c943686444119ea5746aaa1
 source_lines: 253–288
@@ -36665,7 +36665,7 @@ L288 |       "passed": true, ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-side-panels-results.json
 source_sha256: 9cd3a2987308ff5ee7d188886f4da00301c7ed930c943686444119ea5746aaa1
 source_lines: 289–324
@@ -36713,7 +36713,7 @@ L324 |       "details": null ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-side-panels-results.json
 source_sha256: 9cd3a2987308ff5ee7d188886f4da00301c7ed930c943686444119ea5746aaa1
 source_lines: 325–360
@@ -36761,7 +36761,7 @@ L360 |     }, ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-side-panels-results.json
 source_sha256: 9cd3a2987308ff5ee7d188886f4da00301c7ed930c943686444119ea5746aaa1
 source_lines: 361–396
@@ -36809,7 +36809,7 @@ L396 |     { ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-side-panels-results.json
 source_sha256: 9cd3a2987308ff5ee7d188886f4da00301c7ed930c943686444119ea5746aaa1
 source_lines: 397–432
@@ -36857,7 +36857,7 @@ L432 |       "name": "side_panels_legacy_correction_expansion_opens_right_correc
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-side-panels-results.json
 source_sha256: 9cd3a2987308ff5ee7d188886f4da00301c7ed930c943686444119ea5746aaa1
 source_lines: 433–468
@@ -36905,7 +36905,7 @@ L468 |       "passed": true, ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-side-panels-results.json
 source_sha256: 9cd3a2987308ff5ee7d188886f4da00301c7ed930c943686444119ea5746aaa1
 source_lines: 469–504
@@ -36953,7 +36953,7 @@ L504 |       "kind": "side-layout", ⟦EOL⟧
 ## ui-side-panels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-side-panels-results.json
 source_sha256: 9cd3a2987308ff5ee7d188886f4da00301c7ed930c943686444119ea5746aaa1
 source_lines: 505–540
@@ -37001,7 +37001,7 @@ L540 | } ⟦EOL⟧
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-summary.json
 source_sha256: ad7ab5b1d34ca7710aae62565326776c430f1ee58c4bc14f60b0f528117339c3
 source_lines: 1–36
@@ -37049,7 +37049,7 @@ L36 |     "tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs": "58b62
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-summary.json
 source_sha256: ad7ab5b1d34ca7710aae62565326776c430f1ee58c4bc14f60b0f528117339c3
 source_lines: 37–72
@@ -37097,7 +37097,7 @@ L72 |       "sha256": "4e08b6330b1161b91715797559bce477e250902bdbb8427121528b8fd
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-summary.json
 source_sha256: ad7ab5b1d34ca7710aae62565326776c430f1ee58c4bc14f60b0f528117339c3
 source_lines: 73–108
@@ -37145,7 +37145,7 @@ L108 |     }, ⟦EOL⟧
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-summary.json
 source_sha256: ad7ab5b1d34ca7710aae62565326776c430f1ee58c4bc14f60b0f528117339c3
 source_lines: 109–144
@@ -37193,7 +37193,7 @@ L144 |     { ⟦EOL⟧
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-summary.json
 source_sha256: ad7ab5b1d34ca7710aae62565326776c430f1ee58c4bc14f60b0f528117339c3
 source_lines: 145–180
@@ -37241,7 +37241,7 @@ L180 |       "mode": "visual-usability", ⟦EOL⟧
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-summary.json
 source_sha256: ad7ab5b1d34ca7710aae62565326776c430f1ee58c4bc14f60b0f528117339c3
 source_lines: 181–216
@@ -37289,7 +37289,7 @@ L216 |       "sha256": "339e82eca6012764e5e1bd16c0121ef6e5bcbaa018e4af67cd330e01
 ## ui-summary.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-summary.json
 source_sha256: ad7ab5b1d34ca7710aae62565326776c430f1ee58c4bc14f60b0f528117339c3
 source_lines: 217–220
@@ -37305,7 +37305,7 @@ L220 | } ⟦EOL⟧
 ## ui-sync-levels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-sync-levels-results.json
 source_sha256: 4ab280e0f9f412eb7e0f495abb759f908e57fe7f0c8ff9280a10e6e19d761ffa
 source_lines: 1–36
@@ -37353,7 +37353,7 @@ L36 |       "details": null ⟦EOL⟧
 ## ui-sync-levels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-sync-levels-results.json
 source_sha256: 4ab280e0f9f412eb7e0f495abb759f908e57fe7f0c8ff9280a10e6e19d761ffa
 source_lines: 37–72
@@ -37401,7 +37401,7 @@ L72 |     }, ⟦EOL⟧
 ## ui-sync-levels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-sync-levels-results.json
 source_sha256: 4ab280e0f9f412eb7e0f495abb759f908e57fe7f0c8ff9280a10e6e19d761ffa
 source_lines: 73–108
@@ -37449,7 +37449,7 @@ L108 |     { ⟦EOL⟧
 ## ui-sync-levels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-sync-levels-results.json
 source_sha256: 4ab280e0f9f412eb7e0f495abb759f908e57fe7f0c8ff9280a10e6e19d761ffa
 source_lines: 109–144
@@ -37497,7 +37497,7 @@ L144 |       "name": "retry_description_no_implicit_correction", ⟦EOL⟧
 ## ui-sync-levels-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-sync-levels-results.json
 source_sha256: 4ab280e0f9f412eb7e0f495abb759f908e57fe7f0c8ff9280a10e6e19d761ffa
 source_lines: 145–179
@@ -37544,7 +37544,7 @@ L179 | } ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 1–36
@@ -37592,7 +37592,7 @@ L36 |       "details": null ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 37–72
@@ -37640,7 +37640,7 @@ L72 |         "examined": 15 ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 73–108
@@ -37688,7 +37688,7 @@ L108 |       "details": null ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 109–144
@@ -37736,7 +37736,7 @@ L144 |     }, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 145–180
@@ -37784,7 +37784,7 @@ L180 |     { ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 181–216
@@ -37832,7 +37832,7 @@ L216 |       "name": "visual_progress_only_snapshot_preserves_selection_without_
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 217–252
@@ -37880,7 +37880,7 @@ L252 |       "passed": true, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 253–288
@@ -37928,7 +37928,7 @@ L288 |       "details": null ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 289–324
@@ -37976,7 +37976,7 @@ L324 |     { ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 325–360
@@ -38024,7 +38024,7 @@ L360 |       "passed": true, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 361–396
@@ -38072,7 +38072,7 @@ L396 |     }, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 397–432
@@ -38120,7 +38120,7 @@ L432 |         "inspectorScroll": 0, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 433–468
@@ -38168,7 +38168,7 @@ L468 |       } ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 469–504
@@ -38216,7 +38216,7 @@ L504 |     { ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 505–540
@@ -38264,7 +38264,7 @@ L540 |       "name": "visual_preview_scenes_never_dispatch_controller_work", ⟦
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 541–576
@@ -38312,7 +38312,7 @@ L576 |       "theme": "Light", ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 577–612
@@ -38360,7 +38360,7 @@ L612 |       "ActualWidth": 920.8000000000001, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 613–648
@@ -38408,7 +38408,7 @@ L648 |       "mapHeight": 604.2, ⟦EOL⟧
 ## ui-visual-usability-results.json
 
 source_repository: https://github.com/kjuws10-rgb/A3Drilling.git
-source_commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+source_commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 source_path: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json
 source_sha256: eec0425dccef14a2afe1c4fbd835ef2c4cb0b0e62fe0333decab28842df158a3
 source_lines: 649–669

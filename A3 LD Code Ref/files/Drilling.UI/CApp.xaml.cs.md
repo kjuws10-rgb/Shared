@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
-| 원본 SHA256 | 7bddab5e400732566cf292292e43bd33cd2317d9c744772e52d79b990e8b82a4 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
+| 원본 SHA256 | 392ad16f0d95ee2bb79a8b07191b6de5db4e890186879095966245ae54772194 |
 | 파일 분류 | code |
-| 원본 크기/행 | 9,343 bytes / 254 physical lines |
+| 원본 크기/행 | 9,309 bytes / 253 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -21,9 +21,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 타입 | 구분 | 원본 범위 | 선언/상속 |
 | --- | --- | --- | --- |
-| CApp | ClassDeclaration | 9–254 | CApp: Application |
-| MONITORINFO | StructDeclaration | 237–244 | MONITORINFO |
-| RECT | StructDeclaration | 246–253 | RECT |
+| CApp | ClassDeclaration | 9–253 | CApp: Application |
+| MONITORINFO | StructDeclaration | 236–243 | MONITORINFO |
+| RECT | StructDeclaration | 245–252 | RECT |
 
 ## 멤버 빠른 목록
 
@@ -44,29 +44,29 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | RestorePopupFocus | MethodDeclaration | L97–102 | void Drilling.UI.CApp.RestorePopupFocus(Window?, Window?) |
 | GetPopupFocusTarget | MethodDeclaration | L104–113 | Window? Drilling.UI.CApp.GetPopupFocusTarget(Window, Window?, Window?) |
 | CanReceivePopupFocus | MethodDeclaration | L115–122 | bool Drilling.UI.CApp.CanReceivePopupFocus(Window?) |
-| RegisterExceptionHandlers | MethodDeclaration | L124–144 | void Drilling.UI.CApp.RegisterExceptionHandlers() |
-| HandleUnhandledException | LocalFunctionStatement | L131–135 | void HandleUnhandledException(object, System.UnhandledExceptionEventArgs) |
-| HandleUnobservedTaskException | LocalFunctionStatement | L138–141 | void HandleUnobservedTaskException(object?, System.Threading.Tasks.UnobservedTaskExceptionEventArgs) |
-| ConfigureMainWindowBounds | MethodDeclaration | L146–165 | void Drilling.UI.CApp.ConfigureMainWindowBounds(Window) |
-| ScheduleMainWindowFit | MethodDeclaration | L167–176 | void Drilling.UI.CApp.ScheduleMainWindowFit(Window) |
-| FitMainWindowToCurrentMonitor | MethodDeclaration | L178–229 | void Drilling.UI.CApp.FitMainWindowToCurrentMonitor(Window) |
-| MonitorFromWindow | MethodDeclaration | L231–232 | nint Drilling.UI.CApp.MonitorFromWindow(nint, uint) |
-| GetMonitorInfo | MethodDeclaration | L233–234 | bool Drilling.UI.CApp.GetMonitorInfo(nint, ref Drilling.UI.CApp.MONITORINFO) |
-| IsWindowEnabled | MethodDeclaration | L235–236 | bool Drilling.UI.CApp.IsWindowEnabled(nint) |
-| cbSize | FieldDeclaration | L240–240 | int Drilling.UI.CApp.MONITORINFO.cbSize |
-| rcMonitor | FieldDeclaration | L241–241 | Drilling.UI.CApp.RECT Drilling.UI.CApp.MONITORINFO.rcMonitor |
-| rcWork | FieldDeclaration | L242–242 | Drilling.UI.CApp.RECT Drilling.UI.CApp.MONITORINFO.rcWork |
-| dwFlags | FieldDeclaration | L243–243 | uint Drilling.UI.CApp.MONITORINFO.dwFlags |
-| Left | FieldDeclaration | L249–249 | int Drilling.UI.CApp.RECT.Left |
-| Top | FieldDeclaration | L250–250 | int Drilling.UI.CApp.RECT.Top |
-| Right | FieldDeclaration | L251–251 | int Drilling.UI.CApp.RECT.Right |
-| Bottom | FieldDeclaration | L252–252 | int Drilling.UI.CApp.RECT.Bottom |
+| RegisterExceptionHandlers | MethodDeclaration | L124–143 | void Drilling.UI.CApp.RegisterExceptionHandlers() |
+| HandleUnhandledException | LocalFunctionStatement | L130–134 | void HandleUnhandledException(object, System.UnhandledExceptionEventArgs) |
+| HandleUnobservedTaskException | LocalFunctionStatement | L137–140 | void HandleUnobservedTaskException(object?, System.Threading.Tasks.UnobservedTaskExceptionEventArgs) |
+| ConfigureMainWindowBounds | MethodDeclaration | L145–164 | void Drilling.UI.CApp.ConfigureMainWindowBounds(Window) |
+| ScheduleMainWindowFit | MethodDeclaration | L166–175 | void Drilling.UI.CApp.ScheduleMainWindowFit(Window) |
+| FitMainWindowToCurrentMonitor | MethodDeclaration | L177–228 | void Drilling.UI.CApp.FitMainWindowToCurrentMonitor(Window) |
+| MonitorFromWindow | MethodDeclaration | L230–231 | nint Drilling.UI.CApp.MonitorFromWindow(nint, uint) |
+| GetMonitorInfo | MethodDeclaration | L232–233 | bool Drilling.UI.CApp.GetMonitorInfo(nint, ref Drilling.UI.CApp.MONITORINFO) |
+| IsWindowEnabled | MethodDeclaration | L234–235 | bool Drilling.UI.CApp.IsWindowEnabled(nint) |
+| cbSize | FieldDeclaration | L239–239 | int Drilling.UI.CApp.MONITORINFO.cbSize |
+| rcMonitor | FieldDeclaration | L240–240 | Drilling.UI.CApp.RECT Drilling.UI.CApp.MONITORINFO.rcMonitor |
+| rcWork | FieldDeclaration | L241–241 | Drilling.UI.CApp.RECT Drilling.UI.CApp.MONITORINFO.rcWork |
+| dwFlags | FieldDeclaration | L242–242 | uint Drilling.UI.CApp.MONITORINFO.dwFlags |
+| Left | FieldDeclaration | L248–248 | int Drilling.UI.CApp.RECT.Left |
+| Top | FieldDeclaration | L249–249 | int Drilling.UI.CApp.RECT.Top |
+| Right | FieldDeclaration | L250–250 | int Drilling.UI.CApp.RECT.Right |
+| Bottom | FieldDeclaration | L251–251 | int Drilling.UI.CApp.RECT.Bottom |
 
 ## 멤버별 상세 계약·호출·처리 해설
 
 ### FieldDeclaration `MonitorDefaultToNearest` · L11–11
 
-[Drilling.UI/CApp.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L11-L11)
+[Drilling.UI/CApp.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -87,7 +87,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_monitorFitTimer` · L12–12
 
-[Drilling.UI/CApp.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L12-L12)
+[Drilling.UI/CApp.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -102,7 +102,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_focusTrackedWindows` · L13–13
 
-[Drilling.UI/CApp.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L13-L13)
+[Drilling.UI/CApp.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -123,7 +123,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastActiveWindow` · L14–14
 
-[Drilling.UI/CApp.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L14-L14)
+[Drilling.UI/CApp.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -138,7 +138,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_isFittingMainWindow` · L15–15
 
-[Drilling.UI/CApp.xaml.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L15-L15)
+[Drilling.UI/CApp.xaml.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -153,7 +153,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_rootView` · L16–16
 
-[Drilling.UI/CApp.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L16-L16)
+[Drilling.UI/CApp.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -168,7 +168,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L17–23
 
-[Drilling.UI/CApp.xaml.cs:17–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L17-L23)
+[Drilling.UI/CApp.xaml.cs:17–23](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L17-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -199,7 +199,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `OnStartup` · L25–50
 
-[Drilling.UI/CApp.xaml.cs:25–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L25-L50)
+[Drilling.UI/CApp.xaml.cs:25–50](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L25-L50)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -229,9 +229,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 35 | LoadComponent | unresolved | None |
 | 35 | new Uri | resolved | System.Uri.Uri(string, System.UriKind) |
 | 36 | CAppStartup.CreateMainViewModel | resolved | Drilling.UI.CRootView Drilling.UI.CAppStartup.CreateMainViewModel(string) · Drilling.UI/CAppStartup.cs:16 |
-| 38 | ConfigureMainWindowBounds | resolved | void Drilling.UI.CApp.ConfigureMainWindowBounds(Window) · Drilling.UI/CApp.xaml.cs:146 |
+| 38 | ConfigureMainWindowBounds | resolved | void Drilling.UI.CApp.ConfigureMainWindowBounds(Window) · Drilling.UI/CApp.xaml.cs:145 |
 | 40 | window.Show | unresolved | None |
-| 41 | _rootView.StartProtectWindowRequestNotice | resolved | void Drilling.UI.CRootView.StartProtectWindowRequestNotice(Window) · Drilling.UI/CRootView.cs:3211 |
+| 41 | _rootView.StartProtectWindowRequestNotice | resolved | void Drilling.UI.CRootView.StartProtectWindowRequestNotice(Window) · Drilling.UI/CRootView.cs:3141 |
 | 42 | CProgramOpenLog.Write | resolved | void Drilling.Common.Log.CProgramOpenLog.Write(string, string) · Drilling.Common/Log/CLogManager.cs:1535 |
 | 46 | CProgramOpenLog.Write | resolved | void Drilling.Common.Log.CProgramOpenLog.Write(string, System.Exception) · Drilling.Common/Log/CLogManager.cs:1530 |
 | 47 | MessageBox.Show | unresolved | None |
@@ -282,7 +282,7 @@ flowchart TD
 
 ### MethodDeclaration `OnExit` · L52–56
 
-[Drilling.UI/CApp.xaml.cs:52–56](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L52-L56)
+[Drilling.UI/CApp.xaml.cs:52–56](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L52-L56)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -317,7 +317,7 @@ flowchart TD
 
 ### MethodDeclaration `RegisterPopupFocusRestore` · L58–63
 
-[Drilling.UI/CApp.xaml.cs:58–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L58-L63)
+[Drilling.UI/CApp.xaml.cs:58–63](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L58-L63)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -330,7 +330,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L28-L28) | RegisterPopupFocusRestore | False |
+| [Drilling.UI/CApp.xaml.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L28-L28) | RegisterPopupFocusRestore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -364,7 +364,7 @@ flowchart TD
 
 ### MethodDeclaration `TrackWindowFocus` · L65–95
 
-[Drilling.UI/CApp.xaml.cs:65–95](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L65-L95)
+[Drilling.UI/CApp.xaml.cs:65–95](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L65-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -383,7 +383,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L62-L62) | TrackWindowFocus | False |
+| [Drilling.UI/CApp.xaml.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L62-L62) | TrackWindowFocus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -446,7 +446,7 @@ flowchart TD
 
 ### LocalFunctionStatement `RememberActivation` · L72–77
 
-[Drilling.UI/CApp.xaml.cs:72–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L72-L77)
+[Drilling.UI/CApp.xaml.cs:72–77](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L72-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -493,7 +493,7 @@ flowchart TD
 
 ### MethodDeclaration `RestorePopupFocus` · L97–102
 
-[Drilling.UI/CApp.xaml.cs:97–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L97-L102)
+[Drilling.UI/CApp.xaml.cs:97–102](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L97-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -513,7 +513,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L93-L93) | RestorePopupFocus | False |
+| [Drilling.UI/CApp.xaml.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L93-L93) | RestorePopupFocus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -544,7 +544,7 @@ flowchart TD
 
 ### MethodDeclaration `GetPopupFocusTarget` · L104–113
 
-[Drilling.UI/CApp.xaml.cs:104–113](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L104-L113)
+[Drilling.UI/CApp.xaml.cs:104–113](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L104-L113)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -614,7 +614,7 @@ flowchart TD
 
 ### MethodDeclaration `CanReceivePopupFocus` · L115–122
 
-[Drilling.UI/CApp.xaml.cs:115–122](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L115-L122)
+[Drilling.UI/CApp.xaml.cs:115–122](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L115-L122)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -633,8 +633,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L110-L110) | CanReceivePopupFocus | False |
-| [Drilling.UI/CApp.xaml.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L111-L111) | CanReceivePopupFocus | False |
+| [Drilling.UI/CApp.xaml.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L110-L110) | CanReceivePopupFocus | False |
+| [Drilling.UI/CApp.xaml.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L111-L111) | CanReceivePopupFocus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -666,9 +666,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `RegisterExceptionHandlers` · L124–144
+### MethodDeclaration `RegisterExceptionHandlers` · L124–143
 
-[Drilling.UI/CApp.xaml.cs:124–144](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L124-L144)
+[Drilling.UI/CApp.xaml.cs:124–143](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L124-L143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -681,7 +681,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L27-L27) | RegisterExceptionHandlers | False |
+| [Drilling.UI/CApp.xaml.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L27-L27) | RegisterExceptionHandlers | False |
 
 호출하는 대상과 해석 범위:
 
@@ -693,17 +693,16 @@ flowchart TD
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 126 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: DispatcherUnhandledException += (_, args) => { CProgramOpenLog.Write("DISPATCHER_UNHANDLED", args.Exception); args.Handled = true; } |
+| 126 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: DispatcherUnhandledException += (_, args) => { CProgramOpenLog.Write("DISPATCHER_UNHANDLED", args.Exception); } |
 | 128 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("DISPATCHER_UNHANDLED", args.Exception) |
-| 129 | assignment | 값을 대상에 대입합니다: args.Handled = true |
-| 137 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: AppDomain.CurrentDomain.UnhandledException += HandleUnhandledException |
-| 143 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: TaskScheduler.UnobservedTaskException += HandleUnobservedTaskException |
+| 136 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: AppDomain.CurrentDomain.UnhandledException += HandleUnhandledException |
+| 142 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: TaskScheduler.UnobservedTaskException += HandleUnobservedTaskException |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `HandleUnhandledException` · L131–135
+### LocalFunctionStatement `HandleUnhandledException` · L130–134
 
-[Drilling.UI/CApp.xaml.cs:131–135](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L131-L135)
+[Drilling.UI/CApp.xaml.cs:130–134](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L130-L134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -725,25 +724,25 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 134 | CProgramOpenLog.Write | resolved | void Drilling.Common.Log.CProgramOpenLog.Write(string, string) · Drilling.Common/Log/CLogManager.cs:1535 |
-| 134 | .ToString | resolved · 동적 구현 선택 가능 | string System.Exception.ToString() |
-| 134 | .ToString | resolved · 동적 구현 선택 가능 | string? object.ToString() |
+| 133 | CProgramOpenLog.Write | resolved | void Drilling.Common.Log.CProgramOpenLog.Write(string, string) · Drilling.Common/Log/CLogManager.cs:1535 |
+| 133 | .ToString | resolved · 동적 구현 선택 가능 | string System.Exception.ToString() |
+| 133 | .ToString | resolved · 동적 구현 선택 가능 | string? object.ToString() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 133 | local-declaration | 지역 변수를 선언합니다: var exception = args.ExceptionObject as Exception; |
-| 133 | variable-initializer | 변수의 초기값을 지정합니다: exception = args.ExceptionObject as Exception |
-| 134 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("APPDOMAIN_UNHANDLED", exception?.ToString() ?? args.ExceptionObject?.ToString() ?? "Unknown unhandled exception.") |
-| 134 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() |
-| 134 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() |
+| 132 | local-declaration | 지역 변수를 선언합니다: var exception = args.ExceptionObject as Exception; |
+| 132 | variable-initializer | 변수의 초기값을 지정합니다: exception = args.ExceptionObject as Exception |
+| 133 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("APPDOMAIN_UNHANDLED", exception?.ToString() ?? args.ExceptionObject?.ToString() ?? "Unknown unhandled exception.") |
+| 133 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() |
+| 133 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `HandleUnobservedTaskException` · L138–141
+### LocalFunctionStatement `HandleUnobservedTaskException` · L137–140
 
-[Drilling.UI/CApp.xaml.cs:138–141](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L138-L141)
+[Drilling.UI/CApp.xaml.cs:137–140](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L137-L140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -765,19 +764,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 140 | CProgramOpenLog.Write | resolved | void Drilling.Common.Log.CProgramOpenLog.Write(string, System.Exception) · Drilling.Common/Log/CLogManager.cs:1530 |
+| 139 | CProgramOpenLog.Write | resolved | void Drilling.Common.Log.CProgramOpenLog.Write(string, System.Exception) · Drilling.Common/Log/CLogManager.cs:1530 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 140 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("TASK_UNOBSERVED", args.Exception) |
+| 139 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("TASK_UNOBSERVED", args.Exception) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ConfigureMainWindowBounds` · L146–165
+### MethodDeclaration `ConfigureMainWindowBounds` · L145–164
 
-[Drilling.UI/CApp.xaml.cs:146–165](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L146-L165)
+[Drilling.UI/CApp.xaml.cs:145–164](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L145-L164)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -796,53 +795,53 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L38-L38) | ConfigureMainWindowBounds | False |
+| [Drilling.UI/CApp.xaml.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L38-L38) | ConfigureMainWindowBounds | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 153 | _monitorFitTimer.Stop | unresolved | None |
-| 156 | ScheduleMainWindowFit | resolved | void Drilling.UI.CApp.ScheduleMainWindowFit(Window) · Drilling.UI/CApp.xaml.cs:167 |
-| 160 | FitMainWindowToCurrentMonitor | resolved | void Drilling.UI.CApp.FitMainWindowToCurrentMonitor(Window) · Drilling.UI/CApp.xaml.cs:178 |
-| 162 | FitMainWindowToCurrentMonitor | resolved | void Drilling.UI.CApp.FitMainWindowToCurrentMonitor(Window) · Drilling.UI/CApp.xaml.cs:178 |
-| 163 | ScheduleMainWindowFit | resolved | void Drilling.UI.CApp.ScheduleMainWindowFit(Window) · Drilling.UI/CApp.xaml.cs:167 |
-| 164 | ScheduleMainWindowFit | resolved | void Drilling.UI.CApp.ScheduleMainWindowFit(Window) · Drilling.UI/CApp.xaml.cs:167 |
+| 152 | _monitorFitTimer.Stop | unresolved | None |
+| 155 | ScheduleMainWindowFit | resolved | void Drilling.UI.CApp.ScheduleMainWindowFit(Window) · Drilling.UI/CApp.xaml.cs:166 |
+| 159 | FitMainWindowToCurrentMonitor | resolved | void Drilling.UI.CApp.FitMainWindowToCurrentMonitor(Window) · Drilling.UI/CApp.xaml.cs:177 |
+| 161 | FitMainWindowToCurrentMonitor | resolved | void Drilling.UI.CApp.FitMainWindowToCurrentMonitor(Window) · Drilling.UI/CApp.xaml.cs:177 |
+| 162 | ScheduleMainWindowFit | resolved | void Drilling.UI.CApp.ScheduleMainWindowFit(Window) · Drilling.UI/CApp.xaml.cs:166 |
+| 163 | ScheduleMainWindowFit | resolved | void Drilling.UI.CApp.ScheduleMainWindowFit(Window) · Drilling.UI/CApp.xaml.cs:166 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 148 | assignment | 값을 대상에 대입합니다: window.ResizeMode = ResizeMode.CanMinimize |
-| 149 | assignment | 값을 대상에 대입합니다: window.WindowStartupLocation = WindowStartupLocation.CenterScreen |
-| 150 | assignment | 값을 대상에 대입합니다: window.WindowState = WindowState.Maximized |
-| 151 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _monitorFitTimer.Tick += (_, _) => { _monitorFitTimer.Stop(); if (Mouse.LeftButton == MouseButtonState.Pressed) { ScheduleMainWindowFit(window); return; } FitMainWindowToCurrentMonitor(window); } |
-| 153 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _monitorFitTimer.Stop() |
-| 154 | if | 조건에 따라 분기합니다: if (Mouse.LeftButton == MouseButtonState.Pressed) |
-| 156 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ScheduleMainWindowFit(window) |
-| 157 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 160 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FitMainWindowToCurrentMonitor(window) |
-| 162 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FitMainWindowToCurrentMonitor(window) |
-| 162 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: window.SourceInitialized += (_, _) => FitMainWindowToCurrentMonitor(window) |
+| 147 | assignment | 값을 대상에 대입합니다: window.ResizeMode = ResizeMode.CanMinimize |
+| 148 | assignment | 값을 대상에 대입합니다: window.WindowStartupLocation = WindowStartupLocation.CenterScreen |
+| 149 | assignment | 값을 대상에 대입합니다: window.WindowState = WindowState.Maximized |
+| 150 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: _monitorFitTimer.Tick += (_, _) => { _monitorFitTimer.Stop(); if (Mouse.LeftButton == MouseButtonState.Pressed) { ScheduleMainWindowFit(window); return; } FitMainWindowToCurrentMonitor(window); } |
+| 152 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _monitorFitTimer.Stop() |
+| 153 | if | 조건에 따라 분기합니다: if (Mouse.LeftButton == MouseButtonState.Pressed) |
+| 155 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ScheduleMainWindowFit(window) |
+| 156 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 159 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FitMainWindowToCurrentMonitor(window) |
+| 161 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FitMainWindowToCurrentMonitor(window) |
+| 161 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: window.SourceInitialized += (_, _) => FitMainWindowToCurrentMonitor(window) |
+| 162 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ScheduleMainWindowFit(window) |
+| 162 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: window.LocationChanged += (_, _) => ScheduleMainWindowFit(window) |
 | 163 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ScheduleMainWindowFit(window) |
-| 163 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: window.LocationChanged += (_, _) => ScheduleMainWindowFit(window) |
-| 164 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: ScheduleMainWindowFit(window) |
-| 164 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: window.StateChanged += (_, _) => ScheduleMainWindowFit(window) |
+| 163 | compound-assignment-or-event-subscription | 복합 대입 또는 이벤트 구독/해지 표현입니다: window.StateChanged += (_, _) => ScheduleMainWindowFit(window) |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ConfigureMainWindowBounds"]
- N0["L154 if"]
+ N0["L153 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `ScheduleMainWindowFit` · L167–176
+### MethodDeclaration `ScheduleMainWindowFit` · L166–175
 
-[Drilling.UI/CApp.xaml.cs:167–176](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L167-L176)
+[Drilling.UI/CApp.xaml.cs:166–175](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L166-L175)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -861,40 +860,40 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L156-L156) | ScheduleMainWindowFit | False |
-| [Drilling.UI/CApp.xaml.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L163-L163) | ScheduleMainWindowFit | False |
-| [Drilling.UI/CApp.xaml.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L164-L164) | ScheduleMainWindowFit | False |
+| [Drilling.UI/CApp.xaml.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L155-L155) | ScheduleMainWindowFit | False |
+| [Drilling.UI/CApp.xaml.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L162-L162) | ScheduleMainWindowFit | False |
+| [Drilling.UI/CApp.xaml.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L163-L163) | ScheduleMainWindowFit | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 174 | _monitorFitTimer.Stop | unresolved | None |
-| 175 | _monitorFitTimer.Start | unresolved | None |
+| 173 | _monitorFitTimer.Stop | unresolved | None |
+| 174 | _monitorFitTimer.Start | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 169 | if | 조건에 따라 분기합니다: if (_isFittingMainWindow &#124;&#124; window.WindowState == WindowState.Minimized) |
-| 171 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 174 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _monitorFitTimer.Stop() |
-| 175 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _monitorFitTimer.Start() |
+| 168 | if | 조건에 따라 분기합니다: if (_isFittingMainWindow &#124;&#124; window.WindowState == WindowState.Minimized) |
+| 170 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 173 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _monitorFitTimer.Stop() |
+| 174 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _monitorFitTimer.Start() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["ScheduleMainWindowFit"]
- N0["L169 if"]
+ N0["L168 if"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `FitMainWindowToCurrentMonitor` · L178–229
+### MethodDeclaration `FitMainWindowToCurrentMonitor` · L177–228
 
-[Drilling.UI/CApp.xaml.cs:178–229](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L178-L229)
+[Drilling.UI/CApp.xaml.cs:177–228](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L177-L228)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -913,104 +912,104 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L160-L160) | FitMainWindowToCurrentMonitor | False |
-| [Drilling.UI/CApp.xaml.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L162-L162) | FitMainWindowToCurrentMonitor | False |
+| [Drilling.UI/CApp.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L159-L159) | FitMainWindowToCurrentMonitor | False |
+| [Drilling.UI/CApp.xaml.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L161-L161) | FitMainWindowToCurrentMonitor | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 185 | new WindowInteropHelper | unresolved | None |
-| 191 | MonitorFromWindow | candidate | OverloadResolutionFailure |
-| 197 | new MONITORINFO | resolved | Drilling.UI.CApp.MONITORINFO.MONITORINFO() · Drilling.UI/CApp.xaml.cs:238 |
-| 199 | Marshal.SizeOf<MONITORINFO> | resolved | int System.Runtime.InteropServices.Marshal.SizeOf<Drilling.UI.CApp.MONITORINFO>() |
-| 201 | GetMonitorInfo | resolved | bool Drilling.UI.CApp.GetMonitorInfo(nint, ref Drilling.UI.CApp.MONITORINFO) · Drilling.UI/CApp.xaml.cs:233 |
-| 206 | PresentationSource.FromVisual | unresolved | None |
+| 184 | new WindowInteropHelper | unresolved | None |
+| 190 | MonitorFromWindow | candidate | OverloadResolutionFailure |
+| 196 | new MONITORINFO | resolved | Drilling.UI.CApp.MONITORINFO.MONITORINFO() · Drilling.UI/CApp.xaml.cs:237 |
+| 198 | Marshal.SizeOf<MONITORINFO> | resolved | int System.Runtime.InteropServices.Marshal.SizeOf<Drilling.UI.CApp.MONITORINFO>() |
+| 200 | GetMonitorInfo | resolved | bool Drilling.UI.CApp.GetMonitorInfo(nint, ref Drilling.UI.CApp.MONITORINFO) · Drilling.UI/CApp.xaml.cs:232 |
+| 205 | PresentationSource.FromVisual | unresolved | None |
+| 212 | transform.Value.Transform | unresolved | None |
+| 212 | new Point | unresolved | None |
 | 213 | transform.Value.Transform | unresolved | None |
 | 213 | new Point | unresolved | None |
-| 214 | transform.Value.Transform | unresolved | None |
-| 214 | new Point | unresolved | None |
+| 220 | Math.Max | candidate | OverloadResolutionFailure |
 | 221 | Math.Max | candidate | OverloadResolutionFailure |
-| 222 | Math.Max | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 180 | if | 조건에 따라 분기합니다: if (_isFittingMainWindow &#124;&#124; window.WindowState == WindowState.Minimized) |
-| 182 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 185 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new WindowInteropHelper(window) |
-| 185 | local-declaration | 지역 변수를 선언합니다: var handle = new WindowInteropHelper(window).Handle; |
-| 185 | variable-initializer | 변수의 초기값을 지정합니다: handle = new WindowInteropHelper(window).Handle |
-| 186 | if | 조건에 따라 분기합니다: if (handle == IntPtr.Zero) |
-| 188 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 191 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorFromWindow(handle, MonitorDefaultToNearest) |
-| 191 | local-declaration | 지역 변수를 선언합니다: var monitor = MonitorFromWindow(handle, MonitorDefaultToNearest); |
-| 191 | variable-initializer | 변수의 초기값을 지정합니다: monitor = MonitorFromWindow(handle, MonitorDefaultToNearest) |
-| 192 | if | 조건에 따라 분기합니다: if (monitor == IntPtr.Zero) |
-| 194 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 197 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new MONITORINFO { cbSize = Marshal.SizeOf<MONITORINFO>() } |
-| 197 | local-declaration | 지역 변수를 선언합니다: var monitorInfo = new MONITORINFO { cbSize = Marshal.SizeOf<MONITORINFO>() }; |
-| 197 | variable-initializer | 변수의 초기값을 지정합니다: monitorInfo = new MONITORINFO { cbSize = Marshal.SizeOf<MONITORINFO>() } |
-| 199 | assignment | 값을 대상에 대입합니다: cbSize = Marshal.SizeOf<MONITORINFO>() |
-| 199 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Marshal.SizeOf<MONITORINFO>() |
-| 201 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorInfo(monitor, ref monitorInfo) |
-| 201 | if | 조건에 따라 분기합니다: if (!GetMonitorInfo(monitor, ref monitorInfo)) |
-| 203 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 206 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: PresentationSource.FromVisual(window) |
-| 206 | local-declaration | 지역 변수를 선언합니다: var source = PresentationSource.FromVisual(window); |
-| 206 | variable-initializer | 변수의 초기값을 지정합니다: source = PresentationSource.FromVisual(window) |
-| 207 | local-declaration | 지역 변수를 선언합니다: var transform = source?.CompositionTarget?.TransformFromDevice; |
-| 207 | variable-initializer | 변수의 초기값을 지정합니다: transform = source?.CompositionTarget?.TransformFromDevice |
-| 208 | if | 조건에 따라 분기합니다: if (transform is null) |
-| 210 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
-| 213 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top)) |
-| 213 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top) |
-| 213 | local-declaration | 지역 변수를 선언합니다: var topLeft = transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top)); |
-| 213 | variable-initializer | 변수의 초기값을 지정합니다: topLeft = transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top)) |
-| 214 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom)) |
-| 214 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom) |
-| 214 | local-declaration | 지역 변수를 선언합니다: var bottomRight = transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom)); |
-| 214 | variable-initializer | 변수의 초기값을 지정합니다: bottomRight = transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom)) |
-| 215 | try | 예외 처리 범위입니다: try |
-| 217 | assignment | 값을 대상에 대입합니다: _isFittingMainWindow = true |
-| 218 | assignment | 값을 대상에 대입합니다: window.WindowState = WindowState.Normal |
-| 219 | assignment | 값을 대상에 대입합니다: window.Left = topLeft.X |
-| 220 | assignment | 값을 대상에 대입합니다: window.Top = topLeft.Y |
-| 221 | assignment | 값을 대상에 대입합니다: window.Width = Math.Max(1, bottomRight.X - topLeft.X) |
-| 221 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, bottomRight.X - topLeft.X) |
-| 222 | assignment | 값을 대상에 대입합니다: window.Height = Math.Max(1, bottomRight.Y - topLeft.Y) |
-| 222 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, bottomRight.Y - topLeft.Y) |
-| 223 | assignment | 값을 대상에 대입합니다: window.WindowState = WindowState.Maximized |
-| 225 | finally | 종료 정리 구간입니다: finally |
-| 227 | assignment | 값을 대상에 대입합니다: _isFittingMainWindow = false |
+| 179 | if | 조건에 따라 분기합니다: if (_isFittingMainWindow &#124;&#124; window.WindowState == WindowState.Minimized) |
+| 181 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 184 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new WindowInteropHelper(window) |
+| 184 | local-declaration | 지역 변수를 선언합니다: var handle = new WindowInteropHelper(window).Handle; |
+| 184 | variable-initializer | 변수의 초기값을 지정합니다: handle = new WindowInteropHelper(window).Handle |
+| 185 | if | 조건에 따라 분기합니다: if (handle == IntPtr.Zero) |
+| 187 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 190 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorFromWindow(handle, MonitorDefaultToNearest) |
+| 190 | local-declaration | 지역 변수를 선언합니다: var monitor = MonitorFromWindow(handle, MonitorDefaultToNearest); |
+| 190 | variable-initializer | 변수의 초기값을 지정합니다: monitor = MonitorFromWindow(handle, MonitorDefaultToNearest) |
+| 191 | if | 조건에 따라 분기합니다: if (monitor == IntPtr.Zero) |
+| 193 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 196 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new MONITORINFO { cbSize = Marshal.SizeOf<MONITORINFO>() } |
+| 196 | local-declaration | 지역 변수를 선언합니다: var monitorInfo = new MONITORINFO { cbSize = Marshal.SizeOf<MONITORINFO>() }; |
+| 196 | variable-initializer | 변수의 초기값을 지정합니다: monitorInfo = new MONITORINFO { cbSize = Marshal.SizeOf<MONITORINFO>() } |
+| 198 | assignment | 값을 대상에 대입합니다: cbSize = Marshal.SizeOf<MONITORINFO>() |
+| 198 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Marshal.SizeOf<MONITORINFO>() |
+| 200 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorInfo(monitor, ref monitorInfo) |
+| 200 | if | 조건에 따라 분기합니다: if (!GetMonitorInfo(monitor, ref monitorInfo)) |
+| 202 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 205 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: PresentationSource.FromVisual(window) |
+| 205 | local-declaration | 지역 변수를 선언합니다: var source = PresentationSource.FromVisual(window); |
+| 205 | variable-initializer | 변수의 초기값을 지정합니다: source = PresentationSource.FromVisual(window) |
+| 206 | local-declaration | 지역 변수를 선언합니다: var transform = source?.CompositionTarget?.TransformFromDevice; |
+| 206 | variable-initializer | 변수의 초기값을 지정합니다: transform = source?.CompositionTarget?.TransformFromDevice |
+| 207 | if | 조건에 따라 분기합니다: if (transform is null) |
+| 209 | return | 호출자에게 값 또는 제어를 반환합니다: return; |
+| 212 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top)) |
+| 212 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top) |
+| 212 | local-declaration | 지역 변수를 선언합니다: var topLeft = transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top)); |
+| 212 | variable-initializer | 변수의 초기값을 지정합니다: topLeft = transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top)) |
+| 213 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom)) |
+| 213 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom) |
+| 213 | local-declaration | 지역 변수를 선언합니다: var bottomRight = transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom)); |
+| 213 | variable-initializer | 변수의 초기값을 지정합니다: bottomRight = transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom)) |
+| 214 | try | 예외 처리 범위입니다: try |
+| 216 | assignment | 값을 대상에 대입합니다: _isFittingMainWindow = true |
+| 217 | assignment | 값을 대상에 대입합니다: window.WindowState = WindowState.Normal |
+| 218 | assignment | 값을 대상에 대입합니다: window.Left = topLeft.X |
+| 219 | assignment | 값을 대상에 대입합니다: window.Top = topLeft.Y |
+| 220 | assignment | 값을 대상에 대입합니다: window.Width = Math.Max(1, bottomRight.X - topLeft.X) |
+| 220 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, bottomRight.X - topLeft.X) |
+| 221 | assignment | 값을 대상에 대입합니다: window.Height = Math.Max(1, bottomRight.Y - topLeft.Y) |
+| 221 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, bottomRight.Y - topLeft.Y) |
+| 222 | assignment | 값을 대상에 대입합니다: window.WindowState = WindowState.Maximized |
+| 224 | finally | 종료 정리 구간입니다: finally |
+| 226 | assignment | 값을 대상에 대입합니다: _isFittingMainWindow = false |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["FitMainWindowToCurrentMonitor"]
- N0["L180 if"]
+ N0["L179 if"]
  M -->|포함| N0
- N1["L186 if"]
+ N1["L185 if"]
  M -->|포함| N1
- N2["L192 if"]
+ N2["L191 if"]
  M -->|포함| N2
- N3["L201 if"]
+ N3["L200 if"]
  M -->|포함| N3
- N4["L208 if"]
+ N4["L207 if"]
  M -->|포함| N4
- N5["L215 try"]
+ N5["L214 try"]
  M -->|포함| N5
- N6["L225 finally"]
+ N6["L224 finally"]
  N5 -->|포함| N6
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `MonitorFromWindow` · L231–232
+### MethodDeclaration `MonitorFromWindow` · L230–231
 
-[Drilling.UI/CApp.xaml.cs:231–232](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L231-L232)
+[Drilling.UI/CApp.xaml.cs:230–231](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L230-L231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1030,9 +1029,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetMonitorInfo` · L233–234
+### MethodDeclaration `GetMonitorInfo` · L232–233
 
-[Drilling.UI/CApp.xaml.cs:233–234](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L233-L234)
+[Drilling.UI/CApp.xaml.cs:232–233](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L232-L233)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1052,13 +1051,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L201-L201) | GetMonitorInfo | False |
+| [Drilling.UI/CApp.xaml.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L200-L200) | GetMonitorInfo | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `IsWindowEnabled` · L235–236
+### MethodDeclaration `IsWindowEnabled` · L234–235
 
-[Drilling.UI/CApp.xaml.cs:235–236](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L235-L236)
+[Drilling.UI/CApp.xaml.cs:234–235](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L234-L235)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1077,121 +1076,121 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `cbSize` · L240–240
+### FieldDeclaration `cbSize` · L239–239
 
-[Drilling.UI/CApp.xaml.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L240-L240)
+[Drilling.UI/CApp.xaml.cs:239–239](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L239-L239)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.CApp.MONITORINFO.cbSize |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:8911:StructDeclaration |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:8877:StructDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `rcMonitor` · L241–241
+### FieldDeclaration `rcMonitor` · L240–240
 
-[Drilling.UI/CApp.xaml.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L241-L241)
+[Drilling.UI/CApp.xaml.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L240-L240)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.CApp.RECT Drilling.UI.CApp.MONITORINFO.rcMonitor |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.CApp.RECT |
-| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:8911:StructDeclaration |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:8877:StructDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `rcWork` · L242–242
+### FieldDeclaration `rcWork` · L241–241
 
-[Drilling.UI/CApp.xaml.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L242-L242)
+[Drilling.UI/CApp.xaml.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L241-L241)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.CApp.RECT Drilling.UI.CApp.MONITORINFO.rcWork |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.CApp.RECT |
-| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:8911:StructDeclaration |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:8877:StructDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `dwFlags` · L243–243
+### FieldDeclaration `dwFlags` · L242–242
 
-[Drilling.UI/CApp.xaml.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L243-L243)
+[Drilling.UI/CApp.xaml.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L242-L242)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | uint Drilling.UI.CApp.MONITORINFO.dwFlags |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | uint |
-| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:8911:StructDeclaration |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:8877:StructDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `Left` · L249–249
+### FieldDeclaration `Left` · L248–248
 
-[Drilling.UI/CApp.xaml.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L249-L249)
+[Drilling.UI/CApp.xaml.cs:248–248](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L248-L248)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.CApp.RECT.Left |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:9121:StructDeclaration |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:9087:StructDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `Top` · L250–250
+### FieldDeclaration `Top` · L249–249
 
-[Drilling.UI/CApp.xaml.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L250-L250)
+[Drilling.UI/CApp.xaml.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L249-L249)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.CApp.RECT.Top |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:9121:StructDeclaration |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:9087:StructDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `Right` · L251–251
+### FieldDeclaration `Right` · L250–250
 
-[Drilling.UI/CApp.xaml.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L251-L251)
+[Drilling.UI/CApp.xaml.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L250-L250)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.CApp.RECT.Right |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:9121:StructDeclaration |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:9087:StructDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `Bottom` · L252–252
+### FieldDeclaration `Bottom` · L251–251
 
-[Drilling.UI/CApp.xaml.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L252-L252)
+[Drilling.UI/CApp.xaml.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L251-L251)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.CApp.RECT.Bottom |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:9121:StructDeclaration |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:9087:StructDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 

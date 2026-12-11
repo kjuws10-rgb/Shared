@@ -1,0 +1,2395 @@
+{
+  "status": "frozen_final_visual_and_authorship_precision",
+  "documentVersion": "12.11.1",
+  "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+  "baselineCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+  "sourceProgramVersion": "Ver12.9.0",
+  "extractorVersion": "12.02.0",
+  "changedFiles": [
+    "Drilling.Common/Automation/CScannerAxisConfiguration.cs",
+    "Drilling.Common/Interface/Automation1/CAutomation1Comm.cs",
+    "Drilling.Common/Interface/CInterfaceManager.cs",
+    "Drilling.Common/Interface/Socket/CSocketServerComm.cs",
+    "Drilling.Common/Managers/CManager.cs",
+    "Drilling.Common/Managers/CSettingManager.cs",
+    "Drilling.UI/CApp.xaml.cs",
+    "Drilling.UI/CRootView.cs",
+    "Drilling.UI/CRootView.xaml",
+    "Drilling.UI/Drilling.UI.csproj",
+    "Drilling.UI/Menu/Menus/CMenuBase.cs",
+    "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs",
+    "Drilling.UI/Menu/Menus/CMenuSetting.cs",
+    "Drilling.UI/Popup/COffsetApplyProgressDialog.xaml",
+    "Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs",
+    "Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs",
+    "Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml",
+    "Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs",
+    "Drilling.UI/Views/CManualInspectionMapControl.cs",
+    "Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs",
+    "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs",
+    "Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs",
+    "Drilling.UI/Views/CManualInspectionSampleView.xaml",
+    "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs"
+  ],
+  "reviewedSourceFiles": [
+    "Drilling.Common/Automation/CScannerAxisConfiguration.cs",
+    "Drilling.Common/Interface/Automation1/CAutomation1Comm.cs",
+    "Drilling.Common/Interface/CInterfaceManager.cs",
+    "Drilling.Common/Interface/Socket/CSocketServerComm.cs",
+    "Drilling.Common/Managers/CManager.cs",
+    "Drilling.Common/Managers/CSettingManager.cs",
+    "Drilling.Common/Review/CReviewManager.cs",
+    "Drilling.File/ReviewResult/CReviewResultFile.cs",
+    "Drilling.UI/CApp.xaml.cs",
+    "Drilling.UI/CRootView.cs",
+    "Drilling.UI/CRootView.xaml",
+    "Drilling.UI/Drilling.UI.csproj",
+    "Drilling.UI/Menu/Menus/CMenuBase.cs",
+    "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs",
+    "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs",
+    "Drilling.UI/Menu/Menus/CMenuSetting.cs",
+    "Drilling.UI/Popup/COffsetApplyProgressDialog.xaml",
+    "Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs",
+    "Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs",
+    "Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml",
+    "Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs",
+    "Drilling.UI/Views/CManualInspectionMapControl.cs",
+    "Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs",
+    "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs",
+    "Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs",
+    "Drilling.UI/Views/CManualInspectionSampleView.xaml",
+    "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs"
+  ],
+  "editedManualSections": [
+    "architecture/README.md",
+    "architecture/01-startup-and-composition.md",
+    "architecture/02-recipe-settings-and-csv.md",
+    "architecture/03-coordinate-script-and-mof.md",
+    "architecture/04-product-and-station-lifecycle.md",
+    "architecture/05-device-interfaces-and-drivers.md",
+    "architecture/06-threading-snapshots-and-logs.md",
+    "architecture/07-change-impact-and-offline-reference.md",
+    "architecture/08-alarm-cause-analysis.md",
+    "architecture/11-manual-inspection-ui-and-offset-flow.md",
+    "review/08_ManualInspection_최종보정_연결.md",
+    "review/04_ReviewOffset_적용과_롤백.md",
+    "review/05_결과_Revision_Product_연결.md",
+    "review/01_Review_계획과_좌표계.md",
+    "review/02_Masking_Sampling_IOF.md",
+    "review/03_Vision_패킷과_단위.md"
+  ],
+  "resolvedAmbiguousCitations": [
+    {
+      "manual": "architecture/01-startup-and-composition.md",
+      "source": "Drilling.UI/CApp.xaml.cs",
+      "oldRange": [
+        58,
+        143
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L58-L143",
+      "newRange": [
+        58,
+        142
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L58-L142",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "    private void RegisterPopupFocusRestore() => EventManager.RegisterClassHandler(typeof(Window), FrameworkElement.LoadedEvent,",
+      "lastCurrentLine": "        TaskScheduler.UnobservedTaskException += HandleUnobservedTaskException;"
+    },
+    {
+      "manual": "architecture/01-startup-and-composition.md",
+      "source": "Drilling.UI/CApp.xaml.cs",
+      "oldRange": [
+        124,
+        143
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L124-L143",
+      "newRange": [
+        124,
+        142
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L124-L142",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "    private void RegisterExceptionHandlers()",
+      "lastCurrentLine": "        TaskScheduler.UnobservedTaskException += HandleUnobservedTaskException;"
+    },
+    {
+      "manual": "architecture/01-startup-and-composition.md",
+      "source": "Drilling.Common/Managers/CManager.cs",
+      "oldRange": [
+        91,
+        139
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CManager.cs#L91-L139",
+      "newRange": [
+        91,
+        141
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CManager.cs#L91-L141",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        ValidateConfigStructure();",
+      "lastCurrentLine": "        AddStartupStep(\"Create Menu Managers\", EN_MANAGER_STARTUP_RESULT.Ready, \"Recipe/Setting managers created.\");"
+    },
+    {
+      "manual": "architecture/01-startup-and-composition.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        977,
+        994
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L977-L994",
+      "newRange": [
+        1004,
+        1029
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1004-L1029",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "    private async void ReviewStartButton_Click(object sender, RoutedEventArgs e)",
+      "lastCurrentLine": "        }"
+    },
+    {
+      "manual": "architecture/01-startup-and-composition.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        1071,
+        1108
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1071-L1108",
+      "newRange": [
+        1116,
+        1158
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1116-L1158",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "    private bool IsDirectlyInspectedResultShot(CManualInspectionUiPoint point) => !point.IsMasked",
+      "lastCurrentLine": "        }"
+    },
+    {
+      "manual": "architecture/01-startup-and-composition.md",
+      "source": "Drilling.UI/Drilling.UI.csproj",
+      "oldRange": [
+        17,
+        22
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Drilling.UI.csproj#L17-L22",
+      "newRange": [
+        17,
+        22
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Drilling.UI.csproj#L17-L22",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "  <PropertyGroup>",
+      "lastCurrentLine": "    <ImplicitUsings>enable</ImplicitUsings>"
+    },
+    {
+      "manual": "architecture/01-startup-and-composition.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        122,
+        166
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L122-L166",
+      "newRange": [
+        123,
+        170
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L123-L170",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        InspectionModeSelector.ItemsSource = InspectionModes;",
+      "lastCurrentLine": "        _inspectionPreviewPreparationCancellation?.Dispose();"
+    },
+    {
+      "manual": "architecture/02-recipe-settings-and-csv.md",
+      "source": "Drilling.Common/Managers/CSettingManager.cs",
+      "oldRange": [
+        167,
+        182
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L167-L182",
+      "newRange": [
+        167,
+        183
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L167-L183",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "",
+      "lastCurrentLine": "        public Task DisconnectInterface(EN_EQP_MODULE module, int number, CancellationToken cancellationToken = default)"
+    },
+    {
+      "manual": "architecture/02-recipe-settings-and-csv.md",
+      "source": "Drilling.UI/Drilling.UI.csproj",
+      "oldRange": [
+        17,
+        22
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Drilling.UI.csproj#L17-L22",
+      "newRange": [
+        17,
+        22
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Drilling.UI.csproj#L17-L22",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "  <PropertyGroup>",
+      "lastCurrentLine": "    <ImplicitUsings>enable</ImplicitUsings>"
+    },
+    {
+      "manual": "architecture/05-device-interfaces-and-drivers.md",
+      "source": "Drilling.Common/Managers/CSettingManager.cs",
+      "oldRange": [
+        167,
+        182
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CSettingManager.cs#L167-L182",
+      "newRange": [
+        167,
+        183
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L167-L183",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "",
+      "lastCurrentLine": "        public Task DisconnectInterface(EN_EQP_MODULE module, int number, CancellationToken cancellationToken = default)"
+    },
+    {
+      "manual": "architecture/05-device-interfaces-and-drivers.md",
+      "source": "Drilling.Common/Interface/Automation1/CAutomation1Comm.cs",
+      "oldRange": [
+        76,
+        157
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L76-L157",
+      "newRange": [
+        77,
+        160
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L77-L160",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        public override async Task<string> Execute(string function, CancellationToken cancellationToken = default)",
+      "lastCurrentLine": "                }"
+    },
+    {
+      "manual": "architecture/05-device-interfaces-and-drivers.md",
+      "source": "Drilling.Common/Interface/CInterfaceManager.cs",
+      "oldRange": [
+        170,
+        182
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L170-L182",
+      "newRange": [
+        178,
+        192
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CInterfaceManager.cs#L178-L192",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        private CInterfaceDevice CreateDevice(ST_INTERFACE_DATA data)",
+      "lastCurrentLine": "            return device;"
+    },
+    {
+      "manual": "architecture/08-alarm-cause-analysis.md",
+      "source": "Drilling.UI/CApp.xaml.cs",
+      "oldRange": [
+        124,
+        143
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CApp.xaml.cs#L124-L143",
+      "newRange": [
+        124,
+        142
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L124-L142",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "    private void RegisterExceptionHandlers()",
+      "lastCurrentLine": "        TaskScheduler.UnobservedTaskException += HandleUnobservedTaskException;"
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        1274,
+        1290
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1274-L1290",
+      "newRange": [
+        1338,
+        1354
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1338-L1354",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        var offsets = offsetPoints.Count(point => point.HasAppliedOffset && !point.IsMeasurementOffsetInitialized);",
+      "lastCurrentLine": "            : $\"계산 {measured:N0} · 값 없음 {Math.Max(0, points.Length - measured):N0}\";"
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        122,
+        166
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L122-L166",
+      "newRange": [
+        123,
+        170
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L123-L170",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        InspectionModeSelector.ItemsSource = InspectionModes;",
+      "lastCurrentLine": "        _inspectionPreviewPreparationCancellation?.Dispose();"
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        1163,
+        1179
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1163-L1179",
+      "newRange": [
+        1213,
+        1240
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1213-L1240",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "            LevelColors = _snapshot.CommonReviewLevelColors",
+      "lastCurrentLine": "            ? $\"{basisScope}:INSPECTION:{InspectionConditionSummary()}\""
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        1211,
+        1260
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1211-L1260",
+      "newRange": [
+        1272,
+        1324
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1272-L1324",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        ResultMap.ShowTileValues = preview is not null || fitResultTiles || !allCellScope || _inspectionMode is \"ROUGH\" or \"ALL SHOT\";",
+      "lastCurrentLine": "        }"
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        977,
+        994
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L977-L994",
+      "newRange": [
+        1004,
+        1029
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1004-L1029",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "    private async void ReviewStartButton_Click(object sender, RoutedEventArgs e)",
+      "lastCurrentLine": "        }"
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        1071,
+        1108
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1071-L1108",
+      "newRange": [
+        1116,
+        1158
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1116-L1158",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "    private bool IsDirectlyInspectedResultShot(CManualInspectionUiPoint point) => !point.IsMasked",
+      "lastCurrentLine": "        }"
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        1150,
+        1169
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1150-L1169",
+      "newRange": [
+        1200,
+        1230
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1200-L1230",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "    private void RefreshMapsCore(bool resultOnly)",
+      "lastCurrentLine": "        var visibleResultMapPoints = level >= 0 ? points : resultMapPoints;"
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        1211,
+        1260
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1211-L1260",
+      "newRange": [
+        1272,
+        1324
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1272-L1324",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        ResultMap.ShowTileValues = preview is not null || fitResultTiles || !allCellScope || _inspectionMode is \"ROUGH\" or \"ALL SHOT\";",
+      "lastCurrentLine": "        }"
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        1270,
+        1309
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1270-L1309",
+      "newRange": [
+        1334,
+        1373
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1334-L1373",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        var shotCount = points.Select(point => (point.CellNo, point.ShotNo)).Distinct().Count();",
+      "lastCurrentLine": "        SampleResultFileText.ToolTip = resultPath;"
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs",
+      "oldRange": [
+        12,
+        101
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L12-L101",
+      "newRange": [
+        83,
+        177
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L83-L177",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "    private ContextMenu? BuildSampleResultOperationMenu(IReadOnlyList<string> keys, string? focusKey)",
+      "lastCurrentLine": "    private static string SampleResultShotLabel(CManualInspectionUiPoint point) =>"
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        977,
+        994
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L977-L994",
+      "newRange": [
+        1004,
+        1029
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1004-L1029",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "    private async void ReviewStartButton_Click(object sender, RoutedEventArgs e)",
+      "lastCurrentLine": "        }"
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs",
+      "oldRange": [
+        131,
+        158
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L131-L158",
+      "newRange": [
+        133,
+        161
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L133-L161",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "    public async Task<CSampleReviewResultFrame> CopySampleResultAsync(CSampleReviewResultFrame frame,",
+      "lastCurrentLine": "        return await OpenSampleResultAsync(path, frame.RecipeId, frame.RunId);"
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs",
+      "oldRange": [
+        69,
+        101
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L69-L101",
+      "newRange": [
+        142,
+        177
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L142-L177",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "            menu.Items.Add(item);",
+      "lastCurrentLine": "    private static string SampleResultShotLabel(CManualInspectionUiPoint point) =>"
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs",
+      "oldRange": [
+        34,
+        83
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L34-L83",
+      "newRange": [
+        34,
+        83
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L34-L83",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "    public Task<IReadOnlyDictionary<CSampleReviewPointId, CManualInspectionUiOffset>> CalculateSampleOffsetPreviewAsync(",
+      "lastCurrentLine": "        }, token);"
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs",
+      "oldRange": [
+        26,
+        50
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L26-L50",
+      "newRange": [
+        28,
+        40
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L28-L40",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "",
+      "lastCurrentLine": "        OffsetApplyButton.IsEnabled = OffsetReplacePreviewButton.IsEnabled && previewMode is not null;"
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs",
+      "oldRange": [
+        63,
+        68
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L63-L68",
+      "newRange": [
+        64,
+        69
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L64-L69",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        if (ResultMap.ContextMenu is { IsOpen: true } menu) menu.IsOpen = false;",
+      "lastCurrentLine": "            if (cancellation.IsCancellationRequested || !IsLoaded || _inspectionMode != ResultEditMode"
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs",
+      "oldRange": [
+        107,
+        179
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L107-L179",
+      "newRange": [
+        125,
+        202
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L125-L202",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "",
+      "lastCurrentLine": ""
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Drilling.UI.csproj",
+      "oldRange": [
+        17,
+        22
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Drilling.UI.csproj#L17-L22",
+      "newRange": [
+        17,
+        22
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Drilling.UI.csproj#L17-L22",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "  <PropertyGroup>",
+      "lastCurrentLine": "    <ImplicitUsings>enable</ImplicitUsings>"
+    },
+    {
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        1211,
+        1260
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1211-L1260",
+      "newRange": [
+        1272,
+        1324
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1272-L1324",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        ResultMap.ShowTileValues = preview is not null || fitResultTiles || !allCellScope || _inspectionMode is \"ROUGH\" or \"ALL SHOT\";",
+      "lastCurrentLine": "        }"
+    },
+    {
+      "manual": "review/01_Review_계획과_좌표계.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs",
+      "oldRange": [
+        43,
+        50
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L43-L50",
+      "newRange": [
+        34,
+        40
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L34-L40",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        OffsetCalculationMethodText.Text = frame?.OffsetMethodLabel ?? \"-\";",
+      "lastCurrentLine": "        OffsetApplyButton.IsEnabled = OffsetReplacePreviewButton.IsEnabled && previewMode is not null;"
+    },
+    {
+      "manual": "review/01_Review_계획과_좌표계.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs",
+      "oldRange": [
+        108,
+        164
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L108-L164",
+      "newRange": [
+        126,
+        183
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L126-L183",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "    private async void OffsetReplacePreview_Click(object sender, RoutedEventArgs e) =>",
+      "lastCurrentLine": "            {"
+    },
+    {
+      "manual": "review/02_Masking_Sampling_IOF.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        1275,
+        1290
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1275-L1290",
+      "newRange": [
+        1339,
+        1354
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1339-L1354",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        var initialized = offsetPoints.Count(point => point.IsMeasurementOffsetInitialized);",
+      "lastCurrentLine": "            : $\"계산 {measured:N0} · 값 없음 {Math.Max(0, points.Length - measured):N0}\";"
+    },
+    {
+      "manual": "review/03_Vision_패킷과_단위.md",
+      "source": "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs",
+      "oldRange": [
+        45,
+        62
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L45-L62",
+      "newRange": [
+        45,
+        62
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L45-L62",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "            var targets = plan.Points.Where(IsSampleReviewTarget).ToArray();",
+      "lastCurrentLine": "                deltas = CReviewManager.CalculateFineOffsets(targets, measured, EN_VISION_FLIP_TYPE.Normal);"
+    },
+    {
+      "manual": "review/04_ReviewOffset_적용과_롤백.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs",
+      "oldRange": [
+        43,
+        50
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L43-L50",
+      "newRange": [
+        34,
+        40
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L34-L40",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        OffsetCalculationMethodText.Text = frame?.OffsetMethodLabel ?? \"-\";",
+      "lastCurrentLine": "        OffsetApplyButton.IsEnabled = OffsetReplacePreviewButton.IsEnabled && previewMode is not null;"
+    },
+    {
+      "manual": "review/04_ReviewOffset_적용과_롤백.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs",
+      "oldRange": [
+        108,
+        164
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L108-L164",
+      "newRange": [
+        126,
+        183
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L126-L183",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "    private async void OffsetReplacePreview_Click(object sender, RoutedEventArgs e) =>",
+      "lastCurrentLine": "            {"
+    },
+    {
+      "manual": "review/05_결과_Revision_Product_연결.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs",
+      "oldRange": [
+        43,
+        50
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L43-L50",
+      "newRange": [
+        34,
+        40
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L34-L40",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        OffsetCalculationMethodText.Text = frame?.OffsetMethodLabel ?? \"-\";",
+      "lastCurrentLine": "        OffsetApplyButton.IsEnabled = OffsetReplacePreviewButton.IsEnabled && previewMode is not null;"
+    },
+    {
+      "manual": "review/05_결과_Revision_Product_연결.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs",
+      "oldRange": [
+        108,
+        164
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L108-L164",
+      "newRange": [
+        126,
+        183
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L126-L183",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "    private async void OffsetReplacePreview_Click(object sender, RoutedEventArgs e) =>",
+      "lastCurrentLine": "            {"
+    },
+    {
+      "manual": "review/08_ManualInspection_최종보정_연결.md",
+      "source": "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs",
+      "oldRange": [
+        45,
+        62
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L45-L62",
+      "newRange": [
+        45,
+        62
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L45-L62",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "            var targets = plan.Points.Where(IsSampleReviewTarget).ToArray();",
+      "lastCurrentLine": "                deltas = CReviewManager.CalculateFineOffsets(targets, measured, EN_VISION_FLIP_TYPE.Normal);"
+    },
+    {
+      "manual": "review/08_ManualInspection_최종보정_연결.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        123,
+        135
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L123-L135",
+      "newRange": [
+        124,
+        138
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L124-L138",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        InspectionModeSelector.SelectedItem = _inspectionMode;",
+      "lastCurrentLine": "    private static void InspectionPreviewProviderChanged(DependencyObject target, DependencyPropertyChangedEventArgs e)"
+    },
+    {
+      "manual": "review/08_ManualInspection_최종보정_연결.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        1216,
+        1263
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1216-L1263",
+      "newRange": [
+        1277,
+        1327
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1277-L1327",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        if (!resultOnly && !_offsetCollapsed && !_offsetDispersion)",
+      "lastCurrentLine": "        GlassCellPreviewLabels.ItemsSource = null;"
+    },
+    {
+      "manual": "review/08_ManualInspection_최종보정_연결.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs",
+      "oldRange": [
+        43,
+        50
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L43-L50",
+      "newRange": [
+        34,
+        40
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L34-L40",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        OffsetCalculationMethodText.Text = frame?.OffsetMethodLabel ?? \"-\";",
+      "lastCurrentLine": "        OffsetApplyButton.IsEnabled = OffsetReplacePreviewButton.IsEnabled && previewMode is not null;"
+    },
+    {
+      "manual": "review/08_ManualInspection_최종보정_연결.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs",
+      "oldRange": [
+        108,
+        164
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L108-L164",
+      "newRange": [
+        126,
+        183
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L126-L183",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "    private async void OffsetReplacePreview_Click(object sender, RoutedEventArgs e) =>",
+      "lastCurrentLine": "            {"
+    },
+    {
+      "manual": "review/08_ManualInspection_최종보정_연결.md",
+      "source": "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs",
+      "oldRange": [
+        304,
+        342
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L304-L342",
+      "newRange": [
+        375,
+        418
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L375-L418",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "        ReadSampleResult(string path, string recipeId, string runId, CancellationToken token = default)",
+      "lastCurrentLine": "                });"
+    },
+    {
+      "manual": "review/08_ManualInspection_최종보정_연결.md",
+      "source": "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs",
+      "oldRange": [
+        34,
+        82
+      ],
+      "url": "https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L34-L82",
+      "newRange": [
+        34,
+        82
+      ],
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L34-L82",
+      "semanticReview": "changed successor, UI policy and caller/consumer checked; changed old prose corrected",
+      "firstCurrentLine": "    public Task<IReadOnlyDictionary<CSampleReviewPointId, CManualInspectionUiOffset>> CalculateSampleOffsetPreviewAsync(",
+      "lastCurrentLine": "                delta => new CManualInspectionUiOffset(delta.X * 1000, delta.Y * 1000));"
+    }
+  ],
+  "findings": [
+    {
+      "id": "native",
+      "severity": "high",
+      "change": "new_policy",
+      "finding": "Native only; UI fallback removed, existing interpolation formula retained",
+      "evidence": [
+        "[Native 방식·DESIGN 단위](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L34-L83)"
+      ],
+      "tests": [
+        "Fine invalid/NG; Rough duplicate reference; Direct file"
+      ]
+    },
+    {
+      "id": "provenance",
+      "severity": "high",
+      "change": "new_policy",
+      "finding": "CSV source classification is not camera proof; edit gates and calculation population differ",
+      "evidence": [
+        "[출처 분류](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L397-L430)",
+        "[직접검사 분류 검사](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L361-L364)"
+      ],
+      "tests": [
+        "legacy/ERROR vs CALCULATED/RETAINED; independent calculate path"
+      ]
+    },
+    {
+      "id": "revision",
+      "severity": "high",
+      "change": "new_boundary",
+      "finding": "Any non-OK rejects whole reinspection revision; live display is temporary; reload failure may follow commit",
+      "evidence": [
+        "[live·non-OK 거부·Revision·재열기](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L273-L357)",
+        "[작업 종료·재열기 실패](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L201-L242)"
+      ],
+      "tests": [
+        "OK then NG/cancel; source/offset SHA unchanged; commit then reload fails"
+      ]
+    },
+    {
+      "id": "findmark",
+      "severity": "high",
+      "change": "new_entry_existing_action",
+      "finding": "Uses current camera without Stage positioning",
+      "evidence": [
+        "[Find Mark·이동·재검 분기](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L180-L259)"
+      ],
+      "tests": [
+        "wrong camera position; selection change; Vision timeout; StageSTOP vs cancel"
+      ]
+    },
+    {
+      "id": "axis",
+      "severity": "high",
+      "change": "new",
+      "finding": "Ordinal names after Connect/Start; existing online controllers not rechecked on every Option edit",
+      "evidence": [
+        "[축 이름 Ordinal 대조](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L9-L28)",
+        "[Connect/Start 뒤 검증](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L598-L633)",
+        "[캐시 저장·연결 결과](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L126-L183)"
+      ],
+      "tests": [
+        "case/USE/controller scope; reconnect; SDKStart then mismatch"
+      ]
+    },
+    {
+      "id": "modal",
+      "severity": "medium",
+      "change": "new_ui",
+      "finding": "UI await and close restriction add no whole-operation timeout/cancel",
+      "evidence": [
+        "[UI await·진행창 닫기 제한](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L7-L52)"
+      ],
+      "tests": [
+        "duplicate owner; stalled callback; busy and commit/display errors"
+      ]
+    },
+    {
+      "id": "peer",
+      "severity": "medium",
+      "change": "new_display",
+      "finding": "Client collection and aggregate state are not heartbeat/Ready",
+      "evidence": [
+        "[TCP peer 공급](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CInterfaceManager.cs#L3145-L3161)",
+        "[모듈·server 상태 집계](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L337-L361)"
+      ],
+      "tests": [
+        "multiple peers; SIM; no peer; cleanup latency"
+      ]
+    },
+    {
+      "id": "dispatcher",
+      "severity": "high",
+      "change": "new",
+      "finding": "Handled removed; logging is not recovery",
+      "evidence": [
+        "[Dispatcher 예외 관찰](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L124-L142)"
+      ],
+      "tests": [
+        "UI exception/log/termination/restart state"
+      ]
+    },
+    {
+      "id": "prior",
+      "severity": "high",
+      "change": "existing_not_fixed",
+      "finding": "Margin provenance, Field/total validation, Init-CAS interval and rotated globalY limitations remain",
+      "evidence": [
+        "Current24diff excludes FineInterpolator/Workspace/SampleOffsetApply/underlyingOffsetwriter. Existing residuals remain scoped in review08 R05/R06/R07; not claimed newly tested.",
+        "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs#L20-L83",
+        "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewManager.cs#L3643-L3657"
+      ],
+      "tests": [
+        "retain prior test provenance; do not promote UI change to runtime solution"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "id": "native",
+      "severity": "high",
+      "change": "new_policy",
+      "finding": "Native only; UI fallback removed, existing interpolation formula retained",
+      "evidence": [
+        "[Native 방식·DESIGN 단위](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L34-L83)"
+      ],
+      "tests": [
+        "Fine invalid/NG; Rough duplicate reference; Direct file"
+      ]
+    },
+    {
+      "id": "provenance",
+      "severity": "high",
+      "change": "new_policy",
+      "finding": "CSV source classification is not camera proof; edit gates and calculation population differ",
+      "evidence": [
+        "[출처 분류](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L397-L430)",
+        "[직접검사 분류 검사](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L361-L364)"
+      ],
+      "tests": [
+        "legacy/ERROR vs CALCULATED/RETAINED; independent calculate path"
+      ]
+    },
+    {
+      "id": "revision",
+      "severity": "high",
+      "change": "new_boundary",
+      "finding": "Any non-OK rejects whole reinspection revision; live display is temporary; reload failure may follow commit",
+      "evidence": [
+        "[live·non-OK 거부·Revision·재열기](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L273-L357)",
+        "[작업 종료·재열기 실패](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs#L201-L242)"
+      ],
+      "tests": [
+        "OK then NG/cancel; source/offset SHA unchanged; commit then reload fails"
+      ]
+    },
+    {
+      "id": "findmark",
+      "severity": "high",
+      "change": "new_entry_existing_action",
+      "finding": "Uses current camera without Stage positioning",
+      "evidence": [
+        "[Find Mark·이동·재검 분기](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L180-L259)"
+      ],
+      "tests": [
+        "wrong camera position; selection change; Vision timeout; StageSTOP vs cancel"
+      ]
+    },
+    {
+      "id": "axis",
+      "severity": "high",
+      "change": "new",
+      "finding": "Ordinal names after Connect/Start; existing online controllers not rechecked on every Option edit",
+      "evidence": [
+        "[축 이름 Ordinal 대조](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Automation/CScannerAxisConfiguration.cs#L9-L28)",
+        "[Connect/Start 뒤 검증](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L598-L633)",
+        "[캐시 저장·연결 결과](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CSettingManager.cs#L126-L183)"
+      ],
+      "tests": [
+        "case/USE/controller scope; reconnect; SDKStart then mismatch"
+      ]
+    },
+    {
+      "id": "modal",
+      "severity": "medium",
+      "change": "new_ui",
+      "finding": "UI await and close restriction add no whole-operation timeout/cancel",
+      "evidence": [
+        "[UI await·진행창 닫기 제한](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs#L7-L52)"
+      ],
+      "tests": [
+        "duplicate owner; stalled callback; busy and commit/display errors"
+      ]
+    },
+    {
+      "id": "peer",
+      "severity": "medium",
+      "change": "new_display",
+      "finding": "Client collection and aggregate state are not heartbeat/Ready",
+      "evidence": [
+        "[TCP peer 공급](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CInterfaceManager.cs#L3145-L3161)",
+        "[모듈·server 상태 집계](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuBase.cs#L337-L361)"
+      ],
+      "tests": [
+        "multiple peers; SIM; no peer; cleanup latency"
+      ]
+    },
+    {
+      "id": "dispatcher",
+      "severity": "high",
+      "change": "new",
+      "finding": "Handled removed; logging is not recovery",
+      "evidence": [
+        "[Dispatcher 예외 관찰](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CApp.xaml.cs#L124-L142)"
+      ],
+      "tests": [
+        "UI exception/log/termination/restart state"
+      ]
+    },
+    {
+      "id": "prior",
+      "severity": "high",
+      "change": "existing_not_fixed",
+      "finding": "Margin provenance, Field/total validation, Init-CAS interval and rotated globalY limitations remain",
+      "evidence": [
+        "Current24diff excludes FineInterpolator/Workspace/SampleOffsetApply/underlyingOffsetwriter. Existing residuals remain scoped in review08 R05/R06/R07; not claimed newly tested.",
+        "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs#L20-L83",
+        "https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CReviewManager.cs#L3643-L3657"
+      ],
+      "tests": [
+        "retain prior test provenance; do not promote UI change to runtime solution"
+      ]
+    }
+  ],
+  "dataflow": [
+    "Setting Option cache -> delegate -> comm -> Runtime.Axes -> Offline/status/UI",
+    "CSV Native/source -> frame -> edit gates or Task.Run calculation -> live display or stored preview",
+    "non-OK rejects revision; commit/reload -> completed frame -> latest B -> F preview -> guarded writer",
+    "Inspection motion/capture method is distinct from Native correction method: FINE mode entry defaults FLYING; ROUGH/SELECT SHOT force PtoP, SELECT LINE forces FLYING (SampleView403–420,503–518,917–924). FINE is not forced Flying-only."
+  ],
+  "validation": {
+    "formalBuildByThisAgent": "not_run",
+    "equipment": "not_run",
+    "runtime": "not_run",
+    "syntheticTests": "not_run_this_heartbeat",
+    "oldPassCountsReused": false,
+    "rootSeparateDebugBuild": "reported_pass_0_warning_0_error_not_equipment",
+    "citations": 1465,
+    "citationSourceFiles": 118,
+    "oldSourceLinks": [],
+    "badRanges": [],
+    "badFences": [],
+    "internalLinks": 162,
+    "missingInternalLinks": [],
+    "svgXmlErrors": [],
+    "specTextMismatch": [],
+    "nodeTextWidthOverflows": [],
+    "mermaidBlockCount": 57,
+    "mermaidBlocks": [
+      {
+        "manual": "architecture/01-startup-and-composition.md",
+        "block": 1,
+        "sha256": "23cb3f5e7bd14abfb7f5a2a00425d5e7e7aeae06c64a2ec86e848b19e6b4df36"
+      },
+      {
+        "manual": "architecture/01-startup-and-composition.md",
+        "block": 2,
+        "sha256": "2345297fc4acab8e92c2a7ce33a609e69ca5fcc042fefeed53482e4815697199"
+      },
+      {
+        "manual": "architecture/01-startup-and-composition.md",
+        "block": 3,
+        "sha256": "c060f624e85234b9e22b4a59649a3ca27e09440af9896436b2036fca338c85e1"
+      },
+      {
+        "manual": "architecture/01-startup-and-composition.md",
+        "block": 4,
+        "sha256": "f7cf684a9aec9b71cb1909a01eb1cb03f90a70430f2bb26bc56eb439bde70a9a"
+      },
+      {
+        "manual": "architecture/01-startup-and-composition.md",
+        "block": 5,
+        "sha256": "57928a6da88f032acd0dcbe539e0fa2b9d616fafc438ea56ab4a24235e5751a6"
+      },
+      {
+        "manual": "architecture/02-recipe-settings-and-csv.md",
+        "block": 1,
+        "sha256": "7b8a583a09a4cd1b73f525940cf3e3c8c36001c255e45aea1e42eaed7e0a0714"
+      },
+      {
+        "manual": "architecture/02-recipe-settings-and-csv.md",
+        "block": 2,
+        "sha256": "41d4cb92bc4993af3f7bd0182f0dafa8d21e8e9acb50897d69529d08cbc78e60"
+      },
+      {
+        "manual": "architecture/02-recipe-settings-and-csv.md",
+        "block": 3,
+        "sha256": "1db5914da8b2a99dca05e0c25bd1cf8b6badd2ffaf7a70100a9e72677c0a66e7"
+      },
+      {
+        "manual": "architecture/02-recipe-settings-and-csv.md",
+        "block": 4,
+        "sha256": "14aeb361b9303d95c9c370cd91b3e5c2a3901847a34ff8bd75df60c969fd20a0"
+      },
+      {
+        "manual": "architecture/03-coordinate-script-and-mof.md",
+        "block": 1,
+        "sha256": "d025c24b3179719f28c5d527756d09bbb1166fa194d6754ad531f02f7806815b"
+      },
+      {
+        "manual": "architecture/03-coordinate-script-and-mof.md",
+        "block": 2,
+        "sha256": "9186812f43d45168a24671daa35748ff1900b3a2558ac91c519a9483ecac8cba"
+      },
+      {
+        "manual": "architecture/03-coordinate-script-and-mof.md",
+        "block": 3,
+        "sha256": "b4dff75d023283b4351da0667f5d37e37d6e7bd64c31bc4d4e93f6bb019e5656"
+      },
+      {
+        "manual": "architecture/03-coordinate-script-and-mof.md",
+        "block": 4,
+        "sha256": "e094568985cf1195a4dbbb8c73aa4faffac12795de5aa37a10b9d2e0226bf4cf"
+      },
+      {
+        "manual": "architecture/03-coordinate-script-and-mof.md",
+        "block": 5,
+        "sha256": "253c4c66a446be55126795942d7249385c4cd32d547b6547ab63127e591e735f"
+      },
+      {
+        "manual": "architecture/04-product-and-station-lifecycle.md",
+        "block": 1,
+        "sha256": "5014aa762771efa66c6f3be26b863fbcb2309217d381f51f09d5dc9cbe5afc2d"
+      },
+      {
+        "manual": "architecture/04-product-and-station-lifecycle.md",
+        "block": 2,
+        "sha256": "9142af94f8590f0dfe487fe2ed613edd0e4cfff70534d5298224c725810ac304"
+      },
+      {
+        "manual": "architecture/04-product-and-station-lifecycle.md",
+        "block": 3,
+        "sha256": "dee456c934daf084fd955b9e66e0fafebd7bba327525dc1f0d1bf6b7bfe22cb2"
+      },
+      {
+        "manual": "architecture/04-product-and-station-lifecycle.md",
+        "block": 4,
+        "sha256": "481bdd35f0e79e1966477b74469b9280d615ac1bd1460587446426429c8e8c41"
+      },
+      {
+        "manual": "architecture/04-product-and-station-lifecycle.md",
+        "block": 5,
+        "sha256": "03b79ecbd75d7886401ea3c66a698b190221fa319fe8ea5175894416286d6f04"
+      },
+      {
+        "manual": "architecture/05-device-interfaces-and-drivers.md",
+        "block": 1,
+        "sha256": "78934ea388fb8a023c2cd1efc4bc8936e3f9b0474e4c4d6615fa6b3e0acf1121"
+      },
+      {
+        "manual": "architecture/05-device-interfaces-and-drivers.md",
+        "block": 2,
+        "sha256": "9bd9350cfe108835eb57354d478b7567cea478abf3be4da6931546f5b3da3432"
+      },
+      {
+        "manual": "architecture/05-device-interfaces-and-drivers.md",
+        "block": 3,
+        "sha256": "859c90d21dba5056d3c2b24983287dd45a51d37951c0aa1739d8c421a008bc7c"
+      },
+      {
+        "manual": "architecture/06-threading-snapshots-and-logs.md",
+        "block": 1,
+        "sha256": "f0db2d3698792e2f6b5e561a086fbb264433ac866118648ddc5471962b7b243a"
+      },
+      {
+        "manual": "architecture/06-threading-snapshots-and-logs.md",
+        "block": 2,
+        "sha256": "f0d9a3429360a11921c2631d2bd0f7fcce73cdee6f00a20fe1903d1dab0fd438"
+      },
+      {
+        "manual": "architecture/06-threading-snapshots-and-logs.md",
+        "block": 3,
+        "sha256": "c78c1b685e31221408cf344fe34baf3e3a1692e3e7598832cb8bac03f5455631"
+      },
+      {
+        "manual": "architecture/06-threading-snapshots-and-logs.md",
+        "block": 4,
+        "sha256": "2ed47dd71fb6dc2dedce58ca913ffc8e79bb0ae93f97645abe1a431e8344f7e5"
+      },
+      {
+        "manual": "architecture/06-threading-snapshots-and-logs.md",
+        "block": 5,
+        "sha256": "d6be845d4d9bb535b2198a9a6347f24d4134e3d551565c4d4f81a126fd725444"
+      },
+      {
+        "manual": "architecture/06-threading-snapshots-and-logs.md",
+        "block": 6,
+        "sha256": "62e3779ec599204f162ed62d0c9f6afc1a515cbc078ff52fe0fcf28cf582ba07"
+      },
+      {
+        "manual": "architecture/07-change-impact-and-offline-reference.md",
+        "block": 1,
+        "sha256": "74f2185ce0ad79eab979ddd0ac3e8f3ad4bd7d8811df4a25cb55cc5fbf8ca112"
+      },
+      {
+        "manual": "architecture/07-change-impact-and-offline-reference.md",
+        "block": 2,
+        "sha256": "2808f8b797bfc43a7dc4e2a216a29fd87545a0242851f3d02b7d0065d5ec9f39"
+      },
+      {
+        "manual": "architecture/08-alarm-cause-analysis.md",
+        "block": 1,
+        "sha256": "32ed3d44304a66696518e8543edb9bac5d0b22d08c95420d2f419055446850b9"
+      },
+      {
+        "manual": "architecture/08-alarm-cause-analysis.md",
+        "block": 2,
+        "sha256": "788083f4322ceb6b509029a64be7f547d95a0050463b7237978a1af983502421"
+      },
+      {
+        "manual": "architecture/09_Log_PM_큐와_이력추적.md",
+        "block": 1,
+        "sha256": "02b29995b1cce56071b263e31b311a3ab079e6f4e47590a9d53e1e0ab9b48b50"
+      },
+      {
+        "manual": "architecture/09_Log_PM_큐와_이력추적.md",
+        "block": 2,
+        "sha256": "82ffa51ac190dfd383cc02aaed69d31396e506b972b7d4c2b8e0575cbb45f917"
+      },
+      {
+        "manual": "architecture/10-stage-glass-data-and-product-fields.md",
+        "block": 1,
+        "sha256": "4bc89a0886737903dfc3cab9ad37979cf2d5f4ccf4f04075a64dd04db81cbeeb"
+      },
+      {
+        "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+        "block": 1,
+        "sha256": "b2b1bdf868c8384c0005735e445c25f4bfa6b2383482bbd89293cce596352cb3"
+      },
+      {
+        "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+        "block": 2,
+        "sha256": "c856398641847afd4299803585fed3c2bfeb9bbc657a5f80facfd28e9d3a05d9"
+      },
+      {
+        "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+        "block": 3,
+        "sha256": "9dbfe1994a677e980de033979d7e5e054a9c079ff0ad87fa49e16d7e47671565"
+      },
+      {
+        "manual": "review/01_Review_계획과_좌표계.md",
+        "block": 1,
+        "sha256": "5d836af8782d573eedc98df1fe36f92281cf05eea601587bd957f527993b31a2"
+      },
+      {
+        "manual": "review/01_Review_계획과_좌표계.md",
+        "block": 2,
+        "sha256": "61cfaf0a638b922376acdb6be417f756dd1a123a2b69cab1789d605de7058c77"
+      },
+      {
+        "manual": "review/01_Review_계획과_좌표계.md",
+        "block": 3,
+        "sha256": "9430e076c186216eebfd2ead5a23444d1d3e0b228084dad07fbd0c4e1472738c"
+      },
+      {
+        "manual": "review/01_Review_계획과_좌표계.md",
+        "block": 4,
+        "sha256": "5d5e9182b4ffc9a2a2a0fadf731973c5feaf58686d626aef7db00d71776fcf15"
+      },
+      {
+        "manual": "review/01_Review_계획과_좌표계.md",
+        "block": 5,
+        "sha256": "f2fd46308e703621fd559963ce084661fd09ed39efa38eb52ccb71e5b4454e2a"
+      },
+      {
+        "manual": "review/02_Masking_Sampling_IOF.md",
+        "block": 1,
+        "sha256": "e61ba39785117596147488c242d07d29c59f61caf77a10026032b2020fe7d5e9"
+      },
+      {
+        "manual": "review/02_Masking_Sampling_IOF.md",
+        "block": 2,
+        "sha256": "dc043056dcdacf0c90a0f31739384bcbdbaa903d8310ea66fc767d3a17a5b4aa"
+      },
+      {
+        "manual": "review/03_Vision_패킷과_단위.md",
+        "block": 1,
+        "sha256": "5152bfe0c5df5e55b913a41716a031d18655a15c60146091d8e7ede7f46e44a4"
+      },
+      {
+        "manual": "review/04_ReviewOffset_적용과_롤백.md",
+        "block": 1,
+        "sha256": "5d836af8782d573eedc98df1fe36f92281cf05eea601587bd957f527993b31a2"
+      },
+      {
+        "manual": "review/04_ReviewOffset_적용과_롤백.md",
+        "block": 2,
+        "sha256": "c2dada211d5932759b770fca81b328f26ab32f1363df562cb234a8d0f42c5e47"
+      },
+      {
+        "manual": "review/04_ReviewOffset_적용과_롤백.md",
+        "block": 3,
+        "sha256": "3d5346722f0376474437af3a63afd0638372b1401eaa8795fb0ba20b115f26b8"
+      },
+      {
+        "manual": "review/05_결과_Revision_Product_연결.md",
+        "block": 1,
+        "sha256": "5d836af8782d573eedc98df1fe36f92281cf05eea601587bd957f527993b31a2"
+      },
+      {
+        "manual": "review/05_결과_Revision_Product_연결.md",
+        "block": 2,
+        "sha256": "9b242ae2faa78e898f3a1ec017bae32e2418d250a971e0eeec7f45f359f4837e"
+      },
+      {
+        "manual": "review/05_결과_Revision_Product_연결.md",
+        "block": 3,
+        "sha256": "c0a7dfce60568adb16a5f2782157de9b84b3094d46598f1840c4c538e24f9e8a"
+      },
+      {
+        "manual": "review/05_결과_Revision_Product_연결.md",
+        "block": 4,
+        "sha256": "1aed563ae0468bdaf11b24f7df37caf5feaf51e64ca935da58e06acee20e2988"
+      },
+      {
+        "manual": "review/07_Align_Distortion_윈도우_복구.md",
+        "block": 1,
+        "sha256": "89b70546b8d3e953228866a8f05f74d864b463ac01438d805489879f3127b4b6"
+      },
+      {
+        "manual": "review/08_ManualInspection_최종보정_연결.md",
+        "block": 1,
+        "sha256": "b2b1bdf868c8384c0005735e445c25f4bfa6b2383482bbd89293cce596352cb3"
+      },
+      {
+        "manual": "review/08_ManualInspection_최종보정_연결.md",
+        "block": 2,
+        "sha256": "5d836af8782d573eedc98df1fe36f92281cf05eea601587bd957f527993b31a2"
+      },
+      {
+        "manual": "review/08_ManualInspection_최종보정_연결.md",
+        "block": 3,
+        "sha256": "b22376b721ae1e37677a7a371229516067a1891f1d7165c7f3d6a335250da10f"
+      }
+    ],
+    "mermaidParser": "Root independently ran mermaid11.4.1/jsdom:57 manual+2 report blocks PASS before freeze; Mermaid body unchanged since; final root rerun kept separately.",
+    "manualFileCount": 43,
+    "specLiteralNewlineCompatibility": "Literal \\n in legacy spec labels is split before matching separate SVG text nodes.",
+    "reviewedRangeBoundsPassed": true,
+    "semanticCrosscheckPassed": true,
+    "sourceLinksPinnedToCurrentCommit": true,
+    "diagramLabelLayout": {
+      "artifact": "validation/diagram-label-layout.json",
+      "sha256": "13eea0bbcf7bc01329f342a8d45ddbc2e44b6d2cfe364e5d6b453e6cc78ac39e",
+      "passed": true,
+      "targetSvgCount": 6,
+      "manualSvgCount": 21,
+      "edgeLabels": 33,
+      "nodeRects": 36,
+      "glyphHaloPx": 2.5,
+      "labelNodeIntersections": 0,
+      "labelPairIntersections": 0,
+      "specSvgLayoutMatches": true,
+      "all6PngsDirectlyViewed": true,
+      "chromiumVersion": "151.0.7922.34",
+      "networkRequests": 0,
+      "equipmentExecution": 0
+    },
+    "previousFullValidatorDoesNotCertifyVisualOcclusion": true,
+    "markdownSemanticAndSourceLinksUnchanged": true
+  },
+  "excluded": [
+    "master-external power feature branches/compact12.11.0",
+    "operational CSV/JSON records",
+    "credentials/endpoints",
+    "vendor execution/decompilation",
+    "Source/Shared/P modifications"
+  ],
+  "sourceMutated": false,
+  "powerFeatureIncluded": false,
+  "passed": true,
+  "passedScope": "documentation_static_review_and_artifact_validation_only; no equipment/runtime certification",
+  "manualFreeze": {
+    "files": [
+      {
+        "path": "architecture/01-startup-and-composition.md",
+        "bytes": 33059,
+        "sha256": "756497cdc7b53db3dee1de3dfb97b2203d9c673c733e3bea8398191bfe54bd78"
+      },
+      {
+        "path": "architecture/02-recipe-settings-and-csv.md",
+        "bytes": 46474,
+        "sha256": "3cf97e0dae8e8bb271485d2d47606faebe5059a1af2a42712780760aa6522145"
+      },
+      {
+        "path": "architecture/03-coordinate-script-and-mof.md",
+        "bytes": 49760,
+        "sha256": "9476466c188b6ee67ad514e97824f80c97a0203b6f7e8aa944997b1f35f2213a"
+      },
+      {
+        "path": "architecture/04-product-and-station-lifecycle.md",
+        "bytes": 45974,
+        "sha256": "b8fa608bc9cc09e4db363ccfe733765c3fa3d3688a17300338edba1d55b6eeba"
+      },
+      {
+        "path": "architecture/05-device-interfaces-and-drivers.md",
+        "bytes": 35659,
+        "sha256": "f4400a72024d818354188b79030f1fcd9af7c48d2a9d06580fb3f393b582406a"
+      },
+      {
+        "path": "architecture/06-threading-snapshots-and-logs.md",
+        "bytes": 49694,
+        "sha256": "3ae211c792e34b127492303878b5830c1b8bf17a0dc85f931c2f46aa10e08176"
+      },
+      {
+        "path": "architecture/07-change-impact-and-offline-reference.md",
+        "bytes": 34931,
+        "sha256": "cc261d68b248213af846d681eac848b0e3dd038ea45719dbacbfe80e16ff4c78"
+      },
+      {
+        "path": "architecture/08-alarm-cause-analysis.md",
+        "bytes": 23961,
+        "sha256": "589360b554a5d6f74a1ba262af747a44243cfe15371a4f42fb4702af8df11cbb"
+      },
+      {
+        "path": "architecture/09_Log_PM_큐와_이력추적.md",
+        "bytes": 67087,
+        "sha256": "1a41a48e7b2f55182f439f6e827f41a7614f94173b23db0bb897c3867536faa8"
+      },
+      {
+        "path": "architecture/10-stage-glass-data-and-product-fields.md",
+        "bytes": 19584,
+        "sha256": "69ca83858dab6b4ea99116d3bb5d18a518182dd8975759daeb0e61141fae96f2"
+      },
+      {
+        "path": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+        "bytes": 44593,
+        "sha256": "9b6046ab26728b6cd1ad7d38564a945da26a1944824185cd14cd93a7ef134e43"
+      },
+      {
+        "path": "architecture/diagram-spec.json",
+        "bytes": 37496,
+        "sha256": "8106789bdf55c70d3672536453bf75010a3ffd6aba02d309b5f91bb062c6f984"
+      },
+      {
+        "path": "architecture/diagrams/01-startup.svg",
+        "bytes": 3983,
+        "sha256": "7f8523316a1eacd6a3bc1b6c088e83901d95a40605c69d66b66a2c8d61939cab"
+      },
+      {
+        "path": "architecture/diagrams/02-recipe.svg",
+        "bytes": 4021,
+        "sha256": "04a6139e845014205ad12335ffcb1e4865cc30b382e02dd5b5f5d1177d4cb5a9"
+      },
+      {
+        "path": "architecture/diagrams/03-coordinate.svg",
+        "bytes": 3974,
+        "sha256": "05a4f2c79adf5b7bae544e89a97b84027b8d345ca33adbb420e09eabefc3581e"
+      },
+      {
+        "path": "architecture/diagrams/04-product.svg",
+        "bytes": 5271,
+        "sha256": "04714b3dc06a79a28165b00e5273a172d1bbc3f888fb8357109882cdbe0acb54"
+      },
+      {
+        "path": "architecture/diagrams/05-device.svg",
+        "bytes": 3881,
+        "sha256": "4550672e19df691567927d6ba9d1ca2d70a0fd596a4107c383651e034c7edade"
+      },
+      {
+        "path": "architecture/diagrams/06-thread.svg",
+        "bytes": 3618,
+        "sha256": "dd616dbdf7789aad3f497e88fbd43c19f9c26f03cfa452f64e759b68ed789b3d"
+      },
+      {
+        "path": "architecture/diagrams/07-change.svg",
+        "bytes": 3951,
+        "sha256": "23761523058cf480b7cc4468a851b90acae71321c1352c9c288f49ff3f4cf787"
+      },
+      {
+        "path": "architecture/diagrams/08-alarm.svg",
+        "bytes": 4044,
+        "sha256": "7769d1b166e9d7b07c1c52517e4e3af19d039bbcb29deb4817f45b08be8ed51c"
+      },
+      {
+        "path": "architecture/diagrams/09-log.svg",
+        "bytes": 5938,
+        "sha256": "e26087ab950632f24c1dbc07e8b4f0d06f10a87f482cf389c72dc4dca43ee8f8"
+      },
+      {
+        "path": "architecture/diagrams/10-stage-glass.svg",
+        "bytes": 5744,
+        "sha256": "bba1e26a688691e7eae7186a1dae61cd1ae651d6387c4c2a5666d523d18fabf7"
+      },
+      {
+        "path": "architecture/diagrams/11-manual-inspection.svg",
+        "bytes": 4235,
+        "sha256": "f6a1853df2ec4d9d5147fffd12bcd04c3fb9b89ad3bde6be83ee0330fa444e87"
+      },
+      {
+        "path": "architecture/README.md",
+        "bytes": 10748,
+        "sha256": "1145d8cea4493296fbdd2eb35920c4a1e03195fe37e57eba2201bdb0a92777a5"
+      },
+      {
+        "path": "review/01_Review_계획과_좌표계.md",
+        "bytes": 41673,
+        "sha256": "c229b64d17564d7cbadf74fa8b5f498a72821e9da3cdf8627d9051a7b4f6d51c"
+      },
+      {
+        "path": "review/02_Masking_Sampling_IOF.md",
+        "bytes": 26382,
+        "sha256": "c765c715a5c001f4a8efa823f4158f33616ffef7941a75caae9868890ba31b97"
+      },
+      {
+        "path": "review/03_Vision_패킷과_단위.md",
+        "bytes": 29998,
+        "sha256": "8861616c40b591fdd8ac463de7ba22ca19e2287be486726c63052870180d8fe6"
+      },
+      {
+        "path": "review/04_ReviewOffset_적용과_롤백.md",
+        "bytes": 62893,
+        "sha256": "eb915fd302ab77ff28eb5f3235ed622fd626dcc9cd133fc24a1acfeaa8fc13be"
+      },
+      {
+        "path": "review/05_결과_Revision_Product_연결.md",
+        "bytes": 62702,
+        "sha256": "fdb9e14a5ca0be2b936940acd78002069efdce55ea742a83e36927bf099d5888"
+      },
+      {
+        "path": "review/06_DefaultOffset_ZeroOrder_FirstBeam.md",
+        "bytes": 30598,
+        "sha256": "024d5e2ce976fb734864fbbe3a44b37fa0275fd86b0efd07a081fe9267971d9e"
+      },
+      {
+        "path": "review/07_Align_Distortion_윈도우_복구.md",
+        "bytes": 29229,
+        "sha256": "507774ab650d5dbc6898fb000a66448af11d1f480dd2520f464cf49fa93a02a5"
+      },
+      {
+        "path": "review/08_ManualInspection_최종보정_연결.md",
+        "bytes": 49561,
+        "sha256": "cb454dc176e0b21b2de640c04b0ed90632ed2a94f5e3f833f44b3eb2ad1b4042"
+      },
+      {
+        "path": "review/diagram-spec.json",
+        "bytes": 36180,
+        "sha256": "66fa52457b806c3c88afbd79ee7b64ccb5f26844872377269ab42b411e2bc676"
+      },
+      {
+        "path": "review/diagrams/review-01.svg",
+        "bytes": 5377,
+        "sha256": "b4e9be8168ee703a39769d3ca6f34a61bce273da985c7d1a1d37f977c38798b9"
+      },
+      {
+        "path": "review/diagrams/review-02.svg",
+        "bytes": 5736,
+        "sha256": "cb6ef97d8986a5ba93a1c035b0259d70230a071a7b86e1d8c8a92de88cf94964"
+      },
+      {
+        "path": "review/diagrams/review-03.svg",
+        "bytes": 5410,
+        "sha256": "f2101ee6d540495356727defa80c6856c9f50983f6c89a12e5d4467d6d48dce5"
+      },
+      {
+        "path": "review/diagrams/review-04.svg",
+        "bytes": 5418,
+        "sha256": "f9f8bdbcec3e4473e58e9cf708dd73fd0945c87d74d93e5bed056a3906bccb7e"
+      },
+      {
+        "path": "review/diagrams/review-05.svg",
+        "bytes": 5390,
+        "sha256": "31eeb1bca414e5e200b3fc85477933229d927b3df1ad9acb1b6858d98a4743d7"
+      },
+      {
+        "path": "review/diagrams/review-06.svg",
+        "bytes": 5510,
+        "sha256": "32ada14fb0c2efa6a09404592fc02ffe399a91b976cff95d74dbf66a2c0bf728"
+      },
+      {
+        "path": "review/diagrams/review-07.svg",
+        "bytes": 5496,
+        "sha256": "39459fd7fed597a8e3cc6dd07bf7b9a45cb83ec25fc22f78e18adf14a9d31cb0"
+      },
+      {
+        "path": "review/diagrams/review-08.svg",
+        "bytes": 4222,
+        "sha256": "0d3b506a3573df9d89d26eb9ead6a7761639dbf7f523a724514795e3999decbd"
+      },
+      {
+        "path": "review/diagrams/review-09.svg",
+        "bytes": 5444,
+        "sha256": "2bf3e5ae02b1d68ec80bc66d38a2007f1ed3690c77b22724dda14567740fe68f"
+      },
+      {
+        "path": "review/diagrams/review-10.svg",
+        "bytes": 4509,
+        "sha256": "f9eb88ab0304a0d0e7b4471e2a96f62f0e3045866a83a764d8c6f45586147339"
+      }
+    ],
+    "fileCount": 43,
+    "markdownCount": 20,
+    "svgCount": 21,
+    "specCount": 2,
+    "sha256OfSortedPathTabHashLines": "6003fae08dbe823078ab5915253d913ea039b5103f1e8781420804c21dedfa66",
+    "frozen": true,
+    "reason": "Visual edge-label placement correction plus two authorized authorship wording clarifications; formulas, source links, labels and directed edges unchanged."
+  },
+  "reviewScope": {
+    "changedSourcePaths": 24,
+    "actualMethodAndConsumerFiles": 27,
+    "citationTargetFiles": 118,
+    "distinction": "27 code files inspected at relevant diff/current method/caller/consumer ranges; 118 citation targets validated for path/hash/physical range, not claimed as 118 full-file semantic reviews. 1336 unchanged citation blocks migrated by root exact-text mapping; 47 changed successors semantically reviewed.",
+    "artifactEdits": "20 MD:16 substantive chapter additions/updates plus common history/current boundary cleanup;2 specs;21 SVG with6 relationship diagrams changed, provenance elsewhere."
+  },
+  "semanticCrosscheck": {
+    "reviewer": "a3_baseline_check_1117",
+    "result": "no mandatory prose contradiction in six core updated chapters; review-10 notes and FindMark OK/NG edge recommendations resolved",
+    "sourceAndEquipmentMutationByThisAgent": false,
+    "passed": true,
+    "filesReviewed": 13,
+    "sourceCitationsCheckedByReviewer": 539,
+    "reviewerArtifact": "report-content-independent.json",
+    "resolved": [
+      "review-10 historical c8 math20 explicitly not rerun",
+      "review-10 description updated to current editing/live flow",
+      "FindMark NG direct reject before live vs OK live; general reinspection live separate"
+    ]
+  },
+  "unitsAndBoundaries": [
+    "CSV ErrorX/Y stage-mm→DESIGN µm through bridge; calculation provider /1000 to mm helper and ×1000 for display; no second Vision Flip",
+    "Final candidate DESIGN mm rounded6; existing B merge outside calculated shots retained; plan consumers apply their own axis/scale conversions",
+    "Native only is UI/provider entry policy; Fine/Rough interpolation formulas not changed in this commit",
+    "Source classification is file provenance, not successful camera proof, and calculation itself does not explicitly IsDirectlyInspected-filter",
+    "live display and calculation are not Revision/Offset commit; non-OK reinspection rejects batch, but revision may exist before reload exception",
+    "axis Connect/Start precedes name validation; TCP peer and module ONLINE are not equipment Ready or physical motion verification",
+    "Dispatcher logging no longer sets Handled=true; default unhandled behavior possible, not guaranteed safety stop/rollback"
+  ],
+  "preservation": {
+    "sourceHead": "9864b096b93ac57652014d5b64393d6f3bd50097",
+    "sourceGitStatusPorcelain": "empty; verified read-only query",
+    "sourceMutatedByThisAgent": false,
+    "buildExecutedByThisAgent": false,
+    "equipmentExecuted": false,
+    "vendorLoadedOrDecompiled": false,
+    "operationalRecordsReplicated": false,
+    "sharedOrPublishedRepositoryModifiedByThisAgent": false
+  },
+  "reviewedSourceRanges": [
+    {
+      "path": "Drilling.Common/Automation/CScannerAxisConfiguration.cs",
+      "sha256": "afd3212f1e713ceb712a4da4c3e2a9e09af6fccd84386c951337c684e2bfe4e2",
+      "lineCount": 339,
+      "readRanges": [
+        [
+          9,
+          28
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.Common/Interface/Automation1/CAutomation1Comm.cs",
+      "sha256": "e04b1fc1b0848f0f3ed1ee10e1b960de6a377544677e00b8aed868103cb39ce3",
+      "lineCount": 1927,
+      "readRanges": [
+        [
+          27,
+          99
+        ],
+        [
+          598,
+          633
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.Common/Interface/CInterfaceManager.cs",
+      "sha256": "c1f60cd260af6a2f7772501ed38f2ccb2f20bfa2207952e91dfb6defafd7bf8c",
+      "lineCount": 3742,
+      "readRanges": [
+        [
+          100,
+          105
+        ],
+        [
+          180,
+          185
+        ],
+        [
+          3098,
+          3102
+        ],
+        [
+          3145,
+          3161
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.Common/Interface/Socket/CSocketServerComm.cs",
+      "sha256": "25e28b47757043b489b90e470b361f9d6eda400f8b31b8049335e9e5de68e771",
+      "lineCount": 405,
+      "readRanges": [
+        [
+          1,
+          22
+        ],
+        [
+          130,
+          153
+        ],
+        [
+          213,
+          235
+        ],
+        [
+          296,
+          320
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.Common/Managers/CManager.cs",
+      "sha256": "35c11407009b66e2c40c3a10e311a47c1db1d89d8b1a9342dc74aa04bf869070",
+      "lineCount": 785,
+      "readRanges": [
+        [
+          100,
+          106
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.Common/Managers/CSettingManager.cs",
+      "sha256": "aaca11205926dcf7dc23b210e9c37ca37d7d59a89ebd334a4383bdf53a74a587",
+      "lineCount": 297,
+      "readRanges": [
+        [
+          126,
+          183
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "sha256": "5b28c5c46abed98cb2537439809a4f41b88cabed0c7eaddb668784da5746e1e0",
+      "lineCount": 4644,
+      "readRanges": [
+        [
+          3254,
+          3304
+        ],
+        [
+          3643,
+          3657
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "sha256": "b2bc317ae39709f9ed8d8f1367555569d6f5ac1ee1d7b37efda89449353f25c4",
+      "lineCount": 1431,
+      "readRanges": [
+        [
+          156,
+          244
+        ],
+        [
+          411,
+          472
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.UI/CApp.xaml.cs",
+      "sha256": "392ad16f0d95ee2bb79a8b07191b6de5db4e890186879095966245ae54772194",
+      "lineCount": 253,
+      "readRanges": [
+        [
+          58,
+          142
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.UI/CRootView.cs",
+      "sha256": "cbf9ee38045a70d69c913613f4234d46129e19a36147aa31f866a6a194cbc178",
+      "lineCount": 3342,
+      "readRanges": [
+        [
+          1237,
+          1279
+        ],
+        [
+          2821,
+          2829
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.UI/CRootView.xaml",
+      "sha256": "0e296c8c36f52d83394f7c7072538d5fbc2113b919af4fc1d20bb622a5f735ad",
+      "lineCount": 403,
+      "readRanges": [
+        [
+          134,
+          141
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.UI/Drilling.UI.csproj",
+      "sha256": "14c01fda0c6cc413dd7bc865d3902dcddbca50c1c8c0e0c2c39a3926dc48a638",
+      "lineCount": 26,
+      "readRanges": [
+        [
+          17,
+          22
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuBase.cs",
+      "sha256": "43b4dbc4189330441478725b23455680143a3c4b9aec36ae26f5b067a5f09b77",
+      "lineCount": 594,
+      "readRanges": [
+        [
+          337,
+          361
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs",
+      "sha256": "a1ec3bd1ad5ec3a0cfe25e54c0e5b7f81497450d50594487ed06b22988cb99c6",
+      "lineCount": 93,
+      "readRanges": [
+        [
+          20,
+          91
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs",
+      "sha256": "4b1079e7130dc3cfc14db6d2ae338da6e615fe67567f0ae6513ff77352e02d2c",
+      "lineCount": 501,
+      "readRanges": [
+        [
+          34,
+          178
+        ],
+        [
+          180,
+          364
+        ],
+        [
+          397,
+          430
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuSetting.cs",
+      "sha256": "2111bf6dc218d2bc16afe6552a490c1cf0e7ce729633e8ecc7ff8cf70647a154",
+      "lineCount": 1690,
+      "readRanges": [
+        [
+          347,
+          376
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.UI/Popup/COffsetApplyProgressDialog.xaml",
+      "sha256": "51b65a7f36e19a8836f721cb8df1f735d14ba3b94be8ab2ec5db3f5abc9c30c3",
+      "lineCount": 19,
+      "readRanges": [
+        [
+          1,
+          19
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs",
+      "sha256": "26bd607097350d547d11848cf0e6ae606e5fc92f1b5562384740896eb3be9092",
+      "lineCount": 53,
+      "readRanges": [
+        [
+          1,
+          53
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs",
+      "sha256": "ea8a53ba31ba60168205bdf115d46ce9515e5e2975f8836af0ec73ef95dcd5e2",
+      "lineCount": 276,
+      "readRanges": [
+        [
+          198,
+          226
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml",
+      "sha256": "22e0db1ca1b4e498fe2da07e634638223baad73d668abacabec94a2ff3d60a98",
+      "lineCount": 100,
+      "readRanges": [],
+      "scope": "changed functional XAML controls/bindings; decorative styling not claimed fully inspected"
+    },
+    {
+      "path": "Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs",
+      "sha256": "4b757e8aa88cfb586ef7d1c93a4aeedc240399be2e9f20246739d07d61f8fed9",
+      "lineCount": 38,
+      "readRanges": [
+        [
+          1,
+          38
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionMapControl.cs",
+      "sha256": "bc5c69d7c68cb9ec696ec8f697be5429dede65e9c099f6ff61bbda1c062c2bad",
+      "lineCount": 1965,
+      "readRanges": [
+        [
+          1342,
+          1358
+        ],
+        [
+          1395,
+          1426
+        ],
+        [
+          1587,
+          1607
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs",
+      "sha256": "9073893f8f6ff492edcd8cba24073ec5a0053e691ddb1da8173c4349b0b46cb4",
+      "lineCount": 148,
+      "readRanges": [
+        [
+          18,
+          62
+        ],
+        [
+          145,
+          148
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs",
+      "sha256": "4a10ad637016acc81c177ca548bddec24992543b451d01d76aa06a6299dde561",
+      "lineCount": 261,
+      "readRanges": [
+        [
+          1,
+          261
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs",
+      "sha256": "9a474c61bdd03c30551b1fa9d437f165741d360ff35876b3c3c53142a8de736f",
+      "lineCount": 244,
+      "readRanges": [
+        [
+          11,
+          161
+        ],
+        [
+          201,
+          242
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionSampleView.xaml",
+      "sha256": "fa438334495ccb0be5e7bb64abf4297d7aa4e6821ae075028308f04edd0fb246",
+      "lineCount": 880,
+      "readRanges": [],
+      "scope": "changed functional XAML controls/bindings; decorative styling not claimed fully inspected"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "sha256": "191b302c37a65a9badc22bcdec6ba511d392a1af1d10e55455dd0221cc789ffb",
+      "lineCount": 1742,
+      "readRanges": [
+        [
+          403,
+          420
+        ],
+        [
+          503,
+          518
+        ],
+        [
+          917,
+          924
+        ],
+        [
+          1020,
+          1117
+        ],
+        [
+          1200,
+          1235
+        ],
+        [
+          1297,
+          1423
+        ]
+      ],
+      "scope": "current relevant methods/callers/consumers"
+    }
+  ],
+  "changedRelationshipDiagrams": [
+    "architecture/diagrams/05-device.svg",
+    "architecture/diagrams/06-thread.svg",
+    "architecture/diagrams/07-change.svg",
+    "architecture/diagrams/11-manual-inspection.svg",
+    "review/diagrams/review-08.svg",
+    "review/diagrams/review-10.svg"
+  ],
+  "previousManualFreeze": {
+    "files": [
+      {
+        "path": "architecture/01-startup-and-composition.md",
+        "bytes": 33059,
+        "sha256": "756497cdc7b53db3dee1de3dfb97b2203d9c673c733e3bea8398191bfe54bd78"
+      },
+      {
+        "path": "architecture/02-recipe-settings-and-csv.md",
+        "bytes": 46474,
+        "sha256": "3cf97e0dae8e8bb271485d2d47606faebe5059a1af2a42712780760aa6522145"
+      },
+      {
+        "path": "architecture/03-coordinate-script-and-mof.md",
+        "bytes": 49760,
+        "sha256": "9476466c188b6ee67ad514e97824f80c97a0203b6f7e8aa944997b1f35f2213a"
+      },
+      {
+        "path": "architecture/04-product-and-station-lifecycle.md",
+        "bytes": 45974,
+        "sha256": "b8fa608bc9cc09e4db363ccfe733765c3fa3d3688a17300338edba1d55b6eeba"
+      },
+      {
+        "path": "architecture/05-device-interfaces-and-drivers.md",
+        "bytes": 35659,
+        "sha256": "f4400a72024d818354188b79030f1fcd9af7c48d2a9d06580fb3f393b582406a"
+      },
+      {
+        "path": "architecture/06-threading-snapshots-and-logs.md",
+        "bytes": 49694,
+        "sha256": "3ae211c792e34b127492303878b5830c1b8bf17a0dc85f931c2f46aa10e08176"
+      },
+      {
+        "path": "architecture/07-change-impact-and-offline-reference.md",
+        "bytes": 34931,
+        "sha256": "cc261d68b248213af846d681eac848b0e3dd038ea45719dbacbfe80e16ff4c78"
+      },
+      {
+        "path": "architecture/08-alarm-cause-analysis.md",
+        "bytes": 23961,
+        "sha256": "589360b554a5d6f74a1ba262af747a44243cfe15371a4f42fb4702af8df11cbb"
+      },
+      {
+        "path": "architecture/09_Log_PM_큐와_이력추적.md",
+        "bytes": 67081,
+        "sha256": "7c9fb859d81f449486374da27f15a1e44b466cac1673697b8ab5935faa2c2f1a"
+      },
+      {
+        "path": "architecture/10-stage-glass-data-and-product-fields.md",
+        "bytes": 19584,
+        "sha256": "69ca83858dab6b4ea99116d3bb5d18a518182dd8975759daeb0e61141fae96f2"
+      },
+      {
+        "path": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+        "bytes": 44593,
+        "sha256": "9b6046ab26728b6cd1ad7d38564a945da26a1944824185cd14cd93a7ef134e43"
+      },
+      {
+        "path": "architecture/diagram-spec.json",
+        "bytes": 31770,
+        "sha256": "1915a3accff58335609eeb8b4d17e2b7563df65292d247d30f6772a7b4b82e4a"
+      },
+      {
+        "path": "architecture/diagrams/01-startup.svg",
+        "bytes": 3983,
+        "sha256": "7f8523316a1eacd6a3bc1b6c088e83901d95a40605c69d66b66a2c8d61939cab"
+      },
+      {
+        "path": "architecture/diagrams/02-recipe.svg",
+        "bytes": 4021,
+        "sha256": "04a6139e845014205ad12335ffcb1e4865cc30b382e02dd5b5f5d1177d4cb5a9"
+      },
+      {
+        "path": "architecture/diagrams/03-coordinate.svg",
+        "bytes": 3974,
+        "sha256": "05a4f2c79adf5b7bae544e89a97b84027b8d345ca33adbb420e09eabefc3581e"
+      },
+      {
+        "path": "architecture/diagrams/04-product.svg",
+        "bytes": 5271,
+        "sha256": "04714b3dc06a79a28165b00e5273a172d1bbc3f888fb8357109882cdbe0acb54"
+      },
+      {
+        "path": "architecture/diagrams/05-device.svg",
+        "bytes": 3573,
+        "sha256": "1b709860be2112ea03ec1178d1a5fff71e9c46d543292b3c06034ba91fe0f9bc"
+      },
+      {
+        "path": "architecture/diagrams/06-thread.svg",
+        "bytes": 3350,
+        "sha256": "90dfe3a9b97de9f37219c6deb24efb28a6a71fdc7c27315092e5c795076bd8cc"
+      },
+      {
+        "path": "architecture/diagrams/07-change.svg",
+        "bytes": 3643,
+        "sha256": "20d18c42f52f29f20185262ad6f90713922ce260a804145149c82514f9e9aaf1"
+      },
+      {
+        "path": "architecture/diagrams/08-alarm.svg",
+        "bytes": 4044,
+        "sha256": "7769d1b166e9d7b07c1c52517e4e3af19d039bbcb29deb4817f45b08be8ed51c"
+      },
+      {
+        "path": "architecture/diagrams/09-log.svg",
+        "bytes": 5938,
+        "sha256": "e26087ab950632f24c1dbc07e8b4f0d06f10a87f482cf389c72dc4dca43ee8f8"
+      },
+      {
+        "path": "architecture/diagrams/10-stage-glass.svg",
+        "bytes": 5744,
+        "sha256": "bba1e26a688691e7eae7186a1dae61cd1ae651d6387c4c2a5666d523d18fabf7"
+      },
+      {
+        "path": "architecture/diagrams/11-manual-inspection.svg",
+        "bytes": 3887,
+        "sha256": "f45ff18c4f8b55da3ab1eaa01778f6bb9efeb0d84ba52ca67fb9dc632b50000d"
+      },
+      {
+        "path": "architecture/README.md",
+        "bytes": 10748,
+        "sha256": "1145d8cea4493296fbdd2eb35920c4a1e03195fe37e57eba2201bdb0a92777a5"
+      },
+      {
+        "path": "review/01_Review_계획과_좌표계.md",
+        "bytes": 41673,
+        "sha256": "c229b64d17564d7cbadf74fa8b5f498a72821e9da3cdf8627d9051a7b4f6d51c"
+      },
+      {
+        "path": "review/02_Masking_Sampling_IOF.md",
+        "bytes": 26382,
+        "sha256": "c765c715a5c001f4a8efa823f4158f33616ffef7941a75caae9868890ba31b97"
+      },
+      {
+        "path": "review/03_Vision_패킷과_단위.md",
+        "bytes": 29998,
+        "sha256": "8861616c40b591fdd8ac463de7ba22ca19e2287be486726c63052870180d8fe6"
+      },
+      {
+        "path": "review/04_ReviewOffset_적용과_롤백.md",
+        "bytes": 62893,
+        "sha256": "eb915fd302ab77ff28eb5f3235ed622fd626dcc9cd133fc24a1acfeaa8fc13be"
+      },
+      {
+        "path": "review/05_결과_Revision_Product_연결.md",
+        "bytes": 62702,
+        "sha256": "fdb9e14a5ca0be2b936940acd78002069efdce55ea742a83e36927bf099d5888"
+      },
+      {
+        "path": "review/06_DefaultOffset_ZeroOrder_FirstBeam.md",
+        "bytes": 30598,
+        "sha256": "024d5e2ce976fb734864fbbe3a44b37fa0275fd86b0efd07a081fe9267971d9e"
+      },
+      {
+        "path": "review/07_Align_Distortion_윈도우_복구.md",
+        "bytes": 29229,
+        "sha256": "507774ab650d5dbc6898fb000a66448af11d1f480dd2520f464cf49fa93a02a5"
+      },
+      {
+        "path": "review/08_ManualInspection_최종보정_연결.md",
+        "bytes": 49528,
+        "sha256": "56e2e7066e2cfb833cb83e85ea12e17fa4fbe36abc8c0713c04d27366a7ed7ea"
+      },
+      {
+        "path": "review/diagram-spec.json",
+        "bytes": 32734,
+        "sha256": "9d93e8bd042fc66fed2e41057634c09ebd58c5a8b40b390c8ba1ddb245db748b"
+      },
+      {
+        "path": "review/diagrams/review-01.svg",
+        "bytes": 5377,
+        "sha256": "b4e9be8168ee703a39769d3ca6f34a61bce273da985c7d1a1d37f977c38798b9"
+      },
+      {
+        "path": "review/diagrams/review-02.svg",
+        "bytes": 5736,
+        "sha256": "cb6ef97d8986a5ba93a1c035b0259d70230a071a7b86e1d8c8a92de88cf94964"
+      },
+      {
+        "path": "review/diagrams/review-03.svg",
+        "bytes": 5410,
+        "sha256": "f2101ee6d540495356727defa80c6856c9f50983f6c89a12e5d4467d6d48dce5"
+      },
+      {
+        "path": "review/diagrams/review-04.svg",
+        "bytes": 5418,
+        "sha256": "f9f8bdbcec3e4473e58e9cf708dd73fd0945c87d74d93e5bed056a3906bccb7e"
+      },
+      {
+        "path": "review/diagrams/review-05.svg",
+        "bytes": 5390,
+        "sha256": "31eeb1bca414e5e200b3fc85477933229d927b3df1ad9acb1b6858d98a4743d7"
+      },
+      {
+        "path": "review/diagrams/review-06.svg",
+        "bytes": 5510,
+        "sha256": "32ada14fb0c2efa6a09404592fc02ffe399a91b976cff95d74dbf66a2c0bf728"
+      },
+      {
+        "path": "review/diagrams/review-07.svg",
+        "bytes": 5496,
+        "sha256": "39459fd7fed597a8e3cc6dd07bf7b9a45cb83ec25fc22f78e18adf14a9d31cb0"
+      },
+      {
+        "path": "review/diagrams/review-08.svg",
+        "bytes": 3874,
+        "sha256": "98277eded7a3fde9333e1d6e864a28c5f0a27bf92d19e4026d35d357ace64f00"
+      },
+      {
+        "path": "review/diagrams/review-09.svg",
+        "bytes": 5444,
+        "sha256": "2bf3e5ae02b1d68ec80bc66d38a2007f1ed3690c77b22724dda14567740fe68f"
+      },
+      {
+        "path": "review/diagrams/review-10.svg",
+        "bytes": 4121,
+        "sha256": "6576ce69037055c534b0c76a97341948436561adf5ebfa816fb307e4fa8e992c"
+      }
+    ],
+    "fileCount": 43,
+    "markdownCount": 20,
+    "svgCount": 21,
+    "specCount": 2,
+    "sha256OfSortedPathTabHashLines": "dea1c07f03ad89cb1fe33825577b4286e60043a509e59f09cb721d10e407d8b3",
+    "frozen": true
+  },
+  "visualOnlyCorrection": {
+    "changedPaths": [
+      "architecture/diagram-spec.json",
+      "architecture/diagrams/05-device.svg",
+      "architecture/diagrams/06-thread.svg",
+      "architecture/diagrams/07-change.svg",
+      "architecture/diagrams/11-manual-inspection.svg",
+      "review/diagram-spec.json",
+      "review/diagrams/review-08.svg",
+      "review/diagrams/review-10.svg"
+    ],
+    "markdownBytesUnchanged": true,
+    "sourceUnchanged": true,
+    "contentAndDirectedEdgesUnchanged": true,
+    "labelsAndLayoutOnly": true,
+    "reason": "Top long-edge label baseline207 placed glyph ascent above node bottom200; later painted node rectangle hid part of glyphs.",
+    "remedy": "Preserved directed edges and all wording. Top long-edge label baseline230. Cross-row lanes240/265/290 use baselines255/280/305,25px spacing. Bottom long-edge labels remain432. Specs record exact label anchors/path coordinates.",
+    "historicalValidationBoundary": "Gen1 full automated validator reported PASS(1274705 checks); it did not certify edge-label visual occlusion. Direct PNG inspection found top long-edge labels behind center node lower edge in architecture11/review08/review10. Gen1 remains historical evidence and is superseded for visual layout only."
+  },
+  "intermediateVisualOnlyFreezeDigest": "bfaf2471bdc05dab1d7c69ce0ab66d018ee64de70cb105e49e530c2b5ce701da",
+  "authorizedAuthorshipWordingCorrections": [
+    {
+      "manual": "review/08_ManualInspection_최종보정_연결.md",
+      "from": "경계를 사람이 따라간 설명",
+      "to": "경계를 에이전트가 직접 소스 추적으로 작성한 설명"
+    },
+    {
+      "manual": "architecture/09_Log_PM_큐와_이력추적.md",
+      "from": "이 장은 사람이 새 파일",
+      "to": "이 장은 에이전트가 새 파일"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "kind": "isolated production-source subset synthetic harness",
+  "project": "tests/ManualInspection/ManualInspection.Tests.csproj",
+  "exitCode": 0,
+  "elapsedSeconds": 14.72,
+  "equipmentBuild": false,
+  "sourceCloneModified": false,
+  "passed": true,
+  "count": 300,
+  "failed": 0,
+  "loadedVendorAssemblies": null
+}

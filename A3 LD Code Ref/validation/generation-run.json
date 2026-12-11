@@ -1,36 +1,39 @@
 {
   "schemaVersion": "a3-generation-run/1",
-  "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
-  "plannedDocumentVersion": "12.08.0",
+  "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+  "plannedDocumentVersion": "12.11.1",
   "documentVersionOwner": "parent/root",
   "passed": true,
   "equipmentBuild": "not run",
   "equipmentExecution": "not run",
   "vendorAssembliesLoaded": false,
-  "metadataInputSha256": "88fb97312a4767a8c69e324b112c6ed82e59648459c57beb81d166a6bb1d4b58",
+  "generationExecutionOrdinal": 2,
+  "currentSnapshotGenerationExecutions": 1,
+  "priorVisualSnapshot": "private/pre-visual-fix",
+  "metadataInputSha256": "2b81d5aca00236269f4c654dbfcc194fff162492c85d5760d0a7266bb90cdd46",
   "generatorVersion": "12.02.0",
   "extractorVersion": "12.02.0",
   "coverage": {
-    "trackedFiles": 860,
-    "filePages": 860,
+    "trackedFiles": 862,
+    "filePages": 862,
     "byKind": {
       "build_or_reference": 49,
-      "code": 739,
+      "code": 741,
       "binary_reference": 72
     },
-    "csharpFiles": 274,
-    "typeCount": 1219,
-    "memberCount": 20330,
-    "callSites": 72979,
-    "sourceLines": 386776,
-    "annotatedFiles": 788,
-    "ragRecords": 31273
+    "csharpFiles": 275,
+    "typeCount": 1220,
+    "memberCount": 20365,
+    "callSites": 73146,
+    "sourceLines": 387139,
+    "annotatedFiles": 790,
+    "ragRecords": 31325
   },
   "xamlCoverage": {
-    "files": 63,
-    "namedElements": 652,
-    "events": 432,
-    "bindings": 3031
+    "files": 64,
+    "namedElements": 656,
+    "events": 431,
+    "bindings": 3030
   },
   "manualFiles": 43,
   "copiedToolFiles": [
@@ -47,5 +50,5 @@
   "toolsExactByteCopies": true,
   "manualInputsUnchanged": true,
   "sourceGitUnchanged": true,
-  "elapsedSeconds": 84.22
+  "elapsedSeconds": 77.47
 }

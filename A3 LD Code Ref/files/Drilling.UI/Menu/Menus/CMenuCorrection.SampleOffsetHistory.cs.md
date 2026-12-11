@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | a782dc8bf8302a9b44f3b7bfeda2878dc3e9f3972945864ca3e774f4790e7861 |
 | 파일 분류 | code |
 | 원본 크기/행 | 2,782 bytes / 52 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -33,7 +33,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `ExecuteSampleOffsetInit` · L8–51
 
-[Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs:8–51](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs#L8-L51)
+[Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs:8–51](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs#L8-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -52,7 +52,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:435–435](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L435-L435) | ExecuteSampleOffsetInit | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:435–435](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L435-L435) | ExecuteSampleOffsetInit | False |
 
 호출하는 대상과 해석 범위:
 
@@ -84,7 +84,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 38 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 40 | _reviewOffsetFile.SaveNewIfLatestUnchanged | candidate | OverloadResolutionFailure |
 | 41 | .Station().InvalidatePreparedReviewOffset | resolved | void Drilling.Common.Station.CStationManager.InvalidatePreparedReviewOffset() · Drilling.Common/Station/CStationManager.cs:117 |
-| 41 | .Station | resolved | Drilling.Common.Station.CStationManager Drilling.Common.Managers.CManager.Station() · Drilling.Common/Managers/CManager.cs:324 |
+| 41 | .Station | resolved | Drilling.Common.Station.CStationManager Drilling.Common.Managers.CManager.Station() · Drilling.Common/Managers/CManager.cs:326 |
 | 42 | ObserveSharedReviewInitialization | candidate | OverloadResolutionFailure |
 | 43 | _statusReporter | resolved · 동적 구현 선택 가능 | void System.Action<string>.Invoke(string) |
 | 48 | SetReviewOperationRunning | resolved | void Drilling.UI.Menu.Menus.CMenuCorrection.SetReviewOperationRunning(bool) · Drilling.UI/Menu/Menus/CMenuCorrection.cs:544 |

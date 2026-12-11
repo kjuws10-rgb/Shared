@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | 9d6bf6b68757cdd90dd7620de3075b78e47096f647ce80ebc2fc8963c47f0ca1 |
 | 파일 분류 | code |
 | 원본 크기/행 | 354,840 bytes / 6,658 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -693,7 +693,7 @@
 
 ### FieldDeclaration `AutoStepIdle` · L26–26
 
-[Drilling.Common/Station/CStationProcess.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L26-L26)
+[Drilling.Common/Station/CStationProcess.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -714,7 +714,7 @@
 
 ### FieldDeclaration `AutoStepPowerCheck` · L27–27
 
-[Drilling.Common/Station/CStationProcess.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L27-L27)
+[Drilling.Common/Station/CStationProcess.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -735,7 +735,7 @@
 
 ### FieldDeclaration `AutoStepAlign` · L28–28
 
-[Drilling.Common/Station/CStationProcess.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L28-L28)
+[Drilling.Common/Station/CStationProcess.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -756,7 +756,7 @@
 
 ### FieldDeclaration `AutoStepProcess` · L29–29
 
-[Drilling.Common/Station/CStationProcess.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L29-L29)
+[Drilling.Common/Station/CStationProcess.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -777,7 +777,7 @@
 
 ### FieldDeclaration `AutoStepInspection` · L30–30
 
-[Drilling.Common/Station/CStationProcess.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L30-L30)
+[Drilling.Common/Station/CStationProcess.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -798,7 +798,7 @@
 
 ### FieldDeclaration `AutoStepComplete` · L31–31
 
-[Drilling.Common/Station/CStationProcess.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L31-L31)
+[Drilling.Common/Station/CStationProcess.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -819,7 +819,7 @@
 
 ### FieldDeclaration `ScriptBufferedRunUseKey` · L32–32
 
-[Drilling.Common/Station/CStationProcess.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L32-L32)
+[Drilling.Common/Station/CStationProcess.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -840,7 +840,7 @@
 
 ### FieldDeclaration `ScriptRunTimeoutMsKey` · L33–33
 
-[Drilling.Common/Station/CStationProcess.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L33-L33)
+[Drilling.Common/Station/CStationProcess.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L33-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -861,7 +861,7 @@
 
 ### FieldDeclaration `ScriptRunPollIntervalMsKey` · L34–34
 
-[Drilling.Common/Station/CStationProcess.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L34-L34)
+[Drilling.Common/Station/CStationProcess.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -882,7 +882,7 @@
 
 ### FieldDeclaration `ScriptBufferedRunLinesPerCommandKey` · L35–35
 
-[Drilling.Common/Station/CStationProcess.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L35-L35)
+[Drilling.Common/Station/CStationProcess.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L35-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -903,7 +903,7 @@
 
 ### FieldDeclaration `ScriptBufferedRunTimeoutMsKey` · L36–36
 
-[Drilling.Common/Station/CStationProcess.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L36-L36)
+[Drilling.Common/Station/CStationProcess.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L36-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -924,7 +924,7 @@
 
 ### FieldDeclaration `ScriptBufferedRunQueueSizeKey` · L37–37
 
-[Drilling.Common/Station/CStationProcess.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L37-L37)
+[Drilling.Common/Station/CStationProcess.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L37-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -945,7 +945,7 @@
 
 ### FieldDeclaration `StandardScriptDirectoryName` · L38–38
 
-[Drilling.Common/Station/CStationProcess.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L38-L38)
+[Drilling.Common/Station/CStationProcess.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -966,7 +966,7 @@
 
 ### FieldDeclaration `BufferedRunScriptDirectoryName` · L39–39
 
-[Drilling.Common/Station/CStationProcess.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L39-L39)
+[Drilling.Common/Station/CStationProcess.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -987,7 +987,7 @@
 
 ### FieldDeclaration `QueueCountLogDirectoryName` · L40–40
 
-[Drilling.Common/Station/CStationProcess.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L40-L40)
+[Drilling.Common/Station/CStationProcess.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L40-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1008,7 +1008,7 @@
 
 ### FieldDeclaration `ScannerStatusLogDirectoryName` · L41–41
 
-[Drilling.Common/Station/CStationProcess.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L41-L41)
+[Drilling.Common/Station/CStationProcess.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L41-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1029,7 +1029,7 @@
 
 ### FieldDeclaration `ScriptRunDefaultTimeoutMs` · L42–42
 
-[Drilling.Common/Station/CStationProcess.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L42-L42)
+[Drilling.Common/Station/CStationProcess.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L42-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1050,7 +1050,7 @@
 
 ### FieldDeclaration `ScriptRunDefaultPollIntervalMs` · L43–43
 
-[Drilling.Common/Station/CStationProcess.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L43-L43)
+[Drilling.Common/Station/CStationProcess.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L43-L43)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1071,7 +1071,7 @@
 
 ### FieldDeclaration `EncoderScaleReleaseTimeoutMs` · L44–44
 
-[Drilling.Common/Station/CStationProcess.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L44-L44)
+[Drilling.Common/Station/CStationProcess.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L44-L44)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1092,7 +1092,7 @@
 
 ### FieldDeclaration `QueueCountLogIntervalMs` · L45–45
 
-[Drilling.Common/Station/CStationProcess.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L45-L45)
+[Drilling.Common/Station/CStationProcess.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L45-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1113,7 +1113,7 @@
 
 ### FieldDeclaration `ScannerStatusLogIntervalMs` · L46–46
 
-[Drilling.Common/Station/CStationProcess.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L46-L46)
+[Drilling.Common/Station/CStationProcess.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L46-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1134,7 +1134,7 @@
 
 ### FieldDeclaration `QueueCountLogStopWaitMs` · L47–47
 
-[Drilling.Common/Station/CStationProcess.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L47-L47)
+[Drilling.Common/Station/CStationProcess.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L47-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1155,7 +1155,7 @@
 
 ### FieldDeclaration `MaximumProcessLogCount` · L48–48
 
-[Drilling.Common/Station/CStationProcess.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L48-L48)
+[Drilling.Common/Station/CStationProcess.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L48-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1176,7 +1176,7 @@
 
 ### FieldDeclaration `AutoStepWait` · L49–49
 
-[Drilling.Common/Station/CStationProcess.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L49-L49)
+[Drilling.Common/Station/CStationProcess.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L49-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1197,7 +1197,7 @@
 
 ### FieldDeclaration `AutoStepRunning` · L50–50
 
-[Drilling.Common/Station/CStationProcess.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L50-L50)
+[Drilling.Common/Station/CStationProcess.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L50-L50)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1218,7 +1218,7 @@
 
 ### FieldDeclaration `AutoStepOk` · L51–51
 
-[Drilling.Common/Station/CStationProcess.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L51-L51)
+[Drilling.Common/Station/CStationProcess.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L51-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1239,7 +1239,7 @@
 
 ### FieldDeclaration `AutoStepDone` · L52–52
 
-[Drilling.Common/Station/CStationProcess.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L52-L52)
+[Drilling.Common/Station/CStationProcess.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L52-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1260,7 +1260,7 @@
 
 ### FieldDeclaration `AutoStepError` · L53–53
 
-[Drilling.Common/Station/CStationProcess.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L53-L53)
+[Drilling.Common/Station/CStationProcess.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L53-L53)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1281,7 +1281,7 @@
 
 ### FieldDeclaration `AutoStepStop` · L54–54
 
-[Drilling.Common/Station/CStationProcess.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L54-L54)
+[Drilling.Common/Station/CStationProcess.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L54-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1302,7 +1302,7 @@
 
 ### FieldDeclaration `AutoStepInfos` · L55–62
 
-[Drilling.Common/Station/CStationProcess.cs:55–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L55-L62)
+[Drilling.Common/Station/CStationProcess.cs:55–62](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L55-L62)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1340,7 +1340,7 @@
 
 ### FieldDeclaration `ProcessFlowItems` · L63–70
 
-[Drilling.Common/Station/CStationProcess.cs:63–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L63-L70)
+[Drilling.Common/Station/CStationProcess.cs:63–70](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L63-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1378,7 +1378,7 @@
 
 ### FieldDeclaration `_interfaceManager` · L71–71
 
-[Drilling.Common/Station/CStationProcess.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L71-L71)
+[Drilling.Common/Station/CStationProcess.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L71-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1393,7 +1393,7 @@
 
 ### FieldDeclaration `_motionManager` · L72–72
 
-[Drilling.Common/Station/CStationProcess.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L72-L72)
+[Drilling.Common/Station/CStationProcess.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L72-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1408,7 +1408,7 @@
 
 ### FieldDeclaration `_interLockManager` · L73–73
 
-[Drilling.Common/Station/CStationProcess.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L73-L73)
+[Drilling.Common/Station/CStationProcess.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L73-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1423,7 +1423,7 @@
 
 ### FieldDeclaration `_settingManager` · L74–74
 
-[Drilling.Common/Station/CStationProcess.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L74-L74)
+[Drilling.Common/Station/CStationProcess.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L74-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1438,7 +1438,7 @@
 
 ### FieldDeclaration `_productManager` · L75–75
 
-[Drilling.Common/Station/CStationProcess.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L75-L75)
+[Drilling.Common/Station/CStationProcess.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1453,7 +1453,7 @@
 
 ### FieldDeclaration `_recipeManager` · L76–76
 
-[Drilling.Common/Station/CStationProcess.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L76-L76)
+[Drilling.Common/Station/CStationProcess.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1468,7 +1468,7 @@
 
 ### FieldDeclaration `_zeroLineReview` · L77–77
 
-[Drilling.Common/Station/CStationProcess.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L77-L77)
+[Drilling.Common/Station/CStationProcess.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1483,7 +1483,7 @@
 
 ### FieldDeclaration `_protectWindowUsageRequest` · L78–78
 
-[Drilling.Common/Station/CStationProcess.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L78-L78)
+[Drilling.Common/Station/CStationProcess.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1498,7 +1498,7 @@
 
 ### FieldDeclaration `_reviewOffsetFile` · L79–79
 
-[Drilling.Common/Station/CStationProcess.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L79-L79)
+[Drilling.Common/Station/CStationProcess.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1513,7 +1513,7 @@
 
 ### FieldDeclaration `_automationScriptFile` · L80–80
 
-[Drilling.Common/Station/CStationProcess.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L80-L80)
+[Drilling.Common/Station/CStationProcess.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1528,7 +1528,7 @@
 
 ### FieldDeclaration `_automationManager` · L81–81
 
-[Drilling.Common/Station/CStationProcess.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L81-L81)
+[Drilling.Common/Station/CStationProcess.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1543,7 +1543,7 @@
 
 ### FieldDeclaration `_logManager` · L82–82
 
-[Drilling.Common/Station/CStationProcess.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L82-L82)
+[Drilling.Common/Station/CStationProcess.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1558,7 +1558,7 @@
 
 ### FieldDeclaration `_manualMofCompletionPath` · L83–83
 
-[Drilling.Common/Station/CStationProcess.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L83-L83)
+[Drilling.Common/Station/CStationProcess.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L83-L83)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1573,7 +1573,7 @@
 
 ### FieldDeclaration `_sequenceLock` · L84–84
 
-[Drilling.Common/Station/CStationProcess.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L84-L84)
+[Drilling.Common/Station/CStationProcess.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L84-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1601,7 +1601,7 @@
 
 ### FieldDeclaration `_stageRequestResetGate` · L85–85
 
-[Drilling.Common/Station/CStationProcess.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L85-L85)
+[Drilling.Common/Station/CStationProcess.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L85-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1629,7 +1629,7 @@
 
 ### FieldDeclaration `_processLogLock` · L86–86
 
-[Drilling.Common/Station/CStationProcess.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L86-L86)
+[Drilling.Common/Station/CStationProcess.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L86-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1657,7 +1657,7 @@
 
 ### FieldDeclaration `_sequenceActions` · L87–87
 
-[Drilling.Common/Station/CStationProcess.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L87-L87)
+[Drilling.Common/Station/CStationProcess.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1685,7 +1685,7 @@
 
 ### FieldDeclaration `_processLogs` · L88–88
 
-[Drilling.Common/Station/CStationProcess.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L88-L88)
+[Drilling.Common/Station/CStationProcess.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L88-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1706,7 +1706,7 @@
 
 ### FieldDeclaration `_autoStepStates` · L89–89
 
-[Drilling.Common/Station/CStationProcess.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L89-L89)
+[Drilling.Common/Station/CStationProcess.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L89-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1734,7 +1734,7 @@
 
 ### FieldDeclaration `_scriptCreatedAt` · L90–90
 
-[Drilling.Common/Station/CStationProcess.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L90-L90)
+[Drilling.Common/Station/CStationProcess.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L90-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1749,7 +1749,7 @@
 
 ### FieldDeclaration `_scriptStartedAt` · L91–91
 
-[Drilling.Common/Station/CStationProcess.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L91-L91)
+[Drilling.Common/Station/CStationProcess.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1764,7 +1764,7 @@
 
 ### FieldDeclaration `_scriptCompletedAt` · L92–92
 
-[Drilling.Common/Station/CStationProcess.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L92-L92)
+[Drilling.Common/Station/CStationProcess.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1779,7 +1779,7 @@
 
 ### FieldDeclaration `_lastScript` · L93–93
 
-[Drilling.Common/Station/CStationProcess.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L93-L93)
+[Drilling.Common/Station/CStationProcess.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1794,7 +1794,7 @@
 
 ### FieldDeclaration `_lastInterLockItems` · L94–94
 
-[Drilling.Common/Station/CStationProcess.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L94-L94)
+[Drilling.Common/Station/CStationProcess.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1815,7 +1815,7 @@
 
 ### FieldDeclaration `_processModel` · L95–95
 
-[Drilling.Common/Station/CStationProcess.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L95-L95)
+[Drilling.Common/Station/CStationProcess.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L95-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1830,7 +1830,7 @@
 
 ### FieldDeclaration `_preparedReviewOffsetFilePath` · L96–96
 
-[Drilling.Common/Station/CStationProcess.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L96-L96)
+[Drilling.Common/Station/CStationProcess.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L96-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1851,7 +1851,7 @@
 
 ### FieldDeclaration `_preparedReviewOffsetSavedAt` · L97–97
 
-[Drilling.Common/Station/CStationProcess.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L97-L97)
+[Drilling.Common/Station/CStationProcess.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L97-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1872,7 +1872,7 @@
 
 ### FieldDeclaration `_preparedReviewOffsetInvalidated` · L98–98
 
-[Drilling.Common/Station/CStationProcess.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L98-L98)
+[Drilling.Common/Station/CStationProcess.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L98-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1887,7 +1887,7 @@
 
 ### FieldDeclaration `_statistics` · L99–99
 
-[Drilling.Common/Station/CStationProcess.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L99-L99)
+[Drilling.Common/Station/CStationProcess.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L99-L99)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1915,7 +1915,7 @@
 
 ### FieldDeclaration `_snapshot` · L100–100
 
-[Drilling.Common/Station/CStationProcess.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L100-L100)
+[Drilling.Common/Station/CStationProcess.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L100-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1930,7 +1930,7 @@
 
 ### FieldDeclaration `_stationStatus` · L101–101
 
-[Drilling.Common/Station/CStationProcess.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L101-L101)
+[Drilling.Common/Station/CStationProcess.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L101-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1945,7 +1945,7 @@
 
 ### FieldDeclaration `_sequenceState` · L102–102
 
-[Drilling.Common/Station/CStationProcess.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L102-L102)
+[Drilling.Common/Station/CStationProcess.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L102-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1966,7 +1966,7 @@
 
 ### FieldDeclaration `_sequenceCancellation` · L103–103
 
-[Drilling.Common/Station/CStationProcess.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L103-L103)
+[Drilling.Common/Station/CStationProcess.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L103-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1981,7 +1981,7 @@
 
 ### FieldDeclaration `_sequenceError` · L104–104
 
-[Drilling.Common/Station/CStationProcess.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L104-L104)
+[Drilling.Common/Station/CStationProcess.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L104-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2002,7 +2002,7 @@
 
 ### FieldDeclaration `_manualMofActions` · L105–105
 
-[Drilling.Common/Station/CStationProcess.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L105-L105)
+[Drilling.Common/Station/CStationProcess.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L105-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2030,7 +2030,7 @@
 
 ### FieldDeclaration `_manualMofCancellation` · L106–106
 
-[Drilling.Common/Station/CStationProcess.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L106-L106)
+[Drilling.Common/Station/CStationProcess.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L106-L106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2045,7 +2045,7 @@
 
 ### FieldDeclaration `_manualMofExecution` · L107–107
 
-[Drilling.Common/Station/CStationProcess.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L107-L107)
+[Drilling.Common/Station/CStationProcess.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L107-L107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2066,7 +2066,7 @@
 
 ### FieldDeclaration `_manualMofRunning` · L108–108
 
-[Drilling.Common/Station/CStationProcess.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L108-L108)
+[Drilling.Common/Station/CStationProcess.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L108-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2081,7 +2081,7 @@
 
 ### FieldDeclaration `_manualMofRequiresStop` · L109–109
 
-[Drilling.Common/Station/CStationProcess.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L109-L109)
+[Drilling.Common/Station/CStationProcess.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L109-L109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2096,7 +2096,7 @@
 
 ### FieldDeclaration `_manualMofMessage` · L110–110
 
-[Drilling.Common/Station/CStationProcess.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L110-L110)
+[Drilling.Common/Station/CStationProcess.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L110-L110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2117,7 +2117,7 @@
 
 ### FieldDeclaration `_manualMofDirectory` · L111–111
 
-[Drilling.Common/Station/CStationProcess.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L111-L111)
+[Drilling.Common/Station/CStationProcess.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L111-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2138,7 +2138,7 @@
 
 ### FieldDeclaration `_lastCompletedManualMof` · L112–112
 
-[Drilling.Common/Station/CStationProcess.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L112-L112)
+[Drilling.Common/Station/CStationProcess.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L112-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2153,7 +2153,7 @@
 
 ### FieldDeclaration `_protectWindowCountGate` · L113–113
 
-[Drilling.Common/Station/CStationProcess.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L113-L113)
+[Drilling.Common/Station/CStationProcess.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L113-L113)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2181,7 +2181,7 @@
 
 ### FieldDeclaration `_protectWindowCounted` · L114–114
 
-[Drilling.Common/Station/CStationProcess.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L114-L114)
+[Drilling.Common/Station/CStationProcess.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L114-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2196,7 +2196,7 @@
 
 ### FieldDeclaration `_stageMachiningCompleted` · L115–115
 
-[Drilling.Common/Station/CStationProcess.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L115-L115)
+[Drilling.Common/Station/CStationProcess.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L115-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2211,7 +2211,7 @@
 
 ### FieldDeclaration `_stageOwnedTasks` · L116–116
 
-[Drilling.Common/Station/CStationProcess.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L116-L116)
+[Drilling.Common/Station/CStationProcess.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L116-L116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2239,7 +2239,7 @@
 
 ### FieldDeclaration `_stageBufferedRuns` · L117–117
 
-[Drilling.Common/Station/CStationProcess.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L117-L117)
+[Drilling.Common/Station/CStationProcess.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L117-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2267,7 +2267,7 @@
 
 ### FieldDeclaration `_stageModelLogCycle` · L118–118
 
-[Drilling.Common/Station/CStationProcess.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L118-L118)
+[Drilling.Common/Station/CStationProcess.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L118-L118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2288,7 +2288,7 @@
 
 ### FieldDeclaration `_zeroLineCycle` · L119–119
 
-[Drilling.Common/Station/CStationProcess.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L119-L119)
+[Drilling.Common/Station/CStationProcess.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L119-L119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2303,7 +2303,7 @@
 
 ### FieldDeclaration `_zeroLinePrewait` · L120–120
 
-[Drilling.Common/Station/CStationProcess.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L120-L120)
+[Drilling.Common/Station/CStationProcess.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L120-L120)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2318,7 +2318,7 @@
 
 ### ConstructorDeclaration `.ctor` · L123–167
 
-[Drilling.Common/Station/CStationProcess.cs:123–167](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L123-L167)
+[Drilling.Common/Station/CStationProcess.cs:123–167](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L123-L167)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2350,7 +2350,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:49–63](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L49-L63) | new CStationProcess | False |
+| [Drilling.Common/Station/CStationManager.cs:49–63](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L49-L63) | new CStationProcess | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2422,7 +2422,7 @@ flowchart TD
 
 ### DelegateDeclaration `CProcessStepAction` · L171–171
 
-[Drilling.Common/Station/CStationProcess.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L171-L171)
+[Drilling.Common/Station/CStationProcess.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L171-L171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2442,13 +2442,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:487–487](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L487-L487) | action | True |
+| [Drilling.Common/Station/CStationProcess.cs:487–487](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L487-L487) | action | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### PropertyDeclaration `Current` · L172–188
 
-[Drilling.Common/Station/CStationProcess.cs:172–188](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L172-L188)
+[Drilling.Common/Station/CStationProcess.cs:172–188](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L172-L188)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2463,7 +2463,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Current` · L174–187
 
-[Drilling.Common/Station/CStationProcess.cs:174–187](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L174-L187)
+[Drilling.Common/Station/CStationProcess.cs:174–187](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L174-L187)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2515,7 +2515,7 @@ flowchart TD
 
 ### PropertyDeclaration `Status` · L190–196
 
-[Drilling.Common/Station/CStationProcess.cs:190–196](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L190-L196)
+[Drilling.Common/Station/CStationProcess.cs:190–196](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L190-L196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2530,7 +2530,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Status` · L192–195
 
-[Drilling.Common/Station/CStationProcess.cs:192–195](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L192-L195)
+[Drilling.Common/Station/CStationProcess.cs:192–195](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L192-L195)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2558,7 +2558,7 @@ flowchart TD
 
 ### PropertyDeclaration `SequenceState` · L198–204
 
-[Drilling.Common/Station/CStationProcess.cs:198–204](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L198-L204)
+[Drilling.Common/Station/CStationProcess.cs:198–204](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L198-L204)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2573,7 +2573,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SequenceState` · L200–203
 
-[Drilling.Common/Station/CStationProcess.cs:200–203](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L200-L203)
+[Drilling.Common/Station/CStationProcess.cs:200–203](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L200-L203)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2601,7 +2601,7 @@ flowchart TD
 
 ### MethodDeclaration `GetProcessFlow` · L206–209
 
-[Drilling.Common/Station/CStationProcess.cs:206–209](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L206-L209)
+[Drilling.Common/Station/CStationProcess.cs:206–209](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L206-L209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2614,7 +2614,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L88-L88) | CStationProcess.GetProcessFlow | False |
+| [Drilling.Common/Station/CStationManager.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L88-L88) | CStationProcess.GetProcessFlow | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2626,7 +2626,7 @@ flowchart TD
 
 ### MethodDeclaration `PrepareProcess` · L211–227
 
-[Drilling.Common/Station/CStationProcess.cs:211–227](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L211-L227)
+[Drilling.Common/Station/CStationProcess.cs:211–227](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L211-L227)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2651,8 +2651,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L95-L95) | _processStation.PrepareProcess | False |
-| [Drilling.Common/Station/CStationProcess.cs:4048–4048](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4048-L4048) | PrepareProcess | False |
+| [Drilling.Common/Station/CStationManager.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L95-L95) | _processStation.PrepareProcess | False |
+| [Drilling.Common/Station/CStationProcess.cs:4048–4048](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4048-L4048) | PrepareProcess | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2689,7 +2689,7 @@ flowchart TD
 
 ### MethodDeclaration `PrepareProcessCore` · L229–270
 
-[Drilling.Common/Station/CStationProcess.cs:229–270](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L229-L270)
+[Drilling.Common/Station/CStationProcess.cs:229–270](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L229-L270)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2715,8 +2715,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L225-L225) | PrepareProcessCore | False |
-| [Drilling.Common/Station/CStationProcess.cs:3511–3511](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3511-L3511) | PrepareProcessCore | False |
+| [Drilling.Common/Station/CStationProcess.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L225-L225) | PrepareProcessCore | False |
+| [Drilling.Common/Station/CStationProcess.cs:3511–3511](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3511-L3511) | PrepareProcessCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2797,7 +2797,7 @@ flowchart TD
 
 ### MethodDeclaration `Start` · L272–323
 
-[Drilling.Common/Station/CStationProcess.cs:272–323](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L272-L323)
+[Drilling.Common/Station/CStationProcess.cs:272–323](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L272-L323)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2816,7 +2816,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L102-L102) | _processStation.Start | False |
+| [Drilling.Common/Station/CStationManager.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L102-L102) | _processStation.Start | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2909,7 +2909,7 @@ flowchart TD
 
 ### MethodDeclaration `Run` · L325–382
 
-[Drilling.Common/Station/CStationProcess.cs:325–382](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L325-L382)
+[Drilling.Common/Station/CStationProcess.cs:325–382](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L325-L382)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3009,7 +3009,7 @@ flowchart TD
 
 ### MethodDeclaration `RunSequenceStep` · L384–393
 
-[Drilling.Common/Station/CStationProcess.cs:384–393](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L384-L393)
+[Drilling.Common/Station/CStationProcess.cs:384–393](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L384-L393)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3031,11 +3031,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L344-L344) | RunSequenceStep | False |
-| [Drilling.Common/Station/CStationProcess.cs:347–347](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L347-L347) | RunSequenceStep | False |
-| [Drilling.Common/Station/CStationProcess.cs:350–350](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L350-L350) | RunSequenceStep | False |
-| [Drilling.Common/Station/CStationProcess.cs:353–353](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L353-L353) | RunSequenceStep | False |
-| [Drilling.Common/Station/CStationProcess.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L356-L356) | RunSequenceStep | False |
+| [Drilling.Common/Station/CStationProcess.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L344-L344) | RunSequenceStep | False |
+| [Drilling.Common/Station/CStationProcess.cs:347–347](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L347-L347) | RunSequenceStep | False |
+| [Drilling.Common/Station/CStationProcess.cs:350–350](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L350-L350) | RunSequenceStep | False |
+| [Drilling.Common/Station/CStationProcess.cs:353–353](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L353-L353) | RunSequenceStep | False |
+| [Drilling.Common/Station/CStationProcess.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L356-L356) | RunSequenceStep | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3075,7 +3075,7 @@ flowchart TD
 
 ### MethodDeclaration `CheckProcessModelLoaded` · L395–398
 
-[Drilling.Common/Station/CStationProcess.cs:395–398](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L395-L398)
+[Drilling.Common/Station/CStationProcess.cs:395–398](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L395-L398)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3088,7 +3088,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L387-L387) | CheckProcessModelLoaded | False |
+| [Drilling.Common/Station/CStationProcess.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L387-L387) | CheckProcessModelLoaded | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3108,7 +3108,7 @@ flowchart TD
 
 ### MethodDeclaration `GetSequenceCancellationToken` · L400–406
 
-[Drilling.Common/Station/CStationProcess.cs:400–406](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L400-L406)
+[Drilling.Common/Station/CStationProcess.cs:400–406](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L400-L406)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3121,7 +3121,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L386-L386) | GetSequenceCancellationToken | False |
+| [Drilling.Common/Station/CStationProcess.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L386-L386) | GetSequenceCancellationToken | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -3143,7 +3143,7 @@ flowchart TD
 
 ### MethodDeclaration `FinishSequence` · L408–422
 
-[Drilling.Common/Station/CStationProcess.cs:408–422](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L408-L422)
+[Drilling.Common/Station/CStationProcess.cs:408–422](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L408-L422)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3156,10 +3156,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:357–357](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L357-L357) | FinishSequence | False |
-| [Drilling.Common/Station/CStationProcess.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L361-L361) | FinishSequence | False |
-| [Drilling.Common/Station/CStationProcess.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L365-L365) | FinishSequence | False |
-| [Drilling.Common/Station/CStationProcess.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L369-L369) | FinishSequence | False |
+| [Drilling.Common/Station/CStationProcess.cs:357–357](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L357-L357) | FinishSequence | False |
+| [Drilling.Common/Station/CStationProcess.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L361-L361) | FinishSequence | False |
+| [Drilling.Common/Station/CStationProcess.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L365-L365) | FinishSequence | False |
+| [Drilling.Common/Station/CStationProcess.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L369-L369) | FinishSequence | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3193,7 +3193,7 @@ flowchart TD
 
 ### MethodDeclaration `ProcessInterruptedSequence` · L424–433
 
-[Drilling.Common/Station/CStationProcess.cs:424–433](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L424-L433)
+[Drilling.Common/Station/CStationProcess.cs:424–433](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L424-L433)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3206,7 +3206,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:391–391](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L391-L391) | ProcessInterruptedSequence | False |
+| [Drilling.Common/Station/CStationProcess.cs:391–391](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L391-L391) | ProcessInterruptedSequence | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3242,7 +3242,7 @@ flowchart TD
 
 ### MethodDeclaration `CompleteSequence` · L435–438
 
-[Drilling.Common/Station/CStationProcess.cs:435–438](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L435-L438)
+[Drilling.Common/Station/CStationProcess.cs:435–438](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L435-L438)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3276,7 +3276,7 @@ flowchart TD
 
 ### MethodDeclaration `EnsureStartAllowed` · L440–446
 
-[Drilling.Common/Station/CStationProcess.cs:440–446](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L440-L446)
+[Drilling.Common/Station/CStationProcess.cs:440–446](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L440-L446)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3289,8 +3289,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L285-L285) | EnsureStartAllowed | False |
-| [Drilling.Common/Station/CStationProcess.cs:306–306](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L306-L306) | EnsureStartAllowed | False |
+| [Drilling.Common/Station/CStationProcess.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L285-L285) | EnsureStartAllowed | False |
+| [Drilling.Common/Station/CStationProcess.cs:306–306](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L306-L306) | EnsureStartAllowed | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3321,7 +3321,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadProcessModelForStart` · L448–458
 
-[Drilling.Common/Station/CStationProcess.cs:448–458](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L448-L458)
+[Drilling.Common/Station/CStationProcess.cs:448–458](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L448-L458)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3334,7 +3334,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:286–286](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L286-L286) | ReadProcessModelForStart | False |
+| [Drilling.Common/Station/CStationProcess.cs:286–286](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L286-L286) | ReadProcessModelForStart | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3368,7 +3368,7 @@ flowchart TD
 
 ### MethodDeclaration `GetLiveInterlockItems` · L460–460
 
-[Drilling.Common/Station/CStationProcess.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L460-L460)
+[Drilling.Common/Station/CStationProcess.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L460-L460)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3387,7 +3387,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L76-L76) | _processStation.GetLiveInterlockItems | False |
+| [Drilling.Common/Station/CStationManager.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L76-L76) | _processStation.GetLiveInterlockItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3405,7 +3405,7 @@ flowchart TD
 
 ### MethodDeclaration `GetLiveInterlockItems` · L461–461
 
-[Drilling.Common/Station/CStationProcess.cs:461–461](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L461-L461)
+[Drilling.Common/Station/CStationProcess.cs:461–461](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L461-L461)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3425,7 +3425,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L72-L72) | _processStation.GetLiveInterlockItems | False |
+| [Drilling.Common/Station/CStationManager.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L72-L72) | _processStation.GetLiveInterlockItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3443,7 +3443,7 @@ flowchart TD
 
 ### MethodDeclaration `GetManualInterlockItems` · L462–472
 
-[Drilling.Common/Station/CStationProcess.cs:462–472](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L462-L472)
+[Drilling.Common/Station/CStationProcess.cs:462–472](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L462-L472)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3464,8 +3464,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L79-L79) | _processStation.GetManualInterlockItems | False |
-| [Drilling.Common/Station/CStationProcess.cs:3644–3644](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3644-L3644) | GetManualInterlockItems | False |
+| [Drilling.Common/Station/CStationManager.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L79-L79) | _processStation.GetManualInterlockItems | False |
+| [Drilling.Common/Station/CStationProcess.cs:3644–3644](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3644-L3644) | GetManualInterlockItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3477,7 +3477,7 @@ flowchart TD
 | 467 | heads.Contains | resolved | bool System.Collections.Generic.HashSet<int>.Contains(int) |
 | 469 | EvaluateInterlocks | resolved | Drilling.Common.InterLock.ST_INTERLOCK_SUMMARY Drilling.Common.Station.CStationProcess.EvaluateInterlocks(System.Collections.Generic.IReadOnlyDictionary<string, string>?, System.Threading.CancellationToken, bool, bool, bool) · Drilling.Common/Station/CStationProcess.cs:1365 |
 | 470 | _interfaceManager.GetInterfaceList(EN_EQP_MODULE.Bet).FirstOrDefault | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA? System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.FirstOrDefault<Drilling.Common.Interface.ST_INTERFACE_DATA>() |
-| 470 | _interfaceManager.GetInterfaceList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Interface.CInterfaceManager.GetInterfaceList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:497 |
+| 470 | _interfaceManager.GetInterfaceList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Interface.CInterfaceManager.GetInterfaceList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:507 |
 | 471 | items.Select(item => item.HeadNo is null && item.Signal.Equals("BET", StringComparison.OrdinalIgnoreCase) && firstBet is { Number: >= 0 and < 8 } ? item with { HeadNo = firstBet.Number + 1 } : item).Where(item => item.HeadNo is not > 0 &#124;&#124; heads.Contains(item.HeadNo.Value)).ToArray | resolved | Drilling.Common.InterLock.ST_INTERLOCK_ITEM[] System.Collections.Generic.IEnumerable<Drilling.Common.InterLock.ST_INTERLOCK_ITEM>.ToArray<Drilling.Common.InterLock.ST_INTERLOCK_ITEM>() |
 | 471 | items.Select(item => item.HeadNo is null && item.Signal.Equals("BET", StringComparison.OrdinalIgnoreCase) && firstBet is { Number: >= 0 and < 8 } ? item with { HeadNo = firstBet.Number + 1 } : item).Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.InterLock.ST_INTERLOCK_ITEM> System.Collections.Generic.IEnumerable<Drilling.Common.InterLock.ST_INTERLOCK_ITEM>.Where<Drilling.Common.InterLock.ST_INTERLOCK_ITEM>(System.Func<Drilling.Common.InterLock.ST_INTERLOCK_ITEM, bool>) |
 | 471 | items.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.InterLock.ST_INTERLOCK_ITEM> System.Collections.Generic.IEnumerable<Drilling.Common.InterLock.ST_INTERLOCK_ITEM>.Select<Drilling.Common.InterLock.ST_INTERLOCK_ITEM, Drilling.Common.InterLock.ST_INTERLOCK_ITEM>(System.Func<Drilling.Common.InterLock.ST_INTERLOCK_ITEM, Drilling.Common.InterLock.ST_INTERLOCK_ITEM>) |
@@ -3529,7 +3529,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteAutoStep` · L474–499
 
-[Drilling.Common/Station/CStationProcess.cs:474–499](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L474-L499)
+[Drilling.Common/Station/CStationProcess.cs:474–499](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L474-L499)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3551,7 +3551,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:388–388](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L388-L388) | ExecuteAutoStep | False |
+| [Drilling.Common/Station/CStationProcess.cs:388–388](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L388-L388) | ExecuteAutoStep | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3623,7 +3623,7 @@ flowchart TD
 
 ### MethodDeclaration `RunAlignStep` · L501–526
 
-[Drilling.Common/Station/CStationProcess.cs:501–526](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L501-L526)
+[Drilling.Common/Station/CStationProcess.cs:501–526](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L501-L526)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3711,7 +3711,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateProductAlignment` · L528–550
 
-[Drilling.Common/Station/CStationProcess.cs:528–550](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L528-L550)
+[Drilling.Common/Station/CStationProcess.cs:528–550](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L528-L550)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3733,9 +3733,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:510–510](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L510-L510) | UpdateProductAlignment | False |
-| [Drilling.Common/Station/CStationProcess.cs:512–512](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L512-L512) | UpdateProductAlignment | False |
-| [Drilling.Common/Station/CStationProcess.cs:556–556](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L556-L556) | UpdateProductAlignment | False |
+| [Drilling.Common/Station/CStationProcess.cs:510–510](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L510-L510) | UpdateProductAlignment | False |
+| [Drilling.Common/Station/CStationProcess.cs:512–512](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L512-L512) | UpdateProductAlignment | False |
+| [Drilling.Common/Station/CStationProcess.cs:556–556](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L556-L556) | UpdateProductAlignment | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3794,7 +3794,7 @@ flowchart TD
 
 ### MethodDeclaration `TryUpdateProductAlignmentAfterFailure` · L552–562
 
-[Drilling.Common/Station/CStationProcess.cs:552–562](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L552-L562)
+[Drilling.Common/Station/CStationProcess.cs:552–562](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L552-L562)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3815,8 +3815,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:516–516](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L516-L516) | TryUpdateProductAlignmentAfterFailure | False |
-| [Drilling.Common/Station/CStationProcess.cs:521–521](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L521-L521) | TryUpdateProductAlignmentAfterFailure | False |
+| [Drilling.Common/Station/CStationProcess.cs:516–516](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L516-L516) | TryUpdateProductAlignmentAfterFailure | False |
+| [Drilling.Common/Station/CStationProcess.cs:521–521](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L521-L521) | TryUpdateProductAlignmentAfterFailure | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3849,7 +3849,7 @@ flowchart TD
 
 ### MethodDeclaration `RunProcessStep` · L564–575
 
-[Drilling.Common/Station/CStationProcess.cs:564–575](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L564-L575)
+[Drilling.Common/Station/CStationProcess.cs:564–575](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L564-L575)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3891,7 +3891,7 @@ flowchart TD
 
 ### MethodDeclaration `MoveStageToScanStart` · L577–609
 
-[Drilling.Common/Station/CStationProcess.cs:577–609](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L577-L609)
+[Drilling.Common/Station/CStationProcess.cs:577–609](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L577-L609)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4027,7 +4027,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveFirstShotStageY` · L611–637
 
-[Drilling.Common/Station/CStationProcess.cs:611–637](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L611-L637)
+[Drilling.Common/Station/CStationProcess.cs:611–637](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L611-L637)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4047,7 +4047,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:591–591](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L591-L591) | ResolveFirstShotStageY | False |
+| [Drilling.Common/Station/CStationProcess.cs:591–591](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L591-L591) | ResolveFirstShotStageY | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4094,7 +4094,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectShots` · L613–616
 
-[Drilling.Common/Station/CStationProcess.cs:613–616](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L613-L616)
+[Drilling.Common/Station/CStationProcess.cs:613–616](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L613-L616)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4121,7 +4121,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectStageY` · L626–629
 
-[Drilling.Common/Station/CStationProcess.cs:626–629](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L626-L629)
+[Drilling.Common/Station/CStationProcess.cs:626–629](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L626-L629)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4148,7 +4148,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectStageY2` · L631–634
 
-[Drilling.Common/Station/CStationProcess.cs:631–634](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L631-L634)
+[Drilling.Common/Station/CStationProcess.cs:631–634](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L631-L634)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4175,7 +4175,7 @@ flowchart TD
 
 ### MethodDeclaration `SendProcessControlCommand` · L639–651
 
-[Drilling.Common/Station/CStationProcess.cs:639–651](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L639-L651)
+[Drilling.Common/Station/CStationProcess.cs:639–651](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L639-L651)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4196,9 +4196,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:511–511](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L511-L511) | SendProcessControlCommand | False |
-| [Drilling.Common/Station/CStationProcess.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L594-L594) | SendProcessControlCommand | False |
-| [Drilling.Common/Station/CStationProcess.cs:595–607](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L595-L607) | SendProcessControlCommand | False |
+| [Drilling.Common/Station/CStationProcess.cs:511–511](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L511-L511) | SendProcessControlCommand | False |
+| [Drilling.Common/Station/CStationProcess.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L594-L594) | SendProcessControlCommand | False |
+| [Drilling.Common/Station/CStationProcess.cs:595–607](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L595-L607) | SendProcessControlCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4208,7 +4208,7 @@ flowchart TD
 | 642 | AddProcessLog | resolved | void Drilling.Common.Station.CStationProcess.AddProcessLog(string, string, string) · Drilling.Common/Station/CStationProcess.cs:2371 |
 | 643 | _interfaceManager.ExecuteFunction(EN_EQP_MODULE.WonikCtrl, 0, command, cancellationToken).GetAwaiter().GetResult | resolved | string System.Runtime.CompilerServices.TaskAwaiter<string>.GetResult() |
 | 643 | _interfaceManager.ExecuteFunction(EN_EQP_MODULE.WonikCtrl, 0, command, cancellationToken).GetAwaiter | resolved | System.Runtime.CompilerServices.TaskAwaiter<string> System.Threading.Tasks.Task<string>.GetAwaiter() |
-| 643 | _interfaceManager.ExecuteFunction | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CInterfaceManager.ExecuteFunction(Drilling.Common.Interface.EN_EQP_MODULE, int, string, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:375 |
+| 643 | _interfaceManager.ExecuteFunction | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CInterfaceManager.ExecuteFunction(Drilling.Common.Interface.EN_EQP_MODULE, int, string, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:385 |
 | 644 | IsProcessControlSuccessResponse | resolved | bool Drilling.Common.Station.CStationProcess.IsProcessControlSuccessResponse(string) · Drilling.Common/Station/CStationProcess.cs:2013 |
 | 646 | AddProcessLog | resolved | void Drilling.Common.Station.CStationProcess.AddProcessLog(string, string, string) · Drilling.Common/Station/CStationProcess.cs:2371 |
 | 646 | FormatResponseForLog | resolved | string Drilling.Common.Station.CStationProcess.FormatResponseForLog(string) · Drilling.Common/Station/CStationProcess.cs:2024 |
@@ -4251,7 +4251,7 @@ flowchart TD
 
 ### MethodDeclaration `RunInspectionStep` · L653–656
 
-[Drilling.Common/Station/CStationProcess.cs:653–656](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L653-L656)
+[Drilling.Common/Station/CStationProcess.cs:653–656](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L653-L656)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4285,7 +4285,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildAutomationScript` · L658–667
 
-[Drilling.Common/Station/CStationProcess.cs:658–667](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L658-L667)
+[Drilling.Common/Station/CStationProcess.cs:658–667](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L658-L667)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4305,8 +4305,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:569–569](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L569-L569) | BuildAutomationScript | False |
-| [Drilling.Common/Station/CStationProcess.cs:4055–4055](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4055-L4055) | BuildAutomationScript | False |
+| [Drilling.Common/Station/CStationProcess.cs:569–569](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L569-L569) | BuildAutomationScript | False |
+| [Drilling.Common/Station/CStationProcess.cs:4055–4055](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4055-L4055) | BuildAutomationScript | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4345,7 +4345,7 @@ flowchart TD
 
 ### MethodDeclaration `UploadAutomationScript` · L669–691
 
-[Drilling.Common/Station/CStationProcess.cs:669–691](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L669-L691)
+[Drilling.Common/Station/CStationProcess.cs:669–691](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L669-L691)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4365,10 +4365,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:570–570](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L570-L570) | UploadAutomationScript | False |
-| [Drilling.Common/Station/CStationProcess.cs:3543–3543](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3543-L3543) | UploadAutomationScript | False |
-| [Drilling.Common/Station/CStationProcess.cs:4056–4056](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4056-L4056) | UploadAutomationScript | False |
-| [Drilling.Common/Station/CStationProcess.cs:4078–4078](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4078-L4078) | UploadAutomationScript | False |
+| [Drilling.Common/Station/CStationProcess.cs:570–570](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L570-L570) | UploadAutomationScript | False |
+| [Drilling.Common/Station/CStationProcess.cs:3543–3543](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3543-L3543) | UploadAutomationScript | False |
+| [Drilling.Common/Station/CStationProcess.cs:4056–4056](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4056-L4056) | UploadAutomationScript | False |
+| [Drilling.Common/Station/CStationProcess.cs:4078–4078](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4078-L4078) | UploadAutomationScript | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4434,7 +4434,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L677–680
 
-[Drilling.Common/Station/CStationProcess.cs:677–680](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L677-L680)
+[Drilling.Common/Station/CStationProcess.cs:677–680](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L677-L680)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4461,7 +4461,7 @@ flowchart TD
 
 ### MethodDeclaration `RunScannerProcess` · L693–751
 
-[Drilling.Common/Station/CStationProcess.cs:693–751](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L693-L751)
+[Drilling.Common/Station/CStationProcess.cs:693–751](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L693-L751)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4481,7 +4481,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:574–574](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L574-L574) | RunScannerProcess | False |
+| [Drilling.Common/Station/CStationProcess.cs:574–574](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L574-L574) | RunScannerProcess | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4598,7 +4598,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L704–707
 
-[Drilling.Common/Station/CStationProcess.cs:704–707](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L704-L707)
+[Drilling.Common/Station/CStationProcess.cs:704–707](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L704-L707)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4625,7 +4625,7 @@ flowchart TD
 
 ### MethodDeclaration `RunBufferedHeadScripts` · L753–843
 
-[Drilling.Common/Station/CStationProcess.cs:753–843](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L753-L843)
+[Drilling.Common/Station/CStationProcess.cs:753–843](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L753-L843)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4646,7 +4646,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:721–721](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L721-L721) | RunBufferedHeadScripts | False |
+| [Drilling.Common/Station/CStationProcess.cs:721–721](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L721-L721) | RunBufferedHeadScripts | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4799,7 +4799,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectAutomationNo` · L758–761
 
-[Drilling.Common/Station/CStationProcess.cs:758–761](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L758-L761)
+[Drilling.Common/Station/CStationProcess.cs:758–761](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L758-L761)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4826,7 +4826,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L764–767
 
-[Drilling.Common/Station/CStationProcess.cs:764–767](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L764-L767)
+[Drilling.Common/Station/CStationProcess.cs:764–767](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L764-L767)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4853,7 +4853,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitForBufferedRunWorkers` · L845–869
 
-[Drilling.Common/Station/CStationProcess.cs:845–869](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L845-L869)
+[Drilling.Common/Station/CStationProcess.cs:845–869](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L845-L869)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4874,9 +4874,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:825–825](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L825-L825) | WaitForBufferedRunWorkers | False |
-| [Drilling.Common/Station/CStationProcess.cs:827–827](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L827-L827) | WaitForBufferedRunWorkers | False |
-| [Drilling.Common/Station/CStationProcess.cs:835–835](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L835-L835) | WaitForBufferedRunWorkers | False |
+| [Drilling.Common/Station/CStationProcess.cs:825–825](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L825-L825) | WaitForBufferedRunWorkers | False |
+| [Drilling.Common/Station/CStationProcess.cs:827–827](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L827-L827) | WaitForBufferedRunWorkers | False |
+| [Drilling.Common/Station/CStationProcess.cs:835–835](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L835-L835) | WaitForBufferedRunWorkers | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4928,7 +4928,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitAutomationHeadScriptsComplete` · L871–938
 
-[Drilling.Common/Station/CStationProcess.cs:871–938](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L871-L938)
+[Drilling.Common/Station/CStationProcess.cs:871–938](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L871-L938)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4949,7 +4949,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:734–734](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L734-L734) | WaitAutomationHeadScriptsComplete | False |
+| [Drilling.Common/Station/CStationProcess.cs:734–734](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L734-L734) | WaitAutomationHeadScriptsComplete | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5078,7 +5078,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildAutomation` · L882–885
 
-[Drilling.Common/Station/CStationProcess.cs:882–885](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L882-L885)
+[Drilling.Common/Station/CStationProcess.cs:882–885](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L882-L885)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5112,7 +5112,7 @@ flowchart TD
 
 ### MethodDeclaration `StopAutomationScriptTasks` · L940–963
 
-[Drilling.Common/Station/CStationProcess.cs:940–963](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L940-L963)
+[Drilling.Common/Station/CStationProcess.cs:940–963](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L940-L963)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5132,8 +5132,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:748–748](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L748-L748) | StopAutomationScriptTasks | False |
-| [Drilling.Common/Station/CStationProcess.cs:1233–1233](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1233-L1233) | StopAutomationScriptTasks | False |
+| [Drilling.Common/Station/CStationProcess.cs:748–748](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L748-L748) | StopAutomationScriptTasks | False |
+| [Drilling.Common/Station/CStationProcess.cs:1233–1233](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1233-L1233) | StopAutomationScriptTasks | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5191,7 +5191,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitAutomationScriptTasksStopped` · L965–979
 
-[Drilling.Common/Station/CStationProcess.cs:965–979](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L965-L979)
+[Drilling.Common/Station/CStationProcess.cs:965–979](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L965-L979)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5210,7 +5210,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:962–962](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L962-L962) | WaitAutomationScriptTasksStopped | False |
+| [Drilling.Common/Station/CStationProcess.cs:962–962](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L962-L962) | WaitAutomationScriptTasksStopped | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5248,7 +5248,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitAutomationScriptTaskStopped` · L981–1007
 
-[Drilling.Common/Station/CStationProcess.cs:981–1007](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L981-L1007)
+[Drilling.Common/Station/CStationProcess.cs:981–1007](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L981-L1007)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5267,7 +5267,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:971–971](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L971-L971) | WaitAutomationScriptTaskStopped | False |
+| [Drilling.Common/Station/CStationProcess.cs:971–971](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L971-L971) | WaitAutomationScriptTaskStopped | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5339,7 +5339,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateAutomationTaskTargets` · L1009–1017
 
-[Drilling.Common/Station/CStationProcess.cs:1009–1017](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1009-L1017)
+[Drilling.Common/Station/CStationProcess.cs:1009–1017](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1009-L1017)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5358,8 +5358,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:873–873](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L873-L873) | CreateAutomationTaskTargets | False |
-| [Drilling.Common/Station/CStationProcess.cs:942–942](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L942-L942) | CreateAutomationTaskTargets | False |
+| [Drilling.Common/Station/CStationProcess.cs:873–873](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L873-L873) | CreateAutomationTaskTargets | False |
+| [Drilling.Common/Station/CStationProcess.cs:942–942](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L942-L942) | CreateAutomationTaskTargets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5390,7 +5390,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L1011–1014
 
-[Drilling.Common/Station/CStationProcess.cs:1011–1014](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1011-L1014)
+[Drilling.Common/Station/CStationProcess.cs:1011–1014](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1011-L1014)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5417,7 +5417,7 @@ flowchart TD
 
 ### MethodDeclaration `ParseAutomationTaskStatus` · L1019–1034
 
-[Drilling.Common/Station/CStationProcess.cs:1019–1034](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1019-L1034)
+[Drilling.Common/Station/CStationProcess.cs:1019–1034](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1019-L1034)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5436,12 +5436,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:899–899](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L899-L899) | ParseAutomationTaskStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:988–988](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L988-L988) | ParseAutomationTaskStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:2916–2916](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2916-L2916) | ParseAutomationTaskStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:3670–3670](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3670-L3670) | ParseAutomationTaskStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:3826–3826](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3826-L3826) | ParseAutomationTaskStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:4168–4168](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4168-L4168) | ParseAutomationTaskStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:899–899](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L899-L899) | ParseAutomationTaskStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:988–988](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L988-L988) | ParseAutomationTaskStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:2916–2916](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2916-L2916) | ParseAutomationTaskStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:3670–3670](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3670-L3670) | ParseAutomationTaskStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:3826–3826](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3826-L3826) | ParseAutomationTaskStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:4168–4168](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4168-L4168) | ParseAutomationTaskStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5507,7 +5507,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadAutomationTaskLineStatus` · L1036–1040
 
-[Drilling.Common/Station/CStationProcess.cs:1036–1040](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1036-L1040)
+[Drilling.Common/Station/CStationProcess.cs:1036–1040](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1036-L1040)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5528,7 +5528,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3249–3249](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3249-L3249) | _owner.ReadAutomationTaskLineStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:3249–3249](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3249-L3249) | _owner.ReadAutomationTaskLineStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5555,7 +5555,7 @@ flowchart TD
 
 ### MethodDeclaration `ParseAutomationTaskLineStatus` · L1042–1057
 
-[Drilling.Common/Station/CStationProcess.cs:1042–1057](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1042-L1057)
+[Drilling.Common/Station/CStationProcess.cs:1042–1057](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1042-L1057)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5574,7 +5574,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1039–1039](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1039-L1039) | ParseAutomationTaskLineStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:1039–1039](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1039-L1039) | ParseAutomationTaskLineStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5632,7 +5632,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatAutomationErrorResponse` · L1059–1073
 
-[Drilling.Common/Station/CStationProcess.cs:1059–1073](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1059-L1073)
+[Drilling.Common/Station/CStationProcess.cs:1059–1073](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1059-L1073)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5651,8 +5651,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1021–1021](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1021-L1021) | FormatAutomationErrorResponse | False |
-| [Drilling.Common/Station/CStationProcess.cs:1044–1044](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1044-L1044) | FormatAutomationErrorResponse | False |
+| [Drilling.Common/Station/CStationProcess.cs:1021–1021](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1021-L1021) | FormatAutomationErrorResponse | False |
+| [Drilling.Common/Station/CStationProcess.cs:1044–1044](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1044-L1044) | FormatAutomationErrorResponse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5696,7 +5696,7 @@ flowchart TD
 
 ### MethodDeclaration `IsAutomationTaskComplete` · L1075–1078
 
-[Drilling.Common/Station/CStationProcess.cs:1075–1078](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1075-L1078)
+[Drilling.Common/Station/CStationProcess.cs:1075–1078](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1075-L1078)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5715,8 +5715,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:905–905](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L905-L905) | IsAutomationTaskComplete | False |
-| [Drilling.Common/Station/CStationProcess.cs:994–994](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L994-L994) | IsAutomationTaskComplete | False |
+| [Drilling.Common/Station/CStationProcess.cs:905–905](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L905-L905) | IsAutomationTaskComplete | False |
+| [Drilling.Common/Station/CStationProcess.cs:994–994](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L994-L994) | IsAutomationTaskComplete | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5737,7 +5737,7 @@ flowchart TD
 
 ### MethodDeclaration `IsAutomationTaskFailed` · L1080–1083
 
-[Drilling.Common/Station/CStationProcess.cs:1080–1083](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1080-L1083)
+[Drilling.Common/Station/CStationProcess.cs:1080–1083](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1080-L1083)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5756,10 +5756,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:912–912](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L912-L912) | IsAutomationTaskFailed | False |
-| [Drilling.Common/Station/CStationProcess.cs:994–994](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L994-L994) | IsAutomationTaskFailed | False |
-| [Drilling.Common/Station/CStationProcess.cs:3829–3829](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3829-L3829) | IsAutomationTaskFailed | False |
-| [Drilling.Common/Station/CStationProcess.cs:4169–4169](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4169-L4169) | IsAutomationTaskFailed | False |
+| [Drilling.Common/Station/CStationProcess.cs:912–912](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L912-L912) | IsAutomationTaskFailed | False |
+| [Drilling.Common/Station/CStationProcess.cs:994–994](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L994-L994) | IsAutomationTaskFailed | False |
+| [Drilling.Common/Station/CStationProcess.cs:3829–3829](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3829-L3829) | IsAutomationTaskFailed | False |
+| [Drilling.Common/Station/CStationProcess.cs:4169–4169](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4169-L4169) | IsAutomationTaskFailed | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5782,7 +5782,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatAutomationTaskTargets` · L1085–1093
 
-[Drilling.Common/Station/CStationProcess.cs:1085–1093](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1085-L1093)
+[Drilling.Common/Station/CStationProcess.cs:1085–1093](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1085-L1093)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5801,8 +5801,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:928–928](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L928-L928) | FormatAutomationTaskTargets | False |
-| [Drilling.Common/Station/CStationProcess.cs:948–948](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L948-L948) | FormatAutomationTaskTargets | False |
+| [Drilling.Common/Station/CStationProcess.cs:928–928](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L928-L928) | FormatAutomationTaskTargets | False |
+| [Drilling.Common/Station/CStationProcess.cs:948–948](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L948-L948) | FormatAutomationTaskTargets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5823,7 +5823,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L1087–1090
 
-[Drilling.Common/Station/CStationProcess.cs:1087–1090](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1087-L1090)
+[Drilling.Common/Station/CStationProcess.cs:1087–1090](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1087-L1090)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5850,7 +5850,7 @@ flowchart TD
 
 ### MethodDeclaration `RunBufferedHeadScriptGroup` · L1095–1109
 
-[Drilling.Common/Station/CStationProcess.cs:1095–1109](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1095-L1109)
+[Drilling.Common/Station/CStationProcess.cs:1095–1109](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1095-L1109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5874,7 +5874,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3387–3387](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3387-L3387) | _owner.RunBufferedHeadScriptGroup | False |
+| [Drilling.Common/Station/CStationProcess.cs:3387–3387](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3387-L3387) | _owner.RunBufferedHeadScriptGroup | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5909,7 +5909,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildBuffered` · L1097–1100
 
-[Drilling.Common/Station/CStationProcess.cs:1097–1100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1097-L1100)
+[Drilling.Common/Station/CStationProcess.cs:1097–1100](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1097-L1100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5943,7 +5943,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L1103–1106
 
-[Drilling.Common/Station/CStationProcess.cs:1103–1106](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1103-L1106)
+[Drilling.Common/Station/CStationProcess.cs:1103–1106](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1103-L1106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5970,7 +5970,7 @@ flowchart TD
 
 ### MethodDeclaration `StopBufferedRunTasks` · L1111–1143
 
-[Drilling.Common/Station/CStationProcess.cs:1111–1143](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1111-L1143)
+[Drilling.Common/Station/CStationProcess.cs:1111–1143](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1111-L1143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5990,8 +5990,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:826–826](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L826-L826) | StopBufferedRunTasks | False |
-| [Drilling.Common/Station/CStationProcess.cs:834–834](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L834-L834) | StopBufferedRunTasks | False |
+| [Drilling.Common/Station/CStationProcess.cs:826–826](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L826-L826) | StopBufferedRunTasks | False |
+| [Drilling.Common/Station/CStationProcess.cs:834–834](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L834-L834) | StopBufferedRunTasks | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6069,7 +6069,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L1113–1116
 
-[Drilling.Common/Station/CStationProcess.cs:1113–1116](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1113-L1116)
+[Drilling.Common/Station/CStationProcess.cs:1113–1116](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1113-L1116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6096,7 +6096,7 @@ flowchart TD
 
 ### MethodDeclaration `RunReviewStep` · L1145–1149
 
-[Drilling.Common/Station/CStationProcess.cs:1145–1149](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1145-L1149)
+[Drilling.Common/Station/CStationProcess.cs:1145–1149](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1145-L1149)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6116,7 +6116,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:655–655](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L655-L655) | RunReviewStep | False |
+| [Drilling.Common/Station/CStationProcess.cs:655–655](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L655-L655) | RunReviewStep | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6136,7 +6136,7 @@ flowchart TD
 
 ### MethodDeclaration `RunPowerCheckStep` · L1151–1155
 
-[Drilling.Common/Station/CStationProcess.cs:1151–1155](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1151-L1155)
+[Drilling.Common/Station/CStationProcess.cs:1151–1155](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1151-L1155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6158,7 +6158,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1153 | _interfaceManager.GetPowerMeterStatus | resolved | Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CInterfaceManager.GetPowerMeterStatus(System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:1450 |
+| 1153 | _interfaceManager.GetPowerMeterStatus | resolved | Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CInterfaceManager.GetPowerMeterStatus(System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:1460 |
 | 1154 | AddProcessLog | resolved | void Drilling.Common.Station.CStationProcess.AddProcessLog(string, string, string) · Drilling.Common/Station/CStationProcess.cs:2371 |
 | 1154 | powerMeterStatus.MeasuredPower.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
 
@@ -6176,7 +6176,7 @@ flowchart TD
 
 ### MethodDeclaration `CompleteProcess` · L1157–1188
 
-[Drilling.Common/Station/CStationProcess.cs:1157–1188](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1157-L1188)
+[Drilling.Common/Station/CStationProcess.cs:1157–1188](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1157-L1188)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6195,7 +6195,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:437–437](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L437-L437) | CompleteProcess | False |
+| [Drilling.Common/Station/CStationProcess.cs:437–437](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L437-L437) | CompleteProcess | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6277,7 +6277,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L1173–1179
 
-[Drilling.Common/Station/CStationProcess.cs:1173–1179](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1173-L1179)
+[Drilling.Common/Station/CStationProcess.cs:1173–1179](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1173-L1179)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6305,7 +6305,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L1190–1220
 
-[Drilling.Common/Station/CStationProcess.cs:1190–1220](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1190-L1220)
+[Drilling.Common/Station/CStationProcess.cs:1190–1220](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1190-L1220)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6324,7 +6324,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L107-L107) | _processStation.Stop | False |
+| [Drilling.Common/Station/CStationManager.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L107-L107) | _processStation.Stop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6381,7 +6381,7 @@ flowchart TD
 
 ### MethodDeclaration `ProcessStop` · L1222–1245
 
-[Drilling.Common/Station/CStationProcess.cs:1222–1245](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1222-L1245)
+[Drilling.Common/Station/CStationProcess.cs:1222–1245](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1222-L1245)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6400,7 +6400,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:360–360](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L360-L360) | ProcessStop | False |
+| [Drilling.Common/Station/CStationProcess.cs:360–360](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L360-L360) | ProcessStop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6461,7 +6461,7 @@ flowchart TD
 
 ### PropertyDeclaration `CanReset` · L1247–1256
 
-[Drilling.Common/Station/CStationProcess.cs:1247–1256](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1247-L1256)
+[Drilling.Common/Station/CStationProcess.cs:1247–1256](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1247-L1256)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6476,7 +6476,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CanReset` · L1249–1255
 
-[Drilling.Common/Station/CStationProcess.cs:1249–1255](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1249-L1255)
+[Drilling.Common/Station/CStationProcess.cs:1249–1255](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1249-L1255)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6507,7 +6507,7 @@ flowchart TD
 
 ### MethodDeclaration `Reset` · L1258–1281
 
-[Drilling.Common/Station/CStationProcess.cs:1258–1281](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1258-L1281)
+[Drilling.Common/Station/CStationProcess.cs:1258–1281](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1258-L1281)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6526,7 +6526,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L114-L114) | _processStation.Reset | False |
+| [Drilling.Common/Station/CStationManager.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L114-L114) | _processStation.Reset | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6570,7 +6570,7 @@ flowchart TD
 
 ### MethodDeclaration `ProcessReset` · L1283–1337
 
-[Drilling.Common/Station/CStationProcess.cs:1283–1337](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1283-L1337)
+[Drilling.Common/Station/CStationProcess.cs:1283–1337](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1283-L1337)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6589,7 +6589,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L364-L364) | ProcessReset | False |
+| [Drilling.Common/Station/CStationProcess.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L364-L364) | ProcessReset | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6704,7 +6704,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateSnapshot` · L1339–1362
 
-[Drilling.Common/Station/CStationProcess.cs:1339–1362](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1339-L1362)
+[Drilling.Common/Station/CStationProcess.cs:1339–1362](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1339-L1362)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6727,21 +6727,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L154-L154) | CreateSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:267–267](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L267-L267) | CreateSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:482–482](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L482-L482) | CreateSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:666–666](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L666-L666) | CreateSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:714–714](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L714-L714) | CreateSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:1186–1186](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1186-L1186) | CreateSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:1240–1240](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1240-L1240) | CreateSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:1295–1295](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1295-L1295) | CreateSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:1333–1333](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1333-L1333) | CreateSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:1795–1795](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1795-L1795) | CreateSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:2290–2290](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2290-L2290) | CreateSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:3623–3629](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3623-L3629) | CreateSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:3805–3805](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3805-L3805) | CreateSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:3857–3857](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3857-L3857) | CreateSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:3888–3888](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3888-L3888) | CreateSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L154-L154) | CreateSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:267–267](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L267-L267) | CreateSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:482–482](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L482-L482) | CreateSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:666–666](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L666-L666) | CreateSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:714–714](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L714-L714) | CreateSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:1186–1186](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1186-L1186) | CreateSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:1240–1240](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1240-L1240) | CreateSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:1295–1295](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1295-L1295) | CreateSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:1333–1333](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1333-L1333) | CreateSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:1795–1795](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1795-L1795) | CreateSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:2290–2290](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2290-L2290) | CreateSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:3623–3629](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3623-L3629) | CreateSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:3805–3805](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3805-L3805) | CreateSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:3857–3857](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3857-L3857) | CreateSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:3888–3888](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3888-L3888) | CreateSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6772,7 +6772,7 @@ flowchart TD
 
 ### MethodDeclaration `GetInterLockSummary` · L1364–1364
 
-[Drilling.Common/Station/CStationProcess.cs:1364–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1364-L1364)
+[Drilling.Common/Station/CStationProcess.cs:1364–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1364-L1364)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6792,8 +6792,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:291–291](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L291-L291) | GetInterLockSummary | False |
-| [Drilling.Common/Station/CStationProcess.cs:1289–1289](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1289-L1289) | GetInterLockSummary | False |
+| [Drilling.Common/Station/CStationProcess.cs:291–291](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L291-L291) | GetInterLockSummary | False |
+| [Drilling.Common/Station/CStationProcess.cs:1289–1289](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1289-L1289) | GetInterLockSummary | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6811,7 +6811,7 @@ flowchart TD
 
 ### MethodDeclaration `EvaluateInterlocks` · L1365–1400
 
-[Drilling.Common/Station/CStationProcess.cs:1365–1400](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1365-L1400)
+[Drilling.Common/Station/CStationProcess.cs:1365–1400](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1365-L1400)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6834,10 +6834,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L460-L460) | EvaluateInterlocks | False |
-| [Drilling.Common/Station/CStationProcess.cs:461–461](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L461-L461) | EvaluateInterlocks | False |
-| [Drilling.Common/Station/CStationProcess.cs:469–469](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L469-L469) | EvaluateInterlocks | False |
-| [Drilling.Common/Station/CStationProcess.cs:1364–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1364-L1364) | EvaluateInterlocks | False |
+| [Drilling.Common/Station/CStationProcess.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L460-L460) | EvaluateInterlocks | False |
+| [Drilling.Common/Station/CStationProcess.cs:461–461](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L461-L461) | EvaluateInterlocks | False |
+| [Drilling.Common/Station/CStationProcess.cs:469–469](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L469-L469) | EvaluateInterlocks | False |
+| [Drilling.Common/Station/CStationProcess.cs:1364–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1364-L1364) | EvaluateInterlocks | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6849,7 +6849,7 @@ flowchart TD
 | 1377 | CInterLockManager.EvaluateOptics(parameters, _interfaceManager.GetInterfaceList(), _interfaceManager.OpticSnapshots.GetLaser, _interfaceManager.OpticSnapshots.GetBet, _interfaceManager.AttenuatorSnapshots.GetSnapshot).Concat(CInterLockManager.EvaluateDoeZ(parameters, axis => _automationManager is not null && (_automationManager.IsSimul(axis.Automat… | resolved | Drilling.Common.InterLock.ST_INTERLOCK_ITEM[] System.Collections.Generic.IEnumerable<Drilling.Common.InterLock.ST_INTERLOCK_ITEM>.ToArray<Drilling.Common.InterLock.ST_INTERLOCK_ITEM>() |
 | 1377 | CInterLockManager.EvaluateOptics(parameters, _interfaceManager.GetInterfaceList(), _interfaceManager.OpticSnapshots.GetLaser, _interfaceManager.OpticSnapshots.GetBet, _interfaceManager.AttenuatorSnapshots.GetSnapshot).Concat | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.InterLock.ST_INTERLOCK_ITEM> System.Collections.Generic.IEnumerable<Drilling.Common.InterLock.ST_INTERLOCK_ITEM>.Concat<Drilling.Common.InterLock.ST_INTERLOCK_ITEM>(System.Collections.Generic.IEnumerable<Drilling.Common.InterLock.ST_INTERLOCK_ITEM>) |
 | 1377 | CInterLockManager.EvaluateOptics | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.InterLock.ST_INTERLOCK_ITEM> Drilling.Common.InterLock.CInterLockManager.EvaluateOptics(System.Collections.Generic.IReadOnlyDictionary<string, string>, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>, System.Func<int, Drilling.Common.Interface.ST_SHARED_DEVICE_SNAPSHOT<Drilling.Common.Interface.ST_LASER_STATUS>>, System.Func<int, Drilling.Common.Interface.ST_SHARED_DEVICE_SNAPSHOT<Drilling.Common.Interface.ST_BET_STATUS>>, System.Func<int, Drilling.Common.Interface.ST_ATTENUATOR_STATUS_SNAPSHOT>) · Drilling.Common/InterLock/CInterLockManager.cs:179 |
-| 1377 | _interfaceManager.GetInterfaceList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Interface.CInterfaceManager.GetInterfaceList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:497 |
+| 1377 | _interfaceManager.GetInterfaceList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Interface.CInterfaceManager.GetInterfaceList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:507 |
 | 1377 | CInterLockManager.EvaluateDoeZ | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.InterLock.ST_INTERLOCK_ITEM> Drilling.Common.InterLock.CInterLockManager.EvaluateDoeZ(System.Collections.Generic.IReadOnlyDictionary<string, string>, System.Func<Drilling.Common.Automation.ST_SCANNER_AXIS_SETTING, Drilling.Common.Automation.ST_AUTOMATION_STATUS_SNAPSHOT<Drilling.Common.Automation.ST_AUTOMATION_AXIS_STATUS>>) · Drilling.Common/InterLock/CInterLockManager.cs:126 |
 | 1377 | _automationManager.IsSimul | resolved | bool Drilling.Common.Automation.CAutomationManager.IsSimul(int) · Drilling.Common/Automation/CAutomationManager.cs:63 |
 | 1377 | _automationManager.IsConnect | resolved | bool Drilling.Common.Automation.CAutomationManager.IsConnect(int) · Drilling.Common/Automation/CAutomationManager.cs:58 |
@@ -6928,7 +6928,7 @@ flowchart TD
 
 ### MethodDeclaration `GetDeviceStatus` · L1402–1413
 
-[Drilling.Common/Station/CStationProcess.cs:1402–1413](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1402-L1413)
+[Drilling.Common/Station/CStationProcess.cs:1402–1413](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1402-L1413)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6948,7 +6948,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1374–1374](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1374-L1374) | GetDeviceStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:1374–1374](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1374-L1374) | GetDeviceStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6957,14 +6957,14 @@ flowchart TD
 | 1405 | _motionManager.GetCachedAxisStatus | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS> Drilling.Common.Motion.CMotionManager.GetCachedAxisStatus() · Drilling.Common/Motion/CMotionManager.cs:174 |
 | 1405 | _motionManager.GetAxisStatus | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS> Drilling.Common.Motion.CMotionManager.GetAxisStatus(System.Threading.CancellationToken) · Drilling.Common/Motion/CMotionManager.cs:146 |
 | 1406 | _interfaceManager.GetInterfaceList(EN_EQP_MODULE.TalonLaser).FirstOrDefault | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA? System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.FirstOrDefault<Drilling.Common.Interface.ST_INTERFACE_DATA>() |
-| 1406 | _interfaceManager.GetInterfaceList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Interface.CInterfaceManager.GetInterfaceList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:497 |
-| 1407 | _interfaceManager.GetCachedLaserStatus | resolved | Drilling.Common.Interface.ST_LASER_STATUS Drilling.Common.Interface.CInterfaceManager.GetCachedLaserStatus(int) · Drilling.Common/Interface/CInterfaceManager.cs:2099 |
-| 1408 | _interfaceManager.GetAttenuatorStatus | resolved | Drilling.Common.Interface.ST_ATTENUATOR_STATUS Drilling.Common.Interface.CInterfaceManager.GetAttenuatorStatus(System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:1063 |
+| 1406 | _interfaceManager.GetInterfaceList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Interface.CInterfaceManager.GetInterfaceList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:507 |
+| 1407 | _interfaceManager.GetCachedLaserStatus | resolved | Drilling.Common.Interface.ST_LASER_STATUS Drilling.Common.Interface.CInterfaceManager.GetCachedLaserStatus(int) · Drilling.Common/Interface/CInterfaceManager.cs:2109 |
+| 1408 | _interfaceManager.GetAttenuatorStatus | resolved | Drilling.Common.Interface.ST_ATTENUATOR_STATUS Drilling.Common.Interface.CInterfaceManager.GetAttenuatorStatus(System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:1073 |
 | 1409 | _interfaceManager.GetInterfaceList(EN_EQP_MODULE.Bet).FirstOrDefault | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA? System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.FirstOrDefault<Drilling.Common.Interface.ST_INTERFACE_DATA>() |
-| 1409 | _interfaceManager.GetInterfaceList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Interface.CInterfaceManager.GetInterfaceList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:497 |
-| 1410 | _interfaceManager.GetCachedBetStatus | resolved | Drilling.Common.Interface.ST_BET_STATUS Drilling.Common.Interface.CInterfaceManager.GetCachedBetStatus(int) · Drilling.Common/Interface/CInterfaceManager.cs:2108 |
-| 1411 | _interfaceManager.GetPowerMeterStatus | resolved | Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CInterfaceManager.GetPowerMeterStatus(System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:1450 |
-| 1412 | new ST_DEVICE_STATUS | resolved | Drilling.Common.Managers.ST_DEVICE_STATUS.ST_DEVICE_STATUS(System.Collections.Generic.IReadOnlyList<Drilling.Common.Motion.ST_IO_STATUS>, System.Collections.Generic.IReadOnlyList<Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS>, Drilling.Common.Interface.ST_LASER_STATUS, Drilling.Common.Interface.ST_ATTENUATOR_STATUS, Drilling.Common.Interface.ST_BET_STATUS, Drilling.Common.Managers.ST_POWER_METER_STATUS) · Drilling.Common/Managers/CManager.cs:728 |
+| 1409 | _interfaceManager.GetInterfaceList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Interface.CInterfaceManager.GetInterfaceList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:507 |
+| 1410 | _interfaceManager.GetCachedBetStatus | resolved | Drilling.Common.Interface.ST_BET_STATUS Drilling.Common.Interface.CInterfaceManager.GetCachedBetStatus(int) · Drilling.Common/Interface/CInterfaceManager.cs:2118 |
+| 1411 | _interfaceManager.GetPowerMeterStatus | resolved | Drilling.Common.Managers.ST_POWER_METER_STATUS Drilling.Common.Interface.CInterfaceManager.GetPowerMeterStatus(System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:1460 |
+| 1412 | new ST_DEVICE_STATUS | resolved | Drilling.Common.Managers.ST_DEVICE_STATUS.ST_DEVICE_STATUS(System.Collections.Generic.IReadOnlyList<Drilling.Common.Motion.ST_IO_STATUS>, System.Collections.Generic.IReadOnlyList<Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS>, Drilling.Common.Interface.ST_LASER_STATUS, Drilling.Common.Interface.ST_ATTENUATOR_STATUS, Drilling.Common.Interface.ST_BET_STATUS, Drilling.Common.Managers.ST_POWER_METER_STATUS) · Drilling.Common/Managers/CManager.cs:730 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -7004,7 +7004,7 @@ flowchart TD
 
 ### MethodDeclaration `CompleteProduct` · L1415–1425
 
-[Drilling.Common/Station/CStationProcess.cs:1415–1425](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1415-L1425)
+[Drilling.Common/Station/CStationProcess.cs:1415–1425](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1415-L1425)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7025,8 +7025,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1184–1184](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1184-L1184) | CompleteProduct | False |
-| [Drilling.Common/Station/CStationProcess.cs:3886–3886](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3886-L3886) | CompleteProduct | False |
+| [Drilling.Common/Station/CStationProcess.cs:1184–1184](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1184-L1184) | CompleteProduct | False |
+| [Drilling.Common/Station/CStationProcess.cs:3886–3886](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3886-L3886) | CompleteProduct | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7067,7 +7067,7 @@ flowchart TD
 
 ### MethodDeclaration `StopProduct` · L1427–1437
 
-[Drilling.Common/Station/CStationProcess.cs:1427–1437](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1427-L1437)
+[Drilling.Common/Station/CStationProcess.cs:1427–1437](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1427-L1437)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7087,7 +7087,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1443–1443](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1443-L1443) | StopProduct | False |
+| [Drilling.Common/Station/CStationProcess.cs:1443–1443](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1443-L1443) | StopProduct | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7128,7 +7128,7 @@ flowchart TD
 
 ### MethodDeclaration `TryStopProduct` · L1439–1449
 
-[Drilling.Common/Station/CStationProcess.cs:1439–1449](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1439-L1449)
+[Drilling.Common/Station/CStationProcess.cs:1439–1449](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1439-L1449)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7148,7 +7148,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1238–1238](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1238-L1238) | TryStopProduct | False |
+| [Drilling.Common/Station/CStationProcess.cs:1238–1238](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1238-L1238) | TryStopProduct | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7183,7 +7183,7 @@ flowchart TD
 
 ### MethodDeclaration `SetProductError` · L1451–1461
 
-[Drilling.Common/Station/CStationProcess.cs:1451–1461](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1451-L1461)
+[Drilling.Common/Station/CStationProcess.cs:1451–1461](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1451-L1461)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7203,7 +7203,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1467–1467](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1467-L1467) | SetProductError | False |
+| [Drilling.Common/Station/CStationProcess.cs:1467–1467](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1467-L1467) | SetProductError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7244,7 +7244,7 @@ flowchart TD
 
 ### MethodDeclaration `TrySetProductError` · L1463–1473
 
-[Drilling.Common/Station/CStationProcess.cs:1463–1473](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1463-L1473)
+[Drilling.Common/Station/CStationProcess.cs:1463–1473](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1463-L1473)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7264,7 +7264,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2287–2287](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2287-L2287) | TrySetProductError | False |
+| [Drilling.Common/Station/CStationProcess.cs:2287–2287](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2287-L2287) | TrySetProductError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7299,7 +7299,7 @@ flowchart TD
 
 ### MethodDeclaration `ReportProcessResult` · L1475–1489
 
-[Drilling.Common/Station/CStationProcess.cs:1475–1489](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1475-L1489)
+[Drilling.Common/Station/CStationProcess.cs:1475–1489](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1475-L1489)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7321,9 +7321,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1185–1185](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1185-L1185) | ReportProcessResult | False |
-| [Drilling.Common/Station/CStationProcess.cs:1495–1495](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1495-L1495) | ReportProcessResult | False |
-| [Drilling.Common/Station/CStationProcess.cs:3887–3887](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3887-L3887) | ReportProcessResult | False |
+| [Drilling.Common/Station/CStationProcess.cs:1185–1185](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1185-L1185) | ReportProcessResult | False |
+| [Drilling.Common/Station/CStationProcess.cs:1495–1495](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1495-L1495) | ReportProcessResult | False |
+| [Drilling.Common/Station/CStationProcess.cs:3887–3887](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3887-L3887) | ReportProcessResult | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7333,7 +7333,7 @@ flowchart TD
 | 1480 | GetCurrentProcessProductId | resolved | string? Drilling.Common.Station.CStationProcess.GetCurrentProcessProductId() · Drilling.Common/Station/CStationProcess.cs:1508 |
 | 1481 | GetProcessResultCode | resolved | string Drilling.Common.Station.CStationProcess.GetProcessResultCode(Drilling.Common.Station.ST_PROCESS_RESULT) · Drilling.Common/Station/CStationProcess.cs:2517 |
 | 1482 | FormatProcessResultDetail | resolved | string Drilling.Common.Station.CStationProcess.FormatProcessResultDetail(Drilling.Common.Station.ST_PROCESS_RESULT, string, string, string) · Drilling.Common/Station/CStationProcess.cs:2503 |
-| 1483 | _interfaceManager.GetInterfaceData | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA? Drilling.Common.Interface.CInterfaceManager.GetInterfaceData(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:403 |
+| 1483 | _interfaceManager.GetInterfaceData | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA? Drilling.Common.Interface.CInterfaceManager.GetInterfaceData(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:413 |
 | 1484 | ReadStationStatus | resolved | Drilling.Common.Station.ST_STATION_STATUS Drilling.Common.Station.CStationProcess.ReadStationStatus() · Drilling.Common/Station/CStationProcess.cs:2342 |
 | 1486 | AddProcessLog | resolved | void Drilling.Common.Station.CStationProcess.AddProcessLog(string, string, string) · Drilling.Common/Station/CStationProcess.cs:2371 |
 | 1487 | .WriteStationState | resolved | void Drilling.Common.Log.CLogManager.WriteStationState(string, string, string, string) · Drilling.Common/Log/CLogManager.cs:175 |
@@ -7377,7 +7377,7 @@ flowchart TD
 
 ### MethodDeclaration `TryReportProcessResult` · L1491–1501
 
-[Drilling.Common/Station/CStationProcess.cs:1491–1501](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1491-L1501)
+[Drilling.Common/Station/CStationProcess.cs:1491–1501](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1491-L1501)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7399,8 +7399,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1239–1239](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1239-L1239) | TryReportProcessResult | False |
-| [Drilling.Common/Station/CStationProcess.cs:2289–2289](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2289-L2289) | TryReportProcessResult | False |
+| [Drilling.Common/Station/CStationProcess.cs:1239–1239](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1239-L1239) | TryReportProcessResult | False |
+| [Drilling.Common/Station/CStationProcess.cs:2289–2289](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2289-L2289) | TryReportProcessResult | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7435,7 +7435,7 @@ flowchart TD
 
 ### MethodDeclaration `IsTerminalCleanupException` · L1503–1506
 
-[Drilling.Common/Station/CStationProcess.cs:1503–1506](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1503-L1506)
+[Drilling.Common/Station/CStationProcess.cs:1503–1506](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1503-L1506)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7454,9 +7454,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1445–1445](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1445-L1445) | IsTerminalCleanupException | False |
-| [Drilling.Common/Station/CStationProcess.cs:1469–1469](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1469-L1469) | IsTerminalCleanupException | False |
-| [Drilling.Common/Station/CStationProcess.cs:1497–1497](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1497-L1497) | IsTerminalCleanupException | False |
+| [Drilling.Common/Station/CStationProcess.cs:1445–1445](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1445-L1445) | IsTerminalCleanupException | False |
+| [Drilling.Common/Station/CStationProcess.cs:1469–1469](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1469-L1469) | IsTerminalCleanupException | False |
+| [Drilling.Common/Station/CStationProcess.cs:1497–1497](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1497-L1497) | IsTerminalCleanupException | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -7468,7 +7468,7 @@ flowchart TD
 
 ### MethodDeclaration `GetCurrentProcessProductId` · L1508–1516
 
-[Drilling.Common/Station/CStationProcess.cs:1508–1516](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1508-L1516)
+[Drilling.Common/Station/CStationProcess.cs:1508–1516](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1508-L1516)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7481,11 +7481,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:530–530](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L530-L530) | GetCurrentProcessProductId | False |
-| [Drilling.Common/Station/CStationProcess.cs:1417–1417](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1417-L1417) | GetCurrentProcessProductId | False |
-| [Drilling.Common/Station/CStationProcess.cs:1429–1429](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1429-L1429) | GetCurrentProcessProductId | False |
-| [Drilling.Common/Station/CStationProcess.cs:1453–1453](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1453-L1453) | GetCurrentProcessProductId | False |
-| [Drilling.Common/Station/CStationProcess.cs:1480–1480](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1480-L1480) | GetCurrentProcessProductId | False |
+| [Drilling.Common/Station/CStationProcess.cs:530–530](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L530-L530) | GetCurrentProcessProductId | False |
+| [Drilling.Common/Station/CStationProcess.cs:1417–1417](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1417-L1417) | GetCurrentProcessProductId | False |
+| [Drilling.Common/Station/CStationProcess.cs:1429–1429](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1429-L1429) | GetCurrentProcessProductId | False |
+| [Drilling.Common/Station/CStationProcess.cs:1453–1453](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1453-L1453) | GetCurrentProcessProductId | False |
+| [Drilling.Common/Station/CStationProcess.cs:1480–1480](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1480-L1480) | GetCurrentProcessProductId | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7516,7 +7516,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildPreview` · L1518–1526
 
-[Drilling.Common/Station/CStationProcess.cs:1518–1526](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1518-L1526)
+[Drilling.Common/Station/CStationProcess.cs:1518–1526](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1518-L1526)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7536,7 +7536,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L262-L262) | BuildPreview | False |
+| [Drilling.Common/Station/CStationProcess.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L262-L262) | BuildPreview | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7557,7 +7557,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildHead` · L1520–1523
 
-[Drilling.Common/Station/CStationProcess.cs:1520–1523](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1520-L1523)
+[Drilling.Common/Station/CStationProcess.cs:1520–1523](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1520-L1523)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7591,7 +7591,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildRuntimeParameters` · L1528–1547
 
-[Drilling.Common/Station/CStationProcess.cs:1528–1547](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1528-L1547)
+[Drilling.Common/Station/CStationProcess.cs:1528–1547](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1528-L1547)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7612,7 +7612,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L249-L249) | BuildRuntimeParameters | False |
+| [Drilling.Common/Station/CStationProcess.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L249-L249) | BuildRuntimeParameters | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7664,7 +7664,7 @@ flowchart TD
 
 ### MethodDeclaration `MergeLatestReviewOffsets` · L1549–1565
 
-[Drilling.Common/Station/CStationProcess.cs:1549–1565](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1549-L1565)
+[Drilling.Common/Station/CStationProcess.cs:1549–1565](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1549-L1565)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7685,7 +7685,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1545–1545](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1545-L1545) | MergeLatestReviewOffsets | False |
+| [Drilling.Common/Station/CStationProcess.cs:1545–1545](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1545-L1545) | MergeLatestReviewOffsets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7730,7 +7730,7 @@ flowchart TD
 
 ### MethodDeclaration `InvalidatePreparedReviewOffset` · L1567–1577
 
-[Drilling.Common/Station/CStationProcess.cs:1567–1577](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1567-L1577)
+[Drilling.Common/Station/CStationProcess.cs:1567–1577](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1567-L1577)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7743,7 +7743,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L121-L121) | _processStation.InvalidatePreparedReviewOffset | False |
+| [Drilling.Common/Station/CStationManager.cs:121–121](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L121-L121) | _processStation.InvalidatePreparedReviewOffset | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7778,7 +7778,7 @@ flowchart TD
 
 ### MethodDeclaration `EnsurePreparedReviewOffsetIsCurrent` · L1579–1601
 
-[Drilling.Common/Station/CStationProcess.cs:1579–1601](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1579-L1601)
+[Drilling.Common/Station/CStationProcess.cs:1579–1601](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1579-L1601)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7798,8 +7798,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L289-L289) | EnsurePreparedReviewOffsetIsCurrent | False |
-| [Drilling.Common/Station/CStationProcess.cs:566–566](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L566-L566) | EnsurePreparedReviewOffsetIsCurrent | False |
+| [Drilling.Common/Station/CStationProcess.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L289-L289) | EnsurePreparedReviewOffsetIsCurrent | False |
+| [Drilling.Common/Station/CStationProcess.cs:566–566](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L566-L566) | EnsurePreparedReviewOffsetIsCurrent | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7855,7 +7855,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeReviewOffsetShotId` · L1603–1606
 
-[Drilling.Common/Station/CStationProcess.cs:1603–1606](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1603-L1606)
+[Drilling.Common/Station/CStationProcess.cs:1603–1606](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1603-L1606)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7895,7 +7895,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildProcessModel` · L1608–1679
 
-[Drilling.Common/Station/CStationProcess.cs:1608–1679](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1608-L1679)
+[Drilling.Common/Station/CStationProcess.cs:1608–1679](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1608-L1679)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7918,7 +7918,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L258-L258) | BuildProcessModel | False |
+| [Drilling.Common/Station/CStationProcess.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L258-L258) | BuildProcessModel | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8008,7 +8008,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectHeadNo` · L1616–1619
 
-[Drilling.Common/Station/CStationProcess.cs:1616–1619](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1616-L1619)
+[Drilling.Common/Station/CStationProcess.cs:1616–1619](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1616-L1619)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8035,7 +8035,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectKey` · L1621–1624
 
-[Drilling.Common/Station/CStationProcess.cs:1621–1624](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1621-L1624)
+[Drilling.Common/Station/CStationProcess.cs:1621–1624](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1621-L1624)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8062,7 +8062,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L1626–1629
 
-[Drilling.Common/Station/CStationProcess.cs:1626–1629](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1626-L1629)
+[Drilling.Common/Station/CStationProcess.cs:1626–1629](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1626-L1629)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8096,7 +8096,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildHead` · L1646–1675
 
-[Drilling.Common/Station/CStationProcess.cs:1646–1675](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1646-L1675)
+[Drilling.Common/Station/CStationProcess.cs:1646–1675](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1646-L1675)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8198,7 +8198,7 @@ flowchart TD
 
 ### MethodDeclaration `SetHeadStatus` · L1681–1700
 
-[Drilling.Common/Station/CStationProcess.cs:1681–1700](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1681-L1700)
+[Drilling.Common/Station/CStationProcess.cs:1681–1700](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1681-L1700)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8218,16 +8218,16 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:482–482](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L482-L482) | SetHeadStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:697–697](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L697-L697) | SetHeadStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:1181–1181](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1181-L1181) | SetHeadStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:1240–1240](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1240-L1240) | SetHeadStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:1295–1295](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1295-L1295) | SetHeadStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:2290–2290](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2290-L2290) | SetHeadStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:3625–3625](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3625-L3625) | SetHeadStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:3805–3805](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3805-L3805) | SetHeadStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:3857–3857](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3857-L3857) | SetHeadStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:3888–3888](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3888-L3888) | SetHeadStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:482–482](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L482-L482) | SetHeadStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:697–697](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L697-L697) | SetHeadStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:1181–1181](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1181-L1181) | SetHeadStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:1240–1240](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1240-L1240) | SetHeadStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:1295–1295](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1295-L1295) | SetHeadStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:2290–2290](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2290-L2290) | SetHeadStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:3625–3625](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3625-L3625) | SetHeadStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:3805–3805](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3805-L3805) | SetHeadStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:3857–3857](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3857-L3857) | SetHeadStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:3888–3888](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3888-L3888) | SetHeadStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8248,7 +8248,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L1683–1697
 
-[Drilling.Common/Station/CStationProcess.cs:1683–1697](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1683-L1697)
+[Drilling.Common/Station/CStationProcess.cs:1683–1697](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1683-L1697)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8290,7 +8290,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildProcessSequence` · L1702–1710
 
-[Drilling.Common/Station/CStationProcess.cs:1702–1710](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1702-L1710)
+[Drilling.Common/Station/CStationProcess.cs:1702–1710](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1702-L1710)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8310,7 +8310,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1353–1353](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1353-L1353) | BuildProcessSequence | False |
+| [Drilling.Common/Station/CStationProcess.cs:1353–1353](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1353-L1353) | BuildProcessSequence | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8331,7 +8331,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildProcess` · L1704–1707
 
-[Drilling.Common/Station/CStationProcess.cs:1704–1707](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1704-L1707)
+[Drilling.Common/Station/CStationProcess.cs:1704–1707](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1704-L1707)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8369,7 +8369,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildCurrentStepDetails` · L1712–1730
 
-[Drilling.Common/Station/CStationProcess.cs:1712–1730](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1712-L1730)
+[Drilling.Common/Station/CStationProcess.cs:1712–1730](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1712-L1730)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8390,7 +8390,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1354–1354](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1354-L1354) | BuildCurrentStepDetails | False |
+| [Drilling.Common/Station/CStationProcess.cs:1354–1354](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1354-L1354) | BuildCurrentStepDetails | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8426,7 +8426,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildProcess` · L1714–1717
 
-[Drilling.Common/Station/CStationProcess.cs:1714–1717](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1714-L1717)
+[Drilling.Common/Station/CStationProcess.cs:1714–1717](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1714-L1717)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8460,7 +8460,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildProcess2` · L1724–1727
 
-[Drilling.Common/Station/CStationProcess.cs:1724–1727](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1724-L1727)
+[Drilling.Common/Station/CStationProcess.cs:1724–1727](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1724-L1727)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8496,7 +8496,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildProcessSummary` · L1732–1736
 
-[Drilling.Common/Station/CStationProcess.cs:1732–1736](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1732-L1736)
+[Drilling.Common/Station/CStationProcess.cs:1732–1736](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1732-L1736)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8516,7 +8516,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1355–1355](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1355-L1355) | BuildProcessSummary | False |
+| [Drilling.Common/Station/CStationProcess.cs:1355–1355](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1355-L1355) | BuildProcessSummary | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8544,7 +8544,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildScriptStatusItems` · L1738–1764
 
-[Drilling.Common/Station/CStationProcess.cs:1738–1764](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1738-L1764)
+[Drilling.Common/Station/CStationProcess.cs:1738–1764](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1738-L1764)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8565,7 +8565,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1357–1357](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1357-L1357) | BuildScriptStatusItems | False |
+| [Drilling.Common/Station/CStationProcess.cs:1357–1357](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1357-L1357) | BuildScriptStatusItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8632,7 +8632,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectFileName` · L1741–1744
 
-[Drilling.Common/Station/CStationProcess.cs:1741–1744](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1741-L1744)
+[Drilling.Common/Station/CStationProcess.cs:1741–1744](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1741-L1744)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8659,7 +8659,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L1747–1750
 
-[Drilling.Common/Station/CStationProcess.cs:1747–1750](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1747-L1750)
+[Drilling.Common/Station/CStationProcess.cs:1747–1750](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1747-L1750)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8693,7 +8693,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildScriptLifecycleItems` · L1766–1775
 
-[Drilling.Common/Station/CStationProcess.cs:1766–1775](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1766-L1775)
+[Drilling.Common/Station/CStationProcess.cs:1766–1775](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1766-L1775)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8713,7 +8713,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1358–1358](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1358-L1358) | BuildScriptLifecycleItems | False |
+| [Drilling.Common/Station/CStationProcess.cs:1358–1358](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1358-L1358) | BuildScriptLifecycleItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8750,7 +8750,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildStatistics` · L1777–1786
 
-[Drilling.Common/Station/CStationProcess.cs:1777–1786](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1777-L1786)
+[Drilling.Common/Station/CStationProcess.cs:1777–1786](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1777-L1786)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8771,11 +8771,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L263-L263) | BuildStatistics | False |
-| [Drilling.Common/Station/CStationProcess.cs:664–664](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L664-L664) | BuildStatistics | False |
-| [Drilling.Common/Station/CStationProcess.cs:698–698](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L698-L698) | BuildStatistics | False |
-| [Drilling.Common/Station/CStationProcess.cs:1182–1182](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1182-L1182) | BuildStatistics | False |
-| [Drilling.Common/Station/CStationProcess.cs:1236–1236](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1236-L1236) | BuildStatistics | False |
+| [Drilling.Common/Station/CStationProcess.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L263-L263) | BuildStatistics | False |
+| [Drilling.Common/Station/CStationProcess.cs:664–664](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L664-L664) | BuildStatistics | False |
+| [Drilling.Common/Station/CStationProcess.cs:698–698](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L698-L698) | BuildStatistics | False |
+| [Drilling.Common/Station/CStationProcess.cs:1182–1182](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1182-L1182) | BuildStatistics | False |
+| [Drilling.Common/Station/CStationProcess.cs:1236–1236](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1236-L1236) | BuildStatistics | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8807,7 +8807,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L1779–1782
 
-[Drilling.Common/Station/CStationProcess.cs:1779–1782](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1779-L1782)
+[Drilling.Common/Station/CStationProcess.cs:1779–1782](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1779-L1782)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8834,7 +8834,7 @@ flowchart TD
 
 ### MethodDeclaration `EmptyStatistics` · L1788–1791
 
-[Drilling.Common/Station/CStationProcess.cs:1788–1791](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1788-L1791)
+[Drilling.Common/Station/CStationProcess.cs:1788–1791](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1788-L1791)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8847,8 +8847,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L99-L99) | EmptyStatistics | False |
-| [Drilling.Common/Station/CStationProcess.cs:1332–1332](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1332-L1332) | EmptyStatistics | False |
+| [Drilling.Common/Station/CStationProcess.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L99-L99) | EmptyStatistics | False |
+| [Drilling.Common/Station/CStationProcess.cs:1332–1332](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1332-L1332) | EmptyStatistics | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8867,7 +8867,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshSnapshot` · L1793–1796
 
-[Drilling.Common/Station/CStationProcess.cs:1793–1796](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1793-L1796)
+[Drilling.Common/Station/CStationProcess.cs:1793–1796](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1793-L1796)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8880,11 +8880,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:484–484](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L484-L484) | RefreshSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:490–490](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L490-L490) | RefreshSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L496-L496) | RefreshSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:1242–1242](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1242-L1242) | RefreshSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:1266–1266](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1266-L1266) | RefreshSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:484–484](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L484-L484) | RefreshSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:490–490](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L490-L490) | RefreshSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L496-L496) | RefreshSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:1242–1242](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1242-L1242) | RefreshSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:1266–1266](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1266-L1266) | RefreshSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8903,7 +8903,7 @@ flowchart TD
 
 ### MethodDeclaration `ResetAutoStepStates` · L1798–1798
 
-[Drilling.Common/Station/CStationProcess.cs:1798–1798](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1798-L1798)
+[Drilling.Common/Station/CStationProcess.cs:1798–1798](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1798-L1798)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8916,7 +8916,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1331–1331](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1331-L1331) | ResetAutoStepStates | False |
+| [Drilling.Common/Station/CStationProcess.cs:1331–1331](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1331-L1331) | ResetAutoStepStates | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8934,7 +8934,7 @@ flowchart TD
 
 ### MethodDeclaration `ResetAutoStepStatesCore` · L1799–1808
 
-[Drilling.Common/Station/CStationProcess.cs:1799–1808](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1799-L1808)
+[Drilling.Common/Station/CStationProcess.cs:1799–1808](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1799-L1808)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8953,8 +8953,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L247-L247) | ResetAutoStepStatesCore | False |
-| [Drilling.Common/Station/CStationProcess.cs:1798–1798](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1798-L1798) | ResetAutoStepStatesCore | False |
+| [Drilling.Common/Station/CStationProcess.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L247-L247) | ResetAutoStepStatesCore | False |
+| [Drilling.Common/Station/CStationProcess.cs:1798–1798](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1798-L1798) | ResetAutoStepStatesCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8988,7 +8988,7 @@ flowchart TD
 
 ### MethodDeclaration `SetAutoStepState` · L1810–1813
 
-[Drilling.Common/Station/CStationProcess.cs:1810–1813](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1810-L1813)
+[Drilling.Common/Station/CStationProcess.cs:1810–1813](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1810-L1813)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9008,11 +9008,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:266–266](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L266-L266) | SetAutoStepState | False |
-| [Drilling.Common/Station/CStationProcess.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L455-L455) | SetAutoStepState | False |
-| [Drilling.Common/Station/CStationProcess.cs:480–480](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L480-L480) | SetAutoStepState | False |
-| [Drilling.Common/Station/CStationProcess.cs:488–488](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L488-L488) | SetAutoStepState | False |
-| [Drilling.Common/Station/CStationProcess.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L494-L494) | SetAutoStepState | False |
+| [Drilling.Common/Station/CStationProcess.cs:266–266](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L266-L266) | SetAutoStepState | False |
+| [Drilling.Common/Station/CStationProcess.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L455-L455) | SetAutoStepState | False |
+| [Drilling.Common/Station/CStationProcess.cs:480–480](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L480-L480) | SetAutoStepState | False |
+| [Drilling.Common/Station/CStationProcess.cs:488–488](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L488-L488) | SetAutoStepState | False |
+| [Drilling.Common/Station/CStationProcess.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L494-L494) | SetAutoStepState | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -9024,7 +9024,7 @@ flowchart TD
 
 ### MethodDeclaration `MarkRunningAutoSteps` · L1815–1824
 
-[Drilling.Common/Station/CStationProcess.cs:1815–1824](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1815-L1824)
+[Drilling.Common/Station/CStationProcess.cs:1815–1824](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1815-L1824)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9043,8 +9043,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1241–1241](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1241-L1241) | MarkRunningAutoSteps | False |
-| [Drilling.Common/Station/CStationProcess.cs:2286–2286](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2286-L2286) | MarkRunningAutoSteps | False |
+| [Drilling.Common/Station/CStationProcess.cs:1241–1241](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1241-L1241) | MarkRunningAutoSteps | False |
+| [Drilling.Common/Station/CStationProcess.cs:2286–2286](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2286-L2286) | MarkRunningAutoSteps | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9076,7 +9076,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadAutoStepState` · L1826–1840
 
-[Drilling.Common/Station/CStationProcess.cs:1826–1840](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1826-L1840)
+[Drilling.Common/Station/CStationProcess.cs:1826–1840](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1826-L1840)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9097,8 +9097,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1706–1706](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1706-L1706) | ReadAutoStepState | False |
-| [Drilling.Common/Station/CStationProcess.cs:1726–1726](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1726-L1726) | ReadAutoStepState | False |
+| [Drilling.Common/Station/CStationProcess.cs:1706–1706](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1706-L1706) | ReadAutoStepState | False |
+| [Drilling.Common/Station/CStationProcess.cs:1726–1726](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1726-L1726) | ReadAutoStepState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9131,7 +9131,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveStepScriptStatus` · L1842–1855
 
-[Drilling.Common/Station/CStationProcess.cs:1842–1855](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1842-L1855)
+[Drilling.Common/Station/CStationProcess.cs:1842–1855](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1842-L1855)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9151,7 +9151,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:479–479](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L479-L479) | ResolveStepScriptStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:479–479](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L479-L479) | ResolveStepScriptStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9189,7 +9189,7 @@ flowchart TD
 
 ### MethodDeclaration `GetCurrentScriptStatusForComplete` · L1857–1865
 
-[Drilling.Common/Station/CStationProcess.cs:1857–1865](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1857-L1865)
+[Drilling.Common/Station/CStationProcess.cs:1857–1865](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1857-L1865)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9202,8 +9202,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1159–1159](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1159-L1159) | GetCurrentScriptStatusForComplete | False |
-| [Drilling.Common/Station/CStationProcess.cs:1846–1846](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1846-L1846) | GetCurrentScriptStatusForComplete | False |
+| [Drilling.Common/Station/CStationProcess.cs:1159–1159](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1159-L1159) | GetCurrentScriptStatusForComplete | False |
+| [Drilling.Common/Station/CStationProcess.cs:1846–1846](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1846-L1846) | GetCurrentScriptStatusForComplete | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -9227,7 +9227,7 @@ flowchart TD
 
 ### MethodDeclaration `GetProcessFlowItem` · L1867–1875
 
-[Drilling.Common/Station/CStationProcess.cs:1867–1875](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1867-L1875)
+[Drilling.Common/Station/CStationProcess.cs:1867–1875](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1867-L1875)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9246,7 +9246,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:478–478](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L478-L478) | GetProcessFlowItem | False |
+| [Drilling.Common/Station/CStationProcess.cs:478–478](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L478-L478) | GetProcessFlowItem | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9268,7 +9268,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L1869–1872
 
-[Drilling.Common/Station/CStationProcess.cs:1869–1872](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1869-L1872)
+[Drilling.Common/Station/CStationProcess.cs:1869–1872](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1869-L1872)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9302,7 +9302,7 @@ flowchart TD
 
 ### MethodDeclaration `GetAutoStepName` · L1877–1885
 
-[Drilling.Common/Station/CStationProcess.cs:1877–1885](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1877-L1885)
+[Drilling.Common/Station/CStationProcess.cs:1877–1885](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1877-L1885)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9321,7 +9321,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:477–477](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L477-L477) | GetAutoStepName | False |
+| [Drilling.Common/Station/CStationProcess.cs:477–477](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L477-L477) | GetAutoStepName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9340,7 +9340,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L1879–1882
 
-[Drilling.Common/Station/CStationProcess.cs:1879–1882](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1879-L1882)
+[Drilling.Common/Station/CStationProcess.cs:1879–1882](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1879-L1882)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9367,7 +9367,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateAutoStepStateMap` · L1887–1900
 
-[Drilling.Common/Station/CStationProcess.cs:1887–1900](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1887-L1900)
+[Drilling.Common/Station/CStationProcess.cs:1887–1900](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1887-L1900)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9380,7 +9380,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L89-L89) | CreateAutoStepStateMap | False |
+| [Drilling.Common/Station/CStationProcess.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L89-L89) | CreateAutoStepStateMap | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9399,7 +9399,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectKey` · L1889–1892
 
-[Drilling.Common/Station/CStationProcess.cs:1889–1892](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1889-L1892)
+[Drilling.Common/Station/CStationProcess.cs:1889–1892](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1889-L1892)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9426,7 +9426,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectAutoStepWait` · L1894–1897
 
-[Drilling.Common/Station/CStationProcess.cs:1894–1897](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1894-L1897)
+[Drilling.Common/Station/CStationProcess.cs:1894–1897](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1894-L1897)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9453,7 +9453,7 @@ flowchart TD
 
 ### MethodDeclaration `LifecycleState` · L1902–1915
 
-[Drilling.Common/Station/CStationProcess.cs:1902–1915](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1902-L1915)
+[Drilling.Common/Station/CStationProcess.cs:1902–1915](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1902-L1915)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9474,11 +9474,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1769–1769](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1769-L1769) | LifecycleState | False |
-| [Drilling.Common/Station/CStationProcess.cs:1770–1770](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1770-L1770) | LifecycleState | False |
-| [Drilling.Common/Station/CStationProcess.cs:1771–1771](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1771-L1771) | LifecycleState | False |
-| [Drilling.Common/Station/CStationProcess.cs:1772–1772](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1772-L1772) | LifecycleState | False |
-| [Drilling.Common/Station/CStationProcess.cs:1773–1773](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1773-L1773) | LifecycleState | False |
+| [Drilling.Common/Station/CStationProcess.cs:1769–1769](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1769-L1769) | LifecycleState | False |
+| [Drilling.Common/Station/CStationProcess.cs:1770–1770](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1770-L1770) | LifecycleState | False |
+| [Drilling.Common/Station/CStationProcess.cs:1771–1771](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1771-L1771) | LifecycleState | False |
+| [Drilling.Common/Station/CStationProcess.cs:1772–1772](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1772-L1772) | LifecycleState | False |
+| [Drilling.Common/Station/CStationProcess.cs:1773–1773](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1773-L1773) | LifecycleState | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -9502,7 +9502,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatAttenuatorStatus` · L1917–1920
 
-[Drilling.Common/Station/CStationProcess.cs:1917–1920](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1917-L1920)
+[Drilling.Common/Station/CStationProcess.cs:1917–1920](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1917-L1920)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9538,7 +9538,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatBETStatus` · L1922–1925
 
-[Drilling.Common/Station/CStationProcess.cs:1922–1925](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1922-L1925)
+[Drilling.Common/Station/CStationProcess.cs:1922–1925](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1922-L1925)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9578,7 +9578,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatCommState` · L1927–1935
 
-[Drilling.Common/Station/CStationProcess.cs:1927–1935](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1927-L1935)
+[Drilling.Common/Station/CStationProcess.cs:1927–1935](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1927-L1935)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9615,7 +9615,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatInterfaceName` · L1937–1940
 
-[Drilling.Common/Station/CStationProcess.cs:1937–1940](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1937-L1940)
+[Drilling.Common/Station/CStationProcess.cs:1937–1940](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1937-L1940)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9642,7 +9642,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatInterfaceName` · L1942–1945
 
-[Drilling.Common/Station/CStationProcess.cs:1942–1945](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1942-L1945)
+[Drilling.Common/Station/CStationProcess.cs:1942–1945](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1942-L1945)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9669,7 +9669,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatDouble` · L1947–1950
 
-[Drilling.Common/Station/CStationProcess.cs:1947–1950](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1947-L1950)
+[Drilling.Common/Station/CStationProcess.cs:1947–1950](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1947-L1950)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9688,40 +9688,40 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:511–511](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L511-L511) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:511–511](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L511-L511) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:511–511](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L511-L511) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:525–525](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L525-L525) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:525–525](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L525-L525) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L594-L594) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L594-L594) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L594-L594) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:596–596](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L596-L596) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:597–597](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L597-L597) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:598–598](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L598-L598) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:599–599](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L599-L599) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:600–600](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L600-L600) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:601–601](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L601-L601) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:602–602](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L602-L602) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:603–603](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L603-L603) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:604–604](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L604-L604) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:605–605](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L605-L605) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:606–606](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L606-L606) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L608-L608) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L608-L608) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L608-L608) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L608-L608) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L608-L608) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L608-L608) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L608-L608) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L608-L608) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L608-L608) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:1919–1919](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1919-L1919) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:1919–1919](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1919-L1919) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:1924–1924](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1924-L1924) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:1924–1924](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1924-L1924) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:1924–1924](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1924-L1924) | FormatDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:1924–1924](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1924-L1924) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:511–511](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L511-L511) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:511–511](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L511-L511) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:511–511](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L511-L511) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:525–525](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L525-L525) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:525–525](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L525-L525) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L594-L594) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L594-L594) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L594-L594) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:596–596](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L596-L596) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:597–597](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L597-L597) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:598–598](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L598-L598) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:599–599](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L599-L599) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:600–600](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L600-L600) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:601–601](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L601-L601) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:602–602](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L602-L602) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:603–603](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L603-L603) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:604–604](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L604-L604) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:605–605](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L605-L605) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:606–606](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L606-L606) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L608-L608) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L608-L608) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L608-L608) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L608-L608) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L608-L608) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L608-L608) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L608-L608) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L608-L608) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L608-L608) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:1919–1919](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1919-L1919) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:1919–1919](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1919-L1919) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:1924–1924](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1924-L1924) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:1924–1924](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1924-L1924) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:1924–1924](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1924-L1924) | FormatDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:1924–1924](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1924-L1924) | FormatDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9740,7 +9740,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadDirectionAny` · L1952–1970
 
-[Drilling.Common/Station/CStationProcess.cs:1952–1970](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1952-L1970)
+[Drilling.Common/Station/CStationProcess.cs:1952–1970](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1952-L1970)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9761,7 +9761,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:590–590](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L590-L590) | ReadDirectionAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:590–590](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L590-L590) | ReadDirectionAny | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9805,7 +9805,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L1954–1957
 
-[Drilling.Common/Station/CStationProcess.cs:1954–1957](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1954-L1957)
+[Drilling.Common/Station/CStationProcess.cs:1954–1957](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1954-L1957)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9839,7 +9839,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeDirection` · L1972–1991
 
-[Drilling.Common/Station/CStationProcess.cs:1972–1991](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1972-L1991)
+[Drilling.Common/Station/CStationProcess.cs:1972–1991](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1972-L1991)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9859,7 +9859,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1966–1966](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1966-L1966) | NormalizeDirection | False |
+| [Drilling.Common/Station/CStationProcess.cs:1966–1966](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1966-L1966) | NormalizeDirection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9907,7 +9907,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeDirection` · L1993–2001
 
-[Drilling.Common/Station/CStationProcess.cs:1993–2001](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1993-L2001)
+[Drilling.Common/Station/CStationProcess.cs:1993–2001](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1993-L2001)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9927,8 +9927,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1969–1969](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1969-L1969) | NormalizeDirection | False |
-| [Drilling.Common/Station/CStationProcess.cs:1977–1977](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1977-L1977) | NormalizeDirection | False |
+| [Drilling.Common/Station/CStationProcess.cs:1969–1969](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1969-L1969) | NormalizeDirection | False |
+| [Drilling.Common/Station/CStationProcess.cs:1977–1977](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1977-L1977) | NormalizeDirection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9960,7 +9960,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatCommand` · L2003–2011
 
-[Drilling.Common/Station/CStationProcess.cs:2003–2011](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2003-L2011)
+[Drilling.Common/Station/CStationProcess.cs:2003–2011](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2003-L2011)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9980,7 +9980,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:641–641](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L641-L641) | FormatCommand | False |
+| [Drilling.Common/Station/CStationProcess.cs:641–641](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L641-L641) | FormatCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10003,7 +10003,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L2005–2008
 
-[Drilling.Common/Station/CStationProcess.cs:2005–2008](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2005-L2008)
+[Drilling.Common/Station/CStationProcess.cs:2005–2008](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2005-L2008)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10030,7 +10030,7 @@ flowchart TD
 
 ### MethodDeclaration `IsProcessControlSuccessResponse` · L2013–2022
 
-[Drilling.Common/Station/CStationProcess.cs:2013–2022](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2013-L2022)
+[Drilling.Common/Station/CStationProcess.cs:2013–2022](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2013-L2022)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10049,9 +10049,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:644–644](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L644-L644) | IsProcessControlSuccessResponse | False |
-| [Drilling.Common/Station/CStationProcess.cs:687–687](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L687-L687) | IsProcessControlSuccessResponse | False |
-| [Drilling.Common/Station/CStationProcess.cs:4247–4247](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4247-L4247) | IsProcessControlSuccessResponse | False |
+| [Drilling.Common/Station/CStationProcess.cs:644–644](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L644-L644) | IsProcessControlSuccessResponse | False |
+| [Drilling.Common/Station/CStationProcess.cs:687–687](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L687-L687) | IsProcessControlSuccessResponse | False |
+| [Drilling.Common/Station/CStationProcess.cs:4247–4247](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4247-L4247) | IsProcessControlSuccessResponse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10091,7 +10091,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatResponseForLog` · L2024–2027
 
-[Drilling.Common/Station/CStationProcess.cs:2024–2027](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2024-L2027)
+[Drilling.Common/Station/CStationProcess.cs:2024–2027](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2024-L2027)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10110,9 +10110,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:646–646](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L646-L646) | FormatResponseForLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:647–647](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L647-L647) | FormatResponseForLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:688–688](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L688-L688) | FormatResponseForLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:646–646](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L646-L646) | FormatResponseForLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:647–647](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L647-L647) | FormatResponseForLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:688–688](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L688-L688) | FormatResponseForLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10138,7 +10138,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadNullableDoubleAny` · L2029–2045
 
-[Drilling.Common/Station/CStationProcess.cs:2029–2045](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2029-L2045)
+[Drilling.Common/Station/CStationProcess.cs:2029–2045](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2029-L2045)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10158,10 +10158,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:543–543](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L543-L543) | ReadNullableDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:544–544](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L544-L544) | ReadNullableDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:545–545](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L545-L545) | ReadNullableDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:547–547](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L547-L547) | ReadNullableDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:543–543](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L543-L543) | ReadNullableDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:544–544](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L544-L544) | ReadNullableDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:545–545](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L545-L545) | ReadNullableDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:547–547](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L547-L547) | ReadNullableDoubleAny | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10198,7 +10198,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L2031–2034
 
-[Drilling.Common/Station/CStationProcess.cs:2031–2034](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2031-L2034)
+[Drilling.Common/Station/CStationProcess.cs:2031–2034](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2031-L2034)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10232,7 +10232,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadNullableIntAny` · L2047–2073
 
-[Drilling.Common/Station/CStationProcess.cs:2047–2073](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2047-L2073)
+[Drilling.Common/Station/CStationProcess.cs:2047–2073](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2047-L2073)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10297,7 +10297,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L2049–2052
 
-[Drilling.Common/Station/CStationProcess.cs:2049–2052](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2049-L2052)
+[Drilling.Common/Station/CStationProcess.cs:2049–2052](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2049-L2052)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10331,7 +10331,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadDouble` · L2075–2078
 
-[Drilling.Common/Station/CStationProcess.cs:2075–2078](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2075-L2078)
+[Drilling.Common/Station/CStationProcess.cs:2075–2078](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2075-L2078)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10370,7 +10370,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadInt` · L2080–2083
 
-[Drilling.Common/Station/CStationProcess.cs:2080–2083](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2080-L2083)
+[Drilling.Common/Station/CStationProcess.cs:2080–2083](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2080-L2083)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10409,7 +10409,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadDoubleAny` · L2085–2101
 
-[Drilling.Common/Station/CStationProcess.cs:2085–2101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2085-L2101)
+[Drilling.Common/Station/CStationProcess.cs:2085–2101](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2085-L2101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10430,32 +10430,32 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:505–505](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L505-L505) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:506–506](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L506-L506) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:507–507](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L507-L507) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:581–581](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L581-L581) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:582–582](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L582-L582) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:583–583](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L583-L583) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:584–584](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L584-L584) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:585–585](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L585-L585) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:586–586](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L586-L586) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:589–589](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L589-L589) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:593–593](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L593-L593) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:621–621](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L621-L621) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:622–622](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L622-L622) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:1614–1614](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1614-L1614) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:1615–1615](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1615-L1615) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:1649–1649](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1649-L1649) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:1650–1650](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1650-L1650) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:1651–1651](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1651-L1651) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:1652–1652](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1652-L1652) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:1653–1653](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1653-L1653) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:1654–1654](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1654-L1654) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:1655–1655](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1655-L1655) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:1658–1658](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1658-L1658) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:1659–1659](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1659-L1659) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:1668–1668](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1668-L1668) | ReadDoubleAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:3992–3992](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3992-L3992) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:505–505](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L505-L505) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:506–506](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L506-L506) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:507–507](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L507-L507) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:581–581](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L581-L581) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:582–582](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L582-L582) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:583–583](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L583-L583) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:584–584](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L584-L584) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:585–585](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L585-L585) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:586–586](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L586-L586) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:589–589](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L589-L589) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:593–593](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L593-L593) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:621–621](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L621-L621) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:622–622](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L622-L622) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:1614–1614](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1614-L1614) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:1615–1615](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1615-L1615) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:1649–1649](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1649-L1649) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:1650–1650](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1650-L1650) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:1651–1651](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1651-L1651) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:1652–1652](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1652-L1652) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:1653–1653](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1653-L1653) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:1654–1654](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1654-L1654) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:1655–1655](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1655-L1655) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:1658–1658](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1658-L1658) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:1659–1659](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1659-L1659) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:1668–1668](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1668-L1668) | ReadDoubleAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:3992–3992](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3992-L3992) | ReadDoubleAny | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10492,7 +10492,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L2087–2090
 
-[Drilling.Common/Station/CStationProcess.cs:2087–2090](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2087-L2090)
+[Drilling.Common/Station/CStationProcess.cs:2087–2090](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2087-L2090)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10526,7 +10526,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadIntAny` · L2103–2129
 
-[Drilling.Common/Station/CStationProcess.cs:2103–2129](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2103-L2129)
+[Drilling.Common/Station/CStationProcess.cs:2103–2129](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2103-L2129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10547,15 +10547,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1660-L1660) | ReadIntAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:2138–2138](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2138-L2138) | ReadIntAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:2143–2143](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2143-L2143) | ReadIntAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:2148–2148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2148-L2148) | ReadIntAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:2153–2153](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2153-L2153) | ReadIntAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:2158–2158](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2158-L2158) | ReadIntAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:2255–2255](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2255-L2255) | ReadIntAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:2261–2261](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2261-L2261) | ReadIntAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:2633–2633](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2633-L2633) | ReadIntAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1660-L1660) | ReadIntAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:2138–2138](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2138-L2138) | ReadIntAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:2143–2143](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2143-L2143) | ReadIntAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:2148–2148](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2148-L2148) | ReadIntAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:2153–2153](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2153-L2153) | ReadIntAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:2158–2158](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2158-L2158) | ReadIntAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:2255–2255](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2255-L2255) | ReadIntAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:2261–2261](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2261-L2261) | ReadIntAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:2633–2633](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2633-L2633) | ReadIntAny | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10604,7 +10604,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L2105–2108
 
-[Drilling.Common/Station/CStationProcess.cs:2105–2108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2105-L2108)
+[Drilling.Common/Station/CStationProcess.cs:2105–2108](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2105-L2108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10638,7 +10638,7 @@ flowchart TD
 
 ### MethodDeclaration `IsBufferedRunEnabled` · L2131–2134
 
-[Drilling.Common/Station/CStationProcess.cs:2131–2134](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2131-L2134)
+[Drilling.Common/Station/CStationProcess.cs:2131–2134](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2131-L2134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10657,12 +10657,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:660–660](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L660-L660) | IsBufferedRunEnabled | False |
-| [Drilling.Common/Station/CStationProcess.cs:710–710](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L710-L710) | IsBufferedRunEnabled | False |
-| [Drilling.Common/Station/CStationProcess.cs:3534–3534](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3534-L3534) | IsBufferedRunEnabled | False |
-| [Drilling.Common/Station/CStationProcess.cs:3800–3800](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3800-L3800) | IsBufferedRunEnabled | False |
-| [Drilling.Common/Station/CStationProcess.cs:4074–4074](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4074-L4074) | IsBufferedRunEnabled | False |
-| [Drilling.Common/Station/CStationProcess.cs:4099–4099](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4099-L4099) | IsBufferedRunEnabled | False |
+| [Drilling.Common/Station/CStationProcess.cs:660–660](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L660-L660) | IsBufferedRunEnabled | False |
+| [Drilling.Common/Station/CStationProcess.cs:710–710](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L710-L710) | IsBufferedRunEnabled | False |
+| [Drilling.Common/Station/CStationProcess.cs:3534–3534](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3534-L3534) | IsBufferedRunEnabled | False |
+| [Drilling.Common/Station/CStationProcess.cs:3800–3800](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3800-L3800) | IsBufferedRunEnabled | False |
+| [Drilling.Common/Station/CStationProcess.cs:4074–4074](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4074-L4074) | IsBufferedRunEnabled | False |
+| [Drilling.Common/Station/CStationProcess.cs:4099–4099](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4099-L4099) | IsBufferedRunEnabled | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10681,7 +10681,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadScriptRunTimeoutMs` · L2136–2139
 
-[Drilling.Common/Station/CStationProcess.cs:2136–2139](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2136-L2139)
+[Drilling.Common/Station/CStationProcess.cs:2136–2139](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2136-L2139)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10700,8 +10700,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:879–879](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L879-L879) | ReadScriptRunTimeoutMs | False |
-| [Drilling.Common/Station/CStationProcess.cs:3801–3801](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3801-L3801) | ReadScriptRunTimeoutMs | False |
+| [Drilling.Common/Station/CStationProcess.cs:879–879](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L879-L879) | ReadScriptRunTimeoutMs | False |
+| [Drilling.Common/Station/CStationProcess.cs:3801–3801](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3801-L3801) | ReadScriptRunTimeoutMs | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10722,7 +10722,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadScriptRunPollIntervalMs` · L2141–2144
 
-[Drilling.Common/Station/CStationProcess.cs:2141–2144](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2141-L2144)
+[Drilling.Common/Station/CStationProcess.cs:2141–2144](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2141-L2144)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10741,7 +10741,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:880–880](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L880-L880) | ReadScriptRunPollIntervalMs | False |
+| [Drilling.Common/Station/CStationProcess.cs:880–880](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L880-L880) | ReadScriptRunPollIntervalMs | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10762,7 +10762,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadBufferedRunLinesPerCommand` · L2146–2149
 
-[Drilling.Common/Station/CStationProcess.cs:2146–2149](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2146-L2149)
+[Drilling.Common/Station/CStationProcess.cs:2146–2149](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2146-L2149)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10781,8 +10781,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:756–756](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L756-L756) | ReadBufferedRunLinesPerCommand | False |
-| [Drilling.Common/Station/CStationProcess.cs:4140–4140](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4140-L4140) | ReadBufferedRunLinesPerCommand | False |
+| [Drilling.Common/Station/CStationProcess.cs:756–756](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L756-L756) | ReadBufferedRunLinesPerCommand | False |
+| [Drilling.Common/Station/CStationProcess.cs:4140–4140](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4140-L4140) | ReadBufferedRunLinesPerCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10803,7 +10803,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadBufferedRunQueueSize` · L2151–2154
 
-[Drilling.Common/Station/CStationProcess.cs:2151–2154](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2151-L2154)
+[Drilling.Common/Station/CStationProcess.cs:2151–2154](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2151-L2154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10822,8 +10822,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:755–755](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L755-L755) | ReadBufferedRunQueueSize | False |
-| [Drilling.Common/Station/CStationProcess.cs:4140–4140](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4140-L4140) | ReadBufferedRunQueueSize | False |
+| [Drilling.Common/Station/CStationProcess.cs:755–755](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L755-L755) | ReadBufferedRunQueueSize | False |
+| [Drilling.Common/Station/CStationProcess.cs:4140–4140](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4140-L4140) | ReadBufferedRunQueueSize | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10844,7 +10844,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadBufferedRunTimeoutMs` · L2156–2159
 
-[Drilling.Common/Station/CStationProcess.cs:2156–2159](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2156-L2159)
+[Drilling.Common/Station/CStationProcess.cs:2156–2159](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2156-L2159)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10863,9 +10863,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:757–757](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L757-L757) | ReadBufferedRunTimeoutMs | False |
-| [Drilling.Common/Station/CStationProcess.cs:3801–3801](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3801-L3801) | ReadBufferedRunTimeoutMs | False |
-| [Drilling.Common/Station/CStationProcess.cs:4140–4140](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4140-L4140) | ReadBufferedRunTimeoutMs | False |
+| [Drilling.Common/Station/CStationProcess.cs:757–757](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L757-L757) | ReadBufferedRunTimeoutMs | False |
+| [Drilling.Common/Station/CStationProcess.cs:3801–3801](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3801-L3801) | ReadBufferedRunTimeoutMs | False |
+| [Drilling.Common/Station/CStationProcess.cs:4140–4140](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4140-L4140) | ReadBufferedRunTimeoutMs | False |
 
 호출하는 대상과 해석 범위:
 
@@ -10886,7 +10886,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadBool` · L2161–2174
 
-[Drilling.Common/Station/CStationProcess.cs:2161–2174](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2161-L2174)
+[Drilling.Common/Station/CStationProcess.cs:2161–2174](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2161-L2174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10942,7 +10942,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadBoolAny` · L2176–2197
 
-[Drilling.Common/Station/CStationProcess.cs:2176–2197](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2176-L2197)
+[Drilling.Common/Station/CStationProcess.cs:2176–2197](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2176-L2197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10963,9 +10963,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2133–2133](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2133-L2133) | ReadBoolAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:2250–2250](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2250-L2250) | ReadBoolAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:2636–2636](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2636-L2636) | ReadBoolAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:2133–2133](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2133-L2133) | ReadBoolAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:2250–2250](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2250-L2250) | ReadBoolAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:2636–2636](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2636-L2636) | ReadBoolAny | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11009,7 +11009,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L2178–2181
 
-[Drilling.Common/Station/CStationProcess.cs:2178–2181](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2178-L2181)
+[Drilling.Common/Station/CStationProcess.cs:2178–2181](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2178-L2181)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11043,7 +11043,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadBoolValue` · L2199–2212
 
-[Drilling.Common/Station/CStationProcess.cs:2199–2212](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2199-L2212)
+[Drilling.Common/Station/CStationProcess.cs:2199–2212](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2199-L2212)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11096,7 +11096,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadText` · L2214–2217
 
-[Drilling.Common/Station/CStationProcess.cs:2214–2217](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2214-L2217)
+[Drilling.Common/Station/CStationProcess.cs:2214–2217](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2214-L2217)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11137,7 +11137,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadTextAny` · L2219–2235
 
-[Drilling.Common/Station/CStationProcess.cs:2219–2235](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2219-L2235)
+[Drilling.Common/Station/CStationProcess.cs:2219–2235](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2219-L2235)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11158,15 +11158,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2634–2634](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2634-L2634) | ReadTextAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:2635–2635](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2635-L2635) | ReadTextAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:2638–2638](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2638-L2638) | ReadTextAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:3549–3549](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3549-L3549) | ReadTextAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:3549–3549](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3549-L3549) | ReadTextAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:4064–4064](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4064-L4064) | ReadTextAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:4064–4064](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4064-L4064) | ReadTextAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:4221–4221](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4221-L4221) | ReadTextAny | False |
-| [Drilling.Common/Station/CStationProcess.cs:4222–4222](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4222-L4222) | ReadTextAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:2634–2634](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2634-L2634) | ReadTextAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:2635–2635](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2635-L2635) | ReadTextAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:2638–2638](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2638-L2638) | ReadTextAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:3549–3549](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3549-L3549) | ReadTextAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:3549–3549](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3549-L3549) | ReadTextAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:4064–4064](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4064-L4064) | ReadTextAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:4064–4064](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4064-L4064) | ReadTextAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:4221–4221](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4221-L4221) | ReadTextAny | False |
+| [Drilling.Common/Station/CStationProcess.cs:4222–4222](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4222-L4222) | ReadTextAny | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11205,7 +11205,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L2221–2224
 
-[Drilling.Common/Station/CStationProcess.cs:2221–2224](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2221-L2224)
+[Drilling.Common/Station/CStationProcess.cs:2221–2224](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2221-L2224)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11239,7 +11239,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateHeadKeys` · L2237–2246
 
-[Drilling.Common/Station/CStationProcess.cs:2237–2246](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2237-L2246)
+[Drilling.Common/Station/CStationProcess.cs:2237–2246](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2237-L2246)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11259,30 +11259,30 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1649–1649](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1649-L1649) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:1650–1650](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1650-L1650) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:1651–1651](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1651-L1651) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:1652–1652](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1652-L1652) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:1653–1653](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1653-L1653) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:1654–1654](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1654-L1654) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:1658–1658](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1658-L1658) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:1659–1659](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1659-L1659) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1660-L1660) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:1668–1668](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1668-L1668) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:2250–2250](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2250-L2250) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:2255–2255](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2255-L2255) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:2261–2261](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2261-L2261) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:2633–2633](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2633-L2633) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:2634–2634](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2634-L2634) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:2635–2635](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2635-L2635) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:2636–2636](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2636-L2636) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:2638–2638](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2638-L2638) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:3549–3549](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3549-L3549) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:3549–3549](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3549-L3549) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:4064–4064](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4064-L4064) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:4064–4064](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4064-L4064) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:4221–4221](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4221-L4221) | CreateHeadKeys | False |
-| [Drilling.Common/Station/CStationProcess.cs:4222–4222](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4222-L4222) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:1649–1649](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1649-L1649) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:1650–1650](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1650-L1650) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:1651–1651](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1651-L1651) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:1652–1652](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1652-L1652) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:1653–1653](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1653-L1653) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:1654–1654](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1654-L1654) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:1658–1658](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1658-L1658) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:1659–1659](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1659-L1659) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1660-L1660) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:1668–1668](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1668-L1668) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:2250–2250](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2250-L2250) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:2255–2255](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2255-L2255) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:2261–2261](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2261-L2261) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:2633–2633](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2633-L2633) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:2634–2634](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2634-L2634) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:2635–2635](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2635-L2635) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:2636–2636](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2636-L2636) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:2638–2638](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2638-L2638) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:3549–3549](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3549-L3549) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:3549–3549](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3549-L3549) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:4064–4064](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4064-L4064) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:4064–4064](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4064-L4064) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:4221–4221](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4221-L4221) | CreateHeadKeys | False |
+| [Drilling.Common/Station/CStationProcess.cs:4222–4222](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4222-L4222) | CreateHeadKeys | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11307,7 +11307,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L2240–2243
 
-[Drilling.Common/Station/CStationProcess.cs:2240–2243](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2240-L2243)
+[Drilling.Common/Station/CStationProcess.cs:2240–2243](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2240-L2243)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11334,7 +11334,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHeadUse` · L2248–2251
 
-[Drilling.Common/Station/CStationProcess.cs:2248–2251](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2248-L2251)
+[Drilling.Common/Station/CStationProcess.cs:2248–2251](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2248-L2251)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11354,8 +11354,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1635–1635](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1635-L1635) | ReadHeadUse | False |
-| [Drilling.Common/Station/CStationProcess.cs:2626–2626](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2626-L2626) | ReadHeadUse | False |
+| [Drilling.Common/Station/CStationProcess.cs:1635–1635](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1635-L1635) | ReadHeadUse | False |
+| [Drilling.Common/Station/CStationProcess.cs:2626–2626](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2626-L2626) | ReadHeadUse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11376,7 +11376,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHeadAutomationNo` · L2253–2256
 
-[Drilling.Common/Station/CStationProcess.cs:2253–2256](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2253-L2256)
+[Drilling.Common/Station/CStationProcess.cs:2253–2256](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2253-L2256)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11396,7 +11396,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1672–1672](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1672-L1672) | ReadHeadAutomationNo | False |
+| [Drilling.Common/Station/CStationProcess.cs:1672–1672](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1672-L1672) | ReadHeadAutomationNo | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11420,7 +11420,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHeadAutomationTaskNo` · L2258–2262
 
-[Drilling.Common/Station/CStationProcess.cs:2258–2262](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2258-L2262)
+[Drilling.Common/Station/CStationProcess.cs:2258–2262](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2258-L2262)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11440,7 +11440,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1673–1673](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1673-L1673) | ReadHeadAutomationTaskNo | False |
+| [Drilling.Common/Station/CStationProcess.cs:1673–1673](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1673-L1673) | ReadHeadAutomationTaskNo | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11465,7 +11465,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadAnyParameter` · L2264–2275
 
-[Drilling.Common/Station/CStationProcess.cs:2264–2275](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2264-L2275)
+[Drilling.Common/Station/CStationProcess.cs:2264–2275](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2264-L2275)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11519,7 +11519,7 @@ flowchart TD
 
 ### MethodDeclaration `GetProcessModel` · L2277–2280
 
-[Drilling.Common/Station/CStationProcess.cs:2277–2280](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2277-L2280)
+[Drilling.Common/Station/CStationProcess.cs:2277–2280](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2277-L2280)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11532,20 +11532,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:662–662](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L662-L662) | GetProcessModel | False |
-| [Drilling.Common/Station/CStationProcess.cs:3513–3513](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3513-L3513) | GetProcessModel | False |
-| [Drilling.Common/Station/CStationProcess.cs:3530–3530](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3530-L3530) | GetProcessModel | False |
-| [Drilling.Common/Station/CStationProcess.cs:3779–3779](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3779-L3779) | GetProcessModel | False |
-| [Drilling.Common/Station/CStationProcess.cs:3799–3799](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3799-L3799) | GetProcessModel | False |
-| [Drilling.Common/Station/CStationProcess.cs:3870–3870](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3870-L3870) | GetProcessModel | False |
-| [Drilling.Common/Station/CStationProcess.cs:3992–3992](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3992-L3992) | GetProcessModel | False |
-| [Drilling.Common/Station/CStationProcess.cs:4001–4001](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4001-L4001) | GetProcessModel | False |
-| [Drilling.Common/Station/CStationProcess.cs:4054–4054](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4054-L4054) | GetProcessModel | False |
-| [Drilling.Common/Station/CStationProcess.cs:4063–4063](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4063-L4063) | GetProcessModel | False |
-| [Drilling.Common/Station/CStationProcess.cs:4073–4073](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4073-L4073) | GetProcessModel | False |
-| [Drilling.Common/Station/CStationProcess.cs:4099–4099](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4099-L4099) | GetProcessModel | False |
-| [Drilling.Common/Station/CStationProcess.cs:4124–4124](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4124-L4124) | GetProcessModel | False |
-| [Drilling.Common/Station/CStationProcess.cs:4220–4220](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4220-L4220) | GetProcessModel | False |
+| [Drilling.Common/Station/CStationProcess.cs:662–662](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L662-L662) | GetProcessModel | False |
+| [Drilling.Common/Station/CStationProcess.cs:3513–3513](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3513-L3513) | GetProcessModel | False |
+| [Drilling.Common/Station/CStationProcess.cs:3530–3530](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3530-L3530) | GetProcessModel | False |
+| [Drilling.Common/Station/CStationProcess.cs:3779–3779](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3779-L3779) | GetProcessModel | False |
+| [Drilling.Common/Station/CStationProcess.cs:3799–3799](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3799-L3799) | GetProcessModel | False |
+| [Drilling.Common/Station/CStationProcess.cs:3870–3870](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3870-L3870) | GetProcessModel | False |
+| [Drilling.Common/Station/CStationProcess.cs:3992–3992](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3992-L3992) | GetProcessModel | False |
+| [Drilling.Common/Station/CStationProcess.cs:4001–4001](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4001-L4001) | GetProcessModel | False |
+| [Drilling.Common/Station/CStationProcess.cs:4054–4054](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4054-L4054) | GetProcessModel | False |
+| [Drilling.Common/Station/CStationProcess.cs:4063–4063](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4063-L4063) | GetProcessModel | False |
+| [Drilling.Common/Station/CStationProcess.cs:4073–4073](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4073-L4073) | GetProcessModel | False |
+| [Drilling.Common/Station/CStationProcess.cs:4099–4099](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4099-L4099) | GetProcessModel | False |
+| [Drilling.Common/Station/CStationProcess.cs:4124–4124](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4124-L4124) | GetProcessModel | False |
+| [Drilling.Common/Station/CStationProcess.cs:4220–4220](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4220-L4220) | GetProcessModel | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11565,7 +11565,7 @@ flowchart TD
 
 ### MethodDeclaration `SetAlarm` · L2282–2293
 
-[Drilling.Common/Station/CStationProcess.cs:2282–2293](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2282-L2293)
+[Drilling.Common/Station/CStationProcess.cs:2282–2293](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2282-L2293)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11585,7 +11585,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:368–368](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L368-L368) | SetAlarm | False |
+| [Drilling.Common/Station/CStationProcess.cs:368–368](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L368-L368) | SetAlarm | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11623,7 +11623,7 @@ flowchart TD
 
 ### MethodDeclaration `SetSequenceState` · L2295–2312
 
-[Drilling.Common/Station/CStationProcess.cs:2295–2312](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2295-L2312)
+[Drilling.Common/Station/CStationProcess.cs:2295–2312](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2295-L2312)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11642,14 +11642,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:248–248](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L248-L248) | SetSequenceState | False |
-| [Drilling.Common/Station/CStationProcess.cs:375–375](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L375-L375) | SetSequenceState | False |
-| [Drilling.Common/Station/CStationProcess.cs:380–380](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L380-L380) | SetSequenceState | False |
-| [Drilling.Common/Station/CStationProcess.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L456-L456) | SetSequenceState | False |
-| [Drilling.Common/Station/CStationProcess.cs:1294–1294](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1294-L1294) | SetSequenceState | False |
-| [Drilling.Common/Station/CStationProcess.cs:1335–1335](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1335-L1335) | SetSequenceState | False |
-| [Drilling.Common/Station/CStationProcess.cs:2284–2284](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2284-L2284) | SetSequenceState | False |
-| [Drilling.Common/Station/CStationProcess.cs:3512–3512](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3512-L3512) | SetSequenceState | False |
+| [Drilling.Common/Station/CStationProcess.cs:248–248](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L248-L248) | SetSequenceState | False |
+| [Drilling.Common/Station/CStationProcess.cs:375–375](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L375-L375) | SetSequenceState | False |
+| [Drilling.Common/Station/CStationProcess.cs:380–380](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L380-L380) | SetSequenceState | False |
+| [Drilling.Common/Station/CStationProcess.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L456-L456) | SetSequenceState | False |
+| [Drilling.Common/Station/CStationProcess.cs:1294–1294](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1294-L1294) | SetSequenceState | False |
+| [Drilling.Common/Station/CStationProcess.cs:1335–1335](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1335-L1335) | SetSequenceState | False |
+| [Drilling.Common/Station/CStationProcess.cs:2284–2284](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2284-L2284) | SetSequenceState | False |
+| [Drilling.Common/Station/CStationProcess.cs:3512–3512](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3512-L3512) | SetSequenceState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11684,7 +11684,7 @@ flowchart TD
 
 ### MethodDeclaration `TryMoveSequenceState` · L2314–2332
 
-[Drilling.Common/Station/CStationProcess.cs:2314–2332](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2314-L2332)
+[Drilling.Common/Station/CStationProcess.cs:2314–2332](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2314-L2332)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11704,7 +11704,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:389–389](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L389-L389) | TryMoveSequenceState | False |
+| [Drilling.Common/Station/CStationProcess.cs:389–389](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L389-L389) | TryMoveSequenceState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11740,7 +11740,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadSequenceState` · L2334–2340
 
-[Drilling.Common/Station/CStationProcess.cs:2334–2340](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2334-L2340)
+[Drilling.Common/Station/CStationProcess.cs:2334–2340](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2334-L2340)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11753,10 +11753,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L202-L202) | ReadSequenceState | False |
-| [Drilling.Common/Station/CStationProcess.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L223-L223) | ReadSequenceState | False |
-| [Drilling.Common/Station/CStationProcess.cs:426–426](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L426-L426) | ReadSequenceState | False |
-| [Drilling.Common/Station/CStationProcess.cs:891–891](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L891-L891) | ReadSequenceState | False |
+| [Drilling.Common/Station/CStationProcess.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L202-L202) | ReadSequenceState | False |
+| [Drilling.Common/Station/CStationProcess.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L223-L223) | ReadSequenceState | False |
+| [Drilling.Common/Station/CStationProcess.cs:426–426](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L426-L426) | ReadSequenceState | False |
+| [Drilling.Common/Station/CStationProcess.cs:891–891](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L891-L891) | ReadSequenceState | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -11778,7 +11778,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadStationStatus` · L2342–2348
 
-[Drilling.Common/Station/CStationProcess.cs:2342–2348](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2342-L2348)
+[Drilling.Common/Station/CStationProcess.cs:2342–2348](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2342-L2348)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11791,12 +11791,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L194-L194) | ReadStationStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:442–442](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L442-L442) | ReadStationStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:1225–1225](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1225-L1225) | ReadStationStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:1286–1286](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1286-L1286) | ReadStationStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:1484–1484](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1484-L1484) | ReadStationStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:2409–2409](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2409-L2409) | ReadStationStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L194-L194) | ReadStationStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:442–442](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L442-L442) | ReadStationStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:1225–1225](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1225-L1225) | ReadStationStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:1286–1286](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1286-L1286) | ReadStationStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:1484–1484](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1484-L1484) | ReadStationStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:2409–2409](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2409-L2409) | ReadStationStatus | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -11818,7 +11818,7 @@ flowchart TD
 
 ### MethodDeclaration `SetStationState` · L2350–2369
 
-[Drilling.Common/Station/CStationProcess.cs:2350–2369](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2350-L2369)
+[Drilling.Common/Station/CStationProcess.cs:2350–2369](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2350-L2369)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11840,16 +11840,16 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L268-L268) | SetStationState | False |
-| [Drilling.Common/Station/CStationProcess.cs:483–483](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L483-L483) | SetStationState | False |
-| [Drilling.Common/Station/CStationProcess.cs:695–695](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L695-L695) | SetStationState | False |
-| [Drilling.Common/Station/CStationProcess.cs:1187–1187](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1187-L1187) | SetStationState | False |
-| [Drilling.Common/Station/CStationProcess.cs:1243–1243](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1243-L1243) | SetStationState | False |
-| [Drilling.Common/Station/CStationProcess.cs:1296–1296](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1296-L1296) | SetStationState | False |
-| [Drilling.Common/Station/CStationProcess.cs:1334–1334](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1334-L1334) | SetStationState | False |
-| [Drilling.Common/Station/CStationProcess.cs:2291–2291](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2291-L2291) | SetStationState | False |
-| [Drilling.Common/Station/CStationProcess.cs:3630–3630](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3630-L3630) | SetStationState | False |
-| [Drilling.Common/Station/CStationProcess.cs:3806–3806](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3806-L3806) | SetStationState | False |
+| [Drilling.Common/Station/CStationProcess.cs:268–268](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L268-L268) | SetStationState | False |
+| [Drilling.Common/Station/CStationProcess.cs:483–483](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L483-L483) | SetStationState | False |
+| [Drilling.Common/Station/CStationProcess.cs:695–695](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L695-L695) | SetStationState | False |
+| [Drilling.Common/Station/CStationProcess.cs:1187–1187](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1187-L1187) | SetStationState | False |
+| [Drilling.Common/Station/CStationProcess.cs:1243–1243](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1243-L1243) | SetStationState | False |
+| [Drilling.Common/Station/CStationProcess.cs:1296–1296](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1296-L1296) | SetStationState | False |
+| [Drilling.Common/Station/CStationProcess.cs:1334–1334](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1334-L1334) | SetStationState | False |
+| [Drilling.Common/Station/CStationProcess.cs:2291–2291](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2291-L2291) | SetStationState | False |
+| [Drilling.Common/Station/CStationProcess.cs:3630–3630](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3630-L3630) | SetStationState | False |
+| [Drilling.Common/Station/CStationProcess.cs:3806–3806](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3806-L3806) | SetStationState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11895,7 +11895,7 @@ flowchart TD
 
 ### MethodDeclaration `AddProcessLog` · L2371–2389
 
-[Drilling.Common/Station/CStationProcess.cs:2371–2389](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2371-L2389)
+[Drilling.Common/Station/CStationProcess.cs:2371–2389](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2371-L2389)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11916,90 +11916,90 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L148-L148) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L166-L166) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:264–264](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L264-L264) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:265–265](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L265-L265) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:481–481](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L481-L481) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:489–489](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L489-L489) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L495-L495) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:525–525](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L525-L525) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:560–560](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L560-L560) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L608-L608) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:642–642](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L642-L642) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:646–646](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L646-L646) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:650–650](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L650-L650) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:665–665](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L665-L665) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:684–684](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L684-L684) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:689–689](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L689-L689) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:727–727](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L727-L727) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:729–729](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L729-L729) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:771–771](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L771-L771) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:800–800](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L800-L800) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:841–841](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L841-L841) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:867–867](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L867-L867) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:908–908](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L908-L908) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:948–948](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L948-L948) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:954–954](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L954-L954) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:958–958](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L958-L958) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:972–972](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L972-L972) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:976–976](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L976-L976) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1119–1119](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1119-L1119) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1136–1136](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1136-L1136) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1140–1140](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1140-L1140) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1148–1148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1148-L1148) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1154–1154](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1154-L1154) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1163–1163](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1163-L1163) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1167–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1167-L1167) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1200–1200](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1200-L1200) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1230–1230](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1230-L1230) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1265–1265](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1265-L1265) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1293–1293](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1293-L1293) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1300–1300](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1300-L1300) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1316–1316](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1316-L1316) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1321–1321](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1321-L1321) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1424–1424](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1424-L1424) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1436–1436](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1436-L1436) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1460–1460](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1460-L1460) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1486–1486](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1486-L1486) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1564–1564](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1564-L1564) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1575–1575](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1575-L1575) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:2285–2285](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2285-L2285) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:2410–2410](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2410-L2410) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:2591–2591](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2591-L2591) | _owner.AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:2987–2987](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2987-L2987) | _owner.AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:3158–3158](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3158-L3158) | _owner.AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:3272–3272](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3272-L3272) | _owner.AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:3528–3528](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3528-L3528) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:3595–3595](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3595-L3595) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:3614–3614](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3614-L3614) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:3707–3707](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3707-L3707) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:3784–3784](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3784-L3784) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:3842–3842](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3842-L3842) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:3889–3889](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3889-L3889) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:3915–3915](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3915-L3915) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:3946–3946](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3946-L3946) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:3950–3950](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3950-L3950) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:3972–3972](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3972-L3972) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:3991–3991](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3991-L3991) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4016–4016](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4016-L4016) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4066–4066](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4066-L4066) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4077–4077](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4077-L4077) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4093–4093](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4093-L4093) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4103–4103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4103-L4103) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4105–4105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4105-L4105) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4116–4116](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4116-L4116) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4118–4118](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4118-L4118) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4141–4141](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4141-L4141) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4179–4179](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4179-L4179) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4203–4203](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4203-L4203) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4217–4217](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4217-L4217) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4219–4219](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4219-L4219) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4224–4224](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4224-L4224) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4229–4229](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4229-L4229) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4305–4305](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4305-L4305) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4306–4306](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4306-L4306) | AddProcessLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4329–4329](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4329-L4329) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L148-L148) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L166-L166) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:264–264](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L264-L264) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:265–265](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L265-L265) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:481–481](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L481-L481) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:489–489](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L489-L489) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L495-L495) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:525–525](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L525-L525) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:560–560](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L560-L560) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L608-L608) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:642–642](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L642-L642) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:646–646](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L646-L646) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:650–650](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L650-L650) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:665–665](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L665-L665) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:684–684](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L684-L684) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:689–689](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L689-L689) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:727–727](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L727-L727) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:729–729](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L729-L729) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:771–771](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L771-L771) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:800–800](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L800-L800) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:841–841](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L841-L841) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:867–867](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L867-L867) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:908–908](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L908-L908) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:948–948](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L948-L948) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:954–954](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L954-L954) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:958–958](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L958-L958) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:972–972](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L972-L972) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:976–976](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L976-L976) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1119–1119](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1119-L1119) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1136–1136](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1136-L1136) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1140–1140](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1140-L1140) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1148–1148](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1148-L1148) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1154–1154](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1154-L1154) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1163–1163](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1163-L1163) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1167–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1167-L1167) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1200–1200](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1200-L1200) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1230–1230](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1230-L1230) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1265–1265](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1265-L1265) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1293–1293](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1293-L1293) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1300–1300](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1300-L1300) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1316–1316](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1316-L1316) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1321–1321](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1321-L1321) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1424–1424](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1424-L1424) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1436–1436](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1436-L1436) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1460–1460](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1460-L1460) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1486–1486](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1486-L1486) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1564–1564](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1564-L1564) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1575–1575](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1575-L1575) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:2285–2285](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2285-L2285) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:2410–2410](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2410-L2410) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:2591–2591](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2591-L2591) | _owner.AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:2987–2987](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2987-L2987) | _owner.AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:3158–3158](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3158-L3158) | _owner.AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:3272–3272](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3272-L3272) | _owner.AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:3528–3528](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3528-L3528) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:3595–3595](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3595-L3595) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:3614–3614](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3614-L3614) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:3707–3707](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3707-L3707) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:3784–3784](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3784-L3784) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:3842–3842](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3842-L3842) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:3889–3889](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3889-L3889) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:3915–3915](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3915-L3915) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:3946–3946](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3946-L3946) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:3950–3950](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3950-L3950) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:3972–3972](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3972-L3972) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:3991–3991](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3991-L3991) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4016–4016](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4016-L4016) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4066–4066](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4066-L4066) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4077–4077](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4077-L4077) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4093–4093](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4093-L4093) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4103–4103](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4103-L4103) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4105–4105](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4105-L4105) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4116–4116](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4116-L4116) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4118–4118](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4118-L4118) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4141–4141](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4141-L4141) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4179–4179](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4179-L4179) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4203–4203](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4203-L4203) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4217–4217](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4217-L4217) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4219–4219](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4219-L4219) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4224–4224](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4224-L4224) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4229–4229](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4229-L4229) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4305–4305](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4305-L4305) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4306–4306](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4306-L4306) | AddProcessLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4329–4329](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4329-L4329) | AddProcessLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12049,7 +12049,7 @@ flowchart TD
 
 ### MethodDeclaration `ClearProcessLogs` · L2391–2397
 
-[Drilling.Common/Station/CStationProcess.cs:2391–2397](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2391-L2397)
+[Drilling.Common/Station/CStationProcess.cs:2391–2397](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2391-L2397)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12062,8 +12062,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L241-L241) | ClearProcessLogs | False |
-| [Drilling.Common/Station/CStationProcess.cs:1324–1324](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1324-L1324) | ClearProcessLogs | False |
+| [Drilling.Common/Station/CStationProcess.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L241-L241) | ClearProcessLogs | False |
+| [Drilling.Common/Station/CStationProcess.cs:1324–1324](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1324-L1324) | ClearProcessLogs | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12091,7 +12091,7 @@ flowchart TD
 
 ### MethodDeclaration `GetProcessLogsSnapshot` · L2399–2405
 
-[Drilling.Common/Station/CStationProcess.cs:2399–2405](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2399-L2405)
+[Drilling.Common/Station/CStationProcess.cs:2399–2405](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2399-L2405)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12104,7 +12104,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1356–1356](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1356-L1356) | GetProcessLogsSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:1356–1356](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1356-L1356) | GetProcessLogsSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12133,7 +12133,7 @@ flowchart TD
 
 ### MethodDeclaration `AddSequenceLog` · L2407–2419
 
-[Drilling.Common/Station/CStationProcess.cs:2407–2419](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2407-L2419)
+[Drilling.Common/Station/CStationProcess.cs:2407–2419](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2407-L2419)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12154,9 +12154,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1447–1447](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1447-L1447) | AddSequenceLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1471–1471](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1471-L1471) | AddSequenceLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:1499–1499](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1499-L1499) | AddSequenceLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1447–1447](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1447-L1447) | AddSequenceLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1471–1471](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1471-L1471) | AddSequenceLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:1499–1499](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1499-L1499) | AddSequenceLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12197,7 +12197,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatInterLockBlockedMessage` · L2421–2430
 
-[Drilling.Common/Station/CStationProcess.cs:2421–2430](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2421-L2430)
+[Drilling.Common/Station/CStationProcess.cs:2421–2430](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2421-L2430)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12216,7 +12216,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1292–1292](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1292-L1292) | FormatInterLockBlockedMessage | False |
+| [Drilling.Common/Station/CStationProcess.cs:1292–1292](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1292-L1292) | FormatInterLockBlockedMessage | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12238,7 +12238,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L2423–2426
 
-[Drilling.Common/Station/CStationProcess.cs:2423–2426](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2423-L2426)
+[Drilling.Common/Station/CStationProcess.cs:2423–2426](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2423-L2426)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12265,7 +12265,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatStartInterLockBlockedMessage` · L2432–2452
 
-[Drilling.Common/Station/CStationProcess.cs:2432–2452](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2432-L2452)
+[Drilling.Common/Station/CStationProcess.cs:2432–2452](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2432-L2452)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12284,7 +12284,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L294-L294) | FormatStartInterLockBlockedMessage | False |
+| [Drilling.Common/Station/CStationProcess.cs:294–294](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L294-L294) | FormatStartInterLockBlockedMessage | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12322,7 +12322,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L2434–2437
 
-[Drilling.Common/Station/CStationProcess.cs:2434–2437](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2434-L2437)
+[Drilling.Common/Station/CStationProcess.cs:2434–2437](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2434-L2437)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12349,7 +12349,7 @@ flowchart TD
 
 ### LocalFunctionStatement `FormatItem` · L2439–2443
 
-[Drilling.Common/Station/CStationProcess.cs:2439–2443](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2439-L2443)
+[Drilling.Common/Station/CStationProcess.cs:2439–2443](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2439-L2443)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12386,7 +12386,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatScriptStatus` · L2454–2460
 
-[Drilling.Common/Station/CStationProcess.cs:2454–2460](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2454-L2460)
+[Drilling.Common/Station/CStationProcess.cs:2454–2460](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2454-L2460)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12405,7 +12405,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1754–1754](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1754-L1754) | FormatScriptStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:1754–1754](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1754-L1754) | FormatScriptStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12434,7 +12434,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatExecuteState` · L2462–2481
 
-[Drilling.Common/Station/CStationProcess.cs:2462–2481](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2462-L2481)
+[Drilling.Common/Station/CStationProcess.cs:2462–2481](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2462-L2481)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12455,7 +12455,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1757–1757](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1757-L1757) | FormatExecuteState | False |
+| [Drilling.Common/Station/CStationProcess.cs:1757–1757](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1757-L1757) | FormatExecuteState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12495,7 +12495,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatScriptResult` · L2483–2496
 
-[Drilling.Common/Station/CStationProcess.cs:2483–2496](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2483-L2496)
+[Drilling.Common/Station/CStationProcess.cs:2483–2496](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2483-L2496)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12516,7 +12516,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1761–1761](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1761-L1761) | FormatScriptResult | False |
+| [Drilling.Common/Station/CStationProcess.cs:1761–1761](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1761-L1761) | FormatScriptResult | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12552,7 +12552,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatDateTime` · L2498–2501
 
-[Drilling.Common/Station/CStationProcess.cs:2498–2501](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2498-L2501)
+[Drilling.Common/Station/CStationProcess.cs:2498–2501](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2498-L2501)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12571,9 +12571,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1758–1758](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1758-L1758) | FormatDateTime | False |
-| [Drilling.Common/Station/CStationProcess.cs:1759–1759](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1759-L1759) | FormatDateTime | False |
-| [Drilling.Common/Station/CStationProcess.cs:1760–1760](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1760-L1760) | FormatDateTime | False |
+| [Drilling.Common/Station/CStationProcess.cs:1758–1758](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1758-L1758) | FormatDateTime | False |
+| [Drilling.Common/Station/CStationProcess.cs:1759–1759](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1759-L1759) | FormatDateTime | False |
+| [Drilling.Common/Station/CStationProcess.cs:1760–1760](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1760-L1760) | FormatDateTime | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12592,7 +12592,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatProcessResultDetail` · L2503–2515
 
-[Drilling.Common/Station/CStationProcess.cs:2503–2515](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2503-L2515)
+[Drilling.Common/Station/CStationProcess.cs:2503–2515](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2503-L2515)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12614,7 +12614,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1482–1482](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1482-L1482) | FormatProcessResultDetail | False |
+| [Drilling.Common/Station/CStationProcess.cs:1482–1482](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1482-L1482) | FormatProcessResultDetail | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12639,7 +12639,7 @@ flowchart TD
 
 ### MethodDeclaration `GetProcessResultCode` · L2517–2520
 
-[Drilling.Common/Station/CStationProcess.cs:2517–2520](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2517-L2520)
+[Drilling.Common/Station/CStationProcess.cs:2517–2520](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2517-L2520)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12658,10 +12658,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1481–1481](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1481-L1481) | GetProcessResultCode | False |
-| [Drilling.Common/Station/CStationProcess.cs:2471–2471](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2471-L2471) | GetProcessResultCode | False |
-| [Drilling.Common/Station/CStationProcess.cs:2492–2492](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2492-L2492) | GetProcessResultCode | False |
-| [Drilling.Common/Station/CStationProcess.cs:2505–2505](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2505-L2505) | GetProcessResultCode | False |
+| [Drilling.Common/Station/CStationProcess.cs:1481–1481](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1481-L1481) | GetProcessResultCode | False |
+| [Drilling.Common/Station/CStationProcess.cs:2471–2471](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2471-L2471) | GetProcessResultCode | False |
+| [Drilling.Common/Station/CStationProcess.cs:2492–2492](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2492-L2492) | GetProcessResultCode | False |
+| [Drilling.Common/Station/CStationProcess.cs:2505–2505](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2505-L2505) | GetProcessResultCode | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12686,7 +12686,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatDuration` · L2522–2525
 
-[Drilling.Common/Station/CStationProcess.cs:2522–2525](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2522-L2525)
+[Drilling.Common/Station/CStationProcess.cs:2522–2525](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2522-L2525)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12705,7 +12705,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1735–1735](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1735-L1735) | FormatDuration | False |
+| [Drilling.Common/Station/CStationProcess.cs:1735–1735](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1735-L1735) | FormatDuration | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12725,7 +12725,7 @@ flowchart TD
 
 ### FieldDeclaration `ScannerStatusReadTimeoutMs` · L2538–2538
 
-[Drilling.Common/Station/CStationProcess.cs:2538–2538](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2538-L2538)
+[Drilling.Common/Station/CStationProcess.cs:2538–2538](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2538-L2538)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12746,7 +12746,7 @@ flowchart TD
 
 ### FieldDeclaration `Header` · L2539–2539
 
-[Drilling.Common/Station/CStationProcess.cs:2539–2539](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2539-L2539)
+[Drilling.Common/Station/CStationProcess.cs:2539–2539](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2539-L2539)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12767,7 +12767,7 @@ flowchart TD
 
 ### FieldDeclaration `_owner` · L2540–2540
 
-[Drilling.Common/Station/CStationProcess.cs:2540–2540](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2540-L2540)
+[Drilling.Common/Station/CStationProcess.cs:2540–2540](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2540-L2540)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12782,7 +12782,7 @@ flowchart TD
 
 ### FieldDeclaration `_recipeId` · L2541–2541
 
-[Drilling.Common/Station/CStationProcess.cs:2541–2541](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2541-L2541)
+[Drilling.Common/Station/CStationProcess.cs:2541–2541](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2541-L2541)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12797,7 +12797,7 @@ flowchart TD
 
 ### FieldDeclaration `_targets` · L2542–2542
 
-[Drilling.Common/Station/CStationProcess.cs:2542–2542](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2542-L2542)
+[Drilling.Common/Station/CStationProcess.cs:2542–2542](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2542-L2542)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12812,7 +12812,7 @@ flowchart TD
 
 ### FieldDeclaration `_cancellation` · L2543–2543
 
-[Drilling.Common/Station/CStationProcess.cs:2543–2543](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2543-L2543)
+[Drilling.Common/Station/CStationProcess.cs:2543–2543](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2543-L2543)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12840,7 +12840,7 @@ flowchart TD
 
 ### FieldDeclaration `_writeLock` · L2544–2544
 
-[Drilling.Common/Station/CStationProcess.cs:2544–2544](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2544-L2544)
+[Drilling.Common/Station/CStationProcess.cs:2544–2544](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2544-L2544)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12868,7 +12868,7 @@ flowchart TD
 
 ### FieldDeclaration `_thread` · L2545–2545
 
-[Drilling.Common/Station/CStationProcess.cs:2545–2545](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2545-L2545)
+[Drilling.Common/Station/CStationProcess.cs:2545–2545](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2545-L2545)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12883,7 +12883,7 @@ flowchart TD
 
 ### FieldDeclaration `_snapshotOwnerId` · L2546–2546
 
-[Drilling.Common/Station/CStationProcess.cs:2546–2546](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2546-L2546)
+[Drilling.Common/Station/CStationProcess.cs:2546–2546](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2546-L2546)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12904,7 +12904,7 @@ flowchart TD
 
 ### FieldDeclaration `_lastError` · L2547–2547
 
-[Drilling.Common/Station/CStationProcess.cs:2547–2547](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2547-L2547)
+[Drilling.Common/Station/CStationProcess.cs:2547–2547](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2547-L2547)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12925,7 +12925,7 @@ flowchart TD
 
 ### FieldDeclaration `_started` · L2548–2548
 
-[Drilling.Common/Station/CStationProcess.cs:2548–2548](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2548-L2548)
+[Drilling.Common/Station/CStationProcess.cs:2548–2548](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2548-L2548)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12940,7 +12940,7 @@ flowchart TD
 
 ### FieldDeclaration `_stopped` · L2549–2549
 
-[Drilling.Common/Station/CStationProcess.cs:2549–2549](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2549-L2549)
+[Drilling.Common/Station/CStationProcess.cs:2549–2549](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2549-L2549)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12955,7 +12955,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L2550–2560
 
-[Drilling.Common/Station/CStationProcess.cs:2550–2560](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2550-L2560)
+[Drilling.Common/Station/CStationProcess.cs:2550–2560](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2550-L2560)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12976,7 +12976,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2565–2565](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2565-L2565) | new CScannerStatusLogger | False |
+| [Drilling.Common/Station/CStationProcess.cs:2565–2565](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2565-L2565) | new CScannerStatusLogger | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13000,7 +13000,7 @@ flowchart TD
 
 ### MethodDeclaration `Create` · L2562–2566
 
-[Drilling.Common/Station/CStationProcess.cs:2562–2566](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2562-L2566)
+[Drilling.Common/Station/CStationProcess.cs:2562–2566](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2562-L2566)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13023,7 +13023,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:712–712](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L712-L712) | CScannerStatusLogger.Create | False |
+| [Drilling.Common/Station/CStationProcess.cs:712–712](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L712-L712) | CScannerStatusLogger.Create | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13046,7 +13046,7 @@ flowchart TD
 
 ### MethodDeclaration `Start` · L2568–2578
 
-[Drilling.Common/Station/CStationProcess.cs:2568–2578](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2568-L2578)
+[Drilling.Common/Station/CStationProcess.cs:2568–2578](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2568-L2578)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13059,8 +13059,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:720–720](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L720-L720) | scannerStatusLogger.Start | False |
-| [Drilling.Common/Station/CStationProcess.cs:733–733](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L733-L733) | scannerStatusLogger.Start | False |
+| [Drilling.Common/Station/CStationProcess.cs:720–720](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L720-L720) | scannerStatusLogger.Start | False |
+| [Drilling.Common/Station/CStationProcess.cs:733–733](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L733-L733) | scannerStatusLogger.Start | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13093,7 +13093,7 @@ flowchart TD
 
 ### MethodDeclaration `StopAndWriteFinal` · L2580–2604
 
-[Drilling.Common/Station/CStationProcess.cs:2580–2604](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2580-L2604)
+[Drilling.Common/Station/CStationProcess.cs:2580–2604](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2580-L2604)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13106,8 +13106,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:744–744](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L744-L744) | scannerStatusLogger.StopAndWriteFinal | False |
-| [Drilling.Common/Station/CStationProcess.cs:2608–2608](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2608-L2608) | StopAndWriteFinal | False |
+| [Drilling.Common/Station/CStationProcess.cs:744–744](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L744-L744) | scannerStatusLogger.StopAndWriteFinal | False |
+| [Drilling.Common/Station/CStationProcess.cs:2608–2608](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2608-L2608) | StopAndWriteFinal | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13155,7 +13155,7 @@ flowchart TD
 
 ### MethodDeclaration `Dispose` · L2606–2610
 
-[Drilling.Common/Station/CStationProcess.cs:2606–2610](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2606-L2610)
+[Drilling.Common/Station/CStationProcess.cs:2606–2610](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2606-L2610)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13184,7 +13184,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateTargets` · L2612–2643
 
-[Drilling.Common/Station/CStationProcess.cs:2612–2643](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2612-L2643)
+[Drilling.Common/Station/CStationProcess.cs:2612–2643](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2612-L2643)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13206,7 +13206,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2564–2564](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2564-L2564) | CreateTargets | False |
+| [Drilling.Common/Station/CStationProcess.cs:2564–2564](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2564-L2564) | CreateTargets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13306,7 +13306,7 @@ flowchart TD
 
 ### MethodDeclaration `AddAxisTarget` · L2645–2657
 
-[Drilling.Common/Station/CStationProcess.cs:2645–2657](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2645-L2657)
+[Drilling.Common/Station/CStationProcess.cs:2645–2657](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2645-L2657)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13332,9 +13332,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2634–2634](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2634-L2634) | AddAxisTarget | False |
-| [Drilling.Common/Station/CStationProcess.cs:2635–2635](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2635-L2635) | AddAxisTarget | False |
-| [Drilling.Common/Station/CStationProcess.cs:2638–2638](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2638-L2638) | AddAxisTarget | False |
+| [Drilling.Common/Station/CStationProcess.cs:2634–2634](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2634-L2634) | AddAxisTarget | False |
+| [Drilling.Common/Station/CStationProcess.cs:2635–2635](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2635-L2635) | AddAxisTarget | False |
+| [Drilling.Common/Station/CStationProcess.cs:2638–2638](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2638-L2638) | AddAxisTarget | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13356,7 +13356,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveRootDirectory` · L2659–2687
 
-[Drilling.Common/Station/CStationProcess.cs:2659–2687](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2659-L2687)
+[Drilling.Common/Station/CStationProcess.cs:2659–2687](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2659-L2687)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13375,7 +13375,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2615–2615](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2615-L2615) | ResolveRootDirectory | False |
+| [Drilling.Common/Station/CStationProcess.cs:2615–2615](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2615-L2615) | ResolveRootDirectory | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13438,7 +13438,7 @@ flowchart TD
 
 ### MethodDeclaration `Run` · L2689–2695
 
-[Drilling.Common/Station/CStationProcess.cs:2689–2695](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2689-L2695)
+[Drilling.Common/Station/CStationProcess.cs:2689–2695](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2689-L2695)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13477,7 +13477,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteSnapshotOnce` · L2697–2731
 
-[Drilling.Common/Station/CStationProcess.cs:2697–2731](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2697-L2731)
+[Drilling.Common/Station/CStationProcess.cs:2697–2731](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2697-L2731)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13490,8 +13490,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2596–2596](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2596-L2596) | WriteSnapshotOnce | False |
-| [Drilling.Common/Station/CStationProcess.cs:2693–2693](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2693-L2693) | WriteSnapshotOnce | False |
+| [Drilling.Common/Station/CStationProcess.cs:2596–2596](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2596-L2596) | WriteSnapshotOnce | False |
+| [Drilling.Common/Station/CStationProcess.cs:2693–2693](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2693-L2693) | WriteSnapshotOnce | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13569,7 +13569,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadTargetSnapshot` · L2733–2892
 
-[Drilling.Common/Station/CStationProcess.cs:2733–2892](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2733-L2892)
+[Drilling.Common/Station/CStationProcess.cs:2733–2892](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2733-L2892)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13590,7 +13590,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2712–2712](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2712-L2712) | ReadTargetSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:2712–2712](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2712-L2712) | ReadTargetSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13697,7 +13697,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadTaskStatus` · L2894–2926
 
-[Drilling.Common/Station/CStationProcess.cs:2894–2926](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2894-L2926)
+[Drilling.Common/Station/CStationProcess.cs:2894–2926](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2894-L2926)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13717,7 +13717,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2735–2735](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2735-L2735) | ReadTaskStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:2735–2735](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2735-L2735) | ReadTaskStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13788,7 +13788,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadProcessorUsage` · L2928–2959
 
-[Drilling.Common/Station/CStationProcess.cs:2928–2959](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2928-L2959)
+[Drilling.Common/Station/CStationProcess.cs:2928–2959](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2928-L2959)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13808,7 +13808,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2736–2736](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2736-L2736) | ReadProcessorUsage | False |
+| [Drilling.Common/Station/CStationProcess.cs:2736–2736](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2736-L2736) | ReadProcessorUsage | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13875,7 +13875,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteTargetSnapshot` · L2961–2977
 
-[Drilling.Common/Station/CStationProcess.cs:2961–2977](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2961-L2977)
+[Drilling.Common/Station/CStationProcess.cs:2961–2977](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2961-L2977)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13895,7 +13895,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2716–2716](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2716-L2716) | WriteTargetSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:2716–2716](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2716-L2716) | WriteTargetSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13943,7 +13943,7 @@ flowchart TD
 
 ### MethodDeclaration `RememberError` · L2979–2988
 
-[Drilling.Common/Station/CStationProcess.cs:2979–2988](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2979-L2988)
+[Drilling.Common/Station/CStationProcess.cs:2979–2988](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2979-L2988)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13962,11 +13962,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2729–2729](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2729-L2729) | RememberError | False |
-| [Drilling.Common/Station/CStationProcess.cs:2868–2868](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2868-L2868) | RememberError | False |
-| [Drilling.Common/Station/CStationProcess.cs:2921–2921](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2921-L2921) | RememberError | False |
-| [Drilling.Common/Station/CStationProcess.cs:2954–2954](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2954-L2954) | RememberError | False |
-| [Drilling.Common/Station/CStationProcess.cs:2975–2975](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2975-L2975) | RememberError | False |
+| [Drilling.Common/Station/CStationProcess.cs:2729–2729](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2729-L2729) | RememberError | False |
+| [Drilling.Common/Station/CStationProcess.cs:2868–2868](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2868-L2868) | RememberError | False |
+| [Drilling.Common/Station/CStationProcess.cs:2921–2921](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2921-L2921) | RememberError | False |
+| [Drilling.Common/Station/CStationProcess.cs:2954–2954](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2954-L2954) | RememberError | False |
+| [Drilling.Common/Station/CStationProcess.cs:2975–2975](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2975-L2975) | RememberError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13998,7 +13998,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatLine` · L2990–3012
 
-[Drilling.Common/Station/CStationProcess.cs:2990–3012](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2990-L3012)
+[Drilling.Common/Station/CStationProcess.cs:2990–3012](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2990-L3012)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14017,7 +14017,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2971–2971](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2971-L2971) | FormatLine | False |
+| [Drilling.Common/Station/CStationProcess.cs:2971–2971](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2971-L2971) | FormatLine | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14044,7 +14044,7 @@ flowchart TD
 
 ### MethodDeclaration `ParseProcessorUsage` · L3014–3023
 
-[Drilling.Common/Station/CStationProcess.cs:3014–3023](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3014-L3023)
+[Drilling.Common/Station/CStationProcess.cs:3014–3023](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3014-L3023)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14063,7 +14063,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2949–2949](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2949-L2949) | ParseProcessorUsage | False |
+| [Drilling.Common/Station/CStationProcess.cs:2949–2949](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2949-L2949) | ParseProcessorUsage | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14110,7 +14110,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatScannerPosition` · L3025–3033
 
-[Drilling.Common/Station/CStationProcess.cs:3025–3033](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3025-L3033)
+[Drilling.Common/Station/CStationProcess.cs:3025–3033](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3025-L3033)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14129,8 +14129,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2852–2852](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2852-L2852) | FormatScannerPosition | False |
-| [Drilling.Common/Station/CStationProcess.cs:3037–3037](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3037-L3037) | FormatScannerPosition | False |
+| [Drilling.Common/Station/CStationProcess.cs:2852–2852](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2852-L2852) | FormatScannerPosition | False |
+| [Drilling.Common/Station/CStationProcess.cs:3037–3037](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3037-L3037) | FormatScannerPosition | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14162,7 +14162,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatExtendedScannerValue` · L3035–3038
 
-[Drilling.Common/Station/CStationProcess.cs:3035–3038](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3035-L3038)
+[Drilling.Common/Station/CStationProcess.cs:3035–3038](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3035-L3038)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14182,9 +14182,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2853–2853](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2853-L2853) | FormatExtendedScannerValue | False |
-| [Drilling.Common/Station/CStationProcess.cs:2858–2858](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2858-L2858) | FormatExtendedScannerValue | False |
-| [Drilling.Common/Station/CStationProcess.cs:2859–2859](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2859-L2859) | FormatExtendedScannerValue | False |
+| [Drilling.Common/Station/CStationProcess.cs:2853–2853](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2853-L2853) | FormatExtendedScannerValue | False |
+| [Drilling.Common/Station/CStationProcess.cs:2858–2858](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2858-L2858) | FormatExtendedScannerValue | False |
+| [Drilling.Common/Station/CStationProcess.cs:2859–2859](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2859-L2859) | FormatExtendedScannerValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14204,7 +14204,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatExtendedScannerTemperature` · L3040–3048
 
-[Drilling.Common/Station/CStationProcess.cs:3040–3048](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3040-L3048)
+[Drilling.Common/Station/CStationProcess.cs:3040–3048](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3040-L3048)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14224,7 +14224,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2857–2857](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2857-L2857) | FormatExtendedScannerTemperature | False |
+| [Drilling.Common/Station/CStationProcess.cs:2857–2857](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2857-L2857) | FormatExtendedScannerTemperature | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14254,7 +14254,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatStatusText` · L3050–3053
 
-[Drilling.Common/Station/CStationProcess.cs:3050–3053](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3050-L3053)
+[Drilling.Common/Station/CStationProcess.cs:3050–3053](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3050-L3053)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14273,7 +14273,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2856–2856](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2856-L2856) | FormatStatusText | False |
+| [Drilling.Common/Station/CStationProcess.cs:2856–2856](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2856-L2856) | FormatStatusText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14295,7 +14295,7 @@ flowchart TD
 
 ### MethodDeclaration `IsAutomationAxisName` · L3055–3071
 
-[Drilling.Common/Station/CStationProcess.cs:3055–3071](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3055-L3071)
+[Drilling.Common/Station/CStationProcess.cs:3055–3071](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3055-L3071)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14314,7 +14314,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:2765–2765](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L2765-L2765) | IsAutomationAxisName | False |
+| [Drilling.Common/Station/CStationProcess.cs:2765–2765](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L2765-L2765) | IsAutomationAxisName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14355,7 +14355,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatCsv` · L3073–3087
 
-[Drilling.Common/Station/CStationProcess.cs:3073–3087](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3073-L3087)
+[Drilling.Common/Station/CStationProcess.cs:3073–3087](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3073-L3087)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14374,7 +14374,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3011–3011](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3011-L3011) | FormatCsv | False |
+| [Drilling.Common/Station/CStationProcess.cs:3011–3011](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3011-L3011) | FormatCsv | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14417,7 +14417,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatCsvField` · L3089–3098
 
-[Drilling.Common/Station/CStationProcess.cs:3089–3098](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3089-L3098)
+[Drilling.Common/Station/CStationProcess.cs:3089–3098](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3089-L3098)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14436,7 +14436,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3083–3083](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3083-L3083) | FormatCsvField | False |
+| [Drilling.Common/Station/CStationProcess.cs:3083–3083](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3083-L3083) | FormatCsvField | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14476,7 +14476,7 @@ flowchart TD
 
 ### FieldDeclaration `Header` · L3103–3103
 
-[Drilling.Common/Station/CStationProcess.cs:3103–3103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3103-L3103)
+[Drilling.Common/Station/CStationProcess.cs:3103–3103](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3103-L3103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14497,7 +14497,7 @@ flowchart TD
 
 ### FieldDeclaration `_owner` · L3104–3104
 
-[Drilling.Common/Station/CStationProcess.cs:3104–3104](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3104-L3104)
+[Drilling.Common/Station/CStationProcess.cs:3104–3104](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3104-L3104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14512,7 +14512,7 @@ flowchart TD
 
 ### FieldDeclaration `_recipeId` · L3105–3105
 
-[Drilling.Common/Station/CStationProcess.cs:3105–3105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3105-L3105)
+[Drilling.Common/Station/CStationProcess.cs:3105–3105](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3105-L3105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14527,7 +14527,7 @@ flowchart TD
 
 ### FieldDeclaration `_targets` · L3106–3106
 
-[Drilling.Common/Station/CStationProcess.cs:3106–3106](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3106-L3106)
+[Drilling.Common/Station/CStationProcess.cs:3106–3106](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3106-L3106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14542,7 +14542,7 @@ flowchart TD
 
 ### FieldDeclaration `_cancellation` · L3107–3107
 
-[Drilling.Common/Station/CStationProcess.cs:3107–3107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3107-L3107)
+[Drilling.Common/Station/CStationProcess.cs:3107–3107](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3107-L3107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14570,7 +14570,7 @@ flowchart TD
 
 ### FieldDeclaration `_writeLock` · L3108–3108
 
-[Drilling.Common/Station/CStationProcess.cs:3108–3108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3108-L3108)
+[Drilling.Common/Station/CStationProcess.cs:3108–3108](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3108-L3108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14598,7 +14598,7 @@ flowchart TD
 
 ### FieldDeclaration `_thread` · L3109–3109
 
-[Drilling.Common/Station/CStationProcess.cs:3109–3109](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3109-L3109)
+[Drilling.Common/Station/CStationProcess.cs:3109–3109](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3109-L3109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14613,7 +14613,7 @@ flowchart TD
 
 ### FieldDeclaration `_lastError` · L3110–3110
 
-[Drilling.Common/Station/CStationProcess.cs:3110–3110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3110-L3110)
+[Drilling.Common/Station/CStationProcess.cs:3110–3110](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3110-L3110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14634,7 +14634,7 @@ flowchart TD
 
 ### FieldDeclaration `_started` · L3111–3111
 
-[Drilling.Common/Station/CStationProcess.cs:3111–3111](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3111-L3111)
+[Drilling.Common/Station/CStationProcess.cs:3111–3111](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3111-L3111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14649,7 +14649,7 @@ flowchart TD
 
 ### FieldDeclaration `_stopped` · L3112–3112
 
-[Drilling.Common/Station/CStationProcess.cs:3112–3112](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3112-L3112)
+[Drilling.Common/Station/CStationProcess.cs:3112–3112](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3112-L3112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14664,7 +14664,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L3113–3123
 
-[Drilling.Common/Station/CStationProcess.cs:3113–3123](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3113-L3123)
+[Drilling.Common/Station/CStationProcess.cs:3113–3123](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3113-L3123)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14685,7 +14685,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3128–3128](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3128-L3128) | new CQueueCountLogger | False |
+| [Drilling.Common/Station/CStationProcess.cs:3128–3128](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3128-L3128) | new CQueueCountLogger | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14709,7 +14709,7 @@ flowchart TD
 
 ### MethodDeclaration `Create` · L3125–3129
 
-[Drilling.Common/Station/CStationProcess.cs:3125–3129](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3125-L3129)
+[Drilling.Common/Station/CStationProcess.cs:3125–3129](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3125-L3129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14731,7 +14731,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:711–711](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L711-L711) | CQueueCountLogger.Create | False |
+| [Drilling.Common/Station/CStationProcess.cs:711–711](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L711-L711) | CQueueCountLogger.Create | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14754,7 +14754,7 @@ flowchart TD
 
 ### MethodDeclaration `Start` · L3131–3140
 
-[Drilling.Common/Station/CStationProcess.cs:3131–3140](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3131-L3140)
+[Drilling.Common/Station/CStationProcess.cs:3131–3140](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3131-L3140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14767,8 +14767,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:719–719](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L719-L719) | queueCountLogger.Start | False |
-| [Drilling.Common/Station/CStationProcess.cs:732–732](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L732-L732) | queueCountLogger.Start | False |
+| [Drilling.Common/Station/CStationProcess.cs:719–719](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L719-L719) | queueCountLogger.Start | False |
+| [Drilling.Common/Station/CStationProcess.cs:732–732](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L732-L732) | queueCountLogger.Start | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14798,7 +14798,7 @@ flowchart TD
 
 ### MethodDeclaration `StopAndWriteFinal` · L3142–3162
 
-[Drilling.Common/Station/CStationProcess.cs:3142–3162](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3142-L3162)
+[Drilling.Common/Station/CStationProcess.cs:3142–3162](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3142-L3162)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14811,8 +14811,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:745–745](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L745-L745) | queueCountLogger.StopAndWriteFinal | False |
-| [Drilling.Common/Station/CStationProcess.cs:3166–3166](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3166-L3166) | StopAndWriteFinal | False |
+| [Drilling.Common/Station/CStationProcess.cs:745–745](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L745-L745) | queueCountLogger.StopAndWriteFinal | False |
+| [Drilling.Common/Station/CStationProcess.cs:3166–3166](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3166-L3166) | StopAndWriteFinal | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14855,7 +14855,7 @@ flowchart TD
 
 ### MethodDeclaration `Dispose` · L3164–3168
 
-[Drilling.Common/Station/CStationProcess.cs:3164–3168](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3164-L3168)
+[Drilling.Common/Station/CStationProcess.cs:3164–3168](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3164-L3168)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14884,7 +14884,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateTargets` · L3170–3189
 
-[Drilling.Common/Station/CStationProcess.cs:3170–3189](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3170-L3189)
+[Drilling.Common/Station/CStationProcess.cs:3170–3189](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3170-L3189)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14905,7 +14905,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3127–3127](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3127-L3127) | CreateTargets | False |
+| [Drilling.Common/Station/CStationProcess.cs:3127–3127](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3127-L3127) | CreateTargets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14970,7 +14970,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveRootDirectory` · L3191–3219
 
-[Drilling.Common/Station/CStationProcess.cs:3191–3219](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3191-L3219)
+[Drilling.Common/Station/CStationProcess.cs:3191–3219](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3191-L3219)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14989,7 +14989,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3173–3173](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3173-L3173) | ResolveRootDirectory | False |
+| [Drilling.Common/Station/CStationProcess.cs:3173–3173](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3173-L3173) | ResolveRootDirectory | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15052,7 +15052,7 @@ flowchart TD
 
 ### MethodDeclaration `Run` · L3221–3227
 
-[Drilling.Common/Station/CStationProcess.cs:3221–3227](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3221-L3227)
+[Drilling.Common/Station/CStationProcess.cs:3221–3227](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3221-L3227)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15091,7 +15091,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteSnapshotOnce` · L3229–3243
 
-[Drilling.Common/Station/CStationProcess.cs:3229–3243](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3229-L3243)
+[Drilling.Common/Station/CStationProcess.cs:3229–3243](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3229-L3243)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15104,8 +15104,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3161–3161](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3161-L3161) | WriteSnapshotOnce | False |
-| [Drilling.Common/Station/CStationProcess.cs:3225–3225](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3225-L3225) | WriteSnapshotOnce | False |
+| [Drilling.Common/Station/CStationProcess.cs:3161–3161](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3161-L3161) | WriteSnapshotOnce | False |
+| [Drilling.Common/Station/CStationProcess.cs:3225–3225](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3225-L3225) | WriteSnapshotOnce | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15140,7 +15140,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteTargetSnapshot` · L3245–3262
 
-[Drilling.Common/Station/CStationProcess.cs:3245–3262](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3245-L3262)
+[Drilling.Common/Station/CStationProcess.cs:3245–3262](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3245-L3262)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15159,7 +15159,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3240–3240](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3240-L3240) | WriteTargetSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:3240–3240](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3240-L3240) | WriteTargetSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15211,7 +15211,7 @@ flowchart TD
 
 ### MethodDeclaration `RememberError` · L3264–3273
 
-[Drilling.Common/Station/CStationProcess.cs:3264–3273](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3264-L3273)
+[Drilling.Common/Station/CStationProcess.cs:3264–3273](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3264-L3273)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15230,7 +15230,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3260–3260](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3260-L3260) | RememberError | False |
+| [Drilling.Common/Station/CStationProcess.cs:3260–3260](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3260-L3260) | RememberError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15262,7 +15262,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatLine` · L3275–3289
 
-[Drilling.Common/Station/CStationProcess.cs:3275–3289](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3275-L3289)
+[Drilling.Common/Station/CStationProcess.cs:3275–3289](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3275-L3289)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15282,7 +15282,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3256–3256](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3256-L3256) | FormatLine | False |
+| [Drilling.Common/Station/CStationProcess.cs:3256–3256](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3256-L3256) | FormatLine | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15315,7 +15315,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatCsv` · L3291–3305
 
-[Drilling.Common/Station/CStationProcess.cs:3291–3305](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3291-L3305)
+[Drilling.Common/Station/CStationProcess.cs:3291–3305](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3291-L3305)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15334,7 +15334,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3288–3288](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3288-L3288) | FormatCsv | False |
+| [Drilling.Common/Station/CStationProcess.cs:3288–3288](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3288-L3288) | FormatCsv | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15377,7 +15377,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatCsvField` · L3307–3316
 
-[Drilling.Common/Station/CStationProcess.cs:3307–3316](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3307-L3316)
+[Drilling.Common/Station/CStationProcess.cs:3307–3316](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3307-L3316)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15396,7 +15396,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3301–3301](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3301-L3301) | FormatCsvField | False |
+| [Drilling.Common/Station/CStationProcess.cs:3301–3301](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3301-L3301) | FormatCsvField | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15436,7 +15436,7 @@ flowchart TD
 
 ### FieldDeclaration `_owner` · L3321–3321
 
-[Drilling.Common/Station/CStationProcess.cs:3321–3321](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3321-L3321)
+[Drilling.Common/Station/CStationProcess.cs:3321–3321](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3321-L3321)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15451,7 +15451,7 @@ flowchart TD
 
 ### FieldDeclaration `_automationNo` · L3322–3322
 
-[Drilling.Common/Station/CStationProcess.cs:3322–3322](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3322-L3322)
+[Drilling.Common/Station/CStationProcess.cs:3322–3322](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3322-L3322)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15466,7 +15466,7 @@ flowchart TD
 
 ### FieldDeclaration `_headScripts` · L3323–3323
 
-[Drilling.Common/Station/CStationProcess.cs:3323–3323](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3323-L3323)
+[Drilling.Common/Station/CStationProcess.cs:3323–3323](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3323-L3323)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15481,7 +15481,7 @@ flowchart TD
 
 ### FieldDeclaration `_queueSize` · L3324–3324
 
-[Drilling.Common/Station/CStationProcess.cs:3324–3324](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3324-L3324)
+[Drilling.Common/Station/CStationProcess.cs:3324–3324](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3324-L3324)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15496,7 +15496,7 @@ flowchart TD
 
 ### FieldDeclaration `_linesPerCommand` · L3325–3325
 
-[Drilling.Common/Station/CStationProcess.cs:3325–3325](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3325-L3325)
+[Drilling.Common/Station/CStationProcess.cs:3325–3325](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3325-L3325)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15511,7 +15511,7 @@ flowchart TD
 
 ### FieldDeclaration `_timeoutMs` · L3326–3326
 
-[Drilling.Common/Station/CStationProcess.cs:3326–3326](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3326-L3326)
+[Drilling.Common/Station/CStationProcess.cs:3326–3326](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3326-L3326)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15526,7 +15526,7 @@ flowchart TD
 
 ### FieldDeclaration `_cancellationToken` · L3327–3327
 
-[Drilling.Common/Station/CStationProcess.cs:3327–3327](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3327-L3327)
+[Drilling.Common/Station/CStationProcess.cs:3327–3327](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3327-L3327)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15541,7 +15541,7 @@ flowchart TD
 
 ### FieldDeclaration `_thread` · L3328–3328
 
-[Drilling.Common/Station/CStationProcess.cs:3328–3328](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3328-L3328)
+[Drilling.Common/Station/CStationProcess.cs:3328–3328](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3328-L3328)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15556,7 +15556,7 @@ flowchart TD
 
 ### FieldDeclaration `_isComplete` · L3329–3329
 
-[Drilling.Common/Station/CStationProcess.cs:3329–3329](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3329-L3329)
+[Drilling.Common/Station/CStationProcess.cs:3329–3329](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3329-L3329)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15571,7 +15571,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L3330–3352
 
-[Drilling.Common/Station/CStationProcess.cs:3330–3352](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3330-L3352)
+[Drilling.Common/Station/CStationProcess.cs:3330–3352](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3330-L3352)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15596,7 +15596,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:775–775](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L775-L775) | new CBufferedRunWorker | False |
+| [Drilling.Common/Station/CStationProcess.cs:775–775](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L775-L775) | new CBufferedRunWorker | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15626,7 +15626,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsComplete` · L3354–3360
 
-[Drilling.Common/Station/CStationProcess.cs:3354–3360](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3354-L3360)
+[Drilling.Common/Station/CStationProcess.cs:3354–3360](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3354-L3360)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15641,7 +15641,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsComplete` · L3356–3359
 
-[Drilling.Common/Station/CStationProcess.cs:3356–3359](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3356-L3359)
+[Drilling.Common/Station/CStationProcess.cs:3356–3359](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3356-L3359)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15662,7 +15662,7 @@ flowchart TD
 
 ### PropertyDeclaration `Result` · L3362–3362
 
-[Drilling.Common/Station/CStationProcess.cs:3362–3362](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3362-L3362)
+[Drilling.Common/Station/CStationProcess.cs:3362–3362](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3362-L3362)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15677,7 +15677,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Result` · L3362–3362
 
-[Drilling.Common/Station/CStationProcess.cs:3362–3362](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3362-L3362)
+[Drilling.Common/Station/CStationProcess.cs:3362–3362](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3362-L3362)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15692,7 +15692,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Result` · L3362–3362
 
-[Drilling.Common/Station/CStationProcess.cs:3362–3362](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3362-L3362)
+[Drilling.Common/Station/CStationProcess.cs:3362–3362](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3362-L3362)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15713,7 +15713,7 @@ flowchart TD
 
 ### PropertyDeclaration `Error` · L3363–3363
 
-[Drilling.Common/Station/CStationProcess.cs:3363–3363](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3363-L3363)
+[Drilling.Common/Station/CStationProcess.cs:3363–3363](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3363-L3363)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15728,7 +15728,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Error` · L3363–3363
 
-[Drilling.Common/Station/CStationProcess.cs:3363–3363](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3363-L3363)
+[Drilling.Common/Station/CStationProcess.cs:3363–3363](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3363-L3363)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15743,7 +15743,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Error` · L3363–3363
 
-[Drilling.Common/Station/CStationProcess.cs:3363–3363](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3363-L3363)
+[Drilling.Common/Station/CStationProcess.cs:3363–3363](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3363-L3363)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15764,7 +15764,7 @@ flowchart TD
 
 ### PropertyDeclaration `AutomationNo` · L3365–3371
 
-[Drilling.Common/Station/CStationProcess.cs:3365–3371](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3365-L3371)
+[Drilling.Common/Station/CStationProcess.cs:3365–3371](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3365-L3371)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15779,7 +15779,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AutomationNo` · L3367–3370
 
-[Drilling.Common/Station/CStationProcess.cs:3367–3370](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3367-L3370)
+[Drilling.Common/Station/CStationProcess.cs:3367–3370](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3367-L3370)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15800,7 +15800,7 @@ flowchart TD
 
 ### MethodDeclaration `Start` · L3373–3376
 
-[Drilling.Common/Station/CStationProcess.cs:3373–3376](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3373-L3376)
+[Drilling.Common/Station/CStationProcess.cs:3373–3376](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3373-L3376)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15813,7 +15813,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:780–780](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L780-L780) | worker.Start | False |
+| [Drilling.Common/Station/CStationProcess.cs:780–780](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L780-L780) | worker.Start | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15831,7 +15831,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitForCompletion` · L3378–3381
 
-[Drilling.Common/Station/CStationProcess.cs:3378–3381](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3378-L3381)
+[Drilling.Common/Station/CStationProcess.cs:3378–3381](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3378-L3381)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15850,7 +15850,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:857–857](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L857-L857) | worker.WaitForCompletion | False |
+| [Drilling.Common/Station/CStationProcess.cs:857–857](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L857-L857) | worker.WaitForCompletion | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15869,7 +15869,7 @@ flowchart TD
 
 ### MethodDeclaration `Run` · L3383–3397
 
-[Drilling.Common/Station/CStationProcess.cs:3383–3397](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3383-L3397)
+[Drilling.Common/Station/CStationProcess.cs:3383–3397](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3383-L3397)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15915,7 +15915,7 @@ flowchart TD
 
 ### PropertyDeclaration `ManualMofStatus` · L3402–3409
 
-[Drilling.Common/Station/CStationProcess.cs:3402–3409](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3402-L3409)
+[Drilling.Common/Station/CStationProcess.cs:3402–3409](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3402-L3409)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15930,7 +15930,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ManualMofStatus` · L3404–3408
 
-[Drilling.Common/Station/CStationProcess.cs:3404–3408](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3404-L3408)
+[Drilling.Common/Station/CStationProcess.cs:3404–3408](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3404-L3408)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15970,7 +15970,7 @@ flowchart TD
 
 ### PropertyDeclaration `LastCompletedManualMof` · L3411–3418
 
-[Drilling.Common/Station/CStationProcess.cs:3411–3418](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3411-L3418)
+[Drilling.Common/Station/CStationProcess.cs:3411–3418](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3411-L3418)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15985,7 +15985,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_LastCompletedManualMof` · L3413–3417
 
-[Drilling.Common/Station/CStationProcess.cs:3413–3417](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3413-L3417)
+[Drilling.Common/Station/CStationProcess.cs:3413–3417](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3413-L3417)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16016,7 +16016,7 @@ flowchart TD
 
 ### MethodDeclaration `RunManualMofAsync` · L3420–3447
 
-[Drilling.Common/Station/CStationProcess.cs:3420–3447](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3420-L3447)
+[Drilling.Common/Station/CStationProcess.cs:3420–3447](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3420-L3447)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16037,7 +16037,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L25-L25) | _processStation.RunManualMofAsync | False |
+| [Drilling.Common/Station/CStationManager.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L25-L25) | _processStation.RunManualMofAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16114,7 +16114,7 @@ flowchart TD
 
 ### MethodDeclaration `StopManualMofAsync` · L3449–3482
 
-[Drilling.Common/Station/CStationProcess.cs:3449–3482](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3449-L3482)
+[Drilling.Common/Station/CStationProcess.cs:3449–3482](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3449-L3482)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16127,8 +16127,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L26-L26) | _processStation.StopManualMofAsync | False |
-| [Drilling.Common/Station/CStationProcess.cs:1197–1197](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1197-L1197) | StopManualMofAsync | False |
+| [Drilling.Common/Station/CStationManager.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L26-L26) | _processStation.StopManualMofAsync | False |
+| [Drilling.Common/Station/CStationProcess.cs:1197–1197](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1197-L1197) | StopManualMofAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16198,7 +16198,7 @@ flowchart TD
 
 ### MethodDeclaration `ObserveManualMofStop` · L3484–3493
 
-[Drilling.Common/Station/CStationProcess.cs:3484–3493](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3484-L3493)
+[Drilling.Common/Station/CStationProcess.cs:3484–3493](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3484-L3493)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16217,7 +16217,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3456–3456](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3456-L3456) | ObserveManualMofStop | False |
+| [Drilling.Common/Station/CStationProcess.cs:3456–3456](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3456-L3456) | ObserveManualMofStop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16249,7 +16249,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteManualMof` · L3495–3639
 
-[Drilling.Common/Station/CStationProcess.cs:3495–3639](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3495-L3639)
+[Drilling.Common/Station/CStationProcess.cs:3495–3639](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3495-L3639)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16272,7 +16272,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3444–3444](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3444-L3444) | ExecuteManualMof | False |
+| [Drilling.Common/Station/CStationProcess.cs:3444–3444](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3444-L3444) | ExecuteManualMof | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16617,7 +16617,7 @@ flowchart TD
 
 ### MethodDeclaration `CheckManualMofInterlocks` · L3641–3647
 
-[Drilling.Common/Station/CStationProcess.cs:3641–3647](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3641-L3647)
+[Drilling.Common/Station/CStationProcess.cs:3641–3647](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3641-L3647)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16638,8 +16638,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3516–3516](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3516-L3516) | CheckManualMofInterlocks | False |
-| [Drilling.Common/Station/CStationProcess.cs:3548–3548](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3548-L3548) | CheckManualMofInterlocks | False |
+| [Drilling.Common/Station/CStationProcess.cs:3516–3516](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3516-L3516) | CheckManualMofInterlocks | False |
+| [Drilling.Common/Station/CStationProcess.cs:3548–3548](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3548-L3548) | CheckManualMofInterlocks | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16676,7 +16676,7 @@ flowchart TD
 
 ### MethodDeclaration `CheckManualMofTasksIdle` · L3649–3681
 
-[Drilling.Common/Station/CStationProcess.cs:3649–3681](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3649-L3681)
+[Drilling.Common/Station/CStationProcess.cs:3649–3681](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3649-L3681)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16696,7 +16696,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3517–3517](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3517-L3517) | CheckManualMofTasksIdle | False |
+| [Drilling.Common/Station/CStationProcess.cs:3517–3517](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3517-L3517) | CheckManualMofTasksIdle | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16793,7 +16793,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenManualMofStage` · L3683–3689
 
-[Drilling.Common/Station/CStationProcess.cs:3683–3689](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3683-L3689)
+[Drilling.Common/Station/CStationProcess.cs:3683–3689](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3683-L3689)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16806,7 +16806,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3518–3518](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3518-L3518) | OpenManualMofStage | False |
+| [Drilling.Common/Station/CStationProcess.cs:3518–3518](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3518-L3518) | OpenManualMofStage | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16836,7 +16836,7 @@ flowchart TD
 
 ### MethodDeclaration `RunManualMofStageMove` · L3691–3698
 
-[Drilling.Common/Station/CStationProcess.cs:3691–3698](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3691-L3698)
+[Drilling.Common/Station/CStationProcess.cs:3691–3698](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3691-L3698)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16857,7 +16857,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3565–3565](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3565-L3565) | RunManualMofStageMove | False |
+| [Drilling.Common/Station/CStationProcess.cs:3565–3565](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3565-L3565) | RunManualMofStageMove | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16890,7 +16890,7 @@ flowchart TD
 
 ### MethodDeclaration `ObserveManualMofStageMove` · L3700–3710
 
-[Drilling.Common/Station/CStationProcess.cs:3700–3710](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3700-L3710)
+[Drilling.Common/Station/CStationProcess.cs:3700–3710](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3700-L3710)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16909,7 +16909,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3566–3566](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3566-L3566) | ObserveManualMofStageMove | False |
+| [Drilling.Common/Station/CStationProcess.cs:3566–3566](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3566-L3566) | ObserveManualMofStageMove | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16955,7 +16955,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadRequiredManualMofNumber` · L3712–3717
 
-[Drilling.Common/Station/CStationProcess.cs:3712–3717](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3712-L3717)
+[Drilling.Common/Station/CStationProcess.cs:3712–3717](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3712-L3717)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16975,9 +16975,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3520–3520](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3520-L3520) | ReadRequiredManualMofNumber | False |
-| [Drilling.Common/Station/CStationProcess.cs:3521–3521](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3521-L3521) | ReadRequiredManualMofNumber | False |
-| [Drilling.Common/Station/CStationProcess.cs:3522–3522](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3522-L3522) | ReadRequiredManualMofNumber | False |
+| [Drilling.Common/Station/CStationProcess.cs:3520–3520](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3520-L3520) | ReadRequiredManualMofNumber | False |
+| [Drilling.Common/Station/CStationProcess.cs:3521–3521](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3521-L3521) | ReadRequiredManualMofNumber | False |
+| [Drilling.Common/Station/CStationProcess.cs:3522–3522](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3522-L3522) | ReadRequiredManualMofNumber | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17013,7 +17013,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadManualMofShiftOffset` · L3719–3726
 
-[Drilling.Common/Station/CStationProcess.cs:3719–3726](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3719-L3726)
+[Drilling.Common/Station/CStationProcess.cs:3719–3726](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3719-L3726)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17033,8 +17033,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3430–3430](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3430-L3430) | ReadManualMofShiftOffset | False |
-| [Drilling.Common/Station/CStationProcess.cs:3431–3431](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3431-L3431) | ReadManualMofShiftOffset | False |
+| [Drilling.Common/Station/CStationProcess.cs:3430–3430](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3430-L3430) | ReadManualMofShiftOffset | False |
+| [Drilling.Common/Station/CStationProcess.cs:3431–3431](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3431-L3431) | ReadManualMofShiftOffset | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17076,7 +17076,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveManualMofCompletionPath` · L3728–3733
 
-[Drilling.Common/Station/CStationProcess.cs:3728–3733](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3728-L3733)
+[Drilling.Common/Station/CStationProcess.cs:3728–3733](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3728-L3733)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17095,7 +17095,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L153-L153) | ResolveManualMofCompletionPath | False |
+| [Drilling.Common/Station/CStationProcess.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L153-L153) | ResolveManualMofCompletionPath | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17129,7 +17129,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadManualMofCompletion` · L3735–3744
 
-[Drilling.Common/Station/CStationProcess.cs:3735–3744](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3735-L3744)
+[Drilling.Common/Station/CStationProcess.cs:3735–3744](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3735-L3744)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17148,7 +17148,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L159-L159) | LoadManualMofCompletion | False |
+| [Drilling.Common/Station/CStationProcess.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L159-L159) | LoadManualMofCompletion | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17199,7 +17199,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveManualMofCompletion` · L3746–3764
 
-[Drilling.Common/Station/CStationProcess.cs:3746–3764](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3746-L3764)
+[Drilling.Common/Station/CStationProcess.cs:3746–3764](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3746-L3764)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17219,7 +17219,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3590–3590](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3590-L3590) | SaveManualMofCompletion | False |
+| [Drilling.Common/Station/CStationProcess.cs:3590–3590](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3590-L3590) | SaveManualMofCompletion | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17284,7 +17284,7 @@ flowchart TD
 
 ### MethodDeclaration `StartProtectWindowCompletionMonitoring` · L3768–3768
 
-[Drilling.Common/Station/CStationProcess.cs:3768–3768](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3768-L3768)
+[Drilling.Common/Station/CStationProcess.cs:3768–3768](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3768-L3768)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17303,7 +17303,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L20-L20) | _processStation.StartProtectWindowCompletionMonitoring | False |
+| [Drilling.Common/Station/CStationManager.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L20-L20) | _processStation.StartProtectWindowCompletionMonitoring | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17321,7 +17321,7 @@ flowchart TD
 
 ### MethodDeclaration `StopProtectWindowCompletionMonitoring` · L3769–3769
 
-[Drilling.Common/Station/CStationProcess.cs:3769–3769](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3769-L3769)
+[Drilling.Common/Station/CStationProcess.cs:3769–3769](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3769-L3769)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17334,7 +17334,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L21-L21) | _processStation.StopProtectWindowCompletionMonitoring | False |
+| [Drilling.Common/Station/CStationManager.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L21-L21) | _processStation.StopProtectWindowCompletionMonitoring | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17352,7 +17352,7 @@ flowchart TD
 
 ### MethodDeclaration `CountCompletedProtectWindowGlass` · L3770–3790
 
-[Drilling.Common/Station/CStationProcess.cs:3770–3790](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3770-L3790)
+[Drilling.Common/Station/CStationProcess.cs:3770–3790](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3770-L3790)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17365,8 +17365,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1172–1172](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1172-L1172) | CountCompletedProtectWindowGlass | False |
-| [Drilling.Common/Station/CStationProcess.cs:3851–3851](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3851-L3851) | CountCompletedProtectWindowGlass | False |
+| [Drilling.Common/Station/CStationProcess.cs:1172–1172](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1172-L1172) | CountCompletedProtectWindowGlass | False |
+| [Drilling.Common/Station/CStationProcess.cs:3851–3851](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3851-L3851) | CountCompletedProtectWindowGlass | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17424,7 +17424,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitStageMachining` · L3794–3863
 
-[Drilling.Common/Station/CStationProcess.cs:3794–3863](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3794-L3863)
+[Drilling.Common/Station/CStationProcess.cs:3794–3863](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3794-L3863)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17444,8 +17444,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3568–3568](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3568-L3568) | WaitStageMachining | False |
-| [Drilling.Common/Station/CStationProcess.cs:3976–3976](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3976-L3976) | WaitStageMachining | False |
+| [Drilling.Common/Station/CStationProcess.cs:3568–3568](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3568-L3568) | WaitStageMachining | False |
+| [Drilling.Common/Station/CStationProcess.cs:3976–3976](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3976-L3976) | WaitStageMachining | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17649,7 +17649,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveStageProcessResults` · L3865–3890
 
-[Drilling.Common/Station/CStationProcess.cs:3865–3890](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3865-L3890)
+[Drilling.Common/Station/CStationProcess.cs:3865–3890](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3865-L3890)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17773,7 +17773,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Field` · L3876–3876
 
-[Drilling.Common/Station/CStationProcess.cs:3876–3876](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3876-L3876)
+[Drilling.Common/Station/CStationProcess.cs:3876–3876](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3876-L3876)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17806,7 +17806,7 @@ flowchart TD
 
 ### MethodDeclaration `ReleaseCompletedStageTasks` · L3891–3904
 
-[Drilling.Common/Station/CStationProcess.cs:3891–3904](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3891-L3904)
+[Drilling.Common/Station/CStationProcess.cs:3891–3904](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3891-L3904)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17825,7 +17825,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3582–3582](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3582-L3582) | ReleaseCompletedStageTasks | False |
+| [Drilling.Common/Station/CStationProcess.cs:3582–3582](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3582-L3582) | ReleaseCompletedStageTasks | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17873,7 +17873,7 @@ flowchart TD
 
 ### PropertyDeclaration `StageRequests` · L3908–3908
 
-[Drilling.Common/Station/CStationProcess.cs:3908–3908](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3908-L3908)
+[Drilling.Common/Station/CStationProcess.cs:3908–3908](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3908-L3908)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17888,7 +17888,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_StageRequests` · L3908–3908
 
-[Drilling.Common/Station/CStationProcess.cs:3908–3908](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3908-L3908)
+[Drilling.Common/Station/CStationProcess.cs:3908–3908](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3908-L3908)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17903,7 +17903,7 @@ flowchart TD
 
 ### MethodDeclaration `ResetStageRequestsAsync` · L3910–3957
 
-[Drilling.Common/Station/CStationProcess.cs:3910–3957](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3910-L3957)
+[Drilling.Common/Station/CStationProcess.cs:3910–3957](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3910-L3957)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17922,7 +17922,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L31-L31) | _processStation.ResetStageRequestsAsync | False |
+| [Drilling.Common/Station/CStationManager.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L31-L31) | _processStation.ResetStageRequestsAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -18039,7 +18039,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateStageRequestSequence` · L3959–3984
 
-[Drilling.Common/Station/CStationProcess.cs:3959–3984](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3959-L3984)
+[Drilling.Common/Station/CStationProcess.cs:3959–3984](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3959-L3984)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18052,7 +18052,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L156-L156) | CreateStageRequestSequence | False |
+| [Drilling.Common/Station/CStationProcess.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L156-L156) | CreateStageRequestSequence | False |
 
 호출하는 대상과 해석 범위:
 
@@ -18063,7 +18063,7 @@ flowchart TD
 | 3963 | melsec.Map.Where(row => row.Id.StartsWith("HANDSHAKE_", StringComparison.OrdinalIgnoreCase)).Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>.Select<Drilling.Common.Interface.ST_MELSEC_MAP_DATA, string>(System.Func<Drilling.Common.Interface.ST_MELSEC_MAP_DATA, string>) |
 | 3963 | melsec.Map.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>.Where<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>(System.Func<Drilling.Common.Interface.ST_MELSEC_MAP_DATA, bool>) |
 | 3963 | row.Id.StartsWith | resolved | bool string.StartsWith(string, System.StringComparison) |
-| 3964 | _interfaceManager.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:527 |
+| 3964 | _interfaceManager.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:537 |
 | 3965 | map.Where(row => row.Use && row.Id.StartsWith("HANDSHAKE_", StringComparison.OrdinalIgnoreCase) && devices.Any(device => device.Number == row.DeviceNo && (!CMelsec.IsSimulationOnlyRoute(row) &#124;&#124; device.IsSimulation) && (device.IsSimulation &#124;&#124; device.ConnectionState == EN_COMM_STATE.Online))) .Select(row => row.Id).ToHashSet | resolved | System.Collections.Generic.HashSet<string> System.Collections.Generic.IEnumerable<string>.ToHashSet<string>(System.Collections.Generic.IEqualityComparer<string>?) |
 | 3965 | map.Where(row => row.Use && row.Id.StartsWith("HANDSHAKE_", StringComparison.OrdinalIgnoreCase) && devices.Any(device => device.Number == row.DeviceNo && (!CMelsec.IsSimulationOnlyRoute(row) &#124;&#124; device.IsSimulation) && (device.IsSimulation &#124;&#124; device.ConnectionState == EN_COMM_STATE.Online))) .Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>.Select<Drilling.Common.Interface.ST_MELSEC_MAP_DATA, string>(System.Func<Drilling.Common.Interface.ST_MELSEC_MAP_DATA, string>) |
 | 3965 | map.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>.Where<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>(System.Func<Drilling.Common.Interface.ST_MELSEC_MAP_DATA, bool>) |
@@ -18127,7 +18127,7 @@ flowchart TD
 
 ### MethodDeclaration `DescribeSequenceSignal` · L3985–3989
 
-[Drilling.Common/Station/CStationProcess.cs:3985–3989](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3985-L3989)
+[Drilling.Common/Station/CStationProcess.cs:3985–3989](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3985-L3989)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18168,7 +18168,7 @@ flowchart TD
 
 ### MethodDeclaration `StageProcessData` · L3991–3991
 
-[Drilling.Common/Station/CStationProcess.cs:3991–3991](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3991-L3991)
+[Drilling.Common/Station/CStationProcess.cs:3991–3991](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3991-L3991)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18181,11 +18181,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3854–3854](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3854-L3854) | StageProcessData | False |
-| [Drilling.Common/Station/CStationProcess.cs:3936–3936](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3936-L3936) | StageProcessData | False |
-| [Drilling.Common/Station/CStationProcess.cs:3995–3995](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3995-L3995) | StageProcessData | False |
-| [Drilling.Common/Station/CStationProcess.cs:4015–4015](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4015-L4015) | StageProcessData | False |
-| [Drilling.Common/Station/CStationProcess.cs:4049–4049](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4049-L4049) | StageProcessData | False |
+| [Drilling.Common/Station/CStationProcess.cs:3854–3854](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3854-L3854) | StageProcessData | False |
+| [Drilling.Common/Station/CStationProcess.cs:3936–3936](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3936-L3936) | StageProcessData | False |
+| [Drilling.Common/Station/CStationProcess.cs:3995–3995](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3995-L3995) | StageProcessData | False |
+| [Drilling.Common/Station/CStationProcess.cs:4015–4015](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4015-L4015) | StageProcessData | False |
+| [Drilling.Common/Station/CStationProcess.cs:4049–4049](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4049-L4049) | StageProcessData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -18205,7 +18205,7 @@ flowchart TD
 
 ### MethodDeclaration `StageProcessSpeed` · L3992–3992
 
-[Drilling.Common/Station/CStationProcess.cs:3992–3992](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3992-L3992)
+[Drilling.Common/Station/CStationProcess.cs:3992–3992](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3992-L3992)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18218,9 +18218,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3995–3995](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3995-L3995) | StageProcessSpeed | False |
-| [Drilling.Common/Station/CStationProcess.cs:4015–4015](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4015-L4015) | StageProcessSpeed | False |
-| [Drilling.Common/Station/CStationProcess.cs:4049–4049](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4049-L4049) | StageProcessSpeed | False |
+| [Drilling.Common/Station/CStationProcess.cs:3995–3995](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3995-L3995) | StageProcessSpeed | False |
+| [Drilling.Common/Station/CStationProcess.cs:4015–4015](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4015-L4015) | StageProcessSpeed | False |
+| [Drilling.Common/Station/CStationProcess.cs:4049–4049](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4049-L4049) | StageProcessSpeed | False |
 
 호출하는 대상과 해석 범위:
 
@@ -18240,7 +18240,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateStageProcessOptions` · L3993–3997
 
-[Drilling.Common/Station/CStationProcess.cs:3993–3997](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3993-L3997)
+[Drilling.Common/Station/CStationProcess.cs:3993–3997](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3993-L3997)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18285,7 +18285,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateProtectWindowUsageRequest` · L3999–4003
 
-[Drilling.Common/Station/CStationProcess.cs:3999–4003](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3999-L4003)
+[Drilling.Common/Station/CStationProcess.cs:3999–4003](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3999-L4003)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18304,8 +18304,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3856–3856](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3856-L3856) | UpdateProtectWindowUsageRequest | False |
-| [Drilling.Common/Station/CStationProcess.cs:3996–3996](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3996-L3996) | UpdateProtectWindowUsageRequest | False |
+| [Drilling.Common/Station/CStationProcess.cs:3856–3856](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3856-L3856) | UpdateProtectWindowUsageRequest | False |
+| [Drilling.Common/Station/CStationProcess.cs:3996–3996](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3996-L3996) | UpdateProtectWindowUsageRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -18328,7 +18328,7 @@ flowchart TD
 
 ### MethodDeclaration `VerifyStageReadyPosition` · L4005–4022
 
-[Drilling.Common/Station/CStationProcess.cs:4005–4022](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4005-L4022)
+[Drilling.Common/Station/CStationProcess.cs:4005–4022](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4005-L4022)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18401,7 +18401,7 @@ flowchart TD
 
 ### MethodDeclaration `StartStageRequests` · L4024–4083
 
-[Drilling.Common/Station/CStationProcess.cs:4024–4083](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4024-L4083)
+[Drilling.Common/Station/CStationProcess.cs:4024–4083](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4024-L4083)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18423,7 +18423,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L30-L30) | _processStation.StartStageRequests | False |
+| [Drilling.Common/Station/CStationManager.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L30-L30) | _processStation.StartStageRequests | False |
 
 호출하는 대상과 해석 범위:
 
@@ -18570,7 +18570,7 @@ flowchart TD
 
 ### MethodDeclaration `RunStageTasks` · L4085–4185
 
-[Drilling.Common/Station/CStationProcess.cs:4085–4185](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4085-L4185)
+[Drilling.Common/Station/CStationProcess.cs:4085–4185](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4085-L4185)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18589,7 +18589,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3552–3552](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3552-L3552) | RunStageTasks | False |
+| [Drilling.Common/Station/CStationProcess.cs:3552–3552](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3552-L3552) | RunStageTasks | False |
 
 호출하는 대상과 해석 범위:
 
@@ -18842,7 +18842,7 @@ flowchart TD
 
 ### MethodDeclaration `StopStageTasks` · L4187–4236
 
-[Drilling.Common/Station/CStationProcess.cs:4187–4236](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4187-L4236)
+[Drilling.Common/Station/CStationProcess.cs:4187–4236](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4187-L4236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18861,8 +18861,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3467–3467](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3467-L3467) | StopStageTasks | False |
-| [Drilling.Common/Station/CStationProcess.cs:3607–3607](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3607-L3607) | StopStageTasks | False |
+| [Drilling.Common/Station/CStationProcess.cs:3467–3467](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3467-L3467) | StopStageTasks | False |
+| [Drilling.Common/Station/CStationProcess.cs:3607–3607](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3607-L3607) | StopStageTasks | False |
 
 호출하는 대상과 해석 범위:
 
@@ -18982,7 +18982,7 @@ flowchart TD
 
 ### MethodDeclaration `CheckStageBufferedRuns` · L4238–4259
 
-[Drilling.Common/Station/CStationProcess.cs:4238–4259](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4238-L4259)
+[Drilling.Common/Station/CStationProcess.cs:4238–4259](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4238-L4259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18995,9 +18995,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3815–3815](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3815-L3815) | CheckStageBufferedRuns | False |
-| [Drilling.Common/Station/CStationProcess.cs:4011–4011](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4011-L4011) | CheckStageBufferedRuns | False |
-| [Drilling.Common/Station/CStationProcess.cs:4152–4152](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4152-L4152) | CheckStageBufferedRuns | False |
+| [Drilling.Common/Station/CStationProcess.cs:3815–3815](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3815-L3815) | CheckStageBufferedRuns | False |
+| [Drilling.Common/Station/CStationProcess.cs:4011–4011](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4011-L4011) | CheckStageBufferedRuns | False |
+| [Drilling.Common/Station/CStationProcess.cs:4152–4152](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4152-L4152) | CheckStageBufferedRuns | False |
 
 호출하는 대상과 해석 범위:
 
@@ -19068,7 +19068,7 @@ flowchart TD
 
 ### PropertyDeclaration `Stop` · L4263–4263
 
-[Drilling.Common/Station/CStationProcess.cs:4263–4263](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4263-L4263)
+[Drilling.Common/Station/CStationProcess.cs:4263–4263](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4263-L4263)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19083,7 +19083,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Stop` · L4263–4263
 
-[Drilling.Common/Station/CStationProcess.cs:4263–4263](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4263-L4263)
+[Drilling.Common/Station/CStationProcess.cs:4263–4263](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4263-L4263)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19098,7 +19098,7 @@ flowchart TD
 
 ### PropertyDeclaration `Completion` · L4264–4264
 
-[Drilling.Common/Station/CStationProcess.cs:4264–4264](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4264-L4264)
+[Drilling.Common/Station/CStationProcess.cs:4264–4264](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4264-L4264)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19125,7 +19125,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Completion` · L4264–4264
 
-[Drilling.Common/Station/CStationProcess.cs:4264–4264](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4264-L4264)
+[Drilling.Common/Station/CStationProcess.cs:4264–4264](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4264-L4264)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19140,7 +19140,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Completion` · L4264–4264
 
-[Drilling.Common/Station/CStationProcess.cs:4264–4264](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4264-L4264)
+[Drilling.Common/Station/CStationProcess.cs:4264–4264](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4264-L4264)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19161,7 +19161,7 @@ flowchart TD
 
 ### MethodDeclaration `ZeroLineActions` · L4269–4278
 
-[Drilling.Common/Station/CStationProcess.cs:4269–4278](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4269-L4278)
+[Drilling.Common/Station/CStationProcess.cs:4269–4278](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4269-L4278)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19174,7 +19174,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3980–3980](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3980-L3980) | ZeroLineActions | False |
+| [Drilling.Common/Station/CStationProcess.cs:3980–3980](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3980-L3980) | ZeroLineActions | False |
 
 호출하는 대상과 해석 범위:
 
@@ -19203,7 +19203,7 @@ flowchart TD
 
 ### MethodDeclaration `CaptureZeroLineCycle` · L4279–4308
 
-[Drilling.Common/Station/CStationProcess.cs:4279–4308](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4279-L4308)
+[Drilling.Common/Station/CStationProcess.cs:4279–4308](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4279-L4308)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19223,7 +19223,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4050–4050](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4050-L4050) | CaptureZeroLineCycle | False |
+| [Drilling.Common/Station/CStationProcess.cs:4050–4050](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4050-L4050) | CaptureZeroLineCycle | False |
 
 호출하는 대상과 해석 범위:
 
@@ -19247,7 +19247,7 @@ flowchart TD
 | 4292 | CZeroLineCyclePlan.Build | resolved | Drilling.Common.Review.ST_ZERO_LINE_CYCLE_PLAN? Drilling.Common.Review.CZeroLineCyclePlan.Build(Drilling.Common.Managers.ST_RECIPE_DEFINITION, string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Review/CZeroDefenceRecipePlan.cs:266 |
 | 4295 | .DiscardCompleted | resolved | void Drilling.Common.Station.CZeroLinePrewaitMonitor.DiscardCompleted() · Drilling.Common/Station/CStationProcess.cs:6064 |
 | 4297 | _interfaceManager.StageReviewSequences.ClearZeroLineSimulation | resolved | void Drilling.Common.Station.CStageReviewSequences.ClearZeroLineSimulation() · Drilling.Common/Station/CStageReviewSequences.cs:49 |
-| 4301 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Managers/CSettingManager.cs:209 |
+| 4301 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Managers/CSettingManager.cs:210 |
 | 4302 | _settingManager.SetValue | candidate | OverloadResolutionFailure |
 | 4302 | plan.Group.ToString | resolved | string int.ToString(System.IFormatProvider?) |
 | 4304 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
@@ -19328,7 +19328,7 @@ flowchart TD
 
 ### MethodDeclaration `CompleteZeroLineFollowUp` · L4310–4311
 
-[Drilling.Common/Station/CStationProcess.cs:4310–4311](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4310-L4311)
+[Drilling.Common/Station/CStationProcess.cs:4310–4311](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4310-L4311)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19348,7 +19348,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L19-L19) | _processStation.CompleteZeroLineFollowUp | False |
+| [Drilling.Common/Station/CStationManager.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L19-L19) | _processStation.CompleteZeroLineFollowUp | False |
 
 호출하는 대상과 해석 범위:
 
@@ -19369,7 +19369,7 @@ flowchart TD
 
 ### MethodDeclaration `EnsureZeroLineFollowUpCompleted` · L4313–4319
 
-[Drilling.Common/Station/CStationProcess.cs:4313–4319](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4313-L4319)
+[Drilling.Common/Station/CStationProcess.cs:4313–4319](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4313-L4319)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19382,8 +19382,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4042–4042](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4042-L4042) | EnsureZeroLineFollowUpCompleted | False |
-| [Drilling.Common/Station/CStationProcess.cs:4281–4281](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4281-L4281) | EnsureZeroLineFollowUpCompleted | False |
+| [Drilling.Common/Station/CStationProcess.cs:4042–4042](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4042-L4042) | EnsureZeroLineFollowUpCompleted | False |
+| [Drilling.Common/Station/CStationProcess.cs:4281–4281](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4281-L4281) | EnsureZeroLineFollowUpCompleted | False |
 
 호출하는 대상과 해석 범위:
 
@@ -19413,7 +19413,7 @@ flowchart TD
 
 ### MethodDeclaration `StartZeroLinePrewaitMonitoring` · L4323–4331
 
-[Drilling.Common/Station/CStationProcess.cs:4323–4331](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4323-L4331)
+[Drilling.Common/Station/CStationProcess.cs:4323–4331](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4323-L4331)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19432,7 +19432,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L17-L17) | _processStation.StartZeroLinePrewaitMonitoring | False |
+| [Drilling.Common/Station/CStationManager.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L17-L17) | _processStation.StartZeroLinePrewaitMonitoring | False |
 
 호출하는 대상과 해석 범위:
 
@@ -19466,7 +19466,7 @@ flowchart TD
 
 ### MethodDeclaration `StopZeroLinePrewaitMonitoring` · L4333–4333
 
-[Drilling.Common/Station/CStationProcess.cs:4333–4333](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4333-L4333)
+[Drilling.Common/Station/CStationProcess.cs:4333–4333](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4333-L4333)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19479,7 +19479,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationManager.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationManager.cs#L18-L18) | _processStation.StopZeroLinePrewaitMonitoring | False |
+| [Drilling.Common/Station/CStationManager.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationManager.cs#L18-L18) | _processStation.StopZeroLinePrewaitMonitoring | False |
 
 호출하는 대상과 해석 범위:
 
@@ -19497,7 +19497,7 @@ flowchart TD
 
 ### MethodDeclaration `IsTarget` · L4340–4340
 
-[Drilling.Common/Station/CStationProcess.cs:4340–4340](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4340-L4340)
+[Drilling.Common/Station/CStationProcess.cs:4340–4340](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4340-L4340)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19516,7 +19516,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4353–4353](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4353-L4353) | IsTarget | False |
+| [Drilling.Common/Station/CStationProcess.cs:4353–4353](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4353-L4353) | IsTarget | False |
 
 호출하는 대상과 해석 범위:
 
@@ -19534,7 +19534,7 @@ flowchart TD
 
 ### MethodDeclaration `Reset` · L4341–4381
 
-[Drilling.Common/Station/CStationProcess.cs:4341–4381](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4341-L4381)
+[Drilling.Common/Station/CStationProcess.cs:4341–4381](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4341-L4381)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19555,8 +19555,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3935–3935](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3935-L3935) | CHandshakeOutputReset.Reset | False |
-| [Drilling.UI/CRootView.cs:3139–3139](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CRootView.cs#L3139-L3139) | CHandshakeOutputReset.Reset | False |
+| [Drilling.Common/Station/CStationProcess.cs:3935–3935](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3935-L3935) | CHandshakeOutputReset.Reset | False |
+| [Drilling.UI/CRootView.cs:3069–3069](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CRootView.cs#L3069-L3069) | CHandshakeOutputReset.Reset | False |
 
 호출하는 대상과 해석 범위:
 
@@ -19570,7 +19570,7 @@ flowchart TD
 | 4357 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 4362 | token.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
 | 4363 | interfaces.GetInterfaceCommunicationList(EN_EQP_MODULE.Melsec).SingleOrDefault | resolved | Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS? System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.SingleOrDefault<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>(System.Func<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS, bool>) |
-| 4363 | interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:527 |
+| 4363 | interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:537 |
 | 4365 | new IOException | resolved | System.IO.IOException.IOException(string?) |
 | 4366 | CancellationTokenSource.CreateLinkedTokenSource | resolved | System.Threading.CancellationTokenSource System.Threading.CancellationTokenSource.CreateLinkedTokenSource(System.Threading.CancellationToken) |
 | 4367 | limit.CancelAfter | resolved | void System.Threading.CancellationTokenSource.CancelAfter(System.TimeSpan) |
@@ -19667,7 +19667,7 @@ flowchart TD
 
 ### MethodDeclaration `IsOff` · L4383–4383
 
-[Drilling.Common/Station/CStationProcess.cs:4383–4383](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4383-L4383)
+[Drilling.Common/Station/CStationProcess.cs:4383–4383](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4383-L4383)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19686,7 +19686,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4370–4370](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4370-L4370) | IsOff | False |
+| [Drilling.Common/Station/CStationProcess.cs:4370–4370](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4370-L4370) | IsOff | False |
 
 호출하는 대상과 해석 범위:
 
@@ -19704,7 +19704,7 @@ flowchart TD
 
 ### FieldDeclaration `CompleteId` · L4395–4395
 
-[Drilling.Common/Station/CStationProcess.cs:4395–4395](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4395-L4395)
+[Drilling.Common/Station/CStationProcess.cs:4395–4395](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4395-L4395)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19725,7 +19725,7 @@ flowchart TD
 
 ### FieldDeclaration `HandoverCountId` · L4396–4396
 
-[Drilling.Common/Station/CStationProcess.cs:4396–4396](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4396-L4396)
+[Drilling.Common/Station/CStationProcess.cs:4396–4396](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4396-L4396)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19746,7 +19746,7 @@ flowchart TD
 
 ### FieldDeclaration `_monitorLock` · L4397–4397
 
-[Drilling.Common/Station/CStationProcess.cs:4397–4397](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4397-L4397)
+[Drilling.Common/Station/CStationProcess.cs:4397–4397](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4397-L4397)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19774,7 +19774,7 @@ flowchart TD
 
 ### FieldDeclaration `_monitorStop` · L4398–4398
 
-[Drilling.Common/Station/CStationProcess.cs:4398–4398](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4398-L4398)
+[Drilling.Common/Station/CStationProcess.cs:4398–4398](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4398-L4398)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19789,7 +19789,7 @@ flowchart TD
 
 ### FieldDeclaration `_monitor` · L4399–4399
 
-[Drilling.Common/Station/CStationProcess.cs:4399–4399](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4399-L4399)
+[Drilling.Common/Station/CStationProcess.cs:4399–4399](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4399-L4399)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19810,7 +19810,7 @@ flowchart TD
 
 ### FieldDeclaration `_pendingRecipeId` · L4400–4400
 
-[Drilling.Common/Station/CStationProcess.cs:4400–4400](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4400-L4400)
+[Drilling.Common/Station/CStationProcess.cs:4400–4400](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4400-L4400)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19825,7 +19825,7 @@ flowchart TD
 
 ### FieldDeclaration `_pendingCycle` · L4401–4401
 
-[Drilling.Common/Station/CStationProcess.cs:4401–4401](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4401-L4401)
+[Drilling.Common/Station/CStationProcess.cs:4401–4401](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4401-L4401)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19840,7 +19840,7 @@ flowchart TD
 
 ### FieldDeclaration `_currentCycle` · L4402–4402
 
-[Drilling.Common/Station/CStationProcess.cs:4402–4402](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4402-L4402)
+[Drilling.Common/Station/CStationProcess.cs:4402–4402](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4402-L4402)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19855,7 +19855,7 @@ flowchart TD
 
 ### FieldDeclaration `_acknowledgedCycle` · L4403–4403
 
-[Drilling.Common/Station/CStationProcess.cs:4403–4403](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4403-L4403)
+[Drilling.Common/Station/CStationProcess.cs:4403–4403](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4403-L4403)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19870,7 +19870,7 @@ flowchart TD
 
 ### FieldDeclaration `_completionArmed` · L4404–4404
 
-[Drilling.Common/Station/CStationProcess.cs:4404–4404](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4404-L4404)
+[Drilling.Common/Station/CStationProcess.cs:4404–4404](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4404-L4404)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19885,7 +19885,7 @@ flowchart TD
 
 ### FieldDeclaration `_committedHandoverCount` · L4405–4405
 
-[Drilling.Common/Station/CStationProcess.cs:4405–4405](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4405-L4405)
+[Drilling.Common/Station/CStationProcess.cs:4405–4405](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4405-L4405)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19900,7 +19900,7 @@ flowchart TD
 
 ### FieldDeclaration `_pendingMaximumCount` · L4406–4406
 
-[Drilling.Common/Station/CStationProcess.cs:4406–4406](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4406-L4406)
+[Drilling.Common/Station/CStationProcess.cs:4406–4406](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4406-L4406)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19915,7 +19915,7 @@ flowchart TD
 
 ### FieldDeclaration `_retryLimit` · L4407–4407
 
-[Drilling.Common/Station/CStationProcess.cs:4407–4407](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4407-L4407)
+[Drilling.Common/Station/CStationProcess.cs:4407–4407](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4407-L4407)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19930,7 +19930,7 @@ flowchart TD
 
 ### FieldDeclaration `_retryRequestsIssued` · L4408–4408
 
-[Drilling.Common/Station/CStationProcess.cs:4408–4408](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4408-L4408)
+[Drilling.Common/Station/CStationProcess.cs:4408–4408](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4408-L4408)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19945,7 +19945,7 @@ flowchart TD
 
 ### FieldDeclaration `_retryWaitingForCompleteOff` · L4409–4409
 
-[Drilling.Common/Station/CStationProcess.cs:4409–4409](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4409-L4409)
+[Drilling.Common/Station/CStationProcess.cs:4409–4409](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4409-L4409)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19960,7 +19960,7 @@ flowchart TD
 
 ### FieldDeclaration `_lastRequest` · L4410–4410
 
-[Drilling.Common/Station/CStationProcess.cs:4410–4410](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4410-L4410)
+[Drilling.Common/Station/CStationProcess.cs:4410–4410](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4410-L4410)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19975,7 +19975,7 @@ flowchart TD
 
 ### FieldDeclaration `_lastCompletion` · L4411–4411
 
-[Drilling.Common/Station/CStationProcess.cs:4411–4411](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4411-L4411)
+[Drilling.Common/Station/CStationProcess.cs:4411–4411](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4411-L4411)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19990,7 +19990,7 @@ flowchart TD
 
 ### FieldDeclaration `_lastSignalTrace` · L4412–4412
 
-[Drilling.Common/Station/CStationProcess.cs:4412–4412](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4412-L4412)
+[Drilling.Common/Station/CStationProcess.cs:4412–4412](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4412-L4412)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20005,7 +20005,7 @@ flowchart TD
 
 ### PropertyDeclaration `MonitoringError` · L4413–4413
 
-[Drilling.Common/Station/CStationProcess.cs:4413–4413](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4413-L4413)
+[Drilling.Common/Station/CStationProcess.cs:4413–4413](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4413-L4413)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20020,7 +20020,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_MonitoringError` · L4413–4413
 
-[Drilling.Common/Station/CStationProcess.cs:4413–4413](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4413-L4413)
+[Drilling.Common/Station/CStationProcess.cs:4413–4413](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4413-L4413)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20035,7 +20035,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_MonitoringError` · L4413–4413
 
-[Drilling.Common/Station/CStationProcess.cs:4413–4413](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4413-L4413)
+[Drilling.Common/Station/CStationProcess.cs:4413–4413](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4413-L4413)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20056,7 +20056,7 @@ flowchart TD
 
 ### FieldDeclaration `CountId` · L4415–4415
 
-[Drilling.Common/Station/CStationProcess.cs:4415–4415](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4415-L4415)
+[Drilling.Common/Station/CStationProcess.cs:4415–4415](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4415-L4415)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20077,7 +20077,7 @@ flowchart TD
 
 ### FieldDeclaration `RequestId` · L4416–4416
 
-[Drilling.Common/Station/CStationProcess.cs:4416–4416](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4416-L4416)
+[Drilling.Common/Station/CStationProcess.cs:4416–4416](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4416-L4416)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20098,7 +20098,7 @@ flowchart TD
 
 ### FieldDeclaration `_gate` · L4417–4417
 
-[Drilling.Common/Station/CStationProcess.cs:4417–4417](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4417-L4417)
+[Drilling.Common/Station/CStationProcess.cs:4417–4417](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4417-L4417)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20126,7 +20126,7 @@ flowchart TD
 
 ### MethodDeclaration `Update` · L4420–4465
 
-[Drilling.Common/Station/CStationProcess.cs:4420–4465](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4420-L4465)
+[Drilling.Common/Station/CStationProcess.cs:4420–4465](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4420-L4465)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20147,7 +20147,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4002–4002](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4002-L4002) | .Update | False |
+| [Drilling.Common/Station/CStationProcess.cs:4002–4002](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4002-L4002) | .Update | False |
 
 호출하는 대상과 해석 범위:
 
@@ -20267,7 +20267,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Value` · L4428–4428
 
-[Drilling.Common/Station/CStationProcess.cs:4428–4428](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4428-L4428)
+[Drilling.Common/Station/CStationProcess.cs:4428–4428](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4428-L4428)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20286,8 +20286,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4429–4429](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4429-L4429) | Value | False |
-| [Drilling.Common/Station/CStationProcess.cs:4432–4432](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4432-L4432) | Value | False |
+| [Drilling.Common/Station/CStationProcess.cs:4429–4429](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4429-L4429) | Value | False |
+| [Drilling.Common/Station/CStationProcess.cs:4432–4432](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4432-L4432) | Value | False |
 
 호출하는 대상과 해석 범위:
 
@@ -20307,7 +20307,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Count` · L4429–4429
 
-[Drilling.Common/Station/CStationProcess.cs:4429–4429](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4429-L4429)
+[Drilling.Common/Station/CStationProcess.cs:4429–4429](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4429-L4429)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20326,8 +20326,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4430–4430](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4430-L4430) | Count | False |
-| [Drilling.Common/Station/CStationProcess.cs:4431–4431](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4431-L4431) | Count | False |
+| [Drilling.Common/Station/CStationProcess.cs:4430–4430](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4430-L4430) | Count | False |
+| [Drilling.Common/Station/CStationProcess.cs:4431–4431](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4431-L4431) | Count | False |
 
 호출하는 대상과 해석 범위:
 
@@ -20347,7 +20347,7 @@ flowchart TD
 
 ### MethodDeclaration `PublishIfChanged` · L4467–4518
 
-[Drilling.Common/Station/CStationProcess.cs:4467–4518](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4467-L4518)
+[Drilling.Common/Station/CStationProcess.cs:4467–4518](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4467-L4518)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20368,11 +20368,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4434–4434](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4434-L4434) | PublishIfChanged | False |
-| [Drilling.Common/Station/CStationProcess.cs:4458–4458](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4458-L4458) | PublishIfChanged | False |
-| [Drilling.Common/Station/CStationProcess.cs:4677–4677](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4677-L4677) | PublishIfChanged | False |
-| [Drilling.Common/Station/CStationProcess.cs:4734–4734](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4734-L4734) | PublishIfChanged | False |
-| [Drilling.Common/Station/CStationProcess.cs:4735–4735](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4735-L4735) | PublishIfChanged | False |
+| [Drilling.Common/Station/CStationProcess.cs:4434–4434](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4434-L4434) | PublishIfChanged | False |
+| [Drilling.Common/Station/CStationProcess.cs:4458–4458](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4458-L4458) | PublishIfChanged | False |
+| [Drilling.Common/Station/CStationProcess.cs:4677–4677](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4677-L4677) | PublishIfChanged | False |
+| [Drilling.Common/Station/CStationProcess.cs:4734–4734](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4734-L4734) | PublishIfChanged | False |
+| [Drilling.Common/Station/CStationProcess.cs:4735–4735](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4735-L4735) | PublishIfChanged | False |
 
 호출하는 대상과 해석 범위:
 
@@ -20497,7 +20497,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteLog` · L4520–4537
 
-[Drilling.Common/Station/CStationProcess.cs:4520–4537](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4520-L4537)
+[Drilling.Common/Station/CStationProcess.cs:4520–4537](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4520-L4537)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20516,27 +20516,27 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4433–4433](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4433-L4433) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4438–4438](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4438-L4438) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4457–4457](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4457-L4457) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4473–4473](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4473-L4473) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4479–4479](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4479-L4479) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4489–4489](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4489-L4489) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4499–4499](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4499-L4499) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4510–4510](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4510-L4510) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4515–4515](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4515-L4515) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4591–4591](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4591-L4591) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4666–4666](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4666-L4666) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4682–4682](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4682-L4682) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4708–4708](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4708-L4708) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4727–4727](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4727-L4727) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4729–4729](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4729-L4729) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4731–4731](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4731-L4731) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4748–4748](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4748-L4748) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4762–4762](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4762-L4762) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4767–4767](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4767-L4767) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4780–4780](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4780-L4780) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4818–4818](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4818-L4818) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4433–4433](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4433-L4433) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4438–4438](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4438-L4438) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4457–4457](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4457-L4457) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4473–4473](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4473-L4473) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4479–4479](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4479-L4479) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4489–4489](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4489-L4489) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4499–4499](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4499-L4499) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4510–4510](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4510-L4510) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4515–4515](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4515-L4515) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4591–4591](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4591-L4591) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4666–4666](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4666-L4666) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4682–4682](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4682-L4682) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4708–4708](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4708-L4708) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4727–4727](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4727-L4727) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4729–4729](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4729-L4729) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4731–4731](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4731-L4731) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4748–4748](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4748-L4748) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4762–4762](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4762-L4762) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4767–4767](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4767-L4767) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4780–4780](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4780-L4780) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4818–4818](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4818-L4818) | WriteLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -20575,7 +20575,7 @@ flowchart TD
 
 ### MethodDeclaration `EnsureConnectedRoute` · L4539–4546
 
-[Drilling.Common/Station/CStationProcess.cs:4539–4546](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4539-L4546)
+[Drilling.Common/Station/CStationProcess.cs:4539–4546](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4539-L4546)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20595,10 +20595,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4470–4470](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4470-L4470) | EnsureConnectedRoute | False |
-| [Drilling.Common/Station/CStationProcess.cs:4495–4495](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4495-L4495) | EnsureConnectedRoute | False |
-| [Drilling.Common/Station/CStationProcess.cs:4722–4722](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4722-L4722) | EnsureConnectedRoute | False |
-| [Drilling.Common/Station/CStationProcess.cs:4723–4723](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4723-L4723) | EnsureConnectedRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:4470–4470](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4470-L4470) | EnsureConnectedRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:4495–4495](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4495-L4495) | EnsureConnectedRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:4722–4722](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4722-L4722) | EnsureConnectedRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:4723–4723](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4723-L4723) | EnsureConnectedRoute | False |
 
 호출하는 대상과 해석 범위:
 
@@ -20608,7 +20608,7 @@ flowchart TD
 | 4541 | item.Id.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 | 4543 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 4544 | interfaces.GetInterfaceCommunicationList(EN_EQP_MODULE.Melsec).Any | resolved | bool System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.Any<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>(System.Func<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS, bool>) |
-| 4544 | interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:527 |
+| 4544 | interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:537 |
 | 4545 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -20643,7 +20643,7 @@ flowchart TD
 
 ### MethodDeclaration `Matches` · L4548–4560
 
-[Drilling.Common/Station/CStationProcess.cs:4548–4560](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4548-L4560)
+[Drilling.Common/Station/CStationProcess.cs:4548–4560](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4548-L4560)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20663,13 +20663,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4446–4446](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4446-L4446) | Matches | False |
-| [Drilling.Common/Station/CStationProcess.cs:4454–4454](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4454-L4454) | Matches | False |
-| [Drilling.Common/Station/CStationProcess.cs:4454–4454](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4454-L4454) | Matches | False |
-| [Drilling.Common/Station/CStationProcess.cs:4471–4471](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4471-L4471) | Matches | False |
-| [Drilling.Common/Station/CStationProcess.cs:4497–4497](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4497-L4497) | Matches | False |
-| [Drilling.Common/Station/CStationProcess.cs:4655–4655](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4655-L4655) | Matches | False |
-| [Drilling.Common/Station/CStationProcess.cs:4655–4655](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4655-L4655) | Matches | False |
+| [Drilling.Common/Station/CStationProcess.cs:4446–4446](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4446-L4446) | Matches | False |
+| [Drilling.Common/Station/CStationProcess.cs:4454–4454](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4454-L4454) | Matches | False |
+| [Drilling.Common/Station/CStationProcess.cs:4454–4454](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4454-L4454) | Matches | False |
+| [Drilling.Common/Station/CStationProcess.cs:4471–4471](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4471-L4471) | Matches | False |
+| [Drilling.Common/Station/CStationProcess.cs:4497–4497](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4497-L4497) | Matches | False |
+| [Drilling.Common/Station/CStationProcess.cs:4655–4655](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4655-L4655) | Matches | False |
+| [Drilling.Common/Station/CStationProcess.cs:4655–4655](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4655-L4655) | Matches | False |
 
 호출하는 대상과 해석 범위:
 
@@ -20708,7 +20708,7 @@ flowchart TD
 
 ### MethodDeclaration `StartCompletionMonitoring` · L4564–4600
 
-[Drilling.Common/Station/CStationProcess.cs:4564–4600](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4564-L4600)
+[Drilling.Common/Station/CStationProcess.cs:4564–4600](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4564-L4600)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20727,7 +20727,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3768–3768](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3768-L3768) | .StartCompletionMonitoring | False |
+| [Drilling.Common/Station/CStationProcess.cs:3768–3768](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3768-L3768) | .StartCompletionMonitoring | False |
 
 호출하는 대상과 해석 범위:
 
@@ -20804,7 +20804,7 @@ flowchart TD
 
 ### MethodDeclaration `StopCompletionMonitoring` · L4602–4632
 
-[Drilling.Common/Station/CStationProcess.cs:4602–4632](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4602-L4632)
+[Drilling.Common/Station/CStationProcess.cs:4602–4632](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4602-L4632)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20817,7 +20817,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3769–3769](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3769-L3769) | .StopCompletionMonitoring | False |
+| [Drilling.Common/Station/CStationProcess.cs:3769–3769](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3769-L3769) | .StopCompletionMonitoring | False |
 
 호출하는 대상과 해석 범위:
 
@@ -20872,7 +20872,7 @@ flowchart TD
 
 ### MethodDeclaration `CheckCompletion` · L4635–4785
 
-[Drilling.Common/Station/CStationProcess.cs:4635–4785](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4635-L4785)
+[Drilling.Common/Station/CStationProcess.cs:4635–4785](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4635-L4785)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20898,7 +20898,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4580–4580](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4580-L4580) | CheckCompletion | False |
+| [Drilling.Common/Station/CStationProcess.cs:4580–4580](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4580-L4580) | CheckCompletion | False |
 
 호출하는 대상과 해석 범위:
 
@@ -20907,7 +20907,7 @@ flowchart TD
 | 4638 | _gate.WaitAsync(token).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
 | 4638 | _gate.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.SemaphoreSlim.WaitAsync(System.Threading.CancellationToken) |
 | 4643 | interfaces.Melsec.GetCachedSnapshot | resolved | System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE> Drilling.Common.Interface.CMelsec.GetCachedSnapshot(System.Collections.Generic.IEnumerable<string>, out System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>) · Drilling.Common/Interface/Melsec/CMelsec.cs:2551 |
-| 4644 | interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:527 |
+| 4644 | interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:537 |
 | 4654 | DeferOffline | resolved | bool DeferOffline(string) · Drilling.Common/Station/CStationProcess.cs:4645 |
 | 4654 | DeferOffline | resolved | bool DeferOffline(string) · Drilling.Common/Station/CStationProcess.cs:4645 |
 | 4656 | Signal | resolved | bool? Signal(string) · Drilling.Common/Station/CStationProcess.cs:4655 |
@@ -21161,7 +21161,7 @@ flowchart TD
 
 ### LocalFunctionStatement `DeferOffline` · L4645–4652
 
-[Drilling.Common/Station/CStationProcess.cs:4645–4652](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4645-L4652)
+[Drilling.Common/Station/CStationProcess.cs:4645–4652](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4645-L4652)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21180,10 +21180,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4654–4654](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4654-L4654) | DeferOffline | False |
-| [Drilling.Common/Station/CStationProcess.cs:4654–4654](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4654-L4654) | DeferOffline | False |
-| [Drilling.Common/Station/CStationProcess.cs:4718–4718](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4718-L4718) | DeferOffline | False |
-| [Drilling.Common/Station/CStationProcess.cs:4718–4718](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4718-L4718) | DeferOffline | False |
+| [Drilling.Common/Station/CStationProcess.cs:4654–4654](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4654-L4654) | DeferOffline | False |
+| [Drilling.Common/Station/CStationProcess.cs:4654–4654](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4654-L4654) | DeferOffline | False |
+| [Drilling.Common/Station/CStationProcess.cs:4718–4718](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4718-L4718) | DeferOffline | False |
+| [Drilling.Common/Station/CStationProcess.cs:4718–4718](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4718-L4718) | DeferOffline | False |
 
 호출하는 대상과 해석 범위:
 
@@ -21220,7 +21220,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Signal` · L4655–4655
 
-[Drilling.Common/Station/CStationProcess.cs:4655–4655](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4655-L4655)
+[Drilling.Common/Station/CStationProcess.cs:4655–4655](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4655-L4655)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21239,8 +21239,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4656–4656](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4656-L4656) | Signal | False |
-| [Drilling.Common/Station/CStationProcess.cs:4657–4657](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4657-L4657) | Signal | False |
+| [Drilling.Common/Station/CStationProcess.cs:4656–4656](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4656-L4656) | Signal | False |
+| [Drilling.Common/Station/CStationProcess.cs:4657–4657](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4657-L4657) | Signal | False |
 
 호출하는 대상과 해석 범위:
 
@@ -21266,7 +21266,7 @@ flowchart TD
 
 ### MethodDeclaration `ClearPending` · L4787–4797
 
-[Drilling.Common/Station/CStationProcess.cs:4787–4797](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4787-L4797)
+[Drilling.Common/Station/CStationProcess.cs:4787–4797](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4787-L4797)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21279,8 +21279,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4690–4690](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4690-L4690) | ClearPending | False |
-| [Drilling.Common/Station/CStationProcess.cs:4756–4756](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4756-L4756) | ClearPending | False |
+| [Drilling.Common/Station/CStationProcess.cs:4690–4690](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4690-L4690) | ClearPending | False |
+| [Drilling.Common/Station/CStationProcess.cs:4756–4756](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4756-L4756) | ClearPending | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -21299,7 +21299,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadPolicy` · L4799–4808
 
-[Drilling.Common/Station/CStationProcess.cs:4799–4808](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4799-L4808)
+[Drilling.Common/Station/CStationProcess.cs:4799–4808](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4799-L4808)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21319,7 +21319,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4702–4702](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4702-L4702) | LoadPolicy | False |
+| [Drilling.Common/Station/CStationProcess.cs:4702–4702](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4702-L4702) | LoadPolicy | False |
 
 호출하는 대상과 해석 범위:
 
@@ -21358,7 +21358,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Value` · L4804–4804
 
-[Drilling.Common/Station/CStationProcess.cs:4804–4804](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4804-L4804)
+[Drilling.Common/Station/CStationProcess.cs:4804–4804](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4804-L4804)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21377,8 +21377,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4806–4806](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4806-L4806) | Value | False |
-| [Drilling.Common/Station/CStationProcess.cs:4807–4807](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4807-L4807) | Value | False |
+| [Drilling.Common/Station/CStationProcess.cs:4806–4806](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4806-L4806) | Value | False |
+| [Drilling.Common/Station/CStationProcess.cs:4807–4807](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4807-L4807) | Value | False |
 
 호출하는 대상과 해석 범위:
 
@@ -21398,7 +21398,7 @@ flowchart TD
 
 ### MethodDeclaration `NotifyRetryExhausted` · L4810–4820
 
-[Drilling.Common/Station/CStationProcess.cs:4810–4820](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4810-L4820)
+[Drilling.Common/Station/CStationProcess.cs:4810–4820](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4810-L4820)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21417,7 +21417,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4763–4763](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4763-L4763) | NotifyRetryExhausted | False |
+| [Drilling.Common/Station/CStationProcess.cs:4763–4763](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4763-L4763) | NotifyRetryExhausted | False |
 
 호출하는 대상과 해석 범위:
 
@@ -21450,7 +21450,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHandoverCount` · L4822–4844
 
-[Drilling.Common/Station/CStationProcess.cs:4822–4844](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4822-L4844)
+[Drilling.Common/Station/CStationProcess.cs:4822–4844](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4822-L4844)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21470,7 +21470,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4728–4728](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4728-L4728) | ReadHandoverCount | False |
+| [Drilling.Common/Station/CStationProcess.cs:4728–4728](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4728-L4728) | ReadHandoverCount | False |
 
 호출하는 대상과 해석 범위:
 
@@ -21480,7 +21480,7 @@ flowchart TD
 | 4824 | row.Id.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 | 4826 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 4827 | interfaces.GetInterfaceCommunicationList(EN_EQP_MODULE.Melsec).Any | resolved | bool System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.Any<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>(System.Func<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS, bool>) |
-| 4827 | interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:527 |
+| 4827 | interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:537 |
 | 4828 | new IOException | resolved | System.IO.IOException.IOException(string?) |
 | 4829 | CancellationTokenSource.CreateLinkedTokenSource | resolved | System.Threading.CancellationTokenSource System.Threading.CancellationTokenSource.CreateLinkedTokenSource(System.Threading.CancellationToken) |
 | 4830 | limit.CancelAfter | resolved | void System.Threading.CancellationTokenSource.CancelAfter(System.TimeSpan) |
@@ -21555,7 +21555,7 @@ flowchart TD
 
 ### FieldDeclaration `SpeedId` · L4851–4851
 
-[Drilling.Common/Station/CStationProcess.cs:4851–4851](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4851-L4851)
+[Drilling.Common/Station/CStationProcess.cs:4851–4851](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4851-L4851)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21576,7 +21576,7 @@ flowchart TD
 
 ### FieldDeclaration `MachiningCompleteId` · L4852–4852
 
-[Drilling.Common/Station/CStationProcess.cs:4852–4852](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4852-L4852)
+[Drilling.Common/Station/CStationProcess.cs:4852–4852](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4852-L4852)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21597,7 +21597,7 @@ flowchart TD
 
 ### MethodDeclaration `PrepareDoReady` · L4853–4858
 
-[Drilling.Common/Station/CStationProcess.cs:4853–4858](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4853-L4858)
+[Drilling.Common/Station/CStationProcess.cs:4853–4858](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4853-L4858)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21617,7 +21617,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4049–4049](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4049-L4049) | StageProcessData().PrepareDoReady | False |
+| [Drilling.Common/Station/CStationProcess.cs:4049–4049](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4049-L4049) | StageProcessData().PrepareDoReady | False |
 
 호출하는 대상과 해석 범위:
 
@@ -21645,7 +21645,7 @@ flowchart TD
 
 ### MethodDeclaration `PublishSpeed` · L4860–4864
 
-[Drilling.Common/Station/CStationProcess.cs:4860–4864](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4860-L4864)
+[Drilling.Common/Station/CStationProcess.cs:4860–4864](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4860-L4864)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21665,9 +21665,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3995–3995](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3995-L3995) | StageProcessData().PublishSpeed | False |
-| [Drilling.Common/Station/CStationProcess.cs:4015–4015](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4015-L4015) | StageProcessData().PublishSpeed | False |
-| [Drilling.Common/Station/CStationProcess.cs:4857–4857](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4857-L4857) | PublishSpeed | False |
+| [Drilling.Common/Station/CStationProcess.cs:3995–3995](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3995-L3995) | StageProcessData().PublishSpeed | False |
+| [Drilling.Common/Station/CStationProcess.cs:4015–4015](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4015-L4015) | StageProcessData().PublishSpeed | False |
+| [Drilling.Common/Station/CStationProcess.cs:4857–4857](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4857-L4857) | PublishSpeed | False |
 
 호출하는 대상과 해석 범위:
 
@@ -21688,7 +21688,7 @@ flowchart TD
 
 ### MethodDeclaration `PublishMachiningComplete` · L4866–4866
 
-[Drilling.Common/Station/CStationProcess.cs:4866–4866](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4866-L4866)
+[Drilling.Common/Station/CStationProcess.cs:4866–4866](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4866-L4866)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21707,7 +21707,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3854–3854](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3854-L3854) | StageProcessData().PublishMachiningComplete | False |
+| [Drilling.Common/Station/CStationProcess.cs:3854–3854](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3854-L3854) | StageProcessData().PublishMachiningComplete | False |
 
 호출하는 대상과 해석 범위:
 
@@ -21725,7 +21725,7 @@ flowchart TD
 
 ### MethodDeclaration `ResetMachiningComplete` · L4867–4867
 
-[Drilling.Common/Station/CStationProcess.cs:4867–4867](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4867-L4867)
+[Drilling.Common/Station/CStationProcess.cs:4867–4867](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4867-L4867)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21744,7 +21744,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:3936–3936](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3936-L3936) | StageProcessData().ResetMachiningComplete | False |
+| [Drilling.Common/Station/CStationProcess.cs:3936–3936](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3936-L3936) | StageProcessData().ResetMachiningComplete | False |
 
 호출하는 대상과 해석 범위:
 
@@ -21762,7 +21762,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateSpeed` · L4868–4872
 
-[Drilling.Common/Station/CStationProcess.cs:4868–4872](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4868-L4872)
+[Drilling.Common/Station/CStationProcess.cs:4868–4872](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4868-L4872)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21781,8 +21781,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4855–4855](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4855-L4855) | ValidateSpeed | False |
-| [Drilling.Common/Station/CStationProcess.cs:4862–4862](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4862-L4862) | ValidateSpeed | False |
+| [Drilling.Common/Station/CStationProcess.cs:4855–4855](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4855-L4855) | ValidateSpeed | False |
+| [Drilling.Common/Station/CStationProcess.cs:4862–4862](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4862-L4862) | ValidateSpeed | False |
 
 호출하는 대상과 해석 범위:
 
@@ -21813,7 +21813,7 @@ flowchart TD
 
 ### MethodDeclaration `Publish` · L4874–4937
 
-[Drilling.Common/Station/CStationProcess.cs:4874–4937](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4874-L4937)
+[Drilling.Common/Station/CStationProcess.cs:4874–4937](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4874-L4937)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21836,10 +21836,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4856–4856](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4856-L4856) | Publish | False |
-| [Drilling.Common/Station/CStationProcess.cs:4863–4863](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4863-L4863) | Publish | False |
-| [Drilling.Common/Station/CStationProcess.cs:4866–4866](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4866-L4866) | Publish | False |
-| [Drilling.Common/Station/CStationProcess.cs:4867–4867](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4867-L4867) | Publish | False |
+| [Drilling.Common/Station/CStationProcess.cs:4856–4856](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4856-L4856) | Publish | False |
+| [Drilling.Common/Station/CStationProcess.cs:4863–4863](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4863-L4863) | Publish | False |
+| [Drilling.Common/Station/CStationProcess.cs:4866–4866](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4866-L4866) | Publish | False |
+| [Drilling.Common/Station/CStationProcess.cs:4867–4867](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4867-L4867) | Publish | False |
 
 호출하는 대상과 해석 범위:
 
@@ -21971,7 +21971,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Route` · L4928–4936
 
-[Drilling.Common/Station/CStationProcess.cs:4928–4936](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4928-L4936)
+[Drilling.Common/Station/CStationProcess.cs:4928–4936](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4928-L4936)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21990,8 +21990,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4878–4878](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4878-L4878) | Route | False |
-| [Drilling.Common/Station/CStationProcess.cs:4906–4906](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4906-L4906) | Route | False |
+| [Drilling.Common/Station/CStationProcess.cs:4878–4878](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4878-L4878) | Route | False |
+| [Drilling.Common/Station/CStationProcess.cs:4906–4906](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4906-L4906) | Route | False |
 
 호출하는 대상과 해석 범위:
 
@@ -22001,7 +22001,7 @@ flowchart TD
 | 4930 | item.Id.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 | 4932 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 4933 | interfaces.GetInterfaceCommunicationList(EN_EQP_MODULE.Melsec).Any | resolved | bool System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.Any<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>(System.Func<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS, bool>) |
-| 4933 | interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:527 |
+| 4933 | interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:537 |
 | 4934 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -22037,7 +22037,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteLog` · L4939–4955
 
-[Drilling.Common/Station/CStationProcess.cs:4939–4955](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4939-L4955)
+[Drilling.Common/Station/CStationProcess.cs:4939–4955](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4939-L4955)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22056,12 +22056,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4882–4882](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4882-L4882) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4887–4887](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4887-L4887) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4901–4901](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4901-L4901) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4910–4910](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4910-L4910) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4919–4919](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4919-L4919) | WriteLog | False |
-| [Drilling.Common/Station/CStationProcess.cs:4924–4924](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4924-L4924) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4882–4882](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4882-L4882) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4887–4887](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4887-L4887) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4901–4901](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4901-L4901) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4910–4910](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4910-L4910) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4919–4919](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4919-L4919) | WriteLog | False |
+| [Drilling.Common/Station/CStationProcess.cs:4924–4924](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4924-L4924) | WriteLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -22100,7 +22100,7 @@ flowchart TD
 
 ### MethodDeclaration `Matches` · L4957–4969
 
-[Drilling.Common/Station/CStationProcess.cs:4957–4969](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4957-L4969)
+[Drilling.Common/Station/CStationProcess.cs:4957–4969](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4957-L4969)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22121,8 +22121,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4880–4880](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4880-L4880) | Matches | False |
-| [Drilling.Common/Station/CStationProcess.cs:4908–4908](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4908-L4908) | Matches | False |
+| [Drilling.Common/Station/CStationProcess.cs:4880–4880](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4880-L4880) | Matches | False |
+| [Drilling.Common/Station/CStationProcess.cs:4908–4908](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4908-L4908) | Matches | False |
 
 호출하는 대상과 해석 범위:
 
@@ -22161,7 +22161,7 @@ flowchart TD
 
 ### FieldDeclaration `ToleranceValueMm` · L4976–4976
 
-[Drilling.Common/Station/CStationProcess.cs:4976–4976](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4976-L4976)
+[Drilling.Common/Station/CStationProcess.cs:4976–4976](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4976-L4976)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22182,7 +22182,7 @@ flowchart TD
 
 ### FieldDeclaration `ToleranceMm` · L4977–4977
 
-[Drilling.Common/Station/CStationProcess.cs:4977–4977](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4977-L4977)
+[Drilling.Common/Station/CStationProcess.cs:4977–4977](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4977-L4977)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22203,7 +22203,7 @@ flowchart TD
 
 ### FieldDeclaration `PositionId` · L4978–4978
 
-[Drilling.Common/Station/CStationProcess.cs:4978–4978](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4978-L4978)
+[Drilling.Common/Station/CStationProcess.cs:4978–4978](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4978-L4978)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22224,7 +22224,7 @@ flowchart TD
 
 ### FieldDeclaration `BusyId` · L4979–4979
 
-[Drilling.Common/Station/CStationProcess.cs:4979–4979](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4979-L4979)
+[Drilling.Common/Station/CStationProcess.cs:4979–4979](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4979-L4979)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22245,7 +22245,7 @@ flowchart TD
 
 ### MethodDeclaration `Evaluate` · L4980–5017
 
-[Drilling.Common/Station/CStationProcess.cs:4980–5017](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4980-L5017)
+[Drilling.Common/Station/CStationProcess.cs:4980–5017](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4980-L5017)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22258,7 +22258,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4012–4012](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4012-L4012) | check.Evaluate | False |
+| [Drilling.Common/Station/CStationProcess.cs:4012–4012](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4012-L4012) | check.Evaluate | False |
 
 호출하는 대상과 해석 범위:
 
@@ -22269,7 +22269,7 @@ flowchart TD
 | 4983 | row.Id.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 | 4984 | map.FirstOrDefault | resolved | Drilling.Common.Interface.ST_MELSEC_MAP_DATA? System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>.FirstOrDefault<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>(System.Func<Drilling.Common.Interface.ST_MELSEC_MAP_DATA, bool>) |
 | 4984 | row.Id.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
-| 4985 | interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:527 |
+| 4985 | interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:537 |
 | 4989 | map.FirstOrDefault | resolved | Drilling.Common.Interface.ST_MELSEC_MAP_DATA? System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>.FirstOrDefault<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>(System.Func<Drilling.Common.Interface.ST_MELSEC_MAP_DATA, bool>) |
 | 4989 | row.Id.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 | 4990 | devices.Any | resolved | bool System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.Any<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>(System.Func<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS, bool>) |
@@ -22395,7 +22395,7 @@ flowchart TD
 
 ### MethodDeclaration `IsInputRoute` · L5019–5019
 
-[Drilling.Common/Station/CStationProcess.cs:5019–5019](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5019-L5019)
+[Drilling.Common/Station/CStationProcess.cs:5019–5019](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5019-L5019)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22414,9 +22414,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4994–4994](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4994-L4994) | IsInputRoute | False |
-| [Drilling.Common/Station/CStationProcess.cs:4994–4994](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4994-L4994) | IsInputRoute | False |
-| [Drilling.Common/Station/CStationProcess.cs:5023–5023](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5023-L5023) | IsInputRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:4994–4994](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4994-L4994) | IsInputRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:4994–4994](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4994-L4994) | IsInputRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:5023–5023](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5023-L5023) | IsInputRoute | False |
 
 호출하는 대상과 해석 범위:
 
@@ -22438,7 +22438,7 @@ flowchart TD
 
 ### MethodDeclaration `TryNumber` · L5020–5039
 
-[Drilling.Common/Station/CStationProcess.cs:5020–5039](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5020-L5039)
+[Drilling.Common/Station/CStationProcess.cs:5020–5039](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5020-L5039)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22459,8 +22459,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5009–5009](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5009-L5009) | TryNumber | False |
-| [Drilling.Common/Station/CStationProcess.cs:5009–5009](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5009-L5009) | TryNumber | False |
+| [Drilling.Common/Station/CStationProcess.cs:5009–5009](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5009-L5009) | TryNumber | False |
+| [Drilling.Common/Station/CStationProcess.cs:5009–5009](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5009-L5009) | TryNumber | False |
 
 호출하는 대상과 해석 범위:
 
@@ -22510,7 +22510,7 @@ flowchart TD
 
 ### PropertyDeclaration `Scenario` · L5044–5044
 
-[Drilling.Common/Station/CStationProcess.cs:5044–5044](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5044-L5044)
+[Drilling.Common/Station/CStationProcess.cs:5044–5044](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5044-L5044)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22525,7 +22525,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Scenario` · L5044–5044
 
-[Drilling.Common/Station/CStationProcess.cs:5044–5044](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5044-L5044)
+[Drilling.Common/Station/CStationProcess.cs:5044–5044](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5044-L5044)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22540,7 +22540,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_Scenario` · L5044–5044
 
-[Drilling.Common/Station/CStationProcess.cs:5044–5044](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5044-L5044)
+[Drilling.Common/Station/CStationProcess.cs:5044–5044](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5044-L5044)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22561,7 +22561,7 @@ flowchart TD
 
 ### PropertyDeclaration `CycleId` · L5045–5045
 
-[Drilling.Common/Station/CStationProcess.cs:5045–5045](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5045-L5045)
+[Drilling.Common/Station/CStationProcess.cs:5045–5045](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5045-L5045)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22576,7 +22576,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CycleId` · L5045–5045
 
-[Drilling.Common/Station/CStationProcess.cs:5045–5045](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5045-L5045)
+[Drilling.Common/Station/CStationProcess.cs:5045–5045](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5045-L5045)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22591,7 +22591,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_CycleId` · L5045–5045
 
-[Drilling.Common/Station/CStationProcess.cs:5045–5045](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5045-L5045)
+[Drilling.Common/Station/CStationProcess.cs:5045–5045](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5045-L5045)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22612,7 +22612,7 @@ flowchart TD
 
 ### PropertyDeclaration `ConnectedSignalIds` · L5049–5049
 
-[Drilling.Common/Station/CStationProcess.cs:5049–5049](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5049-L5049)
+[Drilling.Common/Station/CStationProcess.cs:5049–5049](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5049-L5049)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22627,7 +22627,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ConnectedSignalIds` · L5049–5049
 
-[Drilling.Common/Station/CStationProcess.cs:5049–5049](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5049-L5049)
+[Drilling.Common/Station/CStationProcess.cs:5049–5049](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5049-L5049)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22642,7 +22642,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ConnectedSignalIds` · L5049–5049
 
-[Drilling.Common/Station/CStationProcess.cs:5049–5049](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5049-L5049)
+[Drilling.Common/Station/CStationProcess.cs:5049–5049](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5049-L5049)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22663,7 +22663,7 @@ flowchart TD
 
 ### FieldDeclaration `StgAble` · L5069–5069
 
-[Drilling.Common/Station/CStationProcess.cs:5069–5069](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5069-L5069)
+[Drilling.Common/Station/CStationProcess.cs:5069–5069](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5069-L5069)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22684,7 +22684,7 @@ flowchart TD
 
 ### FieldDeclaration `StgStart` · L5070–5070
 
-[Drilling.Common/Station/CStationProcess.cs:5070–5070](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5070-L5070)
+[Drilling.Common/Station/CStationProcess.cs:5070–5070](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5070-L5070)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22705,7 +22705,7 @@ flowchart TD
 
 ### FieldDeclaration `StgComplete` · L5071–5071
 
-[Drilling.Common/Station/CStationProcess.cs:5071–5071](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5071-L5071)
+[Drilling.Common/Station/CStationProcess.cs:5071–5071](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5071-L5071)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22726,7 +22726,7 @@ flowchart TD
 
 ### FieldDeclaration `PrcAble` · L5072–5072
 
-[Drilling.Common/Station/CStationProcess.cs:5072–5072](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5072-L5072)
+[Drilling.Common/Station/CStationProcess.cs:5072–5072](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5072-L5072)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22747,7 +22747,7 @@ flowchart TD
 
 ### FieldDeclaration `PrcStart` · L5073–5073
 
-[Drilling.Common/Station/CStationProcess.cs:5073–5073](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5073-L5073)
+[Drilling.Common/Station/CStationProcess.cs:5073–5073](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5073-L5073)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22768,7 +22768,7 @@ flowchart TD
 
 ### FieldDeclaration `PrcComplete` · L5074–5074
 
-[Drilling.Common/Station/CStationProcess.cs:5074–5074](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5074-L5074)
+[Drilling.Common/Station/CStationProcess.cs:5074–5074](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5074-L5074)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22789,7 +22789,7 @@ flowchart TD
 
 ### FieldDeclaration `StgProcessAble` · L5075–5075
 
-[Drilling.Common/Station/CStationProcess.cs:5075–5075](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5075-L5075)
+[Drilling.Common/Station/CStationProcess.cs:5075–5075](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5075-L5075)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22810,7 +22810,7 @@ flowchart TD
 
 ### FieldDeclaration `StgDistortionAble` · L5076–5076
 
-[Drilling.Common/Station/CStationProcess.cs:5076–5076](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5076-L5076)
+[Drilling.Common/Station/CStationProcess.cs:5076–5076](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5076-L5076)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22831,7 +22831,7 @@ flowchart TD
 
 ### FieldDeclaration `StgDistortionComplete` · L5077–5077
 
-[Drilling.Common/Station/CStationProcess.cs:5077–5077](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5077-L5077)
+[Drilling.Common/Station/CStationProcess.cs:5077–5077](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5077-L5077)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22852,7 +22852,7 @@ flowchart TD
 
 ### FieldDeclaration `PrcDistortionAble` · L5078–5078
 
-[Drilling.Common/Station/CStationProcess.cs:5078–5078](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5078-L5078)
+[Drilling.Common/Station/CStationProcess.cs:5078–5078](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5078-L5078)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22873,7 +22873,7 @@ flowchart TD
 
 ### FieldDeclaration `PrcDistortionComplete` · L5079–5079
 
-[Drilling.Common/Station/CStationProcess.cs:5079–5079](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5079-L5079)
+[Drilling.Common/Station/CStationProcess.cs:5079–5079](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5079-L5079)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22894,7 +22894,7 @@ flowchart TD
 
 ### FieldDeclaration `DistortionOutputs` · L5080–5080
 
-[Drilling.Common/Station/CStationProcess.cs:5080–5080](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5080-L5080)
+[Drilling.Common/Station/CStationProcess.cs:5080–5080](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5080-L5080)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22915,7 +22915,7 @@ flowchart TD
 
 ### FieldDeclaration `DistortionActionIds` · L5081–5081
 
-[Drilling.Common/Station/CStationProcess.cs:5081–5081](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5081-L5081)
+[Drilling.Common/Station/CStationProcess.cs:5081–5081](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5081-L5081)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22936,7 +22936,7 @@ flowchart TD
 
 ### FieldDeclaration `_sync` · L5082–5082
 
-[Drilling.Common/Station/CStationProcess.cs:5082–5082](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5082-L5082)
+[Drilling.Common/Station/CStationProcess.cs:5082–5082](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5082-L5082)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22964,7 +22964,7 @@ flowchart TD
 
 ### FieldDeclaration `_stop` · L5083–5083
 
-[Drilling.Common/Station/CStationProcess.cs:5083–5083](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5083-L5083)
+[Drilling.Common/Station/CStationProcess.cs:5083–5083](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5083-L5083)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22979,7 +22979,7 @@ flowchart TD
 
 ### FieldDeclaration `_worker` · L5084–5084
 
-[Drilling.Common/Station/CStationProcess.cs:5084–5084](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5084-L5084)
+[Drilling.Common/Station/CStationProcess.cs:5084–5084](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5084-L5084)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -22994,7 +22994,7 @@ flowchart TD
 
 ### FieldDeclaration `_cleanupFailed` · L5085–5085
 
-[Drilling.Common/Station/CStationProcess.cs:5085–5085](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5085-L5085)
+[Drilling.Common/Station/CStationProcess.cs:5085–5085](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5085-L5085)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23009,7 +23009,7 @@ flowchart TD
 
 ### FieldDeclaration `_cleanupTasks` · L5086–5086
 
-[Drilling.Common/Station/CStationProcess.cs:5086–5086](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5086-L5086)
+[Drilling.Common/Station/CStationProcess.cs:5086–5086](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5086-L5086)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23024,7 +23024,7 @@ flowchart TD
 
 ### FieldDeclaration `_cleanupOutputs` · L5087–5087
 
-[Drilling.Common/Station/CStationProcess.cs:5087–5087](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5087-L5087)
+[Drilling.Common/Station/CStationProcess.cs:5087–5087](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5087-L5087)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23039,7 +23039,7 @@ flowchart TD
 
 ### FieldDeclaration `_tasksIssued` · L5088–5088
 
-[Drilling.Common/Station/CStationProcess.cs:5088–5088](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5088-L5088)
+[Drilling.Common/Station/CStationProcess.cs:5088–5088](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5088-L5088)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23054,7 +23054,7 @@ flowchart TD
 
 ### FieldDeclaration `_loadLatestScripts` · L5089–5089
 
-[Drilling.Common/Station/CStationProcess.cs:5089–5089](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5089-L5089)
+[Drilling.Common/Station/CStationProcess.cs:5089–5089](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5089-L5089)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23069,7 +23069,7 @@ flowchart TD
 
 ### FieldDeclaration `_distortionActions` · L5090–5090
 
-[Drilling.Common/Station/CStationProcess.cs:5090–5090](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5090-L5090)
+[Drilling.Common/Station/CStationProcess.cs:5090–5090](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5090-L5090)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23084,7 +23084,7 @@ flowchart TD
 
 ### FieldDeclaration `_distortionOutputsOwned` · L5091–5091
 
-[Drilling.Common/Station/CStationProcess.cs:5091–5091](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5091-L5091)
+[Drilling.Common/Station/CStationProcess.cs:5091–5091](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5091-L5091)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23099,7 +23099,7 @@ flowchart TD
 
 ### FieldDeclaration `_distortionNeedsDoReady` · L5091–5091
 
-[Drilling.Common/Station/CStationProcess.cs:5091–5091](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5091-L5091)
+[Drilling.Common/Station/CStationProcess.cs:5091–5091](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5091-L5091)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23114,7 +23114,7 @@ flowchart TD
 
 ### PropertyDeclaration `DistortionSnapshot` · L5092–5092
 
-[Drilling.Common/Station/CStationProcess.cs:5092–5092](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5092-L5092)
+[Drilling.Common/Station/CStationProcess.cs:5092–5092](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5092-L5092)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23141,7 +23141,7 @@ flowchart TD
 
 ### PropertyDeclaration `DistortionGlassId` · L5093–5093
 
-[Drilling.Common/Station/CStationProcess.cs:5093–5093](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5093-L5093)
+[Drilling.Common/Station/CStationProcess.cs:5093–5093](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5093-L5093)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23168,7 +23168,7 @@ flowchart TD
 
 ### PropertyDeclaration `NeedsCleanup` · L5094–5094
 
-[Drilling.Common/Station/CStationProcess.cs:5094–5094](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5094-L5094)
+[Drilling.Common/Station/CStationProcess.cs:5094–5094](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5094-L5094)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23195,7 +23195,7 @@ flowchart TD
 
 ### EventFieldDeclaration `Failed` · L5095–5095
 
-[Drilling.Common/Station/CStationProcess.cs:5095–5095](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5095-L5095)
+[Drilling.Common/Station/CStationProcess.cs:5095–5095](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5095-L5095)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23210,7 +23210,7 @@ flowchart TD
 
 ### FieldDeclaration `_scenario` · L5096–5096
 
-[Drilling.Common/Station/CStationProcess.cs:5096–5096](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5096-L5096)
+[Drilling.Common/Station/CStationProcess.cs:5096–5096](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5096-L5096)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23231,7 +23231,7 @@ flowchart TD
 
 ### MethodDeclaration `ReportFailure` · L5097–5097
 
-[Drilling.Common/Station/CStationProcess.cs:5097–5097](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5097-L5097)
+[Drilling.Common/Station/CStationProcess.cs:5097–5097](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5097-L5097)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23250,10 +23250,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5371–5371](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5371-L5371) | ReportFailure | False |
-| [Drilling.Common/Station/CStationProcess.cs:5397–5397](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5397-L5397) | ReportFailure | False |
-| [Drilling.Common/Station/CStationProcess.cs:5412–5412](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5412-L5412) | ReportFailure | False |
-| [Drilling.Common/Station/CStationProcess.cs:5432–5432](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5432-L5432) | ReportFailure | False |
+| [Drilling.Common/Station/CStationProcess.cs:5371–5371](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5371-L5371) | ReportFailure | False |
+| [Drilling.Common/Station/CStationProcess.cs:5397–5397](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5397-L5397) | ReportFailure | False |
+| [Drilling.Common/Station/CStationProcess.cs:5412–5412](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5412-L5412) | ReportFailure | False |
+| [Drilling.Common/Station/CStationProcess.cs:5432–5432](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5432-L5432) | ReportFailure | False |
 
 호출하는 대상과 해석 범위:
 
@@ -23271,7 +23271,7 @@ flowchart TD
 
 ### FieldDeclaration `_status` · L5099–5099
 
-[Drilling.Common/Station/CStationProcess.cs:5099–5099](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5099-L5099)
+[Drilling.Common/Station/CStationProcess.cs:5099–5099](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5099-L5099)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23299,7 +23299,7 @@ flowchart TD
 
 ### PropertyDeclaration `Status` · L5100–5100
 
-[Drilling.Common/Station/CStationProcess.cs:5100–5100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5100-L5100)
+[Drilling.Common/Station/CStationProcess.cs:5100–5100](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5100-L5100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23326,7 +23326,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsRunning` · L5102–5109
 
-[Drilling.Common/Station/CStationProcess.cs:5102–5109](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5102-L5109)
+[Drilling.Common/Station/CStationProcess.cs:5102–5109](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5102-L5109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23341,7 +23341,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsRunning` · L5104–5108
 
-[Drilling.Common/Station/CStationProcess.cs:5104–5108](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5104-L5108)
+[Drilling.Common/Station/CStationProcess.cs:5104–5108](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5104-L5108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23372,7 +23372,7 @@ flowchart TD
 
 ### MethodDeclaration `Start` · L5111–5148
 
-[Drilling.Common/Station/CStationProcess.cs:5111–5148](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5111-L5148)
+[Drilling.Common/Station/CStationProcess.cs:5111–5148](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5111-L5148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23398,7 +23398,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4037–4081](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4037-L4081) | StageRequests.Start | False |
+| [Drilling.Common/Station/CStationProcess.cs:4037–4081](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4037-L4081) | StageRequests.Start | False |
 
 호출하는 대상과 해석 범위:
 
@@ -23470,7 +23470,7 @@ flowchart TD
 
 ### MethodDeclaration `StopAsync` · L5150–5174
 
-[Drilling.Common/Station/CStationProcess.cs:5150–5174](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5150-L5174)
+[Drilling.Common/Station/CStationProcess.cs:5150–5174](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5150-L5174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23483,11 +23483,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CManager.cs#L274-L274) | _stationManager.StageRequests.StopAsync | False |
-| [Drilling.Common/Station/CStationProcess.cs:3918–3918](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L3918-L3918) | StageRequests.StopAsync | False |
-| [Drilling.UI/CRootView.cs:734–734](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CRootView.cs#L734-L734) | _stationManager.StageRequests.StopAsync | False |
-| [Drilling.UI/CRootView.cs:2113–2113](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CRootView.cs#L2113-L2113) | _stationManager.StageRequests.StopAsync | False |
-| [Drilling.UI/CRootView.cs:3111–3111](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/CRootView.cs#L3111-L3111) | _stationManager.StageRequests.StopAsync | False |
+| [Drilling.Common/Managers/CManager.cs:276–276](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CManager.cs#L276-L276) | _stationManager.StageRequests.StopAsync | False |
+| [Drilling.Common/Station/CStationProcess.cs:3918–3918](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L3918-L3918) | StageRequests.StopAsync | False |
+| [Drilling.UI/CRootView.cs:734–734](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CRootView.cs#L734-L734) | _stationManager.StageRequests.StopAsync | False |
+| [Drilling.UI/CRootView.cs:2113–2113](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CRootView.cs#L2113-L2113) | _stationManager.StageRequests.StopAsync | False |
+| [Drilling.UI/CRootView.cs:3041–3041](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/CRootView.cs#L3041-L3041) | _stationManager.StageRequests.StopAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -23548,7 +23548,7 @@ flowchart TD
 
 ### MethodDeclaration `Run` · L5176–5379
 
-[Drilling.Common/Station/CStationProcess.cs:5176–5379](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5176-L5379)
+[Drilling.Common/Station/CStationProcess.cs:5176–5379](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5176-L5379)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23571,7 +23571,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5146–5146](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5146-L5146) | Run | False |
+| [Drilling.Common/Station/CStationProcess.cs:5146–5146](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5146-L5146) | Run | False |
 
 호출하는 대상과 해석 범위:
 
@@ -23954,7 +23954,7 @@ flowchart TD
 
 ### MethodDeclaration `Cleanup` · L5381–5441
 
-[Drilling.Common/Station/CStationProcess.cs:5381–5441](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5381-L5441)
+[Drilling.Common/Station/CStationProcess.cs:5381–5441](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5381-L5441)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -23974,8 +23974,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5158–5158](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5158-L5158) | Cleanup | False |
-| [Drilling.Common/Station/CStationProcess.cs:5375–5375](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5375-L5375) | Cleanup | False |
+| [Drilling.Common/Station/CStationProcess.cs:5158–5158](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5158-L5158) | Cleanup | False |
+| [Drilling.Common/Station/CStationProcess.cs:5375–5375](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5375-L5375) | Cleanup | False |
 
 호출하는 대상과 해석 범위:
 
@@ -24114,7 +24114,7 @@ flowchart TD
 
 ### MethodDeclaration `Action` · L5443–5475
 
-[Drilling.Common/Station/CStationProcess.cs:5443–5475](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5443-L5475)
+[Drilling.Common/Station/CStationProcess.cs:5443–5475](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5443-L5475)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -24137,33 +24137,33 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5270–5270](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5270-L5270) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5272–5272](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5272-L5272) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5291–5291](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5291-L5291) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5293–5293](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5293-L5293) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5299–5327](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5299-L5327) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5682–5682](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5682-L5682) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5686–5686](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5686-L5686) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5690–5690](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5690-L5690) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5694–5694](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5694-L5694) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5730–5743](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5730-L5743) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5747–5747](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5747-L5747) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5755–5781](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5755-L5781) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5808–5808](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5808-L5808) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5815–5815](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5815-L5815) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5817–5817](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5817-L5817) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5819–5819](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5819-L5819) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5823–5830](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5823-L5830) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5850–5850](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5850-L5850) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5853–5853](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5853-L5853) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5854–5854](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5854-L5854) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5858–5864](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5858-L5864) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5883–5883](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5883-L5883) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5889–5889](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5889-L5889) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5891–5891](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5891-L5891) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5899–5918](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5899-L5918) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5927–5927](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5927-L5927) | Action | False |
-| [Drilling.Common/Station/CStationProcess.cs:5935–5941](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5935-L5941) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5270–5270](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5270-L5270) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5272–5272](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5272-L5272) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5291–5291](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5291-L5291) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5293–5293](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5293-L5293) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5299–5327](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5299-L5327) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5682–5682](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5682-L5682) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5686–5686](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5686-L5686) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5690–5690](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5690-L5690) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5694–5694](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5694-L5694) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5730–5743](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5730-L5743) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5747–5747](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5747-L5747) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5755–5781](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5755-L5781) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5808–5808](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5808-L5808) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5815–5815](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5815-L5815) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5817–5817](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5817-L5817) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5819–5819](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5819-L5819) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5823–5830](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5823-L5830) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5850–5850](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5850-L5850) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5853–5853](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5853-L5853) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5854–5854](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5854-L5854) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5858–5864](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5858-L5864) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5883–5883](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5883-L5883) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5889–5889](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5889-L5889) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5891–5891](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5891-L5891) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5899–5918](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5899-L5918) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5927–5927](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5927-L5927) | Action | False |
+| [Drilling.Common/Station/CStationProcess.cs:5935–5941](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5935-L5941) | Action | False |
 
 호출하는 대상과 해석 범위:
 
@@ -24253,7 +24253,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteConfirmed` · L5477–5496
 
-[Drilling.Common/Station/CStationProcess.cs:5477–5496](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5477-L5496)
+[Drilling.Common/Station/CStationProcess.cs:5477–5496](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5477-L5496)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -24274,28 +24274,28 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5217–5217](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5217-L5217) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5286–5286](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5286-L5286) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5289–5289](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5289-L5289) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5295–5295](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5295-L5295) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5311–5311](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5311-L5311) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5714–5714](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5714-L5714) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5718–5718](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5718-L5718) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5723–5723](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5723-L5723) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5751–5751](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5751-L5751) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5760–5760](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5760-L5760) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5805–5805](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5805-L5805) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5811–5811](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5811-L5811) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5821–5821](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5821-L5821) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5828–5828](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5828-L5828) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5848–5848](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5848-L5848) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5851–5851](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5851-L5851) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5855–5855](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5855-L5855) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5860–5860](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5860-L5860) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5884–5884](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5884-L5884) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5887–5887](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5887-L5887) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5894–5894](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5894-L5894) | WriteConfirmed | False |
-| [Drilling.Common/Station/CStationProcess.cs:5904–5904](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5904-L5904) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5217–5217](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5217-L5217) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5286–5286](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5286-L5286) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5289–5289](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5289-L5289) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5295–5295](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5295-L5295) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5311–5311](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5311-L5311) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5714–5714](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5714-L5714) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5718–5718](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5718-L5718) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5723–5723](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5723-L5723) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5751–5751](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5751-L5751) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5760–5760](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5760-L5760) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5805–5805](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5805-L5805) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5811–5811](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5811-L5811) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5821–5821](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5821-L5821) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5828–5828](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5828-L5828) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5848–5848](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5848-L5848) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5851–5851](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5851-L5851) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5855–5855](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5855-L5855) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5860–5860](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5860-L5860) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5884–5884](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5884-L5884) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5887–5887](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5887-L5887) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5894–5894](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5894-L5894) | WriteConfirmed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5904–5904](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5904-L5904) | WriteConfirmed | False |
 
 호출하는 대상과 해석 범위:
 
@@ -24370,7 +24370,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitSignal` · L5498–5549
 
-[Drilling.Common/Station/CStationProcess.cs:5498–5549](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5498-L5549)
+[Drilling.Common/Station/CStationProcess.cs:5498–5549](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5498-L5549)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -24393,24 +24393,24 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5288–5288](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5288-L5288) | WaitSignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5297–5297](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5297-L5297) | WaitSignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5323–5323](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5323-L5323) | WaitSignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5487–5487](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5487-L5487) | WaitSignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5720–5720](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5720-L5720) | WaitSignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5753–5753](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5753-L5753) | WaitSignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5773–5773](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5773-L5773) | WaitSignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5806–5806](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5806-L5806) | WaitSignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5809–5809](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5809-L5809) | WaitSignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5813–5813](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5813-L5813) | WaitSignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5826–5826](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5826-L5826) | WaitSignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5827–5827](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5827-L5827) | WaitSignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5857–5857](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5857-L5857) | WaitSignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5861–5861](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5861-L5861) | WaitSignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5862–5862](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5862-L5862) | WaitSignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5886–5886](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5886-L5886) | WaitSignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5897–5897](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5897-L5897) | WaitSignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5913–5913](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5913-L5913) | WaitSignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5288–5288](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5288-L5288) | WaitSignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5297–5297](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5297-L5297) | WaitSignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5323–5323](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5323-L5323) | WaitSignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5487–5487](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5487-L5487) | WaitSignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5720–5720](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5720-L5720) | WaitSignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5753–5753](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5753-L5753) | WaitSignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5773–5773](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5773-L5773) | WaitSignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5806–5806](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5806-L5806) | WaitSignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5809–5809](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5809-L5809) | WaitSignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5813–5813](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5813-L5813) | WaitSignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5826–5826](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5826-L5826) | WaitSignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5827–5827](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5827-L5827) | WaitSignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5857–5857](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5857-L5857) | WaitSignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5861–5861](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5861-L5861) | WaitSignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5862–5862](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5862-L5862) | WaitSignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5886–5886](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5886-L5886) | WaitSignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5897–5897](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5897-L5897) | WaitSignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5913–5913](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5913-L5913) | WaitSignal | False |
 
 호출하는 대상과 해석 범위:
 
@@ -24550,7 +24550,7 @@ flowchart TD
 
 ### MethodDeclaration `CheckActiveWork` · L5551–5556
 
-[Drilling.Common/Station/CStationProcess.cs:5551–5556](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5551-L5556)
+[Drilling.Common/Station/CStationProcess.cs:5551–5556](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5551-L5556)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -24563,9 +24563,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5348–5348](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5348-L5348) | CheckActiveWork | False |
-| [Drilling.Common/Station/CStationProcess.cs:5512–5512](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5512-L5512) | CheckActiveWork | False |
-| [Drilling.Common/Station/CStationProcess.cs:5704–5704](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5704-L5704) | CheckActiveWork | False |
+| [Drilling.Common/Station/CStationProcess.cs:5348–5348](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5348-L5348) | CheckActiveWork | False |
+| [Drilling.Common/Station/CStationProcess.cs:5512–5512](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5512-L5512) | CheckActiveWork | False |
+| [Drilling.Common/Station/CStationProcess.cs:5704–5704](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5704-L5704) | CheckActiveWork | False |
 
 호출하는 대상과 해석 범위:
 
@@ -24603,7 +24603,7 @@ flowchart TD
 
 ### FieldDeclaration `_initializedOutputs` · L5558–5558
 
-[Drilling.Common/Station/CStationProcess.cs:5558–5558](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5558-L5558)
+[Drilling.Common/Station/CStationProcess.cs:5558–5558](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5558-L5558)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -24624,7 +24624,7 @@ flowchart TD
 
 ### FieldDeclaration `_doReadyOutputsOwned` · L5559–5559
 
-[Drilling.Common/Station/CStationProcess.cs:5559–5559](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5559-L5559)
+[Drilling.Common/Station/CStationProcess.cs:5559–5559](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5559-L5559)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -24639,7 +24639,7 @@ flowchart TD
 
 ### MethodDeclaration `InputsFor` · L5560–5567
 
-[Drilling.Common/Station/CStationProcess.cs:5560–5567](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5560-L5567)
+[Drilling.Common/Station/CStationProcess.cs:5560–5567](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5560-L5567)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -24658,15 +24658,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5205–5205](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5205-L5205) | InputsFor | False |
-| [Drilling.Common/Station/CStationProcess.cs:5207–5207](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5207-L5207) | InputsFor | False |
-| [Drilling.Common/Station/CStationProcess.cs:5542–5542](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5542-L5542) | InputsFor | False |
-| [Drilling.Common/Station/CStationProcess.cs:5569–5569](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5569-L5569) | InputsFor | False |
-| [Drilling.Common/Station/CStationProcess.cs:6000–6000](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6000-L6000) | InputsFor | False |
-| [Drilling.Common/Station/CStationProcess.cs:6000–6000](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6000-L6000) | InputsFor | False |
-| [Drilling.Common/Station/CStationProcess.cs:6001–6001](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6001-L6001) | InputsFor | False |
-| [Drilling.Common/Station/CStationProcess.cs:6001–6001](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6001-L6001) | InputsFor | False |
-| [Drilling.Common/Station/CStationProcess.cs:6001–6001](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6001-L6001) | InputsFor | False |
+| [Drilling.Common/Station/CStationProcess.cs:5205–5205](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5205-L5205) | InputsFor | False |
+| [Drilling.Common/Station/CStationProcess.cs:5207–5207](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5207-L5207) | InputsFor | False |
+| [Drilling.Common/Station/CStationProcess.cs:5542–5542](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5542-L5542) | InputsFor | False |
+| [Drilling.Common/Station/CStationProcess.cs:5569–5569](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5569-L5569) | InputsFor | False |
+| [Drilling.Common/Station/CStationProcess.cs:6000–6000](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6000-L6000) | InputsFor | False |
+| [Drilling.Common/Station/CStationProcess.cs:6000–6000](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6000-L6000) | InputsFor | False |
+| [Drilling.Common/Station/CStationProcess.cs:6001–6001](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6001-L6001) | InputsFor | False |
+| [Drilling.Common/Station/CStationProcess.cs:6001–6001](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6001-L6001) | InputsFor | False |
+| [Drilling.Common/Station/CStationProcess.cs:6001–6001](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6001-L6001) | InputsFor | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -24687,7 +24687,7 @@ flowchart TD
 
 ### MethodDeclaration `CurrentInputs` · L5569–5569
 
-[Drilling.Common/Station/CStationProcess.cs:5569–5569](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5569-L5569)
+[Drilling.Common/Station/CStationProcess.cs:5569–5569](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5569-L5569)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -24700,8 +24700,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5602–5602](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5602-L5602) | CurrentInputs | False |
-| [Drilling.Common/Station/CStationProcess.cs:6002–6002](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6002-L6002) | CurrentInputs | False |
+| [Drilling.Common/Station/CStationProcess.cs:5602–5602](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5602-L5602) | CurrentInputs | False |
+| [Drilling.Common/Station/CStationProcess.cs:6002–6002](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6002-L6002) | CurrentInputs | False |
 
 호출하는 대상과 해석 범위:
 
@@ -24719,7 +24719,7 @@ flowchart TD
 
 ### MethodDeclaration `OutputsFor` · L5570–5577
 
-[Drilling.Common/Station/CStationProcess.cs:5570–5577](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5570-L5577)
+[Drilling.Common/Station/CStationProcess.cs:5570–5577](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5570-L5577)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -24738,10 +24738,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5209–5209](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5209-L5209) | OutputsFor | False |
-| [Drilling.Common/Station/CStationProcess.cs:5212–5212](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5212-L5212) | OutputsFor | False |
-| [Drilling.Common/Station/CStationProcess.cs:5418–5418](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5418-L5418) | OutputsFor | False |
-| [Drilling.Common/Station/CStationProcess.cs:6002–6002](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6002-L6002) | OutputsFor | False |
+| [Drilling.Common/Station/CStationProcess.cs:5209–5209](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5209-L5209) | OutputsFor | False |
+| [Drilling.Common/Station/CStationProcess.cs:5212–5212](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5212-L5212) | OutputsFor | False |
+| [Drilling.Common/Station/CStationProcess.cs:5418–5418](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5418-L5418) | OutputsFor | False |
+| [Drilling.Common/Station/CStationProcess.cs:6002–6002](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6002-L6002) | OutputsFor | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -24762,7 +24762,7 @@ flowchart TD
 
 ### MethodDeclaration `SetOutputOwnership` · L5579–5589
 
-[Drilling.Common/Station/CStationProcess.cs:5579–5589](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5579-L5589)
+[Drilling.Common/Station/CStationProcess.cs:5579–5589](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5579-L5589)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -24782,8 +24782,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5215–5215](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5215-L5215) | SetOutputOwnership | False |
-| [Drilling.Common/Station/CStationProcess.cs:5218–5218](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5218-L5218) | SetOutputOwnership | False |
+| [Drilling.Common/Station/CStationProcess.cs:5215–5215](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5215-L5215) | SetOutputOwnership | False |
+| [Drilling.Common/Station/CStationProcess.cs:5218–5218](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5218-L5218) | SetOutputOwnership | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -24819,7 +24819,7 @@ flowchart TD
 
 ### MethodDeclaration `DescribeSample` · L5591–5595
 
-[Drilling.Common/Station/CStationProcess.cs:5591–5595](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5591-L5595)
+[Drilling.Common/Station/CStationProcess.cs:5591–5595](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5591-L5595)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -24839,11 +24839,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5521–5521](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5521-L5521) | DescribeSample | False |
-| [Drilling.Common/Station/CStationProcess.cs:5542–5542](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5542-L5542) | DescribeSample | False |
-| [Drilling.Common/Station/CStationProcess.cs:5610–5610](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5610-L5610) | DescribeSample | False |
-| [Drilling.Common/Station/CStationProcess.cs:5621–5621](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5621-L5621) | DescribeSample | False |
-| [Drilling.Common/Station/CStationProcess.cs:5631–5631](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5631-L5631) | DescribeSample | False |
+| [Drilling.Common/Station/CStationProcess.cs:5521–5521](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5521-L5521) | DescribeSample | False |
+| [Drilling.Common/Station/CStationProcess.cs:5542–5542](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5542-L5542) | DescribeSample | False |
+| [Drilling.Common/Station/CStationProcess.cs:5610–5610](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5610-L5610) | DescribeSample | False |
+| [Drilling.Common/Station/CStationProcess.cs:5621–5621](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5621-L5621) | DescribeSample | False |
+| [Drilling.Common/Station/CStationProcess.cs:5631–5631](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5631-L5631) | DescribeSample | False |
 
 호출하는 대상과 해석 범위:
 
@@ -24866,7 +24866,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadCurrentSignals` · L5597–5634
 
-[Drilling.Common/Station/CStationProcess.cs:5597–5634](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5597-L5634)
+[Drilling.Common/Station/CStationProcess.cs:5597–5634](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5597-L5634)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -24886,11 +24886,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5347–5347](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5347-L5347) | ReadCurrentSignals | False |
-| [Drilling.Common/Station/CStationProcess.cs:5457–5457](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5457-L5457) | ReadCurrentSignals | False |
-| [Drilling.Common/Station/CStationProcess.cs:5483–5483](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5483-L5483) | ReadCurrentSignals | False |
-| [Drilling.Common/Station/CStationProcess.cs:5510–5510](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5510-L5510) | ReadCurrentSignals | False |
-| [Drilling.Common/Station/CStationProcess.cs:5703–5703](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5703-L5703) | ReadCurrentSignals | False |
+| [Drilling.Common/Station/CStationProcess.cs:5347–5347](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5347-L5347) | ReadCurrentSignals | False |
+| [Drilling.Common/Station/CStationProcess.cs:5457–5457](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5457-L5457) | ReadCurrentSignals | False |
+| [Drilling.Common/Station/CStationProcess.cs:5483–5483](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5483-L5483) | ReadCurrentSignals | False |
+| [Drilling.Common/Station/CStationProcess.cs:5510–5510](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5510-L5510) | ReadCurrentSignals | False |
+| [Drilling.Common/Station/CStationProcess.cs:5703–5703](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5703-L5703) | ReadCurrentSignals | False |
 
 호출하는 대상과 해석 범위:
 
@@ -25019,7 +25019,7 @@ flowchart TD
 
 ### MethodDeclaration `TrySignal` · L5636–5654
 
-[Drilling.Common/Station/CStationProcess.cs:5636–5654](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5636-L5654)
+[Drilling.Common/Station/CStationProcess.cs:5636–5654](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5636-L5654)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25040,27 +25040,27 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5206–5206](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5206-L5206) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5207–5207](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5207-L5207) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5209–5209](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5209-L5209) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5241–5241](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5241-L5241) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5248–5248](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5248-L5248) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5248–5248](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5248-L5248) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5248–5248](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5248-L5248) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5250–5250](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5250-L5250) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5251–5251](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5251-L5251) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5252–5252](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5252-L5252) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5349–5349](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5349-L5349) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5513–5513](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5513-L5513) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5630–5630](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5630-L5630) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5705–5705](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5705-L5705) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5705–5705](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5705-L5705) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5705–5705](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5705-L5705) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5838–5838](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5838-L5838) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5838–5838](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5838-L5838) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5873–5873](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5873-L5873) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5873–5873](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5873-L5873) | TrySignal | False |
-| [Drilling.Common/Station/CStationProcess.cs:5873–5873](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5873-L5873) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5206–5206](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5206-L5206) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5207–5207](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5207-L5207) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5209–5209](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5209-L5209) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5241–5241](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5241-L5241) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5248–5248](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5248-L5248) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5248–5248](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5248-L5248) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5248–5248](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5248-L5248) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5250–5250](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5250-L5250) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5251–5251](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5251-L5251) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5252–5252](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5252-L5252) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5349–5349](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5349-L5349) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5513–5513](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5513-L5513) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5630–5630](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5630-L5630) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5705–5705](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5705-L5705) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5705–5705](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5705-L5705) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5705–5705](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5705-L5705) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5838–5838](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5838-L5838) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5838–5838](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5838-L5838) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5873–5873](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5873-L5873) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5873–5873](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5873-L5873) | TrySignal | False |
+| [Drilling.Common/Station/CStationProcess.cs:5873–5873](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5873-L5873) | TrySignal | False |
 
 호출하는 대상과 해석 범위:
 
@@ -25109,7 +25109,7 @@ flowchart TD
 
 ### MethodDeclaration `Set` · L5656–5660
 
-[Drilling.Common/Station/CStationProcess.cs:5656–5660](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5656-L5660)
+[Drilling.Common/Station/CStationProcess.cs:5656–5660](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5656-L5660)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25130,55 +25130,55 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5171–5171](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5171-L5171) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5192–5192](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5192-L5192) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5228–5228](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5228-L5228) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5237–5237](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5237-L5237) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5245–5245](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5245-L5245) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5269–5269](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5269-L5269) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5271–5271](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5271-L5271) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5287–5287](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5287-L5287) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5290–5290](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5290-L5290) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5292–5292](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5292-L5292) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5296–5296](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5296-L5296) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5298–5298](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5298-L5298) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5329–5329](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5329-L5329) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5353–5353](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5353-L5353) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5363–5363](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5363-L5363) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5370–5370](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5370-L5370) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5377–5377](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5377-L5377) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5396–5396](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5396-L5396) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5411–5411](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5411-L5411) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5431–5431](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5431-L5431) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5440–5440](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5440-L5440) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5681–5681](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5681-L5681) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5685–5685](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5685-L5685) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5689–5689](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5689-L5689) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5693–5693](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5693-L5693) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5719–5719](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5719-L5719) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5724–5724](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5724-L5724) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5729–5729](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5729-L5729) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5746–5746](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5746-L5746) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5752–5752](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5752-L5752) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5754–5754](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5754-L5754) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5783–5783](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5783-L5783) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5807–5807](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5807-L5807) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5812–5812](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5812-L5812) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5814–5814](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5814-L5814) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5816–5816](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5816-L5816) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5818–5818](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5818-L5818) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5822–5822](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5822-L5822) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5849–5849](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5849-L5849) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5852–5852](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5852-L5852) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5856–5856](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5856-L5856) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5882–5882](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5882-L5882) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5885–5885](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5885-L5885) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5888–5888](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5888-L5888) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5890–5890](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5890-L5890) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5892–5892](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5892-L5892) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5896–5896](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5896-L5896) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5898–5898](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5898-L5898) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:5920–5920](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5920-L5920) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5171–5171](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5171-L5171) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5192–5192](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5192-L5192) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5228–5228](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5228-L5228) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5237–5237](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5237-L5237) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5245–5245](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5245-L5245) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5269–5269](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5269-L5269) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5271–5271](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5271-L5271) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5287–5287](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5287-L5287) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5290–5290](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5290-L5290) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5292–5292](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5292-L5292) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5296–5296](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5296-L5296) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5298–5298](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5298-L5298) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5329–5329](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5329-L5329) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5353–5353](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5353-L5353) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5363–5363](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5363-L5363) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5370–5370](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5370-L5370) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5377–5377](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5377-L5377) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5396–5396](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5396-L5396) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5411–5411](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5411-L5411) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5431–5431](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5431-L5431) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5440–5440](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5440-L5440) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5681–5681](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5681-L5681) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5685–5685](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5685-L5685) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5689–5689](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5689-L5689) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5693–5693](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5693-L5693) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5719–5719](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5719-L5719) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5724–5724](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5724-L5724) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5729–5729](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5729-L5729) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5746–5746](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5746-L5746) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5752–5752](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5752-L5752) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5754–5754](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5754-L5754) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5783–5783](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5783-L5783) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5807–5807](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5807-L5807) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5812–5812](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5812-L5812) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5814–5814](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5814-L5814) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5816–5816](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5816-L5816) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5818–5818](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5818-L5818) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5822–5822](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5822-L5822) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5849–5849](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5849-L5849) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5852–5852](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5852-L5852) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5856–5856](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5856-L5856) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5882–5882](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5882-L5882) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5885–5885](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5885-L5885) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5888–5888](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5888-L5888) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5890–5890](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5890-L5890) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5892–5892](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5892-L5892) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5896–5896](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5896-L5896) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5898–5898](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5898-L5898) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:5920–5920](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5920-L5920) | Set | False |
 
 호출하는 대상과 해석 범위:
 
@@ -25202,7 +25202,7 @@ flowchart TD
 
 ### FieldDeclaration `StgProcessStart` · L5662–5662
 
-[Drilling.Common/Station/CStationProcess.cs:5662–5662](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5662-L5662)
+[Drilling.Common/Station/CStationProcess.cs:5662–5662](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5662-L5662)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25223,7 +25223,7 @@ flowchart TD
 
 ### FieldDeclaration `StgProcessComplete` · L5663–5663
 
-[Drilling.Common/Station/CStationProcess.cs:5663–5663](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5663-L5663)
+[Drilling.Common/Station/CStationProcess.cs:5663–5663](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5663-L5663)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25244,7 +25244,7 @@ flowchart TD
 
 ### FieldDeclaration `PrcProcessAble` · L5664–5664
 
-[Drilling.Common/Station/CStationProcess.cs:5664–5664](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5664-L5664)
+[Drilling.Common/Station/CStationProcess.cs:5664–5664](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5664-L5664)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25265,7 +25265,7 @@ flowchart TD
 
 ### FieldDeclaration `PrcProcessStart` · L5665–5665
 
-[Drilling.Common/Station/CStationProcess.cs:5665–5665](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5665-L5665)
+[Drilling.Common/Station/CStationProcess.cs:5665–5665](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5665-L5665)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25286,7 +25286,7 @@ flowchart TD
 
 ### FieldDeclaration `PrcProcessComplete` · L5666–5666
 
-[Drilling.Common/Station/CStationProcess.cs:5666–5666](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5666-L5666)
+[Drilling.Common/Station/CStationProcess.cs:5666–5666](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5666-L5666)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25307,7 +25307,7 @@ flowchart TD
 
 ### FieldDeclaration `ProcessOutputs` · L5667–5667
 
-[Drilling.Common/Station/CStationProcess.cs:5667–5667](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5667-L5667)
+[Drilling.Common/Station/CStationProcess.cs:5667–5667](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5667-L5667)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25328,7 +25328,7 @@ flowchart TD
 
 ### FieldDeclaration `CompletedProcessActions` · L5668–5677
 
-[Drilling.Common/Station/CStationProcess.cs:5668–5677](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5668-L5677)
+[Drilling.Common/Station/CStationProcess.cs:5668–5677](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5668-L5677)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25349,7 +25349,7 @@ flowchart TD
 
 ### FieldDeclaration `_processOutputsOwned` · L5678–5678
 
-[Drilling.Common/Station/CStationProcess.cs:5678–5678](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5678-L5678)
+[Drilling.Common/Station/CStationProcess.cs:5678–5678](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5678-L5678)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25364,7 +25364,7 @@ flowchart TD
 
 ### MethodDeclaration `PrepareProcessTasks` · L5679–5695
 
-[Drilling.Common/Station/CStationProcess.cs:5679–5695](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5679-L5695)
+[Drilling.Common/Station/CStationProcess.cs:5679–5695](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5679-L5695)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25385,8 +25385,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5351–5351](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5351-L5351) | PrepareProcessTasks | False |
-| [Drilling.Common/Station/CStationProcess.cs:5717–5717](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5717-L5717) | PrepareProcessTasks | False |
+| [Drilling.Common/Station/CStationProcess.cs:5351–5351](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5351-L5351) | PrepareProcessTasks | False |
+| [Drilling.Common/Station/CStationProcess.cs:5717–5717](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5717-L5717) | PrepareProcessTasks | False |
 
 호출하는 대상과 해석 범위:
 
@@ -25443,7 +25443,7 @@ flowchart TD
 
 ### MethodDeclaration `RunProcess` · L5697–5784
 
-[Drilling.Common/Station/CStationProcess.cs:5697–5784](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5697-L5784)
+[Drilling.Common/Station/CStationProcess.cs:5697–5784](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5697-L5784)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25464,8 +25464,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5274–5274](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5274-L5274) | RunProcess | False |
-| [Drilling.Common/Station/CStationProcess.cs:5333–5333](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5333-L5333) | RunProcess | False |
+| [Drilling.Common/Station/CStationProcess.cs:5274–5274](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5274-L5274) | RunProcess | False |
+| [Drilling.Common/Station/CStationProcess.cs:5333–5333](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5333-L5333) | RunProcess | False |
 
 호출하는 대상과 해석 범위:
 
@@ -25679,7 +25679,7 @@ flowchart TD
 
 ### FieldDeclaration `StgReviewAble` · L5786–5786
 
-[Drilling.Common/Station/CStationProcess.cs:5786–5786](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5786-L5786)
+[Drilling.Common/Station/CStationProcess.cs:5786–5786](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5786-L5786)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25700,7 +25700,7 @@ flowchart TD
 
 ### FieldDeclaration `StgReviewStart` · L5787–5787
 
-[Drilling.Common/Station/CStationProcess.cs:5787–5787](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5787-L5787)
+[Drilling.Common/Station/CStationProcess.cs:5787–5787](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5787-L5787)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25721,7 +25721,7 @@ flowchart TD
 
 ### FieldDeclaration `StgReviewComplete` · L5788–5788
 
-[Drilling.Common/Station/CStationProcess.cs:5788–5788](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5788-L5788)
+[Drilling.Common/Station/CStationProcess.cs:5788–5788](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5788-L5788)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25742,7 +25742,7 @@ flowchart TD
 
 ### FieldDeclaration `PrcReviewAble` · L5789–5789
 
-[Drilling.Common/Station/CStationProcess.cs:5789–5789](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5789-L5789)
+[Drilling.Common/Station/CStationProcess.cs:5789–5789](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5789-L5789)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25763,7 +25763,7 @@ flowchart TD
 
 ### FieldDeclaration `PrcReviewStart` · L5790–5790
 
-[Drilling.Common/Station/CStationProcess.cs:5790–5790](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5790-L5790)
+[Drilling.Common/Station/CStationProcess.cs:5790–5790](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5790-L5790)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25784,7 +25784,7 @@ flowchart TD
 
 ### FieldDeclaration `PrcReviewComplete` · L5791–5791
 
-[Drilling.Common/Station/CStationProcess.cs:5791–5791](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5791-L5791)
+[Drilling.Common/Station/CStationProcess.cs:5791–5791](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5791-L5791)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25805,7 +25805,7 @@ flowchart TD
 
 ### FieldDeclaration `ReviewOutputs` · L5792–5792
 
-[Drilling.Common/Station/CStationProcess.cs:5792–5792](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5792-L5792)
+[Drilling.Common/Station/CStationProcess.cs:5792–5792](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5792-L5792)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25826,7 +25826,7 @@ flowchart TD
 
 ### FieldDeclaration `StgTpmAble` · L5793–5793
 
-[Drilling.Common/Station/CStationProcess.cs:5793–5793](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5793-L5793)
+[Drilling.Common/Station/CStationProcess.cs:5793–5793](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5793-L5793)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25847,7 +25847,7 @@ flowchart TD
 
 ### FieldDeclaration `StgTpmComplete` · L5794–5794
 
-[Drilling.Common/Station/CStationProcess.cs:5794–5794](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5794-L5794)
+[Drilling.Common/Station/CStationProcess.cs:5794–5794](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5794-L5794)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25868,7 +25868,7 @@ flowchart TD
 
 ### FieldDeclaration `PrcTpmAble` · L5795–5795
 
-[Drilling.Common/Station/CStationProcess.cs:5795–5795](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5795-L5795)
+[Drilling.Common/Station/CStationProcess.cs:5795–5795](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5795-L5795)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25889,7 +25889,7 @@ flowchart TD
 
 ### FieldDeclaration `PrcTpmComplete` · L5796–5796
 
-[Drilling.Common/Station/CStationProcess.cs:5796–5796](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5796-L5796)
+[Drilling.Common/Station/CStationProcess.cs:5796–5796](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5796-L5796)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25910,7 +25910,7 @@ flowchart TD
 
 ### FieldDeclaration `TpmOutputs` · L5797–5797
 
-[Drilling.Common/Station/CStationProcess.cs:5797–5797](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5797-L5797)
+[Drilling.Common/Station/CStationProcess.cs:5797–5797](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5797-L5797)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25931,7 +25931,7 @@ flowchart TD
 
 ### MethodDeclaration `RunDistortion` · L5798–5834
 
-[Drilling.Common/Station/CStationProcess.cs:5798–5834](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5798-L5834)
+[Drilling.Common/Station/CStationProcess.cs:5798–5834](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5798-L5834)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -25950,7 +25950,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5243–5243](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5243-L5243) | RunDistortion | False |
+| [Drilling.Common/Station/CStationProcess.cs:5243–5243](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5243-L5243) | RunDistortion | False |
 
 호출하는 대상과 해석 범위:
 
@@ -26084,7 +26084,7 @@ flowchart TD
 
 ### FieldDeclaration `_tpmActions` · L5836–5836
 
-[Drilling.Common/Station/CStationProcess.cs:5836–5836](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5836-L5836)
+[Drilling.Common/Station/CStationProcess.cs:5836–5836](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5836-L5836)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -26099,7 +26099,7 @@ flowchart TD
 
 ### FieldDeclaration `_tpmOutputsOwned` · L5837–5837
 
-[Drilling.Common/Station/CStationProcess.cs:5837–5837](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5837-L5837)
+[Drilling.Common/Station/CStationProcess.cs:5837–5837](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5837-L5837)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -26114,7 +26114,7 @@ flowchart TD
 
 ### MethodDeclaration `IsTpmReady` · L5838–5838
 
-[Drilling.Common/Station/CStationProcess.cs:5838–5838](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5838-L5838)
+[Drilling.Common/Station/CStationProcess.cs:5838–5838](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5838-L5838)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -26133,7 +26133,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5224–5224](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5224-L5224) | IsTpmReady | False |
+| [Drilling.Common/Station/CStationProcess.cs:5224–5224](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5224-L5224) | IsTpmReady | False |
 
 호출하는 대상과 해석 범위:
 
@@ -26153,7 +26153,7 @@ flowchart TD
 
 ### MethodDeclaration `RunTpm` · L5839–5870
 
-[Drilling.Common/Station/CStationProcess.cs:5839–5870](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5839-L5870)
+[Drilling.Common/Station/CStationProcess.cs:5839–5870](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5839-L5870)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -26172,7 +26172,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5226–5226](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5226-L5226) | RunTpm | False |
+| [Drilling.Common/Station/CStationProcess.cs:5226–5226](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5226-L5226) | RunTpm | False |
 
 호출하는 대상과 해석 범위:
 
@@ -26291,7 +26291,7 @@ flowchart TD
 
 ### FieldDeclaration `_reviewActions` · L5871–5871
 
-[Drilling.Common/Station/CStationProcess.cs:5871–5871](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5871-L5871)
+[Drilling.Common/Station/CStationProcess.cs:5871–5871](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5871-L5871)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -26306,7 +26306,7 @@ flowchart TD
 
 ### FieldDeclaration `_reviewOutputsOwned` · L5872–5872
 
-[Drilling.Common/Station/CStationProcess.cs:5872–5872](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5872-L5872)
+[Drilling.Common/Station/CStationProcess.cs:5872–5872](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5872-L5872)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -26321,7 +26321,7 @@ flowchart TD
 
 ### MethodDeclaration `IsReviewReady` · L5873–5873
 
-[Drilling.Common/Station/CStationProcess.cs:5873–5873](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5873-L5873)
+[Drilling.Common/Station/CStationProcess.cs:5873–5873](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5873-L5873)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -26340,7 +26340,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5233–5233](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5233-L5233) | IsReviewReady | False |
+| [Drilling.Common/Station/CStationProcess.cs:5233–5233](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5233-L5233) | IsReviewReady | False |
 
 호출하는 대상과 해석 범위:
 
@@ -26362,7 +26362,7 @@ flowchart TD
 
 ### MethodDeclaration `RunReview` · L5874–5923
 
-[Drilling.Common/Station/CStationProcess.cs:5874–5923](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5874-L5923)
+[Drilling.Common/Station/CStationProcess.cs:5874–5923](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5874-L5923)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -26381,7 +26381,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5235–5235](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5235-L5235) | RunReview | False |
+| [Drilling.Common/Station/CStationProcess.cs:5235–5235](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5235-L5235) | RunReview | False |
 
 호출하는 대상과 해석 범위:
 
@@ -26503,7 +26503,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitMachiningAndZeroLine` · L5925–5948
 
-[Drilling.Common/Station/CStationProcess.cs:5925–5948](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5925-L5948)
+[Drilling.Common/Station/CStationProcess.cs:5925–5948](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5925-L5948)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -26522,7 +26522,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5726–5726](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5726-L5726) | WaitMachiningAndZeroLine | False |
+| [Drilling.Common/Station/CStationProcess.cs:5726–5726](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5726-L5726) | WaitMachiningAndZeroLine | False |
 
 호출하는 대상과 해석 범위:
 
@@ -26593,7 +26593,7 @@ flowchart TD
 
 ### FieldDeclaration `_signalTraceLock` · L5950–5950
 
-[Drilling.Common/Station/CStationProcess.cs:5950–5950](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5950-L5950)
+[Drilling.Common/Station/CStationProcess.cs:5950–5950](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5950-L5950)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -26621,7 +26621,7 @@ flowchart TD
 
 ### FieldDeclaration `_signalTraceValues` · L5951–5951
 
-[Drilling.Common/Station/CStationProcess.cs:5951–5951](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5951-L5951)
+[Drilling.Common/Station/CStationProcess.cs:5951–5951](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5951-L5951)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -26649,7 +26649,7 @@ flowchart TD
 
 ### FieldDeclaration `_logCycleId` · L5952–5952
 
-[Drilling.Common/Station/CStationProcess.cs:5952–5952](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5952-L5952)
+[Drilling.Common/Station/CStationProcess.cs:5952–5952](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5952-L5952)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -26670,7 +26670,7 @@ flowchart TD
 
 ### PropertyDeclaration `LogCycleId` · L5953–5953
 
-[Drilling.Common/Station/CStationProcess.cs:5953–5953](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5953-L5953)
+[Drilling.Common/Station/CStationProcess.cs:5953–5953](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5953-L5953)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -26697,7 +26697,7 @@ flowchart TD
 
 ### MethodDeclaration `BeginLogCycle` · L5955–5959
 
-[Drilling.Common/Station/CStationProcess.cs:5955–5959](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5955-L5959)
+[Drilling.Common/Station/CStationProcess.cs:5955–5959](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5955-L5959)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -26716,11 +26716,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5264–5264](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5264-L5264) | BeginLogCycle | False |
-| [Drilling.Common/Station/CStationProcess.cs:5283–5283](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5283-L5283) | BeginLogCycle | False |
-| [Drilling.Common/Station/CStationProcess.cs:5802–5802](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5802-L5802) | BeginLogCycle | False |
-| [Drilling.Common/Station/CStationProcess.cs:5843–5843](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5843-L5843) | BeginLogCycle | False |
-| [Drilling.Common/Station/CStationProcess.cs:5879–5879](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5879-L5879) | BeginLogCycle | False |
+| [Drilling.Common/Station/CStationProcess.cs:5264–5264](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5264-L5264) | BeginLogCycle | False |
+| [Drilling.Common/Station/CStationProcess.cs:5283–5283](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5283-L5283) | BeginLogCycle | False |
+| [Drilling.Common/Station/CStationProcess.cs:5802–5802](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5802-L5802) | BeginLogCycle | False |
+| [Drilling.Common/Station/CStationProcess.cs:5843–5843](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5843-L5843) | BeginLogCycle | False |
+| [Drilling.Common/Station/CStationProcess.cs:5879–5879](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5879-L5879) | BeginLogCycle | False |
 
 호출하는 대상과 해석 범위:
 
@@ -26745,7 +26745,7 @@ flowchart TD
 
 ### MethodDeclaration `LogEvent` · L5961–5977
 
-[Drilling.Common/Station/CStationProcess.cs:5961–5977](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5961-L5977)
+[Drilling.Common/Station/CStationProcess.cs:5961–5977](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5961-L5977)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -26764,38 +26764,38 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5132–5132](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5132-L5132) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5152–5152](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5152-L5152) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5267–5267](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5267-L5267) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5276–5276](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5276-L5276) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5284–5284](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5284-L5284) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5313–5313](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5313-L5313) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5337–5337](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5337-L5337) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5368–5368](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5368-L5368) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5383–5383](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5383-L5383) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5424–5424](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5424-L5424) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5426–5426](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5426-L5426) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5437–5437](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5437-L5437) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5446–5446](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5446-L5446) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5467–5467](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5467-L5467) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5471–5471](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5471-L5471) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5480–5480](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5480-L5480) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5486–5486](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5486-L5486) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5488–5488](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5488-L5488) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5492–5492](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5492-L5492) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5504–5504](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5504-L5504) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5526–5526](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5526-L5526) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5545–5545](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5545-L5545) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5621–5621](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5621-L5621) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5659–5659](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5659-L5659) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5740–5740](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5740-L5740) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5762–5762](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5762-L5762) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5832–5832](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5832-L5832) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5866–5866](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5866-L5866) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5895–5895](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5895-L5895) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5921–5921](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5921-L5921) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:5958–5958](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5958-L5958) | LogEvent | False |
-| [Drilling.Common/Station/CStationProcess.cs:6019–6019](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6019-L6019) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5132–5132](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5132-L5132) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5152–5152](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5152-L5152) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5267–5267](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5267-L5267) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5276–5276](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5276-L5276) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5284–5284](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5284-L5284) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5313–5313](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5313-L5313) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5337–5337](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5337-L5337) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5368–5368](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5368-L5368) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5383–5383](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5383-L5383) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5424–5424](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5424-L5424) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5426–5426](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5426-L5426) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5437–5437](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5437-L5437) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5446–5446](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5446-L5446) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5467–5467](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5467-L5467) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5471–5471](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5471-L5471) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5480–5480](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5480-L5480) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5486–5486](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5486-L5486) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5488–5488](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5488-L5488) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5492–5492](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5492-L5492) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5504–5504](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5504-L5504) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5526–5526](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5526-L5526) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5545–5545](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5545-L5545) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5621–5621](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5621-L5621) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5659–5659](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5659-L5659) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5740–5740](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5740-L5740) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5762–5762](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5762-L5762) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5832–5832](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5832-L5832) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5866–5866](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5866-L5866) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5895–5895](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5895-L5895) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5921–5921](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5921-L5921) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:5958–5958](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5958-L5958) | LogEvent | False |
+| [Drilling.Common/Station/CStationProcess.cs:6019–6019](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6019-L6019) | LogEvent | False |
 
 호출하는 대상과 해석 범위:
 
@@ -26834,7 +26834,7 @@ flowchart TD
 
 ### MethodDeclaration `SignalRoute` · L5979–5989
 
-[Drilling.Common/Station/CStationProcess.cs:5979–5989](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5979-L5989)
+[Drilling.Common/Station/CStationProcess.cs:5979–5989](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5979-L5989)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -26853,18 +26853,18 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5424–5424](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5424-L5424) | SignalRoute | False |
-| [Drilling.Common/Station/CStationProcess.cs:5426–5426](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5426-L5426) | SignalRoute | False |
-| [Drilling.Common/Station/CStationProcess.cs:5480–5480](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5480-L5480) | SignalRoute | False |
-| [Drilling.Common/Station/CStationProcess.cs:5486–5486](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5486-L5486) | SignalRoute | False |
-| [Drilling.Common/Station/CStationProcess.cs:5488–5488](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5488-L5488) | SignalRoute | False |
-| [Drilling.Common/Station/CStationProcess.cs:5492–5492](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5492-L5492) | SignalRoute | False |
-| [Drilling.Common/Station/CStationProcess.cs:5504–5504](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5504-L5504) | SignalRoute | False |
-| [Drilling.Common/Station/CStationProcess.cs:5526–5526](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5526-L5526) | SignalRoute | False |
-| [Drilling.Common/Station/CStationProcess.cs:5545–5545](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5545-L5545) | SignalRoute | False |
-| [Drilling.Common/Station/CStationProcess.cs:5594–5594](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5594-L5594) | SignalRoute | False |
-| [Drilling.Common/Station/CStationProcess.cs:5895–5895](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5895-L5895) | SignalRoute | False |
-| [Drilling.Common/Station/CStationProcess.cs:6019–6019](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6019-L6019) | SignalRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:5424–5424](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5424-L5424) | SignalRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:5426–5426](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5426-L5426) | SignalRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:5480–5480](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5480-L5480) | SignalRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:5486–5486](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5486-L5486) | SignalRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:5488–5488](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5488-L5488) | SignalRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:5492–5492](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5492-L5492) | SignalRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:5504–5504](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5504-L5504) | SignalRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:5526–5526](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5526-L5526) | SignalRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:5545–5545](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5545-L5545) | SignalRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:5594–5594](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5594-L5594) | SignalRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:5895–5895](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5895-L5895) | SignalRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:6019–6019](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6019-L6019) | SignalRoute | False |
 
 호출하는 대상과 해석 범위:
 
@@ -26897,7 +26897,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadSignals` · L5991–6021
 
-[Drilling.Common/Station/CStationProcess.cs:5991–6021](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5991-L6021)
+[Drilling.Common/Station/CStationProcess.cs:5991–6021](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5991-L6021)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -26910,10 +26910,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5197–5197](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5197-L5197) | ReadSignals | False |
-| [Drilling.Common/Station/CStationProcess.cs:5599–5599](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5599-L5599) | ReadSignals | False |
-| [Drilling.Common/Station/CStationProcess.cs:5616–5616](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5616-L5616) | ReadSignals | False |
-| [Drilling.Common/Station/CStationProcess.cs:5621–5621](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5621-L5621) | ReadSignals | False |
+| [Drilling.Common/Station/CStationProcess.cs:5197–5197](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5197-L5197) | ReadSignals | False |
+| [Drilling.Common/Station/CStationProcess.cs:5599–5599](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5599-L5599) | ReadSignals | False |
+| [Drilling.Common/Station/CStationProcess.cs:5616–5616](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5616-L5616) | ReadSignals | False |
+| [Drilling.Common/Station/CStationProcess.cs:5621–5621](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5621-L5621) | ReadSignals | False |
 
 호출하는 대상과 해석 범위:
 
@@ -26994,7 +26994,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Changed` · L6013–6020
 
-[Drilling.Common/Station/CStationProcess.cs:6013–6020](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6013-L6020)
+[Drilling.Common/Station/CStationProcess.cs:6013–6020](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6013-L6020)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27015,8 +27015,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:5998–5998](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L5998-L5998) | Changed | False |
-| [Drilling.Common/Station/CStationProcess.cs:6008–6008](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6008-L6008) | Changed | False |
+| [Drilling.Common/Station/CStationProcess.cs:5998–5998](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L5998-L5998) | Changed | False |
+| [Drilling.Common/Station/CStationProcess.cs:6008–6008](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6008-L6008) | Changed | False |
 
 호출하는 대상과 해석 범위:
 
@@ -27053,7 +27053,7 @@ flowchart TD
 
 ### PropertyDeclaration `GlassId` · L6026–6026
 
-[Drilling.Common/Station/CStationProcess.cs:6026–6026](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6026-L6026)
+[Drilling.Common/Station/CStationProcess.cs:6026–6026](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6026-L6026)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27068,7 +27068,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_GlassId` · L6026–6026
 
-[Drilling.Common/Station/CStationProcess.cs:6026–6026](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6026-L6026)
+[Drilling.Common/Station/CStationProcess.cs:6026–6026](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6026-L6026)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27083,7 +27083,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_GlassId` · L6026–6026
 
-[Drilling.Common/Station/CStationProcess.cs:6026–6026](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6026-L6026)
+[Drilling.Common/Station/CStationProcess.cs:6026–6026](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6026-L6026)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27104,7 +27104,7 @@ flowchart TD
 
 ### PropertyDeclaration `Snapshot` · L6027–6027
 
-[Drilling.Common/Station/CStationProcess.cs:6027–6027](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6027-L6027)
+[Drilling.Common/Station/CStationProcess.cs:6027–6027](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6027-L6027)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27119,7 +27119,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Snapshot` · L6027–6027
 
-[Drilling.Common/Station/CStationProcess.cs:6027–6027](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6027-L6027)
+[Drilling.Common/Station/CStationProcess.cs:6027–6027](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6027-L6027)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27134,7 +27134,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_Snapshot` · L6027–6027
 
-[Drilling.Common/Station/CStationProcess.cs:6027–6027](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6027-L6027)
+[Drilling.Common/Station/CStationProcess.cs:6027–6027](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6027-L6027)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27155,7 +27155,7 @@ flowchart TD
 
 ### PropertyDeclaration `ReadResults` · L6033–6033
 
-[Drilling.Common/Station/CStationProcess.cs:6033–6033](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6033-L6033)
+[Drilling.Common/Station/CStationProcess.cs:6033–6033](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6033-L6033)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27170,7 +27170,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ReadResults` · L6033–6033
 
-[Drilling.Common/Station/CStationProcess.cs:6033–6033](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6033-L6033)
+[Drilling.Common/Station/CStationProcess.cs:6033–6033](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6033-L6033)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27185,7 +27185,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ReadResults` · L6033–6033
 
-[Drilling.Common/Station/CStationProcess.cs:6033–6033](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6033-L6033)
+[Drilling.Common/Station/CStationProcess.cs:6033–6033](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6033-L6033)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27206,7 +27206,7 @@ flowchart TD
 
 ### FieldDeclaration `All` · L6039–6039
 
-[Drilling.Common/Station/CStationProcess.cs:6039–6039](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6039-L6039)
+[Drilling.Common/Station/CStationProcess.cs:6039–6039](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6039-L6039)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27227,7 +27227,7 @@ flowchart TD
 
 ### FieldDeclaration `AlignWordId` · L6054–6054
 
-[Drilling.Common/Station/CStationProcess.cs:6054–6054](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6054-L6054)
+[Drilling.Common/Station/CStationProcess.cs:6054–6054](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6054-L6054)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27248,7 +27248,7 @@ flowchart TD
 
 ### FieldDeclaration `AlignBusyMask` · L6055–6055
 
-[Drilling.Common/Station/CStationProcess.cs:6055–6055](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6055-L6055)
+[Drilling.Common/Station/CStationProcess.cs:6055–6055](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6055-L6055)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27269,7 +27269,7 @@ flowchart TD
 
 ### FieldDeclaration `_sync` · L6056–6056
 
-[Drilling.Common/Station/CStationProcess.cs:6056–6056](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6056-L6056)
+[Drilling.Common/Station/CStationProcess.cs:6056–6056](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6056-L6056)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27297,7 +27297,7 @@ flowchart TD
 
 ### FieldDeclaration `_stop` · L6057–6057
 
-[Drilling.Common/Station/CStationProcess.cs:6057–6057](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6057-L6057)
+[Drilling.Common/Station/CStationProcess.cs:6057–6057](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6057-L6057)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27312,7 +27312,7 @@ flowchart TD
 
 ### FieldDeclaration `_worker` · L6058–6058
 
-[Drilling.Common/Station/CStationProcess.cs:6058–6058](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6058-L6058)
+[Drilling.Common/Station/CStationProcess.cs:6058–6058](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6058-L6058)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27327,7 +27327,7 @@ flowchart TD
 
 ### FieldDeclaration `_status` · L6059–6059
 
-[Drilling.Common/Station/CStationProcess.cs:6059–6059](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6059-L6059)
+[Drilling.Common/Station/CStationProcess.cs:6059–6059](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6059-L6059)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27355,7 +27355,7 @@ flowchart TD
 
 ### FieldDeclaration `_completed` · L6060–6060
 
-[Drilling.Common/Station/CStationProcess.cs:6060–6060](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6060-L6060)
+[Drilling.Common/Station/CStationProcess.cs:6060–6060](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6060-L6060)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27370,7 +27370,7 @@ flowchart TD
 
 ### FieldDeclaration `_generation` · L6061–6061
 
-[Drilling.Common/Station/CStationProcess.cs:6061–6061](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6061-L6061)
+[Drilling.Common/Station/CStationProcess.cs:6061–6061](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6061-L6061)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27385,7 +27385,7 @@ flowchart TD
 
 ### FieldDeclaration `_consumed` · L6061–6061
 
-[Drilling.Common/Station/CStationProcess.cs:6061–6061](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6061-L6061)
+[Drilling.Common/Station/CStationProcess.cs:6061–6061](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6061-L6061)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27400,7 +27400,7 @@ flowchart TD
 
 ### PropertyDeclaration `Status` · L6062–6062
 
-[Drilling.Common/Station/CStationProcess.cs:6062–6062](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6062-L6062)
+[Drilling.Common/Station/CStationProcess.cs:6062–6062](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6062-L6062)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27427,7 +27427,7 @@ flowchart TD
 
 ### MethodDeclaration `DiscardCompleted` · L6064–6068
 
-[Drilling.Common/Station/CStationProcess.cs:6064–6068](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6064-L6068)
+[Drilling.Common/Station/CStationProcess.cs:6064–6068](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6064-L6068)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27440,12 +27440,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1320–1320](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1320-L1320) | .DiscardCompleted | False |
-| [Drilling.Common/Station/CStationProcess.cs:4295–4295](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4295-L4295) | .DiscardCompleted | False |
-| [Drilling.Common/Station/CStationProcess.cs:6219–6219](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6219-L6219) | DiscardCompleted | False |
-| [Drilling.Common/Station/CStationProcess.cs:6229–6229](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6229-L6229) | DiscardCompleted | False |
-| [Drilling.Common/Station/CStationProcess.cs:6271–6271](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6271-L6271) | DiscardCompleted | False |
-| [Drilling.Common/Station/CStationProcess.cs:6307–6307](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6307-L6307) | DiscardCompleted | False |
+| [Drilling.Common/Station/CStationProcess.cs:1320–1320](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1320-L1320) | .DiscardCompleted | False |
+| [Drilling.Common/Station/CStationProcess.cs:4295–4295](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4295-L4295) | .DiscardCompleted | False |
+| [Drilling.Common/Station/CStationProcess.cs:6219–6219](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6219-L6219) | DiscardCompleted | False |
+| [Drilling.Common/Station/CStationProcess.cs:6229–6229](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6229-L6229) | DiscardCompleted | False |
+| [Drilling.Common/Station/CStationProcess.cs:6271–6271](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6271-L6271) | DiscardCompleted | False |
+| [Drilling.Common/Station/CStationProcess.cs:6307–6307](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6307-L6307) | DiscardCompleted | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -27467,7 +27467,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitForFirstX` · L6070–6113
 
-[Drilling.Common/Station/CStationProcess.cs:6070–6113](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6070-L6113)
+[Drilling.Common/Station/CStationProcess.cs:6070–6113](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6070-L6113)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27590,7 +27590,7 @@ flowchart TD
 
 ### MethodDeclaration `IsFirstXReady` · L6115–6140
 
-[Drilling.Common/Station/CStationProcess.cs:6115–6140](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6115-L6140)
+[Drilling.Common/Station/CStationProcess.cs:6115–6140](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6115-L6140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27609,20 +27609,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:6084–6084](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6084-L6084) | IsFirstXReady | False |
+| [Drilling.Common/Station/CStationProcess.cs:6084–6084](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6084-L6084) | IsFirstXReady | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 6117 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Managers/CSettingManager.cs:208 |
+| 6117 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Managers/CSettingManager.cs:209 |
 | 6118 | autoEnabled | resolved · 동적 구현 선택 가능 | bool System.Func<bool>.Invoke() |
 | 6119 | plan.RecipeId.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 | 6119 | selectedRecipe | resolved · 동적 구현 선택 가능 | string System.Func<string>.Invoke() |
 | 6123 | interfaces.Melsec.GetCachedSnapshot | resolved | System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE> Drilling.Common.Interface.CMelsec.GetCachedSnapshot(System.Collections.Generic.IEnumerable<string>, out System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>) · Drilling.Common/Interface/Melsec/CMelsec.cs:2551 |
 | 6124 | map.FirstOrDefault | resolved | Drilling.Common.Interface.ST_MELSEC_MAP_DATA? System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>.FirstOrDefault<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>(System.Func<Drilling.Common.Interface.ST_MELSEC_MAP_DATA, bool>) |
 | 6125 | interfaces.GetInterfaceCommunicationList(EN_EQP_MODULE.Melsec) .Any | resolved | bool System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>.Any<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS>(System.Func<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS, bool>) |
-| 6125 | interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:527 |
+| 6125 | interfaces.GetInterfaceCommunicationList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.Common.Interface.CInterfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:537 |
 | 6130 | map.FirstOrDefault | resolved | Drilling.Common.Interface.ST_MELSEC_MAP_DATA? System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>.FirstOrDefault<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>(System.Func<Drilling.Common.Interface.ST_MELSEC_MAP_DATA, bool>) |
 | 6131 | values.GetValueOrDefault | resolved | Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE? System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE>.GetValueOrDefault<string, Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE>(string) |
 | 6133 | Convert.ToDouble | resolved | double System.Convert.ToDouble(object?, System.IFormatProvider?) |
@@ -27697,7 +27697,7 @@ flowchart TD
 
 ### MethodDeclaration `Waiting` · L6142–6147
 
-[Drilling.Common/Station/CStationProcess.cs:6142–6147](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6142-L6147)
+[Drilling.Common/Station/CStationProcess.cs:6142–6147](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6142-L6147)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27716,15 +27716,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:6221–6221](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6221-L6221) | Waiting | False |
-| [Drilling.Common/Station/CStationProcess.cs:6230–6230](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6230-L6230) | Waiting | False |
-| [Drilling.Common/Station/CStationProcess.cs:6240–6240](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6240-L6240) | Waiting | False |
-| [Drilling.Common/Station/CStationProcess.cs:6248–6248](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6248-L6248) | Waiting | False |
-| [Drilling.Common/Station/CStationProcess.cs:6256–6256](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6256-L6256) | Waiting | False |
-| [Drilling.Common/Station/CStationProcess.cs:6262–6262](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6262-L6262) | Waiting | False |
-| [Drilling.Common/Station/CStationProcess.cs:6334–6334](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6334-L6334) | Waiting | False |
-| [Drilling.Common/Station/CStationProcess.cs:6356–6356](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6356-L6356) | Waiting | False |
-| [Drilling.Common/Station/CStationProcess.cs:6363–6363](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6363-L6363) | Waiting | False |
+| [Drilling.Common/Station/CStationProcess.cs:6221–6221](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6221-L6221) | Waiting | False |
+| [Drilling.Common/Station/CStationProcess.cs:6230–6230](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6230-L6230) | Waiting | False |
+| [Drilling.Common/Station/CStationProcess.cs:6240–6240](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6240-L6240) | Waiting | False |
+| [Drilling.Common/Station/CStationProcess.cs:6248–6248](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6248-L6248) | Waiting | False |
+| [Drilling.Common/Station/CStationProcess.cs:6256–6256](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6256-L6256) | Waiting | False |
+| [Drilling.Common/Station/CStationProcess.cs:6262–6262](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6262-L6262) | Waiting | False |
+| [Drilling.Common/Station/CStationProcess.cs:6334–6334](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6334-L6334) | Waiting | False |
+| [Drilling.Common/Station/CStationProcess.cs:6356–6356](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6356-L6356) | Waiting | False |
+| [Drilling.Common/Station/CStationProcess.cs:6363–6363](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6363-L6363) | Waiting | False |
 
 호출하는 대상과 해석 범위:
 
@@ -27755,7 +27755,7 @@ flowchart TD
 
 ### MethodDeclaration `SetStatus` · L6149–6169
 
-[Drilling.Common/Station/CStationProcess.cs:6149–6169](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6149-L6169)
+[Drilling.Common/Station/CStationProcess.cs:6149–6169](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6149-L6169)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27774,14 +27774,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:6146–6146](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6146-L6146) | SetStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:6272–6272](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6272-L6272) | SetStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:6308–6308](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6308-L6308) | SetStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:6338–6338](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6338-L6338) | SetStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:6347–6347](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6347-L6347) | SetStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:6386–6386](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6386-L6386) | SetStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:6390–6390](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6390-L6390) | SetStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:6394–6394](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6394-L6394) | SetStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:6146–6146](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6146-L6146) | SetStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:6272–6272](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6272-L6272) | SetStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:6308–6308](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6308-L6308) | SetStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:6338–6338](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6338-L6338) | SetStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:6347–6347](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6347-L6347) | SetStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:6386–6386](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6386-L6386) | SetStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:6390–6390](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6390-L6390) | SetStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:6394–6394](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6394-L6394) | SetStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -27828,7 +27828,7 @@ flowchart TD
 
 ### MethodDeclaration `Start` · L6171–6181
 
-[Drilling.Common/Station/CStationProcess.cs:6171–6181](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6171-L6181)
+[Drilling.Common/Station/CStationProcess.cs:6171–6181](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6171-L6181)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27841,7 +27841,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4330–4330](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4330-L4330) | _zeroLinePrewait.Start | False |
+| [Drilling.Common/Station/CStationProcess.cs:4330–4330](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4330-L4330) | _zeroLinePrewait.Start | False |
 
 호출하는 대상과 해석 범위:
 
@@ -27881,7 +27881,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L6183–6194
 
-[Drilling.Common/Station/CStationProcess.cs:6183–6194](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6183-L6194)
+[Drilling.Common/Station/CStationProcess.cs:6183–6194](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6183-L6194)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27894,7 +27894,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4333–4333](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4333-L4333) | .Stop | False |
+| [Drilling.Common/Station/CStationProcess.cs:4333–4333](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4333-L4333) | .Stop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -27930,7 +27930,7 @@ flowchart TD
 
 ### MethodDeclaration `Run` · L6196–6409
 
-[Drilling.Common/Station/CStationProcess.cs:6196–6409](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6196-L6409)
+[Drilling.Common/Station/CStationProcess.cs:6196–6409](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6196-L6409)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -27949,7 +27949,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:6179–6179](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6179-L6179) | Run | False |
+| [Drilling.Common/Station/CStationProcess.cs:6179–6179](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6179-L6179) | Run | False |
 
 호출하는 대상과 해석 범위:
 
@@ -27962,7 +27962,7 @@ flowchart TD
 | 6216 | autoEnabled | resolved · 동적 구현 선택 가능 | bool System.Func<bool>.Invoke() |
 | 6219 | DiscardCompleted | resolved | void Drilling.Common.Station.CZeroLinePrewaitMonitor.DiscardCompleted() · Drilling.Common/Station/CStationProcess.cs:6064 |
 | 6221 | Waiting | resolved | void Drilling.Common.Station.CZeroLinePrewaitMonitor.Waiting(string) · Drilling.Common/Station/CStationProcess.cs:6142 |
-| 6225 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Managers/CSettingManager.cs:208 |
+| 6225 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Managers/CSettingManager.cs:209 |
 | 6229 | DiscardCompleted | resolved | void Drilling.Common.Station.CZeroLinePrewaitMonitor.DiscardCompleted() · Drilling.Common/Station/CStationProcess.cs:6064 |
 | 6230 | Waiting | resolved | void Drilling.Common.Station.CZeroLinePrewaitMonitor.Waiting(string) · Drilling.Common/Station/CStationProcess.cs:6142 |
 | 6234 | interfaces.Melsec.GetCachedSnapshot | resolved | System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE> Drilling.Common.Interface.CMelsec.GetCachedSnapshot(System.Collections.Generic.IEnumerable<string>, out System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>) · Drilling.Common/Interface/Melsec/CMelsec.cs:2551 |
@@ -28364,7 +28364,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Signal` · L6235–6235
 
-[Drilling.Common/Station/CStationProcess.cs:6235–6235](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6235-L6235)
+[Drilling.Common/Station/CStationProcess.cs:6235–6235](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6235-L6235)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -28384,7 +28384,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:6260–6260](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6260-L6260) | Signal | False |
+| [Drilling.Common/Station/CStationProcess.cs:6260–6260](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6260-L6260) | Signal | False |
 
 호출하는 대상과 해석 범위:
 
@@ -28406,7 +28406,7 @@ flowchart TD
 
 ### LocalFunctionStatement `RequestActive` · L6318–6322
 
-[Drilling.Common/Station/CStationProcess.cs:6318–6322](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6318-L6322)
+[Drilling.Common/Station/CStationProcess.cs:6318–6322](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6318-L6322)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -28419,15 +28419,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:6343–6343](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6343-L6343) | RequestActive | False |
-| [Drilling.Common/Station/CStationProcess.cs:6353–6353](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6353-L6353) | RequestActive | False |
-| [Drilling.Common/Station/CStationProcess.cs:6377–6377](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6377-L6377) | RequestActive | False |
+| [Drilling.Common/Station/CStationProcess.cs:6343–6343](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6343-L6343) | RequestActive | False |
+| [Drilling.Common/Station/CStationProcess.cs:6353–6353](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6353-L6353) | RequestActive | False |
+| [Drilling.Common/Station/CStationProcess.cs:6377–6377](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6377-L6377) | RequestActive | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 6320 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Managers/CSettingManager.cs:208 |
+| 6320 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Managers/CSettingManager.cs:209 |
 | 6321 | autoEnabled | resolved · 동적 구현 선택 가능 | bool System.Func<bool>.Invoke() |
 | 6321 | recipeId.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 | 6321 | selectedRecipe | resolved · 동적 구현 선택 가능 | string System.Func<string>.Invoke() |
@@ -28448,7 +28448,7 @@ flowchart TD
 
 ### LocalFunctionStatement `StartSignalsOn` · L6323–6330
 
-[Drilling.Common/Station/CStationProcess.cs:6323–6330](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6323-L6330)
+[Drilling.Common/Station/CStationProcess.cs:6323–6330](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6323-L6330)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -28461,7 +28461,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:6353–6353](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6353-L6353) | StartSignalsOn | False |
+| [Drilling.Common/Station/CStationProcess.cs:6353–6353](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6353-L6353) | StartSignalsOn | False |
 
 호출하는 대상과 해석 범위:
 
@@ -28496,7 +28496,7 @@ flowchart TD
 
 ### FieldDeclaration `_stage` · L6422–6422
 
-[Drilling.Common/Station/CStationProcess.cs:6422–6422](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6422-L6422)
+[Drilling.Common/Station/CStationProcess.cs:6422–6422](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6422-L6422)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -28511,7 +28511,7 @@ flowchart TD
 
 ### FieldDeclaration `_vision` · L6423–6423
 
-[Drilling.Common/Station/CStationProcess.cs:6423–6423](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6423-L6423)
+[Drilling.Common/Station/CStationProcess.cs:6423–6423](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6423-L6423)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -28526,7 +28526,7 @@ flowchart TD
 
 ### FieldDeclaration `_saved` · L6424–6424
 
-[Drilling.Common/Station/CStationProcess.cs:6424–6424](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6424-L6424)
+[Drilling.Common/Station/CStationProcess.cs:6424–6424](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6424-L6424)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -28541,7 +28541,7 @@ flowchart TD
 
 ### FieldDeclaration `_advanced` · L6424–6424
 
-[Drilling.Common/Station/CStationProcess.cs:6424–6424](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6424-L6424)
+[Drilling.Common/Station/CStationProcess.cs:6424–6424](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6424-L6424)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -28556,7 +28556,7 @@ flowchart TD
 
 ### FieldDeclaration `_followUpCleanupRequired` · L6425–6425
 
-[Drilling.Common/Station/CStationProcess.cs:6425–6425](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6425-L6425)
+[Drilling.Common/Station/CStationProcess.cs:6425–6425](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6425-L6425)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -28571,7 +28571,7 @@ flowchart TD
 
 ### FieldDeclaration `_acquisitionError` · L6426–6426
 
-[Drilling.Common/Station/CStationProcess.cs:6426–6426](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6426-L6426)
+[Drilling.Common/Station/CStationProcess.cs:6426–6426](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6426-L6426)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -28586,7 +28586,7 @@ flowchart TD
 
 ### FieldDeclaration `_status` · L6427–6430
 
-[Drilling.Common/Station/CStationProcess.cs:6427–6430](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6427-L6430)
+[Drilling.Common/Station/CStationProcess.cs:6427–6430](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6427-L6430)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -28623,7 +28623,7 @@ flowchart TD
 
 ### PropertyDeclaration `Plan` · L6431–6431
 
-[Drilling.Common/Station/CStationProcess.cs:6431–6431](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6431-L6431)
+[Drilling.Common/Station/CStationProcess.cs:6431–6431](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6431-L6431)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -28638,7 +28638,7 @@ flowchart TD
 
 ### PropertyDeclaration `Status` · L6432–6432
 
-[Drilling.Common/Station/CStationProcess.cs:6432–6432](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6432-L6432)
+[Drilling.Common/Station/CStationProcess.cs:6432–6432](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6432-L6432)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -28665,7 +28665,7 @@ flowchart TD
 
 ### PropertyDeclaration `NeedsFollowUpCleanup` · L6435–6435
 
-[Drilling.Common/Station/CStationProcess.cs:6435–6435](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6435-L6435)
+[Drilling.Common/Station/CStationProcess.cs:6435–6435](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6435-L6435)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -28692,7 +28692,7 @@ flowchart TD
 
 ### MethodDeclaration `Set` · L6437–6441
 
-[Drilling.Common/Station/CStationProcess.cs:6437–6441](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6437-L6441)
+[Drilling.Common/Station/CStationProcess.cs:6437–6441](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6437-L6441)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -28713,19 +28713,19 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:6450–6450](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6450-L6450) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:6458–6458](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6458-L6458) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:6461–6461](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6461-L6461) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:6463–6463](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6463-L6463) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:6467–6467](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6467-L6467) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:6484–6484](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6484-L6484) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:6492–6492](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6492-L6492) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:6499–6499](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6499-L6499) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:6504–6504](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6504-L6504) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:6506–6506](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6506-L6506) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:6510–6510](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6510-L6510) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:6522–6522](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6522-L6522) | Set | False |
-| [Drilling.Common/Station/CStationProcess.cs:6644–6644](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6644-L6644) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:6450–6450](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6450-L6450) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:6458–6458](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6458-L6458) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:6461–6461](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6461-L6461) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:6463–6463](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6463-L6463) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:6467–6467](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6467-L6467) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:6484–6484](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6484-L6484) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:6492–6492](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6492-L6492) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:6499–6499](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6499-L6499) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:6504–6504](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6504-L6504) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:6506–6506](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6506-L6506) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:6510–6510](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6510-L6510) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:6522–6522](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6522-L6522) | Set | False |
+| [Drilling.Common/Station/CStationProcess.cs:6644–6644](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6644-L6644) | Set | False |
 
 호출하는 대상과 해석 범위:
 
@@ -28753,7 +28753,7 @@ flowchart TD
 
 ### MethodDeclaration `Prepare` · L6443–6471
 
-[Drilling.Common/Station/CStationProcess.cs:6443–6471](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6443-L6471)
+[Drilling.Common/Station/CStationProcess.cs:6443–6471](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6443-L6471)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -28772,14 +28772,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4271–4271](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4271-L4271) | .Prepare | False |
+| [Drilling.Common/Station/CStationProcess.cs:4271–4271](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4271-L4271) | .Prepare | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 6447 | interfaces.Melsec.Map.Single | resolved | Drilling.Common.Interface.ST_MELSEC_MAP_DATA System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>.Single<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>(System.Func<Drilling.Common.Interface.ST_MELSEC_MAP_DATA, bool>) |
-| 6448 | interfaces.IsSimul | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsSimul(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:398 |
+| 6448 | interfaces.IsSimul | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsSimul(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:408 |
 | 6449 | interfaces.StageReviewSequences.ValidateMoveReadiness | resolved | void Drilling.Common.Station.CStageReviewSequences.ValidateMoveReadiness(int) · Drilling.Common/Station/CStageReviewSequences.cs:118 |
 | 6450 | Set | resolved | void Drilling.Common.Station.CZeroLineProcessCoordinator.Set(string, string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_ZERO_LINE_POINT_RESULT>?) · Drilling.Common/Station/CStationProcess.cs:6437 |
 | 6451 | waitFirstX(plan, token).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
@@ -28871,7 +28871,7 @@ flowchart TD
 
 ### MethodDeclaration `Measure` · L6473–6486
 
-[Drilling.Common/Station/CStationProcess.cs:6473–6486](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6473-L6486)
+[Drilling.Common/Station/CStationProcess.cs:6473–6486](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6473-L6486)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -28890,7 +28890,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4272–4272](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4272-L4272) | .Measure | False |
+| [Drilling.Common/Station/CStationProcess.cs:4272–4272](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4272-L4272) | .Measure | False |
 
 호출하는 대상과 해석 범위:
 
@@ -28934,7 +28934,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadResults` · L6488–6524
 
-[Drilling.Common/Station/CStationProcess.cs:6488–6524](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6488-L6524)
+[Drilling.Common/Station/CStationProcess.cs:6488–6524](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6488-L6524)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -28953,7 +28953,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4277–4277](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4277-L4277) | .ReadResults | False |
+| [Drilling.Common/Station/CStationProcess.cs:4277–4277](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4277-L4277) | .ReadResults | False |
 
 호출하는 대상과 해석 범위:
 
@@ -29038,7 +29038,7 @@ flowchart TD
 
 ### MethodDeclaration `Save` · L6526–6570
 
-[Drilling.Common/Station/CStationProcess.cs:6526–6570](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6526-L6570)
+[Drilling.Common/Station/CStationProcess.cs:6526–6570](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6526-L6570)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -29057,7 +29057,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4273–4273](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4273-L4273) | .Save | False |
+| [Drilling.Common/Station/CStationProcess.cs:4273–4273](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4273-L4273) | .Save | False |
 
 호출하는 대상과 해석 범위:
 
@@ -29074,11 +29074,11 @@ flowchart TD
 | 6551 | SaveFile(token).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
 | 6551 | SaveFile | resolved | System.Threading.Tasks.Task Drilling.Common.Station.CZeroLineProcessCoordinator.SaveFile(System.Threading.CancellationToken) · Drilling.Common/Station/CStationProcess.cs:6600 |
 | 6554 | Status.Results!.Count | resolved | int System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_ZERO_LINE_POINT_RESULT>.Count<Drilling.Common.Review.ST_ZERO_LINE_POINT_RESULT>(System.Func<Drilling.Common.Review.ST_ZERO_LINE_POINT_RESULT, bool>) |
-| 6555 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Managers/CSettingManager.cs:208 |
+| 6555 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Managers/CSettingManager.cs:209 |
 | 6556 | PublishCycleFollowUp(follow, token).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable System.Threading.Tasks.Task.ConfigureAwait(bool) |
 | 6556 | PublishCycleFollowUp | resolved | System.Threading.Tasks.Task Drilling.Common.Station.CZeroLineProcessCoordinator.PublishCycleFollowUp(bool, System.Threading.CancellationToken) · Drilling.Common/Station/CStationProcess.cs:6610 |
 | 6557 | Volatile.Write | resolved | void System.Threading.Volatile.Write<Drilling.Common.Review.ST_ZERO_LINE_CYCLE_STATUS>(ref Drilling.Common.Review.ST_ZERO_LINE_CYCLE_STATUS, Drilling.Common.Review.ST_ZERO_LINE_CYCLE_STATUS) |
-| 6561 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Managers/CSettingManager.cs:208 |
+| 6561 | CRunOptionSettings.Read | resolved | Drilling.Common.Managers.ST_RUN_OPTION_SETTINGS Drilling.Common.Managers.CRunOptionSettings.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Managers/CSettingManager.cs:209 |
 | 6563 | settings.SetValue | candidate | OverloadResolutionFailure |
 | 6563 | (plan.Group % plan.TotalGroups + 1).ToString | resolved | string int.ToString(System.IFormatProvider?) |
 | 6569 | new InvalidDataException | resolved | System.IO.InvalidDataException.InvalidDataException(string?) |
@@ -29160,7 +29160,7 @@ flowchart TD
 
 ### MethodDeclaration `CompleteFollowUp` · L6572–6579
 
-[Drilling.Common/Station/CStationProcess.cs:6572–6579](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6572-L6579)
+[Drilling.Common/Station/CStationProcess.cs:6572–6579](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6572-L6579)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -29180,7 +29180,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4311–4311](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4311-L4311) | (_zeroLineCycle ?? throw new InvalidOperationException("0선 후속 검사 대상이 없습니다.")).CompleteFollowUp | False |
+| [Drilling.Common/Station/CStationProcess.cs:4311–4311](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4311-L4311) | (_zeroLineCycle ?? throw new InvalidOperationException("0선 후속 검사 대상이 없습니다.")).CompleteFollowUp | False |
 
 호출하는 대상과 해석 범위:
 
@@ -29220,7 +29220,7 @@ flowchart TD
 
 ### MethodDeclaration `ResetAfterStop` · L6581–6598
 
-[Drilling.Common/Station/CStationProcess.cs:6581–6598](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6581-L6598)
+[Drilling.Common/Station/CStationProcess.cs:6581–6598](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6581-L6598)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -29239,7 +29239,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1311–1311](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1311-L1311) | previousCycle.ResetAfterStop | False |
+| [Drilling.Common/Station/CStationProcess.cs:1311–1311](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1311-L1311) | previousCycle.ResetAfterStop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -29285,7 +29285,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveFile` · L6600–6608
 
-[Drilling.Common/Station/CStationProcess.cs:6600–6608](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6600-L6608)
+[Drilling.Common/Station/CStationProcess.cs:6600–6608](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6600-L6608)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -29304,9 +29304,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:6536–6536](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6536-L6536) | SaveFile | False |
-| [Drilling.Common/Station/CStationProcess.cs:6551–6551](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6551-L6551) | SaveFile | False |
-| [Drilling.Common/Station/CStationProcess.cs:6646–6646](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6646-L6646) | SaveFile | False |
+| [Drilling.Common/Station/CStationProcess.cs:6536–6536](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6536-L6536) | SaveFile | False |
+| [Drilling.Common/Station/CStationProcess.cs:6551–6551](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6551-L6551) | SaveFile | False |
+| [Drilling.Common/Station/CStationProcess.cs:6646–6646](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6646-L6646) | SaveFile | False |
 
 호출하는 대상과 해석 범위:
 
@@ -29347,7 +29347,7 @@ flowchart TD
 
 ### MethodDeclaration `PublishCycleFollowUp` · L6610–6617
 
-[Drilling.Common/Station/CStationProcess.cs:6610–6617](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6610-L6617)
+[Drilling.Common/Station/CStationProcess.cs:6610–6617](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6610-L6617)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -29367,10 +29367,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:6537–6537](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6537-L6537) | PublishCycleFollowUp | False |
-| [Drilling.Common/Station/CStationProcess.cs:6556–6556](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6556-L6556) | PublishCycleFollowUp | False |
-| [Drilling.Common/Station/CStationProcess.cs:6576–6576](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6576-L6576) | PublishCycleFollowUp | False |
-| [Drilling.Common/Station/CStationProcess.cs:6590–6590](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6590-L6590) | PublishCycleFollowUp | False |
+| [Drilling.Common/Station/CStationProcess.cs:6537–6537](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6537-L6537) | PublishCycleFollowUp | False |
+| [Drilling.Common/Station/CStationProcess.cs:6556–6556](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6556-L6556) | PublishCycleFollowUp | False |
+| [Drilling.Common/Station/CStationProcess.cs:6576–6576](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6576-L6576) | PublishCycleFollowUp | False |
+| [Drilling.Common/Station/CStationProcess.cs:6590–6590](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6590-L6590) | PublishCycleFollowUp | False |
 
 호출하는 대상과 해석 범위:
 
@@ -29408,7 +29408,7 @@ flowchart TD
 
 ### MethodDeclaration `PublishFollowUp` · L6619–6635
 
-[Drilling.Common/Station/CStationProcess.cs:6619–6635](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6619-L6635)
+[Drilling.Common/Station/CStationProcess.cs:6619–6635](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6619-L6635)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -29429,8 +29429,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4289–4289](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4289-L4289) | CZeroLineProcessCoordinator.PublishFollowUp | False |
-| [Drilling.Common/Station/CStationProcess.cs:6615–6615](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6615-L6615) | PublishFollowUp | False |
+| [Drilling.Common/Station/CStationProcess.cs:4289–4289](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4289-L4289) | CZeroLineProcessCoordinator.PublishFollowUp | False |
+| [Drilling.Common/Station/CStationProcess.cs:6615–6615](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6615-L6615) | PublishFollowUp | False |
 
 호출하는 대상과 해석 범위:
 
@@ -29497,7 +29497,7 @@ flowchart TD
 
 ### MethodDeclaration `Release` · L6637–6656
 
-[Drilling.Common/Station/CStationProcess.cs:6637–6656](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6637-L6656)
+[Drilling.Common/Station/CStationProcess.cs:6637–6656](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6637-L6656)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -29510,9 +29510,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4274–4274](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4274-L4274) | .Release | False |
-| [Drilling.Common/Station/CStationProcess.cs:4283–4283](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L4283-L4283) | _zeroLineCycle.Release | False |
-| [Drilling.Common/Station/CStationProcess.cs:6468–6468](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L6468-L6468) | Release | False |
+| [Drilling.Common/Station/CStationProcess.cs:4274–4274](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4274-L4274) | .Release | False |
+| [Drilling.Common/Station/CStationProcess.cs:4283–4283](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L4283-L4283) | _zeroLineCycle.Release | False |
+| [Drilling.Common/Station/CStationProcess.cs:6468–6468](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L6468-L6468) | Release | False |
 
 호출하는 대상과 해석 범위:
 

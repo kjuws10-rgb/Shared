@@ -1,0 +1,302 @@
+{
+  "passed": true,
+  "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+  "checks": [
+    {
+      "path": "manual\\architecture\\01-startup-and-composition.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\01-startup-and-composition.md",
+      "block": 2,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\01-startup-and-composition.md",
+      "block": 3,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\01-startup-and-composition.md",
+      "block": 4,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\01-startup-and-composition.md",
+      "block": 5,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\02-recipe-settings-and-csv.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\02-recipe-settings-and-csv.md",
+      "block": 2,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\02-recipe-settings-and-csv.md",
+      "block": 3,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\02-recipe-settings-and-csv.md",
+      "block": 4,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\03-coordinate-script-and-mof.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\03-coordinate-script-and-mof.md",
+      "block": 2,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\03-coordinate-script-and-mof.md",
+      "block": 3,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\03-coordinate-script-and-mof.md",
+      "block": 4,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\03-coordinate-script-and-mof.md",
+      "block": 5,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\04-product-and-station-lifecycle.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\04-product-and-station-lifecycle.md",
+      "block": 2,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\04-product-and-station-lifecycle.md",
+      "block": 3,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\04-product-and-station-lifecycle.md",
+      "block": 4,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\04-product-and-station-lifecycle.md",
+      "block": 5,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\05-device-interfaces-and-drivers.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\05-device-interfaces-and-drivers.md",
+      "block": 2,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\05-device-interfaces-and-drivers.md",
+      "block": 3,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\06-threading-snapshots-and-logs.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\06-threading-snapshots-and-logs.md",
+      "block": 2,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\06-threading-snapshots-and-logs.md",
+      "block": 3,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\06-threading-snapshots-and-logs.md",
+      "block": 4,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\06-threading-snapshots-and-logs.md",
+      "block": 5,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\06-threading-snapshots-and-logs.md",
+      "block": 6,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\07-change-impact-and-offline-reference.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\07-change-impact-and-offline-reference.md",
+      "block": 2,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\08-alarm-cause-analysis.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\08-alarm-cause-analysis.md",
+      "block": 2,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\09_Log_PM_큐와_이력추적.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\09_Log_PM_큐와_이력추적.md",
+      "block": 2,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\10-stage-glass-data-and-product-fields.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\11-manual-inspection-ui-and-offset-flow.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\11-manual-inspection-ui-and-offset-flow.md",
+      "block": 2,
+      "passed": true
+    },
+    {
+      "path": "manual\\architecture\\11-manual-inspection-ui-and-offset-flow.md",
+      "block": 3,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\01_Review_계획과_좌표계.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\01_Review_계획과_좌표계.md",
+      "block": 2,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\01_Review_계획과_좌표계.md",
+      "block": 3,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\01_Review_계획과_좌표계.md",
+      "block": 4,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\01_Review_계획과_좌표계.md",
+      "block": 5,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\02_Masking_Sampling_IOF.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\02_Masking_Sampling_IOF.md",
+      "block": 2,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\03_Vision_패킷과_단위.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\04_ReviewOffset_적용과_롤백.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\04_ReviewOffset_적용과_롤백.md",
+      "block": 2,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\04_ReviewOffset_적용과_롤백.md",
+      "block": 3,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\05_결과_Revision_Product_연결.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\05_결과_Revision_Product_연결.md",
+      "block": 2,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\05_결과_Revision_Product_연결.md",
+      "block": 3,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\05_결과_Revision_Product_연결.md",
+      "block": 4,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\07_Align_Distortion_윈도우_복구.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\08_ManualInspection_최종보정_연결.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\08_ManualInspection_최종보정_연결.md",
+      "block": 2,
+      "passed": true
+    },
+    {
+      "path": "manual\\review\\08_ManualInspection_최종보정_연결.md",
+      "block": 3,
+      "passed": true
+    },
+    {
+      "path": "report\\02_가공_Review_영향.md",
+      "block": 1,
+      "passed": true
+    },
+    {
+      "path": "report\\03_통합흐름도.md",
+      "block": 1,
+      "passed": true
+    }
+  ],
+  "scope": "Syntax parse of actual manual/report Mermaid, not equipment execution"
+}

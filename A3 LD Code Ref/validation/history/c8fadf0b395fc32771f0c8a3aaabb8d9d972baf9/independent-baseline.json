@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "a3-independent-baseline/2",
+  "checkedAt": "2026-11-25T00:41:13.726033+00:00",
+  "passed": true,
+  "sharedHead": "02939095d93863f4a7686e9014eac1f7a01a4f6d",
+  "selected": {
+    "path": "20261121_085657_SW아키텍쳐분석",
+    "timestamp": "20261121_085657",
+    "eligible": true,
+    "sourceCommit": "334b3599651b2e8e0181fd4459bafaf3cddafff3",
+    "sourceDeclarations": [
+      "- 원본 저장소: https://github.com/kjuws10-rgb/A3Drilling.git"
+    ]
+  },
+  "candidates": [
+    {
+      "path": "20261121_085657_SW아키텍쳐분석",
+      "timestamp": "20261121_085657",
+      "eligible": true,
+      "sourceCommit": "334b3599651b2e8e0181fd4459bafaf3cddafff3",
+      "sourceDeclarations": [
+        "- 원본 저장소: https://github.com/kjuws10-rgb/A3Drilling.git"
+      ]
+    },
+    {
+      "path": "20261120_090030_SW아키텍쳐분석",
+      "timestamp": "20261120_090030",
+      "eligible": true,
+      "sourceCommit": "28764c91d521777b8ee068dd7aaf2d3902ce9fe2",
+      "sourceDeclarations": [
+        "| 원본 저장소 URL | https://github.com/kjuws10-rgb/A3Drilling.git |"
+      ]
+    },
+    {
+      "path": "20261118_090014_SW아키텍쳐분석",
+      "timestamp": "20261118_090014",
+      "eligible": true,
+      "sourceCommit": "96e22cd027c84bf302b23f2949b98985d7f301bb",
+      "sourceDeclarations": [
+        "| 원본 저장소 URL | https://github.com/kjuws10-rgb/A3Drilling.git |"
+      ]
+    },
+    {
+      "path": "20261116_145750_SW아키텍쳐분석",
+      "timestamp": "20261116_145750",
+      "eligible": true,
+      "sourceCommit": "dfa5920e6301d9ec4b0eab1452ae59521aafc986",
+      "sourceDeclarations": [
+        "| 원본 저장소 URL | https://github.com/kjuws10-rgb/A3Drilling.git |"
+      ]
+    },
+    {
+      "path": "20261112_085708_SW아키텍쳐분석",
+      "timestamp": "20261112_085708",
+      "eligible": true,
+      "sourceCommit": "5aee8e58439c9b455cae7c9593c9be986c3e682e",
+      "sourceDeclarations": [
+        "| 원본 저장소 URL | https://github.com/kjuws10-rgb/A3Drilling.git |"
+      ]
+    },
+    {
+      "path": "20261111_090553_SW아키텍쳐분석",
+      "timestamp": "20261111_090553",
+      "eligible": true,
+      "sourceCommit": "a1162209220fd31caa68cbf82b5a98db9588af39",
+      "sourceDeclarations": [
+        "| 원본 저장소 URL | https://github.com/kjuws10-rgb/A3Drilling.git |"
+      ]
+    },
+    {
+      "path": "20261108_090646_SW아키텍쳐분석",
+      "timestamp": "20261108_090646",
+      "eligible": true,
+      "sourceCommit": "3a6b021af7dad60578e7fb85e3191b43b3b3c183",
+      "sourceDeclarations": [
+        "| 원본 저장소 URL | https://github.com/kjuws10-rgb/A3Drilling.git |",
+        "원본 저장소의 파일 수정·추가·삭제·Commit·Push는 하지 않았습니다. Push가 비활성화된 별도 분석 clone과 별도 빌드 clone을 사용했으며 Shared에는 이번 분석 폴더만 게시했습니다. 분석 완료는 생산 수정·빌드 복구·설비 배포 완료를 뜻하지 않습니다."
+      ]
+    },
+    {
+      "path": "20261105_213021_SW아키텍쳐분석",
+      "timestamp": "20261105_213021",
+      "eligible": false,
+      "sourceCommit": "a966ebf527f9ff0f52b1d84a891fda6fc6fc3e6f",
+      "sourceDeclarations": [
+        "원본 저장소에 수정·추가·삭제·Commit·Push를 하지 않았습니다. Push가 비활성화된 별도 분석 Clone과 별도 빌드 Clone을 사용했습니다. Shared에는 이번 분석 폴더만 게시합니다. 분석 완료는 제품 수정·빌드 복구·설비 배포 완료를 뜻하지 않습니다."
+      ]
+    },
+    {
+      "path": "20261102_143906_SW아키텍쳐분석",
+      "timestamp": "20261102_143906",
+      "eligible": false,
+      "sourceCommit": "8872e4ed5176b5d8a39f1711af9501f6fac94deb",
+      "sourceDeclarations": [
+        "원본 저장소의 소스 수정·추가·삭제·Commit·Push는 하지 않았습니다. 분석 Clone의 Push URL은 DISABLED이며 빌드는 별도 검증 Clone에서만 수행했습니다. Shared에는 이번 분석 폴더만 게시합니다."
+      ]
+    }
+  ],
+  "reference": {
+    "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+    "sourceBranch": "master",
+    "sourceCommit": "334b3599651b2e8e0181fd4459bafaf3cddafff3",
+    "validation": {
+      "status": "passed",
+      "scope": "Documentation coverage/provenance/navigation validation; known behavior defects are reported separately, not a program correctness pass",
+      "staticReport": "validation/static-validation.json",
+      "browserReport": "validation/browser-validation.json",
+      "independentReport": "validation/generator-independent-validation.json",
+      "sourceModelReport": "validation/source-model-validation.json",
+      "sourceModelExtractionReport": "validation/source-model-extraction.json",
+      "crosscheckReports": [
+        "validation/architecture-crosscheck.json",
+        "validation/log-manual-crosscheck.json"
+      ],
+      "extractorReport": "validation/extractor-regression-validation.json",
+      "pythonRegressionReport": "validation/python-regression-validation.json",
+      "sourcePreservationReport": "validation/source-preservation.json",
+      "behaviorReport": "validation/log-pure-regression.json",
+      "positiveLogRegressions": {
+        "passed": 27,
+        "total": 27
+      },
+      "logDefectReproductions": {
+        "reproduced": 5,
+        "probes": 5,
+        "distinctFindingGroups": 3
+      },
+      "behaviorStatus": "defects_reproduced_not_program_correctness_pass",
+      "equipmentBuild": "not_run",
+      "equipmentExecution": "not_run",
+      "modelWeightTraining": "not_run",
+      "modelInferenceAccuracy": "not_tested",
+      "gitDiffCheck": "passed"
+    }
+  },
+  "sourceHead": "0219666f9053b907d96d7e0aa7d0c6c1be3a73d4",
+  "sourceWorktreeClean": true,
+  "sourcePushDisabled": true,
+  "sourceHasNewCommit": true,
+  "toolSourceFilesVerified": 9,
+  "toolCopyMatchesFreshShared": true,
+  "scope": "Independent Git HEAD tree baseline selection; new and old dated architecture folder formats considered; other-source README excluded. Existing validated baseline is older than source master, so regeneration is required."
+}

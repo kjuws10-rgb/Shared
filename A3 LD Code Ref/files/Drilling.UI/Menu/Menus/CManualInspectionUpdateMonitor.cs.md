@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | 2f237b8efa8ee47de8aa6af04f4d934474bea4e3bcb759217dfbad1591bb9b8b |
 | 파일 분류 | code |
 | 원본 크기/행 | 3,670 bytes / 69 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -44,7 +44,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_watchers` · L12–12
 
-[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L12-L12)
+[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -65,7 +65,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_roots` · L13–13
 
-[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L13-L13)
+[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -80,7 +80,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_changed` · L14–14
 
-[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L14-L14)
+[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -95,7 +95,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_debounce` · L15–15
 
-[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L15-L15)
+[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -110,7 +110,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_disposed` · L16–16
 
-[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L16-L16)
+[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -125,7 +125,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L18–38
 
-[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:18–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L18-L38)
+[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:18–38](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L18-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -146,9 +146,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [tests/ManualInspection/ControllerHarness/SyncCases.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L263-L263) | new CManualInspectionUpdateMonitor | False |
-| [tests/ManualInspection/ControllerHarness/SyncCases.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L278-L278) | new CManualInspectionUpdateMonitor | False |
-| [tests/ManualInspection/ControllerHarness/SyncCases.cs:291–291](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L291-L291) | new CManualInspectionUpdateMonitor | False |
+| [tests/ManualInspection/ControllerHarness/SyncCases.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/SyncCases.cs#L263-L263) | new CManualInspectionUpdateMonitor | False |
+| [tests/ManualInspection/ControllerHarness/SyncCases.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/SyncCases.cs#L278-L278) | new CManualInspectionUpdateMonitor | False |
+| [tests/ManualInspection/ControllerHarness/SyncCases.cs:291–291](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/SyncCases.cs#L291-L291) | new CManualInspectionUpdateMonitor | False |
 
 호출하는 대상과 해석 범위:
 
@@ -228,7 +228,7 @@ flowchart TD
 
 ### FieldDeclaration `_delay` · L40–40
 
-[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L40-L40)
+[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L40-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -243,7 +243,7 @@ flowchart TD
 
 ### MethodDeclaration `ExistingAncestor` · L41–46
 
-[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:41–46](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L41-L46)
+[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:41–46](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L41-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -262,7 +262,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L26-L26) | ExistingAncestor | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L26-L26) | ExistingAncestor | False |
 
 호출하는 대상과 해석 범위:
 
@@ -301,7 +301,7 @@ flowchart TD
 
 ### MethodDeclaration `FileChanged` · L47–47
 
-[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L47-L47)
+[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L47-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -335,7 +335,7 @@ flowchart TD
 
 ### MethodDeclaration `Schedule` · L48–56
 
-[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:48–56](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L48-L56)
+[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:48–56](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L48-L56)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -355,10 +355,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L34-L34) | Schedule | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L34-L34) | Schedule | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L35-L35) | Schedule | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L47-L47) | Schedule | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L34-L34) | Schedule | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L34-L34) | Schedule | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L35-L35) | Schedule | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L47-L47) | Schedule | False |
 
 호출하는 대상과 해석 범위:
 
@@ -413,7 +413,7 @@ flowchart TD
 
 ### MethodDeclaration `Notify` · L57–62
 
-[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:57–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L57-L62)
+[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:57–62](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L57-L62)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -426,7 +426,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L25-L25) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L25-L25) | Notify | False |
 
 호출하는 대상과 해석 범위:
 
@@ -465,7 +465,7 @@ flowchart TD
 
 ### MethodDeclaration `Dispose` · L63–68
 
-[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:63–68](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L63-L68)
+[Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs:63–68](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs#L63-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -478,8 +478,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L165-L165) | .Dispose | False |
-| [tests/ManualInspection/ControllerHarness/SyncCases.cs:281–281](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L281-L281) | monitor.Dispose | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionController.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L165-L165) | .Dispose | False |
+| [tests/ManualInspection/ControllerHarness/SyncCases.cs:281–281](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/SyncCases.cs#L281-L281) | monitor.Dispose | False |
 
 호출하는 대상과 해석 범위:
 

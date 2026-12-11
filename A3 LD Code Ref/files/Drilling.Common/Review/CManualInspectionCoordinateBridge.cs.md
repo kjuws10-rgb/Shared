@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | 4d1753b71ff3fb62b022b362e94f95c9832452841d3c81f21b38ee3b1c21640c |
 | 파일 분류 | code |
 | 원본 크기/행 | 5,792 bytes / 93 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -38,7 +38,7 @@
 
 ### MethodDeclaration `FromVision` · L15–20
 
-[Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:15–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L15-L20)
+[Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:15–20](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L15-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -61,14 +61,14 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:892–893](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L892-L893) | CManualInspectionCoordinateBridge.FromVision | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:942–942](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L942-L942) | CManualInspectionCoordinateBridge.FromVision | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:185–186](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L185-L186) | CManualInspectionCoordinateBridge.FromVision | False |
-| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L29-L29) | CManualInspectionCoordinateBridge.FromVision | False |
-| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L78-L78) | CManualInspectionCoordinateBridge.FromVision | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Program.cs#L31-L31) | CManualInspectionCoordinateBridge.FromVision | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Program.cs#L39-L39) | CManualInspectionCoordinateBridge.FromVision | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Program.cs#L42-L42) | CManualInspectionCoordinateBridge.FromVision | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:892–893](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L892-L893) | CManualInspectionCoordinateBridge.FromVision | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:942–942](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L942-L942) | CManualInspectionCoordinateBridge.FromVision | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:185–186](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L185-L186) | CManualInspectionCoordinateBridge.FromVision | False |
+| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L29-L29) | CManualInspectionCoordinateBridge.FromVision | False |
+| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L78-L78) | CManualInspectionCoordinateBridge.FromVision | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L31-L31) | CManualInspectionCoordinateBridge.FromVision | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L39-L39) | CManualInspectionCoordinateBridge.FromVision | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L42-L42) | CManualInspectionCoordinateBridge.FromVision | False |
 
 호출하는 대상과 해석 범위:
 
@@ -91,7 +91,7 @@
 
 ### MethodDeclaration `FromStage` · L27–35
 
-[Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:27–35](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L27-L35)
+[Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:27–35](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L27-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -123,11 +123,12 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L19-L19) | FromStage | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L369-L369) | CManualInspectionCoordinateBridge.FromStage | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:335–335](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L335-L335) | CManualInspectionCoordinateBridge.FromStage | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Program.cs#L40-L40) | CManualInspectionCoordinateBridge.FromStage | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Program.cs#L67-L67) | CManualInspectionCoordinateBridge.FromStage | False |
+| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L19-L19) | FromStage | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L369-L369) | CManualInspectionCoordinateBridge.FromStage | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:302–303](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L302-L303) | CManualInspectionCoordinateBridge.FromStage | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:406–406](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L406-L406) | CManualInspectionCoordinateBridge.FromStage | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L40-L40) | CManualInspectionCoordinateBridge.FromStage | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L67-L67) | CManualInspectionCoordinateBridge.FromStage | False |
 
 호출하는 대상과 해석 범위:
 
@@ -173,7 +174,7 @@ flowchart TD
 
 ### MethodDeclaration `FromFile` · L37–43
 
-[Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:37–43](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L37-L43)
+[Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:37–43](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L37-L43)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -194,12 +195,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:360–360](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L360-L360) | CManualInspectionCoordinateBridge.FromFile | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:809–809](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L809-L809) | CManualInspectionCoordinateBridge.FromFile | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1039–1039](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1039-L1039) | CManualInspectionCoordinateBridge.FromFile | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1325–1325](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1325-L1325) | CManualInspectionCoordinateBridge.FromFile | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Program.cs#L52-L52) | CManualInspectionCoordinateBridge.FromFile | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Program.cs#L57-L57) | CManualInspectionCoordinateBridge.FromFile | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:360–360](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L360-L360) | CManualInspectionCoordinateBridge.FromFile | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:809–809](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L809-L809) | CManualInspectionCoordinateBridge.FromFile | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1039–1039](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1039-L1039) | CManualInspectionCoordinateBridge.FromFile | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1325–1325](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1325-L1325) | CManualInspectionCoordinateBridge.FromFile | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L52-L52) | CManualInspectionCoordinateBridge.FromFile | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L57-L57) | CManualInspectionCoordinateBridge.FromFile | False |
 
 호출하는 대상과 해석 범위:
 
@@ -222,7 +223,7 @@ flowchart TD
 
 ### MethodDeclaration `ToFile` · L45–50
 
-[Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:45–50](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L45-L50)
+[Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:45–50](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L45-L50)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -243,11 +244,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1107–1107](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1107-L1107) | CManualInspectionCoordinateBridge.ToFile | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1188–1188](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1188-L1188) | CManualInspectionCoordinateBridge.ToFile | False |
-| [tests/ManualInspection/BackendReadHarness/Program.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/Program.cs#L211-L211) | CManualInspectionCoordinateBridge.ToFile | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Program.cs#L62-L62) | CManualInspectionCoordinateBridge.ToFile | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Program.cs#L69-L69) | CManualInspectionCoordinateBridge.ToFile | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1107–1107](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1107-L1107) | CManualInspectionCoordinateBridge.ToFile | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1188–1188](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1188-L1188) | CManualInspectionCoordinateBridge.ToFile | False |
+| [tests/ManualInspection/BackendReadHarness/Program.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/Program.cs#L211-L211) | CManualInspectionCoordinateBridge.ToFile | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L62-L62) | CManualInspectionCoordinateBridge.ToFile | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L69-L69) | CManualInspectionCoordinateBridge.ToFile | False |
 
 호출하는 대상과 해석 범위:
 
@@ -282,7 +283,7 @@ flowchart TD
 
 ### MethodDeclaration `EvaluateField` · L58–84
 
-[Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:58–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L58-L84)
+[Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:58–84](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L58-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -316,14 +317,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1371–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1371-L1371) | CManualInspectionCoordinateBridge.EvaluateField | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Program.cs#L80-L80) | CManualInspectionCoordinateBridge.EvaluateField | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Program.cs#L89-L89) | CManualInspectionCoordinateBridge.EvaluateField | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Program.cs#L94-L94) | CManualInspectionCoordinateBridge.EvaluateField | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Program.cs#L98-L98) | CManualInspectionCoordinateBridge.EvaluateField | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Program.cs#L99-L99) | CManualInspectionCoordinateBridge.EvaluateField | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Program.cs#L103-L103) | CManualInspectionCoordinateBridge.EvaluateField | False |
-| [tests/ManualInspection/BridgeWriterHarness/Program.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BridgeWriterHarness/Program.cs#L119-L119) | CManualInspectionCoordinateBridge.EvaluateField | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1371–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1371-L1371) | CManualInspectionCoordinateBridge.EvaluateField | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L80-L80) | CManualInspectionCoordinateBridge.EvaluateField | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L89-L89) | CManualInspectionCoordinateBridge.EvaluateField | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L94-L94) | CManualInspectionCoordinateBridge.EvaluateField | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L98-L98) | CManualInspectionCoordinateBridge.EvaluateField | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L99-L99) | CManualInspectionCoordinateBridge.EvaluateField | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L103-L103) | CManualInspectionCoordinateBridge.EvaluateField | False |
+| [tests/ManualInspection/BridgeWriterHarness/Program.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BridgeWriterHarness/Program.cs#L119-L119) | CManualInspectionCoordinateBridge.EvaluateField | False |
 
 호출하는 대상과 해석 범위:
 
@@ -421,7 +422,7 @@ flowchart TD
 
 ### MethodDeclaration `Number` · L86–92
 
-[Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:86–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L86-L92)
+[Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:86–92](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L86-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -441,7 +442,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L65-L65) | Number | False |
+| [Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CManualInspectionCoordinateBridge.cs#L65-L65) | Number | False |
 
 호출하는 대상과 해석 범위:
 

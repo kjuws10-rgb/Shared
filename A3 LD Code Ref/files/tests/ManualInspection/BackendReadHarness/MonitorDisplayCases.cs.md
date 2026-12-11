@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | 7655e96355fd798d75480819d8050ce057076fbf24cea4bb411b7fba1e8caf95 |
 | 파일 분류 | code |
 | 원본 크기/행 | 8,950 bytes / 120 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -47,7 +47,7 @@
 
 ### MethodDeclaration `RunMonitorDisplayChecks` · L10–82
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:10–82](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L10-L82)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:10–82](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L10-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -387,7 +387,7 @@ flowchart TD
 
 ### MethodDeclaration `DisplayMonitor` · L84–99
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:84–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L84-L99)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:84–99](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L84-L99)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -447,7 +447,7 @@ flowchart TD
 
 ### MethodDeclaration `SetDisplay` · L100–101
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:100–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L100-L101)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:100–101](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L100-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -486,7 +486,7 @@ flowchart TD
 
 ### MethodDeclaration `GetDisplay` · L102–103
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:102–103](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L102-L103)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:102–103](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L102-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -524,7 +524,7 @@ flowchart TD
 
 ### MethodDeclaration `DisplayVersion` · L104–105
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:104–105](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L104-L105)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:104–105](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L104-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -560,7 +560,7 @@ flowchart TD
 
 ### FieldDeclaration `Saved` · L109–109
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L109-L109)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L109-L109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -589,7 +589,7 @@ flowchart TD
 
 ### FieldDeclaration `OnRead` · L110–110
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L110-L110)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L110-L110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -604,7 +604,7 @@ flowchart TD
 
 ### FieldDeclaration `Reads` · L111–111
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L111-L111)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L111-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -619,7 +619,7 @@ flowchart TD
 
 ### PropertyDeclaration `RootPath` · L112–112
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L112-L112)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L112-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -634,7 +634,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadLatest` · L113–114
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:113–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L113-L114)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:113–114](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L113-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -683,7 +683,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNew` · L115–115
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L115-L115)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L115-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -719,7 +719,7 @@ flowchart TD
 
 ### MethodDeclaration `FindSourceApplication` · L116–116
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L116-L116)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L116-L116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -755,7 +755,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNewFromSource` · L117–117
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L117-L117)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L117-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -793,7 +793,7 @@ flowchart TD
 
 ### MethodDeclaration `RollbackLatest` · L118–118
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L118-L118)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L118-L118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

@@ -1,0 +1,43 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Popup/COffsetApplyProgressDialog.xaml
+Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: XAML UI 구조·속성·리소스 선언입니다: <Window x:Class="Drilling.UI.Popup.COffsetApplyProgressDialog"
+L000001 | <Window x:Class="Drilling.UI.Popup.COffsetApplyProgressDialog" ⟦EOL⟧
+// 해설 L2: XAML UI 구조·속성·리소스 선언입니다: xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+L000002 |         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" ⟦EOL⟧
+// 해설 L3: XAML UI 구조·속성·리소스 선언입니다: xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+L000003 |         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" ⟦EOL⟧
+// 해설 L4: XAML UI 구조·속성·리소스 선언입니다: Title="OFFSET 적용 중" Width="560" SizeToContent="Height" ResizeMode="NoResize"
+L000004 |         Title="OFFSET 적용 중" Width="560" SizeToContent="Height" ResizeMode="NoResize" ⟦EOL⟧
+// 해설 L5: XAML UI 구조·속성·리소스 선언입니다: WindowStartupLocation="CenterOwner" ShowInTaskbar="False"
+L000005 |         WindowStartupLocation="CenterOwner" ShowInTaskbar="False" ⟦EOL⟧
+// 해설 L6: XAML UI 구조·속성·리소스 선언입니다: Background="{DynamicResource ButtonSecondaryBrush}" Foreground="{DynamicResource TextPrimaryBrush}"
+L000006 |         Background="{DynamicResource ButtonSecondaryBrush}" Foreground="{DynamicResource TextPrimaryBrush}" ⟦EOL⟧
+// 해설 L7: XAML UI 구조·속성·리소스 선언입니다: FontFamily="Segoe UI">
+L000007 |         FontFamily="Segoe UI"> ⟦EOL⟧
+// 해설 L8: XAML UI 구조·속성·리소스 선언입니다: <Border Background="{DynamicResource ButtonSecondaryBrush}"
+L000008 |     <Border Background="{DynamicResource ButtonSecondaryBrush}" ⟦EOL⟧
+// 해설 L9: XAML UI 구조·속성·리소스 선언입니다: BorderBrush="{DynamicResource ButtonSecondaryBorderBrush}" BorderThickness="1" Padding="24">
+L000009 |             BorderBrush="{DynamicResource ButtonSecondaryBorderBrush}" BorderThickness="1" Padding="24"> ⟦EOL⟧
+// 해설 L10: XAML UI 구조·속성·리소스 선언입니다: <StackPanel>
+L000010 |       <StackPanel> ⟦EOL⟧
+// 해설 L11: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="OFFSET 적용 중" FontSize="22" FontWeight="Bold" />
+L000011 |         <TextBlock Text="OFFSET 적용 중" FontSize="22" FontWeight="Bold" /> ⟦EOL⟧
+// 해설 L12: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="MessageText" Text="OFFSET을 적용하고 있습니다. 잠시 기다려 주세요."
+L000012 |         <TextBlock x:Name="MessageText" Text="OFFSET을 적용하고 있습니다. 잠시 기다려 주세요." ⟦EOL⟧
+// 해설 L13: XAML UI 구조·속성·리소스 선언입니다: Margin="0,18,0,0" TextWrapping="Wrap" FontSize="16" />
+L000013 |                    Margin="0,18,0,0" TextWrapping="Wrap" FontSize="16" /> ⟦EOL⟧
+// 해설 L14: XAML UI 구조·속성·리소스 선언입니다: <ProgressBar x:Name="ApplyProgress" Height="18" Margin="0,20,0,4"
+L000014 |         <ProgressBar x:Name="ApplyProgress" Height="18" Margin="0,20,0,4" ⟦EOL⟧
+// 해설 L15: XAML UI 구조·속성·리소스 선언입니다: IsIndeterminate="True" Foreground="{DynamicResource ButtonPrimaryBrush}"
+L000015 |                      IsIndeterminate="True" Foreground="{DynamicResource ButtonPrimaryBrush}" ⟦EOL⟧
+// 해설 L16: XAML UI 구조·속성·리소스 선언입니다: Background="{DynamicResource GridBackgroundBrush}" />
+L000016 |                      Background="{DynamicResource GridBackgroundBrush}" /> ⟦EOL⟧
+// 해설 L17: XAML 요소 범위를 닫습니다.
+L000017 |       </StackPanel> ⟦EOL⟧
+// 해설 L18: XAML 요소 범위를 닫습니다.
+L000018 |     </Border> ⟦EOL⟧
+// 해설 L19: XAML 요소 범위를 닫습니다.
+L000019 | </Window> ⟦EOL⟧

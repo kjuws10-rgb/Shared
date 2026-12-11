@@ -1,474 +1,529 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs
-Commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
 L000001 | using System.Windows; ⟦EOL⟧
 // 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Controls;
 L000002 | using System.Windows.Controls; ⟦EOL⟧
-// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Input;
-L000003 | using System.Windows.Input; ⟦EOL⟧
-L000004 |  ⟦EOL⟧
-// 해설 L5: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Popup;
-L000005 | namespace Drilling.UI.Popup; ⟦EOL⟧
-// 해설 L6: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_DEFAULT_RESTART_CHOICE.Cancel
-L000006 | public enum EN_DEFAULT_RESTART_CHOICE { Cancel, AllFromStart, InspectionFromStart } ⟦EOL⟧
-// 해설 L7: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_GLASS_DATA_SOURCE_CHOICE.Cancel
-L000007 | public enum EN_GLASS_DATA_SOURCE_CHOICE { Cancel, Dummy, StagePcData } ⟦EOL⟧
-L000008 |  ⟦EOL⟧
-// 해설 L9: 타입의 구조/상속 선언입니다: public partial class CRecipeConfirmDialog : Window
-L000009 | public partial class CRecipeConfirmDialog : Window ⟦EOL⟧
-// 해설 L10: 구문 블록 경계입니다.
-L000010 | { ⟦EOL⟧
-// 해설 L11: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CRecipeConfirmDialog._alternateSelected
-L000011 |     private bool _alternateSelected; ⟦EOL⟧
-// 해설 L12: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CRecipeConfirmDialog.ShowConfirmation(string, string, string, bool)
-L000012 |     public static bool ShowConfirmation(string title, string message, string confirmText = "확인", bool useDangerStyle = false) ⟦EOL⟧
-// 해설 L13: 구문 블록 경계입니다 · 소속 ShowConfirmation.
-L000013 |     { ⟦EOL⟧
-// 해설 L14: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog(title, message, confirmText, useDangerStyle) { Owner = Application.Current?.MainWindow } / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog(title, message, confirmText, useDangerStyle) { Owner = Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog(title, message, confirmText, useDangerStyle) { Owner = Application.Current?.MainWindow }
-L000014 |         var dialog = new CRecipeConfirmDialog(title, message, confirmText, useDangerStyle) ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Documents;
+L000003 | using System.Windows.Documents; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Input;
+L000004 | using System.Windows.Input; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Media;
+L000005 | using System.Windows.Media; ⟦EOL⟧
+L000006 |  ⟦EOL⟧
+// 해설 L7: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Popup;
+L000007 | namespace Drilling.UI.Popup; ⟦EOL⟧
+// 해설 L8: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_DEFAULT_RESTART_CHOICE.Cancel
+L000008 | public enum EN_DEFAULT_RESTART_CHOICE { Cancel, AllFromStart, InspectionFromStart } ⟦EOL⟧
+// 해설 L9: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_GLASS_DATA_SOURCE_CHOICE.Cancel
+L000009 | public enum EN_GLASS_DATA_SOURCE_CHOICE { Cancel, Dummy, StagePcData } ⟦EOL⟧
+L000010 |  ⟦EOL⟧
+// 해설 L11: 타입의 구조/상속 선언입니다: public partial class CRecipeConfirmDialog : Window
+L000011 | public partial class CRecipeConfirmDialog : Window ⟦EOL⟧
+// 해설 L12: 구문 블록 경계입니다.
+L000012 | { ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CRecipeConfirmDialog._alternateSelected
+L000013 |     private bool _alternateSelected; ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CRecipeConfirmDialog.ShowConfirmation(string, string, string, bool)
+L000014 |     public static bool ShowConfirmation(string title, string message, string confirmText = "확인", bool useDangerStyle = false) ⟦EOL⟧
 // 해설 L15: 구문 블록 경계입니다 · 소속 ShowConfirmation.
-L000015 |         { ⟦EOL⟧
-// 해설 L16: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
-L000016 |             Owner = Application.Current?.MainWindow ⟦EOL⟧
+L000015 |     { ⟦EOL⟧
+// 해설 L16: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog(title, message, confirmText, useDangerStyle) { Owner = Application.Current?.MainWindow } / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog(title, message, confirmText, useDangerStyle) { Owner = Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog(title, message, confirmText, useDangerStyle) { Owner = Application.Current?.MainWindow }
+L000016 |         var dialog = new CRecipeConfirmDialog(title, message, confirmText, useDangerStyle) ⟦EOL⟧
 // 해설 L17: 구문 블록 경계입니다 · 소속 ShowConfirmation.
-L000017 |         }; ⟦EOL⟧
-// 해설 L18: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 호출자에게 값 또는 제어를 반환합니다: return dialog.ShowDialog() == true;
-L000018 |         return dialog.ShowDialog() == true; ⟦EOL⟧
+L000017 |         { ⟦EOL⟧
+// 해설 L18: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
+L000018 |             Owner = Application.Current?.MainWindow ⟦EOL⟧
 // 해설 L19: 구문 블록 경계입니다 · 소속 ShowConfirmation.
-L000019 |     } ⟦EOL⟧
-L000020 |  ⟦EOL⟧
-// 해설 L21: 선언·서명/매개변수·접근 조건입니다 · int? Drilling.UI.Popup.CRecipeConfirmDialog.ShowReinspectionBeamChoice(string, int)
-L000021 |     internal static int? ShowReinspectionBeamChoice(string message, int maximumBeam) ⟦EOL⟧
-// 해설 L22: 구문 블록 경계입니다 · 소속 ShowReinspectionBeamChoice.
-L000022 |     { ⟦EOL⟧
-// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateReinspectionBeamChoice(message, maximumBeam) / 지역 변수를 선언합니다: var dialog = CreateReinspectionBeamChoice(message, maximumBeam); / 변수의 초기값을 지정합니다: dialog = CreateReinspectionBeamChoice(message, maximumBeam)
-L000023 |         var dialog = CreateReinspectionBeamChoice(message, maximumBeam); ⟦EOL⟧
-// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 결과식을 선택합니다: dialog.ShowDialog() == true ? dialog.ReinspectionBeamComboBox.SelectedIndex : null / 호출자에게 값 또는 제어를 반환합니다: return dialog.ShowDialog() == true ? dialog.ReinspectionBeamComboBox.SelectedIndex : null;
-L000024 |         return dialog.ShowDialog() == true ? dialog.ReinspectionBeamComboBox.SelectedIndex : null; ⟦EOL⟧
-// 해설 L25: 구문 블록 경계입니다 · 소속 ShowReinspectionBeamChoice.
-L000025 |     } ⟦EOL⟧
-L000026 |  ⟦EOL⟧
-// 해설 L27: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateReinspectionBeamChoice(string, int)
-L000027 |     internal static CRecipeConfirmDialog CreateReinspectionBeamChoice(string message, int maximumBeam) ⟦EOL⟧
-// 해설 L28: 구문 블록 경계입니다 · 소속 CreateReinspectionBeamChoice.
-L000028 |     { ⟦EOL⟧
-// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("이동 후 검사", message, "시작", useDangerStyle: false) { Owner = Application.Current?.MainWindow } / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("이동 후 검사", message, "시작", useDangerStyle: false) { Owner = Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("이동 후 검사", message, "시작", useDangerStyle: false) { Owner = Application.Current?.MainWindow }
-L000029 |         var dialog = new CRecipeConfirmDialog("이동 후 검사", message, "시작", useDangerStyle: false) ⟦EOL⟧
+L000019 |         }; ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 호출자에게 값 또는 제어를 반환합니다: return dialog.ShowDialog() == true;
+L000020 |         return dialog.ShowDialog() == true; ⟦EOL⟧
+// 해설 L21: 구문 블록 경계입니다 · 소속 ShowConfirmation.
+L000021 |     } ⟦EOL⟧
+L000022 |  ⟦EOL⟧
+// 해설 L23: 선언·서명/매개변수·접근 조건입니다 · int? Drilling.UI.Popup.CRecipeConfirmDialog.ShowReinspectionBeamChoice(string, int)
+L000023 |     internal static int? ShowReinspectionBeamChoice(string message, int maximumBeam) ⟦EOL⟧
+// 해설 L24: 구문 블록 경계입니다 · 소속 ShowReinspectionBeamChoice.
+L000024 |     { ⟦EOL⟧
+// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateReinspectionBeamChoice(message, maximumBeam) / 지역 변수를 선언합니다: var dialog = CreateReinspectionBeamChoice(message, maximumBeam); / 변수의 초기값을 지정합니다: dialog = CreateReinspectionBeamChoice(message, maximumBeam)
+L000025 |         var dialog = CreateReinspectionBeamChoice(message, maximumBeam); ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 결과식을 선택합니다: dialog.ShowDialog() == true ? dialog.ReinspectionBeamComboBox.SelectedIndex : null / 호출자에게 값 또는 제어를 반환합니다: return dialog.ShowDialog() == true ? dialog.ReinspectionBeamComboBox.SelectedIndex : null;
+L000026 |         return dialog.ShowDialog() == true ? dialog.ReinspectionBeamComboBox.SelectedIndex : null; ⟦EOL⟧
+// 해설 L27: 구문 블록 경계입니다 · 소속 ShowReinspectionBeamChoice.
+L000027 |     } ⟦EOL⟧
+L000028 |  ⟦EOL⟧
+// 해설 L29: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateReinspectionBeamChoice(string, int)
+L000029 |     internal static CRecipeConfirmDialog CreateReinspectionBeamChoice(string message, int maximumBeam) ⟦EOL⟧
 // 해설 L30: 구문 블록 경계입니다 · 소속 CreateReinspectionBeamChoice.
-L000030 |         { ⟦EOL⟧
-// 해설 L31: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
-L000031 |             Owner = Application.Current?.MainWindow ⟦EOL⟧
+L000030 |     { ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("이동 후 검사", message, "시작", useDangerStyle: false) { Owner = Application.Current?.MainWindow } / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("이동 후 검사", message, "시작", useDangerStyle: false) { Owner = Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("이동 후 검사", message, "시작", useDangerStyle: false) { Owner = Application.Current?.MainWindow }
+L000031 |         var dialog = new CRecipeConfirmDialog("이동 후 검사", message, "시작", useDangerStyle: false) ⟦EOL⟧
 // 해설 L32: 구문 블록 경계입니다 · 소속 CreateReinspectionBeamChoice.
-L000032 |         }; ⟦EOL⟧
-// 해설 L33: 값을 대상에 대입합니다: dialog.ReinspectionBeamPanel.Visibility = Visibility.Visible
-L000033 |         dialog.ReinspectionBeamPanel.Visibility = Visibility.Visible; ⟦EOL⟧
-// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ReinspectionBeamComboBox.Items.Add("기존 Beam 유지")
-L000034 |         dialog.ReinspectionBeamComboBox.Items.Add("기존 Beam 유지"); ⟦EOL⟧
-// 해설 L35: 초기화·조건·증감이 있는 반복입니다: for (var beam = 1; beam <= maximumBeam; beam++) / 변수의 초기값을 지정합니다: beam = 1
-L000035 |         for (var beam = 1; beam <= maximumBeam; beam++) ⟦EOL⟧
-// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ReinspectionBeamComboBox.Items.Add($"Beam {beam:00}")
-L000036 |             dialog.ReinspectionBeamComboBox.Items.Add($"Beam {beam:00}"); ⟦EOL⟧
-// 해설 L37: 값을 대상에 대입합니다: dialog.ReinspectionBeamComboBox.SelectedIndex = 0
-L000037 |         dialog.ReinspectionBeamComboBox.SelectedIndex = 0; ⟦EOL⟧
-// 해설 L38: 호출자에게 값 또는 제어를 반환합니다: return dialog;
-L000038 |         return dialog; ⟦EOL⟧
-// 해설 L39: 구문 블록 경계입니다 · 소속 CreateReinspectionBeamChoice.
-L000039 |     } ⟦EOL⟧
-L000040 |  ⟦EOL⟧
-// 해설 L41: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CRecipeConfirmDialog.ShowDuplicateOffsetConfirmation(string, string)
-L000041 |     public static bool ShowDuplicateOffsetConfirmation(string title, string message) ⟦EOL⟧
-// 해설 L42: 구문 블록 경계입니다 · 소속 ShowDuplicateOffsetConfirmation.
-L000042 |     { ⟦EOL⟧
-// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog(title, message, "중복 적용", useDangerStyle: true) { Owner = Application.Current?.MainWindow } / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog(title, message, "중복 적용", useDangerStyle: true) { Owner = Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog(title, message, "중복 적용", useDangerStyle: true) { Owner = Application.Current?.MainWindow }
-L000043 |         var dialog = new CRecipeConfirmDialog(title, message, "중복 적용", useDangerStyle: true) ⟦EOL⟧
+L000032 |         { ⟦EOL⟧
+// 해설 L33: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
+L000033 |             Owner = Application.Current?.MainWindow ⟦EOL⟧
+// 해설 L34: 구문 블록 경계입니다 · 소속 CreateReinspectionBeamChoice.
+L000034 |         }; ⟦EOL⟧
+// 해설 L35: 값을 대상에 대입합니다: dialog.ReinspectionBeamPanel.Visibility = Visibility.Visible
+L000035 |         dialog.ReinspectionBeamPanel.Visibility = Visibility.Visible; ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ReinspectionBeamComboBox.Items.Add("기존 Beam 유지")
+L000036 |         dialog.ReinspectionBeamComboBox.Items.Add("기존 Beam 유지"); ⟦EOL⟧
+// 해설 L37: 초기화·조건·증감이 있는 반복입니다: for (var beam = 1; beam <= maximumBeam; beam++) / 변수의 초기값을 지정합니다: beam = 1
+L000037 |         for (var beam = 1; beam <= maximumBeam; beam++) ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ReinspectionBeamComboBox.Items.Add($"Beam {beam:00}")
+L000038 |             dialog.ReinspectionBeamComboBox.Items.Add($"Beam {beam:00}"); ⟦EOL⟧
+// 해설 L39: 값을 대상에 대입합니다: dialog.ReinspectionBeamComboBox.SelectedIndex = 0
+L000039 |         dialog.ReinspectionBeamComboBox.SelectedIndex = 0; ⟦EOL⟧
+// 해설 L40: 호출자에게 값 또는 제어를 반환합니다: return dialog;
+L000040 |         return dialog; ⟦EOL⟧
+// 해설 L41: 구문 블록 경계입니다 · 소속 CreateReinspectionBeamChoice.
+L000041 |     } ⟦EOL⟧
+L000042 |  ⟦EOL⟧
+// 해설 L43: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CRecipeConfirmDialog.ShowDuplicateOffsetConfirmation(string, string)
+L000043 |     public static bool ShowDuplicateOffsetConfirmation(string title, string message) ⟦EOL⟧
 // 해설 L44: 구문 블록 경계입니다 · 소속 ShowDuplicateOffsetConfirmation.
-L000044 |         { ⟦EOL⟧
-// 해설 L45: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
-L000045 |             Owner = Application.Current?.MainWindow ⟦EOL⟧
+L000044 |     { ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog(title, message, "중복 적용", useDangerStyle: true) { Owner = Application.Current?.Windows.OfType<COffsetApplyProgressDialog>().FirstOrDefault(window => window.IsVisible) ?? Application.Current?.MainW… / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog(title, message, "중복 적용", useDangerStyle: true) { Owner = Application.Current?.Windows.OfType<COffsetApplyProgressDialog>().FirstOrDefault(window => window.IsVisible) ?? Application.Current?.Ma / 변수의 초기값을 지정합니다: dialog = new CRecipeConfir
+L000045 |         var dialog = new CRecipeConfirmDialog(title, message, "중복 적용", useDangerStyle: true) ⟦EOL⟧
 // 해설 L46: 구문 블록 경계입니다 · 소속 ShowDuplicateOffsetConfirmation.
-L000046 |         }; ⟦EOL⟧
-// 해설 L47: 값을 대상에 대입합니다: dialog.CancelButton.Content = "아니오"
-L000047 |         dialog.CancelButton.Content = "아니오"; ⟦EOL⟧
-// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 호출자에게 값 또는 제어를 반환합니다: return dialog.ShowDialog() == true;
-L000048 |         return dialog.ShowDialog() == true; ⟦EOL⟧
+L000046 |         { ⟦EOL⟧
+// 해설 L47: 값을 대상에 대입합니다: Owner = Application.Current?.Windows.OfType<COffsetApplyProgressDialog>().FirstOrDefault(window => window.IsVisible) ?? Application.Current?.MainWindow / 함수·델리게이트 또는 객체 생성자를 호출합니다: .Windows.OfType<COffsetApplyProgressDialog>().FirstOrDefault(window => window.IsVisible) / 함수·델리게이트 또는 객체 생성자를 호출합니다: .Windows.OfType<COffsetApplyProgressDialog>()
+L000047 |             Owner = Application.Current?.Windows.OfType<COffsetApplyProgressDialog>().FirstOrDefault(window => window.IsVisible) ⟦EOL⟧
+// 해설 L48: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CRecipeConfirmDialog.ShowDuplicateOffsetConfirmation(string, string)
+L000048 |                 ?? Application.Current?.MainWindow ⟦EOL⟧
 // 해설 L49: 구문 블록 경계입니다 · 소속 ShowDuplicateOffsetConfirmation.
-L000049 |     } ⟦EOL⟧
-L000050 |  ⟦EOL⟧
-// 해설 L51: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CRecipeConfirmDialog.ShowSavedResultLoadConfirmation(string, string)
-L000051 |     public static bool ShowSavedResultLoadConfirmation(string title, string message) ⟦EOL⟧
-// 해설 L52: 구문 블록 경계입니다 · 소속 ShowSavedResultLoadConfirmation.
-L000052 |     { ⟦EOL⟧
-// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog(title, message, "예, LOAD", useDangerStyle: false) { Owner = Application.Current?.MainWindow } / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog(title, message, "예, LOAD", useDangerStyle: false) { Owner = Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog(title, message, "예, LOAD", useDangerStyle: false) { Owner = Application.Current?.MainWindow }
-L000053 |         var dialog = new CRecipeConfirmDialog(title, message, "예, LOAD", useDangerStyle: false) ⟦EOL⟧
-// 해설 L54: 구문 블록 경계입니다 · 소속 ShowSavedResultLoadConfirmation.
-L000054 |         { ⟦EOL⟧
-// 해설 L55: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
-L000055 |             Owner = Application.Current?.MainWindow ⟦EOL⟧
-// 해설 L56: 구문 블록 경계입니다 · 소속 ShowSavedResultLoadConfirmation.
-L000056 |         }; ⟦EOL⟧
-// 해설 L57: 값을 대상에 대입합니다: dialog.CancelButton.Content = "아니오"
-L000057 |         dialog.CancelButton.Content = "아니오"; ⟦EOL⟧
-// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 호출자에게 값 또는 제어를 반환합니다: return dialog.ShowDialog() == true;
-L000058 |         return dialog.ShowDialog() == true; ⟦EOL⟧
+L000049 |         }; ⟦EOL⟧
+// 해설 L50: 값을 대상에 대입합니다: dialog.CancelButton.Content = "아니오"
+L000050 |         dialog.CancelButton.Content = "아니오"; ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 호출자에게 값 또는 제어를 반환합니다: return dialog.ShowDialog() == true;
+L000051 |         return dialog.ShowDialog() == true; ⟦EOL⟧
+// 해설 L52: 구문 블록 경계입니다 · 소속 ShowDuplicateOffsetConfirmation.
+L000052 |     } ⟦EOL⟧
+L000053 |  ⟦EOL⟧
+// 해설 L54: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CRecipeConfirmDialog.ShowSavedResultLoadConfirmation(string, string)
+L000054 |     public static bool ShowSavedResultLoadConfirmation(string title, string message) ⟦EOL⟧
+// 해설 L55: 구문 블록 경계입니다 · 소속 ShowSavedResultLoadConfirmation.
+L000055 |     { ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog(title, message, "예, LOAD", useDangerStyle: false) { Owner = Application.Current?.MainWindow } / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog(title, message, "예, LOAD", useDangerStyle: false) { Owner = Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog(title, message, "예, LOAD", useDangerStyle: false) { Owner = Application.Current?.MainWindow }
+L000056 |         var dialog = new CRecipeConfirmDialog(title, message, "예, LOAD", useDangerStyle: false) ⟦EOL⟧
+// 해설 L57: 구문 블록 경계입니다 · 소속 ShowSavedResultLoadConfirmation.
+L000057 |         { ⟦EOL⟧
+// 해설 L58: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
+L000058 |             Owner = Application.Current?.MainWindow ⟦EOL⟧
 // 해설 L59: 구문 블록 경계입니다 · 소속 ShowSavedResultLoadConfirmation.
-L000059 |     } ⟦EOL⟧
-L000060 |  ⟦EOL⟧
-// 해설 L61: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CRecipeConfirmDialog.ShowRecipeFolderCopy(string, string)
-L000061 |     public static bool ShowRecipeFolderCopy(string title, string message) ⟦EOL⟧
-// 해설 L62: 구문 블록 경계입니다 · 소속 ShowRecipeFolderCopy.
-L000062 |     { ⟦EOL⟧
-// 해설 L63: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog(title, message, "복사", useDangerStyle: false) { Owner = Application.Current?.MainWindow } / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog(title, message, "복사", useDangerStyle: false) { Owner = Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog(title, message, "복사", useDangerStyle: false) { Owner = Application.Current?.MainWindow }
-L000063 |         var dialog = new CRecipeConfirmDialog(title, message, "복사", useDangerStyle: false) ⟦EOL⟧
-// 해설 L64: 구문 블록 경계입니다 · 소속 ShowRecipeFolderCopy.
-L000064 |         { ⟦EOL⟧
-// 해설 L65: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
-L000065 |             Owner = Application.Current?.MainWindow ⟦EOL⟧
-// 해설 L66: 구문 블록 경계입니다 · 소속 ShowRecipeFolderCopy.
-L000066 |         }; ⟦EOL⟧
-// 해설 L67: 값을 대상에 대입합니다: dialog.CancelButton.Content = "복사 안 함"
-L000067 |         dialog.CancelButton.Content = "복사 안 함"; ⟦EOL⟧
-// 해설 L68: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 호출자에게 값 또는 제어를 반환합니다: return dialog.ShowDialog() == true;
-L000068 |         return dialog.ShowDialog() == true; ⟦EOL⟧
+L000059 |         }; ⟦EOL⟧
+// 해설 L60: 값을 대상에 대입합니다: dialog.CancelButton.Content = "아니오"
+L000060 |         dialog.CancelButton.Content = "아니오"; ⟦EOL⟧
+// 해설 L61: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 호출자에게 값 또는 제어를 반환합니다: return dialog.ShowDialog() == true;
+L000061 |         return dialog.ShowDialog() == true; ⟦EOL⟧
+// 해설 L62: 구문 블록 경계입니다 · 소속 ShowSavedResultLoadConfirmation.
+L000062 |     } ⟦EOL⟧
+L000063 |  ⟦EOL⟧
+// 해설 L64: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CRecipeConfirmDialog.ShowRecipeFolderCopy(string, string)
+L000064 |     public static bool ShowRecipeFolderCopy(string title, string message) ⟦EOL⟧
+// 해설 L65: 구문 블록 경계입니다 · 소속 ShowRecipeFolderCopy.
+L000065 |     { ⟦EOL⟧
+// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog(title, message, "복사", useDangerStyle: false) { Owner = Application.Current?.MainWindow } / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog(title, message, "복사", useDangerStyle: false) { Owner = Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog(title, message, "복사", useDangerStyle: false) { Owner = Application.Current?.MainWindow }
+L000066 |         var dialog = new CRecipeConfirmDialog(title, message, "복사", useDangerStyle: false) ⟦EOL⟧
+// 해설 L67: 구문 블록 경계입니다 · 소속 ShowRecipeFolderCopy.
+L000067 |         { ⟦EOL⟧
+// 해설 L68: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
+L000068 |             Owner = Application.Current?.MainWindow ⟦EOL⟧
 // 해설 L69: 구문 블록 경계입니다 · 소속 ShowRecipeFolderCopy.
-L000069 |     } ⟦EOL⟧
-L000070 |  ⟦EOL⟧
-// 해설 L71: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_GLASS_DATA_SOURCE_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowGlassDataSourceChoice()
-L000071 |     public static EN_GLASS_DATA_SOURCE_CHOICE ShowGlassDataSourceChoice() ⟦EOL⟧
-// 해설 L72: 구문 블록 경계입니다 · 소속 ShowGlassDataSourceChoice.
-L000072 |     { ⟦EOL⟧
-// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog( "Glass 생성", "생성할 Glass Data의 원본을 선택하세요.\n\nSTAGE PC DATA는 MELSEC WF600 Glass Data를 새로 읽습니다.\nDUMMY는 로컬 ID를 생성하고 나머지 항목을 비워 둡니다.", "STAGE PC DATA", useDangerStyle: false) { Owner = Application.Cu… / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog( "Glass 생성", "생성할 Glass Data의 원본을 선택하세요.\n\nSTAGE PC DATA는 MELSEC WF600 Glass Data를 새로 읽습니다.\nDUMMY는 로컬 ID를 생성하고 나머지 항목을 비워 둡니다.", "STAGE PC DATA", useDangerStyle: false) { Owner = Application / 변수의 초기값을 지정합니다: dialog = new CRecipeConfir
-L000073 |         var dialog = new CRecipeConfirmDialog( ⟦EOL⟧
+L000069 |         }; ⟦EOL⟧
+// 해설 L70: 값을 대상에 대입합니다: dialog.CancelButton.Content = "복사 안 함"
+L000070 |         dialog.CancelButton.Content = "복사 안 함"; ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 호출자에게 값 또는 제어를 반환합니다: return dialog.ShowDialog() == true;
+L000071 |         return dialog.ShowDialog() == true; ⟦EOL⟧
+// 해설 L72: 구문 블록 경계입니다 · 소속 ShowRecipeFolderCopy.
+L000072 |     } ⟦EOL⟧
+L000073 |  ⟦EOL⟧
 // 해설 L74: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_GLASS_DATA_SOURCE_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowGlassDataSourceChoice()
-L000074 |             "Glass 생성", ⟦EOL⟧
-// 해설 L75: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_GLASS_DATA_SOURCE_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowGlassDataSourceChoice()
-L000075 |             "생성할 Glass Data의 원본을 선택하세요.\n\nSTAGE PC DATA는 MELSEC WF600 Glass Data를 새로 읽습니다.\nDUMMY는 로컬 ID를 생성하고 나머지 항목을 비워 둡니다.", ⟦EOL⟧
-// 해설 L76: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_GLASS_DATA_SOURCE_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowGlassDataSourceChoice()
-L000076 |             "STAGE PC DATA", ⟦EOL⟧
+L000074 |     public static EN_GLASS_DATA_SOURCE_CHOICE ShowGlassDataSourceChoice() ⟦EOL⟧
+// 해설 L75: 구문 블록 경계입니다 · 소속 ShowGlassDataSourceChoice.
+L000075 |     { ⟦EOL⟧
+// 해설 L76: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog( "Glass 생성", "생성할 Glass Data의 원본을 선택하세요.\n\nSTAGE PC DATA는 MELSEC WF600 Glass Data를 새로 읽습니다.\nDUMMY는 로컬 ID를 생성하고 나머지 항목을 비워 둡니다.", "STAGE PC DATA", useDangerStyle: false) { Owner = Application.Cu… / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog( "Glass 생성", "생성할 Glass Data의 원본을 선택하세요.\n\nSTAGE PC DATA는 MELSEC WF600 Glass Data를 새로 읽습니다.\nDUMMY는 로컬 ID를 생성하고 나머지 항목을 비워 둡니다.", "STAGE PC DATA", useDangerStyle: false) { Owner = Application / 변수의 초기값을 지정합니다: dialog = new CRecipeConfir
+L000076 |         var dialog = new CRecipeConfirmDialog( ⟦EOL⟧
 // 해설 L77: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_GLASS_DATA_SOURCE_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowGlassDataSourceChoice()
-L000077 |             useDangerStyle: false) ⟦EOL⟧
-// 해설 L78: 구문 블록 경계입니다 · 소속 ShowGlassDataSourceChoice.
-L000078 |         { ⟦EOL⟧
-// 해설 L79: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
-L000079 |             Owner = Application.Current?.MainWindow ⟦EOL⟧
-// 해설 L80: 구문 블록 경계입니다 · 소속 ShowGlassDataSourceChoice.
-L000080 |         }; ⟦EOL⟧
-// 해설 L81: 값을 대상에 대입합니다: dialog.CancelButton.Content = "DUMMY"
-L000081 |         dialog.CancelButton.Content = "DUMMY"; ⟦EOL⟧
-// 해설 L82: 값을 대상에 대입합니다: dialog.AbortGap.Width = new GridLength(12) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(12)
-L000082 |         dialog.AbortGap.Width = new GridLength(12); ⟦EOL⟧
-// 해설 L83: 값을 대상에 대입합니다: dialog.AbortColumn.Width = new GridLength(1, GridUnitType.Star) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(1, GridUnitType.Star)
-L000083 |         dialog.AbortColumn.Width = new GridLength(1, GridUnitType.Star); ⟦EOL⟧
-// 해설 L84: 값을 대상에 대입합니다: dialog.AbortButton.Content = "취소"
-L000084 |         dialog.AbortButton.Content = "취소"; ⟦EOL⟧
-// 해설 L85: 값을 대상에 대입합니다: dialog.AbortButton.Visibility = Visibility.Visible
-L000085 |         dialog.AbortButton.Visibility = Visibility.Visible; ⟦EOL⟧
-// 해설 L86: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 지역 변수를 선언합니다: var result = dialog.ShowDialog(); / 변수의 초기값을 지정합니다: result = dialog.ShowDialog()
-L000086 |         var result = dialog.ShowDialog(); ⟦EOL⟧
-// 해설 L87: 조건에 따라 결과식을 선택합니다: result == true ? EN_GLASS_DATA_SOURCE_CHOICE.StagePcData : dialog._alternateSelected ? EN_GLASS_DATA_SOURCE_CHOICE.Dummy : EN_GLASS_DATA_SOURCE_CHOICE.Cancel / 호출자에게 값 또는 제어를 반환합니다: return result == true ? EN_GLASS_DATA_SOURCE_CHOICE.StagePcData : dialog._alternateSelected ? EN_GLASS_DATA_SOURCE_CHOICE.Dummy : EN_GLASS_DATA_SOURCE_CHOICE.Cancel;
-L000087 |         return result == true ⟦EOL⟧
-// 해설 L88: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_GLASS_DATA_SOURCE_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowGlassDataSourceChoice()
-L000088 |             ? EN_GLASS_DATA_SOURCE_CHOICE.StagePcData ⟦EOL⟧
-// 해설 L89: 조건에 따라 결과식을 선택합니다: dialog._alternateSelected ? EN_GLASS_DATA_SOURCE_CHOICE.Dummy : EN_GLASS_DATA_SOURCE_CHOICE.Cancel
-L000089 |             : dialog._alternateSelected ⟦EOL⟧
-// 해설 L90: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_GLASS_DATA_SOURCE_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowGlassDataSourceChoice()
-L000090 |                 ? EN_GLASS_DATA_SOURCE_CHOICE.Dummy ⟦EOL⟧
+L000077 |             "Glass 생성", ⟦EOL⟧
+// 해설 L78: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_GLASS_DATA_SOURCE_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowGlassDataSourceChoice()
+L000078 |             "생성할 Glass Data의 원본을 선택하세요.\n\nSTAGE PC DATA는 MELSEC WF600 Glass Data를 새로 읽습니다.\nDUMMY는 로컬 ID를 생성하고 나머지 항목을 비워 둡니다.", ⟦EOL⟧
+// 해설 L79: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_GLASS_DATA_SOURCE_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowGlassDataSourceChoice()
+L000079 |             "STAGE PC DATA", ⟦EOL⟧
+// 해설 L80: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_GLASS_DATA_SOURCE_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowGlassDataSourceChoice()
+L000080 |             useDangerStyle: false) ⟦EOL⟧
+// 해설 L81: 구문 블록 경계입니다 · 소속 ShowGlassDataSourceChoice.
+L000081 |         { ⟦EOL⟧
+// 해설 L82: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
+L000082 |             Owner = Application.Current?.MainWindow ⟦EOL⟧
+// 해설 L83: 구문 블록 경계입니다 · 소속 ShowGlassDataSourceChoice.
+L000083 |         }; ⟦EOL⟧
+// 해설 L84: 값을 대상에 대입합니다: dialog.CancelButton.Content = "DUMMY"
+L000084 |         dialog.CancelButton.Content = "DUMMY"; ⟦EOL⟧
+// 해설 L85: 값을 대상에 대입합니다: dialog.AbortGap.Width = new GridLength(12) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(12)
+L000085 |         dialog.AbortGap.Width = new GridLength(12); ⟦EOL⟧
+// 해설 L86: 값을 대상에 대입합니다: dialog.AbortColumn.Width = new GridLength(1, GridUnitType.Star) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(1, GridUnitType.Star)
+L000086 |         dialog.AbortColumn.Width = new GridLength(1, GridUnitType.Star); ⟦EOL⟧
+// 해설 L87: 값을 대상에 대입합니다: dialog.AbortButton.Content = "취소"
+L000087 |         dialog.AbortButton.Content = "취소"; ⟦EOL⟧
+// 해설 L88: 값을 대상에 대입합니다: dialog.AbortButton.Visibility = Visibility.Visible
+L000088 |         dialog.AbortButton.Visibility = Visibility.Visible; ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 지역 변수를 선언합니다: var result = dialog.ShowDialog(); / 변수의 초기값을 지정합니다: result = dialog.ShowDialog()
+L000089 |         var result = dialog.ShowDialog(); ⟦EOL⟧
+// 해설 L90: 조건에 따라 결과식을 선택합니다: result == true ? EN_GLASS_DATA_SOURCE_CHOICE.StagePcData : dialog._alternateSelected ? EN_GLASS_DATA_SOURCE_CHOICE.Dummy : EN_GLASS_DATA_SOURCE_CHOICE.Cancel / 호출자에게 값 또는 제어를 반환합니다: return result == true ? EN_GLASS_DATA_SOURCE_CHOICE.StagePcData : dialog._alternateSelected ? EN_GLASS_DATA_SOURCE_CHOICE.Dummy : EN_GLASS_DATA_SOURCE_CHOICE.Cancel;
+L000090 |         return result == true ⟦EOL⟧
 // 해설 L91: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_GLASS_DATA_SOURCE_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowGlassDataSourceChoice()
-L000091 |                 : EN_GLASS_DATA_SOURCE_CHOICE.Cancel; ⟦EOL⟧
-// 해설 L92: 구문 블록 경계입니다 · 소속 ShowGlassDataSourceChoice.
-L000092 |     } ⟦EOL⟧
-L000093 |  ⟦EOL⟧
-// 해설 L94: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000094 |     // true: rename this folder, false: keep it, null: cancel the entire recipe rename. ⟦EOL⟧
-// 해설 L95: 선언·서명/매개변수·접근 조건입니다 · bool? Drilling.UI.Popup.CRecipeConfirmDialog.ShowRecipeFolderRename(string, string)
-L000095 |     public static bool? ShowRecipeFolderRename(string title, string message) ⟦EOL⟧
-// 해설 L96: 구문 블록 경계입니다 · 소속 ShowRecipeFolderRename.
-L000096 |     { ⟦EOL⟧
-// 해설 L97: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateRecipeFolderRename(title, message) / 지역 변수를 선언합니다: var dialog = CreateRecipeFolderRename(title, message); / 변수의 초기값을 지정합니다: dialog = CreateRecipeFolderRename(title, message)
-L000097 |         var dialog = CreateRecipeFolderRename(title, message); ⟦EOL⟧
-// 해설 L98: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 결과식을 선택합니다: dialog.ShowDialog() == true ? true : dialog._alternateSelected ? false : null / 조건에 따라 결과식을 선택합니다: dialog._alternateSelected ? false : null / 호출자에게 값 또는 제어를 반환합니다: return dialog.ShowDialog() == true ? true : dialog._alternateSelected ? false : null;
-L000098 |         return dialog.ShowDialog() == true ? true : dialog._alternateSelected ? false : null; ⟦EOL⟧
+L000091 |             ? EN_GLASS_DATA_SOURCE_CHOICE.StagePcData ⟦EOL⟧
+// 해설 L92: 조건에 따라 결과식을 선택합니다: dialog._alternateSelected ? EN_GLASS_DATA_SOURCE_CHOICE.Dummy : EN_GLASS_DATA_SOURCE_CHOICE.Cancel
+L000092 |             : dialog._alternateSelected ⟦EOL⟧
+// 해설 L93: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_GLASS_DATA_SOURCE_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowGlassDataSourceChoice()
+L000093 |                 ? EN_GLASS_DATA_SOURCE_CHOICE.Dummy ⟦EOL⟧
+// 해설 L94: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_GLASS_DATA_SOURCE_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowGlassDataSourceChoice()
+L000094 |                 : EN_GLASS_DATA_SOURCE_CHOICE.Cancel; ⟦EOL⟧
+// 해설 L95: 구문 블록 경계입니다 · 소속 ShowGlassDataSourceChoice.
+L000095 |     } ⟦EOL⟧
+L000096 |  ⟦EOL⟧
+// 해설 L97: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000097 |     // true: rename this folder, false: keep it, null: cancel the entire recipe rename. ⟦EOL⟧
+// 해설 L98: 선언·서명/매개변수·접근 조건입니다 · bool? Drilling.UI.Popup.CRecipeConfirmDialog.ShowRecipeFolderRename(string, string)
+L000098 |     public static bool? ShowRecipeFolderRename(string title, string message) ⟦EOL⟧
 // 해설 L99: 구문 블록 경계입니다 · 소속 ShowRecipeFolderRename.
-L000099 |     } ⟦EOL⟧
-L000100 |  ⟦EOL⟧
-// 해설 L101: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateRecipeFolderRename(string, string)
-L000101 |     internal static CRecipeConfirmDialog CreateRecipeFolderRename(string title, string message) ⟦EOL⟧
-// 해설 L102: 구문 블록 경계입니다 · 소속 CreateRecipeFolderRename.
-L000102 |     { ⟦EOL⟧
-// 해설 L103: 지역 변수를 선언합니다: var owner = Application.Current?.MainWindow; / 변수의 초기값을 지정합니다: owner = Application.Current?.MainWindow
-L000103 |         var owner = Application.Current?.MainWindow; ⟦EOL⟧
-// 해설 L104: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog(title, message, "함께 변경", useDangerStyle: false) / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog(title, message, "함께 변경", useDangerStyle: false); / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog(title, message, "함께 변경", useDangerStyle: false)
-L000104 |         var dialog = new CRecipeConfirmDialog(title, message, "함께 변경", useDangerStyle: false); ⟦EOL⟧
-// 해설 L105: 조건에 따라 분기합니다: if (owner is not null)
-L000105 |         if (owner is not null) ⟦EOL⟧
-// 해설 L106: 값을 대상에 대입합니다: dialog.Owner = owner
-L000106 |             dialog.Owner = owner; ⟦EOL⟧
-// 해설 L107: 값을 대상에 대입합니다: dialog.CancelButton.Content = "폴더 유지"
-L000107 |         dialog.CancelButton.Content = "폴더 유지"; ⟦EOL⟧
-// 해설 L108: 값을 대상에 대입합니다: dialog.AbortGap.Width = new GridLength(12) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(12)
-L000108 |         dialog.AbortGap.Width = new GridLength(12); ⟦EOL⟧
-// 해설 L109: 값을 대상에 대입합니다: dialog.AbortColumn.Width = new GridLength(1, GridUnitType.Star) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(1, GridUnitType.Star)
-L000109 |         dialog.AbortColumn.Width = new GridLength(1, GridUnitType.Star); ⟦EOL⟧
-// 해설 L110: 값을 대상에 대입합니다: dialog.AbortButton.Visibility = Visibility.Visible
-L000110 |         dialog.AbortButton.Visibility = Visibility.Visible; ⟦EOL⟧
-// 해설 L111: 호출자에게 값 또는 제어를 반환합니다: return dialog;
-L000111 |         return dialog; ⟦EOL⟧
-// 해설 L112: 구문 블록 경계입니다 · 소속 CreateRecipeFolderRename.
-L000112 |     } ⟦EOL⟧
-L000113 |  ⟦EOL⟧
-// 해설 L114: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowRecipeFolderAction(title, message, "함께 삭제", true)
-L000114 |     public static bool ShowRecipeFolderDelete(string title, string message) => ShowRecipeFolderAction(title, message, "함께 삭제", true); ⟦EOL⟧
-// 해설 L115: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CRecipeConfirmDialog.ShowRecipeFolderAction(string, string, string, bool)
-L000115 |     private static bool ShowRecipeFolderAction(string title, string message, string action, bool danger) ⟦EOL⟧
-// 해설 L116: 구문 블록 경계입니다 · 소속 ShowRecipeFolderAction.
-L000116 |     { ⟦EOL⟧
-// 해설 L117: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog(title, message, action, danger) { Owner = Application.Current?.MainWindow } / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog(title, message, action, danger) { Owner = Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog(title, message, action, danger) { Owner = Application.Current?.MainWindow }
-L000117 |         var dialog = new CRecipeConfirmDialog(title, message, action, danger) ⟦EOL⟧
-// 해설 L118: 구문 블록 경계입니다 · 소속 ShowRecipeFolderAction.
-L000118 |         { ⟦EOL⟧
-// 해설 L119: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
-L000119 |             Owner = Application.Current?.MainWindow ⟦EOL⟧
-// 해설 L120: 구문 블록 경계입니다 · 소속 ShowRecipeFolderAction.
-L000120 |         }; ⟦EOL⟧
-// 해설 L121: 값을 대상에 대입합니다: dialog.CancelButton.Content = "폴더 유지"
-L000121 |         dialog.CancelButton.Content = "폴더 유지"; ⟦EOL⟧
-// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 호출자에게 값 또는 제어를 반환합니다: return dialog.ShowDialog() == true;
-L000122 |         return dialog.ShowDialog() == true; ⟦EOL⟧
+L000099 |     { ⟦EOL⟧
+// 해설 L100: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateRecipeFolderRename(title, message) / 지역 변수를 선언합니다: var dialog = CreateRecipeFolderRename(title, message); / 변수의 초기값을 지정합니다: dialog = CreateRecipeFolderRename(title, message)
+L000100 |         var dialog = CreateRecipeFolderRename(title, message); ⟦EOL⟧
+// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 조건에 따라 결과식을 선택합니다: dialog.ShowDialog() == true ? true : dialog._alternateSelected ? false : null / 조건에 따라 결과식을 선택합니다: dialog._alternateSelected ? false : null / 호출자에게 값 또는 제어를 반환합니다: return dialog.ShowDialog() == true ? true : dialog._alternateSelected ? false : null;
+L000101 |         return dialog.ShowDialog() == true ? true : dialog._alternateSelected ? false : null; ⟦EOL⟧
+// 해설 L102: 구문 블록 경계입니다 · 소속 ShowRecipeFolderRename.
+L000102 |     } ⟦EOL⟧
+L000103 |  ⟦EOL⟧
+// 해설 L104: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateRecipeFolderRename(string, string)
+L000104 |     internal static CRecipeConfirmDialog CreateRecipeFolderRename(string title, string message) ⟦EOL⟧
+// 해설 L105: 구문 블록 경계입니다 · 소속 CreateRecipeFolderRename.
+L000105 |     { ⟦EOL⟧
+// 해설 L106: 지역 변수를 선언합니다: var owner = Application.Current?.MainWindow; / 변수의 초기값을 지정합니다: owner = Application.Current?.MainWindow
+L000106 |         var owner = Application.Current?.MainWindow; ⟦EOL⟧
+// 해설 L107: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog(title, message, "함께 변경", useDangerStyle: false) / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog(title, message, "함께 변경", useDangerStyle: false); / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog(title, message, "함께 변경", useDangerStyle: false)
+L000107 |         var dialog = new CRecipeConfirmDialog(title, message, "함께 변경", useDangerStyle: false); ⟦EOL⟧
+// 해설 L108: 조건에 따라 분기합니다: if (owner is not null)
+L000108 |         if (owner is not null) ⟦EOL⟧
+// 해설 L109: 값을 대상에 대입합니다: dialog.Owner = owner
+L000109 |             dialog.Owner = owner; ⟦EOL⟧
+// 해설 L110: 값을 대상에 대입합니다: dialog.CancelButton.Content = "폴더 유지"
+L000110 |         dialog.CancelButton.Content = "폴더 유지"; ⟦EOL⟧
+// 해설 L111: 값을 대상에 대입합니다: dialog.AbortGap.Width = new GridLength(12) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(12)
+L000111 |         dialog.AbortGap.Width = new GridLength(12); ⟦EOL⟧
+// 해설 L112: 값을 대상에 대입합니다: dialog.AbortColumn.Width = new GridLength(1, GridUnitType.Star) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(1, GridUnitType.Star)
+L000112 |         dialog.AbortColumn.Width = new GridLength(1, GridUnitType.Star); ⟦EOL⟧
+// 해설 L113: 값을 대상에 대입합니다: dialog.AbortButton.Visibility = Visibility.Visible
+L000113 |         dialog.AbortButton.Visibility = Visibility.Visible; ⟦EOL⟧
+// 해설 L114: 호출자에게 값 또는 제어를 반환합니다: return dialog;
+L000114 |         return dialog; ⟦EOL⟧
+// 해설 L115: 구문 블록 경계입니다 · 소속 CreateRecipeFolderRename.
+L000115 |     } ⟦EOL⟧
+L000116 |  ⟦EOL⟧
+// 해설 L117: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowRecipeFolderAction(title, message, "함께 삭제", true)
+L000117 |     public static bool ShowRecipeFolderDelete(string title, string message) => ShowRecipeFolderAction(title, message, "함께 삭제", true); ⟦EOL⟧
+// 해설 L118: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CRecipeConfirmDialog.ShowRecipeFolderAction(string, string, string, bool)
+L000118 |     private static bool ShowRecipeFolderAction(string title, string message, string action, bool danger) ⟦EOL⟧
+// 해설 L119: 구문 블록 경계입니다 · 소속 ShowRecipeFolderAction.
+L000119 |     { ⟦EOL⟧
+// 해설 L120: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog(title, message, action, danger) { Owner = Application.Current?.MainWindow } / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog(title, message, action, danger) { Owner = Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog(title, message, action, danger) { Owner = Application.Current?.MainWindow }
+L000120 |         var dialog = new CRecipeConfirmDialog(title, message, action, danger) ⟦EOL⟧
+// 해설 L121: 구문 블록 경계입니다 · 소속 ShowRecipeFolderAction.
+L000121 |         { ⟦EOL⟧
+// 해설 L122: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
+L000122 |             Owner = Application.Current?.MainWindow ⟦EOL⟧
 // 해설 L123: 구문 블록 경계입니다 · 소속 ShowRecipeFolderAction.
-L000123 |     } ⟦EOL⟧
-L000124 |  ⟦EOL⟧
-// 해설 L125: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CRecipeConfirmDialog.ShowCompletion(string, string, Window?)
-L000125 |     public static void ShowCompletion(string title, string message, Window? owner = null) ⟦EOL⟧
-// 해설 L126: 구문 블록 경계입니다 · 소속 ShowCompletion.
-L000126 |     { ⟦EOL⟧
-// 해설 L127: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowMessage(title, message, useDangerStyle: false, owner)
-L000127 |         ShowMessage(title, message, useDangerStyle: false, owner); ⟦EOL⟧
-// 해설 L128: 구문 블록 경계입니다 · 소속 ShowCompletion.
-L000128 |     } ⟦EOL⟧
-L000129 |  ⟦EOL⟧
-// 해설 L130: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CRecipeConfirmDialog.ShowWarning(string, string, Window?)
-L000130 |     public static void ShowWarning(string title, string message, Window? owner = null) ⟦EOL⟧
-// 해설 L131: 구문 블록 경계입니다 · 소속 ShowWarning.
-L000131 |     { ⟦EOL⟧
-// 해설 L132: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowMessage(title, message, useDangerStyle: true, owner)
-L000132 |         ShowMessage(title, message, useDangerStyle: true, owner); ⟦EOL⟧
-// 해설 L133: 구문 블록 경계입니다 · 소속 ShowWarning.
-L000133 |     } ⟦EOL⟧
-L000134 |  ⟦EOL⟧
-// 해설 L135: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowReviewResumeChoice(string)
-L000135 |     public static EN_REVIEW_RESUME_CHOICE ShowReviewResumeChoice(string message) ⟦EOL⟧
-// 해설 L136: 구문 블록 경계입니다 · 소속 ShowReviewResumeChoice.
-L000136 |     { ⟦EOL⟧
-// 해설 L137: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("미완료 Review 확인", message, "이어서 검사", useDangerStyle: false) { Owner = Application.Current?.MainWindow } / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("미완료 Review 확인", message, "이어서 검사", useDangerStyle: false) { Owner = Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("미완료 Review 확인", message, "이어서 검사", useDangerStyle: false) { Owner = Application.Current?.MainWindow }
-L000137 |         var dialog = new CRecipeConfirmDialog("미완료 Review 확인", message, "이어서 검사", useDangerStyle: false) ⟦EOL⟧
-// 해설 L138: 구문 블록 경계입니다 · 소속 ShowReviewResumeChoice.
-L000138 |         { ⟦EOL⟧
-// 해설 L139: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
-L000139 |             Owner = Application.Current?.MainWindow ⟦EOL⟧
-// 해설 L140: 구문 블록 경계입니다 · 소속 ShowReviewResumeChoice.
-L000140 |         }; ⟦EOL⟧
-// 해설 L141: 값을 대상에 대입합니다: dialog.CancelButton.Content = "처음부터"
-L000141 |         dialog.CancelButton.Content = "처음부터"; ⟦EOL⟧
-// 해설 L142: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 지역 변수를 선언합니다: var result = dialog.ShowDialog(); / 변수의 초기값을 지정합니다: result = dialog.ShowDialog()
-L000142 |         var result = dialog.ShowDialog(); ⟦EOL⟧
-// 해설 L143: 조건에 따라 분기합니다: if (result == true)
-L000143 |         if (result == true) ⟦EOL⟧
-// 해설 L144: 구문 블록 경계입니다 · 소속 ShowReviewResumeChoice.
-L000144 |         { ⟦EOL⟧
-// 해설 L145: 호출자에게 값 또는 제어를 반환합니다: return EN_REVIEW_RESUME_CHOICE.Resume;
-L000145 |             return EN_REVIEW_RESUME_CHOICE.Resume; ⟦EOL⟧
-// 해설 L146: 구문 블록 경계입니다 · 소속 ShowReviewResumeChoice.
-L000146 |         } ⟦EOL⟧
-L000147 |  ⟦EOL⟧
-// 해설 L148: 조건에 따라 결과식을 선택합니다: dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel / 호출자에게 값 또는 제어를 반환합니다: return dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel;
-L000148 |         return dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel; ⟦EOL⟧
+L000123 |         }; ⟦EOL⟧
+// 해설 L124: 값을 대상에 대입합니다: dialog.CancelButton.Content = "폴더 유지"
+L000124 |         dialog.CancelButton.Content = "폴더 유지"; ⟦EOL⟧
+// 해설 L125: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 호출자에게 값 또는 제어를 반환합니다: return dialog.ShowDialog() == true;
+L000125 |         return dialog.ShowDialog() == true; ⟦EOL⟧
+// 해설 L126: 구문 블록 경계입니다 · 소속 ShowRecipeFolderAction.
+L000126 |     } ⟦EOL⟧
+L000127 |  ⟦EOL⟧
+// 해설 L128: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CRecipeConfirmDialog.ShowCompletion(string, string, Window?)
+L000128 |     public static void ShowCompletion(string title, string message, Window? owner = null) ⟦EOL⟧
+// 해설 L129: 구문 블록 경계입니다 · 소속 ShowCompletion.
+L000129 |     { ⟦EOL⟧
+// 해설 L130: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowMessage(title, message, useDangerStyle: false, owner)
+L000130 |         ShowMessage(title, message, useDangerStyle: false, owner); ⟦EOL⟧
+// 해설 L131: 구문 블록 경계입니다 · 소속 ShowCompletion.
+L000131 |     } ⟦EOL⟧
+L000132 |  ⟦EOL⟧
+// 해설 L133: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CRecipeConfirmDialog.ShowWarning(string, string, Window?)
+L000133 |     public static void ShowWarning(string title, string message, Window? owner = null) ⟦EOL⟧
+// 해설 L134: 구문 블록 경계입니다 · 소속 ShowWarning.
+L000134 |     { ⟦EOL⟧
+// 해설 L135: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowMessage(title, message, useDangerStyle: true, owner)
+L000135 |         ShowMessage(title, message, useDangerStyle: true, owner); ⟦EOL⟧
+// 해설 L136: 구문 블록 경계입니다 · 소속 ShowWarning.
+L000136 |     } ⟦EOL⟧
+L000137 |  ⟦EOL⟧
+// 해설 L138: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowReviewResumeChoice(string)
+L000138 |     public static EN_REVIEW_RESUME_CHOICE ShowReviewResumeChoice(string message) ⟦EOL⟧
+// 해설 L139: 구문 블록 경계입니다 · 소속 ShowReviewResumeChoice.
+L000139 |     { ⟦EOL⟧
+// 해설 L140: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("미완료 Review 확인", message, "이어서 검사", useDangerStyle: false) { Owner = Application.Current?.MainWindow } / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("미완료 Review 확인", message, "이어서 검사", useDangerStyle: false) { Owner = Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("미완료 Review 확인", message, "이어서 검사", useDangerStyle: false) { Owner = Application.Current?.MainWindow }
+L000140 |         var dialog = new CRecipeConfirmDialog("미완료 Review 확인", message, "이어서 검사", useDangerStyle: false) ⟦EOL⟧
+// 해설 L141: 구문 블록 경계입니다 · 소속 ShowReviewResumeChoice.
+L000141 |         { ⟦EOL⟧
+// 해설 L142: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
+L000142 |             Owner = Application.Current?.MainWindow ⟦EOL⟧
+// 해설 L143: 구문 블록 경계입니다 · 소속 ShowReviewResumeChoice.
+L000143 |         }; ⟦EOL⟧
+// 해설 L144: 값을 대상에 대입합니다: dialog.CancelButton.Content = "처음부터"
+L000144 |         dialog.CancelButton.Content = "처음부터"; ⟦EOL⟧
+// 해설 L145: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 지역 변수를 선언합니다: var result = dialog.ShowDialog(); / 변수의 초기값을 지정합니다: result = dialog.ShowDialog()
+L000145 |         var result = dialog.ShowDialog(); ⟦EOL⟧
+// 해설 L146: 조건에 따라 분기합니다: if (result == true)
+L000146 |         if (result == true) ⟦EOL⟧
+// 해설 L147: 구문 블록 경계입니다 · 소속 ShowReviewResumeChoice.
+L000147 |         { ⟦EOL⟧
+// 해설 L148: 호출자에게 값 또는 제어를 반환합니다: return EN_REVIEW_RESUME_CHOICE.Resume;
+L000148 |             return EN_REVIEW_RESUME_CHOICE.Resume; ⟦EOL⟧
 // 해설 L149: 구문 블록 경계입니다 · 소속 ShowReviewResumeChoice.
-L000149 |     } ⟦EOL⟧
+L000149 |         } ⟦EOL⟧
 L000150 |  ⟦EOL⟧
-// 해설 L151: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowFineRetryChoice(string)
-L000151 |     public static EN_REVIEW_RESUME_CHOICE ShowFineRetryChoice(string message) ⟦EOL⟧
-// 해설 L152: 구문 블록 경계입니다 · 소속 ShowFineRetryChoice.
-L000152 |     { ⟦EOL⟧
-// 해설 L153: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateFineRetryChoice(message) / 지역 변수를 선언합니다: var dialog = CreateFineRetryChoice(message); / 변수의 초기값을 지정합니다: dialog = CreateFineRetryChoice(message)
-L000153 |         var dialog = CreateFineRetryChoice(message); ⟦EOL⟧
-// 해설 L154: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 지역 변수를 선언합니다: var result = dialog.ShowDialog(); / 변수의 초기값을 지정합니다: result = dialog.ShowDialog()
-L000154 |         var result = dialog.ShowDialog(); ⟦EOL⟧
-// 해설 L155: 조건에 따라 결과식을 선택합니다: result == true ? EN_REVIEW_RESUME_CHOICE.Resume : dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel / 조건에 따라 결과식을 선택합니다: dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel / 호출자에게 값 또는 제어를 반환합니다: return result == true ? EN_REVIEW_RESUME_CHOICE.Resume : dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel;
-L000155 |         return result == true ? EN_REVIEW_RESUME_CHOICE.Resume : dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel; ⟦EOL⟧
-// 해설 L156: 구문 블록 경계입니다 · 소속 ShowFineRetryChoice.
-L000156 |     } ⟦EOL⟧
-L000157 |  ⟦EOL⟧
-// 해설 L158: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_DEFAULT_RESTART_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowDefaultRestartChoice(string)
-L000158 |     public static EN_DEFAULT_RESTART_CHOICE ShowDefaultRestartChoice(string message) ⟦EOL⟧
-// 해설 L159: 구문 블록 경계입니다 · 소속 ShowDefaultRestartChoice.
-L000159 |     { ⟦EOL⟧
-// 해설 L160: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateDefaultRestartChoice(message) / 지역 변수를 선언합니다: var dialog = CreateDefaultRestartChoice(message); / 변수의 초기값을 지정합니다: dialog = CreateDefaultRestartChoice(message)
-L000160 |         var dialog = CreateDefaultRestartChoice(message); ⟦EOL⟧
-// 해설 L161: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 지역 변수를 선언합니다: var result = dialog.ShowDialog(); / 변수의 초기값을 지정합니다: result = dialog.ShowDialog()
-L000161 |         var result = dialog.ShowDialog(); ⟦EOL⟧
-// 해설 L162: 조건에 따라 결과식을 선택합니다: result == true ? EN_DEFAULT_RESTART_CHOICE.InspectionFromStart : dialog._alternateSelected ? EN_DEFAULT_RESTART_CHOICE.AllFromStart : EN_DEFAULT_RESTART_CHOICE.Cancel / 조건에 따라 결과식을 선택합니다: dialog._alternateSelected ? EN_DEFAULT_RESTART_CHOICE.AllFromStart : EN_DEFAULT_RESTART_CHOICE.Cancel / 호출자에게 값 또는 제어를 반환합니다: return result == true ? EN_DEFAULT_RESTART_CHOICE.InspectionFromStart : dialog._alternateSelected ? EN_DEFAULT_RESTART_CHOICE.AllFromStart : EN_DEFAULT_RESTART_CHOICE.Cancel;
-L000162 |         return result == true ? EN_DEFAULT_RESTART_CHOICE.InspectionFromStart : dialog._alternateSelected ? EN_DEFAULT_RESTART_CHOICE.AllFromStart : EN_DEFAULT_RESTART_CHOICE.Cancel; ⟦EOL⟧
-// 해설 L163: 구문 블록 경계입니다 · 소속 ShowDefaultRestartChoice.
-L000163 |     } ⟦EOL⟧
-L000164 |  ⟦EOL⟧
-// 해설 L165: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateDefaultRestartChoice(string)
-L000165 |     internal static CRecipeConfirmDialog CreateDefaultRestartChoice(string message) ⟦EOL⟧
-// 해설 L166: 구문 블록 경계입니다 · 소속 CreateDefaultRestartChoice.
-L000166 |     { ⟦EOL⟧
-// 해설 L167: 지역 변수를 선언합니다: var owner = Application.Current?.MainWindow; / 변수의 초기값을 지정합니다: owner = Application.Current?.MainWindow
-L000167 |         var owner = Application.Current?.MainWindow; ⟦EOL⟧
-// 해설 L168: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("Default 전체 실행 재시작", message, "검사부터 다시", useDangerStyle: false) / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("Default 전체 실행 재시작", message, "검사부터 다시", useDangerStyle: false); / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("Default 전체 실행 재시작", message, "검사부터 다시", useDangerStyle: false)
-L000168 |         var dialog = new CRecipeConfirmDialog("Default 전체 실행 재시작", message, "검사부터 다시", useDangerStyle: false); ⟦EOL⟧
-// 해설 L169: 값을 대상에 대입합니다: dialog.Owner = owner / 조건에 따라 분기합니다: if (owner is not null)
-L000169 |         if (owner is not null) dialog.Owner = owner; ⟦EOL⟧
-// 해설 L170: 값을 대상에 대입합니다: dialog.CancelButton.Content = "처음부터"
-L000170 |         dialog.CancelButton.Content = "처음부터"; ⟦EOL⟧
-// 해설 L171: 값을 대상에 대입합니다: dialog.AbortGap.Width = new GridLength(12) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(12)
-L000171 |         dialog.AbortGap.Width = new GridLength(12); ⟦EOL⟧
-// 해설 L172: 값을 대상에 대입합니다: dialog.AbortColumn.Width = new GridLength(1, GridUnitType.Star) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(1, GridUnitType.Star)
-L000172 |         dialog.AbortColumn.Width = new GridLength(1, GridUnitType.Star); ⟦EOL⟧
-// 해설 L173: 값을 대상에 대입합니다: dialog.AbortButton.Visibility = Visibility.Visible
-L000173 |         dialog.AbortButton.Visibility = Visibility.Visible; ⟦EOL⟧
-// 해설 L174: 호출자에게 값 또는 제어를 반환합니다: return dialog;
-L000174 |         return dialog; ⟦EOL⟧
-// 해설 L175: 구문 블록 경계입니다 · 소속 CreateDefaultRestartChoice.
-L000175 |     } ⟦EOL⟧
-L000176 |  ⟦EOL⟧
-// 해설 L177: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateFineRetryChoice(string)
-L000177 |     internal static CRecipeConfirmDialog CreateFineRetryChoice(string message) ⟦EOL⟧
-// 해설 L178: 구문 블록 경계입니다 · 소속 CreateFineRetryChoice.
-L000178 |     { ⟦EOL⟧
-// 해설 L179: 지역 변수를 선언합니다: var owner = Application.Current?.MainWindow; / 변수의 초기값을 지정합니다: owner = Application.Current?.MainWindow
-L000179 |         var owner = Application.Current?.MainWindow; ⟦EOL⟧
-// 해설 L180: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("FINE NG 재검사", message, "NG 라인부터", useDangerStyle: false) / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("FINE NG 재검사", message, "NG 라인부터", useDangerStyle: false); / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("FINE NG 재검사", message, "NG 라인부터", useDangerStyle: false)
-L000180 |         var dialog = new CRecipeConfirmDialog("FINE NG 재검사", message, "NG 라인부터", useDangerStyle: false); ⟦EOL⟧
-// 해설 L181: 조건에 따라 분기합니다: if (owner is not null)
-L000181 |         if (owner is not null) ⟦EOL⟧
-// 해설 L182: 값을 대상에 대입합니다: dialog.Owner = owner
-L000182 |             dialog.Owner = owner; ⟦EOL⟧
-// 해설 L183: 값을 대상에 대입합니다: dialog.CancelButton.Content = "처음부터"
-L000183 |         dialog.CancelButton.Content = "처음부터"; ⟦EOL⟧
-// 해설 L184: 호출자에게 값 또는 제어를 반환합니다: return dialog;
-L000184 |         return dialog; ⟦EOL⟧
-// 해설 L185: 구문 블록 경계입니다 · 소속 CreateFineRetryChoice.
-L000185 |     } ⟦EOL⟧
-L000186 |  ⟦EOL⟧
-// 해설 L187: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CRecipeConfirmDialog.ShowMessage(string, string, bool, Window?)
-L000187 |     private static void ShowMessage(string title, string message, bool useDangerStyle, Window? owner) ⟦EOL⟧
-// 해설 L188: 구문 블록 경계입니다 · 소속 ShowMessage.
-L000188 |     { ⟦EOL⟧
-// 해설 L189: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog(title, message, "확인", useDangerStyle) { Owner = owner ?? Application.Current?.MainWindow } / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog(title, message, "확인", useDangerStyle) { Owner = owner ?? Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog(title, message, "확인", useDangerStyle) { Owner = owner ?? Application.Current?.MainWindow }
-L000189 |         var dialog = new CRecipeConfirmDialog(title, message, "확인", useDangerStyle) ⟦EOL⟧
-// 해설 L190: 구문 블록 경계입니다 · 소속 ShowMessage.
-L000190 |         { ⟦EOL⟧
-// 해설 L191: 값을 대상에 대입합니다: Owner = owner ?? Application.Current?.MainWindow
-L000191 |             Owner = owner ?? Application.Current?.MainWindow ⟦EOL⟧
-// 해설 L192: 구문 블록 경계입니다 · 소속 ShowMessage.
-L000192 |         }; ⟦EOL⟧
-// 해설 L193: 값을 대상에 대입합니다: dialog.CancelButton.Visibility = Visibility.Collapsed
-L000193 |         dialog.CancelButton.Visibility = Visibility.Collapsed; ⟦EOL⟧
-// 해설 L194: 함수·델리게이트 또는 객체 생성자를 호출합니다: Grid.SetColumnSpan(dialog.ConfirmButton, 3)
-L000194 |         Grid.SetColumnSpan(dialog.ConfirmButton, 3); ⟦EOL⟧
-// 해설 L195: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()
-L000195 |         dialog.ShowDialog(); ⟦EOL⟧
-// 해설 L196: 구문 블록 경계입니다 · 소속 ShowMessage.
-L000196 |     } ⟦EOL⟧
-L000197 |  ⟦EOL⟧
-// 해설 L198: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CRecipeConfirmDialog.CRecipeConfirmDialog(string, string, string, bool)
-L000198 |     public CRecipeConfirmDialog(string title, string message, string confirmText = "확인", bool useDangerStyle = true) ⟦EOL⟧
-// 해설 L199: 구문 블록 경계입니다 · 소속 .ctor.
-L000199 |     { ⟦EOL⟧
-// 해설 L200: 함수·델리게이트 또는 객체 생성자를 호출합니다: InitializeComponent()
-L000200 |         InitializeComponent(); ⟦EOL⟧
-// 해설 L201: 값을 대상에 대입합니다: MaxHeight = Math.Max(MinHeight, SystemParameters.WorkArea.Height - 40) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(MinHeight, SystemParameters.WorkArea.Height - 40)
-L000201 |         MaxHeight = Math.Max(MinHeight, SystemParameters.WorkArea.Height - 40); ⟦EOL⟧
-// 해설 L202: 값을 대상에 대입합니다: Title = title
-L000202 |         Title = title; ⟦EOL⟧
-// 해설 L203: 값을 대상에 대입합니다: TitleText.Text = title
-L000203 |         TitleText.Text = title; ⟦EOL⟧
-// 해설 L204: 값을 대상에 대입합니다: MessageText.Text = message
-L000204 |         MessageText.Text = message; ⟦EOL⟧
-// 해설 L205: 값을 대상에 대입합니다: ConfirmButton.Content = confirmText
-L000205 |         ConfirmButton.Content = confirmText; ⟦EOL⟧
-// 해설 L206: 조건에 따라 분기합니다: if (!useDangerStyle)
-L000206 |         if (!useDangerStyle) ⟦EOL⟧
-// 해설 L207: 구문 블록 경계입니다 · 소속 .ctor.
+// 해설 L151: 조건에 따라 결과식을 선택합니다: dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel / 호출자에게 값 또는 제어를 반환합니다: return dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel;
+L000151 |         return dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel; ⟦EOL⟧
+// 해설 L152: 구문 블록 경계입니다 · 소속 ShowReviewResumeChoice.
+L000152 |     } ⟦EOL⟧
+L000153 |  ⟦EOL⟧
+// 해설 L154: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowFineRetryChoice(string)
+L000154 |     public static EN_REVIEW_RESUME_CHOICE ShowFineRetryChoice(string message) ⟦EOL⟧
+// 해설 L155: 구문 블록 경계입니다 · 소속 ShowFineRetryChoice.
+L000155 |     { ⟦EOL⟧
+// 해설 L156: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateFineRetryChoice(message) / 지역 변수를 선언합니다: var dialog = CreateFineRetryChoice(message); / 변수의 초기값을 지정합니다: dialog = CreateFineRetryChoice(message)
+L000156 |         var dialog = CreateFineRetryChoice(message); ⟦EOL⟧
+// 해설 L157: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 지역 변수를 선언합니다: var result = dialog.ShowDialog(); / 변수의 초기값을 지정합니다: result = dialog.ShowDialog()
+L000157 |         var result = dialog.ShowDialog(); ⟦EOL⟧
+// 해설 L158: 조건에 따라 결과식을 선택합니다: result == true ? EN_REVIEW_RESUME_CHOICE.Resume : dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel / 조건에 따라 결과식을 선택합니다: dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel / 호출자에게 값 또는 제어를 반환합니다: return result == true ? EN_REVIEW_RESUME_CHOICE.Resume : dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel;
+L000158 |         return result == true ? EN_REVIEW_RESUME_CHOICE.Resume : dialog._alternateSelected ? EN_REVIEW_RESUME_CHOICE.Restart : EN_REVIEW_RESUME_CHOICE.Cancel; ⟦EOL⟧
+// 해설 L159: 구문 블록 경계입니다 · 소속 ShowFineRetryChoice.
+L000159 |     } ⟦EOL⟧
+L000160 |  ⟦EOL⟧
+// 해설 L161: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_DEFAULT_RESTART_CHOICE Drilling.UI.Popup.CRecipeConfirmDialog.ShowDefaultRestartChoice(string)
+L000161 |     public static EN_DEFAULT_RESTART_CHOICE ShowDefaultRestartChoice(string message) ⟦EOL⟧
+// 해설 L162: 구문 블록 경계입니다 · 소속 ShowDefaultRestartChoice.
+L000162 |     { ⟦EOL⟧
+// 해설 L163: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateDefaultRestartChoice(message) / 지역 변수를 선언합니다: var dialog = CreateDefaultRestartChoice(message); / 변수의 초기값을 지정합니다: dialog = CreateDefaultRestartChoice(message)
+L000163 |         var dialog = CreateDefaultRestartChoice(message); ⟦EOL⟧
+// 해설 L164: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog() / 지역 변수를 선언합니다: var result = dialog.ShowDialog(); / 변수의 초기값을 지정합니다: result = dialog.ShowDialog()
+L000164 |         var result = dialog.ShowDialog(); ⟦EOL⟧
+// 해설 L165: 조건에 따라 결과식을 선택합니다: result == true ? EN_DEFAULT_RESTART_CHOICE.InspectionFromStart : dialog._alternateSelected ? EN_DEFAULT_RESTART_CHOICE.AllFromStart : EN_DEFAULT_RESTART_CHOICE.Cancel / 조건에 따라 결과식을 선택합니다: dialog._alternateSelected ? EN_DEFAULT_RESTART_CHOICE.AllFromStart : EN_DEFAULT_RESTART_CHOICE.Cancel / 호출자에게 값 또는 제어를 반환합니다: return result == true ? EN_DEFAULT_RESTART_CHOICE.InspectionFromStart : dialog._alternateSelected ? EN_DEFAULT_RESTART_CHOICE.AllFromStart : EN_DEFAULT_RESTART_CHOICE.Cancel;
+L000165 |         return result == true ? EN_DEFAULT_RESTART_CHOICE.InspectionFromStart : dialog._alternateSelected ? EN_DEFAULT_RESTART_CHOICE.AllFromStart : EN_DEFAULT_RESTART_CHOICE.Cancel; ⟦EOL⟧
+// 해설 L166: 구문 블록 경계입니다 · 소속 ShowDefaultRestartChoice.
+L000166 |     } ⟦EOL⟧
+L000167 |  ⟦EOL⟧
+// 해설 L168: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateDefaultRestartChoice(string)
+L000168 |     internal static CRecipeConfirmDialog CreateDefaultRestartChoice(string message) ⟦EOL⟧
+// 해설 L169: 구문 블록 경계입니다 · 소속 CreateDefaultRestartChoice.
+L000169 |     { ⟦EOL⟧
+// 해설 L170: 지역 변수를 선언합니다: var owner = Application.Current?.MainWindow; / 변수의 초기값을 지정합니다: owner = Application.Current?.MainWindow
+L000170 |         var owner = Application.Current?.MainWindow; ⟦EOL⟧
+// 해설 L171: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("Default 전체 실행 재시작", message, "검사부터 다시", useDangerStyle: false) / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("Default 전체 실행 재시작", message, "검사부터 다시", useDangerStyle: false); / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("Default 전체 실행 재시작", message, "검사부터 다시", useDangerStyle: false)
+L000171 |         var dialog = new CRecipeConfirmDialog("Default 전체 실행 재시작", message, "검사부터 다시", useDangerStyle: false); ⟦EOL⟧
+// 해설 L172: 값을 대상에 대입합니다: dialog.Owner = owner / 조건에 따라 분기합니다: if (owner is not null)
+L000172 |         if (owner is not null) dialog.Owner = owner; ⟦EOL⟧
+// 해설 L173: 값을 대상에 대입합니다: dialog.CancelButton.Content = "처음부터"
+L000173 |         dialog.CancelButton.Content = "처음부터"; ⟦EOL⟧
+// 해설 L174: 값을 대상에 대입합니다: dialog.AbortGap.Width = new GridLength(12) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(12)
+L000174 |         dialog.AbortGap.Width = new GridLength(12); ⟦EOL⟧
+// 해설 L175: 값을 대상에 대입합니다: dialog.AbortColumn.Width = new GridLength(1, GridUnitType.Star) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(1, GridUnitType.Star)
+L000175 |         dialog.AbortColumn.Width = new GridLength(1, GridUnitType.Star); ⟦EOL⟧
+// 해설 L176: 값을 대상에 대입합니다: dialog.AbortButton.Visibility = Visibility.Visible
+L000176 |         dialog.AbortButton.Visibility = Visibility.Visible; ⟦EOL⟧
+// 해설 L177: 호출자에게 값 또는 제어를 반환합니다: return dialog;
+L000177 |         return dialog; ⟦EOL⟧
+// 해설 L178: 구문 블록 경계입니다 · 소속 CreateDefaultRestartChoice.
+L000178 |     } ⟦EOL⟧
+L000179 |  ⟦EOL⟧
+// 해설 L180: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateFineRetryChoice(string)
+L000180 |     internal static CRecipeConfirmDialog CreateFineRetryChoice(string message) ⟦EOL⟧
+// 해설 L181: 구문 블록 경계입니다 · 소속 CreateFineRetryChoice.
+L000181 |     { ⟦EOL⟧
+// 해설 L182: 지역 변수를 선언합니다: var owner = Application.Current?.MainWindow; / 변수의 초기값을 지정합니다: owner = Application.Current?.MainWindow
+L000182 |         var owner = Application.Current?.MainWindow; ⟦EOL⟧
+// 해설 L183: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("FINE NG 재검사", message, "NG 라인부터", useDangerStyle: false) / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("FINE NG 재검사", message, "NG 라인부터", useDangerStyle: false); / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("FINE NG 재검사", message, "NG 라인부터", useDangerStyle: false)
+L000183 |         var dialog = new CRecipeConfirmDialog("FINE NG 재검사", message, "NG 라인부터", useDangerStyle: false); ⟦EOL⟧
+// 해설 L184: 조건에 따라 분기합니다: if (owner is not null)
+L000184 |         if (owner is not null) ⟦EOL⟧
+// 해설 L185: 값을 대상에 대입합니다: dialog.Owner = owner
+L000185 |             dialog.Owner = owner; ⟦EOL⟧
+// 해설 L186: 값을 대상에 대입합니다: dialog.CancelButton.Content = "처음부터"
+L000186 |         dialog.CancelButton.Content = "처음부터"; ⟦EOL⟧
+// 해설 L187: 호출자에게 값 또는 제어를 반환합니다: return dialog;
+L000187 |         return dialog; ⟦EOL⟧
+// 해설 L188: 구문 블록 경계입니다 · 소속 CreateFineRetryChoice.
+L000188 |     } ⟦EOL⟧
+L000189 |  ⟦EOL⟧
+// 해설 L190: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CRecipeConfirmDialog.ShowMessage(string, string, bool, Window?)
+L000190 |     private static void ShowMessage(string title, string message, bool useDangerStyle, Window? owner) ⟦EOL⟧
+// 해설 L191: 구문 블록 경계입니다 · 소속 ShowMessage.
+L000191 |     { ⟦EOL⟧
+// 해설 L192: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog(title, message, "확인", useDangerStyle) { Owner = owner ?? Application.Current?.MainWindow } / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog(title, message, "확인", useDangerStyle) { Owner = owner ?? Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog(title, message, "확인", useDangerStyle) { Owner = owner ?? Application.Current?.MainWindow }
+L000192 |         var dialog = new CRecipeConfirmDialog(title, message, "확인", useDangerStyle) ⟦EOL⟧
+// 해설 L193: 구문 블록 경계입니다 · 소속 ShowMessage.
+L000193 |         { ⟦EOL⟧
+// 해설 L194: 값을 대상에 대입합니다: Owner = owner ?? Application.Current?.MainWindow
+L000194 |             Owner = owner ?? Application.Current?.MainWindow ⟦EOL⟧
+// 해설 L195: 구문 블록 경계입니다 · 소속 ShowMessage.
+L000195 |         }; ⟦EOL⟧
+// 해설 L196: 값을 대상에 대입합니다: dialog.CancelButton.Visibility = Visibility.Collapsed
+L000196 |         dialog.CancelButton.Visibility = Visibility.Collapsed; ⟦EOL⟧
+// 해설 L197: 함수·델리게이트 또는 객체 생성자를 호출합니다: Grid.SetColumnSpan(dialog.ConfirmButton, 3)
+L000197 |         Grid.SetColumnSpan(dialog.ConfirmButton, 3); ⟦EOL⟧
+// 해설 L198: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()
+L000198 |         dialog.ShowDialog(); ⟦EOL⟧
+// 해설 L199: 구문 블록 경계입니다 · 소속 ShowMessage.
+L000199 |     } ⟦EOL⟧
+L000200 |  ⟦EOL⟧
+// 해설 L201: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateOffsetApplyConfirmation(string, bool)
+L000201 |     internal static CRecipeConfirmDialog CreateOffsetApplyConfirmation(string calculationMethod, bool accumulate) ⟦EOL⟧
+// 해설 L202: 구문 블록 경계입니다 · 소속 CreateOffsetApplyConfirmation.
+L000202 |     { ⟦EOL⟧
+// 해설 L203: 조건에 따라 결과식을 선택합니다: accumulate ? "누적" : "갱신" / 지역 변수를 선언합니다: var mode = accumulate ? "누적" : "갱신"; / 변수의 초기값을 지정합니다: mode = accumulate ? "누적" : "갱신"
+L000203 |         var mode = accumulate ? "누적" : "갱신"; ⟦EOL⟧
+// 해설 L204: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeConfirmDialog("OFFSET 적용", "", "적용", useDangerStyle: false) / 지역 변수를 선언합니다: var dialog = new CRecipeConfirmDialog("OFFSET 적용", "", "적용", useDangerStyle: false); / 변수의 초기값을 지정합니다: dialog = new CRecipeConfirmDialog("OFFSET 적용", "", "적용", useDangerStyle: false)
+L000204 |         var dialog = new CRecipeConfirmDialog("OFFSET 적용", "", "적용", useDangerStyle: false); ⟦EOL⟧
+// 해설 L205: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.MessageText.Inlines.Clear()
+L000205 |         dialog.MessageText.Inlines.Clear(); ⟦EOL⟧
+// 해설 L206: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Run($"계산 방식: {calculationMethod}\n적용 방식: {mode}") { FontWeight = FontWeights.Bold, FontSize = 18 } / 지역 변수를 선언합니다: var methods = new Run($"계산 방식: {calculationMethod}\n적용 방식: {mode}") { FontWeight = FontWeights.Bold, FontSize = 18 }; / 변수의 초기값을 지정합니다: methods = new Run($"계산 방식: {calculationMethod}\n적용 방식: {mode}") { FontWeight = FontWeights.Bold, FontSize = 18 }
+L000206 |         var methods = new Run($"계산 방식: {calculationMethod}\n적용 방식: {mode}") ⟦EOL⟧
+// 해설 L207: 구문 블록 경계입니다 · 소속 CreateOffsetApplyConfirmation.
 L000207 |         { ⟦EOL⟧
-// 해설 L208: 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfirmButton.SetResourceReference(Control.BackgroundProperty, "ButtonSuccessBrush")
-L000208 |             ConfirmButton.SetResourceReference(Control.BackgroundProperty, "ButtonSuccessBrush"); ⟦EOL⟧
-// 해설 L209: 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfirmButton.SetResourceReference(Control.BorderBrushProperty, "ButtonSuccessBorderBrush")
-L000209 |             ConfirmButton.SetResourceReference(Control.BorderBrushProperty, "ButtonSuccessBorderBrush"); ⟦EOL⟧
-// 해설 L210: 구문 블록 경계입니다 · 소속 .ctor.
-L000210 |         } ⟦EOL⟧
-L000211 |  ⟦EOL⟧
-// 해설 L212: 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfirmButton.Focus()
-L000212 |         ConfirmButton.Focus(); ⟦EOL⟧
-// 해설 L213: 구문 블록 경계입니다 · 소속 .ctor.
-L000213 |     } ⟦EOL⟧
-L000214 |  ⟦EOL⟧
-// 해설 L215: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CRecipeConfirmDialog.OnKeyDown(KeyEventArgs)
-L000215 |     protected override void OnKeyDown(KeyEventArgs e) ⟦EOL⟧
-// 해설 L216: 구문 블록 경계입니다 · 소속 OnKeyDown.
-L000216 |     { ⟦EOL⟧
-// 해설 L217: 함수·델리게이트 또는 객체 생성자를 호출합니다: base.OnKeyDown(e)
-L000217 |         base.OnKeyDown(e); ⟦EOL⟧
-// 해설 L218: 조건에 따라 분기합니다: if (e.Key == Key.Escape)
-L000218 |         if (e.Key == Key.Escape) ⟦EOL⟧
-// 해설 L219: 구문 블록 경계입니다 · 소속 OnKeyDown.
-L000219 |         { ⟦EOL⟧
-// 해설 L220: 값을 대상에 대입합니다: _alternateSelected = false
-L000220 |             _alternateSelected = false; ⟦EOL⟧
-// 해설 L221: 값을 대상에 대입합니다: DialogResult = false
-L000221 |             DialogResult = false; ⟦EOL⟧
-// 해설 L222: 구문 블록 경계입니다 · 소속 OnKeyDown.
-L000222 |         } ⟦EOL⟧
-// 해설 L223: 구문 블록 경계입니다 · 소속 OnKeyDown.
-L000223 |     } ⟦EOL⟧
-L000224 |  ⟦EOL⟧
-// 해설 L225: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CRecipeConfirmDialog.OnConfirmClicked(object, RoutedEventArgs)
-L000225 |     private void OnConfirmClicked(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L226: 구문 블록 경계입니다 · 소속 OnConfirmClicked.
-L000226 |     { ⟦EOL⟧
-// 해설 L227: 값을 대상에 대입합니다: DialogResult = true
-L000227 |         DialogResult = true; ⟦EOL⟧
-// 해설 L228: 구문 블록 경계입니다 · 소속 OnConfirmClicked.
-L000228 |     } ⟦EOL⟧
-L000229 |  ⟦EOL⟧
-// 해설 L230: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CRecipeConfirmDialog.OnCancelClicked(object, RoutedEventArgs)
-L000230 |     private void OnCancelClicked(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L231: 구문 블록 경계입니다 · 소속 OnCancelClicked.
-L000231 |     { ⟦EOL⟧
-// 해설 L232: 값을 대상에 대입합니다: _alternateSelected = true
-L000232 |         _alternateSelected = true; ⟦EOL⟧
-// 해설 L233: 값을 대상에 대입합니다: DialogResult = false
-L000233 |         DialogResult = false; ⟦EOL⟧
-// 해설 L234: 구문 블록 경계입니다 · 소속 OnCancelClicked.
-L000234 |     } ⟦EOL⟧
-L000235 |  ⟦EOL⟧
-// 해설 L236: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CRecipeConfirmDialog.OnAbortClicked(object, RoutedEventArgs)
-L000236 |     private void OnAbortClicked(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L237: 구문 블록 경계입니다 · 소속 OnAbortClicked.
-L000237 |     { ⟦EOL⟧
-// 해설 L238: 값을 대상에 대입합니다: _alternateSelected = false
-L000238 |         _alternateSelected = false; ⟦EOL⟧
-// 해설 L239: 값을 대상에 대입합니다: DialogResult = false
-L000239 |         DialogResult = false; ⟦EOL⟧
-// 해설 L240: 구문 블록 경계입니다 · 소속 OnAbortClicked.
-L000240 |     } ⟦EOL⟧
-// 해설 L241: 구문 블록 경계입니다.
-L000241 | } ⟦EOL⟧
+// 해설 L208: 값을 대상에 대입합니다: FontWeight = FontWeights.Bold
+L000208 |             FontWeight = FontWeights.Bold, ⟦EOL⟧
+// 해설 L209: 값을 대상에 대입합니다: FontSize = 18
+L000209 |             FontSize = 18 ⟦EOL⟧
+// 해설 L210: 구문 블록 경계입니다 · 소속 CreateOffsetApplyConfirmation.
+L000210 |         }; ⟦EOL⟧
+// 해설 L211: 함수·델리게이트 또는 객체 생성자를 호출합니다: methods.SetResourceReference(TextElement.ForegroundProperty, "TextPrimaryBrush")
+L000211 |         methods.SetResourceReference(TextElement.ForegroundProperty, "TextPrimaryBrush"); ⟦EOL⟧
+// 해설 L212: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.MessageText.Inlines.Add(methods)
+L000212 |         dialog.MessageText.Inlines.Add(methods); ⟦EOL⟧
+// 해설 L213: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.MessageText.Inlines.Add(new Run("\n\n")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Run("\n\n")
+L000213 |         dialog.MessageText.Inlines.Add(new Run("\n\n")); ⟦EOL⟧
+// 해설 L214: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.MessageText.Inlines.Add(new Run(accumulate ? "기존 OFFSET에 현재 계산된 값을 더하여 누적합니다." : "계산 대상 SHOT의 기존 OFFSET만 현재 미리보기 값으로 덮어씁니다.\n나머지 SHOT의 기존 OFFSET은 유지합니다.") { Foreground = Brushes.Red, FontWeight = FontWeights.SemiB… / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Run(accumulate ? "기존 OFFSET에 현재 계산된 값을 더하여 누적합니다." : "계산 대상 SHOT의 기존 OFFSET만 현재 미리보기 값으로 덮어씁니다.\n나머지 SHOT의 기존 OFFSET은 유지합니다.") { Foreground = Brushes.Red, FontWeight = FontWeights.SemiBold, FontSize = 16 } / 조건에 따라 결과식을 선택합니다: accumulate ? "기존 OFFSET에 현재 계산된
+L000214 |         dialog.MessageText.Inlines.Add(new Run(accumulate ⟦EOL⟧
+// 해설 L215: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateOffsetApplyConfirmation(string, bool)
+L000215 |             ? "기존 OFFSET에 현재 계산된 값을 더하여 누적합니다." ⟦EOL⟧
+// 해설 L216: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateOffsetApplyConfirmation(string, bool)
+L000216 |             : "계산 대상 SHOT의 기존 OFFSET만 현재 미리보기 값으로 덮어씁니다.\n나머지 SHOT의 기존 OFFSET은 유지합니다.") ⟦EOL⟧
+// 해설 L217: 구문 블록 경계입니다 · 소속 CreateOffsetApplyConfirmation.
+L000217 |         { ⟦EOL⟧
+// 해설 L218: 값을 대상에 대입합니다: Foreground = Brushes.Red
+L000218 |             Foreground = Brushes.Red, ⟦EOL⟧
+// 해설 L219: 값을 대상에 대입합니다: FontWeight = FontWeights.SemiBold
+L000219 |             FontWeight = FontWeights.SemiBold, ⟦EOL⟧
+// 해설 L220: 값을 대상에 대입합니다: FontSize = 16
+L000220 |             FontSize = 16 ⟦EOL⟧
+// 해설 L221: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CRecipeConfirmDialog Drilling.UI.Popup.CRecipeConfirmDialog.CreateOffsetApplyConfirmation(string, bool)
+L000221 |         }); ⟦EOL⟧
+// 해설 L222: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.MessageText.Inlines.Add(new Run("\n\n현재 미리보기 값을 새 Review Offset으로 적용하시겠습니까?")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Run("\n\n현재 미리보기 값을 새 Review Offset으로 적용하시겠습니까?")
+L000222 |         dialog.MessageText.Inlines.Add(new Run("\n\n현재 미리보기 값을 새 Review Offset으로 적용하시겠습니까?")); ⟦EOL⟧
+// 해설 L223: 호출자에게 값 또는 제어를 반환합니다: return dialog;
+L000223 |         return dialog; ⟦EOL⟧
+// 해설 L224: 구문 블록 경계입니다 · 소속 CreateOffsetApplyConfirmation.
+L000224 |     } ⟦EOL⟧
+L000225 |  ⟦EOL⟧
+// 해설 L226: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CRecipeConfirmDialog.CRecipeConfirmDialog(string, string, string, bool)
+L000226 |     public CRecipeConfirmDialog(string title, string message, string confirmText = "확인", bool useDangerStyle = true) ⟦EOL⟧
+// 해설 L227: 구문 블록 경계입니다 · 소속 .ctor.
+L000227 |     { ⟦EOL⟧
+// 해설 L228: 함수·델리게이트 또는 객체 생성자를 호출합니다: InitializeComponent()
+L000228 |         InitializeComponent(); ⟦EOL⟧
+// 해설 L229: 값을 대상에 대입합니다: MaxHeight = Math.Max(MinHeight, SystemParameters.WorkArea.Height - 40) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(MinHeight, SystemParameters.WorkArea.Height - 40)
+L000229 |         MaxHeight = Math.Max(MinHeight, SystemParameters.WorkArea.Height - 40); ⟦EOL⟧
+// 해설 L230: 값을 대상에 대입합니다: Title = title
+L000230 |         Title = title; ⟦EOL⟧
+// 해설 L231: 값을 대상에 대입합니다: TitleText.Text = title
+L000231 |         TitleText.Text = title; ⟦EOL⟧
+// 해설 L232: 값을 대상에 대입합니다: MessageText.Text = message
+L000232 |         MessageText.Text = message; ⟦EOL⟧
+// 해설 L233: 값을 대상에 대입합니다: ConfirmButton.Content = confirmText
+L000233 |         ConfirmButton.Content = confirmText; ⟦EOL⟧
+// 해설 L234: 조건에 따라 분기합니다: if (!useDangerStyle)
+L000234 |         if (!useDangerStyle) ⟦EOL⟧
+// 해설 L235: 구문 블록 경계입니다 · 소속 .ctor.
+L000235 |         { ⟦EOL⟧
+// 해설 L236: 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfirmButton.SetResourceReference(Control.BackgroundProperty, "ButtonSuccessBrush")
+L000236 |             ConfirmButton.SetResourceReference(Control.BackgroundProperty, "ButtonSuccessBrush"); ⟦EOL⟧
+// 해설 L237: 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfirmButton.SetResourceReference(Control.BorderBrushProperty, "ButtonSuccessBorderBrush")
+L000237 |             ConfirmButton.SetResourceReference(Control.BorderBrushProperty, "ButtonSuccessBorderBrush"); ⟦EOL⟧
+// 해설 L238: 구문 블록 경계입니다 · 소속 .ctor.
+L000238 |         } ⟦EOL⟧
+L000239 |  ⟦EOL⟧
+// 해설 L240: 함수·델리게이트 또는 객체 생성자를 호출합니다: ConfirmButton.Focus()
+L000240 |         ConfirmButton.Focus(); ⟦EOL⟧
+// 해설 L241: 구문 블록 경계입니다 · 소속 .ctor.
+L000241 |     } ⟦EOL⟧
 L000242 |  ⟦EOL⟧
-// 해설 L243: 타입의 구조/상속 선언입니다: public enum EN_REVIEW_RESUME_CHOICE
-L000243 | public enum EN_REVIEW_RESUME_CHOICE ⟦EOL⟧
-// 해설 L244: 구문 블록 경계입니다.
-L000244 | { ⟦EOL⟧
-// 해설 L245: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE.Cancel
-L000245 |     Cancel, ⟦EOL⟧
-// 해설 L246: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE.Resume
-L000246 |     Resume, ⟦EOL⟧
-// 해설 L247: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE.Restart
-L000247 |     Restart ⟦EOL⟧
-// 해설 L248: 구문 블록 경계입니다.
-L000248 | } ⟦EOL⟧
+// 해설 L243: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CRecipeConfirmDialog.OnKeyDown(KeyEventArgs)
+L000243 |     protected override void OnKeyDown(KeyEventArgs e) ⟦EOL⟧
+// 해설 L244: 구문 블록 경계입니다 · 소속 OnKeyDown.
+L000244 |     { ⟦EOL⟧
+// 해설 L245: 함수·델리게이트 또는 객체 생성자를 호출합니다: base.OnKeyDown(e)
+L000245 |         base.OnKeyDown(e); ⟦EOL⟧
+// 해설 L246: 조건에 따라 분기합니다: if (e.Key == Key.Escape)
+L000246 |         if (e.Key == Key.Escape) ⟦EOL⟧
+// 해설 L247: 구문 블록 경계입니다 · 소속 OnKeyDown.
+L000247 |         { ⟦EOL⟧
+// 해설 L248: 값을 대상에 대입합니다: _alternateSelected = false
+L000248 |             _alternateSelected = false; ⟦EOL⟧
+// 해설 L249: 값을 대상에 대입합니다: DialogResult = false
+L000249 |             DialogResult = false; ⟦EOL⟧
+// 해설 L250: 구문 블록 경계입니다 · 소속 OnKeyDown.
+L000250 |         } ⟦EOL⟧
+// 해설 L251: 구문 블록 경계입니다 · 소속 OnKeyDown.
+L000251 |     } ⟦EOL⟧
+L000252 |  ⟦EOL⟧
+// 해설 L253: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CRecipeConfirmDialog.OnConfirmClicked(object, RoutedEventArgs)
+L000253 |     private void OnConfirmClicked(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L254: 구문 블록 경계입니다 · 소속 OnConfirmClicked.
+L000254 |     { ⟦EOL⟧
+// 해설 L255: 값을 대상에 대입합니다: DialogResult = true
+L000255 |         DialogResult = true; ⟦EOL⟧
+// 해설 L256: 구문 블록 경계입니다 · 소속 OnConfirmClicked.
+L000256 |     } ⟦EOL⟧
+L000257 |  ⟦EOL⟧
+// 해설 L258: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CRecipeConfirmDialog.OnCancelClicked(object, RoutedEventArgs)
+L000258 |     private void OnCancelClicked(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L259: 구문 블록 경계입니다 · 소속 OnCancelClicked.
+L000259 |     { ⟦EOL⟧
+// 해설 L260: 값을 대상에 대입합니다: _alternateSelected = true
+L000260 |         _alternateSelected = true; ⟦EOL⟧
+// 해설 L261: 값을 대상에 대입합니다: DialogResult = false
+L000261 |         DialogResult = false; ⟦EOL⟧
+// 해설 L262: 구문 블록 경계입니다 · 소속 OnCancelClicked.
+L000262 |     } ⟦EOL⟧
+L000263 |  ⟦EOL⟧
+// 해설 L264: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CRecipeConfirmDialog.OnAbortClicked(object, RoutedEventArgs)
+L000264 |     private void OnAbortClicked(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L265: 구문 블록 경계입니다 · 소속 OnAbortClicked.
+L000265 |     { ⟦EOL⟧
+// 해설 L266: 값을 대상에 대입합니다: _alternateSelected = false
+L000266 |         _alternateSelected = false; ⟦EOL⟧
+// 해설 L267: 값을 대상에 대입합니다: DialogResult = false
+L000267 |         DialogResult = false; ⟦EOL⟧
+// 해설 L268: 구문 블록 경계입니다 · 소속 OnAbortClicked.
+L000268 |     } ⟦EOL⟧
+// 해설 L269: 구문 블록 경계입니다.
+L000269 | } ⟦EOL⟧
+L000270 |  ⟦EOL⟧
+// 해설 L271: 타입의 구조/상속 선언입니다: public enum EN_REVIEW_RESUME_CHOICE
+L000271 | public enum EN_REVIEW_RESUME_CHOICE ⟦EOL⟧
+// 해설 L272: 구문 블록 경계입니다.
+L000272 | { ⟦EOL⟧
+// 해설 L273: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE.Cancel
+L000273 |     Cancel, ⟦EOL⟧
+// 해설 L274: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE.Resume
+L000274 |     Resume, ⟦EOL⟧
+// 해설 L275: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.EN_REVIEW_RESUME_CHOICE.Restart
+L000275 |     Restart ⟦EOL⟧
+// 해설 L276: 구문 블록 경계입니다.
+L000276 | } ⟦EOL⟧

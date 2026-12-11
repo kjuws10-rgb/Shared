@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/CApp.xaml.cs
-Commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Runtime.InteropServices;
@@ -239,247 +239,245 @@ L000123 |  ⟦EOL⟧
 L000124 |     private void RegisterExceptionHandlers() ⟦EOL⟧
 // 해설 L125: 구문 블록 경계입니다 · 소속 RegisterExceptionHandlers.
 L000125 |     { ⟦EOL⟧
-// 해설 L126: 복합 대입 또는 이벤트 구독/해지 표현입니다: DispatcherUnhandledException += (_, args) => { CProgramOpenLog.Write("DISPATCHER_UNHANDLED", args.Exception); args.Handled = true; }
+// 해설 L126: 복합 대입 또는 이벤트 구독/해지 표현입니다: DispatcherUnhandledException += (_, args) => { CProgramOpenLog.Write("DISPATCHER_UNHANDLED", args.Exception); }
 L000126 |         DispatcherUnhandledException += (_, args) => ⟦EOL⟧
 // 해설 L127: 구문 블록 경계입니다 · 소속 RegisterExceptionHandlers.
 L000127 |         { ⟦EOL⟧
 // 해설 L128: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("DISPATCHER_UNHANDLED", args.Exception)
 L000128 |             CProgramOpenLog.Write("DISPATCHER_UNHANDLED", args.Exception); ⟦EOL⟧
-// 해설 L129: 값을 대상에 대입합니다: args.Handled = true
-L000129 |             args.Handled = true; ⟦EOL⟧
-// 해설 L130: 구문 블록 경계입니다 · 소속 RegisterExceptionHandlers.
-L000130 |         }; ⟦EOL⟧
-// 해설 L131: 선언·서명/매개변수·접근 조건입니다 · void HandleUnhandledException(object, System.UnhandledExceptionEventArgs)
-L000131 |         void HandleUnhandledException(object arg0, global::System.UnhandledExceptionEventArgs args) ⟦EOL⟧
-// 해설 L132: 구문 블록 경계입니다 · 소속 HandleUnhandledException.
-L000132 |         { ⟦EOL⟧
-// 해설 L133: 지역 변수를 선언합니다: var exception = args.ExceptionObject as Exception; / 변수의 초기값을 지정합니다: exception = args.ExceptionObject as Exception
-L000133 |             var exception = args.ExceptionObject as Exception; ⟦EOL⟧
-// 해설 L134: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("APPDOMAIN_UNHANDLED", exception?.ToString() ?? args.ExceptionObject?.ToString() ?? "Unknown unhandled exception.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString()
-L000134 |             CProgramOpenLog.Write("APPDOMAIN_UNHANDLED", exception?.ToString() ?? args.ExceptionObject?.ToString() ?? "Unknown unhandled exception."); ⟦EOL⟧
-// 해설 L135: 구문 블록 경계입니다 · 소속 HandleUnhandledException.
-L000135 |         } ⟦EOL⟧
-L000136 |  ⟦EOL⟧
-// 해설 L137: 복합 대입 또는 이벤트 구독/해지 표현입니다: AppDomain.CurrentDomain.UnhandledException += HandleUnhandledException
-L000137 |         AppDomain.CurrentDomain.UnhandledException += HandleUnhandledException; ⟦EOL⟧
-// 해설 L138: 선언·서명/매개변수·접근 조건입니다 · void HandleUnobservedTaskException(object?, System.Threading.Tasks.UnobservedTaskExceptionEventArgs)
-L000138 |         void HandleUnobservedTaskException(object? arg0, global::System.Threading.Tasks.UnobservedTaskExceptionEventArgs args) ⟦EOL⟧
-// 해설 L139: 구문 블록 경계입니다 · 소속 HandleUnobservedTaskException.
-L000139 |         { ⟦EOL⟧
-// 해설 L140: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("TASK_UNOBSERVED", args.Exception)
-L000140 |             CProgramOpenLog.Write("TASK_UNOBSERVED", args.Exception); ⟦EOL⟧
-// 해설 L141: 구문 블록 경계입니다 · 소속 HandleUnobservedTaskException.
-L000141 |         } ⟦EOL⟧
-L000142 |  ⟦EOL⟧
-// 해설 L143: 복합 대입 또는 이벤트 구독/해지 표현입니다: TaskScheduler.UnobservedTaskException += HandleUnobservedTaskException
-L000143 |         TaskScheduler.UnobservedTaskException += HandleUnobservedTaskException; ⟦EOL⟧
-// 해설 L144: 구문 블록 경계입니다 · 소속 RegisterExceptionHandlers.
-L000144 |     } ⟦EOL⟧
-L000145 |  ⟦EOL⟧
-// 해설 L146: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.ConfigureMainWindowBounds(Window)
-L000146 |     private void ConfigureMainWindowBounds(Window window) ⟦EOL⟧
-// 해설 L147: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
-L000147 |     { ⟦EOL⟧
-// 해설 L148: 값을 대상에 대입합니다: window.ResizeMode = ResizeMode.CanMinimize
-L000148 |         window.ResizeMode = ResizeMode.CanMinimize; ⟦EOL⟧
-// 해설 L149: 값을 대상에 대입합니다: window.WindowStartupLocation = WindowStartupLocation.CenterScreen
-L000149 |         window.WindowStartupLocation = WindowStartupLocation.CenterScreen; ⟦EOL⟧
-// 해설 L150: 값을 대상에 대입합니다: window.WindowState = WindowState.Maximized
-L000150 |         window.WindowState = WindowState.Maximized; ⟦EOL⟧
-// 해설 L151: 복합 대입 또는 이벤트 구독/해지 표현입니다: _monitorFitTimer.Tick += (_, _) => { _monitorFitTimer.Stop(); if (Mouse.LeftButton == MouseButtonState.Pressed) { ScheduleMainWindowFit(window); return; } FitMainWindowToCurrentMonitor(window); }
-L000151 |         _monitorFitTimer.Tick += (_, _) => ⟦EOL⟧
-// 해설 L152: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
-L000152 |         { ⟦EOL⟧
-// 해설 L153: 함수·델리게이트 또는 객체 생성자를 호출합니다: _monitorFitTimer.Stop()
-L000153 |             _monitorFitTimer.Stop(); ⟦EOL⟧
-// 해설 L154: 조건에 따라 분기합니다: if (Mouse.LeftButton == MouseButtonState.Pressed)
-L000154 |             if (Mouse.LeftButton == MouseButtonState.Pressed) ⟦EOL⟧
-// 해설 L155: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
-L000155 |             { ⟦EOL⟧
-// 해설 L156: 함수·델리게이트 또는 객체 생성자를 호출합니다: ScheduleMainWindowFit(window)
-L000156 |                 ScheduleMainWindowFit(window); ⟦EOL⟧
-// 해설 L157: 호출자에게 값 또는 제어를 반환합니다: return;
-L000157 |                 return; ⟦EOL⟧
-// 해설 L158: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
-L000158 |             } ⟦EOL⟧
-L000159 |  ⟦EOL⟧
-// 해설 L160: 함수·델리게이트 또는 객체 생성자를 호출합니다: FitMainWindowToCurrentMonitor(window)
-L000160 |             FitMainWindowToCurrentMonitor(window); ⟦EOL⟧
-// 해설 L161: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
-L000161 |         }; ⟦EOL⟧
-// 해설 L162: 함수·델리게이트 또는 객체 생성자를 호출합니다: FitMainWindowToCurrentMonitor(window) / 복합 대입 또는 이벤트 구독/해지 표현입니다: window.SourceInitialized += (_, _) => FitMainWindowToCurrentMonitor(window)
-L000162 |         window.SourceInitialized += (_, _) => FitMainWindowToCurrentMonitor(window); ⟦EOL⟧
-// 해설 L163: 함수·델리게이트 또는 객체 생성자를 호출합니다: ScheduleMainWindowFit(window) / 복합 대입 또는 이벤트 구독/해지 표현입니다: window.LocationChanged += (_, _) => ScheduleMainWindowFit(window)
-L000163 |         window.LocationChanged += (_, _) => ScheduleMainWindowFit(window); ⟦EOL⟧
-// 해설 L164: 함수·델리게이트 또는 객체 생성자를 호출합니다: ScheduleMainWindowFit(window) / 복합 대입 또는 이벤트 구독/해지 표현입니다: window.StateChanged += (_, _) => ScheduleMainWindowFit(window)
-L000164 |         window.StateChanged += (_, _) => ScheduleMainWindowFit(window); ⟦EOL⟧
-// 해설 L165: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
-L000165 |     } ⟦EOL⟧
-L000166 |  ⟦EOL⟧
-// 해설 L167: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.ScheduleMainWindowFit(Window)
-L000167 |     private void ScheduleMainWindowFit(Window window) ⟦EOL⟧
-// 해설 L168: 구문 블록 경계입니다 · 소속 ScheduleMainWindowFit.
-L000168 |     { ⟦EOL⟧
-// 해설 L169: 조건에 따라 분기합니다: if (_isFittingMainWindow || window.WindowState == WindowState.Minimized)
-L000169 |         if (_isFittingMainWindow || window.WindowState == WindowState.Minimized) ⟦EOL⟧
-// 해설 L170: 구문 블록 경계입니다 · 소속 ScheduleMainWindowFit.
-L000170 |         { ⟦EOL⟧
-// 해설 L171: 호출자에게 값 또는 제어를 반환합니다: return;
-L000171 |             return; ⟦EOL⟧
-// 해설 L172: 구문 블록 경계입니다 · 소속 ScheduleMainWindowFit.
-L000172 |         } ⟦EOL⟧
-L000173 |  ⟦EOL⟧
-// 해설 L174: 함수·델리게이트 또는 객체 생성자를 호출합니다: _monitorFitTimer.Stop()
-L000174 |         _monitorFitTimer.Stop(); ⟦EOL⟧
-// 해설 L175: 함수·델리게이트 또는 객체 생성자를 호출합니다: _monitorFitTimer.Start()
-L000175 |         _monitorFitTimer.Start(); ⟦EOL⟧
-// 해설 L176: 구문 블록 경계입니다 · 소속 ScheduleMainWindowFit.
-L000176 |     } ⟦EOL⟧
-L000177 |  ⟦EOL⟧
-// 해설 L178: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.FitMainWindowToCurrentMonitor(Window)
-L000178 |     private void FitMainWindowToCurrentMonitor(Window window) ⟦EOL⟧
-// 해설 L179: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000179 |     { ⟦EOL⟧
-// 해설 L180: 조건에 따라 분기합니다: if (_isFittingMainWindow || window.WindowState == WindowState.Minimized)
-L000180 |         if (_isFittingMainWindow || window.WindowState == WindowState.Minimized) ⟦EOL⟧
-// 해설 L181: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000181 |         { ⟦EOL⟧
-// 해설 L182: 호출자에게 값 또는 제어를 반환합니다: return;
-L000182 |             return; ⟦EOL⟧
-// 해설 L183: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000183 |         } ⟦EOL⟧
-L000184 |  ⟦EOL⟧
-// 해설 L185: 함수·델리게이트 또는 객체 생성자를 호출합니다: new WindowInteropHelper(window) / 지역 변수를 선언합니다: var handle = new WindowInteropHelper(window).Handle; / 변수의 초기값을 지정합니다: handle = new WindowInteropHelper(window).Handle
-L000185 |         var handle = new WindowInteropHelper(window).Handle; ⟦EOL⟧
-// 해설 L186: 조건에 따라 분기합니다: if (handle == IntPtr.Zero)
-L000186 |         if (handle == IntPtr.Zero) ⟦EOL⟧
-// 해설 L187: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000187 |         { ⟦EOL⟧
-// 해설 L188: 호출자에게 값 또는 제어를 반환합니다: return;
-L000188 |             return; ⟦EOL⟧
-// 해설 L189: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000189 |         } ⟦EOL⟧
-L000190 |  ⟦EOL⟧
-// 해설 L191: 함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorFromWindow(handle, MonitorDefaultToNearest) / 지역 변수를 선언합니다: var monitor = MonitorFromWindow(handle, MonitorDefaultToNearest); / 변수의 초기값을 지정합니다: monitor = MonitorFromWindow(handle, MonitorDefaultToNearest)
-L000191 |         var monitor = MonitorFromWindow(handle, MonitorDefaultToNearest); ⟦EOL⟧
-// 해설 L192: 조건에 따라 분기합니다: if (monitor == IntPtr.Zero)
-L000192 |         if (monitor == IntPtr.Zero) ⟦EOL⟧
-// 해설 L193: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000193 |         { ⟦EOL⟧
-// 해설 L194: 호출자에게 값 또는 제어를 반환합니다: return;
-L000194 |             return; ⟦EOL⟧
-// 해설 L195: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000195 |         } ⟦EOL⟧
-L000196 |  ⟦EOL⟧
-// 해설 L197: 함수·델리게이트 또는 객체 생성자를 호출합니다: new MONITORINFO { cbSize = Marshal.SizeOf<MONITORINFO>() } / 지역 변수를 선언합니다: var monitorInfo = new MONITORINFO { cbSize = Marshal.SizeOf<MONITORINFO>() }; / 변수의 초기값을 지정합니다: monitorInfo = new MONITORINFO { cbSize = Marshal.SizeOf<MONITORINFO>() }
-L000197 |         var monitorInfo = new MONITORINFO ⟦EOL⟧
-// 해설 L198: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000198 |         { ⟦EOL⟧
-// 해설 L199: 값을 대상에 대입합니다: cbSize = Marshal.SizeOf<MONITORINFO>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Marshal.SizeOf<MONITORINFO>()
-L000199 |             cbSize = Marshal.SizeOf<MONITORINFO>() ⟦EOL⟧
-// 해설 L200: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000200 |         }; ⟦EOL⟧
-// 해설 L201: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorInfo(monitor, ref monitorInfo) / 조건에 따라 분기합니다: if (!GetMonitorInfo(monitor, ref monitorInfo))
-L000201 |         if (!GetMonitorInfo(monitor, ref monitorInfo)) ⟦EOL⟧
-// 해설 L202: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000202 |         { ⟦EOL⟧
-// 해설 L203: 호출자에게 값 또는 제어를 반환합니다: return;
-L000203 |             return; ⟦EOL⟧
-// 해설 L204: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000204 |         } ⟦EOL⟧
-L000205 |  ⟦EOL⟧
-// 해설 L206: 함수·델리게이트 또는 객체 생성자를 호출합니다: PresentationSource.FromVisual(window) / 지역 변수를 선언합니다: var source = PresentationSource.FromVisual(window); / 변수의 초기값을 지정합니다: source = PresentationSource.FromVisual(window)
-L000206 |         var source = PresentationSource.FromVisual(window); ⟦EOL⟧
-// 해설 L207: 지역 변수를 선언합니다: var transform = source?.CompositionTarget?.TransformFromDevice; / 변수의 초기값을 지정합니다: transform = source?.CompositionTarget?.TransformFromDevice
-L000207 |         var transform = source?.CompositionTarget?.TransformFromDevice; ⟦EOL⟧
-// 해설 L208: 조건에 따라 분기합니다: if (transform is null)
-L000208 |         if (transform is null) ⟦EOL⟧
-// 해설 L209: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000209 |         { ⟦EOL⟧
-// 해설 L210: 호출자에게 값 또는 제어를 반환합니다: return;
-L000210 |             return; ⟦EOL⟧
-// 해설 L211: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000211 |         } ⟦EOL⟧
-L000212 |  ⟦EOL⟧
-// 해설 L213: 함수·델리게이트 또는 객체 생성자를 호출합니다: transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top) / 지역 변수를 선언합니다: var topLeft = transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top)); / 변수의 초기값을 지정합니다: topLeft = transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top))
-L000213 |         var topLeft = transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top)); ⟦EOL⟧
-// 해설 L214: 함수·델리게이트 또는 객체 생성자를 호출합니다: transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom) / 지역 변수를 선언합니다: var bottomRight = transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom)); / 변수의 초기값을 지정합니다: bottomRight = transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom))
-L000214 |         var bottomRight = transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom)); ⟦EOL⟧
-// 해설 L215: 예외 처리 범위입니다: try
-L000215 |         try ⟦EOL⟧
-// 해설 L216: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000216 |         { ⟦EOL⟧
-// 해설 L217: 값을 대상에 대입합니다: _isFittingMainWindow = true
-L000217 |             _isFittingMainWindow = true; ⟦EOL⟧
-// 해설 L218: 값을 대상에 대입합니다: window.WindowState = WindowState.Normal
-L000218 |             window.WindowState = WindowState.Normal; ⟦EOL⟧
-// 해설 L219: 값을 대상에 대입합니다: window.Left = topLeft.X
-L000219 |             window.Left = topLeft.X; ⟦EOL⟧
-// 해설 L220: 값을 대상에 대입합니다: window.Top = topLeft.Y
-L000220 |             window.Top = topLeft.Y; ⟦EOL⟧
-// 해설 L221: 값을 대상에 대입합니다: window.Width = Math.Max(1, bottomRight.X - topLeft.X) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, bottomRight.X - topLeft.X)
-L000221 |             window.Width = Math.Max(1, bottomRight.X - topLeft.X); ⟦EOL⟧
-// 해설 L222: 값을 대상에 대입합니다: window.Height = Math.Max(1, bottomRight.Y - topLeft.Y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, bottomRight.Y - topLeft.Y)
-L000222 |             window.Height = Math.Max(1, bottomRight.Y - topLeft.Y); ⟦EOL⟧
-// 해설 L223: 값을 대상에 대입합니다: window.WindowState = WindowState.Maximized
-L000223 |             window.WindowState = WindowState.Maximized; ⟦EOL⟧
-// 해설 L224: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000224 |         } ⟦EOL⟧
-// 해설 L225: 종료 정리 구간입니다: finally
-L000225 |         finally ⟦EOL⟧
-// 해설 L226: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000226 |         { ⟦EOL⟧
-// 해설 L227: 값을 대상에 대입합니다: _isFittingMainWindow = false
-L000227 |             _isFittingMainWindow = false; ⟦EOL⟧
+// 해설 L129: 구문 블록 경계입니다 · 소속 RegisterExceptionHandlers.
+L000129 |         }; ⟦EOL⟧
+// 해설 L130: 선언·서명/매개변수·접근 조건입니다 · void HandleUnhandledException(object, System.UnhandledExceptionEventArgs)
+L000130 |         void HandleUnhandledException(object arg0, global::System.UnhandledExceptionEventArgs args) ⟦EOL⟧
+// 해설 L131: 구문 블록 경계입니다 · 소속 HandleUnhandledException.
+L000131 |         { ⟦EOL⟧
+// 해설 L132: 지역 변수를 선언합니다: var exception = args.ExceptionObject as Exception; / 변수의 초기값을 지정합니다: exception = args.ExceptionObject as Exception
+L000132 |             var exception = args.ExceptionObject as Exception; ⟦EOL⟧
+// 해설 L133: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("APPDOMAIN_UNHANDLED", exception?.ToString() ?? args.ExceptionObject?.ToString() ?? "Unknown unhandled exception.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString()
+L000133 |             CProgramOpenLog.Write("APPDOMAIN_UNHANDLED", exception?.ToString() ?? args.ExceptionObject?.ToString() ?? "Unknown unhandled exception."); ⟦EOL⟧
+// 해설 L134: 구문 블록 경계입니다 · 소속 HandleUnhandledException.
+L000134 |         } ⟦EOL⟧
+L000135 |  ⟦EOL⟧
+// 해설 L136: 복합 대입 또는 이벤트 구독/해지 표현입니다: AppDomain.CurrentDomain.UnhandledException += HandleUnhandledException
+L000136 |         AppDomain.CurrentDomain.UnhandledException += HandleUnhandledException; ⟦EOL⟧
+// 해설 L137: 선언·서명/매개변수·접근 조건입니다 · void HandleUnobservedTaskException(object?, System.Threading.Tasks.UnobservedTaskExceptionEventArgs)
+L000137 |         void HandleUnobservedTaskException(object? arg0, global::System.Threading.Tasks.UnobservedTaskExceptionEventArgs args) ⟦EOL⟧
+// 해설 L138: 구문 블록 경계입니다 · 소속 HandleUnobservedTaskException.
+L000138 |         { ⟦EOL⟧
+// 해설 L139: 함수·델리게이트 또는 객체 생성자를 호출합니다: CProgramOpenLog.Write("TASK_UNOBSERVED", args.Exception)
+L000139 |             CProgramOpenLog.Write("TASK_UNOBSERVED", args.Exception); ⟦EOL⟧
+// 해설 L140: 구문 블록 경계입니다 · 소속 HandleUnobservedTaskException.
+L000140 |         } ⟦EOL⟧
+L000141 |  ⟦EOL⟧
+// 해설 L142: 복합 대입 또는 이벤트 구독/해지 표현입니다: TaskScheduler.UnobservedTaskException += HandleUnobservedTaskException
+L000142 |         TaskScheduler.UnobservedTaskException += HandleUnobservedTaskException; ⟦EOL⟧
+// 해설 L143: 구문 블록 경계입니다 · 소속 RegisterExceptionHandlers.
+L000143 |     } ⟦EOL⟧
+L000144 |  ⟦EOL⟧
+// 해설 L145: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.ConfigureMainWindowBounds(Window)
+L000145 |     private void ConfigureMainWindowBounds(Window window) ⟦EOL⟧
+// 해설 L146: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
+L000146 |     { ⟦EOL⟧
+// 해설 L147: 값을 대상에 대입합니다: window.ResizeMode = ResizeMode.CanMinimize
+L000147 |         window.ResizeMode = ResizeMode.CanMinimize; ⟦EOL⟧
+// 해설 L148: 값을 대상에 대입합니다: window.WindowStartupLocation = WindowStartupLocation.CenterScreen
+L000148 |         window.WindowStartupLocation = WindowStartupLocation.CenterScreen; ⟦EOL⟧
+// 해설 L149: 값을 대상에 대입합니다: window.WindowState = WindowState.Maximized
+L000149 |         window.WindowState = WindowState.Maximized; ⟦EOL⟧
+// 해설 L150: 복합 대입 또는 이벤트 구독/해지 표현입니다: _monitorFitTimer.Tick += (_, _) => { _monitorFitTimer.Stop(); if (Mouse.LeftButton == MouseButtonState.Pressed) { ScheduleMainWindowFit(window); return; } FitMainWindowToCurrentMonitor(window); }
+L000150 |         _monitorFitTimer.Tick += (_, _) => ⟦EOL⟧
+// 해설 L151: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
+L000151 |         { ⟦EOL⟧
+// 해설 L152: 함수·델리게이트 또는 객체 생성자를 호출합니다: _monitorFitTimer.Stop()
+L000152 |             _monitorFitTimer.Stop(); ⟦EOL⟧
+// 해설 L153: 조건에 따라 분기합니다: if (Mouse.LeftButton == MouseButtonState.Pressed)
+L000153 |             if (Mouse.LeftButton == MouseButtonState.Pressed) ⟦EOL⟧
+// 해설 L154: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
+L000154 |             { ⟦EOL⟧
+// 해설 L155: 함수·델리게이트 또는 객체 생성자를 호출합니다: ScheduleMainWindowFit(window)
+L000155 |                 ScheduleMainWindowFit(window); ⟦EOL⟧
+// 해설 L156: 호출자에게 값 또는 제어를 반환합니다: return;
+L000156 |                 return; ⟦EOL⟧
+// 해설 L157: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
+L000157 |             } ⟦EOL⟧
+L000158 |  ⟦EOL⟧
+// 해설 L159: 함수·델리게이트 또는 객체 생성자를 호출합니다: FitMainWindowToCurrentMonitor(window)
+L000159 |             FitMainWindowToCurrentMonitor(window); ⟦EOL⟧
+// 해설 L160: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
+L000160 |         }; ⟦EOL⟧
+// 해설 L161: 함수·델리게이트 또는 객체 생성자를 호출합니다: FitMainWindowToCurrentMonitor(window) / 복합 대입 또는 이벤트 구독/해지 표현입니다: window.SourceInitialized += (_, _) => FitMainWindowToCurrentMonitor(window)
+L000161 |         window.SourceInitialized += (_, _) => FitMainWindowToCurrentMonitor(window); ⟦EOL⟧
+// 해설 L162: 함수·델리게이트 또는 객체 생성자를 호출합니다: ScheduleMainWindowFit(window) / 복합 대입 또는 이벤트 구독/해지 표현입니다: window.LocationChanged += (_, _) => ScheduleMainWindowFit(window)
+L000162 |         window.LocationChanged += (_, _) => ScheduleMainWindowFit(window); ⟦EOL⟧
+// 해설 L163: 함수·델리게이트 또는 객체 생성자를 호출합니다: ScheduleMainWindowFit(window) / 복합 대입 또는 이벤트 구독/해지 표현입니다: window.StateChanged += (_, _) => ScheduleMainWindowFit(window)
+L000163 |         window.StateChanged += (_, _) => ScheduleMainWindowFit(window); ⟦EOL⟧
+// 해설 L164: 구문 블록 경계입니다 · 소속 ConfigureMainWindowBounds.
+L000164 |     } ⟦EOL⟧
+L000165 |  ⟦EOL⟧
+// 해설 L166: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.ScheduleMainWindowFit(Window)
+L000166 |     private void ScheduleMainWindowFit(Window window) ⟦EOL⟧
+// 해설 L167: 구문 블록 경계입니다 · 소속 ScheduleMainWindowFit.
+L000167 |     { ⟦EOL⟧
+// 해설 L168: 조건에 따라 분기합니다: if (_isFittingMainWindow || window.WindowState == WindowState.Minimized)
+L000168 |         if (_isFittingMainWindow || window.WindowState == WindowState.Minimized) ⟦EOL⟧
+// 해설 L169: 구문 블록 경계입니다 · 소속 ScheduleMainWindowFit.
+L000169 |         { ⟦EOL⟧
+// 해설 L170: 호출자에게 값 또는 제어를 반환합니다: return;
+L000170 |             return; ⟦EOL⟧
+// 해설 L171: 구문 블록 경계입니다 · 소속 ScheduleMainWindowFit.
+L000171 |         } ⟦EOL⟧
+L000172 |  ⟦EOL⟧
+// 해설 L173: 함수·델리게이트 또는 객체 생성자를 호출합니다: _monitorFitTimer.Stop()
+L000173 |         _monitorFitTimer.Stop(); ⟦EOL⟧
+// 해설 L174: 함수·델리게이트 또는 객체 생성자를 호출합니다: _monitorFitTimer.Start()
+L000174 |         _monitorFitTimer.Start(); ⟦EOL⟧
+// 해설 L175: 구문 블록 경계입니다 · 소속 ScheduleMainWindowFit.
+L000175 |     } ⟦EOL⟧
+L000176 |  ⟦EOL⟧
+// 해설 L177: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CApp.FitMainWindowToCurrentMonitor(Window)
+L000177 |     private void FitMainWindowToCurrentMonitor(Window window) ⟦EOL⟧
+// 해설 L178: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000178 |     { ⟦EOL⟧
+// 해설 L179: 조건에 따라 분기합니다: if (_isFittingMainWindow || window.WindowState == WindowState.Minimized)
+L000179 |         if (_isFittingMainWindow || window.WindowState == WindowState.Minimized) ⟦EOL⟧
+// 해설 L180: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000180 |         { ⟦EOL⟧
+// 해설 L181: 호출자에게 값 또는 제어를 반환합니다: return;
+L000181 |             return; ⟦EOL⟧
+// 해설 L182: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000182 |         } ⟦EOL⟧
+L000183 |  ⟦EOL⟧
+// 해설 L184: 함수·델리게이트 또는 객체 생성자를 호출합니다: new WindowInteropHelper(window) / 지역 변수를 선언합니다: var handle = new WindowInteropHelper(window).Handle; / 변수의 초기값을 지정합니다: handle = new WindowInteropHelper(window).Handle
+L000184 |         var handle = new WindowInteropHelper(window).Handle; ⟦EOL⟧
+// 해설 L185: 조건에 따라 분기합니다: if (handle == IntPtr.Zero)
+L000185 |         if (handle == IntPtr.Zero) ⟦EOL⟧
+// 해설 L186: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000186 |         { ⟦EOL⟧
+// 해설 L187: 호출자에게 값 또는 제어를 반환합니다: return;
+L000187 |             return; ⟦EOL⟧
+// 해설 L188: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000188 |         } ⟦EOL⟧
+L000189 |  ⟦EOL⟧
+// 해설 L190: 함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorFromWindow(handle, MonitorDefaultToNearest) / 지역 변수를 선언합니다: var monitor = MonitorFromWindow(handle, MonitorDefaultToNearest); / 변수의 초기값을 지정합니다: monitor = MonitorFromWindow(handle, MonitorDefaultToNearest)
+L000190 |         var monitor = MonitorFromWindow(handle, MonitorDefaultToNearest); ⟦EOL⟧
+// 해설 L191: 조건에 따라 분기합니다: if (monitor == IntPtr.Zero)
+L000191 |         if (monitor == IntPtr.Zero) ⟦EOL⟧
+// 해설 L192: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000192 |         { ⟦EOL⟧
+// 해설 L193: 호출자에게 값 또는 제어를 반환합니다: return;
+L000193 |             return; ⟦EOL⟧
+// 해설 L194: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000194 |         } ⟦EOL⟧
+L000195 |  ⟦EOL⟧
+// 해설 L196: 함수·델리게이트 또는 객체 생성자를 호출합니다: new MONITORINFO { cbSize = Marshal.SizeOf<MONITORINFO>() } / 지역 변수를 선언합니다: var monitorInfo = new MONITORINFO { cbSize = Marshal.SizeOf<MONITORINFO>() }; / 변수의 초기값을 지정합니다: monitorInfo = new MONITORINFO { cbSize = Marshal.SizeOf<MONITORINFO>() }
+L000196 |         var monitorInfo = new MONITORINFO ⟦EOL⟧
+// 해설 L197: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000197 |         { ⟦EOL⟧
+// 해설 L198: 값을 대상에 대입합니다: cbSize = Marshal.SizeOf<MONITORINFO>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Marshal.SizeOf<MONITORINFO>()
+L000198 |             cbSize = Marshal.SizeOf<MONITORINFO>() ⟦EOL⟧
+// 해설 L199: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000199 |         }; ⟦EOL⟧
+// 해설 L200: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMonitorInfo(monitor, ref monitorInfo) / 조건에 따라 분기합니다: if (!GetMonitorInfo(monitor, ref monitorInfo))
+L000200 |         if (!GetMonitorInfo(monitor, ref monitorInfo)) ⟦EOL⟧
+// 해설 L201: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000201 |         { ⟦EOL⟧
+// 해설 L202: 호출자에게 값 또는 제어를 반환합니다: return;
+L000202 |             return; ⟦EOL⟧
+// 해설 L203: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000203 |         } ⟦EOL⟧
+L000204 |  ⟦EOL⟧
+// 해설 L205: 함수·델리게이트 또는 객체 생성자를 호출합니다: PresentationSource.FromVisual(window) / 지역 변수를 선언합니다: var source = PresentationSource.FromVisual(window); / 변수의 초기값을 지정합니다: source = PresentationSource.FromVisual(window)
+L000205 |         var source = PresentationSource.FromVisual(window); ⟦EOL⟧
+// 해설 L206: 지역 변수를 선언합니다: var transform = source?.CompositionTarget?.TransformFromDevice; / 변수의 초기값을 지정합니다: transform = source?.CompositionTarget?.TransformFromDevice
+L000206 |         var transform = source?.CompositionTarget?.TransformFromDevice; ⟦EOL⟧
+// 해설 L207: 조건에 따라 분기합니다: if (transform is null)
+L000207 |         if (transform is null) ⟦EOL⟧
+// 해설 L208: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000208 |         { ⟦EOL⟧
+// 해설 L209: 호출자에게 값 또는 제어를 반환합니다: return;
+L000209 |             return; ⟦EOL⟧
+// 해설 L210: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000210 |         } ⟦EOL⟧
+L000211 |  ⟦EOL⟧
+// 해설 L212: 함수·델리게이트 또는 객체 생성자를 호출합니다: transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top) / 지역 변수를 선언합니다: var topLeft = transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top)); / 변수의 초기값을 지정합니다: topLeft = transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top))
+L000212 |         var topLeft = transform.Value.Transform(new Point(monitorInfo.rcWork.Left, monitorInfo.rcWork.Top)); ⟦EOL⟧
+// 해설 L213: 함수·델리게이트 또는 객체 생성자를 호출합니다: transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom) / 지역 변수를 선언합니다: var bottomRight = transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom)); / 변수의 초기값을 지정합니다: bottomRight = transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom))
+L000213 |         var bottomRight = transform.Value.Transform(new Point(monitorInfo.rcWork.Right, monitorInfo.rcWork.Bottom)); ⟦EOL⟧
+// 해설 L214: 예외 처리 범위입니다: try
+L000214 |         try ⟦EOL⟧
+// 해설 L215: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000215 |         { ⟦EOL⟧
+// 해설 L216: 값을 대상에 대입합니다: _isFittingMainWindow = true
+L000216 |             _isFittingMainWindow = true; ⟦EOL⟧
+// 해설 L217: 값을 대상에 대입합니다: window.WindowState = WindowState.Normal
+L000217 |             window.WindowState = WindowState.Normal; ⟦EOL⟧
+// 해설 L218: 값을 대상에 대입합니다: window.Left = topLeft.X
+L000218 |             window.Left = topLeft.X; ⟦EOL⟧
+// 해설 L219: 값을 대상에 대입합니다: window.Top = topLeft.Y
+L000219 |             window.Top = topLeft.Y; ⟦EOL⟧
+// 해설 L220: 값을 대상에 대입합니다: window.Width = Math.Max(1, bottomRight.X - topLeft.X) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, bottomRight.X - topLeft.X)
+L000220 |             window.Width = Math.Max(1, bottomRight.X - topLeft.X); ⟦EOL⟧
+// 해설 L221: 값을 대상에 대입합니다: window.Height = Math.Max(1, bottomRight.Y - topLeft.Y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, bottomRight.Y - topLeft.Y)
+L000221 |             window.Height = Math.Max(1, bottomRight.Y - topLeft.Y); ⟦EOL⟧
+// 해설 L222: 값을 대상에 대입합니다: window.WindowState = WindowState.Maximized
+L000222 |             window.WindowState = WindowState.Maximized; ⟦EOL⟧
+// 해설 L223: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000223 |         } ⟦EOL⟧
+// 해설 L224: 종료 정리 구간입니다: finally
+L000224 |         finally ⟦EOL⟧
+// 해설 L225: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000225 |         { ⟦EOL⟧
+// 해설 L226: 값을 대상에 대입합니다: _isFittingMainWindow = false
+L000226 |             _isFittingMainWindow = false; ⟦EOL⟧
+// 해설 L227: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
+L000227 |         } ⟦EOL⟧
 // 해설 L228: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000228 |         } ⟦EOL⟧
-// 해설 L229: 구문 블록 경계입니다 · 소속 FitMainWindowToCurrentMonitor.
-L000229 |     } ⟦EOL⟧
-L000230 |  ⟦EOL⟧
+L000228 |     } ⟦EOL⟧
+L000229 |  ⟦EOL⟧
+// 해설 L230: 선언·서명/매개변수·접근 조건입니다 · nint Drilling.UI.CApp.MonitorFromWindow(nint, uint)
+L000230 |     [DllImport("user32.dll")] ⟦EOL⟧
 // 해설 L231: 선언·서명/매개변수·접근 조건입니다 · nint Drilling.UI.CApp.MonitorFromWindow(nint, uint)
-L000231 |     [DllImport("user32.dll")] ⟦EOL⟧
-// 해설 L232: 선언·서명/매개변수·접근 조건입니다 · nint Drilling.UI.CApp.MonitorFromWindow(nint, uint)
-L000232 |     private static extern IntPtr MonitorFromWindow(IntPtr hwnd, uint dwFlags); ⟦EOL⟧
+L000231 |     private static extern IntPtr MonitorFromWindow(IntPtr hwnd, uint dwFlags); ⟦EOL⟧
+// 해설 L232: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CApp.GetMonitorInfo(nint, ref Drilling.UI.CApp.MONITORINFO)
+L000232 |     [DllImport("user32.dll", SetLastError = true)] ⟦EOL⟧
 // 해설 L233: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CApp.GetMonitorInfo(nint, ref Drilling.UI.CApp.MONITORINFO)
-L000233 |     [DllImport("user32.dll", SetLastError = true)] ⟦EOL⟧
-// 해설 L234: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CApp.GetMonitorInfo(nint, ref Drilling.UI.CApp.MONITORINFO)
-L000234 |     private static extern bool GetMonitorInfo(IntPtr hMonitor, ref MONITORINFO lpmi); ⟦EOL⟧
+L000233 |     private static extern bool GetMonitorInfo(IntPtr hMonitor, ref MONITORINFO lpmi); ⟦EOL⟧
+// 해설 L234: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CApp.IsWindowEnabled(nint)
+L000234 |     [DllImport("user32.dll")] ⟦EOL⟧
 // 해설 L235: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CApp.IsWindowEnabled(nint)
-L000235 |     [DllImport("user32.dll")] ⟦EOL⟧
-// 해설 L236: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CApp.IsWindowEnabled(nint)
-L000236 |     private static extern bool IsWindowEnabled(IntPtr hwnd); ⟦EOL⟧
-// 해설 L237: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000237 |     [StructLayout(LayoutKind.Sequential)] ⟦EOL⟧
-// 해설 L238: 타입의 구조/상속 선언입니다: private struct MONITORINFO
-L000238 |     private struct MONITORINFO ⟦EOL⟧
-// 해설 L239: 구문 블록 경계입니다.
-L000239 |     { ⟦EOL⟧
-// 해설 L240: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.MONITORINFO.cbSize
-L000240 |         public int cbSize; ⟦EOL⟧
-// 해설 L241: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.CApp.RECT Drilling.UI.CApp.MONITORINFO.rcMonitor
-L000241 |         public RECT rcMonitor; ⟦EOL⟧
-// 해설 L242: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.CApp.RECT Drilling.UI.CApp.MONITORINFO.rcWork
-L000242 |         public RECT rcWork; ⟦EOL⟧
-// 해설 L243: 선언·서명/매개변수·접근 조건입니다 · uint Drilling.UI.CApp.MONITORINFO.dwFlags
-L000243 |         public uint dwFlags; ⟦EOL⟧
-// 해설 L244: 구문 블록 경계입니다.
-L000244 |     } ⟦EOL⟧
-L000245 |  ⟦EOL⟧
-// 해설 L246: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000246 |     [StructLayout(LayoutKind.Sequential)] ⟦EOL⟧
-// 해설 L247: 타입의 구조/상속 선언입니다: private struct RECT
-L000247 |     private struct RECT ⟦EOL⟧
-// 해설 L248: 구문 블록 경계입니다.
-L000248 |     { ⟦EOL⟧
-// 해설 L249: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.RECT.Left
-L000249 |         public int Left; ⟦EOL⟧
-// 해설 L250: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.RECT.Top
-L000250 |         public int Top; ⟦EOL⟧
-// 해설 L251: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.RECT.Right
-L000251 |         public int Right; ⟦EOL⟧
-// 해설 L252: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.RECT.Bottom
-L000252 |         public int Bottom; ⟦EOL⟧
+L000235 |     private static extern bool IsWindowEnabled(IntPtr hwnd); ⟦EOL⟧
+// 해설 L236: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000236 |     [StructLayout(LayoutKind.Sequential)] ⟦EOL⟧
+// 해설 L237: 타입의 구조/상속 선언입니다: private struct MONITORINFO
+L000237 |     private struct MONITORINFO ⟦EOL⟧
+// 해설 L238: 구문 블록 경계입니다.
+L000238 |     { ⟦EOL⟧
+// 해설 L239: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.MONITORINFO.cbSize
+L000239 |         public int cbSize; ⟦EOL⟧
+// 해설 L240: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.CApp.RECT Drilling.UI.CApp.MONITORINFO.rcMonitor
+L000240 |         public RECT rcMonitor; ⟦EOL⟧
+// 해설 L241: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.CApp.RECT Drilling.UI.CApp.MONITORINFO.rcWork
+L000241 |         public RECT rcWork; ⟦EOL⟧
+// 해설 L242: 선언·서명/매개변수·접근 조건입니다 · uint Drilling.UI.CApp.MONITORINFO.dwFlags
+L000242 |         public uint dwFlags; ⟦EOL⟧
+// 해설 L243: 구문 블록 경계입니다.
+L000243 |     } ⟦EOL⟧
+L000244 |  ⟦EOL⟧
+// 해설 L245: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000245 |     [StructLayout(LayoutKind.Sequential)] ⟦EOL⟧
+// 해설 L246: 타입의 구조/상속 선언입니다: private struct RECT
+L000246 |     private struct RECT ⟦EOL⟧
+// 해설 L247: 구문 블록 경계입니다.
+L000247 |     { ⟦EOL⟧
+// 해설 L248: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.RECT.Left
+L000248 |         public int Left; ⟦EOL⟧
+// 해설 L249: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.RECT.Top
+L000249 |         public int Top; ⟦EOL⟧
+// 해설 L250: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.RECT.Right
+L000250 |         public int Right; ⟦EOL⟧
+// 해설 L251: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CApp.RECT.Bottom
+L000251 |         public int Bottom; ⟦EOL⟧
+// 해설 L252: 구문 블록 경계입니다.
+L000252 |     } ⟦EOL⟧
 // 해설 L253: 구문 블록 경계입니다.
-L000253 |     } ⟦EOL⟧
-// 해설 L254: 구문 블록 경계입니다.
-L000254 | } ⟦EOL⟧
+L000253 | } ⟦EOL⟧

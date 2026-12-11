@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "a3-generation-run/1",
+  "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+  "plannedDocumentVersion": "12.08.0",
+  "documentVersionOwner": "parent/root",
+  "passed": true,
+  "equipmentBuild": "not run",
+  "equipmentExecution": "not run",
+  "vendorAssembliesLoaded": false,
+  "metadataInputSha256": "88fb97312a4767a8c69e324b112c6ed82e59648459c57beb81d166a6bb1d4b58",
+  "generatorVersion": "12.02.0",
+  "extractorVersion": "12.02.0",
+  "coverage": {
+    "trackedFiles": 860,
+    "filePages": 860,
+    "byKind": {
+      "build_or_reference": 49,
+      "code": 739,
+      "binary_reference": 72
+    },
+    "csharpFiles": 274,
+    "typeCount": 1219,
+    "memberCount": 20330,
+    "callSites": 72979,
+    "sourceLines": 386776,
+    "annotatedFiles": 788,
+    "ragRecords": 31273
+  },
+  "xamlCoverage": {
+    "files": 63,
+    "namedElements": 652,
+    "events": 432,
+    "bindings": 3031
+  },
+  "manualFiles": 43,
+  "copiedToolFiles": [
+    "build_reference.py",
+    "README.md",
+    "SymbolExtractor/NuGet.config",
+    "SymbolExtractor/Program.cs",
+    "SymbolExtractor/README.md",
+    "SymbolExtractor/SymbolExtractor.csproj",
+    "test_reference.py",
+    "UPDATE_POLICY.md",
+    "validate_reference.py"
+  ],
+  "toolsExactByteCopies": true,
+  "manualInputsUnchanged": true,
+  "sourceGitUnchanged": true,
+  "elapsedSeconds": 84.22
+}

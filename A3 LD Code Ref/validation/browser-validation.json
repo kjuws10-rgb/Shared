@@ -1,6 +1,6 @@
 {
   "schemaVersion": "a3-independent-browser-qa/1",
-  "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+  "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
   "outputPath": "<private-run>\\staging\\A3Ref",
   "offline": true,
   "passed": true,
@@ -44,8 +44,8 @@
     {
       "name": "korean_keyword_search",
       "passed": true,
-      "actualCount": 61,
-      "expectedCount": 61
+      "actualCount": 63,
+      "expectedCount": 63
     },
     {
       "name": "python_source_search",
@@ -105,8 +105,8 @@
     {
       "name": "kind_filter_code",
       "passed": true,
-      "actualCount": 739,
-      "expectedCount": 739
+      "actualCount": 741,
+      "expectedCount": 741
     },
     {
       "name": "combined_query_and_kind_filter",
@@ -117,8 +117,8 @@
     {
       "name": "reset_restores_all_rows",
       "passed": true,
-      "actualCount": 860,
-      "expectedCount": 860
+      "actualCount": 862,
+      "expectedCount": 862
     },
     {
       "name": "all_file_navigation_targets",
@@ -268,7 +268,7 @@
     {
       "name": "all_svg_files_render_offline",
       "passed": true,
-      "svgFiles": 903,
+      "svgFiles": 905,
       "brokenSvg": 0
     },
     {

@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/CRootView.cs
-Commit: c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9
+Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI
@@ -159,8 +159,7 @@ L000077 |         private readonly CProductManager _productManager; ⟦EOL⟧
 L000078 |         private readonly CReviewManager _reviewManager; ⟦EOL⟧
 // 해설 L79: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Menu.Menus.EN_MENU, Drilling.UI.Menu.Menus.CMenuBase> Drilling.UI.CRootView._menus
 L000079 |         private readonly IReadOnlyDictionary<EN_MENU, CMenuBase> _menus; ⟦EOL⟧
-// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: new() / 변수의 초기값을 지정합니다: _selectedHeaderModuleIndexes = new()
-L000080 |         private readonly Dictionary<EN_EQP_MODULE, int> _selectedHeaderModuleIndexes = new(); ⟦EOL⟧
+L000080 |  ⟦EOL⟧
 // 해설 L81: 함수·델리게이트 또는 객체 생성자를 호출합니다: new() / 변수의 초기값을 지정합니다: _screenCache = new()
 L000081 |         private readonly Dictionary<EN_MENU, CScreenViewModel> _screenCache = new(); ⟦EOL⟧
 // 해설 L82: 함수·델리게이트 또는 객체 생성자를 호출합니다: new() / 변수의 초기값을 지정합니다: _screenBuildSync = new()
@@ -5353,1122 +5352,992 @@ L002826 |                 return new ST_HEADER_STATUS_ITEM(ModuleDisplayName(mod
 // 해설 L2827: 구문 블록 경계입니다 · 소속 ModuleHeader.
 L002827 |             } ⟦EOL⟧
 L002828 |  ⟦EOL⟧
-// 해설 L2829: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSelectedModuleIndex(module, moduleStatuses.Count) / 지역 변수를 선언합니다: var selectedIndex = GetSelectedModuleIndex(module, moduleStatuses.Count); / 변수의 초기값을 지정합니다: selectedIndex = GetSelectedModuleIndex(module, moduleStatuses.Count)
-L002829 |             var selectedIndex = GetSelectedModuleIndex(module, moduleStatuses.Count); ⟦EOL⟧
-// 해설 L2830: 지역 변수를 선언합니다: var selectedStatus = moduleStatuses[selectedIndex]; / 변수의 초기값을 지정합니다: selectedStatus = moduleStatuses[selectedIndex]
-L002830 |             var selectedStatus = moduleStatuses[selectedIndex]; ⟦EOL⟧
-// 해설 L2831: 지역 변수를 선언합니다: var connection = selectedStatus.ConnectionState; / 변수의 초기값을 지정합니다: connection = selectedStatus.ConnectionState
-L002831 |             var connection = selectedStatus.ConnectionState; ⟦EOL⟧
-// 해설 L2832: 함수·델리게이트 또는 객체 생성자를 호출합니다: ConnectionStateValue(connection) / 지역 변수를 선언합니다: var value = ConnectionStateValue(connection); / 변수의 초기값을 지정합니다: value = ConnectionStateValue(connection)
-L002832 |             var value = ConnectionStateValue(connection); ⟦EOL⟧
-// 해설 L2833: 지역 변수를 선언합니다: var displayNumber = selectedStatus.Number + 1; / 변수의 초기값을 지정합니다: displayNumber = selectedStatus.Number + 1
-L002833 |             var displayNumber = selectedStatus.Number + 1; ⟦EOL⟧
-// 해설 L2834: 조건에 따라 결과식을 선택합니다: moduleStatuses.Count > 1 ? $"{displayNumber}: {selectedStatus.ConnectionText}" : selectedStatus.ConnectionText / 지역 변수를 선언합니다: var displayValue = moduleStatuses.Count > 1 ? $"{displayNumber}: {selectedStatus.ConnectionText}" : selectedStatus.ConnectionText; / 변수의 초기값을 지정합니다: displayValue = moduleStatuses.Count > 1 ? $"{displayNumber}: {selectedStatus.ConnectionText}" : selectedStatus.ConnectionText
-L002834 |             var displayValue = moduleStatuses.Count > 1 ? $"{displayNumber}: {selectedStatus.ConnectionText}" : selectedStatus.ConnectionText; ⟦EOL⟧
-// 해설 L2835: 조건에 따라 결과식을 선택합니다: moduleStatuses.Count > 1 ? $"{displayNumber}/{moduleStatuses.Count}" : "" / 지역 변수를 선언합니다: var pageText = moduleStatuses.Count > 1 ? $"{displayNumber}/{moduleStatuses.Count}" : ""; / 변수의 초기값을 지정합니다: pageText = moduleStatuses.Count > 1 ? $"{displayNumber}/{moduleStatuses.Count}" : ""
-L002835 |             var pageText = moduleStatuses.Count > 1 ? $"{displayNumber}/{moduleStatuses.Count}" : ""; ⟦EOL⟧
-// 해설 L2836: 선언·서명/매개변수·접근 조건입니다 · void SelectPreviousModuleStatusCallback(object?)
-L002836 |             void SelectPreviousModuleStatusCallback(object? arg0) ⟦EOL⟧
-// 해설 L2837: 구문 블록 경계입니다 · 소속 SelectPreviousModuleStatusCallback.
-L002837 |             { ⟦EOL⟧
-// 해설 L2838: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectPreviousModuleStatus(module)
-L002838 |                 SelectPreviousModuleStatus(module); ⟦EOL⟧
-// 해설 L2839: 구문 블록 경계입니다 · 소속 SelectPreviousModuleStatusCallback.
-L002839 |             } ⟦EOL⟧
-L002840 |  ⟦EOL⟧
-// 해설 L2841: 선언·서명/매개변수·접근 조건입니다 · void SelectNextModuleStatusCallback(object?)
-L002841 |             void SelectNextModuleStatusCallback(object? arg0) ⟦EOL⟧
-// 해설 L2842: 구문 블록 경계입니다 · 소속 SelectNextModuleStatusCallback.
-L002842 |             { ⟦EOL⟧
-// 해설 L2843: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectNextModuleStatus(module)
-L002843 |                 SelectNextModuleStatus(module); ⟦EOL⟧
-// 해설 L2844: 구문 블록 경계입니다 · 소속 SelectNextModuleStatusCallback.
-L002844 |             } ⟦EOL⟧
-L002845 |  ⟦EOL⟧
-// 해설 L2846: 선언·서명/매개변수·접근 조건입니다 · void ShowModuleStatusPopupCallback(object?)
-L002846 |             void ShowModuleStatusPopupCallback(object? arg0) ⟦EOL⟧
-// 해설 L2847: 구문 블록 경계입니다 · 소속 ShowModuleStatusPopupCallback.
-L002847 |             { ⟦EOL⟧
-// 해설 L2848: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowModuleStatusPopup(module)
-L002848 |                 ShowModuleStatusPopup(module); ⟦EOL⟧
-// 해설 L2849: 구문 블록 경계입니다 · 소속 ShowModuleStatusPopupCallback.
-L002849 |             } ⟦EOL⟧
-L002850 |  ⟦EOL⟧
-// 해설 L2851: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_HEADER_STATUS_ITEM( ModuleDisplayName(module), displayValue, value, moduleStatuses.Count > 1, pageText, new CButtonCommand(SelectPreviousModuleStatusCallback), new CButtonCommand(SelectNextModuleStatusCallback), n… / 호출자에게 값 또는 제어를 반환합니다: return new ST_HEADER_STATUS_ITEM( ModuleDisplayName(module), displayValue, value, moduleStatuses.Count > 1, pageText, new CButtonCommand(SelectPreviousModuleStatusCallback), new CButtonCommand(SelectNextModuleStatusCallback), new
-L002851 |             return new ST_HEADER_STATUS_ITEM( ⟦EOL⟧
-// 해설 L2852: 함수·델리게이트 또는 객체 생성자를 호출합니다: ModuleDisplayName(module)
-L002852 |                 ModuleDisplayName(module),  ⟦EOL⟧
-// 해설 L2853: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM Drilling.UI.CRootView.ModuleHeader(Drilling.Common.Managers.ST_SYSTEM_STATUS, Drilling.Common.Interface.EN_EQP_MODULE)
-L002853 |                 displayValue,  ⟦EOL⟧
-// 해설 L2854: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM Drilling.UI.CRootView.ModuleHeader(Drilling.Common.Managers.ST_SYSTEM_STATUS, Drilling.Common.Interface.EN_EQP_MODULE)
-L002854 |                 value,  ⟦EOL⟧
-// 해설 L2855: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM Drilling.UI.CRootView.ModuleHeader(Drilling.Common.Managers.ST_SYSTEM_STATUS, Drilling.Common.Interface.EN_EQP_MODULE)
-L002855 |                 moduleStatuses.Count > 1,  ⟦EOL⟧
-// 해설 L2856: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM Drilling.UI.CRootView.ModuleHeader(Drilling.Common.Managers.ST_SYSTEM_STATUS, Drilling.Common.Interface.EN_EQP_MODULE)
-L002856 |                 pageText,  ⟦EOL⟧
-// 해설 L2857: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(SelectPreviousModuleStatusCallback)
-L002857 |                 new CButtonCommand(SelectPreviousModuleStatusCallback),  ⟦EOL⟧
-// 해설 L2858: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(SelectNextModuleStatusCallback)
-L002858 |                 new CButtonCommand(SelectNextModuleStatusCallback),  ⟦EOL⟧
-// 해설 L2859: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(ShowModuleStatusPopupCallback)
-L002859 |                 new CButtonCommand(ShowModuleStatusPopupCallback) ⟦EOL⟧
-// 해설 L2860: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_HEADER_STATUS_ITEM Drilling.UI.CRootView.ModuleHeader(Drilling.Common.Managers.ST_SYSTEM_STATUS, Drilling.Common.Interface.EN_EQP_MODULE)
-L002860 |             ); ⟦EOL⟧
-// 해설 L2861: 구문 블록 경계입니다 · 소속 ModuleHeader.
-L002861 |         } ⟦EOL⟧
-L002862 |  ⟦EOL⟧
-// 해설 L2863: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.UI.CRootView.GetModuleCommunicationStatuses(Drilling.Common.Interface.EN_EQP_MODULE)
-L002863 |         private IReadOnlyList<ST_INTERFACE_COMM_STATUS> GetModuleCommunicationStatuses(EN_EQP_MODULE module) ⟦EOL⟧
-// 해설 L2864: 구문 블록 경계입니다 · 소속 GetModuleCommunicationStatuses.
-L002864 |         { ⟦EOL⟧
-// 해설 L2865: 선언·서명/매개변수·접근 조건입니다 · bool ShouldIncludeItem(Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS)
-L002865 |             bool ShouldIncludeItem(global::Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS status) ⟦EOL⟧
-// 해설 L2866: 구문 블록 경계입니다 · 소속 ShouldIncludeItem.
-L002866 |             { ⟦EOL⟧
-// 해설 L2867: 호출자에게 값 또는 제어를 반환합니다: return status.Module == module;
-L002867 |                 return status.Module == module; ⟦EOL⟧
-// 해설 L2868: 구문 블록 경계입니다 · 소속 ShouldIncludeItem.
-L002868 |             } ⟦EOL⟧
-L002869 |  ⟦EOL⟧
-// 해설 L2870: 선언·서명/매개변수·접근 조건입니다 · int SelectNumber(Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS)
-L002870 |             int SelectNumber(global::Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS status) ⟦EOL⟧
-// 해설 L2871: 구문 블록 경계입니다 · 소속 SelectNumber.
-L002871 |             { ⟦EOL⟧
-// 해설 L2872: 호출자에게 값 또는 제어를 반환합니다: return status.Number;
-L002872 |                 return status.Number; ⟦EOL⟧
-// 해설 L2873: 구문 블록 경계입니다 · 소속 SelectNumber.
-L002873 |             } ⟦EOL⟧
-L002874 |  ⟦EOL⟧
-// 해설 L2875: 선언·서명/매개변수·접근 조건입니다 · string SelectNickName(Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS)
-L002875 |             string SelectNickName(global::Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS status) ⟦EOL⟧
-// 해설 L2876: 구문 블록 경계입니다 · 소속 SelectNickName.
-L002876 |             { ⟦EOL⟧
-// 해설 L2877: 호출자에게 값 또는 제어를 반환합니다: return status.NickName;
-L002877 |                 return status.NickName; ⟦EOL⟧
-// 해설 L2878: 구문 블록 경계입니다 · 소속 SelectNickName.
-L002878 |             } ⟦EOL⟧
-L002879 |  ⟦EOL⟧
-// 해설 L2880: 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaceCommStatuses.Where(ShouldIncludeItem).OrderBy(SelectNumber).ThenBy(SelectNickName, StringComparer.OrdinalIgnoreCase).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaceCommStatuses.Where(ShouldIncludeItem).OrderBy(SelectNumber).ThenBy(SelectNickName, StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaceCommStatuses.Where(ShouldIncludeItem).OrderBy(SelectNumber) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaceCommStatuses.Where(ShouldIncludeItem) / 호출자에게 값 또는 제어를 반환합니다: return _interfaceCom
-L002880 |             return _interfaceCommStatuses.Where(ShouldIncludeItem).OrderBy(SelectNumber).ThenBy(SelectNickName, StringComparer.OrdinalIgnoreCase).ToArray(); ⟦EOL⟧
-// 해설 L2881: 구문 블록 경계입니다 · 소속 GetModuleCommunicationStatuses.
-L002881 |         } ⟦EOL⟧
-L002882 |  ⟦EOL⟧
-// 해설 L2883: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.CRootView.GetSelectedModuleIndex(Drilling.Common.Interface.EN_EQP_MODULE, int)
-L002883 |         private int GetSelectedModuleIndex(EN_EQP_MODULE module, int count) ⟦EOL⟧
-// 해설 L2884: 구문 블록 경계입니다 · 소속 GetSelectedModuleIndex.
-L002884 |         { ⟦EOL⟧
-// 해설 L2885: 조건에 따라 분기합니다: if (count <= 0)
-L002885 |             if (count <= 0) ⟦EOL⟧
-// 해설 L2886: 구문 블록 경계입니다 · 소속 GetSelectedModuleIndex.
-L002886 |             { ⟦EOL⟧
-// 해설 L2887: 호출자에게 값 또는 제어를 반환합니다: return 0;
-L002887 |                 return 0; ⟦EOL⟧
-// 해설 L2888: 구문 블록 경계입니다 · 소속 GetSelectedModuleIndex.
-L002888 |             } ⟦EOL⟧
-L002889 |  ⟦EOL⟧
-// 해설 L2890: 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedHeaderModuleIndexes.TryGetValue(module, out var selectedIndex) / 조건에 따라 분기합니다: if (!_selectedHeaderModuleIndexes.TryGetValue(module, out var selectedIndex))
-L002890 |             if (!_selectedHeaderModuleIndexes.TryGetValue(module, out var selectedIndex)) ⟦EOL⟧
-// 해설 L2891: 구문 블록 경계입니다 · 소속 GetSelectedModuleIndex.
+// 해설 L2829: 함수·델리게이트 또는 객체 생성자를 호출합니다: ST_HEADER_STATUS_ITEM.FromInterfaces(ModuleDisplayName(module), moduleStatuses, new CButtonCommand(_ => ShowModuleStatusPopup(module))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ModuleDisplayName(module) / 호출자에게 값 또는 제어를 반환합니다: return ST_HEADER_STATUS_ITEM.FromInterfaces(ModuleDisplayName(module), moduleStatuses, new CButtonCommand(_ => ShowModuleStatusPopup(module)));
+L002829 |             return ST_HEADER_STATUS_ITEM.FromInterfaces(ModuleDisplayName(module), moduleStatuses, ⟦EOL⟧
+// 해설 L2830: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CButtonCommand(_ => ShowModuleStatusPopup(module)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowModuleStatusPopup(module)
+L002830 |                 new CButtonCommand(_ => ShowModuleStatusPopup(module))); ⟦EOL⟧
+// 해설 L2831: 구문 블록 경계입니다 · 소속 ModuleHeader.
+L002831 |         } ⟦EOL⟧
+L002832 |  ⟦EOL⟧
+// 해설 L2833: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS> Drilling.UI.CRootView.GetModuleCommunicationStatuses(Drilling.Common.Interface.EN_EQP_MODULE)
+L002833 |         private IReadOnlyList<ST_INTERFACE_COMM_STATUS> GetModuleCommunicationStatuses(EN_EQP_MODULE module) ⟦EOL⟧
+// 해설 L2834: 구문 블록 경계입니다 · 소속 GetModuleCommunicationStatuses.
+L002834 |         { ⟦EOL⟧
+// 해설 L2835: 선언·서명/매개변수·접근 조건입니다 · bool ShouldIncludeItem(Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS)
+L002835 |             bool ShouldIncludeItem(global::Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS status) ⟦EOL⟧
+// 해설 L2836: 구문 블록 경계입니다 · 소속 ShouldIncludeItem.
+L002836 |             { ⟦EOL⟧
+// 해설 L2837: 호출자에게 값 또는 제어를 반환합니다: return status.Module == module;
+L002837 |                 return status.Module == module; ⟦EOL⟧
+// 해설 L2838: 구문 블록 경계입니다 · 소속 ShouldIncludeItem.
+L002838 |             } ⟦EOL⟧
+L002839 |  ⟦EOL⟧
+// 해설 L2840: 선언·서명/매개변수·접근 조건입니다 · int SelectNumber(Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS)
+L002840 |             int SelectNumber(global::Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS status) ⟦EOL⟧
+// 해설 L2841: 구문 블록 경계입니다 · 소속 SelectNumber.
+L002841 |             { ⟦EOL⟧
+// 해설 L2842: 호출자에게 값 또는 제어를 반환합니다: return status.Number;
+L002842 |                 return status.Number; ⟦EOL⟧
+// 해설 L2843: 구문 블록 경계입니다 · 소속 SelectNumber.
+L002843 |             } ⟦EOL⟧
+L002844 |  ⟦EOL⟧
+// 해설 L2845: 선언·서명/매개변수·접근 조건입니다 · string SelectNickName(Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS)
+L002845 |             string SelectNickName(global::Drilling.Common.Interface.ST_INTERFACE_COMM_STATUS status) ⟦EOL⟧
+// 해설 L2846: 구문 블록 경계입니다 · 소속 SelectNickName.
+L002846 |             { ⟦EOL⟧
+// 해설 L2847: 호출자에게 값 또는 제어를 반환합니다: return status.NickName;
+L002847 |                 return status.NickName; ⟦EOL⟧
+// 해설 L2848: 구문 블록 경계입니다 · 소속 SelectNickName.
+L002848 |             } ⟦EOL⟧
+L002849 |  ⟦EOL⟧
+// 해설 L2850: 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaceCommStatuses.Where(ShouldIncludeItem).OrderBy(SelectNumber).ThenBy(SelectNickName, StringComparer.OrdinalIgnoreCase).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaceCommStatuses.Where(ShouldIncludeItem).OrderBy(SelectNumber).ThenBy(SelectNickName, StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaceCommStatuses.Where(ShouldIncludeItem).OrderBy(SelectNumber) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaceCommStatuses.Where(ShouldIncludeItem) / 호출자에게 값 또는 제어를 반환합니다: return _interfaceCom
+L002850 |             return _interfaceCommStatuses.Where(ShouldIncludeItem).OrderBy(SelectNumber).ThenBy(SelectNickName, StringComparer.OrdinalIgnoreCase).ToArray(); ⟦EOL⟧
+// 해설 L2851: 구문 블록 경계입니다 · 소속 GetModuleCommunicationStatuses.
+L002851 |         } ⟦EOL⟧
+L002852 |  ⟦EOL⟧
+// 해설 L2853: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.ShowModuleStatusPopup(Drilling.Common.Interface.EN_EQP_MODULE)
+L002853 |         private void ShowModuleStatusPopup(EN_EQP_MODULE module) ⟦EOL⟧
+// 해설 L2854: 구문 블록 경계입니다 · 소속 ShowModuleStatusPopup.
+L002854 |         { ⟦EOL⟧
+// 해설 L2855: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetModuleCommunicationStatuses(module) / 지역 변수를 선언합니다: var moduleStatuses = GetModuleCommunicationStatuses(module); / 변수의 초기값을 지정합니다: moduleStatuses = GetModuleCommunicationStatuses(module)
+L002855 |             var moduleStatuses = GetModuleCommunicationStatuses(module); ⟦EOL⟧
+// 해설 L2856: 조건에 따라 분기합니다: if (moduleStatuses.Count == 0)
+L002856 |             if (moduleStatuses.Count == 0) ⟦EOL⟧
+// 해설 L2857: 구문 블록 경계입니다 · 소속 ShowModuleStatusPopup.
+L002857 |             { ⟦EOL⟧
+// 해설 L2858: 호출자에게 값 또는 제어를 반환합니다: return;
+L002858 |                 return; ⟦EOL⟧
+// 해설 L2859: 구문 블록 경계입니다 · 소속 ShowModuleStatusPopup.
+L002859 |             } ⟦EOL⟧
+L002860 |  ⟦EOL⟧
+// 해설 L2861: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CInterfaceStatusDialog(ModuleDisplayName(module), moduleStatuses) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ModuleDisplayName(module) / 지역 변수를 선언합니다: var dialog = new CInterfaceStatusDialog(ModuleDisplayName(module), moduleStatuses); / 변수의 초기값을 지정합니다: dialog = new CInterfaceStatusDialog(ModuleDisplayName(module), moduleStatuses)
+L002861 |             var dialog = new CInterfaceStatusDialog(ModuleDisplayName(module), moduleStatuses); ⟦EOL⟧
+// 해설 L2862: 함수·델리게이트 또는 객체 생성자를 호출합니다: Application.Current.Windows.OfType<Window>().FirstOrDefault(window => window.IsActive) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Application.Current.Windows.OfType<Window>() / 지역 변수를 선언합니다: var owner = Application.Current.Windows.OfType<Window>().FirstOrDefault(window => window.IsActive) ?? Application.Current.MainWindow; / 변수의 초기값을 지정합니다: owner = Application.Current.Windows.OfType<Window>().FirstOrDefault(window => window.IsActive) ?? Application.Current.MainWindow
+L002862 |             var owner = Application.Current.Windows.OfType<Window>().FirstOrDefault(window => window.IsActive) ?? Application.Current.MainWindow; ⟦EOL⟧
+// 해설 L2863: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(owner, dialog) / 조건에 따라 분기합니다: if (owner is not null && !ReferenceEquals(owner, dialog))
+L002863 |             if (owner is not null && !ReferenceEquals(owner, dialog)) ⟦EOL⟧
+// 해설 L2864: 구문 블록 경계입니다 · 소속 ShowModuleStatusPopup.
+L002864 |             { ⟦EOL⟧
+// 해설 L2865: 값을 대상에 대입합니다: dialog.Owner = owner
+L002865 |                 dialog.Owner = owner; ⟦EOL⟧
+// 해설 L2866: 구문 블록 경계입니다 · 소속 ShowModuleStatusPopup.
+L002866 |             } ⟦EOL⟧
+L002867 |  ⟦EOL⟧
+// 해설 L2868: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()
+L002868 |             dialog.ShowDialog(); ⟦EOL⟧
+// 해설 L2869: 구문 블록 경계입니다 · 소속 ShowModuleStatusPopup.
+L002869 |         } ⟦EOL⟧
+L002870 |  ⟦EOL⟧
+// 해설 L2871: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
+L002871 |         private static string ModuleDisplayName(EN_EQP_MODULE module) ⟦EOL⟧
+// 해설 L2872: 구문 블록 경계입니다 · 소속 ModuleDisplayName.
+L002872 |         { ⟦EOL⟧
+// 해설 L2873: 호출자에게 값 또는 제어를 반환합니다: return module switch { EN_EQP_MODULE.WonikCtrl => "WONIK CTRL", EN_EQP_MODULE.Vision => "VISION", EN_EQP_MODULE.Automation1 => "AUTOMATION", EN_EQP_MODULE.Motion => "SCANNER TILT", EN_EQP_MODULE.TalonLaser => "LASER", EN_EQP_MODUL / 값별 결과식을 선택합니다: module switch { EN_EQP_MODULE.WonikCtrl => "WONIK CTRL", EN_EQP_MODULE.Vision => "VISION", EN_EQP_MODULE.Automation1 => "AUTOMATION", EN_EQP_MODULE.Motion => "SCANNER TILT", EN_EQP_MODULE.TalonLaser => "LASER", EN_EQP_MODULE.Atten
+L002873 |             return module switch ⟦EOL⟧
+// 해설 L2874: 구문 블록 경계입니다 · 소속 ModuleDisplayName.
+L002874 |             { ⟦EOL⟧
+// 해설 L2875: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
+L002875 |                 EN_EQP_MODULE.WonikCtrl => "WONIK CTRL", ⟦EOL⟧
+// 해설 L2876: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
+L002876 |                 EN_EQP_MODULE.Vision => "VISION", ⟦EOL⟧
+// 해설 L2877: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
+L002877 |                 EN_EQP_MODULE.Automation1 => "AUTOMATION", ⟦EOL⟧
+// 해설 L2878: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
+L002878 |                 EN_EQP_MODULE.Motion => "SCANNER TILT", ⟦EOL⟧
+// 해설 L2879: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
+L002879 |                 EN_EQP_MODULE.TalonLaser => "LASER", ⟦EOL⟧
+// 해설 L2880: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
+L002880 |                 EN_EQP_MODULE.Attenuator => "ATT", ⟦EOL⟧
+// 해설 L2881: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
+L002881 |                 EN_EQP_MODULE.Bet => "BET", ⟦EOL⟧
+// 해설 L2882: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
+L002882 |                 EN_EQP_MODULE.PowerMeter => "POWERMETER", ⟦EOL⟧
+// 해설 L2883: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
+L002883 |                 EN_EQP_MODULE.PicoMotor => "DOE TILT", ⟦EOL⟧
+// 해설 L2884: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
+L002884 |                 EN_EQP_MODULE.Melsec => "MELSEC", ⟦EOL⟧
+// 해설 L2885: 함수·델리게이트 또는 객체 생성자를 호출합니다: module.ToString().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: module.ToString()
+L002885 |                 _ => module.ToString().ToUpperInvariant()}; ⟦EOL⟧
+// 해설 L2886: 구문 블록 경계입니다 · 소속 ModuleDisplayName.
+L002886 |         } ⟦EOL⟧
+L002887 |  ⟦EOL⟧
+// 해설 L2888: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ConnectionStateValue(Drilling.Common.Interface.EN_COMM_STATE)
+L002888 |         private static string ConnectionStateValue(EN_COMM_STATE state) ⟦EOL⟧
+// 해설 L2889: 구문 블록 경계입니다 · 소속 ConnectionStateValue.
+L002889 |         { ⟦EOL⟧
+// 해설 L2890: 호출자에게 값 또는 제어를 반환합니다: return state switch { EN_COMM_STATE.Online => "ONLINE", EN_COMM_STATE.Offline => "OFFLINE", _ => "SIMULATION" }; / 값별 결과식을 선택합니다: state switch { EN_COMM_STATE.Online => "ONLINE", EN_COMM_STATE.Offline => "OFFLINE", _ => "SIMULATION" }
+L002890 |             return state switch ⟦EOL⟧
+// 해설 L2891: 구문 블록 경계입니다 · 소속 ConnectionStateValue.
 L002891 |             { ⟦EOL⟧
-// 해설 L2892: 값을 대상에 대입합니다: selectedIndex = 0
-L002892 |                 selectedIndex = 0; ⟦EOL⟧
-// 해설 L2893: 구문 블록 경계입니다 · 소속 GetSelectedModuleIndex.
-L002893 |             } ⟦EOL⟧
-L002894 |  ⟦EOL⟧
-// 해설 L2895: 값을 대상에 대입합니다: selectedIndex = Math.Clamp(selectedIndex, 0, count - 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(selectedIndex, 0, count - 1)
-L002895 |             selectedIndex = Math.Clamp(selectedIndex, 0, count - 1); ⟦EOL⟧
-// 해설 L2896: 값을 대상에 대입합니다: _selectedHeaderModuleIndexes[module] = selectedIndex
-L002896 |             _selectedHeaderModuleIndexes[module] = selectedIndex; ⟦EOL⟧
-// 해설 L2897: 호출자에게 값 또는 제어를 반환합니다: return selectedIndex;
-L002897 |             return selectedIndex; ⟦EOL⟧
-// 해설 L2898: 구문 블록 경계입니다 · 소속 GetSelectedModuleIndex.
-L002898 |         } ⟦EOL⟧
-L002899 |  ⟦EOL⟧
-// 해설 L2900: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.SelectPreviousModuleStatus(Drilling.Common.Interface.EN_EQP_MODULE)
-L002900 |         private void SelectPreviousModuleStatus(EN_EQP_MODULE module) ⟦EOL⟧
-// 해설 L2901: 구문 블록 경계입니다 · 소속 SelectPreviousModuleStatus.
-L002901 |         { ⟦EOL⟧
-// 해설 L2902: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectModuleStatus(module, -1)
-L002902 |             SelectModuleStatus(module, -1); ⟦EOL⟧
-// 해설 L2903: 구문 블록 경계입니다 · 소속 SelectPreviousModuleStatus.
-L002903 |         } ⟦EOL⟧
-L002904 |  ⟦EOL⟧
-// 해설 L2905: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.SelectNextModuleStatus(Drilling.Common.Interface.EN_EQP_MODULE)
-L002905 |         private void SelectNextModuleStatus(EN_EQP_MODULE module) ⟦EOL⟧
-// 해설 L2906: 구문 블록 경계입니다 · 소속 SelectNextModuleStatus.
-L002906 |         { ⟦EOL⟧
-// 해설 L2907: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectModuleStatus(module, 1)
-L002907 |             SelectModuleStatus(module, 1); ⟦EOL⟧
-// 해설 L2908: 구문 블록 경계입니다 · 소속 SelectNextModuleStatus.
-L002908 |         } ⟦EOL⟧
-L002909 |  ⟦EOL⟧
-// 해설 L2910: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.SelectModuleStatus(Drilling.Common.Interface.EN_EQP_MODULE, int)
-L002910 |         private void SelectModuleStatus(EN_EQP_MODULE module, int offset) ⟦EOL⟧
-// 해설 L2911: 구문 블록 경계입니다 · 소속 SelectModuleStatus.
-L002911 |         { ⟦EOL⟧
-// 해설 L2912: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetModuleCommunicationStatuses(module) / 지역 변수를 선언합니다: var moduleStatuses = GetModuleCommunicationStatuses(module); / 변수의 초기값을 지정합니다: moduleStatuses = GetModuleCommunicationStatuses(module)
-L002912 |             var moduleStatuses = GetModuleCommunicationStatuses(module); ⟦EOL⟧
-// 해설 L2913: 조건에 따라 분기합니다: if (moduleStatuses.Count <= 1)
-L002913 |             if (moduleStatuses.Count <= 1) ⟦EOL⟧
-// 해설 L2914: 구문 블록 경계입니다 · 소속 SelectModuleStatus.
-L002914 |             { ⟦EOL⟧
-// 해설 L2915: 호출자에게 값 또는 제어를 반환합니다: return;
-L002915 |                 return; ⟦EOL⟧
-// 해설 L2916: 구문 블록 경계입니다 · 소속 SelectModuleStatus.
-L002916 |             } ⟦EOL⟧
-L002917 |  ⟦EOL⟧
-// 해설 L2918: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSelectedModuleIndex(module, moduleStatuses.Count) / 지역 변수를 선언합니다: var selectedIndex = GetSelectedModuleIndex(module, moduleStatuses.Count); / 변수의 초기값을 지정합니다: selectedIndex = GetSelectedModuleIndex(module, moduleStatuses.Count)
-L002918 |             var selectedIndex = GetSelectedModuleIndex(module, moduleStatuses.Count); ⟦EOL⟧
-// 해설 L2919: 값을 대상에 대입합니다: _selectedHeaderModuleIndexes[module] = (selectedIndex + offset + moduleStatuses.Count) % moduleStatuses.Count
-L002919 |             _selectedHeaderModuleIndexes[module] = (selectedIndex + offset + moduleStatuses.Count) % moduleStatuses.Count; ⟦EOL⟧
-// 해설 L2920: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshShellStatusItems()
-L002920 |             RefreshShellStatusItems(); ⟦EOL⟧
-// 해설 L2921: 구문 블록 경계입니다 · 소속 SelectModuleStatus.
-L002921 |         } ⟦EOL⟧
-L002922 |  ⟦EOL⟧
-// 해설 L2923: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.ShowModuleStatusPopup(Drilling.Common.Interface.EN_EQP_MODULE)
-L002923 |         private void ShowModuleStatusPopup(EN_EQP_MODULE module) ⟦EOL⟧
-// 해설 L2924: 구문 블록 경계입니다 · 소속 ShowModuleStatusPopup.
-L002924 |         { ⟦EOL⟧
-// 해설 L2925: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetModuleCommunicationStatuses(module) / 지역 변수를 선언합니다: var moduleStatuses = GetModuleCommunicationStatuses(module); / 변수의 초기값을 지정합니다: moduleStatuses = GetModuleCommunicationStatuses(module)
-L002925 |             var moduleStatuses = GetModuleCommunicationStatuses(module); ⟦EOL⟧
-// 해설 L2926: 조건에 따라 분기합니다: if (moduleStatuses.Count == 0)
-L002926 |             if (moduleStatuses.Count == 0) ⟦EOL⟧
-// 해설 L2927: 구문 블록 경계입니다 · 소속 ShowModuleStatusPopup.
+// 해설 L2892: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ConnectionStateValue(Drilling.Common.Interface.EN_COMM_STATE)
+L002892 |                 EN_COMM_STATE.Online => "ONLINE", ⟦EOL⟧
+// 해설 L2893: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ConnectionStateValue(Drilling.Common.Interface.EN_COMM_STATE)
+L002893 |                 EN_COMM_STATE.Offline => "OFFLINE", ⟦EOL⟧
+// 해설 L2894: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ConnectionStateValue(Drilling.Common.Interface.EN_COMM_STATE)
+L002894 |                 _ => "SIMULATION" ⟦EOL⟧
+// 해설 L2895: 구문 블록 경계입니다 · 소속 ConnectionStateValue.
+L002895 |             }; ⟦EOL⟧
+// 해설 L2896: 구문 블록 경계입니다 · 소속 ConnectionStateValue.
+L002896 |         } ⟦EOL⟧
+L002897 |  ⟦EOL⟧
+// 해설 L2898: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.OperationModeValue(Drilling.Common.Managers.EN_SYSTEM_MODE)
+L002898 |         private static string OperationModeValue(EN_SYSTEM_MODE mode) ⟦EOL⟧
+// 해설 L2899: 구문 블록 경계입니다 · 소속 OperationModeValue.
+L002899 |         { ⟦EOL⟧
+// 해설 L2900: 호출자에게 값 또는 제어를 반환합니다: return mode switch { EN_SYSTEM_MODE.Auto => "Auto", EN_SYSTEM_MODE.Manual => "Manual", _ => "Simulation" }; / 값별 결과식을 선택합니다: mode switch { EN_SYSTEM_MODE.Auto => "Auto", EN_SYSTEM_MODE.Manual => "Manual", _ => "Simulation" }
+L002900 |             return mode switch ⟦EOL⟧
+// 해설 L2901: 구문 블록 경계입니다 · 소속 OperationModeValue.
+L002901 |             { ⟦EOL⟧
+// 해설 L2902: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.OperationModeValue(Drilling.Common.Managers.EN_SYSTEM_MODE)
+L002902 |                 EN_SYSTEM_MODE.Auto => "Auto", ⟦EOL⟧
+// 해설 L2903: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.OperationModeValue(Drilling.Common.Managers.EN_SYSTEM_MODE)
+L002903 |                 EN_SYSTEM_MODE.Manual => "Manual", ⟦EOL⟧
+// 해설 L2904: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.OperationModeValue(Drilling.Common.Managers.EN_SYSTEM_MODE)
+L002904 |                 _ => "Simulation" ⟦EOL⟧
+// 해설 L2905: 구문 블록 경계입니다 · 소속 OperationModeValue.
+L002905 |             }; ⟦EOL⟧
+// 해설 L2906: 구문 블록 경계입니다 · 소속 OperationModeValue.
+L002906 |         } ⟦EOL⟧
+L002907 |  ⟦EOL⟧
+// 해설 L2908: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.OperationModeHeaderValue(Drilling.Common.Managers.EN_SYSTEM_MODE, bool)
+L002908 |         private static string OperationModeHeaderValue(EN_SYSTEM_MODE mode, bool isSimulationEnvironment) ⟦EOL⟧
+// 해설 L2909: 구문 블록 경계입니다 · 소속 OperationModeHeaderValue.
+L002909 |         { ⟦EOL⟧
+// 해설 L2910: 함수·델리게이트 또는 객체 생성자를 호출합니다: OperationModeValue(mode) / 지역 변수를 선언합니다: var modeText = OperationModeValue(mode); / 변수의 초기값을 지정합니다: modeText = OperationModeValue(mode)
+L002910 |             var modeText = OperationModeValue(mode); ⟦EOL⟧
+// 해설 L2911: 조건에 따라 결과식을 선택합니다: isSimulationEnvironment ? $"{modeText}\n(Simulation)" : modeText / 호출자에게 값 또는 제어를 반환합니다: return isSimulationEnvironment ? $"{modeText}\n(Simulation)" : modeText;
+L002911 |             return isSimulationEnvironment ? $"{modeText}\n(Simulation)" : modeText; ⟦EOL⟧
+// 해설 L2912: 구문 블록 경계입니다 · 소속 OperationModeHeaderValue.
+L002912 |         } ⟦EOL⟧
+L002913 |  ⟦EOL⟧
+// 해설 L2914: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.OperationModeState(bool)
+L002914 |         private static string OperationModeState(bool isSimulationEnvironment) ⟦EOL⟧
+// 해설 L2915: 구문 블록 경계입니다 · 소속 OperationModeState.
+L002915 |         { ⟦EOL⟧
+// 해설 L2916: 조건에 따라 결과식을 선택합니다: isSimulationEnvironment ? "SIMULATION" : "ONLINE" / 호출자에게 값 또는 제어를 반환합니다: return isSimulationEnvironment ? "SIMULATION" : "ONLINE";
+L002916 |             return isSimulationEnvironment ? "SIMULATION" : "ONLINE"; ⟦EOL⟧
+// 해설 L2917: 구문 블록 경계입니다 · 소속 OperationModeState.
+L002917 |         } ⟦EOL⟧
+L002918 |  ⟦EOL⟧
+// 해설 L2919: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.AlarmStateValue(Drilling.Common.Alarm.EN_ALARM_STATE)
+L002919 |         private static string AlarmStateValue(EN_ALARM_STATE state) ⟦EOL⟧
+// 해설 L2920: 구문 블록 경계입니다 · 소속 AlarmStateValue.
+L002920 |         { ⟦EOL⟧
+// 해설 L2921: 조건에 따라 결과식을 선택합니다: state == EN_ALARM_STATE.Occur ? "OCCUR" : "CLEAR" / 호출자에게 값 또는 제어를 반환합니다: return state == EN_ALARM_STATE.Occur ? "OCCUR" : "CLEAR";
+L002921 |             return state == EN_ALARM_STATE.Occur ? "OCCUR" : "CLEAR"; ⟦EOL⟧
+// 해설 L2922: 구문 블록 경계입니다 · 소속 AlarmStateValue.
+L002922 |         } ⟦EOL⟧
+L002923 |  ⟦EOL⟧
+// 해설 L2924: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
+L002924 |         private static string GetMenuDisplayName(EN_MENU menu) ⟦EOL⟧
+// 해설 L2925: 구문 블록 경계입니다 · 소속 GetMenuDisplayName.
+L002925 |         { ⟦EOL⟧
+// 해설 L2926: 호출자에게 값 또는 제어를 반환합니다: return menu switch { EN_MENU.Main => "MAIN", EN_MENU.Manual => "MANUAL", EN_MENU.Recipe => "RECIPE", EN_MENU.Setting => "SETTING", EN_MENU.Alarm => "ALARM", EN_MENU.Monitor => "MONITOR", EN_MENU.Review => "REVIEW", EN_MENU.Correct / 값별 결과식을 선택합니다: menu switch { EN_MENU.Main => "MAIN", EN_MENU.Manual => "MANUAL", EN_MENU.Recipe => "RECIPE", EN_MENU.Setting => "SETTING", EN_MENU.Alarm => "ALARM", EN_MENU.Monitor => "MONITOR", EN_MENU.Review => "REVIEW", EN_MENU.Correction =>
+L002926 |             return menu switch ⟦EOL⟧
+// 해설 L2927: 구문 블록 경계입니다 · 소속 GetMenuDisplayName.
 L002927 |             { ⟦EOL⟧
-// 해설 L2928: 호출자에게 값 또는 제어를 반환합니다: return;
-L002928 |                 return; ⟦EOL⟧
-// 해설 L2929: 구문 블록 경계입니다 · 소속 ShowModuleStatusPopup.
-L002929 |             } ⟦EOL⟧
-L002930 |  ⟦EOL⟧
-// 해설 L2931: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CInterfaceStatusDialog(ModuleDisplayName(module), moduleStatuses) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ModuleDisplayName(module) / 지역 변수를 선언합니다: var dialog = new CInterfaceStatusDialog(ModuleDisplayName(module), moduleStatuses); / 변수의 초기값을 지정합니다: dialog = new CInterfaceStatusDialog(ModuleDisplayName(module), moduleStatuses)
-L002931 |             var dialog = new CInterfaceStatusDialog(ModuleDisplayName(module), moduleStatuses); ⟦EOL⟧
-// 해설 L2932: 함수·델리게이트 또는 객체 생성자를 호출합니다: Application.Current.Windows.OfType<Window>().FirstOrDefault(window => window.IsActive) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Application.Current.Windows.OfType<Window>() / 지역 변수를 선언합니다: var owner = Application.Current.Windows.OfType<Window>().FirstOrDefault(window => window.IsActive) ?? Application.Current.MainWindow; / 변수의 초기값을 지정합니다: owner = Application.Current.Windows.OfType<Window>().FirstOrDefault(window => window.IsActive) ?? Application.Current.MainWindow
-L002932 |             var owner = Application.Current.Windows.OfType<Window>().FirstOrDefault(window => window.IsActive) ?? Application.Current.MainWindow; ⟦EOL⟧
-// 해설 L2933: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(owner, dialog) / 조건에 따라 분기합니다: if (owner is not null && !ReferenceEquals(owner, dialog))
-L002933 |             if (owner is not null && !ReferenceEquals(owner, dialog)) ⟦EOL⟧
-// 해설 L2934: 구문 블록 경계입니다 · 소속 ShowModuleStatusPopup.
-L002934 |             { ⟦EOL⟧
-// 해설 L2935: 값을 대상에 대입합니다: dialog.Owner = owner
-L002935 |                 dialog.Owner = owner; ⟦EOL⟧
-// 해설 L2936: 구문 블록 경계입니다 · 소속 ShowModuleStatusPopup.
-L002936 |             } ⟦EOL⟧
-L002937 |  ⟦EOL⟧
-// 해설 L2938: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()
-L002938 |             dialog.ShowDialog(); ⟦EOL⟧
-// 해설 L2939: 구문 블록 경계입니다 · 소속 ShowModuleStatusPopup.
+// 해설 L2928: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
+L002928 |                 EN_MENU.Main => "MAIN", ⟦EOL⟧
+// 해설 L2929: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
+L002929 |                 EN_MENU.Manual => "MANUAL", ⟦EOL⟧
+// 해설 L2930: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
+L002930 |                 EN_MENU.Recipe => "RECIPE", ⟦EOL⟧
+// 해설 L2931: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
+L002931 |                 EN_MENU.Setting => "SETTING", ⟦EOL⟧
+// 해설 L2932: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
+L002932 |                 EN_MENU.Alarm => "ALARM", ⟦EOL⟧
+// 해설 L2933: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
+L002933 |                 EN_MENU.Monitor => "MONITOR", ⟦EOL⟧
+// 해설 L2934: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
+L002934 |                 EN_MENU.Review => "REVIEW", ⟦EOL⟧
+// 해설 L2935: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
+L002935 |                 EN_MENU.Correction => "CORRECTION", ⟦EOL⟧
+// 해설 L2936: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
+L002936 |                 EN_MENU.Pm => "PM", ⟦EOL⟧
+// 해설 L2937: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
+L002937 |                 EN_MENU.Exit => "EXIT", ⟦EOL⟧
+// 해설 L2938: 함수·델리게이트 또는 객체 생성자를 호출합니다: menu.ToString()
+L002938 |                 _ => menu.ToString()}; ⟦EOL⟧
+// 해설 L2939: 구문 블록 경계입니다 · 소속 GetMenuDisplayName.
 L002939 |         } ⟦EOL⟧
-L002940 |  ⟦EOL⟧
-// 해설 L2941: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
-L002941 |         private static string ModuleDisplayName(EN_EQP_MODULE module) ⟦EOL⟧
-// 해설 L2942: 구문 블록 경계입니다 · 소속 ModuleDisplayName.
-L002942 |         { ⟦EOL⟧
-// 해설 L2943: 호출자에게 값 또는 제어를 반환합니다: return module switch { EN_EQP_MODULE.WonikCtrl => "WONIK CTRL", EN_EQP_MODULE.Vision => "VISION", EN_EQP_MODULE.Automation1 => "AUTOMATION", EN_EQP_MODULE.Motion => "SCANNER TILT", EN_EQP_MODULE.TalonLaser => "LASER", EN_EQP_MODUL / 값별 결과식을 선택합니다: module switch { EN_EQP_MODULE.WonikCtrl => "WONIK CTRL", EN_EQP_MODULE.Vision => "VISION", EN_EQP_MODULE.Automation1 => "AUTOMATION", EN_EQP_MODULE.Motion => "SCANNER TILT", EN_EQP_MODULE.TalonLaser => "LASER", EN_EQP_MODULE.Atten
-L002943 |             return module switch ⟦EOL⟧
-// 해설 L2944: 구문 블록 경계입니다 · 소속 ModuleDisplayName.
-L002944 |             { ⟦EOL⟧
-// 해설 L2945: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
-L002945 |                 EN_EQP_MODULE.WonikCtrl => "WONIK CTRL", ⟦EOL⟧
-// 해설 L2946: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
-L002946 |                 EN_EQP_MODULE.Vision => "VISION", ⟦EOL⟧
-// 해설 L2947: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
-L002947 |                 EN_EQP_MODULE.Automation1 => "AUTOMATION", ⟦EOL⟧
-// 해설 L2948: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
-L002948 |                 EN_EQP_MODULE.Motion => "SCANNER TILT", ⟦EOL⟧
-// 해설 L2949: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
-L002949 |                 EN_EQP_MODULE.TalonLaser => "LASER", ⟦EOL⟧
-// 해설 L2950: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
-L002950 |                 EN_EQP_MODULE.Attenuator => "ATT", ⟦EOL⟧
-// 해설 L2951: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
-L002951 |                 EN_EQP_MODULE.Bet => "BET", ⟦EOL⟧
-// 해설 L2952: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
-L002952 |                 EN_EQP_MODULE.PowerMeter => "POWERMETER", ⟦EOL⟧
-// 해설 L2953: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
-L002953 |                 EN_EQP_MODULE.PicoMotor => "DOE TILT", ⟦EOL⟧
-// 해설 L2954: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ModuleDisplayName(Drilling.Common.Interface.EN_EQP_MODULE)
-L002954 |                 EN_EQP_MODULE.Melsec => "MELSEC", ⟦EOL⟧
-// 해설 L2955: 함수·델리게이트 또는 객체 생성자를 호출합니다: module.ToString().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: module.ToString()
-L002955 |                 _ => module.ToString().ToUpperInvariant()}; ⟦EOL⟧
-// 해설 L2956: 구문 블록 경계입니다 · 소속 ModuleDisplayName.
-L002956 |         } ⟦EOL⟧
-L002957 |  ⟦EOL⟧
-// 해설 L2958: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ConnectionStateValue(Drilling.Common.Interface.EN_COMM_STATE)
-L002958 |         private static string ConnectionStateValue(EN_COMM_STATE state) ⟦EOL⟧
-// 해설 L2959: 구문 블록 경계입니다 · 소속 ConnectionStateValue.
-L002959 |         { ⟦EOL⟧
-// 해설 L2960: 호출자에게 값 또는 제어를 반환합니다: return state switch { EN_COMM_STATE.Online => "ONLINE", EN_COMM_STATE.Offline => "OFFLINE", _ => "SIMULATION" }; / 값별 결과식을 선택합니다: state switch { EN_COMM_STATE.Online => "ONLINE", EN_COMM_STATE.Offline => "OFFLINE", _ => "SIMULATION" }
-L002960 |             return state switch ⟦EOL⟧
-// 해설 L2961: 구문 블록 경계입니다 · 소속 ConnectionStateValue.
-L002961 |             { ⟦EOL⟧
-// 해설 L2962: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ConnectionStateValue(Drilling.Common.Interface.EN_COMM_STATE)
-L002962 |                 EN_COMM_STATE.Online => "ONLINE", ⟦EOL⟧
-// 해설 L2963: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ConnectionStateValue(Drilling.Common.Interface.EN_COMM_STATE)
-L002963 |                 EN_COMM_STATE.Offline => "OFFLINE", ⟦EOL⟧
-// 해설 L2964: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.ConnectionStateValue(Drilling.Common.Interface.EN_COMM_STATE)
-L002964 |                 _ => "SIMULATION" ⟦EOL⟧
-// 해설 L2965: 구문 블록 경계입니다 · 소속 ConnectionStateValue.
-L002965 |             }; ⟦EOL⟧
-// 해설 L2966: 구문 블록 경계입니다 · 소속 ConnectionStateValue.
-L002966 |         } ⟦EOL⟧
-L002967 |  ⟦EOL⟧
-// 해설 L2968: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.OperationModeValue(Drilling.Common.Managers.EN_SYSTEM_MODE)
-L002968 |         private static string OperationModeValue(EN_SYSTEM_MODE mode) ⟦EOL⟧
-// 해설 L2969: 구문 블록 경계입니다 · 소속 OperationModeValue.
-L002969 |         { ⟦EOL⟧
-// 해설 L2970: 호출자에게 값 또는 제어를 반환합니다: return mode switch { EN_SYSTEM_MODE.Auto => "Auto", EN_SYSTEM_MODE.Manual => "Manual", _ => "Simulation" }; / 값별 결과식을 선택합니다: mode switch { EN_SYSTEM_MODE.Auto => "Auto", EN_SYSTEM_MODE.Manual => "Manual", _ => "Simulation" }
-L002970 |             return mode switch ⟦EOL⟧
-// 해설 L2971: 구문 블록 경계입니다 · 소속 OperationModeValue.
-L002971 |             { ⟦EOL⟧
-// 해설 L2972: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.OperationModeValue(Drilling.Common.Managers.EN_SYSTEM_MODE)
-L002972 |                 EN_SYSTEM_MODE.Auto => "Auto", ⟦EOL⟧
-// 해설 L2973: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.OperationModeValue(Drilling.Common.Managers.EN_SYSTEM_MODE)
-L002973 |                 EN_SYSTEM_MODE.Manual => "Manual", ⟦EOL⟧
-// 해설 L2974: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.OperationModeValue(Drilling.Common.Managers.EN_SYSTEM_MODE)
-L002974 |                 _ => "Simulation" ⟦EOL⟧
-// 해설 L2975: 구문 블록 경계입니다 · 소속 OperationModeValue.
-L002975 |             }; ⟦EOL⟧
-// 해설 L2976: 구문 블록 경계입니다 · 소속 OperationModeValue.
-L002976 |         } ⟦EOL⟧
-L002977 |  ⟦EOL⟧
-// 해설 L2978: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.OperationModeHeaderValue(Drilling.Common.Managers.EN_SYSTEM_MODE, bool)
-L002978 |         private static string OperationModeHeaderValue(EN_SYSTEM_MODE mode, bool isSimulationEnvironment) ⟦EOL⟧
-// 해설 L2979: 구문 블록 경계입니다 · 소속 OperationModeHeaderValue.
-L002979 |         { ⟦EOL⟧
-// 해설 L2980: 함수·델리게이트 또는 객체 생성자를 호출합니다: OperationModeValue(mode) / 지역 변수를 선언합니다: var modeText = OperationModeValue(mode); / 변수의 초기값을 지정합니다: modeText = OperationModeValue(mode)
-L002980 |             var modeText = OperationModeValue(mode); ⟦EOL⟧
-// 해설 L2981: 조건에 따라 결과식을 선택합니다: isSimulationEnvironment ? $"{modeText}\n(Simulation)" : modeText / 호출자에게 값 또는 제어를 반환합니다: return isSimulationEnvironment ? $"{modeText}\n(Simulation)" : modeText;
-L002981 |             return isSimulationEnvironment ? $"{modeText}\n(Simulation)" : modeText; ⟦EOL⟧
-// 해설 L2982: 구문 블록 경계입니다 · 소속 OperationModeHeaderValue.
-L002982 |         } ⟦EOL⟧
-L002983 |  ⟦EOL⟧
-// 해설 L2984: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.OperationModeState(bool)
-L002984 |         private static string OperationModeState(bool isSimulationEnvironment) ⟦EOL⟧
-// 해설 L2985: 구문 블록 경계입니다 · 소속 OperationModeState.
-L002985 |         { ⟦EOL⟧
-// 해설 L2986: 조건에 따라 결과식을 선택합니다: isSimulationEnvironment ? "SIMULATION" : "ONLINE" / 호출자에게 값 또는 제어를 반환합니다: return isSimulationEnvironment ? "SIMULATION" : "ONLINE";
-L002986 |             return isSimulationEnvironment ? "SIMULATION" : "ONLINE"; ⟦EOL⟧
-// 해설 L2987: 구문 블록 경계입니다 · 소속 OperationModeState.
-L002987 |         } ⟦EOL⟧
-L002988 |  ⟦EOL⟧
-// 해설 L2989: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.AlarmStateValue(Drilling.Common.Alarm.EN_ALARM_STATE)
-L002989 |         private static string AlarmStateValue(EN_ALARM_STATE state) ⟦EOL⟧
-// 해설 L2990: 구문 블록 경계입니다 · 소속 AlarmStateValue.
-L002990 |         { ⟦EOL⟧
-// 해설 L2991: 조건에 따라 결과식을 선택합니다: state == EN_ALARM_STATE.Occur ? "OCCUR" : "CLEAR" / 호출자에게 값 또는 제어를 반환합니다: return state == EN_ALARM_STATE.Occur ? "OCCUR" : "CLEAR";
-L002991 |             return state == EN_ALARM_STATE.Occur ? "OCCUR" : "CLEAR"; ⟦EOL⟧
-// 해설 L2992: 구문 블록 경계입니다 · 소속 AlarmStateValue.
-L002992 |         } ⟦EOL⟧
-L002993 |  ⟦EOL⟧
-// 해설 L2994: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
-L002994 |         private static string GetMenuDisplayName(EN_MENU menu) ⟦EOL⟧
-// 해설 L2995: 구문 블록 경계입니다 · 소속 GetMenuDisplayName.
-L002995 |         { ⟦EOL⟧
-// 해설 L2996: 호출자에게 값 또는 제어를 반환합니다: return menu switch { EN_MENU.Main => "MAIN", EN_MENU.Manual => "MANUAL", EN_MENU.Recipe => "RECIPE", EN_MENU.Setting => "SETTING", EN_MENU.Alarm => "ALARM", EN_MENU.Monitor => "MONITOR", EN_MENU.Review => "REVIEW", EN_MENU.Correct / 값별 결과식을 선택합니다: menu switch { EN_MENU.Main => "MAIN", EN_MENU.Manual => "MANUAL", EN_MENU.Recipe => "RECIPE", EN_MENU.Setting => "SETTING", EN_MENU.Alarm => "ALARM", EN_MENU.Monitor => "MONITOR", EN_MENU.Review => "REVIEW", EN_MENU.Correction =>
-L002996 |             return menu switch ⟦EOL⟧
-// 해설 L2997: 구문 블록 경계입니다 · 소속 GetMenuDisplayName.
-L002997 |             { ⟦EOL⟧
-// 해설 L2998: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
-L002998 |                 EN_MENU.Main => "MAIN", ⟦EOL⟧
-// 해설 L2999: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
-L002999 |                 EN_MENU.Manual => "MANUAL", ⟦EOL⟧
-// 해설 L3000: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
-L003000 |                 EN_MENU.Recipe => "RECIPE", ⟦EOL⟧
-// 해설 L3001: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
-L003001 |                 EN_MENU.Setting => "SETTING", ⟦EOL⟧
-// 해설 L3002: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
-L003002 |                 EN_MENU.Alarm => "ALARM", ⟦EOL⟧
-// 해설 L3003: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
-L003003 |                 EN_MENU.Monitor => "MONITOR", ⟦EOL⟧
-// 해설 L3004: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
-L003004 |                 EN_MENU.Review => "REVIEW", ⟦EOL⟧
-// 해설 L3005: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
-L003005 |                 EN_MENU.Correction => "CORRECTION", ⟦EOL⟧
-// 해설 L3006: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
-L003006 |                 EN_MENU.Pm => "PM", ⟦EOL⟧
-// 해설 L3007: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.CRootView.GetMenuDisplayName(Drilling.UI.Menu.Menus.EN_MENU)
-L003007 |                 EN_MENU.Exit => "EXIT", ⟦EOL⟧
-// 해설 L3008: 함수·델리게이트 또는 객체 생성자를 호출합니다: menu.ToString()
-L003008 |                 _ => menu.ToString()}; ⟦EOL⟧
-// 해설 L3009: 구문 블록 경계입니다 · 소속 GetMenuDisplayName.
-L003009 |         } ⟦EOL⟧
-// 해설 L3010: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endregion
-L003010 | #endregion ⟦EOL⟧
+// 해설 L2940: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endregion
+L002940 | #endregion ⟦EOL⟧
+L002941 |  ⟦EOL⟧
+// 해설 L2942: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #region Alarm
+L002942 | #region Alarm ⟦EOL⟧
+// 해설 L2943: 값을 대상에 대입합니다: _heavyAlarmRecoveryTask = RecoverHeavyAlarm() / 함수·델리게이트 또는 객체 생성자를 호출합니다: RecoverHeavyAlarm() / 조건에 따라 결과식을 선택합니다: _heavyAlarmRecoveryTask is { IsCompleted: false } running ? running : _heavyAlarmRecoveryTask = RecoverHeavyAlarm()
+L002943 |         private Task EnsureHeavyAlarmRecovery() => _heavyAlarmRecoveryTask is { IsCompleted: false } running ? running : _heavyAlarmRecoveryTask = RecoverHeavyAlarm(); ⟦EOL⟧
+// 해설 L2944: 값을 대상에 대입합니다: _headerAlarmResetCommand ??= new(_ => ShowAlarmPopup()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(_ => ShowAlarmPopup()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowAlarmPopup()
+L002944 |         private CButtonCommand HeaderAlarmResetCommand => _headerAlarmResetCommand ??= new(_ => ShowAlarmPopup()); ⟦EOL⟧
+L002945 |  ⟦EOL⟧
+// 해설 L2946: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CRootView.CheckHeavyAlarmForOperation(string)
+L002946 |         private bool CheckHeavyAlarmForOperation(string operation) ⟦EOL⟧
+// 해설 L2947: 구문 블록 경계입니다 · 소속 CheckHeavyAlarmForOperation.
+L002947 |         { ⟦EOL⟧
+// 해설 L2948: 조건에 따라 분기합니다: if (_pmLockStatus.IsLocked)
+L002948 |             if (_pmLockStatus.IsLocked) ⟦EOL⟧
+// 해설 L2949: 구문 블록 경계입니다 · 소속 CheckHeavyAlarmForOperation.
+L002949 |             { ⟦EOL⟧
+// 해설 L2950: 값을 대상에 대입합니다: StatusMessage = $"PM LOCK으로 {operation} 동작이 차단되었습니다."
+L002950 |                 StatusMessage = $"PM LOCK으로 {operation} 동작이 차단되었습니다."; ⟦EOL⟧
+// 해설 L2951: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("PM LOCK", "PM UNLOCK 후 장비를 조작해 주세요.")
+L002951 |                 CRecipeConfirmDialog.ShowWarning("PM LOCK", "PM UNLOCK 후 장비를 조작해 주세요."); ⟦EOL⟧
+// 해설 L2952: 호출자에게 값 또는 제어를 반환합니다: return false;
+L002952 |                 return false; ⟦EOL⟧
+// 해설 L2953: 구문 블록 경계입니다 · 소속 CheckHeavyAlarmForOperation.
+L002953 |             } ⟦EOL⟧
+// 해설 L2954: 함수·델리게이트 또는 객체 생성자를 호출합니다: _alarmManager.CurAlarm.Any(row => row.Severity == EN_ALARM_LEVEL.Critical) / 조건에 따라 분기합니다: if (!_heavyRecoveryBlocked && !_alarmManager.CurAlarm.Any(row => row.Severity == EN_ALARM_LEVEL.Critical))
+L002954 |             if (!_heavyRecoveryBlocked && !_alarmManager.CurAlarm.Any(row => row.Severity == EN_ALARM_LEVEL.Critical)) ⟦EOL⟧
+// 해설 L2955: 호출자에게 값 또는 제어를 반환합니다: return true;
+L002955 |                 return true; ⟦EOL⟧
+// 해설 L2956: 값을 대상에 대입합니다: StatusMessage = $"HEAVY 알람으로 {operation} 동작이 차단되었습니다."
+L002956 |             StatusMessage = $"HEAVY 알람으로 {operation} 동작이 차단되었습니다."; ⟦EOL⟧
+// 해설 L2957: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowAlarmPopup()
+L002957 |             ShowAlarmPopup(); ⟦EOL⟧
+// 해설 L2958: 호출자에게 값 또는 제어를 반환합니다: return false;
+L002958 |             return false; ⟦EOL⟧
+// 해설 L2959: 구문 블록 경계입니다 · 소속 CheckHeavyAlarmForOperation.
+L002959 |         } ⟦EOL⟧
+L002960 |  ⟦EOL⟧
+// 해설 L2961: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.ShowAlarmPopup()
+L002961 |         private void ShowAlarmPopup() ⟦EOL⟧
+// 해설 L2962: 구문 블록 경계입니다 · 소속 ShowAlarmPopup.
+L002962 |         { ⟦EOL⟧
+// 해설 L2963: 조건에 따라 분기합니다: if (_alarmPopup is { } open)
+L002963 |             if (_alarmPopup is { } open) ⟦EOL⟧
+// 해설 L2964: 구문 블록 경계입니다 · 소속 ShowAlarmPopup.
+L002964 |             { ⟦EOL⟧
+// 해설 L2965: 함수·델리게이트 또는 객체 생성자를 호출합니다: open.Panel.Refresh()
+L002965 |                 open.Panel.Refresh(); ⟦EOL⟧
+// 해설 L2966: 조건에 따라 분기합니다: if (open.WindowState == WindowState.Minimized)
+L002966 |                 if (open.WindowState == WindowState.Minimized) ⟦EOL⟧
+// 해설 L2967: 값을 대상에 대입합니다: open.WindowState = WindowState.Normal
+L002967 |                     open.WindowState = WindowState.Normal; ⟦EOL⟧
+// 해설 L2968: 함수·델리게이트 또는 객체 생성자를 호출합니다: open.Activate()
+L002968 |                 open.Activate(); ⟦EOL⟧
+// 해설 L2969: 호출자에게 값 또는 제어를 반환합니다: return;
+L002969 |                 return; ⟦EOL⟧
+// 해설 L2970: 구문 블록 경계입니다 · 소속 ShowAlarmPopup.
+L002970 |             } ⟦EOL⟧
+L002971 |  ⟦EOL⟧
+// 해설 L2972: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CAlarmPopupPanel(_alarmManager, ConfirmHeaderAlarmReset) / 지역 변수를 선언합니다: var panel = new CAlarmPopupPanel(_alarmManager, ConfirmHeaderAlarmReset); / 변수의 초기값을 지정합니다: panel = new CAlarmPopupPanel(_alarmManager, ConfirmHeaderAlarmReset)
+L002972 |             var panel = new CAlarmPopupPanel(_alarmManager, ConfirmHeaderAlarmReset); ⟦EOL⟧
+// 해설 L2973: 함수·델리게이트 또는 객체 생성자를 호출합니다: panel.SetRecoveryStatus(_alarmRecoveryStatus)
+L002973 |             panel.SetRecoveryStatus(_alarmRecoveryStatus); ⟦EOL⟧
+// 해설 L2974: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CAlarmPopupDialog(panel) / 지역 변수를 선언합니다: var window = new CAlarmPopupDialog(panel); / 변수의 초기값을 지정합니다: window = new CAlarmPopupDialog(panel)
+L002974 |             var window = new CAlarmPopupDialog(panel); ⟦EOL⟧
+// 해설 L2975: 조건에 따라 분기합니다: if (Application.Current?.MainWindow is { IsVisible: true } owner)
+L002975 |             if (Application.Current?.MainWindow is { IsVisible: true } owner) ⟦EOL⟧
+// 해설 L2976: 값을 대상에 대입합니다: window.Owner = owner
+L002976 |                 window.Owner = owner; ⟦EOL⟧
+// 해설 L2977: 값을 대상에 대입합니다: _alarmPopup = window
+L002977 |             _alarmPopup = window; ⟦EOL⟧
+// 해설 L2978: 값을 대상에 대입합니다: _alarmPopup = null / 복합 대입 또는 이벤트 구독/해지 표현입니다: window.Closed += (_, _) => _alarmPopup = null
+L002978 |             window.Closed += (_, _) => _alarmPopup = null; ⟦EOL⟧
+// 해설 L2979: 함수·델리게이트 또는 객체 생성자를 호출합니다: window.Show()
+L002979 |             window.Show(); ⟦EOL⟧
+// 해설 L2980: 구문 블록 경계입니다 · 소속 ShowAlarmPopup.
+L002980 |         } ⟦EOL⟧
+L002981 |  ⟦EOL⟧
+// 해설 L2982: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.CRootView.ConfirmHeaderAlarmReset()
+L002982 |         private async Task ConfirmHeaderAlarmReset() ⟦EOL⟧
+// 해설 L2983: 구문 블록 경계입니다 · 소속 ConfirmHeaderAlarmReset.
+L002983 |         { ⟦EOL⟧
+// 해설 L2984: 조건에 따라 분기합니다: if (_isHeaderAlarmResetRunning)
+L002984 |             if (_isHeaderAlarmResetRunning) ⟦EOL⟧
+// 해설 L2985: 호출자에게 값 또는 제어를 반환합니다: return;
+L002985 |                 return; ⟦EOL⟧
+// 해설 L2986: 값을 대상에 대입합니다: _isHeaderAlarmResetRunning = true
+L002986 |             _isHeaderAlarmResetRunning = true; ⟦EOL⟧
+// 해설 L2987: 예외 처리 범위입니다: try
+L002987 |             try ⟦EOL⟧
+// 해설 L2988: 구문 블록 경계입니다 · 소속 ConfirmHeaderAlarmReset.
+L002988 |             { ⟦EOL⟧
+// 해설 L2989: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation("ALARM RESET", "현재 발생한 알람을 RESET하시겠습니까?", "RESET", useDangerStyle: true) / 조건에 따라 분기합니다: if (!CRecipeConfirmDialog.ShowConfirmation("ALARM RESET", "현재 발생한 알람을 RESET하시겠습니까?", "RESET", useDangerStyle: true))
+L002989 |                 if (!CRecipeConfirmDialog.ShowConfirmation("ALARM RESET", "현재 발생한 알람을 RESET하시겠습니까?", "RESET", useDangerStyle: true)) ⟦EOL⟧
+// 해설 L2990: 호출자에게 값 또는 제어를 반환합니다: return;
+L002990 |                     return; ⟦EOL⟧
+// 해설 L2991: 조건에 따라 분기합니다: if (_heavyAlarmRecoveryTask is { IsCompleted: false } pending)
+L002991 |                 if (_heavyAlarmRecoveryTask is { IsCompleted: false } pending) ⟦EOL⟧
+// 해설 L2992: 비동기 완료를 기다립니다: await pending
+L002992 |                     await pending; ⟦EOL⟧
+// 해설 L2993: 조건에 따라 분기합니다: if (_heavyRecoveryBlocked)
+L002993 |                 if (_heavyRecoveryBlocked) ⟦EOL⟧
+// 해설 L2994: 비동기 완료를 기다립니다: await EnsureHeavyAlarmRecovery() / 함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureHeavyAlarmRecovery()
+L002994 |                     await EnsureHeavyAlarmRecovery(); ⟦EOL⟧
+// 해설 L2995: 조건에 따라 분기합니다: if (_heavyRecoveryBlocked)
+L002995 |                 if (_heavyRecoveryBlocked) ⟦EOL⟧
+// 해설 L2996: 호출자에게 값 또는 제어를 반환합니다: return;
+L002996 |                     return; ⟦EOL⟧
+// 해설 L2997: 비동기 완료를 기다립니다: await ((CMenuAlarm)_menus[EN_MENU.Alarm]).ResetAlarmAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((CMenuAlarm)_menus[EN_MENU.Alarm]).ResetAlarmAsync()
+L002997 |                 await ((CMenuAlarm)_menus[EN_MENU.Alarm]).ResetAlarmAsync(); ⟦EOL⟧
+// 해설 L2998: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Panel.Refresh()
+L002998 |                 _alarmPopup?.Panel.Refresh(); ⟦EOL⟧
+// 해설 L2999: 구문 블록 경계입니다 · 소속 ConfirmHeaderAlarmReset.
+L002999 |             } ⟦EOL⟧
+// 해설 L3000: 종료 정리 구간입니다: finally
+L003000 |             finally ⟦EOL⟧
+// 해설 L3001: 구문 블록 경계입니다 · 소속 ConfirmHeaderAlarmReset.
+L003001 |             { ⟦EOL⟧
+// 해설 L3002: 값을 대상에 대입합니다: _isHeaderAlarmResetRunning = false
+L003002 |                 _isHeaderAlarmResetRunning = false; ⟦EOL⟧
+// 해설 L3003: 구문 블록 경계입니다 · 소속 ConfirmHeaderAlarmReset.
+L003003 |             } ⟦EOL⟧
+// 해설 L3004: 구문 블록 경계입니다 · 소속 ConfirmHeaderAlarmReset.
+L003004 |         } ⟦EOL⟧
+L003005 |  ⟦EOL⟧
+// 해설 L3006: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.SetAlarmRecoveryStatus(string)
+L003006 |         private void SetAlarmRecoveryStatus(string text) ⟦EOL⟧
+// 해설 L3007: 구문 블록 경계입니다 · 소속 SetAlarmRecoveryStatus.
+L003007 |         { ⟦EOL⟧
+// 해설 L3008: 값을 대상에 대입합니다: _alarmRecoveryStatus = text
+L003008 |             _alarmRecoveryStatus = text; ⟦EOL⟧
+// 해설 L3009: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Panel.SetRecoveryStatus(text)
+L003009 |             _alarmPopup?.Panel.SetRecoveryStatus(text); ⟦EOL⟧
+// 해설 L3010: 구문 블록 경계입니다 · 소속 SetAlarmRecoveryStatus.
+L003010 |         } ⟦EOL⟧
 L003011 |  ⟦EOL⟧
-// 해설 L3012: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #region Alarm
-L003012 | #region Alarm ⟦EOL⟧
-// 해설 L3013: 값을 대상에 대입합니다: _heavyAlarmRecoveryTask = RecoverHeavyAlarm() / 함수·델리게이트 또는 객체 생성자를 호출합니다: RecoverHeavyAlarm() / 조건에 따라 결과식을 선택합니다: _heavyAlarmRecoveryTask is { IsCompleted: false } running ? running : _heavyAlarmRecoveryTask = RecoverHeavyAlarm()
-L003013 |         private Task EnsureHeavyAlarmRecovery() => _heavyAlarmRecoveryTask is { IsCompleted: false } running ? running : _heavyAlarmRecoveryTask = RecoverHeavyAlarm(); ⟦EOL⟧
-// 해설 L3014: 값을 대상에 대입합니다: _headerAlarmResetCommand ??= new(_ => ShowAlarmPopup()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(_ => ShowAlarmPopup()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowAlarmPopup()
-L003014 |         private CButtonCommand HeaderAlarmResetCommand => _headerAlarmResetCommand ??= new(_ => ShowAlarmPopup()); ⟦EOL⟧
-L003015 |  ⟦EOL⟧
-// 해설 L3016: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CRootView.CheckHeavyAlarmForOperation(string)
-L003016 |         private bool CheckHeavyAlarmForOperation(string operation) ⟦EOL⟧
-// 해설 L3017: 구문 블록 경계입니다 · 소속 CheckHeavyAlarmForOperation.
-L003017 |         { ⟦EOL⟧
-// 해설 L3018: 조건에 따라 분기합니다: if (_pmLockStatus.IsLocked)
-L003018 |             if (_pmLockStatus.IsLocked) ⟦EOL⟧
-// 해설 L3019: 구문 블록 경계입니다 · 소속 CheckHeavyAlarmForOperation.
-L003019 |             { ⟦EOL⟧
-// 해설 L3020: 값을 대상에 대입합니다: StatusMessage = $"PM LOCK으로 {operation} 동작이 차단되었습니다."
-L003020 |                 StatusMessage = $"PM LOCK으로 {operation} 동작이 차단되었습니다."; ⟦EOL⟧
-// 해설 L3021: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowWarning("PM LOCK", "PM UNLOCK 후 장비를 조작해 주세요.")
-L003021 |                 CRecipeConfirmDialog.ShowWarning("PM LOCK", "PM UNLOCK 후 장비를 조작해 주세요."); ⟦EOL⟧
-// 해설 L3022: 호출자에게 값 또는 제어를 반환합니다: return false;
-L003022 |                 return false; ⟦EOL⟧
-// 해설 L3023: 구문 블록 경계입니다 · 소속 CheckHeavyAlarmForOperation.
-L003023 |             } ⟦EOL⟧
-// 해설 L3024: 함수·델리게이트 또는 객체 생성자를 호출합니다: _alarmManager.CurAlarm.Any(row => row.Severity == EN_ALARM_LEVEL.Critical) / 조건에 따라 분기합니다: if (!_heavyRecoveryBlocked && !_alarmManager.CurAlarm.Any(row => row.Severity == EN_ALARM_LEVEL.Critical))
-L003024 |             if (!_heavyRecoveryBlocked && !_alarmManager.CurAlarm.Any(row => row.Severity == EN_ALARM_LEVEL.Critical)) ⟦EOL⟧
-// 해설 L3025: 호출자에게 값 또는 제어를 반환합니다: return true;
-L003025 |                 return true; ⟦EOL⟧
-// 해설 L3026: 값을 대상에 대입합니다: StatusMessage = $"HEAVY 알람으로 {operation} 동작이 차단되었습니다."
-L003026 |             StatusMessage = $"HEAVY 알람으로 {operation} 동작이 차단되었습니다."; ⟦EOL⟧
-// 해설 L3027: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowAlarmPopup()
-L003027 |             ShowAlarmPopup(); ⟦EOL⟧
-// 해설 L3028: 호출자에게 값 또는 제어를 반환합니다: return false;
-L003028 |             return false; ⟦EOL⟧
-// 해설 L3029: 구문 블록 경계입니다 · 소속 CheckHeavyAlarmForOperation.
-L003029 |         } ⟦EOL⟧
-L003030 |  ⟦EOL⟧
-// 해설 L3031: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.ShowAlarmPopup()
-L003031 |         private void ShowAlarmPopup() ⟦EOL⟧
-// 해설 L3032: 구문 블록 경계입니다 · 소속 ShowAlarmPopup.
-L003032 |         { ⟦EOL⟧
-// 해설 L3033: 조건에 따라 분기합니다: if (_alarmPopup is { } open)
-L003033 |             if (_alarmPopup is { } open) ⟦EOL⟧
-// 해설 L3034: 구문 블록 경계입니다 · 소속 ShowAlarmPopup.
-L003034 |             { ⟦EOL⟧
-// 해설 L3035: 함수·델리게이트 또는 객체 생성자를 호출합니다: open.Panel.Refresh()
-L003035 |                 open.Panel.Refresh(); ⟦EOL⟧
-// 해설 L3036: 조건에 따라 분기합니다: if (open.WindowState == WindowState.Minimized)
-L003036 |                 if (open.WindowState == WindowState.Minimized) ⟦EOL⟧
-// 해설 L3037: 값을 대상에 대입합니다: open.WindowState = WindowState.Normal
-L003037 |                     open.WindowState = WindowState.Normal; ⟦EOL⟧
-// 해설 L3038: 함수·델리게이트 또는 객체 생성자를 호출합니다: open.Activate()
-L003038 |                 open.Activate(); ⟦EOL⟧
-// 해설 L3039: 호출자에게 값 또는 제어를 반환합니다: return;
-L003039 |                 return; ⟦EOL⟧
-// 해설 L3040: 구문 블록 경계입니다 · 소속 ShowAlarmPopup.
-L003040 |             } ⟦EOL⟧
-L003041 |  ⟦EOL⟧
-// 해설 L3042: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CAlarmPopupPanel(_alarmManager, ConfirmHeaderAlarmReset) / 지역 변수를 선언합니다: var panel = new CAlarmPopupPanel(_alarmManager, ConfirmHeaderAlarmReset); / 변수의 초기값을 지정합니다: panel = new CAlarmPopupPanel(_alarmManager, ConfirmHeaderAlarmReset)
-L003042 |             var panel = new CAlarmPopupPanel(_alarmManager, ConfirmHeaderAlarmReset); ⟦EOL⟧
-// 해설 L3043: 함수·델리게이트 또는 객체 생성자를 호출합니다: panel.SetRecoveryStatus(_alarmRecoveryStatus)
-L003043 |             panel.SetRecoveryStatus(_alarmRecoveryStatus); ⟦EOL⟧
-// 해설 L3044: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CAlarmPopupDialog(panel) / 지역 변수를 선언합니다: var window = new CAlarmPopupDialog(panel); / 변수의 초기값을 지정합니다: window = new CAlarmPopupDialog(panel)
-L003044 |             var window = new CAlarmPopupDialog(panel); ⟦EOL⟧
-// 해설 L3045: 조건에 따라 분기합니다: if (Application.Current?.MainWindow is { IsVisible: true } owner)
-L003045 |             if (Application.Current?.MainWindow is { IsVisible: true } owner) ⟦EOL⟧
-// 해설 L3046: 값을 대상에 대입합니다: window.Owner = owner
-L003046 |                 window.Owner = owner; ⟦EOL⟧
-// 해설 L3047: 값을 대상에 대입합니다: _alarmPopup = window
-L003047 |             _alarmPopup = window; ⟦EOL⟧
-// 해설 L3048: 값을 대상에 대입합니다: _alarmPopup = null / 복합 대입 또는 이벤트 구독/해지 표현입니다: window.Closed += (_, _) => _alarmPopup = null
-L003048 |             window.Closed += (_, _) => _alarmPopup = null; ⟦EOL⟧
-// 해설 L3049: 함수·델리게이트 또는 객체 생성자를 호출합니다: window.Show()
-L003049 |             window.Show(); ⟦EOL⟧
-// 해설 L3050: 구문 블록 경계입니다 · 소속 ShowAlarmPopup.
-L003050 |         } ⟦EOL⟧
-L003051 |  ⟦EOL⟧
-// 해설 L3052: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.CRootView.ConfirmHeaderAlarmReset()
-L003052 |         private async Task ConfirmHeaderAlarmReset() ⟦EOL⟧
-// 해설 L3053: 구문 블록 경계입니다 · 소속 ConfirmHeaderAlarmReset.
-L003053 |         { ⟦EOL⟧
-// 해설 L3054: 조건에 따라 분기합니다: if (_isHeaderAlarmResetRunning)
-L003054 |             if (_isHeaderAlarmResetRunning) ⟦EOL⟧
-// 해설 L3055: 호출자에게 값 또는 제어를 반환합니다: return;
-L003055 |                 return; ⟦EOL⟧
-// 해설 L3056: 값을 대상에 대입합니다: _isHeaderAlarmResetRunning = true
-L003056 |             _isHeaderAlarmResetRunning = true; ⟦EOL⟧
-// 해설 L3057: 예외 처리 범위입니다: try
-L003057 |             try ⟦EOL⟧
-// 해설 L3058: 구문 블록 경계입니다 · 소속 ConfirmHeaderAlarmReset.
-L003058 |             { ⟦EOL⟧
-// 해설 L3059: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation("ALARM RESET", "현재 발생한 알람을 RESET하시겠습니까?", "RESET", useDangerStyle: true) / 조건에 따라 분기합니다: if (!CRecipeConfirmDialog.ShowConfirmation("ALARM RESET", "현재 발생한 알람을 RESET하시겠습니까?", "RESET", useDangerStyle: true))
-L003059 |                 if (!CRecipeConfirmDialog.ShowConfirmation("ALARM RESET", "현재 발생한 알람을 RESET하시겠습니까?", "RESET", useDangerStyle: true)) ⟦EOL⟧
-// 해설 L3060: 호출자에게 값 또는 제어를 반환합니다: return;
-L003060 |                     return; ⟦EOL⟧
-// 해설 L3061: 조건에 따라 분기합니다: if (_heavyAlarmRecoveryTask is { IsCompleted: false } pending)
-L003061 |                 if (_heavyAlarmRecoveryTask is { IsCompleted: false } pending) ⟦EOL⟧
-// 해설 L3062: 비동기 완료를 기다립니다: await pending
-L003062 |                     await pending; ⟦EOL⟧
-// 해설 L3063: 조건에 따라 분기합니다: if (_heavyRecoveryBlocked)
-L003063 |                 if (_heavyRecoveryBlocked) ⟦EOL⟧
-// 해설 L3064: 비동기 완료를 기다립니다: await EnsureHeavyAlarmRecovery() / 함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureHeavyAlarmRecovery()
-L003064 |                     await EnsureHeavyAlarmRecovery(); ⟦EOL⟧
-// 해설 L3065: 조건에 따라 분기합니다: if (_heavyRecoveryBlocked)
-L003065 |                 if (_heavyRecoveryBlocked) ⟦EOL⟧
-// 해설 L3066: 호출자에게 값 또는 제어를 반환합니다: return;
-L003066 |                     return; ⟦EOL⟧
-// 해설 L3067: 비동기 완료를 기다립니다: await ((CMenuAlarm)_menus[EN_MENU.Alarm]).ResetAlarmAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((CMenuAlarm)_menus[EN_MENU.Alarm]).ResetAlarmAsync()
-L003067 |                 await ((CMenuAlarm)_menus[EN_MENU.Alarm]).ResetAlarmAsync(); ⟦EOL⟧
-// 해설 L3068: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Panel.Refresh()
-L003068 |                 _alarmPopup?.Panel.Refresh(); ⟦EOL⟧
-// 해설 L3069: 구문 블록 경계입니다 · 소속 ConfirmHeaderAlarmReset.
-L003069 |             } ⟦EOL⟧
-// 해설 L3070: 종료 정리 구간입니다: finally
-L003070 |             finally ⟦EOL⟧
-// 해설 L3071: 구문 블록 경계입니다 · 소속 ConfirmHeaderAlarmReset.
-L003071 |             { ⟦EOL⟧
-// 해설 L3072: 값을 대상에 대입합니다: _isHeaderAlarmResetRunning = false
-L003072 |                 _isHeaderAlarmResetRunning = false; ⟦EOL⟧
-// 해설 L3073: 구문 블록 경계입니다 · 소속 ConfirmHeaderAlarmReset.
-L003073 |             } ⟦EOL⟧
-// 해설 L3074: 구문 블록 경계입니다 · 소속 ConfirmHeaderAlarmReset.
-L003074 |         } ⟦EOL⟧
-L003075 |  ⟦EOL⟧
-// 해설 L3076: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.SetAlarmRecoveryStatus(string)
-L003076 |         private void SetAlarmRecoveryStatus(string text) ⟦EOL⟧
-// 해설 L3077: 구문 블록 경계입니다 · 소속 SetAlarmRecoveryStatus.
-L003077 |         { ⟦EOL⟧
-// 해설 L3078: 값을 대상에 대입합니다: _alarmRecoveryStatus = text
-L003078 |             _alarmRecoveryStatus = text; ⟦EOL⟧
-// 해설 L3079: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Panel.SetRecoveryStatus(text)
-L003079 |             _alarmPopup?.Panel.SetRecoveryStatus(text); ⟦EOL⟧
-// 해설 L3080: 구문 블록 경계입니다 · 소속 SetAlarmRecoveryStatus.
-L003080 |         } ⟦EOL⟧
-L003081 |  ⟦EOL⟧
-// 해설 L3082: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.CRootView.RecoverHeavyAlarm()
-L003082 |         private async Task RecoverHeavyAlarm() ⟦EOL⟧
-// 해설 L3083: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003083 |         { ⟦EOL⟧
-// 해설 L3084: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003084 |             // @알람 [알람] HEAVY복구 - 진행 동작을 모두 취소하고 우리 Handshake OFF를 확인한 뒤에만 MANUAL 재시작을 허용한다. ⟦EOL⟧
-// 해설 L3085: 지역 변수를 선언합니다: var stageRequest = _stationManager.StageRequests; / 변수의 초기값을 지정합니다: stageRequest = _stationManager.StageRequests
-L003085 |             var stageRequest = _stationManager.StageRequests; ⟦EOL⟧
-// 해설 L3086: 조건에 따라 결과식을 선택합니다: _operationMode == EN_SYSTEM_MODE.Auto && (stageRequest.IsRunning || stageRequest.NeedsCleanup || stageRequest.Status.State == "ERROR") ? stageRequest.Status.Scenario : null / 지역 변수를 선언합니다: var cleanupScenario = _operationMode == EN_SYSTEM_MODE.Auto && (stageRequest.IsRunning || stageRequest.NeedsCleanup || stageRequest.Status.State == "ERROR") ? stageRequest.Status.Scenario : null; / 변수의 초기값을 지정합니다: cleanupScenario = _operationMode == EN_SYSTEM_MODE.Auto && (stageRequest.IsRunning || stageRequest.NeedsCleanup || sta
-L003086 |             var cleanupScenario = _operationMode == EN_SYSTEM_MODE.Auto ⟦EOL⟧
-// 해설 L3087: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.CRootView.RecoverHeavyAlarm()
-L003087 |                 && (stageRequest.IsRunning || stageRequest.NeedsCleanup || stageRequest.Status.State == "ERROR") ⟦EOL⟧
-// 해설 L3088: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.CRootView.RecoverHeavyAlarm()
-L003088 |                 ? stageRequest.Status.Scenario : null; ⟦EOL⟧
-// 해설 L3089: 값을 대상에 대입합니다: _heavyRecoveryBlocked = true
-L003089 |             _heavyRecoveryBlocked = true; ⟦EOL⟧
-// 해설 L3090: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetAlarmRecoveryStatus("HEAVY · 진행 동작 정지 및 우리 측 Handshake OFF 확인 중")
-L003090 |             SetAlarmRecoveryStatus("HEAVY · 진행 동작 정지 및 우리 측 Handshake OFF 확인 중"); ⟦EOL⟧
-// 해설 L3091: 예외 처리 범위입니다: try
-L003091 |             try ⟦EOL⟧
-// 해설 L3092: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003092 |             { ⟦EOL⟧
-// 해설 L3093: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Cancel()
-L003093 |                 _autoCycleCts?.Cancel(); ⟦EOL⟧
-// 해설 L3094: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<Exception>() / 지역 변수를 선언합니다: var failures = new List<Exception>(); / 변수의 초기값을 지정합니다: failures = new List<Exception>()
-L003094 |                 var failures = new List<Exception>(); ⟦EOL⟧
-// 해설 L3095: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Stop(System.Func<System.Threading.Tasks.Task>)
-L003095 |                 async Task Stop(Func<Task> action) ⟦EOL⟧
-// 해설 L3096: 구문 블록 경계입니다 · 소속 Stop.
-L003096 |                 { ⟦EOL⟧
-// 해설 L3097: 예외 처리 범위입니다: try
-L003097 |                     try ⟦EOL⟧
-// 해설 L3098: 구문 블록 경계입니다 · 소속 Stop.
-L003098 |                     { ⟦EOL⟧
-// 해설 L3099: 비동기 완료를 기다립니다: await action() / 함수·델리게이트 또는 객체 생성자를 호출합니다: action()
-L003099 |                         await action(); ⟦EOL⟧
-// 해설 L3100: 구문 블록 경계입니다 · 소속 Stop.
-L003100 |                     } ⟦EOL⟧
-// 해설 L3101: 지정 예외를 처리합니다: catch (Exception error)
-L003101 |                     catch (Exception error) ⟦EOL⟧
-// 해설 L3102: 구문 블록 경계입니다 · 소속 Stop.
-L003102 |                     { ⟦EOL⟧
-// 해설 L3103: 함수·델리게이트 또는 객체 생성자를 호출합니다: failures.Add(error)
-L003103 |                         failures.Add(error); ⟦EOL⟧
-// 해설 L3104: 구문 블록 경계입니다 · 소속 Stop.
-L003104 |                     } ⟦EOL⟧
-// 해설 L3105: 구문 블록 경계입니다 · 소속 Stop.
-L003105 |                 } ⟦EOL⟧
-L003106 |  ⟦EOL⟧
-// 해설 L3107: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003107 |                 // Request every cancellation before awaiting any one driver. Always observe all stop tasks. ⟦EOL⟧
-// 해설 L3108: 비동기 완료를 기다립니다: await menu.StopForHeavyAlarm() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _menus.Values.Select(async menu => await menu.StopForHeavyAlarm()).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _menus.Values.Select(async menu => await menu.StopForHeavyAlarm()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: menu.StopForHeavyAlarm() / 지역 변수를 선언합니다: var menuStops = _menus.Values.Select(async menu => await menu.StopForHeavyAlarm()).ToArray(); / 변수의 초기값을 지정합니다: menuStops = _menus.Values.Select(async menu => await menu.StopForHeavyAlarm()).ToArray()
-L003108 |                 var menuStops = _menus.Values.Select(async menu => await menu.StopForHeavyAlarm()).ToArray(); ⟦EOL⟧
-// 해설 L3109: 비동기 완료를 기다립니다: await Stop(async () => { if (!await _stationManager.StageRequests.StopAsync()) throw new InvalidOperationException("Stage 시퀀스의 정지가 아직 확인되지 않았습니다."); }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stop(async () => { if (!await _stationManager.StageRequests.StopAsync()) throw new InvalidOperationException("Stage 시퀀스의 정지가 아직 확인되지 않았습니다."); })
-L003109 |                 await Stop(async () => ⟦EOL⟧
-// 해설 L3110: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003110 |                 { ⟦EOL⟧
-// 해설 L3111: 비동기 완료를 기다립니다: await _stationManager.StageRequests.StopAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.StageRequests.StopAsync() / 조건에 따라 분기합니다: if (!await _stationManager.StageRequests.StopAsync())
-L003111 |                     if (!await _stationManager.StageRequests.StopAsync()) ⟦EOL⟧
-// 해설 L3112: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Stage 시퀀스의 정지가 아직 확인되지 않았습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("Stage 시퀀스의 정지가 아직 확인되지 않았습니다.");
-L003112 |                         throw new InvalidOperationException("Stage 시퀀스의 정지가 아직 확인되지 않았습니다."); ⟦EOL⟧
-// 해설 L3113: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.CRootView.RecoverHeavyAlarm()
-L003113 |                 }); ⟦EOL⟧
-// 해설 L3114: 조건에 따라 분기합니다: if (_stationManager.ManualMofStatus is { IsRunning: true } or { RequiresStop: true })
-L003114 |                 if (_stationManager.ManualMofStatus is { IsRunning: true } or { RequiresStop: true }) ⟦EOL⟧
-// 해설 L3115: 비동기 완료를 기다립니다: await Stop(_stationManager.StopManualMofAsync) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stop(_stationManager.StopManualMofAsync)
-L003115 |                     await Stop(_stationManager.StopManualMofAsync); ⟦EOL⟧
-// 해설 L3116: 조건에 따라 분기합니다: if (_stationManager.ManualMofStatus.RequiresStop)
-L003116 |                 if (_stationManager.ManualMofStatus.RequiresStop) ⟦EOL⟧
-// 해설 L3117: 함수·델리게이트 또는 객체 생성자를 호출합니다: failures.Add(new InvalidOperationException("Manual MOF 정지가 확인되지 않았습니다.")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Manual MOF 정지가 확인되지 않았습니다.")
-L003117 |                     failures.Add(new InvalidOperationException("Manual MOF 정지가 확인되지 않았습니다.")); ⟦EOL⟧
-// 해설 L3118: 조건에 따라 분기합니다: if (_autoCycleCompletion is { } cycle)
-L003118 |                 if (_autoCycleCompletion is { } cycle) ⟦EOL⟧
-// 해설 L3119: 비동기 완료를 기다립니다: await Stop(async () => { _stationManager.Stop(); await cycle.Task.WaitAsync(TimeSpan.FromSeconds(15)); }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stop(async () => { _stationManager.Stop(); await cycle.Task.WaitAsync(TimeSpan.FromSeconds(15)); })
-L003119 |                     await Stop(async () => ⟦EOL⟧
-// 해설 L3120: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003120 |                     { ⟦EOL⟧
-// 해설 L3121: 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.Stop()
-L003121 |                         _stationManager.Stop(); ⟦EOL⟧
-// 해설 L3122: 비동기 완료를 기다립니다: await cycle.Task.WaitAsync(TimeSpan.FromSeconds(15)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: cycle.Task.WaitAsync(TimeSpan.FromSeconds(15)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(15)
-L003122 |                         await cycle.Task.WaitAsync(TimeSpan.FromSeconds(15)); ⟦EOL⟧
-// 해설 L3123: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.CRootView.RecoverHeavyAlarm()
-L003123 |                     }); ⟦EOL⟧
-// 해설 L3124: 비동기 완료를 기다립니다: await Stop(() => Task.WhenAll(menuStops)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stop(() => Task.WhenAll(menuStops)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.WhenAll(menuStops)
-L003124 |                 await Stop(() => Task.WhenAll(menuStops)); ⟦EOL⟧
-// 해설 L3125: 함수·델리게이트 또는 객체 생성자를 호출합니다: _reviewManager.Stop()
-L003125 |                 _reviewManager.Stop(); ⟦EOL⟧
-// 해설 L3126: 비동기 완료를 기다립니다: await Stop(async () => { var until = DateTimeOffset.UtcNow.AddSeconds(15); while (_reviewManager.SequenceState is EN_REVIEW_SEQUENCE_STATE.Running or EN_REVIEW_SEQUENCE_STATE.Stopping || _interfaceManager.StageReviewSequences.HasR / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stop(async () => { var until = DateTimeOffset.UtcNow.AddSeconds(15); while (_reviewManager.SequenceState is EN_REVIEW_SEQUENCE_STATE.Running or EN_REVIEW_SEQUENCE_STATE.Stopping || _interfaceManager.StageReviewSequences.…
-L003126 |                 await Stop(async () => ⟦EOL⟧
-// 해설 L3127: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003127 |                 { ⟦EOL⟧
-// 해설 L3128: 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.UtcNow.AddSeconds(15) / 지역 변수를 선언합니다: var until = DateTimeOffset.UtcNow.AddSeconds(15); / 변수의 초기값을 지정합니다: until = DateTimeOffset.UtcNow.AddSeconds(15)
-L003128 |                     var until = DateTimeOffset.UtcNow.AddSeconds(15); ⟦EOL⟧
-// 해설 L3129: 조건을 먼저 확인하며 반복합니다: while (_reviewManager.SequenceState is EN_REVIEW_SEQUENCE_STATE.Running or EN_REVIEW_SEQUENCE_STATE.Stopping || _interfaceManager.StageReviewSequences.HasRunningSession)
-L003129 |                     while (_reviewManager.SequenceState is EN_REVIEW_SEQUENCE_STATE.Running or EN_REVIEW_SEQUENCE_STATE.Stopping || _interfaceManager.StageReviewSequences.HasRunningSession) ⟦EOL⟧
-// 해설 L3130: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003130 |                     { ⟦EOL⟧
-// 해설 L3131: 조건에 따라 분기합니다: if (DateTimeOffset.UtcNow >= until)
-L003131 |                         if (DateTimeOffset.UtcNow >= until) ⟦EOL⟧
-// 해설 L3132: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException("Review/Stage 공통 동작 정지 확인 시간 초과") / 예외를 발생/전달합니다: throw new TimeoutException("Review/Stage 공통 동작 정지 확인 시간 초과");
-L003132 |                             throw new TimeoutException("Review/Stage 공통 동작 정지 확인 시간 초과"); ⟦EOL⟧
-// 해설 L3133: 비동기 완료를 기다립니다: await Task.Delay(50) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(50)
-L003133 |                         await Task.Delay(50); ⟦EOL⟧
-// 해설 L3134: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003134 |                     } ⟦EOL⟧
-// 해설 L3135: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.CRootView.RecoverHeavyAlarm()
-L003135 |                 }); ⟦EOL⟧
-// 해설 L3136: 조건에 따라 분기합니다: if (failures.Count > 0)
-L003136 |                 if (failures.Count > 0) ⟦EOL⟧
-// 해설 L3137: 함수·델리게이트 또는 객체 생성자를 호출합니다: new AggregateException("동작 정지 확인 실패", failures) / 예외를 발생/전달합니다: throw new AggregateException("동작 정지 확인 실패", failures);
-L003137 |                     throw new AggregateException("동작 정지 확인 실패", failures); ⟦EOL⟧
-// 해설 L3138: 비동기 완료를 기다립니다: await _interfaceManager.StageReviewSequences.RecoverIdleCleanup() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaceManager.StageReviewSequences.RecoverIdleCleanup()
-L003138 |                 await _interfaceManager.StageReviewSequences.RecoverIdleCleanup(); ⟦EOL⟧
-// 해설 L3139: 비동기 완료를 기다립니다: await CHandshakeOutputReset.Reset(_interfaceManager, scenario: cleanupScenario) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CHandshakeOutputReset.Reset(_interfaceManager, scenario: cleanupScenario)
-L003139 |                 await CHandshakeOutputReset.Reset(_interfaceManager, scenario: cleanupScenario); ⟦EOL⟧
-// 해설 L3140: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003140 |                 // Stage-request AUTO also sets Station=Process; it has no legacy _autoCycleCompletion. ⟦EOL⟧
-// 해설 L3141: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003141 |                 // Synchronize the stopped station only after every worker and output cleanup succeeded. ⟦EOL⟧
-// 해설 L3142: 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.Stop()
-L003142 |                 _stationManager.Stop(); ⟦EOL⟧
-// 해설 L3143: 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.UtcNow.AddSeconds(15) / 지역 변수를 선언합니다: var stationStopDeadline = DateTimeOffset.UtcNow.AddSeconds(15); / 변수의 초기값을 지정합니다: stationStopDeadline = DateTimeOffset.UtcNow.AddSeconds(15)
-L003143 |                 var stationStopDeadline = DateTimeOffset.UtcNow.AddSeconds(15); ⟦EOL⟧
-// 해설 L3144: 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.GetStationStatus().All(station => station.State == EN_STATION_STATE.Stopped && station.SequenceState == EN_STATION_SEQUENCE.Ready) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.GetStationStatus() / 조건을 먼저 확인하며 반복합니다: while (!_stationManager.GetStationStatus().All(station => station.State == EN_STATION_STATE.Stopped && station.SequenceState == EN_STATION_SEQUENCE.Ready))
-L003144 |                 while (!_stationManager.GetStationStatus().All(station => station.State == EN_STATION_STATE.Stopped && station.SequenceState == EN_STATION_SEQUENCE.Ready)) ⟦EOL⟧
-// 해설 L3145: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003145 |                 { ⟦EOL⟧
-// 해설 L3146: 조건에 따라 분기합니다: if (DateTimeOffset.UtcNow >= stationStopDeadline)
-L003146 |                     if (DateTimeOffset.UtcNow >= stationStopDeadline) ⟦EOL⟧
-// 해설 L3147: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException("Station 정지 상태 복귀 확인 시간 초과") / 예외를 발생/전달합니다: throw new TimeoutException("Station 정지 상태 복귀 확인 시간 초과");
-L003147 |                         throw new TimeoutException("Station 정지 상태 복귀 확인 시간 초과"); ⟦EOL⟧
-// 해설 L3148: 비동기 완료를 기다립니다: await Task.Delay(20) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(20)
-L003148 |                     await Task.Delay(20); ⟦EOL⟧
-// 해설 L3149: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003149 |                 } ⟦EOL⟧
-// 해설 L3150: 값을 대상에 대입합니다: _heavyRecoveryBlocked = false
-L003150 |                 _heavyRecoveryBlocked = false; ⟦EOL⟧
-// 해설 L3151: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetAlarmRecoveryStatus("HEAVY · 동작 정지 / Handshake OFF 확인 완료 · MANUAL")
-L003151 |                 SetAlarmRecoveryStatus("HEAVY · 동작 정지 / Handshake OFF 확인 완료 · MANUAL"); ⟦EOL⟧
-// 해설 L3152: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003152 |             } ⟦EOL⟧
-// 해설 L3153: 지정 예외를 처리합니다: catch (Exception error)
-L003153 |             catch (Exception error) ⟦EOL⟧
-// 해설 L3154: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+// 해설 L3012: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.CRootView.RecoverHeavyAlarm()
+L003012 |         private async Task RecoverHeavyAlarm() ⟦EOL⟧
+// 해설 L3013: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003013 |         { ⟦EOL⟧
+// 해설 L3014: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003014 |             // @알람 [알람] HEAVY복구 - 진행 동작을 모두 취소하고 우리 Handshake OFF를 확인한 뒤에만 MANUAL 재시작을 허용한다. ⟦EOL⟧
+// 해설 L3015: 지역 변수를 선언합니다: var stageRequest = _stationManager.StageRequests; / 변수의 초기값을 지정합니다: stageRequest = _stationManager.StageRequests
+L003015 |             var stageRequest = _stationManager.StageRequests; ⟦EOL⟧
+// 해설 L3016: 조건에 따라 결과식을 선택합니다: _operationMode == EN_SYSTEM_MODE.Auto && (stageRequest.IsRunning || stageRequest.NeedsCleanup || stageRequest.Status.State == "ERROR") ? stageRequest.Status.Scenario : null / 지역 변수를 선언합니다: var cleanupScenario = _operationMode == EN_SYSTEM_MODE.Auto && (stageRequest.IsRunning || stageRequest.NeedsCleanup || stageRequest.Status.State == "ERROR") ? stageRequest.Status.Scenario : null; / 변수의 초기값을 지정합니다: cleanupScenario = _operationMode == EN_SYSTEM_MODE.Auto && (stageRequest.IsRunning || stageRequest.NeedsCleanup || sta
+L003016 |             var cleanupScenario = _operationMode == EN_SYSTEM_MODE.Auto ⟦EOL⟧
+// 해설 L3017: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.CRootView.RecoverHeavyAlarm()
+L003017 |                 && (stageRequest.IsRunning || stageRequest.NeedsCleanup || stageRequest.Status.State == "ERROR") ⟦EOL⟧
+// 해설 L3018: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.CRootView.RecoverHeavyAlarm()
+L003018 |                 ? stageRequest.Status.Scenario : null; ⟦EOL⟧
+// 해설 L3019: 값을 대상에 대입합니다: _heavyRecoveryBlocked = true
+L003019 |             _heavyRecoveryBlocked = true; ⟦EOL⟧
+// 해설 L3020: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetAlarmRecoveryStatus("HEAVY · 진행 동작 정지 및 우리 측 Handshake OFF 확인 중")
+L003020 |             SetAlarmRecoveryStatus("HEAVY · 진행 동작 정지 및 우리 측 Handshake OFF 확인 중"); ⟦EOL⟧
+// 해설 L3021: 예외 처리 범위입니다: try
+L003021 |             try ⟦EOL⟧
+// 해설 L3022: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003022 |             { ⟦EOL⟧
+// 해설 L3023: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Cancel()
+L003023 |                 _autoCycleCts?.Cancel(); ⟦EOL⟧
+// 해설 L3024: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<Exception>() / 지역 변수를 선언합니다: var failures = new List<Exception>(); / 변수의 초기값을 지정합니다: failures = new List<Exception>()
+L003024 |                 var failures = new List<Exception>(); ⟦EOL⟧
+// 해설 L3025: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Stop(System.Func<System.Threading.Tasks.Task>)
+L003025 |                 async Task Stop(Func<Task> action) ⟦EOL⟧
+// 해설 L3026: 구문 블록 경계입니다 · 소속 Stop.
+L003026 |                 { ⟦EOL⟧
+// 해설 L3027: 예외 처리 범위입니다: try
+L003027 |                     try ⟦EOL⟧
+// 해설 L3028: 구문 블록 경계입니다 · 소속 Stop.
+L003028 |                     { ⟦EOL⟧
+// 해설 L3029: 비동기 완료를 기다립니다: await action() / 함수·델리게이트 또는 객체 생성자를 호출합니다: action()
+L003029 |                         await action(); ⟦EOL⟧
+// 해설 L3030: 구문 블록 경계입니다 · 소속 Stop.
+L003030 |                     } ⟦EOL⟧
+// 해설 L3031: 지정 예외를 처리합니다: catch (Exception error)
+L003031 |                     catch (Exception error) ⟦EOL⟧
+// 해설 L3032: 구문 블록 경계입니다 · 소속 Stop.
+L003032 |                     { ⟦EOL⟧
+// 해설 L3033: 함수·델리게이트 또는 객체 생성자를 호출합니다: failures.Add(error)
+L003033 |                         failures.Add(error); ⟦EOL⟧
+// 해설 L3034: 구문 블록 경계입니다 · 소속 Stop.
+L003034 |                     } ⟦EOL⟧
+// 해설 L3035: 구문 블록 경계입니다 · 소속 Stop.
+L003035 |                 } ⟦EOL⟧
+L003036 |  ⟦EOL⟧
+// 해설 L3037: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003037 |                 // Request every cancellation before awaiting any one driver. Always observe all stop tasks. ⟦EOL⟧
+// 해설 L3038: 비동기 완료를 기다립니다: await menu.StopForHeavyAlarm() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _menus.Values.Select(async menu => await menu.StopForHeavyAlarm()).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _menus.Values.Select(async menu => await menu.StopForHeavyAlarm()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: menu.StopForHeavyAlarm() / 지역 변수를 선언합니다: var menuStops = _menus.Values.Select(async menu => await menu.StopForHeavyAlarm()).ToArray(); / 변수의 초기값을 지정합니다: menuStops = _menus.Values.Select(async menu => await menu.StopForHeavyAlarm()).ToArray()
+L003038 |                 var menuStops = _menus.Values.Select(async menu => await menu.StopForHeavyAlarm()).ToArray(); ⟦EOL⟧
+// 해설 L3039: 비동기 완료를 기다립니다: await Stop(async () => { if (!await _stationManager.StageRequests.StopAsync()) throw new InvalidOperationException("Stage 시퀀스의 정지가 아직 확인되지 않았습니다."); }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stop(async () => { if (!await _stationManager.StageRequests.StopAsync()) throw new InvalidOperationException("Stage 시퀀스의 정지가 아직 확인되지 않았습니다."); })
+L003039 |                 await Stop(async () => ⟦EOL⟧
+// 해설 L3040: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003040 |                 { ⟦EOL⟧
+// 해설 L3041: 비동기 완료를 기다립니다: await _stationManager.StageRequests.StopAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.StageRequests.StopAsync() / 조건에 따라 분기합니다: if (!await _stationManager.StageRequests.StopAsync())
+L003041 |                     if (!await _stationManager.StageRequests.StopAsync()) ⟦EOL⟧
+// 해설 L3042: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Stage 시퀀스의 정지가 아직 확인되지 않았습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("Stage 시퀀스의 정지가 아직 확인되지 않았습니다.");
+L003042 |                         throw new InvalidOperationException("Stage 시퀀스의 정지가 아직 확인되지 않았습니다."); ⟦EOL⟧
+// 해설 L3043: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.CRootView.RecoverHeavyAlarm()
+L003043 |                 }); ⟦EOL⟧
+// 해설 L3044: 조건에 따라 분기합니다: if (_stationManager.ManualMofStatus is { IsRunning: true } or { RequiresStop: true })
+L003044 |                 if (_stationManager.ManualMofStatus is { IsRunning: true } or { RequiresStop: true }) ⟦EOL⟧
+// 해설 L3045: 비동기 완료를 기다립니다: await Stop(_stationManager.StopManualMofAsync) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stop(_stationManager.StopManualMofAsync)
+L003045 |                     await Stop(_stationManager.StopManualMofAsync); ⟦EOL⟧
+// 해설 L3046: 조건에 따라 분기합니다: if (_stationManager.ManualMofStatus.RequiresStop)
+L003046 |                 if (_stationManager.ManualMofStatus.RequiresStop) ⟦EOL⟧
+// 해설 L3047: 함수·델리게이트 또는 객체 생성자를 호출합니다: failures.Add(new InvalidOperationException("Manual MOF 정지가 확인되지 않았습니다.")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Manual MOF 정지가 확인되지 않았습니다.")
+L003047 |                     failures.Add(new InvalidOperationException("Manual MOF 정지가 확인되지 않았습니다.")); ⟦EOL⟧
+// 해설 L3048: 조건에 따라 분기합니다: if (_autoCycleCompletion is { } cycle)
+L003048 |                 if (_autoCycleCompletion is { } cycle) ⟦EOL⟧
+// 해설 L3049: 비동기 완료를 기다립니다: await Stop(async () => { _stationManager.Stop(); await cycle.Task.WaitAsync(TimeSpan.FromSeconds(15)); }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stop(async () => { _stationManager.Stop(); await cycle.Task.WaitAsync(TimeSpan.FromSeconds(15)); })
+L003049 |                     await Stop(async () => ⟦EOL⟧
+// 해설 L3050: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003050 |                     { ⟦EOL⟧
+// 해설 L3051: 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.Stop()
+L003051 |                         _stationManager.Stop(); ⟦EOL⟧
+// 해설 L3052: 비동기 완료를 기다립니다: await cycle.Task.WaitAsync(TimeSpan.FromSeconds(15)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: cycle.Task.WaitAsync(TimeSpan.FromSeconds(15)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(15)
+L003052 |                         await cycle.Task.WaitAsync(TimeSpan.FromSeconds(15)); ⟦EOL⟧
+// 해설 L3053: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.CRootView.RecoverHeavyAlarm()
+L003053 |                     }); ⟦EOL⟧
+// 해설 L3054: 비동기 완료를 기다립니다: await Stop(() => Task.WhenAll(menuStops)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stop(() => Task.WhenAll(menuStops)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.WhenAll(menuStops)
+L003054 |                 await Stop(() => Task.WhenAll(menuStops)); ⟦EOL⟧
+// 해설 L3055: 함수·델리게이트 또는 객체 생성자를 호출합니다: _reviewManager.Stop()
+L003055 |                 _reviewManager.Stop(); ⟦EOL⟧
+// 해설 L3056: 비동기 완료를 기다립니다: await Stop(async () => { var until = DateTimeOffset.UtcNow.AddSeconds(15); while (_reviewManager.SequenceState is EN_REVIEW_SEQUENCE_STATE.Running or EN_REVIEW_SEQUENCE_STATE.Stopping || _interfaceManager.StageReviewSequences.HasR / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stop(async () => { var until = DateTimeOffset.UtcNow.AddSeconds(15); while (_reviewManager.SequenceState is EN_REVIEW_SEQUENCE_STATE.Running or EN_REVIEW_SEQUENCE_STATE.Stopping || _interfaceManager.StageReviewSequences.…
+L003056 |                 await Stop(async () => ⟦EOL⟧
+// 해설 L3057: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003057 |                 { ⟦EOL⟧
+// 해설 L3058: 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.UtcNow.AddSeconds(15) / 지역 변수를 선언합니다: var until = DateTimeOffset.UtcNow.AddSeconds(15); / 변수의 초기값을 지정합니다: until = DateTimeOffset.UtcNow.AddSeconds(15)
+L003058 |                     var until = DateTimeOffset.UtcNow.AddSeconds(15); ⟦EOL⟧
+// 해설 L3059: 조건을 먼저 확인하며 반복합니다: while (_reviewManager.SequenceState is EN_REVIEW_SEQUENCE_STATE.Running or EN_REVIEW_SEQUENCE_STATE.Stopping || _interfaceManager.StageReviewSequences.HasRunningSession)
+L003059 |                     while (_reviewManager.SequenceState is EN_REVIEW_SEQUENCE_STATE.Running or EN_REVIEW_SEQUENCE_STATE.Stopping || _interfaceManager.StageReviewSequences.HasRunningSession) ⟦EOL⟧
+// 해설 L3060: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003060 |                     { ⟦EOL⟧
+// 해설 L3061: 조건에 따라 분기합니다: if (DateTimeOffset.UtcNow >= until)
+L003061 |                         if (DateTimeOffset.UtcNow >= until) ⟦EOL⟧
+// 해설 L3062: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException("Review/Stage 공통 동작 정지 확인 시간 초과") / 예외를 발생/전달합니다: throw new TimeoutException("Review/Stage 공통 동작 정지 확인 시간 초과");
+L003062 |                             throw new TimeoutException("Review/Stage 공통 동작 정지 확인 시간 초과"); ⟦EOL⟧
+// 해설 L3063: 비동기 완료를 기다립니다: await Task.Delay(50) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(50)
+L003063 |                         await Task.Delay(50); ⟦EOL⟧
+// 해설 L3064: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003064 |                     } ⟦EOL⟧
+// 해설 L3065: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.CRootView.RecoverHeavyAlarm()
+L003065 |                 }); ⟦EOL⟧
+// 해설 L3066: 조건에 따라 분기합니다: if (failures.Count > 0)
+L003066 |                 if (failures.Count > 0) ⟦EOL⟧
+// 해설 L3067: 함수·델리게이트 또는 객체 생성자를 호출합니다: new AggregateException("동작 정지 확인 실패", failures) / 예외를 발생/전달합니다: throw new AggregateException("동작 정지 확인 실패", failures);
+L003067 |                     throw new AggregateException("동작 정지 확인 실패", failures); ⟦EOL⟧
+// 해설 L3068: 비동기 완료를 기다립니다: await _interfaceManager.StageReviewSequences.RecoverIdleCleanup() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaceManager.StageReviewSequences.RecoverIdleCleanup()
+L003068 |                 await _interfaceManager.StageReviewSequences.RecoverIdleCleanup(); ⟦EOL⟧
+// 해설 L3069: 비동기 완료를 기다립니다: await CHandshakeOutputReset.Reset(_interfaceManager, scenario: cleanupScenario) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CHandshakeOutputReset.Reset(_interfaceManager, scenario: cleanupScenario)
+L003069 |                 await CHandshakeOutputReset.Reset(_interfaceManager, scenario: cleanupScenario); ⟦EOL⟧
+// 해설 L3070: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003070 |                 // Stage-request AUTO also sets Station=Process; it has no legacy _autoCycleCompletion. ⟦EOL⟧
+// 해설 L3071: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003071 |                 // Synchronize the stopped station only after every worker and output cleanup succeeded. ⟦EOL⟧
+// 해설 L3072: 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.Stop()
+L003072 |                 _stationManager.Stop(); ⟦EOL⟧
+// 해설 L3073: 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.UtcNow.AddSeconds(15) / 지역 변수를 선언합니다: var stationStopDeadline = DateTimeOffset.UtcNow.AddSeconds(15); / 변수의 초기값을 지정합니다: stationStopDeadline = DateTimeOffset.UtcNow.AddSeconds(15)
+L003073 |                 var stationStopDeadline = DateTimeOffset.UtcNow.AddSeconds(15); ⟦EOL⟧
+// 해설 L3074: 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.GetStationStatus().All(station => station.State == EN_STATION_STATE.Stopped && station.SequenceState == EN_STATION_SEQUENCE.Ready) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.GetStationStatus() / 조건을 먼저 확인하며 반복합니다: while (!_stationManager.GetStationStatus().All(station => station.State == EN_STATION_STATE.Stopped && station.SequenceState == EN_STATION_SEQUENCE.Ready))
+L003074 |                 while (!_stationManager.GetStationStatus().All(station => station.State == EN_STATION_STATE.Stopped && station.SequenceState == EN_STATION_SEQUENCE.Ready)) ⟦EOL⟧
+// 해설 L3075: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003075 |                 { ⟦EOL⟧
+// 해설 L3076: 조건에 따라 분기합니다: if (DateTimeOffset.UtcNow >= stationStopDeadline)
+L003076 |                     if (DateTimeOffset.UtcNow >= stationStopDeadline) ⟦EOL⟧
+// 해설 L3077: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException("Station 정지 상태 복귀 확인 시간 초과") / 예외를 발생/전달합니다: throw new TimeoutException("Station 정지 상태 복귀 확인 시간 초과");
+L003077 |                         throw new TimeoutException("Station 정지 상태 복귀 확인 시간 초과"); ⟦EOL⟧
+// 해설 L3078: 비동기 완료를 기다립니다: await Task.Delay(20) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(20)
+L003078 |                     await Task.Delay(20); ⟦EOL⟧
+// 해설 L3079: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003079 |                 } ⟦EOL⟧
+// 해설 L3080: 값을 대상에 대입합니다: _heavyRecoveryBlocked = false
+L003080 |                 _heavyRecoveryBlocked = false; ⟦EOL⟧
+// 해설 L3081: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetAlarmRecoveryStatus("HEAVY · 동작 정지 / Handshake OFF 확인 완료 · MANUAL")
+L003081 |                 SetAlarmRecoveryStatus("HEAVY · 동작 정지 / Handshake OFF 확인 완료 · MANUAL"); ⟦EOL⟧
+// 해설 L3082: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003082 |             } ⟦EOL⟧
+// 해설 L3083: 지정 예외를 처리합니다: catch (Exception error)
+L003083 |             catch (Exception error) ⟦EOL⟧
+// 해설 L3084: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003084 |             { ⟦EOL⟧
+// 해설 L3085: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetAlarmRecoveryStatus("정지 또는 Handshake OFF 확인 실패 · 재시작 차단: " + error.Message)
+L003085 |                 SetAlarmRecoveryStatus("정지 또는 Handshake OFF 확인 실패 · 재시작 차단: " + error.Message); ⟦EOL⟧
+// 해설 L3086: 예외 처리 범위입니다: try
+L003086 |                 try ⟦EOL⟧
+// 해설 L3087: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003087 |                 { ⟦EOL⟧
+// 해설 L3088: 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.Log().WriteStationState("PROCESS", "ALARM", "HEAVY_ALARM_RECOVERY", error.Message) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.Log()
+L003088 |                     _manager.Log().WriteStationState("PROCESS", "ALARM", "HEAVY_ALARM_RECOVERY", error.Message); ⟦EOL⟧
+// 해설 L3089: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003089 |                 } ⟦EOL⟧
+// 해설 L3090: 지정 예외를 처리합니다: catch (Exception logError)
+L003090 |                 catch (Exception logError) ⟦EOL⟧
+// 해설 L3091: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003091 |                 { ⟦EOL⟧
+// 해설 L3092: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Diagnostics.Trace.TraceError(logError.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: logError.ToString()
+L003092 |                     System.Diagnostics.Trace.TraceError(logError.ToString()); ⟦EOL⟧
+// 해설 L3093: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003093 |                 } ⟦EOL⟧
+// 해설 L3094: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003094 |             } ⟦EOL⟧
+// 해설 L3095: 종료 정리 구간입니다: finally
+L003095 |             finally ⟦EOL⟧
+// 해설 L3096: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003096 |             { ⟦EOL⟧
+// 해설 L3097: 값을 대상에 대입합니다: _operationMode = EN_SYSTEM_MODE.Manual
+L003097 |                 _operationMode = EN_SYSTEM_MODE.Manual; ⟦EOL⟧
+// 해설 L3098: 값을 대상에 대입합니다: _systemStatus = _systemStatus with { OperationMode = EN_SYSTEM_MODE.Manual }
+L003098 |                 _systemStatus = _systemStatus with ⟦EOL⟧
+// 해설 L3099: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003099 |                 { ⟦EOL⟧
+// 해설 L3100: 값을 대상에 대입합니다: OperationMode = EN_SYSTEM_MODE.Manual
+L003100 |                     OperationMode = EN_SYSTEM_MODE.Manual ⟦EOL⟧
+// 해설 L3101: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003101 |                 }; ⟦EOL⟧
+// 해설 L3102: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetAutoCycleState(EN_AUTO_CYCLE_STATE.Ready)
+L003102 |                 SetAutoCycleState(EN_AUTO_CYCLE_STATE.Ready); ⟦EOL⟧
+// 해설 L3103: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshOperationModeAccess()
+L003103 |                 RefreshOperationModeAccess(); ⟦EOL⟧
+// 해설 L3104: 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(IsManualShiftOffsetVisible)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(IsManualShiftOffsetVisible)
+L003104 |                 OnPropertyChanged(nameof(IsManualShiftOffsetVisible)); ⟦EOL⟧
+// 해설 L3105: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshShellStatusItems()
+L003105 |                 RefreshShellStatusItems(); ⟦EOL⟧
+// 해설 L3106: 함수·델리게이트 또는 객체 생성자를 호출합니다: StopCommand.NotifyCanExecuteChanged()
+L003106 |                 StopCommand.NotifyCanExecuteChanged(); ⟦EOL⟧
+// 해설 L3107: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003107 |             } ⟦EOL⟧
+// 해설 L3108: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
+L003108 |         } ⟦EOL⟧
+L003109 |  ⟦EOL⟧
+// 해설 L3110: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.OnCurrentAlarmsChanged()
+L003110 |         private void OnCurrentAlarmsChanged() ⟦EOL⟧
+// 해설 L3111: 구문 블록 경계입니다 · 소속 OnCurrentAlarmsChanged.
+L003111 |         { ⟦EOL⟧
+// 해설 L3112: 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Exchange(ref _alarmRefreshQueued, 1) / 조건에 따라 분기합니다: if (_alarmDispatcher.HasShutdownStarted || Interlocked.Exchange(ref _alarmRefreshQueued, 1) != 0)
+L003112 |             if (_alarmDispatcher.HasShutdownStarted || Interlocked.Exchange(ref _alarmRefreshQueued, 1) != 0) ⟦EOL⟧
+// 해설 L3113: 호출자에게 값 또는 제어를 반환합니다: return;
+L003113 |                 return; ⟦EOL⟧
+// 해설 L3114: 함수·델리게이트 또는 객체 생성자를 호출합니다: _alarmDispatcher.BeginInvoke(DispatcherPriority.Normal, new Action(() => { Interlocked.Exchange(ref _alarmRefreshQueued, 0); var snapshot = _alarmManager.GetCurrentSnapshot(); _systemStatus = _systemStatus with { AlarmSt… / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Action(() => { Interlocked.Exchange(ref _alarmRefreshQueued, 0); var snapshot = _alarmManager.GetCurrentSnapshot(); _systemStatus = _systemStatus with { AlarmState = snapshot.Rows.Count > 0 ? EN_ALARM_STATE.Occur : E…
+L003114 |             _alarmDispatcher.BeginInvoke(DispatcherPriority.Normal, new Action(() => ⟦EOL⟧
+// 해설 L3115: 구문 블록 경계입니다 · 소속 OnCurrentAlarmsChanged.
+L003115 |             { ⟦EOL⟧
+// 해설 L3116: 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Exchange(ref _alarmRefreshQueued, 0)
+L003116 |                 Interlocked.Exchange(ref _alarmRefreshQueued, 0); ⟦EOL⟧
+// 해설 L3117: 함수·델리게이트 또는 객체 생성자를 호출합니다: _alarmManager.GetCurrentSnapshot() / 지역 변수를 선언합니다: var snapshot = _alarmManager.GetCurrentSnapshot(); / 변수의 초기값을 지정합니다: snapshot = _alarmManager.GetCurrentSnapshot()
+L003117 |                 var snapshot = _alarmManager.GetCurrentSnapshot(); ⟦EOL⟧
+// 해설 L3118: 값을 대상에 대입합니다: _systemStatus = _systemStatus with { AlarmState = snapshot.Rows.Count > 0 ? EN_ALARM_STATE.Occur : EN_ALARM_STATE.Clear }
+L003118 |                 _systemStatus = _systemStatus with ⟦EOL⟧
+// 해설 L3119: 구문 블록 경계입니다 · 소속 OnCurrentAlarmsChanged.
+L003119 |                 { ⟦EOL⟧
+// 해설 L3120: 값을 대상에 대입합니다: AlarmState = snapshot.Rows.Count > 0 ? EN_ALARM_STATE.Occur : EN_ALARM_STATE.Clear / 조건에 따라 결과식을 선택합니다: snapshot.Rows.Count > 0 ? EN_ALARM_STATE.Occur : EN_ALARM_STATE.Clear
+L003120 |                     AlarmState = snapshot.Rows.Count > 0 ? EN_ALARM_STATE.Occur : EN_ALARM_STATE.Clear ⟦EOL⟧
+// 해설 L3121: 구문 블록 경계입니다 · 소속 OnCurrentAlarmsChanged.
+L003121 |                 }; ⟦EOL⟧
+// 해설 L3122: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshShellStatusItems()
+L003122 |                 RefreshShellStatusItems(); ⟦EOL⟧
+// 해설 L3123: 함수·델리게이트 또는 객체 생성자를 호출합니다: snapshot.Rows.Where(row => row.Severity == EN_ALARM_LEVEL.Critical).Select(row => (row.Code, row.OccurredAt)).ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: snapshot.Rows.Where(row => row.Severity == EN_ALARM_LEVEL.Critical).Select(row => (row.Code, row.OccurredAt)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: snapshot.Rows.Where(row => row.Severity == EN_ALARM_LEVEL.Critical) / 지역 변수를 선언합니다: var currentHeavy = snapshot.Rows.Where(row => row.Severity == EN_ALARM_LEVEL.Critical).Select(row => (row.Code, row.OccurredAt)).ToHashSet(
+L003123 |                 var currentHeavy = snapshot.Rows.Where(row => row.Severity == EN_ALARM_LEVEL.Critical).Select(row => (row.Code, row.OccurredAt)).ToHashSet(); ⟦EOL⟧
+// 해설 L3124: 함수·델리게이트 또는 객체 생성자를 호출합니다: _heavyOccurrences.IntersectWith(currentHeavy)
+L003124 |                 _heavyOccurrences.IntersectWith(currentHeavy); ⟦EOL⟧
+// 해설 L3125: 지역 변수를 선언합니다: var newHeavy = false; / 변수의 초기값을 지정합니다: newHeavy = false
+L003125 |                 var newHeavy = false; ⟦EOL⟧
+// 해설 L3126: 컬렉션 요소를 순회합니다: foreach (var occurrence in currentHeavy)
+L003126 |                 foreach (var occurrence in currentHeavy) ⟦EOL⟧
+// 해설 L3127: 함수·델리게이트 또는 객체 생성자를 호출합니다: _heavyOccurrences.Add(occurrence) / 조건에 따라 분기합니다: if (_heavyOccurrences.Add(occurrence))
+L003127 |                     if (_heavyOccurrences.Add(occurrence)) ⟦EOL⟧
+// 해설 L3128: 값을 대상에 대입합니다: newHeavy = true
+L003128 |                         newHeavy = true; ⟦EOL⟧
+// 해설 L3129: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Panel.Refresh()
+L003129 |                 _alarmPopup?.Panel.Refresh(); ⟦EOL⟧
+// 해설 L3130: 함수·델리게이트 또는 객체 생성자를 호출합니다: _alarmNavigation.ShouldNavigate(snapshot) / 조건에 따라 분기합니다: if (_alarmNavigation.ShouldNavigate(snapshot))
+L003130 |                 if (_alarmNavigation.ShouldNavigate(snapshot)) ⟦EOL⟧
+// 해설 L3131: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowAlarmPopup()
+L003131 |                     ShowAlarmPopup(); ⟦EOL⟧
+// 해설 L3132: 조건에 따라 분기합니다: if (newHeavy)
+L003132 |                 if (newHeavy) ⟦EOL⟧
+// 해설 L3133: 값을 대상에 대입합니다: _ = EnsureHeavyAlarmRecovery() / 함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureHeavyAlarmRecovery()
+L003133 |                     _ = EnsureHeavyAlarmRecovery(); ⟦EOL⟧
+// 해설 L3134: 조건에 따라 분기합니다: if (SelectedMenu.Menu == EN_MENU.Alarm)
+L003134 |                 if (SelectedMenu.Menu == EN_MENU.Alarm) ⟦EOL⟧
+// 해설 L3135: 값을 대상에 대입합니다: _ = RefreshCurrentScreen() / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshCurrentScreen()
+L003135 |                     _ = RefreshCurrentScreen(); ⟦EOL⟧
+// 해설 L3136: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.OnCurrentAlarmsChanged()
+L003136 |             })); ⟦EOL⟧
+// 해설 L3137: 구문 블록 경계입니다 · 소속 OnCurrentAlarmsChanged.
+L003137 |         } ⟦EOL⟧
+// 해설 L3138: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endregion
+L003138 | #endregion ⟦EOL⟧
+L003139 |  ⟦EOL⟧
+// 해설 L3140: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #region ProtectWindow
+L003140 | #region ProtectWindow ⟦EOL⟧
+// 해설 L3141: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.StartProtectWindowRequestNotice(Window)
+L003141 |         public void StartProtectWindowRequestNotice(Window owner) ⟦EOL⟧
+// 해설 L3142: 구문 블록 경계입니다 · 소속 StartProtectWindowRequestNotice.
+L003142 |         { ⟦EOL⟧
+// 해설 L3143: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Dispose()
+L003143 |             _protectWindowNotice?.Dispose(); ⟦EOL⟧
+// 해설 L3144: 값을 대상에 대입합니다: _protectWindowNotice = new(_interfaceManager, owner) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(_interfaceManager, owner)
+L003144 |             _protectWindowNotice = new(_interfaceManager, owner); ⟦EOL⟧
+// 해설 L3145: 함수·델리게이트 또는 객체 생성자를 호출합니다: _protectWindowNotice.Start()
+L003145 |             _protectWindowNotice.Start(); ⟦EOL⟧
+// 해설 L3146: 구문 블록 경계입니다 · 소속 StartProtectWindowRequestNotice.
+L003146 |         } ⟦EOL⟧
+// 해설 L3147: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endregion
+L003147 | #endregion ⟦EOL⟧
+L003148 |  ⟦EOL⟧
+// 해설 L3149: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #region StageRequests
+L003149 | #region StageRequests ⟦EOL⟧
+// 해설 L3150: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_TPM_ACTIONS Drilling.UI.CRootView.CreateAutoPowerActions()
+L003150 |         private ST_STAGE_TPM_ACTIONS CreateAutoPowerActions() ⟦EOL⟧
+// 해설 L3151: 구문 블록 경계입니다 · 소속 CreateAutoPowerActions.
+L003151 |         { ⟦EOL⟧
+// 해설 L3152: 지역 변수를 선언합니다: CPowerMeasureRun? run = null; / 변수의 초기값을 지정합니다: run = null
+L003152 |             CPowerMeasureRun? run = null; ⟦EOL⟧
+// 해설 L3153: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(async token => { if (run is not null) await run.DisposeAsync().ConfigureAwait(false); var recipe = await _recipeManager.RefreshRecipe(_selectedRecipeId, token).ConfigureAwait(false) ?? throw new InvalidOperationExcep… / 호출자에게 값 또는 제어를 반환합니다: return new(async token => { if (run is not null) await run.DisposeAsync().ConfigureAwait(false); var recipe = await _recipeManager.RefreshRecipe(_selectedRecipeId, token).ConfigureAwait(false) ?? throw new InvalidOperationExceptio
+L003153 |             return new(async token => ⟦EOL⟧
+// 해설 L3154: 구문 블록 경계입니다 · 소속 CreateAutoPowerActions.
 L003154 |             { ⟦EOL⟧
-// 해설 L3155: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetAlarmRecoveryStatus("정지 또는 Handshake OFF 확인 실패 · 재시작 차단: " + error.Message)
-L003155 |                 SetAlarmRecoveryStatus("정지 또는 Handshake OFF 확인 실패 · 재시작 차단: " + error.Message); ⟦EOL⟧
-// 해설 L3156: 예외 처리 범위입니다: try
-L003156 |                 try ⟦EOL⟧
-// 해설 L3157: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003157 |                 { ⟦EOL⟧
-// 해설 L3158: 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.Log().WriteStationState("PROCESS", "ALARM", "HEAVY_ALARM_RECOVERY", error.Message) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.Log()
-L003158 |                     _manager.Log().WriteStationState("PROCESS", "ALARM", "HEAVY_ALARM_RECOVERY", error.Message); ⟦EOL⟧
-// 해설 L3159: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003159 |                 } ⟦EOL⟧
-// 해설 L3160: 지정 예외를 처리합니다: catch (Exception logError)
-L003160 |                 catch (Exception logError) ⟦EOL⟧
-// 해설 L3161: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003161 |                 { ⟦EOL⟧
-// 해설 L3162: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Diagnostics.Trace.TraceError(logError.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: logError.ToString()
-L003162 |                     System.Diagnostics.Trace.TraceError(logError.ToString()); ⟦EOL⟧
-// 해설 L3163: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003163 |                 } ⟦EOL⟧
-// 해설 L3164: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003164 |             } ⟦EOL⟧
-// 해설 L3165: 종료 정리 구간입니다: finally
-L003165 |             finally ⟦EOL⟧
-// 해설 L3166: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003166 |             { ⟦EOL⟧
-// 해설 L3167: 값을 대상에 대입합니다: _operationMode = EN_SYSTEM_MODE.Manual
-L003167 |                 _operationMode = EN_SYSTEM_MODE.Manual; ⟦EOL⟧
-// 해설 L3168: 값을 대상에 대입합니다: _systemStatus = _systemStatus with { OperationMode = EN_SYSTEM_MODE.Manual }
-L003168 |                 _systemStatus = _systemStatus with ⟦EOL⟧
-// 해설 L3169: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003169 |                 { ⟦EOL⟧
-// 해설 L3170: 값을 대상에 대입합니다: OperationMode = EN_SYSTEM_MODE.Manual
-L003170 |                     OperationMode = EN_SYSTEM_MODE.Manual ⟦EOL⟧
-// 해설 L3171: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003171 |                 }; ⟦EOL⟧
-// 해설 L3172: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetAutoCycleState(EN_AUTO_CYCLE_STATE.Ready)
-L003172 |                 SetAutoCycleState(EN_AUTO_CYCLE_STATE.Ready); ⟦EOL⟧
-// 해설 L3173: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshOperationModeAccess()
-L003173 |                 RefreshOperationModeAccess(); ⟦EOL⟧
-// 해설 L3174: 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(IsManualShiftOffsetVisible)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(IsManualShiftOffsetVisible)
-L003174 |                 OnPropertyChanged(nameof(IsManualShiftOffsetVisible)); ⟦EOL⟧
-// 해설 L3175: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshShellStatusItems()
-L003175 |                 RefreshShellStatusItems(); ⟦EOL⟧
-// 해설 L3176: 함수·델리게이트 또는 객체 생성자를 호출합니다: StopCommand.NotifyCanExecuteChanged()
-L003176 |                 StopCommand.NotifyCanExecuteChanged(); ⟦EOL⟧
-// 해설 L3177: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003177 |             } ⟦EOL⟧
-// 해설 L3178: 구문 블록 경계입니다 · 소속 RecoverHeavyAlarm.
-L003178 |         } ⟦EOL⟧
-L003179 |  ⟦EOL⟧
-// 해설 L3180: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.OnCurrentAlarmsChanged()
-L003180 |         private void OnCurrentAlarmsChanged() ⟦EOL⟧
-// 해설 L3181: 구문 블록 경계입니다 · 소속 OnCurrentAlarmsChanged.
-L003181 |         { ⟦EOL⟧
-// 해설 L3182: 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Exchange(ref _alarmRefreshQueued, 1) / 조건에 따라 분기합니다: if (_alarmDispatcher.HasShutdownStarted || Interlocked.Exchange(ref _alarmRefreshQueued, 1) != 0)
-L003182 |             if (_alarmDispatcher.HasShutdownStarted || Interlocked.Exchange(ref _alarmRefreshQueued, 1) != 0) ⟦EOL⟧
-// 해설 L3183: 호출자에게 값 또는 제어를 반환합니다: return;
-L003183 |                 return; ⟦EOL⟧
-// 해설 L3184: 함수·델리게이트 또는 객체 생성자를 호출합니다: _alarmDispatcher.BeginInvoke(DispatcherPriority.Normal, new Action(() => { Interlocked.Exchange(ref _alarmRefreshQueued, 0); var snapshot = _alarmManager.GetCurrentSnapshot(); _systemStatus = _systemStatus with { AlarmSt… / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Action(() => { Interlocked.Exchange(ref _alarmRefreshQueued, 0); var snapshot = _alarmManager.GetCurrentSnapshot(); _systemStatus = _systemStatus with { AlarmState = snapshot.Rows.Count > 0 ? EN_ALARM_STATE.Occur : E…
-L003184 |             _alarmDispatcher.BeginInvoke(DispatcherPriority.Normal, new Action(() => ⟦EOL⟧
-// 해설 L3185: 구문 블록 경계입니다 · 소속 OnCurrentAlarmsChanged.
-L003185 |             { ⟦EOL⟧
-// 해설 L3186: 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Exchange(ref _alarmRefreshQueued, 0)
-L003186 |                 Interlocked.Exchange(ref _alarmRefreshQueued, 0); ⟦EOL⟧
-// 해설 L3187: 함수·델리게이트 또는 객체 생성자를 호출합니다: _alarmManager.GetCurrentSnapshot() / 지역 변수를 선언합니다: var snapshot = _alarmManager.GetCurrentSnapshot(); / 변수의 초기값을 지정합니다: snapshot = _alarmManager.GetCurrentSnapshot()
-L003187 |                 var snapshot = _alarmManager.GetCurrentSnapshot(); ⟦EOL⟧
-// 해설 L3188: 값을 대상에 대입합니다: _systemStatus = _systemStatus with { AlarmState = snapshot.Rows.Count > 0 ? EN_ALARM_STATE.Occur : EN_ALARM_STATE.Clear }
-L003188 |                 _systemStatus = _systemStatus with ⟦EOL⟧
-// 해설 L3189: 구문 블록 경계입니다 · 소속 OnCurrentAlarmsChanged.
-L003189 |                 { ⟦EOL⟧
-// 해설 L3190: 값을 대상에 대입합니다: AlarmState = snapshot.Rows.Count > 0 ? EN_ALARM_STATE.Occur : EN_ALARM_STATE.Clear / 조건에 따라 결과식을 선택합니다: snapshot.Rows.Count > 0 ? EN_ALARM_STATE.Occur : EN_ALARM_STATE.Clear
-L003190 |                     AlarmState = snapshot.Rows.Count > 0 ? EN_ALARM_STATE.Occur : EN_ALARM_STATE.Clear ⟦EOL⟧
-// 해설 L3191: 구문 블록 경계입니다 · 소속 OnCurrentAlarmsChanged.
-L003191 |                 }; ⟦EOL⟧
-// 해설 L3192: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshShellStatusItems()
-L003192 |                 RefreshShellStatusItems(); ⟦EOL⟧
-// 해설 L3193: 함수·델리게이트 또는 객체 생성자를 호출합니다: snapshot.Rows.Where(row => row.Severity == EN_ALARM_LEVEL.Critical).Select(row => (row.Code, row.OccurredAt)).ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: snapshot.Rows.Where(row => row.Severity == EN_ALARM_LEVEL.Critical).Select(row => (row.Code, row.OccurredAt)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: snapshot.Rows.Where(row => row.Severity == EN_ALARM_LEVEL.Critical) / 지역 변수를 선언합니다: var currentHeavy = snapshot.Rows.Where(row => row.Severity == EN_ALARM_LEVEL.Critical).Select(row => (row.Code, row.OccurredAt)).ToHashSet(
-L003193 |                 var currentHeavy = snapshot.Rows.Where(row => row.Severity == EN_ALARM_LEVEL.Critical).Select(row => (row.Code, row.OccurredAt)).ToHashSet(); ⟦EOL⟧
-// 해설 L3194: 함수·델리게이트 또는 객체 생성자를 호출합니다: _heavyOccurrences.IntersectWith(currentHeavy)
-L003194 |                 _heavyOccurrences.IntersectWith(currentHeavy); ⟦EOL⟧
-// 해설 L3195: 지역 변수를 선언합니다: var newHeavy = false; / 변수의 초기값을 지정합니다: newHeavy = false
-L003195 |                 var newHeavy = false; ⟦EOL⟧
-// 해설 L3196: 컬렉션 요소를 순회합니다: foreach (var occurrence in currentHeavy)
-L003196 |                 foreach (var occurrence in currentHeavy) ⟦EOL⟧
-// 해설 L3197: 함수·델리게이트 또는 객체 생성자를 호출합니다: _heavyOccurrences.Add(occurrence) / 조건에 따라 분기합니다: if (_heavyOccurrences.Add(occurrence))
-L003197 |                     if (_heavyOccurrences.Add(occurrence)) ⟦EOL⟧
-// 해설 L3198: 값을 대상에 대입합니다: newHeavy = true
-L003198 |                         newHeavy = true; ⟦EOL⟧
-// 해설 L3199: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Panel.Refresh()
-L003199 |                 _alarmPopup?.Panel.Refresh(); ⟦EOL⟧
-// 해설 L3200: 함수·델리게이트 또는 객체 생성자를 호출합니다: _alarmNavigation.ShouldNavigate(snapshot) / 조건에 따라 분기합니다: if (_alarmNavigation.ShouldNavigate(snapshot))
-L003200 |                 if (_alarmNavigation.ShouldNavigate(snapshot)) ⟦EOL⟧
-// 해설 L3201: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShowAlarmPopup()
-L003201 |                     ShowAlarmPopup(); ⟦EOL⟧
-// 해설 L3202: 조건에 따라 분기합니다: if (newHeavy)
-L003202 |                 if (newHeavy) ⟦EOL⟧
-// 해설 L3203: 값을 대상에 대입합니다: _ = EnsureHeavyAlarmRecovery() / 함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureHeavyAlarmRecovery()
-L003203 |                     _ = EnsureHeavyAlarmRecovery(); ⟦EOL⟧
-// 해설 L3204: 조건에 따라 분기합니다: if (SelectedMenu.Menu == EN_MENU.Alarm)
-L003204 |                 if (SelectedMenu.Menu == EN_MENU.Alarm) ⟦EOL⟧
-// 해설 L3205: 값을 대상에 대입합니다: _ = RefreshCurrentScreen() / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshCurrentScreen()
-L003205 |                     _ = RefreshCurrentScreen(); ⟦EOL⟧
-// 해설 L3206: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.OnCurrentAlarmsChanged()
-L003206 |             })); ⟦EOL⟧
-// 해설 L3207: 구문 블록 경계입니다 · 소속 OnCurrentAlarmsChanged.
-L003207 |         } ⟦EOL⟧
-// 해설 L3208: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endregion
-L003208 | #endregion ⟦EOL⟧
-L003209 |  ⟦EOL⟧
-// 해설 L3210: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #region ProtectWindow
-L003210 | #region ProtectWindow ⟦EOL⟧
-// 해설 L3211: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.StartProtectWindowRequestNotice(Window)
-L003211 |         public void StartProtectWindowRequestNotice(Window owner) ⟦EOL⟧
-// 해설 L3212: 구문 블록 경계입니다 · 소속 StartProtectWindowRequestNotice.
-L003212 |         { ⟦EOL⟧
-// 해설 L3213: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Dispose()
-L003213 |             _protectWindowNotice?.Dispose(); ⟦EOL⟧
-// 해설 L3214: 값을 대상에 대입합니다: _protectWindowNotice = new(_interfaceManager, owner) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(_interfaceManager, owner)
-L003214 |             _protectWindowNotice = new(_interfaceManager, owner); ⟦EOL⟧
-// 해설 L3215: 함수·델리게이트 또는 객체 생성자를 호출합니다: _protectWindowNotice.Start()
-L003215 |             _protectWindowNotice.Start(); ⟦EOL⟧
-// 해설 L3216: 구문 블록 경계입니다 · 소속 StartProtectWindowRequestNotice.
-L003216 |         } ⟦EOL⟧
-// 해설 L3217: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endregion
-L003217 | #endregion ⟦EOL⟧
-L003218 |  ⟦EOL⟧
-// 해설 L3219: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #region StageRequests
-L003219 | #region StageRequests ⟦EOL⟧
-// 해설 L3220: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_TPM_ACTIONS Drilling.UI.CRootView.CreateAutoPowerActions()
-L003220 |         private ST_STAGE_TPM_ACTIONS CreateAutoPowerActions() ⟦EOL⟧
-// 해설 L3221: 구문 블록 경계입니다 · 소속 CreateAutoPowerActions.
-L003221 |         { ⟦EOL⟧
-// 해설 L3222: 지역 변수를 선언합니다: CPowerMeasureRun? run = null; / 변수의 초기값을 지정합니다: run = null
-L003222 |             CPowerMeasureRun? run = null; ⟦EOL⟧
-// 해설 L3223: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(async token => { if (run is not null) await run.DisposeAsync().ConfigureAwait(false); var recipe = await _recipeManager.RefreshRecipe(_selectedRecipeId, token).ConfigureAwait(false) ?? throw new InvalidOperationExcep… / 호출자에게 값 또는 제어를 반환합니다: return new(async token => { if (run is not null) await run.DisposeAsync().ConfigureAwait(false); var recipe = await _recipeManager.RefreshRecipe(_selectedRecipeId, token).ConfigureAwait(false) ?? throw new InvalidOperationExceptio
-L003223 |             return new(async token => ⟦EOL⟧
-// 해설 L3224: 구문 블록 경계입니다 · 소속 CreateAutoPowerActions.
-L003224 |             { ⟦EOL⟧
-// 해설 L3225: 비동기 완료를 기다립니다: await run.DisposeAsync().ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: run.DisposeAsync().ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: run.DisposeAsync() / 조건에 따라 분기합니다: if (run is not null)
-L003225 |                 if (run is not null) await run.DisposeAsync().ConfigureAwait(false); ⟦EOL⟧
-// 해설 L3226: 비동기 완료를 기다립니다: await _recipeManager.RefreshRecipe(_selectedRecipeId, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.RefreshRecipe(_selectedRecipeId, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.RefreshRecipe(_selectedRecipeId, token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("선택된 Recipe가 없습니다.") / 지역 변수를 선언합니다: var recipe = await _recipeManager.RefreshRecipe(_selectedRecipeId, token).ConfigureAwait(false) ?? throw new InvalidOperationException("선택된 Recipe가 없습니다.");
-L003226 |                 var recipe = await _recipeManager.RefreshRecipe(_selectedRecipeId, token).ConfigureAwait(false) ?? throw new InvalidOperationException("선택된 Recipe가 없습니다."); ⟦EOL⟧
-// 해설 L3227: 값을 대상에 대입합니다: run = Drilling.File.PowerTable.CPowerTableFile.CreateRun(_manager, recipe, CPowerMeasureRun.AutoTargets(_manager.Setting()), automatic: true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Drilling.File.PowerTable.CPowerTableFile.CreateRun(_manager, recipe, CPowerMeasureRun.AutoTargets(_manager.Setting()), automatic: true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CPowerMeasureRun.AutoTargets(_manager.Setting()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.Setting()
-L003227 |                 run = Drilling.File.PowerTable.CPowerTableFile.CreateRun(_manager, recipe, CPowerMeasureRun.AutoTargets(_manager.Setting()), automatic: true); ⟦EOL⟧
-// 해설 L3228: 비동기 완료를 기다립니다: await run.Prepare(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: run.Prepare(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: run.Prepare(token)
-L003228 |                 await run.Prepare(token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L3229: 함수·델리게이트 또는 객체 생성자를 호출합니다: (run ?? throw new InvalidOperationException("TPM 준비가 필요합니다.")).Measure(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("TPM 준비가 필요합니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("TPM 준비가 필요합니다.")
-L003229 |             }, token => (run ?? throw new InvalidOperationException("TPM 준비가 필요합니다.")).Measure(token), ⟦EOL⟧
-// 해설 L3230: 함수·델리게이트 또는 객체 생성자를 호출합니다: (run ?? throw new InvalidOperationException("TPM 측정이 필요합니다.")).Save(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("TPM 측정이 필요합니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("TPM 측정이 필요합니다.")
-L003230 |                token => (run ?? throw new InvalidOperationException("TPM 측정이 필요합니다.")).Save(token), ⟦EOL⟧
-// 해설 L3231: 비동기 완료를 기다립니다: await run.DisposeAsync().ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: run.DisposeAsync().ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: run.DisposeAsync() / 조건에 따라 분기합니다: if (run is not null)
-L003231 |                async () => { if (run is not null) await run.DisposeAsync().ConfigureAwait(false); }); ⟦EOL⟧
-// 해설 L3232: 구문 블록 경계입니다 · 소속 CreateAutoPowerActions.
-L003232 |         } ⟦EOL⟧
-L003233 |  ⟦EOL⟧
-// 해설 L3234: 선언·서명/매개변수·접근 조건입니다 · System.Guid? Drilling.UI.CRootView._autoReviewZeroLineRunId
-L003234 |         private Guid? _autoReviewZeroLineRunId; ⟦EOL⟧
-// 해설 L3235: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_REVIEW_ACTIONS Drilling.UI.CRootView.CreateAutoReviewActions()
-L003235 |         private ST_STAGE_REVIEW_ACTIONS CreateAutoReviewActions() ⟦EOL⟧
-// 해설 L3236: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
-L003236 |         { ⟦EOL⟧
-// 해설 L3237: 선언·서명/매개변수·접근 조건입니다 · void RaiseDuplicateSourceAlarm(Drilling.Common.Review.CReviewOffsetDuplicateSourceException)
-L003237 |             void RaiseDuplicateSourceAlarm(CReviewOffsetDuplicateSourceException duplicate) ⟦EOL⟧
-// 해설 L3238: 구문 블록 경계입니다 · 소속 RaiseDuplicateSourceAlarm.
-L003238 |             { ⟦EOL⟧
-// 해설 L3239: 함수·델리게이트 또는 객체 생성자를 호출합니다: _alarmManager.SetAlarm("AUTO_REVIEW_OFFSET_DUPLICATE_SOURCE")
-L003239 |                 _alarmManager.SetAlarm("AUTO_REVIEW_OFFSET_DUPLICATE_SOURCE"); ⟦EOL⟧
-// 해설 L3240: 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.Log().WriteStationState( "REVIEW", "ALARM", "AUTO_REVIEW_OFFSET_DUPLICATE_SOURCE", duplicate.Message) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.Log()
-L003240 |                 _manager.Log().WriteStationState( ⟦EOL⟧
-// 해설 L3241: 선언·서명/매개변수·접근 조건입니다 · void RaiseDuplicateSourceAlarm(Drilling.Common.Review.CReviewOffsetDuplicateSourceException)
-L003241 |                     "REVIEW", ⟦EOL⟧
-// 해설 L3242: 선언·서명/매개변수·접근 조건입니다 · void RaiseDuplicateSourceAlarm(Drilling.Common.Review.CReviewOffsetDuplicateSourceException)
-L003242 |                     "ALARM", ⟦EOL⟧
-// 해설 L3243: 선언·서명/매개변수·접근 조건입니다 · void RaiseDuplicateSourceAlarm(Drilling.Common.Review.CReviewOffsetDuplicateSourceException)
-L003243 |                     "AUTO_REVIEW_OFFSET_DUPLICATE_SOURCE", ⟦EOL⟧
-// 해설 L3244: 선언·서명/매개변수·접근 조건입니다 · void RaiseDuplicateSourceAlarm(Drilling.Common.Review.CReviewOffsetDuplicateSourceException)
-L003244 |                     duplicate.Message); ⟦EOL⟧
-// 해설 L3245: 구문 블록 경계입니다 · 소속 RaiseDuplicateSourceAlarm.
-L003245 |             } ⟦EOL⟧
-L003246 |  ⟦EOL⟧
-// 해설 L3247: 값을 대상에 대입합니다: _autoFineReview ??= new( _reviewManager, _manager.ReviewOffsetFile(), CreateStageReviewInput, simulationMeasurement: null, duplicateSourceDetected: RaiseDuplicateSourceAlarm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new( _reviewManager, _manager.ReviewOffsetFile(), CreateStageReviewInput, simulationMeasurement: null, duplicateSourceDetected: RaiseDuplicateSourceAlarm)
-L003247 |             _autoFineReview ??= new( ⟦EOL⟧
-// 해설 L3248: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_REVIEW_ACTIONS Drilling.UI.CRootView.CreateAutoReviewActions()
-L003248 |                 _reviewManager, ⟦EOL⟧
-// 해설 L3249: 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.ReviewOffsetFile()
-L003249 |                 _manager.ReviewOffsetFile(), ⟦EOL⟧
-// 해설 L3250: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_REVIEW_ACTIONS Drilling.UI.CRootView.CreateAutoReviewActions()
-L003250 |                 CreateStageReviewInput, ⟦EOL⟧
-// 해설 L3251: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_REVIEW_ACTIONS Drilling.UI.CRootView.CreateAutoReviewActions()
-L003251 |                 simulationMeasurement: null, ⟦EOL⟧
-// 해설 L3252: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_REVIEW_ACTIONS Drilling.UI.CRootView.CreateAutoReviewActions()
-L003252 |                 duplicateSourceDetected: RaiseDuplicateSourceAlarm); ⟦EOL⟧
-// 해설 L3253: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(_autoFineReview.Prepare, async token => { try { await _autoFineReview.Measure(token).ConfigureAwait(false); } catch (InvalidDataException) when (_autoReviewZeroLineRunId is not null && _autoFineReview.FollowUpInspect… / 호출자에게 값 또는 제어를 반환합니다: return new(_autoFineReview.Prepare, async token => { try { await _autoFineReview.Measure(token).ConfigureAwait(false); } catch (InvalidDataException) when (_autoReviewZeroLineRunId is not null && _autoFineReview.FollowUpInspection
-L003253 |             return new(_autoFineReview.Prepare, async token => ⟦EOL⟧
-// 해설 L3254: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
-L003254 |             { ⟦EOL⟧
-// 해설 L3255: 예외 처리 범위입니다: try
-L003255 |                 try ⟦EOL⟧
-// 해설 L3256: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
-L003256 |                 { ⟦EOL⟧
-// 해설 L3257: 비동기 완료를 기다립니다: await _autoFineReview.Measure(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _autoFineReview.Measure(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _autoFineReview.Measure(token)
-L003257 |                     await _autoFineReview.Measure(token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L3258: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
-L003258 |                 } ⟦EOL⟧
-// 해설 L3259: 지정 예외를 처리합니다: catch (InvalidDataException) when (_autoReviewZeroLineRunId is not null && _autoFineReview.FollowUpInspectionCompleted)
-L003259 |                 catch (InvalidDataException) when (_autoReviewZeroLineRunId is not null && _autoFineReview.FollowUpInspectionCompleted) ⟦EOL⟧
-// 해설 L3260: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
-L003260 |                 { ⟦EOL⟧
-// 해설 L3261: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003261 |                     // A saved diagnostic NG is a completed inspection, not a request ⟦EOL⟧
-// 해설 L3262: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003262 |                     // to repeat or to correct. Preserve the quality alarm after clearing it. ⟦EOL⟧
-// 해설 L3263: 비동기 완료를 기다립니다: await _stationManager.CompleteZeroLineFollowUp(_autoReviewZeroLineRunId.Value, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.CompleteZeroLineFollowUp(_autoReviewZeroLineRunId.Value, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.CompleteZeroLineFollowUp(_autoReviewZeroLineRunId.Value, token)
-L003263 |                     await _stationManager.CompleteZeroLineFollowUp(_autoReviewZeroLineRunId.Value, token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L3264: 값을 대상에 대입합니다: _autoReviewZeroLineRunId = null
-L003264 |                     _autoReviewZeroLineRunId = null; ⟦EOL⟧
-// 해설 L3265: 예외를 발생/전달합니다: throw;
-L003265 |                     throw; ⟦EOL⟧
-// 해설 L3266: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
-L003266 |                 } ⟦EOL⟧
-// 해설 L3267: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_REVIEW_ACTIONS Drilling.UI.CRootView.CreateAutoReviewActions()
-L003267 |             }, async token => ⟦EOL⟧
-// 해설 L3268: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
-L003268 |             { ⟦EOL⟧
-// 해설 L3269: 비동기 완료를 기다립니다: await _autoFineReview.Save(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _autoFineReview.Save(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _autoFineReview.Save(token)
-L003269 |                 await _autoFineReview.Save(token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L3270: 조건에 따라 분기합니다: if (_autoReviewZeroLineRunId is { } runId)
-L003270 |                 if (_autoReviewZeroLineRunId is { } runId) ⟦EOL⟧
-// 해설 L3271: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
-L003271 |                 { ⟦EOL⟧
-// 해설 L3272: 비동기 완료를 기다립니다: await _stationManager.CompleteZeroLineFollowUp(runId, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.CompleteZeroLineFollowUp(runId, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.CompleteZeroLineFollowUp(runId, token)
-L003272 |                     await _stationManager.CompleteZeroLineFollowUp(runId, token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L3273: 값을 대상에 대입합니다: _autoReviewZeroLineRunId = null
-L003273 |                     _autoReviewZeroLineRunId = null; ⟦EOL⟧
-// 해설 L3274: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
-L003274 |                 } ⟦EOL⟧
-// 해설 L3275: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_REVIEW_ACTIONS Drilling.UI.CRootView.CreateAutoReviewActions()
-L003275 |             }); ⟦EOL⟧
-// 해설 L3276: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
-L003276 |         } ⟦EOL⟧
-L003277 |  ⟦EOL⟧
-// 해설 L3278: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_AUTO_REVIEW_INPUT> Drilling.UI.CRootView.CreateStageReviewInput(System.Threading.CancellationToken)
-L003278 |         private async Task<ST_AUTO_REVIEW_INPUT> CreateStageReviewInput(CancellationToken token) ⟦EOL⟧
-// 해설 L3279: 구문 블록 경계입니다 · 소속 CreateStageReviewInput.
-L003279 |         { ⟦EOL⟧
-// 해설 L3280: 값을 대상에 대입합니다: _autoReviewZeroLineRunId = null
-L003280 |             _autoReviewZeroLineRunId = null; ⟦EOL⟧
-// 해설 L3281: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003281 |             // Called at Stage Review ABLE, before our ABLE. Later UI changes apply to the next request. ⟦EOL⟧
-// 해설 L3282: 함수·델리게이트 또는 객체 생성자를 호출합니다: ((CMenuMain)_menus[EN_MENU.Main]).RunOptions.CaptureReviewOptions() / 지역 변수를 선언합니다: var options = ((CMenuMain)_menus[EN_MENU.Main]).RunOptions.CaptureReviewOptions(); / 변수의 초기값을 지정합니다: options = ((CMenuMain)_menus[EN_MENU.Main]).RunOptions.CaptureReviewOptions()
-L003282 |             var options = ((CMenuMain)_menus[EN_MENU.Main]).RunOptions.CaptureReviewOptions(); ⟦EOL⟧
-// 해설 L3283: 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.GetStatus(token) / 지역 변수를 선언합니다: var station = _stationManager.GetStatus(token); / 변수의 초기값을 지정합니다: station = _stationManager.GetStatus(token)
-L003283 |             var station = _stationManager.GetStatus(token); ⟦EOL⟧
-// 해설 L3284: 지역 변수를 선언합니다: var current = station.ProcessModel; / 변수의 초기값을 지정합니다: current = station.ProcessModel
-L003284 |             var current = station.ProcessModel; ⟦EOL⟧
-// 해설 L3285: 지역 변수를 선언합니다: var recipeId = current?.RecipeId ?? _selectedRecipeId; / 변수의 초기값을 지정합니다: recipeId = current?.RecipeId ?? _selectedRecipeId
-L003285 |             var recipeId = current?.RecipeId ?? _selectedRecipeId; ⟦EOL⟧
-// 해설 L3286: 비동기 완료를 기다립니다: await _recipeManager.LoadRecipes(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: (await _recipeManager.LoadRecipes(token).ConfigureAwait(false)).SingleOrDefault(item => item.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.LoadRecipes(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.LoadRecipes(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperat
-L003286 |             var recipe = (await _recipeManager.LoadRecipes(token).ConfigureAwait(false)).SingleOrDefault(item => item.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) ?? throw new InvalidOperationException($"Review Recipe를 찾을 수 없습니다: {recipeId}"); ⟦EOL⟧
-// 해설 L3287: 조건에 따라 분기합니다: if (current is not null)
-L003287 |             if (current is not null) ⟦EOL⟧
-// 해설 L3288: 값을 대상에 대입합니다: recipe = recipe with { Parameters = current.Parameters.Select(pair => new ST_RECIPE_PARAMETER(pair.Key, pair.Value, "", "", pair.Value, Key: pair.Key)).ToArray() }
-L003288 |                 recipe = recipe with ⟦EOL⟧
-// 해설 L3289: 구문 블록 경계입니다 · 소속 CreateStageReviewInput.
-L003289 |                 { ⟦EOL⟧
-// 해설 L3290: 값을 대상에 대입합니다: Parameters = current.Parameters.Select(pair => new ST_RECIPE_PARAMETER(pair.Key, pair.Value, "", "", pair.Value, Key: pair.Key)).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: current.Parameters.Select(pair => new ST_RECIPE_PARAMETER(pair.Key, pair.Value, "", "", pair.Value, Key: pair.Key)).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: current.Parameters.Select(pair => new ST_RECIPE_PARAMETER(pair.Key, pair.Value, "", "", pair.Value, Key: pair.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_RECIPE_PARAMETER(pair.Key, pair.Value, "", "", pair
-L003290 |                     Parameters = current.Parameters.Select(pair => new ST_RECIPE_PARAMETER(pair.Key, pair.Value, "", "", pair.Value, Key: pair.Key)).ToArray() ⟦EOL⟧
-// 해설 L3291: 구문 블록 경계입니다 · 소속 CreateStageReviewInput.
-L003291 |                 }; ⟦EOL⟧
-// 해설 L3292: 지역 변수를 선언합니다: var glass = current?.GlassId; / 변수의 초기값을 지정합니다: glass = current?.GlassId
-L003292 |             var glass = current?.GlassId; ⟦EOL⟧
-// 해설 L3293: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(glass) / 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(glass))
-L003293 |             if (string.IsNullOrWhiteSpace(glass)) ⟦EOL⟧
-// 해설 L3294: 값을 대상에 대입합니다: glass = (await CreateStageProcessRequestCore(token).ConfigureAwait(false)).GlassId / 비동기 완료를 기다립니다: await CreateStageProcessRequestCore(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateStageProcessRequestCore(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateStageProcessRequestCore(token)
-L003294 |                 glass = (await CreateStageProcessRequestCore(token).ConfigureAwait(false)).GlassId; ⟦EOL⟧
-// 해설 L3295: 지역 변수를 선언합니다: var followUp = station.ZeroLine is { FollowUpRequested: true, Plan: not null }; / 변수의 초기값을 지정합니다: followUp = station.ZeroLine is { FollowUpRequested: true, Plan: not null }
-L003295 |             var followUp = station.ZeroLine is { FollowUpRequested: true, Plan: not null }; ⟦EOL⟧
-// 해설 L3296: 지역 변수를 선언합니다: Guid? zeroLineRunId = null; / 변수의 초기값을 지정합니다: zeroLineRunId = null
-L003296 |             Guid? zeroLineRunId = null; ⟦EOL⟧
-// 해설 L3297: 지역 변수를 선언합니다: DateTimeOffset? zeroLineSavedAt = null; / 변수의 초기값을 지정합니다: zeroLineSavedAt = null
-L003297 |             DateTimeOffset? zeroLineSavedAt = null; ⟦EOL⟧
-// 해설 L3298: 조건에 따라 분기합니다: if (followUp)
-L003298 |             if (followUp) ⟦EOL⟧
-// 해설 L3299: 구문 블록 경계입니다 · 소속 CreateStageReviewInput.
-L003299 |             { ⟦EOL⟧
-// 해설 L3300: 지역 변수를 선언합니다: var plan = station.ZeroLine!.Plan!; / 변수의 초기값을 지정합니다: plan = station.ZeroLine!.Plan!
-L003300 |                 var plan = station.ZeroLine!.Plan!; ⟦EOL⟧
-// 해설 L3301: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.RecipeId.Equals(recipe.Id, StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.GlassId.Equals(glass, StringComparison.Ordinal) / 조건에 따라 분기합니다: if (!plan.RecipeId.Equals(recipe.Id, StringComparison.OrdinalIgnoreCase) || !plan.GlassId.Equals(glass, StringComparison.Ordinal))
-L003301 |                 if (!plan.RecipeId.Equals(recipe.Id, StringComparison.OrdinalIgnoreCase) || !plan.GlassId.Equals(glass, StringComparison.Ordinal)) ⟦EOL⟧
-// 해설 L3302: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("0선 후속 검사 대상의 Glass/Recipe가 현재 Review와 다릅니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("0선 후속 검사 대상의 Glass/Recipe가 현재 Review와 다릅니다.");
-L003302 |                     throw new InvalidOperationException("0선 후속 검사 대상의 Glass/Recipe가 현재 Review와 다릅니다."); ⟦EOL⟧
-// 해설 L3303: 값을 대상에 대입합니다: _autoReviewZeroLineRunId = plan.RunId
-L003303 |                 _autoReviewZeroLineRunId = plan.RunId; ⟦EOL⟧
-// 해설 L3304: 값을 대상에 대입합니다: zeroLineRunId = plan.RunId
-L003304 |                 zeroLineRunId = plan.RunId; ⟦EOL⟧
-// 해설 L3305: 값을 대상에 대입합니다: zeroLineSavedAt = station.ZeroLine.ResultSavedAt ?? throw new InvalidOperationException("0선 후속 검사 대상의 최초 결과 저장 시각이 없습니다.")
-L003305 |                 zeroLineSavedAt = station.ZeroLine.ResultSavedAt ⟦EOL⟧
-// 해설 L3306: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("0선 후속 검사 대상의 최초 결과 저장 시각이 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("0선 후속 검사 대상의 최초 결과 저장 시각이 없습니다.")
-L003306 |                     ?? throw new InvalidOperationException("0선 후속 검사 대상의 최초 결과 저장 시각이 없습니다."); ⟦EOL⟧
-// 해설 L3307: 구문 블록 경계입니다 · 소속 CreateStageReviewInput.
+// 해설 L3155: 비동기 완료를 기다립니다: await run.DisposeAsync().ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: run.DisposeAsync().ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: run.DisposeAsync() / 조건에 따라 분기합니다: if (run is not null)
+L003155 |                 if (run is not null) await run.DisposeAsync().ConfigureAwait(false); ⟦EOL⟧
+// 해설 L3156: 비동기 완료를 기다립니다: await _recipeManager.RefreshRecipe(_selectedRecipeId, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.RefreshRecipe(_selectedRecipeId, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.RefreshRecipe(_selectedRecipeId, token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("선택된 Recipe가 없습니다.") / 지역 변수를 선언합니다: var recipe = await _recipeManager.RefreshRecipe(_selectedRecipeId, token).ConfigureAwait(false) ?? throw new InvalidOperationException("선택된 Recipe가 없습니다.");
+L003156 |                 var recipe = await _recipeManager.RefreshRecipe(_selectedRecipeId, token).ConfigureAwait(false) ?? throw new InvalidOperationException("선택된 Recipe가 없습니다."); ⟦EOL⟧
+// 해설 L3157: 값을 대상에 대입합니다: run = Drilling.File.PowerTable.CPowerTableFile.CreateRun(_manager, recipe, CPowerMeasureRun.AutoTargets(_manager.Setting()), automatic: true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Drilling.File.PowerTable.CPowerTableFile.CreateRun(_manager, recipe, CPowerMeasureRun.AutoTargets(_manager.Setting()), automatic: true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CPowerMeasureRun.AutoTargets(_manager.Setting()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.Setting()
+L003157 |                 run = Drilling.File.PowerTable.CPowerTableFile.CreateRun(_manager, recipe, CPowerMeasureRun.AutoTargets(_manager.Setting()), automatic: true); ⟦EOL⟧
+// 해설 L3158: 비동기 완료를 기다립니다: await run.Prepare(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: run.Prepare(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: run.Prepare(token)
+L003158 |                 await run.Prepare(token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L3159: 함수·델리게이트 또는 객체 생성자를 호출합니다: (run ?? throw new InvalidOperationException("TPM 준비가 필요합니다.")).Measure(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("TPM 준비가 필요합니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("TPM 준비가 필요합니다.")
+L003159 |             }, token => (run ?? throw new InvalidOperationException("TPM 준비가 필요합니다.")).Measure(token), ⟦EOL⟧
+// 해설 L3160: 함수·델리게이트 또는 객체 생성자를 호출합니다: (run ?? throw new InvalidOperationException("TPM 측정이 필요합니다.")).Save(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("TPM 측정이 필요합니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("TPM 측정이 필요합니다.")
+L003160 |                token => (run ?? throw new InvalidOperationException("TPM 측정이 필요합니다.")).Save(token), ⟦EOL⟧
+// 해설 L3161: 비동기 완료를 기다립니다: await run.DisposeAsync().ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: run.DisposeAsync().ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: run.DisposeAsync() / 조건에 따라 분기합니다: if (run is not null)
+L003161 |                async () => { if (run is not null) await run.DisposeAsync().ConfigureAwait(false); }); ⟦EOL⟧
+// 해설 L3162: 구문 블록 경계입니다 · 소속 CreateAutoPowerActions.
+L003162 |         } ⟦EOL⟧
+L003163 |  ⟦EOL⟧
+// 해설 L3164: 선언·서명/매개변수·접근 조건입니다 · System.Guid? Drilling.UI.CRootView._autoReviewZeroLineRunId
+L003164 |         private Guid? _autoReviewZeroLineRunId; ⟦EOL⟧
+// 해설 L3165: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_REVIEW_ACTIONS Drilling.UI.CRootView.CreateAutoReviewActions()
+L003165 |         private ST_STAGE_REVIEW_ACTIONS CreateAutoReviewActions() ⟦EOL⟧
+// 해설 L3166: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
+L003166 |         { ⟦EOL⟧
+// 해설 L3167: 선언·서명/매개변수·접근 조건입니다 · void RaiseDuplicateSourceAlarm(Drilling.Common.Review.CReviewOffsetDuplicateSourceException)
+L003167 |             void RaiseDuplicateSourceAlarm(CReviewOffsetDuplicateSourceException duplicate) ⟦EOL⟧
+// 해설 L3168: 구문 블록 경계입니다 · 소속 RaiseDuplicateSourceAlarm.
+L003168 |             { ⟦EOL⟧
+// 해설 L3169: 함수·델리게이트 또는 객체 생성자를 호출합니다: _alarmManager.SetAlarm("AUTO_REVIEW_OFFSET_DUPLICATE_SOURCE")
+L003169 |                 _alarmManager.SetAlarm("AUTO_REVIEW_OFFSET_DUPLICATE_SOURCE"); ⟦EOL⟧
+// 해설 L3170: 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.Log().WriteStationState( "REVIEW", "ALARM", "AUTO_REVIEW_OFFSET_DUPLICATE_SOURCE", duplicate.Message) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.Log()
+L003170 |                 _manager.Log().WriteStationState( ⟦EOL⟧
+// 해설 L3171: 선언·서명/매개변수·접근 조건입니다 · void RaiseDuplicateSourceAlarm(Drilling.Common.Review.CReviewOffsetDuplicateSourceException)
+L003171 |                     "REVIEW", ⟦EOL⟧
+// 해설 L3172: 선언·서명/매개변수·접근 조건입니다 · void RaiseDuplicateSourceAlarm(Drilling.Common.Review.CReviewOffsetDuplicateSourceException)
+L003172 |                     "ALARM", ⟦EOL⟧
+// 해설 L3173: 선언·서명/매개변수·접근 조건입니다 · void RaiseDuplicateSourceAlarm(Drilling.Common.Review.CReviewOffsetDuplicateSourceException)
+L003173 |                     "AUTO_REVIEW_OFFSET_DUPLICATE_SOURCE", ⟦EOL⟧
+// 해설 L3174: 선언·서명/매개변수·접근 조건입니다 · void RaiseDuplicateSourceAlarm(Drilling.Common.Review.CReviewOffsetDuplicateSourceException)
+L003174 |                     duplicate.Message); ⟦EOL⟧
+// 해설 L3175: 구문 블록 경계입니다 · 소속 RaiseDuplicateSourceAlarm.
+L003175 |             } ⟦EOL⟧
+L003176 |  ⟦EOL⟧
+// 해설 L3177: 값을 대상에 대입합니다: _autoFineReview ??= new( _reviewManager, _manager.ReviewOffsetFile(), CreateStageReviewInput, simulationMeasurement: null, duplicateSourceDetected: RaiseDuplicateSourceAlarm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new( _reviewManager, _manager.ReviewOffsetFile(), CreateStageReviewInput, simulationMeasurement: null, duplicateSourceDetected: RaiseDuplicateSourceAlarm)
+L003177 |             _autoFineReview ??= new( ⟦EOL⟧
+// 해설 L3178: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_REVIEW_ACTIONS Drilling.UI.CRootView.CreateAutoReviewActions()
+L003178 |                 _reviewManager, ⟦EOL⟧
+// 해설 L3179: 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.ReviewOffsetFile()
+L003179 |                 _manager.ReviewOffsetFile(), ⟦EOL⟧
+// 해설 L3180: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_REVIEW_ACTIONS Drilling.UI.CRootView.CreateAutoReviewActions()
+L003180 |                 CreateStageReviewInput, ⟦EOL⟧
+// 해설 L3181: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_REVIEW_ACTIONS Drilling.UI.CRootView.CreateAutoReviewActions()
+L003181 |                 simulationMeasurement: null, ⟦EOL⟧
+// 해설 L3182: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_REVIEW_ACTIONS Drilling.UI.CRootView.CreateAutoReviewActions()
+L003182 |                 duplicateSourceDetected: RaiseDuplicateSourceAlarm); ⟦EOL⟧
+// 해설 L3183: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(_autoFineReview.Prepare, async token => { try { await _autoFineReview.Measure(token).ConfigureAwait(false); } catch (InvalidDataException) when (_autoReviewZeroLineRunId is not null && _autoFineReview.FollowUpInspect… / 호출자에게 값 또는 제어를 반환합니다: return new(_autoFineReview.Prepare, async token => { try { await _autoFineReview.Measure(token).ConfigureAwait(false); } catch (InvalidDataException) when (_autoReviewZeroLineRunId is not null && _autoFineReview.FollowUpInspection
+L003183 |             return new(_autoFineReview.Prepare, async token => ⟦EOL⟧
+// 해설 L3184: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
+L003184 |             { ⟦EOL⟧
+// 해설 L3185: 예외 처리 범위입니다: try
+L003185 |                 try ⟦EOL⟧
+// 해설 L3186: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
+L003186 |                 { ⟦EOL⟧
+// 해설 L3187: 비동기 완료를 기다립니다: await _autoFineReview.Measure(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _autoFineReview.Measure(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _autoFineReview.Measure(token)
+L003187 |                     await _autoFineReview.Measure(token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L3188: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
+L003188 |                 } ⟦EOL⟧
+// 해설 L3189: 지정 예외를 처리합니다: catch (InvalidDataException) when (_autoReviewZeroLineRunId is not null && _autoFineReview.FollowUpInspectionCompleted)
+L003189 |                 catch (InvalidDataException) when (_autoReviewZeroLineRunId is not null && _autoFineReview.FollowUpInspectionCompleted) ⟦EOL⟧
+// 해설 L3190: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
+L003190 |                 { ⟦EOL⟧
+// 해설 L3191: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003191 |                     // A saved diagnostic NG is a completed inspection, not a request ⟦EOL⟧
+// 해설 L3192: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003192 |                     // to repeat or to correct. Preserve the quality alarm after clearing it. ⟦EOL⟧
+// 해설 L3193: 비동기 완료를 기다립니다: await _stationManager.CompleteZeroLineFollowUp(_autoReviewZeroLineRunId.Value, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.CompleteZeroLineFollowUp(_autoReviewZeroLineRunId.Value, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.CompleteZeroLineFollowUp(_autoReviewZeroLineRunId.Value, token)
+L003193 |                     await _stationManager.CompleteZeroLineFollowUp(_autoReviewZeroLineRunId.Value, token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L3194: 값을 대상에 대입합니다: _autoReviewZeroLineRunId = null
+L003194 |                     _autoReviewZeroLineRunId = null; ⟦EOL⟧
+// 해설 L3195: 예외를 발생/전달합니다: throw;
+L003195 |                     throw; ⟦EOL⟧
+// 해설 L3196: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
+L003196 |                 } ⟦EOL⟧
+// 해설 L3197: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_REVIEW_ACTIONS Drilling.UI.CRootView.CreateAutoReviewActions()
+L003197 |             }, async token => ⟦EOL⟧
+// 해설 L3198: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
+L003198 |             { ⟦EOL⟧
+// 해설 L3199: 비동기 완료를 기다립니다: await _autoFineReview.Save(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _autoFineReview.Save(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _autoFineReview.Save(token)
+L003199 |                 await _autoFineReview.Save(token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L3200: 조건에 따라 분기합니다: if (_autoReviewZeroLineRunId is { } runId)
+L003200 |                 if (_autoReviewZeroLineRunId is { } runId) ⟦EOL⟧
+// 해설 L3201: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
+L003201 |                 { ⟦EOL⟧
+// 해설 L3202: 비동기 완료를 기다립니다: await _stationManager.CompleteZeroLineFollowUp(runId, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.CompleteZeroLineFollowUp(runId, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.CompleteZeroLineFollowUp(runId, token)
+L003202 |                     await _stationManager.CompleteZeroLineFollowUp(runId, token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L3203: 값을 대상에 대입합니다: _autoReviewZeroLineRunId = null
+L003203 |                     _autoReviewZeroLineRunId = null; ⟦EOL⟧
+// 해설 L3204: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
+L003204 |                 } ⟦EOL⟧
+// 해설 L3205: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_REVIEW_ACTIONS Drilling.UI.CRootView.CreateAutoReviewActions()
+L003205 |             }); ⟦EOL⟧
+// 해설 L3206: 구문 블록 경계입니다 · 소속 CreateAutoReviewActions.
+L003206 |         } ⟦EOL⟧
+L003207 |  ⟦EOL⟧
+// 해설 L3208: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_AUTO_REVIEW_INPUT> Drilling.UI.CRootView.CreateStageReviewInput(System.Threading.CancellationToken)
+L003208 |         private async Task<ST_AUTO_REVIEW_INPUT> CreateStageReviewInput(CancellationToken token) ⟦EOL⟧
+// 해설 L3209: 구문 블록 경계입니다 · 소속 CreateStageReviewInput.
+L003209 |         { ⟦EOL⟧
+// 해설 L3210: 값을 대상에 대입합니다: _autoReviewZeroLineRunId = null
+L003210 |             _autoReviewZeroLineRunId = null; ⟦EOL⟧
+// 해설 L3211: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003211 |             // Called at Stage Review ABLE, before our ABLE. Later UI changes apply to the next request. ⟦EOL⟧
+// 해설 L3212: 함수·델리게이트 또는 객체 생성자를 호출합니다: ((CMenuMain)_menus[EN_MENU.Main]).RunOptions.CaptureReviewOptions() / 지역 변수를 선언합니다: var options = ((CMenuMain)_menus[EN_MENU.Main]).RunOptions.CaptureReviewOptions(); / 변수의 초기값을 지정합니다: options = ((CMenuMain)_menus[EN_MENU.Main]).RunOptions.CaptureReviewOptions()
+L003212 |             var options = ((CMenuMain)_menus[EN_MENU.Main]).RunOptions.CaptureReviewOptions(); ⟦EOL⟧
+// 해설 L3213: 함수·델리게이트 또는 객체 생성자를 호출합니다: _stationManager.GetStatus(token) / 지역 변수를 선언합니다: var station = _stationManager.GetStatus(token); / 변수의 초기값을 지정합니다: station = _stationManager.GetStatus(token)
+L003213 |             var station = _stationManager.GetStatus(token); ⟦EOL⟧
+// 해설 L3214: 지역 변수를 선언합니다: var current = station.ProcessModel; / 변수의 초기값을 지정합니다: current = station.ProcessModel
+L003214 |             var current = station.ProcessModel; ⟦EOL⟧
+// 해설 L3215: 지역 변수를 선언합니다: var recipeId = current?.RecipeId ?? _selectedRecipeId; / 변수의 초기값을 지정합니다: recipeId = current?.RecipeId ?? _selectedRecipeId
+L003215 |             var recipeId = current?.RecipeId ?? _selectedRecipeId; ⟦EOL⟧
+// 해설 L3216: 비동기 완료를 기다립니다: await _recipeManager.LoadRecipes(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: (await _recipeManager.LoadRecipes(token).ConfigureAwait(false)).SingleOrDefault(item => item.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.LoadRecipes(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.LoadRecipes(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperat
+L003216 |             var recipe = (await _recipeManager.LoadRecipes(token).ConfigureAwait(false)).SingleOrDefault(item => item.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) ?? throw new InvalidOperationException($"Review Recipe를 찾을 수 없습니다: {recipeId}"); ⟦EOL⟧
+// 해설 L3217: 조건에 따라 분기합니다: if (current is not null)
+L003217 |             if (current is not null) ⟦EOL⟧
+// 해설 L3218: 값을 대상에 대입합니다: recipe = recipe with { Parameters = current.Parameters.Select(pair => new ST_RECIPE_PARAMETER(pair.Key, pair.Value, "", "", pair.Value, Key: pair.Key)).ToArray() }
+L003218 |                 recipe = recipe with ⟦EOL⟧
+// 해설 L3219: 구문 블록 경계입니다 · 소속 CreateStageReviewInput.
+L003219 |                 { ⟦EOL⟧
+// 해설 L3220: 값을 대상에 대입합니다: Parameters = current.Parameters.Select(pair => new ST_RECIPE_PARAMETER(pair.Key, pair.Value, "", "", pair.Value, Key: pair.Key)).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: current.Parameters.Select(pair => new ST_RECIPE_PARAMETER(pair.Key, pair.Value, "", "", pair.Value, Key: pair.Key)).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: current.Parameters.Select(pair => new ST_RECIPE_PARAMETER(pair.Key, pair.Value, "", "", pair.Value, Key: pair.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_RECIPE_PARAMETER(pair.Key, pair.Value, "", "", pair
+L003220 |                     Parameters = current.Parameters.Select(pair => new ST_RECIPE_PARAMETER(pair.Key, pair.Value, "", "", pair.Value, Key: pair.Key)).ToArray() ⟦EOL⟧
+// 해설 L3221: 구문 블록 경계입니다 · 소속 CreateStageReviewInput.
+L003221 |                 }; ⟦EOL⟧
+// 해설 L3222: 지역 변수를 선언합니다: var glass = current?.GlassId; / 변수의 초기값을 지정합니다: glass = current?.GlassId
+L003222 |             var glass = current?.GlassId; ⟦EOL⟧
+// 해설 L3223: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(glass) / 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(glass))
+L003223 |             if (string.IsNullOrWhiteSpace(glass)) ⟦EOL⟧
+// 해설 L3224: 값을 대상에 대입합니다: glass = (await CreateStageProcessRequestCore(token).ConfigureAwait(false)).GlassId / 비동기 완료를 기다립니다: await CreateStageProcessRequestCore(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateStageProcessRequestCore(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateStageProcessRequestCore(token)
+L003224 |                 glass = (await CreateStageProcessRequestCore(token).ConfigureAwait(false)).GlassId; ⟦EOL⟧
+// 해설 L3225: 지역 변수를 선언합니다: var followUp = station.ZeroLine is { FollowUpRequested: true, Plan: not null }; / 변수의 초기값을 지정합니다: followUp = station.ZeroLine is { FollowUpRequested: true, Plan: not null }
+L003225 |             var followUp = station.ZeroLine is { FollowUpRequested: true, Plan: not null }; ⟦EOL⟧
+// 해설 L3226: 지역 변수를 선언합니다: Guid? zeroLineRunId = null; / 변수의 초기값을 지정합니다: zeroLineRunId = null
+L003226 |             Guid? zeroLineRunId = null; ⟦EOL⟧
+// 해설 L3227: 지역 변수를 선언합니다: DateTimeOffset? zeroLineSavedAt = null; / 변수의 초기값을 지정합니다: zeroLineSavedAt = null
+L003227 |             DateTimeOffset? zeroLineSavedAt = null; ⟦EOL⟧
+// 해설 L3228: 조건에 따라 분기합니다: if (followUp)
+L003228 |             if (followUp) ⟦EOL⟧
+// 해설 L3229: 구문 블록 경계입니다 · 소속 CreateStageReviewInput.
+L003229 |             { ⟦EOL⟧
+// 해설 L3230: 지역 변수를 선언합니다: var plan = station.ZeroLine!.Plan!; / 변수의 초기값을 지정합니다: plan = station.ZeroLine!.Plan!
+L003230 |                 var plan = station.ZeroLine!.Plan!; ⟦EOL⟧
+// 해설 L3231: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.RecipeId.Equals(recipe.Id, StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.GlassId.Equals(glass, StringComparison.Ordinal) / 조건에 따라 분기합니다: if (!plan.RecipeId.Equals(recipe.Id, StringComparison.OrdinalIgnoreCase) || !plan.GlassId.Equals(glass, StringComparison.Ordinal))
+L003231 |                 if (!plan.RecipeId.Equals(recipe.Id, StringComparison.OrdinalIgnoreCase) || !plan.GlassId.Equals(glass, StringComparison.Ordinal)) ⟦EOL⟧
+// 해설 L3232: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("0선 후속 검사 대상의 Glass/Recipe가 현재 Review와 다릅니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("0선 후속 검사 대상의 Glass/Recipe가 현재 Review와 다릅니다.");
+L003232 |                     throw new InvalidOperationException("0선 후속 검사 대상의 Glass/Recipe가 현재 Review와 다릅니다."); ⟦EOL⟧
+// 해설 L3233: 값을 대상에 대입합니다: _autoReviewZeroLineRunId = plan.RunId
+L003233 |                 _autoReviewZeroLineRunId = plan.RunId; ⟦EOL⟧
+// 해설 L3234: 값을 대상에 대입합니다: zeroLineRunId = plan.RunId
+L003234 |                 zeroLineRunId = plan.RunId; ⟦EOL⟧
+// 해설 L3235: 값을 대상에 대입합니다: zeroLineSavedAt = station.ZeroLine.ResultSavedAt ?? throw new InvalidOperationException("0선 후속 검사 대상의 최초 결과 저장 시각이 없습니다.")
+L003235 |                 zeroLineSavedAt = station.ZeroLine.ResultSavedAt ⟦EOL⟧
+// 해설 L3236: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("0선 후속 검사 대상의 최초 결과 저장 시각이 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("0선 후속 검사 대상의 최초 결과 저장 시각이 없습니다.")
+L003236 |                     ?? throw new InvalidOperationException("0선 후속 검사 대상의 최초 결과 저장 시각이 없습니다."); ⟦EOL⟧
+// 해설 L3237: 구문 블록 경계입니다 · 소속 CreateStageReviewInput.
+L003237 |             } ⟦EOL⟧
+// 해설 L3238: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(recipe, glass, options) { ZeroLineFollowUp = followUp, ZeroLineRunId = zeroLineRunId, ZeroLineSavedAt = zeroLineSavedAt } / 호출자에게 값 또는 제어를 반환합니다: return new(recipe, glass, options) { ZeroLineFollowUp = followUp, ZeroLineRunId = zeroLineRunId, ZeroLineSavedAt = zeroLineSavedAt };
+L003238 |             return new(recipe, glass, options) ⟦EOL⟧
+// 해설 L3239: 구문 블록 경계입니다 · 소속 CreateStageReviewInput.
+L003239 |             { ⟦EOL⟧
+// 해설 L3240: 값을 대상에 대입합니다: ZeroLineFollowUp = followUp
+L003240 |                 ZeroLineFollowUp = followUp, ⟦EOL⟧
+// 해설 L3241: 값을 대상에 대입합니다: ZeroLineRunId = zeroLineRunId
+L003241 |                 ZeroLineRunId = zeroLineRunId, ⟦EOL⟧
+// 해설 L3242: 값을 대상에 대입합니다: ZeroLineSavedAt = zeroLineSavedAt
+L003242 |                 ZeroLineSavedAt = zeroLineSavedAt ⟦EOL⟧
+// 해설 L3243: 구문 블록 경계입니다 · 소속 CreateStageReviewInput.
+L003243 |             }; ⟦EOL⟧
+// 해설 L3244: 구문 블록 경계입니다 · 소속 CreateStageReviewInput.
+L003244 |         } ⟦EOL⟧
+L003245 |  ⟦EOL⟧
+// 해설 L3246: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_DISTORTION_ACTIONS Drilling.UI.CRootView.CreateAutoDistortionActions()
+L003246 |         private ST_STAGE_DISTORTION_ACTIONS CreateAutoDistortionActions() ⟦EOL⟧
+// 해설 L3247: 구문 블록 경계입니다 · 소속 CreateAutoDistortionActions.
+L003247 |         { ⟦EOL⟧
+// 해설 L3248: 값을 대상에 대입합니다: _autoDistortion = new(_interfaceManager, _manager.Setting(), _recipeManager, new Drilling.File.Correction.CAlignOffsetLogFile(_manager.ConfigRoot), CreateStageProcessRequestCore, text => _manager.Log().WriteSequence("INFO", "DISTO / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(_interfaceManager, _manager.Setting(), _recipeManager, new Drilling.File.Correction.CAlignOffsetLogFile(_manager.ConfigRoot), CreateStageProcessRequestCore, text => _manager.Log().WriteSequence("INFO", "DISTORTION", … / 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.Settin
+L003248 |             _autoDistortion = new(_interfaceManager, _manager.Setting(), _recipeManager, ⟦EOL⟧
+// 해설 L3249: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Drilling.File.Correction.CAlignOffsetLogFile(_manager.ConfigRoot)
+L003249 |                 new Drilling.File.Correction.CAlignOffsetLogFile(_manager.ConfigRoot), CreateStageProcessRequestCore, ⟦EOL⟧
+// 해설 L3250: 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.Log().WriteSequence("INFO", "DISTORTION", text, $"Cycle={_stationManager.StageRequests.LogCycleId}; Glass={_autoDistortion?.GlassId}; Recipe={_selectedRecipeId}") / 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.Log()
+L003250 |                 text => _manager.Log().WriteSequence("INFO", "DISTORTION", text, ⟦EOL⟧
+// 해설 L3251: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_DISTORTION_ACTIONS Drilling.UI.CRootView.CreateAutoDistortionActions()
+L003251 |                     $"Cycle={_stationManager.StageRequests.LogCycleId}; Glass={_autoDistortion?.GlassId}; Recipe={_selectedRecipeId}")); ⟦EOL⟧
+// 해설 L3252: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(_autoDistortion.Prepare, _autoDistortion.LoadResults, _autoDistortion.Calculate, _autoDistortion.Save) { GlassId = () => _autoDistortion.GlassId, Snapshot = () => _autoDistortion.Snapshot } / 호출자에게 값 또는 제어를 반환합니다: return new(_autoDistortion.Prepare, _autoDistortion.LoadResults, _autoDistortion.Calculate, _autoDistortion.Save) { GlassId = () => _autoDistortion.GlassId, Snapshot = () => _autoDistortion.Snapshot };
+L003252 |             return new(_autoDistortion.Prepare, _autoDistortion.LoadResults, _autoDistortion.Calculate, _autoDistortion.Save) ⟦EOL⟧
+// 해설 L3253: 값을 대상에 대입합니다: GlassId = () => _autoDistortion.GlassId / 값을 대상에 대입합니다: Snapshot = () => _autoDistortion.Snapshot
+L003253 |             { GlassId = () => _autoDistortion.GlassId, Snapshot = () => _autoDistortion.Snapshot }; ⟦EOL⟧
+// 해설 L3254: 구문 블록 경계입니다 · 소속 CreateAutoDistortionActions.
+L003254 |         } ⟦EOL⟧
+L003255 |  ⟦EOL⟧
+// 해설 L3256: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003256 |         // Consume only for DoReady/Process preparation, never for a previous Glass's Review. ⟦EOL⟧
+// 해설 L3257: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Station.ST_STAGE_PROCESS_REQUEST> Drilling.UI.CRootView.CreateStageProcessRequest(System.Threading.CancellationToken)
+L003257 |         private async Task<ST_STAGE_PROCESS_REQUEST> CreateStageProcessRequest(CancellationToken token) ⟦EOL⟧
+// 해설 L3258: 구문 블록 경계입니다 · 소속 CreateStageProcessRequest.
+L003258 |         { ⟦EOL⟧
+// 해설 L3259: 함수·델리게이트 또는 객체 생성자를 호출합니다: .TakePreparedRequest(_selectedRecipeId) / 지역 변수를 선언합니다: var prepared = _autoDistortion?.TakePreparedRequest(_selectedRecipeId); / 변수의 초기값을 지정합니다: prepared = _autoDistortion?.TakePreparedRequest(_selectedRecipeId)
+L003259 |             var prepared = _autoDistortion?.TakePreparedRequest(_selectedRecipeId); ⟦EOL⟧
+// 해설 L3260: 비동기 완료를 기다립니다: await CreateStageProcessRequestCore(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateStageProcessRequestCore(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateStageProcessRequestCore(token) / 조건에 따라 분기합니다: if (prepared is null) / 호출자에게 값 또는 제어를 반환합니다: return await CreateStageProcessRequestCore(token).ConfigureAwait(false);
+L003260 |             if (prepared is null) return await CreateStageProcessRequestCore(token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L3261: 비동기 완료를 기다립니다: await _recipeManager.LoadRecipes(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: (await _recipeManager.LoadRecipes(token).ConfigureAwait(false)).Single(item => item.Id.Equals(prepared.RecipeId, StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.LoadRecipes(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.LoadRecipes(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Id.Equals(prepared.RecipeId, StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var recipe = (await _
+L003261 |             var recipe = (await _recipeManager.LoadRecipes(token).ConfigureAwait(false)).Single(item => item.Id.Equals(prepared.RecipeId, StringComparison.OrdinalIgnoreCase)); ⟦EOL⟧
+// 해설 L3262: 값을 대상에 대입합니다: Parameters = CreateProcessParameters(recipe, prepared.GlassId, prepared.LotId, 0, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateProcessParameters(recipe, prepared.GlassId, prepared.LotId, 0, 0) / 호출자에게 값 또는 제어를 반환합니다: return prepared with { Parameters = CreateProcessParameters(recipe, prepared.GlassId, prepared.LotId, 0, 0) };
+L003262 |             return prepared with { Parameters = CreateProcessParameters(recipe, prepared.GlassId, prepared.LotId, 0, 0) }; ⟦EOL⟧
+// 해설 L3263: 구문 블록 경계입니다 · 소속 CreateStageProcessRequest.
+L003263 |         } ⟦EOL⟧
+L003264 |  ⟦EOL⟧
+// 해설 L3265: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003265 |         // Capture identity/conditions only. No UI operation or direct device read. ⟦EOL⟧
+// 해설 L3266: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Station.ST_STAGE_PROCESS_REQUEST> Drilling.UI.CRootView.CreateStageProcessRequestCore(System.Threading.CancellationToken)
+L003266 |         private async Task<ST_STAGE_PROCESS_REQUEST> CreateStageProcessRequestCore(CancellationToken token) ⟦EOL⟧
+// 해설 L3267: 구문 블록 경계입니다 · 소속 CreateStageProcessRequestCore.
+L003267 |         { ⟦EOL⟧
+// 해설 L3268: 지역 변수를 선언합니다: var recipeId = _selectedRecipeId; / 변수의 초기값을 지정합니다: recipeId = _selectedRecipeId
+L003268 |             var recipeId = _selectedRecipeId; ⟦EOL⟧
+// 해설 L3269: 비동기 완료를 기다립니다: await _recipeManager.LoadRecipes(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.LoadRecipes(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.LoadRecipes(token) / 지역 변수를 선언합니다: var recipes = await _recipeManager.LoadRecipes(token).ConfigureAwait(false); / 변수의 초기값을 지정합니다: recipes = await _recipeManager.LoadRecipes(token).ConfigureAwait(false)
+L003269 |             var recipes = await _recipeManager.LoadRecipes(token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L3270: 함수·델리게이트 또는 객체 생성자를 호출합니다: recipes.SingleOrDefault(value => value.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Selected recipe does not exist: {recipeId}.") / 지역 변수를 선언합니다: var recipe = recipes.SingleOrDefault(value => value.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) ?? throw new InvalidOperationException($"Selected recipe does not exist: {recipeId}."); / 예외를
+L003270 |             var recipe = recipes.SingleOrDefault(value => value.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) ?? throw new InvalidOperationException($"Selected recipe does not exist: {recipeId}."); ⟦EOL⟧
+// 해설 L3271: 지역 변수를 선언합니다: var now = DateTime.Now; / 변수의 초기값을 지정합니다: now = DateTime.Now
+L003271 |             var now = DateTime.Now; ⟦EOL⟧
+// 해설 L3272: 지역 변수를 선언합니다: var product = _productManager.Current; / 변수의 초기값을 지정합니다: product = _productManager.Current
+L003272 |             var product = _productManager.Current; ⟦EOL⟧
+// 해설 L3273: 조건에 따라 분기합니다: if (product?.State == EN_PRODUCT_STATE.Completed)
+L003273 |             if (product?.State == EN_PRODUCT_STATE.Completed) ⟦EOL⟧
+// 해설 L3274: 값을 대상에 대입합니다: product = null
+L003274 |                 product = null; ⟦EOL⟧
+// 해설 L3275: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(product?.GlassId) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(product?.GlassId) ? $"{(IsSimulationEnvironment ? "SIM" : "DUMMY")}_{now:yyyyMMdd_HHmmssfff}" : product.GlassId / 조건에 따라 결과식을 선택합니다: IsSimulationEnvironment ? "SIM" : "DUMMY" / 지역 변수를 선언합니다: var glassId = string.IsNullOrWhiteSpace(product?.GlassId) ? $"{(IsSimulationEnvironment ? "SIM" : "DUMMY")}_{now:yyyyMMdd_HHmmssfff}" : product.GlassId; / 변수의 초기값을 지정합니다: glassId = string.IsNullOrWhiteSpace(product?.GlassId) ? $"{(
+L003275 |             var glassId = string.IsNullOrWhiteSpace(product?.GlassId) ? $"{(IsSimulationEnvironment ? "SIM" : "DUMMY")}_{now:yyyyMMdd_HHmmssfff}" : product.GlassId; ⟦EOL⟧
+// 해설 L3276: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Trim() / 지역 변수를 선언합니다: var lotId = product?.LotId?.Trim() ?? ""; / 변수의 초기값을 지정합니다: lotId = product?.LotId?.Trim() ?? ""
+L003276 |             var lotId = product?.LotId?.Trim() ?? ""; ⟦EOL⟧
+// 해설 L3277: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateProcessParameters(recipe, glassId, lotId, 0, 0) / 지역 변수를 선언합니다: var parameters = CreateProcessParameters(recipe, glassId, lotId, 0, 0); / 변수의 초기값을 지정합니다: parameters = CreateProcessParameters(recipe, glassId, lotId, 0, 0)
+L003277 |             var parameters = CreateProcessParameters(recipe, glassId, lotId, 0, 0); ⟦EOL⟧
+// 해설 L3278: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003278 |             // TODO: replace the existing local product identity fallback when Stage Glass/Lot mapping is agreed. ⟦EOL⟧
+// 해설 L3279: 함수·델리게이트 또는 객체 생성자를 호출합니다: new($"AUTO-{now:yyyyMMddHHmmssfff}-{Guid.NewGuid():N}", recipe.Id, glassId, lotId, parameters) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid() / 호출자에게 값 또는 제어를 반환합니다: return new($"AUTO-{now:yyyyMMddHHmmssfff}-{Guid.NewGuid():N}", recipe.Id, glassId, lotId, parameters);
+L003279 |             return new($"AUTO-{now:yyyyMMddHHmmssfff}-{Guid.NewGuid():N}", recipe.Id, glassId, lotId, parameters); ⟦EOL⟧
+// 해설 L3280: 구문 블록 경계입니다 · 소속 CreateStageProcessRequestCore.
+L003280 |         } ⟦EOL⟧
+// 해설 L3281: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endregion
+L003281 | #endregion ⟦EOL⟧
+L003282 |  ⟦EOL⟧
+// 해설 L3283: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #region StageSimulation
+L003283 | #region StageSimulation ⟦EOL⟧
+// 해설 L3284: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.CButtonCommand Drilling.UI.CRootView.OpenMelsecStageSimulationCommand
+L003284 |         public CButtonCommand OpenMelsecStageSimulationCommand { get; } ⟦EOL⟧
+L003285 |  ⟦EOL⟧
+// 해설 L3286: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.RefreshMelsecSimulatorVisibility()
+L003286 |         private void RefreshMelsecSimulatorVisibility() ⟦EOL⟧
+// 해설 L3287: 구문 블록 경계입니다 · 소속 RefreshMelsecSimulatorVisibility.
+L003287 |         { ⟦EOL⟧
+// 해설 L3288: 지역 변수를 선언합니다: var value = MelsecSimulatorVisibility; / 변수의 초기값을 지정합니다: value = MelsecSimulatorVisibility
+L003288 |             var value = MelsecSimulatorVisibility; ⟦EOL⟧
+// 해설 L3289: 조건에 따라 분기합니다: if (_lastSimulatorVisibility == value)
+L003289 |             if (_lastSimulatorVisibility == value) ⟦EOL⟧
+// 해설 L3290: 호출자에게 값 또는 제어를 반환합니다: return;
+L003290 |                 return; ⟦EOL⟧
+// 해설 L3291: 값을 대상에 대입합니다: _lastSimulatorVisibility = value
+L003291 |             _lastSimulatorVisibility = value; ⟦EOL⟧
+// 해설 L3292: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, EventArgs.Empty)
+L003292 |             MelsecSimulatorVisibilityChanged?.Invoke(this, EventArgs.Empty); ⟦EOL⟧
+// 해설 L3293: 구문 블록 경계입니다 · 소속 RefreshMelsecSimulatorVisibility.
+L003293 |         } ⟦EOL⟧
+L003294 |  ⟦EOL⟧
+// 해설 L3295: 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE.Melsec).Any(device => device.IsSimulation) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE.Melsec) / 조건에 따라 결과식을 선택합니다: _interfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE.Melsec).Any(device => device.IsSimulation) ? Visibility.Visible : Visibility.Collapsed
+L003295 |         public Visibility MelsecSimulatorVisibility => _interfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE.Melsec).Any(device => device.IsSimulation) ? Visibility.Visible : Visibility.Collapsed; ⟦EOL⟧
+L003296 |  ⟦EOL⟧
+// 해설 L3297: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.OpenMelsecStageSimulation()
+L003297 |         private void OpenMelsecStageSimulation() ⟦EOL⟧
+// 해설 L3298: 구문 블록 경계입니다 · 소속 OpenMelsecStageSimulation.
+L003298 |         { ⟦EOL⟧
+// 해설 L3299: 조건에 따라 분기합니다: if (MelsecSimulatorVisibility != Visibility.Visible)
+L003299 |             if (MelsecSimulatorVisibility != Visibility.Visible) ⟦EOL⟧
+// 해설 L3300: 호출자에게 값 또는 제어를 반환합니다: return;
+L003300 |                 return; ⟦EOL⟧
+// 해설 L3301: 조건에 따라 분기합니다: if (_stageSimulationDialog is not null)
+L003301 |             if (_stageSimulationDialog is not null) ⟦EOL⟧
+// 해설 L3302: 구문 블록 경계입니다 · 소속 OpenMelsecStageSimulation.
+L003302 |             { ⟦EOL⟧
+// 해설 L3303: 조건에 따라 분기합니다: if (_stageSimulationDialog.WindowState == WindowState.Minimized)
+L003303 |                 if (_stageSimulationDialog.WindowState == WindowState.Minimized) ⟦EOL⟧
+// 해설 L3304: 값을 대상에 대입합니다: _stageSimulationDialog.WindowState = WindowState.Normal
+L003304 |                     _stageSimulationDialog.WindowState = WindowState.Normal; ⟦EOL⟧
+// 해설 L3305: 함수·델리게이트 또는 객체 생성자를 호출합니다: _stageSimulationDialog.Activate()
+L003305 |                 _stageSimulationDialog.Activate(); ⟦EOL⟧
+// 해설 L3306: 호출자에게 값 또는 제어를 반환합니다: return;
+L003306 |                 return; ⟦EOL⟧
+// 해설 L3307: 구문 블록 경계입니다 · 소속 OpenMelsecStageSimulation.
 L003307 |             } ⟦EOL⟧
-// 해설 L3308: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(recipe, glass, options) { ZeroLineFollowUp = followUp, ZeroLineRunId = zeroLineRunId, ZeroLineSavedAt = zeroLineSavedAt } / 호출자에게 값 또는 제어를 반환합니다: return new(recipe, glass, options) { ZeroLineFollowUp = followUp, ZeroLineRunId = zeroLineRunId, ZeroLineSavedAt = zeroLineSavedAt };
-L003308 |             return new(recipe, glass, options) ⟦EOL⟧
-// 해설 L3309: 구문 블록 경계입니다 · 소속 CreateStageReviewInput.
-L003309 |             { ⟦EOL⟧
-// 해설 L3310: 값을 대상에 대입합니다: ZeroLineFollowUp = followUp
-L003310 |                 ZeroLineFollowUp = followUp, ⟦EOL⟧
-// 해설 L3311: 값을 대상에 대입합니다: ZeroLineRunId = zeroLineRunId
-L003311 |                 ZeroLineRunId = zeroLineRunId, ⟦EOL⟧
-// 해설 L3312: 값을 대상에 대입합니다: ZeroLineSavedAt = zeroLineSavedAt
-L003312 |                 ZeroLineSavedAt = zeroLineSavedAt ⟦EOL⟧
-// 해설 L3313: 구문 블록 경계입니다 · 소속 CreateStageReviewInput.
-L003313 |             }; ⟦EOL⟧
-// 해설 L3314: 구문 블록 경계입니다 · 소속 CreateStageReviewInput.
-L003314 |         } ⟦EOL⟧
-L003315 |  ⟦EOL⟧
-// 해설 L3316: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_DISTORTION_ACTIONS Drilling.UI.CRootView.CreateAutoDistortionActions()
-L003316 |         private ST_STAGE_DISTORTION_ACTIONS CreateAutoDistortionActions() ⟦EOL⟧
-// 해설 L3317: 구문 블록 경계입니다 · 소속 CreateAutoDistortionActions.
-L003317 |         { ⟦EOL⟧
-// 해설 L3318: 값을 대상에 대입합니다: _autoDistortion = new(_interfaceManager, _manager.Setting(), _recipeManager, new Drilling.File.Correction.CAlignOffsetLogFile(_manager.ConfigRoot), CreateStageProcessRequestCore, text => _manager.Log().WriteSequence("INFO", "DISTO / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(_interfaceManager, _manager.Setting(), _recipeManager, new Drilling.File.Correction.CAlignOffsetLogFile(_manager.ConfigRoot), CreateStageProcessRequestCore, text => _manager.Log().WriteSequence("INFO", "DISTORTION", … / 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.Settin
-L003318 |             _autoDistortion = new(_interfaceManager, _manager.Setting(), _recipeManager, ⟦EOL⟧
-// 해설 L3319: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Drilling.File.Correction.CAlignOffsetLogFile(_manager.ConfigRoot)
-L003319 |                 new Drilling.File.Correction.CAlignOffsetLogFile(_manager.ConfigRoot), CreateStageProcessRequestCore, ⟦EOL⟧
-// 해설 L3320: 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.Log().WriteSequence("INFO", "DISTORTION", text, $"Cycle={_stationManager.StageRequests.LogCycleId}; Glass={_autoDistortion?.GlassId}; Recipe={_selectedRecipeId}") / 함수·델리게이트 또는 객체 생성자를 호출합니다: _manager.Log()
-L003320 |                 text => _manager.Log().WriteSequence("INFO", "DISTORTION", text, ⟦EOL⟧
-// 해설 L3321: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.ST_STAGE_DISTORTION_ACTIONS Drilling.UI.CRootView.CreateAutoDistortionActions()
-L003321 |                     $"Cycle={_stationManager.StageRequests.LogCycleId}; Glass={_autoDistortion?.GlassId}; Recipe={_selectedRecipeId}")); ⟦EOL⟧
-// 해설 L3322: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(_autoDistortion.Prepare, _autoDistortion.LoadResults, _autoDistortion.Calculate, _autoDistortion.Save) { GlassId = () => _autoDistortion.GlassId, Snapshot = () => _autoDistortion.Snapshot } / 호출자에게 값 또는 제어를 반환합니다: return new(_autoDistortion.Prepare, _autoDistortion.LoadResults, _autoDistortion.Calculate, _autoDistortion.Save) { GlassId = () => _autoDistortion.GlassId, Snapshot = () => _autoDistortion.Snapshot };
-L003322 |             return new(_autoDistortion.Prepare, _autoDistortion.LoadResults, _autoDistortion.Calculate, _autoDistortion.Save) ⟦EOL⟧
-// 해설 L3323: 값을 대상에 대입합니다: GlassId = () => _autoDistortion.GlassId / 값을 대상에 대입합니다: Snapshot = () => _autoDistortion.Snapshot
-L003323 |             { GlassId = () => _autoDistortion.GlassId, Snapshot = () => _autoDistortion.Snapshot }; ⟦EOL⟧
-// 해설 L3324: 구문 블록 경계입니다 · 소속 CreateAutoDistortionActions.
-L003324 |         } ⟦EOL⟧
-L003325 |  ⟦EOL⟧
-// 해설 L3326: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003326 |         // Consume only for DoReady/Process preparation, never for a previous Glass's Review. ⟦EOL⟧
-// 해설 L3327: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Station.ST_STAGE_PROCESS_REQUEST> Drilling.UI.CRootView.CreateStageProcessRequest(System.Threading.CancellationToken)
-L003327 |         private async Task<ST_STAGE_PROCESS_REQUEST> CreateStageProcessRequest(CancellationToken token) ⟦EOL⟧
-// 해설 L3328: 구문 블록 경계입니다 · 소속 CreateStageProcessRequest.
-L003328 |         { ⟦EOL⟧
-// 해설 L3329: 함수·델리게이트 또는 객체 생성자를 호출합니다: .TakePreparedRequest(_selectedRecipeId) / 지역 변수를 선언합니다: var prepared = _autoDistortion?.TakePreparedRequest(_selectedRecipeId); / 변수의 초기값을 지정합니다: prepared = _autoDistortion?.TakePreparedRequest(_selectedRecipeId)
-L003329 |             var prepared = _autoDistortion?.TakePreparedRequest(_selectedRecipeId); ⟦EOL⟧
-// 해설 L3330: 비동기 완료를 기다립니다: await CreateStageProcessRequestCore(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateStageProcessRequestCore(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateStageProcessRequestCore(token) / 조건에 따라 분기합니다: if (prepared is null) / 호출자에게 값 또는 제어를 반환합니다: return await CreateStageProcessRequestCore(token).ConfigureAwait(false);
-L003330 |             if (prepared is null) return await CreateStageProcessRequestCore(token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L3331: 비동기 완료를 기다립니다: await _recipeManager.LoadRecipes(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: (await _recipeManager.LoadRecipes(token).ConfigureAwait(false)).Single(item => item.Id.Equals(prepared.RecipeId, StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.LoadRecipes(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.LoadRecipes(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Id.Equals(prepared.RecipeId, StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var recipe = (await _
-L003331 |             var recipe = (await _recipeManager.LoadRecipes(token).ConfigureAwait(false)).Single(item => item.Id.Equals(prepared.RecipeId, StringComparison.OrdinalIgnoreCase)); ⟦EOL⟧
-// 해설 L3332: 값을 대상에 대입합니다: Parameters = CreateProcessParameters(recipe, prepared.GlassId, prepared.LotId, 0, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateProcessParameters(recipe, prepared.GlassId, prepared.LotId, 0, 0) / 호출자에게 값 또는 제어를 반환합니다: return prepared with { Parameters = CreateProcessParameters(recipe, prepared.GlassId, prepared.LotId, 0, 0) };
-L003332 |             return prepared with { Parameters = CreateProcessParameters(recipe, prepared.GlassId, prepared.LotId, 0, 0) }; ⟦EOL⟧
-// 해설 L3333: 구문 블록 경계입니다 · 소속 CreateStageProcessRequest.
-L003333 |         } ⟦EOL⟧
-L003334 |  ⟦EOL⟧
-// 해설 L3335: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003335 |         // Capture identity/conditions only. No UI operation or direct device read. ⟦EOL⟧
-// 해설 L3336: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Station.ST_STAGE_PROCESS_REQUEST> Drilling.UI.CRootView.CreateStageProcessRequestCore(System.Threading.CancellationToken)
-L003336 |         private async Task<ST_STAGE_PROCESS_REQUEST> CreateStageProcessRequestCore(CancellationToken token) ⟦EOL⟧
-// 해설 L3337: 구문 블록 경계입니다 · 소속 CreateStageProcessRequestCore.
-L003337 |         { ⟦EOL⟧
-// 해설 L3338: 지역 변수를 선언합니다: var recipeId = _selectedRecipeId; / 변수의 초기값을 지정합니다: recipeId = _selectedRecipeId
-L003338 |             var recipeId = _selectedRecipeId; ⟦EOL⟧
-// 해설 L3339: 비동기 완료를 기다립니다: await _recipeManager.LoadRecipes(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.LoadRecipes(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.LoadRecipes(token) / 지역 변수를 선언합니다: var recipes = await _recipeManager.LoadRecipes(token).ConfigureAwait(false); / 변수의 초기값을 지정합니다: recipes = await _recipeManager.LoadRecipes(token).ConfigureAwait(false)
-L003339 |             var recipes = await _recipeManager.LoadRecipes(token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L3340: 함수·델리게이트 또는 객체 생성자를 호출합니다: recipes.SingleOrDefault(value => value.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Selected recipe does not exist: {recipeId}.") / 지역 변수를 선언합니다: var recipe = recipes.SingleOrDefault(value => value.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) ?? throw new InvalidOperationException($"Selected recipe does not exist: {recipeId}."); / 예외를
-L003340 |             var recipe = recipes.SingleOrDefault(value => value.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) ?? throw new InvalidOperationException($"Selected recipe does not exist: {recipeId}."); ⟦EOL⟧
-// 해설 L3341: 지역 변수를 선언합니다: var now = DateTime.Now; / 변수의 초기값을 지정합니다: now = DateTime.Now
-L003341 |             var now = DateTime.Now; ⟦EOL⟧
-// 해설 L3342: 지역 변수를 선언합니다: var product = _productManager.Current; / 변수의 초기값을 지정합니다: product = _productManager.Current
-L003342 |             var product = _productManager.Current; ⟦EOL⟧
-// 해설 L3343: 조건에 따라 분기합니다: if (product?.State == EN_PRODUCT_STATE.Completed)
-L003343 |             if (product?.State == EN_PRODUCT_STATE.Completed) ⟦EOL⟧
-// 해설 L3344: 값을 대상에 대입합니다: product = null
-L003344 |                 product = null; ⟦EOL⟧
-// 해설 L3345: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(product?.GlassId) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(product?.GlassId) ? $"{(IsSimulationEnvironment ? "SIM" : "DUMMY")}_{now:yyyyMMdd_HHmmssfff}" : product.GlassId / 조건에 따라 결과식을 선택합니다: IsSimulationEnvironment ? "SIM" : "DUMMY" / 지역 변수를 선언합니다: var glassId = string.IsNullOrWhiteSpace(product?.GlassId) ? $"{(IsSimulationEnvironment ? "SIM" : "DUMMY")}_{now:yyyyMMdd_HHmmssfff}" : product.GlassId; / 변수의 초기값을 지정합니다: glassId = string.IsNullOrWhiteSpace(product?.GlassId) ? $"{(
-L003345 |             var glassId = string.IsNullOrWhiteSpace(product?.GlassId) ? $"{(IsSimulationEnvironment ? "SIM" : "DUMMY")}_{now:yyyyMMdd_HHmmssfff}" : product.GlassId; ⟦EOL⟧
-// 해설 L3346: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Trim() / 지역 변수를 선언합니다: var lotId = product?.LotId?.Trim() ?? ""; / 변수의 초기값을 지정합니다: lotId = product?.LotId?.Trim() ?? ""
-L003346 |             var lotId = product?.LotId?.Trim() ?? ""; ⟦EOL⟧
-// 해설 L3347: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateProcessParameters(recipe, glassId, lotId, 0, 0) / 지역 변수를 선언합니다: var parameters = CreateProcessParameters(recipe, glassId, lotId, 0, 0); / 변수의 초기값을 지정합니다: parameters = CreateProcessParameters(recipe, glassId, lotId, 0, 0)
-L003347 |             var parameters = CreateProcessParameters(recipe, glassId, lotId, 0, 0); ⟦EOL⟧
-// 해설 L3348: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003348 |             // TODO: replace the existing local product identity fallback when Stage Glass/Lot mapping is agreed. ⟦EOL⟧
-// 해설 L3349: 함수·델리게이트 또는 객체 생성자를 호출합니다: new($"AUTO-{now:yyyyMMddHHmmssfff}-{Guid.NewGuid():N}", recipe.Id, glassId, lotId, parameters) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid() / 호출자에게 값 또는 제어를 반환합니다: return new($"AUTO-{now:yyyyMMddHHmmssfff}-{Guid.NewGuid():N}", recipe.Id, glassId, lotId, parameters);
-L003349 |             return new($"AUTO-{now:yyyyMMddHHmmssfff}-{Guid.NewGuid():N}", recipe.Id, glassId, lotId, parameters); ⟦EOL⟧
-// 해설 L3350: 구문 블록 경계입니다 · 소속 CreateStageProcessRequestCore.
-L003350 |         } ⟦EOL⟧
-// 해설 L3351: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endregion
-L003351 | #endregion ⟦EOL⟧
-L003352 |  ⟦EOL⟧
-// 해설 L3353: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #region StageSimulation
-L003353 | #region StageSimulation ⟦EOL⟧
-// 해설 L3354: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.CButtonCommand Drilling.UI.CRootView.OpenMelsecStageSimulationCommand
-L003354 |         public CButtonCommand OpenMelsecStageSimulationCommand { get; } ⟦EOL⟧
-L003355 |  ⟦EOL⟧
-// 해설 L3356: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.RefreshMelsecSimulatorVisibility()
-L003356 |         private void RefreshMelsecSimulatorVisibility() ⟦EOL⟧
-// 해설 L3357: 구문 블록 경계입니다 · 소속 RefreshMelsecSimulatorVisibility.
-L003357 |         { ⟦EOL⟧
-// 해설 L3358: 지역 변수를 선언합니다: var value = MelsecSimulatorVisibility; / 변수의 초기값을 지정합니다: value = MelsecSimulatorVisibility
-L003358 |             var value = MelsecSimulatorVisibility; ⟦EOL⟧
-// 해설 L3359: 조건에 따라 분기합니다: if (_lastSimulatorVisibility == value)
-L003359 |             if (_lastSimulatorVisibility == value) ⟦EOL⟧
-// 해설 L3360: 호출자에게 값 또는 제어를 반환합니다: return;
-L003360 |                 return; ⟦EOL⟧
-// 해설 L3361: 값을 대상에 대입합니다: _lastSimulatorVisibility = value
-L003361 |             _lastSimulatorVisibility = value; ⟦EOL⟧
-// 해설 L3362: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, EventArgs.Empty)
-L003362 |             MelsecSimulatorVisibilityChanged?.Invoke(this, EventArgs.Empty); ⟦EOL⟧
-// 해설 L3363: 구문 블록 경계입니다 · 소속 RefreshMelsecSimulatorVisibility.
-L003363 |         } ⟦EOL⟧
-L003364 |  ⟦EOL⟧
-// 해설 L3365: 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE.Melsec).Any(device => device.IsSimulation) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE.Melsec) / 조건에 따라 결과식을 선택합니다: _interfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE.Melsec).Any(device => device.IsSimulation) ? Visibility.Visible : Visibility.Collapsed
-L003365 |         public Visibility MelsecSimulatorVisibility => _interfaceManager.GetInterfaceCommunicationList(Drilling.Common.Interface.EN_EQP_MODULE.Melsec).Any(device => device.IsSimulation) ? Visibility.Visible : Visibility.Collapsed; ⟦EOL⟧
-L003366 |  ⟦EOL⟧
-// 해설 L3367: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.CRootView.OpenMelsecStageSimulation()
-L003367 |         private void OpenMelsecStageSimulation() ⟦EOL⟧
-// 해설 L3368: 구문 블록 경계입니다 · 소속 OpenMelsecStageSimulation.
-L003368 |         { ⟦EOL⟧
-// 해설 L3369: 조건에 따라 분기합니다: if (MelsecSimulatorVisibility != Visibility.Visible)
-L003369 |             if (MelsecSimulatorVisibility != Visibility.Visible) ⟦EOL⟧
-// 해설 L3370: 호출자에게 값 또는 제어를 반환합니다: return;
-L003370 |                 return; ⟦EOL⟧
-// 해설 L3371: 조건에 따라 분기합니다: if (_stageSimulationDialog is not null)
-L003371 |             if (_stageSimulationDialog is not null) ⟦EOL⟧
-// 해설 L3372: 구문 블록 경계입니다 · 소속 OpenMelsecStageSimulation.
-L003372 |             { ⟦EOL⟧
-// 해설 L3373: 조건에 따라 분기합니다: if (_stageSimulationDialog.WindowState == WindowState.Minimized)
-L003373 |                 if (_stageSimulationDialog.WindowState == WindowState.Minimized) ⟦EOL⟧
-// 해설 L3374: 값을 대상에 대입합니다: _stageSimulationDialog.WindowState = WindowState.Normal
-L003374 |                     _stageSimulationDialog.WindowState = WindowState.Normal; ⟦EOL⟧
-// 해설 L3375: 함수·델리게이트 또는 객체 생성자를 호출합니다: _stageSimulationDialog.Activate()
-L003375 |                 _stageSimulationDialog.Activate(); ⟦EOL⟧
-// 해설 L3376: 호출자에게 값 또는 제어를 반환합니다: return;
-L003376 |                 return; ⟦EOL⟧
-// 해설 L3377: 구문 블록 경계입니다 · 소속 OpenMelsecStageSimulation.
-L003377 |             } ⟦EOL⟧
-L003378 |  ⟦EOL⟧
-// 해설 L3379: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CMelsecStageSimulationDialog(_interfaceManager, token => _recipeManager.RefreshRecipe(_selectedRecipeId, token)) { Owner = Application.Current?.MainWindow } / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.RefreshRecipe(_selectedRecipeId, token) / 지역 변수를 선언합니다: var dialog = new CMelsecStageSimulationDialog(_interfaceManager, token => _recipeManager.RefreshRecipe(_selectedRecipeId, token)) { Owner = Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CMelsecStageSimulationDialog(_interfaceManager
-L003379 |             var dialog = new CMelsecStageSimulationDialog(_interfaceManager, token => _recipeManager.RefreshRecipe(_selectedRecipeId, token)) ⟦EOL⟧
-// 해설 L3380: 구문 블록 경계입니다 · 소속 OpenMelsecStageSimulation.
-L003380 |             { ⟦EOL⟧
-// 해설 L3381: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
-L003381 |                 Owner = Application.Current?.MainWindow ⟦EOL⟧
-// 해설 L3382: 구문 블록 경계입니다 · 소속 OpenMelsecStageSimulation.
-L003382 |             }; ⟦EOL⟧
-// 해설 L3383: 값을 대상에 대입합니다: _stageSimulationDialog = dialog
-L003383 |             _stageSimulationDialog = dialog; ⟦EOL⟧
-// 해설 L3384: 값을 대상에 대입합니다: _stageSimulationDialog = null / 복합 대입 또는 이벤트 구독/해지 표현입니다: dialog.Closed += (_, _) => _stageSimulationDialog = null
-L003384 |             dialog.Closed += (_, _) => _stageSimulationDialog = null; ⟦EOL⟧
-// 해설 L3385: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.Show()
-L003385 |             dialog.Show(); // Keep MAIN and AUTO controls usable while injecting Stage inputs. ⟦EOL⟧
-// 해설 L3386: 구문 블록 경계입니다 · 소속 OpenMelsecStageSimulation.
-L003386 |         } ⟦EOL⟧
-// 해설 L3387: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endregion
-L003387 | #endregion ⟦EOL⟧
-// 해설 L3388: 구문 블록 경계입니다.
-L003388 |     } ⟦EOL⟧
-L003389 |  ⟦EOL⟧
-// 해설 L3390: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L003390 |     // OccurrenceVersion changes only on a new insertion, including recurrence after RESET. ⟦EOL⟧
-// 해설 L3391: 타입의 구조/상속 선언입니다: public sealed class CAlarmNavigationTracker
-L003391 |     public sealed class CAlarmNavigationTracker ⟦EOL⟧
-// 해설 L3392: 구문 블록 경계입니다.
-L003392 |     { ⟦EOL⟧
-// 해설 L3393: 선언·서명/매개변수·접근 조건입니다 · long Drilling.UI.CAlarmNavigationTracker._handledOccurrence
-L003393 |         private long _handledOccurrence; ⟦EOL⟧
-// 해설 L3394: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CAlarmNavigationTracker.ShouldNavigate(Drilling.Common.Alarm.ST_CURRENT_ALARM_SNAPSHOT)
-L003394 |         public bool ShouldNavigate(ST_CURRENT_ALARM_SNAPSHOT snapshot) ⟦EOL⟧
-// 해설 L3395: 구문 블록 경계입니다 · 소속 ShouldNavigate.
-L003395 |         { ⟦EOL⟧
-// 해설 L3396: 조건에 따라 분기합니다: if (snapshot.OccurrenceVersion <= _handledOccurrence)
-L003396 |             if (snapshot.OccurrenceVersion <= _handledOccurrence) ⟦EOL⟧
-// 해설 L3397: 호출자에게 값 또는 제어를 반환합니다: return false;
-L003397 |                 return false; ⟦EOL⟧
-// 해설 L3398: 값을 대상에 대입합니다: _handledOccurrence = snapshot.OccurrenceVersion
-L003398 |             _handledOccurrence = snapshot.OccurrenceVersion; ⟦EOL⟧
-// 해설 L3399: 호출자에게 값 또는 제어를 반환합니다: return snapshot.Rows.Count > 0;
-L003399 |             return snapshot.Rows.Count > 0; ⟦EOL⟧
-// 해설 L3400: 구문 블록 경계입니다 · 소속 ShouldNavigate.
-L003400 |         } ⟦EOL⟧
-// 해설 L3401: 구문 블록 경계입니다.
-L003401 |     } ⟦EOL⟧
-L003402 |  ⟦EOL⟧
-// 해설 L3403: 타입의 구조/상속 선언입니다: internal sealed record ST_SYSTEM_STATUS_SOURCE(
-L003403 |     internal sealed record ST_SYSTEM_STATUS_SOURCE( ⟦EOL⟧
-// 해설 L3404: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003404 |         string CurrentRecipeId,  ⟦EOL⟧
-// 해설 L3405: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003405 |         EN_SYSTEM_MODE OperationMode,  ⟦EOL⟧
-// 해설 L3406: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003406 |         EN_PM_LOCK_STATE PmLockState,  ⟦EOL⟧
-// 해설 L3407: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003407 |         IReadOnlyList<ST_DEVICE_COMM_STATUS> Modules,  ⟦EOL⟧
-// 해설 L3408: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003408 |         IReadOnlyList<ST_INTERFACE_COMM_STATUS> InterfaceCommunicationStatuses ⟦EOL⟧
-// 해설 L3409: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L003409 |     ); ⟦EOL⟧
-// 해설 L3410: 타입의 구조/상속 선언입니다: internal sealed record ST_SYSTEM_STATUS_SNAPSHOT(ST_SYSTEM_STATUS Status, IReadOnlyList<ST_INTERFACE_COMM_STATUS> InterfaceCommunicationStatuses);
-L003410 |     internal sealed record ST_SYSTEM_STATUS_SNAPSHOT(ST_SYSTEM_STATUS Status, IReadOnlyList<ST_INTERFACE_COMM_STATUS> InterfaceCommunicationStatuses); ⟦EOL⟧
-// 해설 L3411: 구문 블록 경계입니다.
-L003411 | } ⟦EOL⟧
-L003412 |  ⟦EOL⟧
+L003308 |  ⟦EOL⟧
+// 해설 L3309: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CMelsecStageSimulationDialog(_interfaceManager, token => _recipeManager.RefreshRecipe(_selectedRecipeId, token)) { Owner = Application.Current?.MainWindow } / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.RefreshRecipe(_selectedRecipeId, token) / 지역 변수를 선언합니다: var dialog = new CMelsecStageSimulationDialog(_interfaceManager, token => _recipeManager.RefreshRecipe(_selectedRecipeId, token)) { Owner = Application.Current?.MainWindow }; / 변수의 초기값을 지정합니다: dialog = new CMelsecStageSimulationDialog(_interfaceManager
+L003309 |             var dialog = new CMelsecStageSimulationDialog(_interfaceManager, token => _recipeManager.RefreshRecipe(_selectedRecipeId, token)) ⟦EOL⟧
+// 해설 L3310: 구문 블록 경계입니다 · 소속 OpenMelsecStageSimulation.
+L003310 |             { ⟦EOL⟧
+// 해설 L3311: 값을 대상에 대입합니다: Owner = Application.Current?.MainWindow
+L003311 |                 Owner = Application.Current?.MainWindow ⟦EOL⟧
+// 해설 L3312: 구문 블록 경계입니다 · 소속 OpenMelsecStageSimulation.
+L003312 |             }; ⟦EOL⟧
+// 해설 L3313: 값을 대상에 대입합니다: _stageSimulationDialog = dialog
+L003313 |             _stageSimulationDialog = dialog; ⟦EOL⟧
+// 해설 L3314: 값을 대상에 대입합니다: _stageSimulationDialog = null / 복합 대입 또는 이벤트 구독/해지 표현입니다: dialog.Closed += (_, _) => _stageSimulationDialog = null
+L003314 |             dialog.Closed += (_, _) => _stageSimulationDialog = null; ⟦EOL⟧
+// 해설 L3315: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.Show()
+L003315 |             dialog.Show(); // Keep MAIN and AUTO controls usable while injecting Stage inputs. ⟦EOL⟧
+// 해설 L3316: 구문 블록 경계입니다 · 소속 OpenMelsecStageSimulation.
+L003316 |         } ⟦EOL⟧
+// 해설 L3317: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endregion
+L003317 | #endregion ⟦EOL⟧
+// 해설 L3318: 구문 블록 경계입니다.
+L003318 |     } ⟦EOL⟧
+L003319 |  ⟦EOL⟧
+// 해설 L3320: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L003320 |     // OccurrenceVersion changes only on a new insertion, including recurrence after RESET. ⟦EOL⟧
+// 해설 L3321: 타입의 구조/상속 선언입니다: public sealed class CAlarmNavigationTracker
+L003321 |     public sealed class CAlarmNavigationTracker ⟦EOL⟧
+// 해설 L3322: 구문 블록 경계입니다.
+L003322 |     { ⟦EOL⟧
+// 해설 L3323: 선언·서명/매개변수·접근 조건입니다 · long Drilling.UI.CAlarmNavigationTracker._handledOccurrence
+L003323 |         private long _handledOccurrence; ⟦EOL⟧
+// 해설 L3324: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.CAlarmNavigationTracker.ShouldNavigate(Drilling.Common.Alarm.ST_CURRENT_ALARM_SNAPSHOT)
+L003324 |         public bool ShouldNavigate(ST_CURRENT_ALARM_SNAPSHOT snapshot) ⟦EOL⟧
+// 해설 L3325: 구문 블록 경계입니다 · 소속 ShouldNavigate.
+L003325 |         { ⟦EOL⟧
+// 해설 L3326: 조건에 따라 분기합니다: if (snapshot.OccurrenceVersion <= _handledOccurrence)
+L003326 |             if (snapshot.OccurrenceVersion <= _handledOccurrence) ⟦EOL⟧
+// 해설 L3327: 호출자에게 값 또는 제어를 반환합니다: return false;
+L003327 |                 return false; ⟦EOL⟧
+// 해설 L3328: 값을 대상에 대입합니다: _handledOccurrence = snapshot.OccurrenceVersion
+L003328 |             _handledOccurrence = snapshot.OccurrenceVersion; ⟦EOL⟧
+// 해설 L3329: 호출자에게 값 또는 제어를 반환합니다: return snapshot.Rows.Count > 0;
+L003329 |             return snapshot.Rows.Count > 0; ⟦EOL⟧
+// 해설 L3330: 구문 블록 경계입니다 · 소속 ShouldNavigate.
+L003330 |         } ⟦EOL⟧
+// 해설 L3331: 구문 블록 경계입니다.
+L003331 |     } ⟦EOL⟧
+L003332 |  ⟦EOL⟧
+// 해설 L3333: 타입의 구조/상속 선언입니다: internal sealed record ST_SYSTEM_STATUS_SOURCE(
+L003333 |     internal sealed record ST_SYSTEM_STATUS_SOURCE( ⟦EOL⟧
+// 해설 L3334: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L003334 |         string CurrentRecipeId,  ⟦EOL⟧
+// 해설 L3335: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L003335 |         EN_SYSTEM_MODE OperationMode,  ⟦EOL⟧
+// 해설 L3336: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L003336 |         EN_PM_LOCK_STATE PmLockState,  ⟦EOL⟧
+// 해설 L3337: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L003337 |         IReadOnlyList<ST_DEVICE_COMM_STATUS> Modules,  ⟦EOL⟧
+// 해설 L3338: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L003338 |         IReadOnlyList<ST_INTERFACE_COMM_STATUS> InterfaceCommunicationStatuses ⟦EOL⟧
+// 해설 L3339: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L003339 |     ); ⟦EOL⟧
+// 해설 L3340: 타입의 구조/상속 선언입니다: internal sealed record ST_SYSTEM_STATUS_SNAPSHOT(ST_SYSTEM_STATUS Status, IReadOnlyList<ST_INTERFACE_COMM_STATUS> InterfaceCommunicationStatuses);
+L003340 |     internal sealed record ST_SYSTEM_STATUS_SNAPSHOT(ST_SYSTEM_STATUS Status, IReadOnlyList<ST_INTERFACE_COMM_STATUS> InterfaceCommunicationStatuses); ⟦EOL⟧
+// 해설 L3341: 구문 블록 경계입니다.
+L003341 | } ⟦EOL⟧
+L003342 |  ⟦EOL⟧

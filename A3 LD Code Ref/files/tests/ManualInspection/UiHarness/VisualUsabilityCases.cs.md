@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | 03e285e85020a4ab161390c7c5c64a8e49408b2bc7828a1db3c068152a41e3fa |
 | 파일 분류 | code |
 | 원본 크기/행 | 33,434 bytes / 352 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -44,7 +44,7 @@
 
 ### MethodDeclaration `VisualUsability` · L16–316
 
-[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:16–316](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L16-L316)
+[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:16–316](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L16-L316)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -92,7 +92,7 @@
 | 45 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 45 | ((TextBlock)view.FindName("SelectionCountText")).Text.Contains | unresolved | None |
 | 45 | view.FindName | unresolved | None |
-| 46 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1605 |
+| 46 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1612 |
 | 46 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 47 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 47 | map.ContextMenu!.Items.OfType<MenuItem>().Any | unresolved | None |
@@ -104,7 +104,7 @@
 | 49 | CloseMenu | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 50 | new List<CManualInspectionOperationEventArgs> | resolved | System.Collections.Generic.List<Drilling.UI.Views.CManualInspectionOperationEventArgs>.List() |
 | 51 | operationEvents.Add | resolved | void System.Collections.Generic.List<Drilling.UI.Views.CManualInspectionOperationEventArgs>.Add(Drilling.UI.Views.CManualInspectionOperationEventArgs) |
-| 53 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1605 |
+| 53 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1612 |
 | 53 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 54 | keyboardMenu.Items.OfType<MenuItem>().Where(item => item.IsEnabled).ToArray | unresolved | None |
 | 54 | keyboardMenu.Items.OfType<MenuItem>().Where | unresolved | None |
@@ -118,7 +118,7 @@
 | 60 | SendKey | candidate | OverloadResolutionFailure |
 | 60 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 61 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 63 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1605 |
+| 63 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1612 |
 | 63 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 63 | SendKey | candidate | OverloadResolutionFailure |
 | 63 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -143,7 +143,7 @@
 | 84 | LoadResources | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 84 | fake.Replace | resolved | void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23 |
 | 84 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 85 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1605 |
+| 85 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1612 |
 | 85 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 86 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 86 | _application.FindResource | unresolved | None |
@@ -187,9 +187,9 @@
 | 98 | selectionTools.ContextMenu!.Items.OfType<MenuItem>().All | unresolved | None |
 | 98 | selectionTools.ContextMenu!.Items.OfType<MenuItem> | unresolved | None |
 | 100 | Slots | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 101 | map.ZoomAt | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ZoomAt(double, Point) · Drilling.UI/Views/CManualInspectionMapControl.cs:365 |
+| 101 | map.ZoomAt | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ZoomAt(double, Point) · Drilling.UI/Views/CManualInspectionMapControl.cs:366 |
 | 101 | new Point | unresolved | None |
-| 101 | map.PanBy | resolved | void Drilling.UI.Views.CManualInspectionMapControl.PanBy(Vector) · Drilling.UI/Views/CManualInspectionMapControl.cs:352 |
+| 101 | map.PanBy | resolved | void Drilling.UI.Views.CManualInspectionMapControl.PanBy(Vector) · Drilling.UI/Views/CManualInspectionMapControl.cs:353 |
 | 101 | new Vector | unresolved | None |
 | 101 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 102 | Field<Vector> | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -198,7 +198,7 @@
 | 111 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 112 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 112 | JsonSerializer.Serialize | resolved | string System.Text.Json.JsonSerializer.Serialize<System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>>(System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, System.Text.Json.JsonSerializerOptions?) |
-| 113 | map.ResetView | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ResetView() · Drilling.UI/Views/CManualInspectionMapControl.cs:335 |
+| 113 | map.ResetView | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ResetView() · Drilling.UI/Views/CManualInspectionMapControl.cs:336 |
 | 113 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 114 | Set | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 114 | Refresh | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -207,7 +207,7 @@
 | 115 | Slots | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 116 | Set | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 116 | Refresh | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 117 | map.SelectRectangle | resolved | void Drilling.UI.Views.CManualInspectionMapControl.SelectRectangle(Rect, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:1556 |
+| 117 | map.SelectRectangle | resolved | void Drilling.UI.Views.CManualInspectionMapControl.SelectRectangle(Rect, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:1560 |
 | 117 | new Rect | unresolved | None |
 | 117 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 118 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -219,7 +219,7 @@
 | 120 | Field<HashSet<string>> | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 121 | PrimeGesture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 122 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 122 | map.TryCancelGesture | resolved | bool Drilling.UI.Views.CManualInspectionMapControl.TryCancelGesture() · Drilling.UI/Views/CManualInspectionMapControl.cs:358 |
+| 122 | map.TryCancelGesture | resolved | bool Drilling.UI.Views.CManualInspectionMapControl.TryCancelGesture() · Drilling.UI/Views/CManualInspectionMapControl.cs:359 |
 | 122 | Field<bool> | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 122 | Field<Vector> | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 122 | new Vector | unresolved | None |
@@ -269,22 +269,22 @@
 | 136 | Field<bool> | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 136 | Field<Vector> | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 136 | new Vector | unresolved | None |
-| 137 | map.TryCancelGesture | resolved | bool Drilling.UI.Views.CManualInspectionMapControl.TryCancelGesture() · Drilling.UI/Views/CManualInspectionMapControl.cs:358 |
-| 138 | map.ResetView | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ResetView() · Drilling.UI/Views/CManualInspectionMapControl.cs:335 |
+| 137 | map.TryCancelGesture | resolved | bool Drilling.UI.Views.CManualInspectionMapControl.TryCancelGesture() · Drilling.UI/Views/CManualInspectionMapControl.cs:359 |
+| 138 | map.ResetView | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ResetView() · Drilling.UI/Views/CManualInspectionMapControl.cs:336 |
 | 138 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 140 | map.ZoomAt | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ZoomAt(double, Point) · Drilling.UI/Views/CManualInspectionMapControl.cs:365 |
+| 140 | map.ZoomAt | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ZoomAt(double, Point) · Drilling.UI/Views/CManualInspectionMapControl.cs:366 |
 | 140 | new Point | unresolved | None |
 | 141 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 141 | double.IsFinite | candidate | OverloadResolutionFailure |
 | 141 | Field<Vector> | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 142 | map.ZoomAt | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ZoomAt(double, Point) · Drilling.UI/Views/CManualInspectionMapControl.cs:365 |
+| 142 | map.ZoomAt | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ZoomAt(double, Point) · Drilling.UI/Views/CManualInspectionMapControl.cs:366 |
 | 142 | new Point | unresolved | None |
 | 143 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 143 | double.IsFinite | candidate | OverloadResolutionFailure |
 | 143 | Field<Vector> | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 143 | double.IsFinite | candidate | OverloadResolutionFailure |
 | 143 | Field<Vector> | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 144 | map.ResetView | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ResetView() · Drilling.UI/Views/CManualInspectionMapControl.cs:335 |
+| 144 | map.ResetView | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ResetView() · Drilling.UI/Views/CManualInspectionMapControl.cs:336 |
 | 144 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 148 | Descendants(view).OfType<Expander>().ToArray | resolved | Expander[] System.Collections.Generic.IEnumerable<Expander>.ToArray<Expander>() |
 | 148 | Descendants(view).OfType<Expander> | resolved | System.Collections.Generic.IEnumerable<Expander> System.Collections.IEnumerable.OfType<Expander>() |
@@ -482,7 +482,7 @@
 | 285 | view.FindName | unresolved | None |
 | 285 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 286 | Render | candidate | OverloadResolutionFailure |
-| 287 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1605 |
+| 287 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1612 |
 | 287 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 288 | Render | candidate | OverloadResolutionFailure |
 | 288 | CloseMenu | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -508,7 +508,7 @@
 | 301 | Set | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 301 | Set | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 301 | Refresh | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 301 | map.ResetView | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ResetView() · Drilling.UI/Views/CManualInspectionMapControl.cs:335 |
+| 301 | map.ResetView | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ResetView() · Drilling.UI/Views/CManualInspectionMapControl.cs:336 |
 | 301 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 301 | watch.Stop | resolved | void System.Diagnostics.Stopwatch.Stop() |
 | 302 | Slots | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -1368,7 +1368,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Refresh` · L37–37
 
-[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L37-L37)
+[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L37-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1397,7 +1397,7 @@ flowchart TD
 
 ### LocalFunctionStatement `CloseMenu` · L38–38
 
-[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L38-L38)
+[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1428,7 +1428,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ChoiceValues` · L191–191
 
-[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L191-L191)
+[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L191-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1473,7 +1473,7 @@ flowchart TD
 
 ### MethodDeclaration `PrimeGesture` · L318–322
 
-[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:318–322](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L318-L322)
+[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:318–322](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L318-L322)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1518,7 +1518,7 @@ flowchart TD
 
 ### MethodDeclaration `SendKey` · L323–327
 
-[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:323–327](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L323-L327)
+[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:323–327](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L323-L327)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1560,7 +1560,7 @@ flowchart TD
 
 ### MethodDeclaration `Descendants` · L328–335
 
-[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:328–335](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L328-L335)
+[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:328–335](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L328-L335)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1615,7 +1615,7 @@ flowchart TD
 
 ### MethodDeclaration `AncestorsAndSelf` · L336–339
 
-[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:336–339](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L336-L339)
+[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:336–339](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L336-L339)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1661,7 +1661,7 @@ flowchart TD
 
 ### MethodDeclaration `Contrast` · L340–345
 
-[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:340–345](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L340-L345)
+[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:340–345](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L340-L345)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1706,7 +1706,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Linear` · L342–342
 
-[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:342–342](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L342-L342)
+[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:342–342](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L342-L342)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1743,7 +1743,7 @@ flowchart TD
 
 ### LocalFunctionStatement `L` · L343–343
 
-[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:343–343](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L343-L343)
+[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:343–343](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L343-L343)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1780,7 +1780,7 @@ flowchart TD
 
 ### MethodDeclaration `RenderAtScale` · L346–351
 
-[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:346–351](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L346-L351)
+[tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:346–351](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L346-L351)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

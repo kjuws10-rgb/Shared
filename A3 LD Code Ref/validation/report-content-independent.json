@@ -1,309 +1,2121 @@
 {
+  "schemaVersion": "a3-report-independent-review/1",
   "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
   "sourceBranch": "master",
-  "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
-  "baselineCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
-  "documentVersion": "12.08.0",
+  "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+  "baselineCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+  "documentVersion": "12.11.1",
   "reviewer": "/root/a3_baseline_check_1117",
-  "status": "final_coverage_metadata_and_unchanged_report_confirmed",
+  "reviewedAt": "2026-12-11T09:09:59.671490+09:00",
+  "status": "frozen_after_generation2_coverage_manual_geometry_and_authorship_review",
   "passed": true,
   "remainingRequiredCorrections": 0,
   "coverageMetadataFinalized": true,
-  "scope": "보고서7MD+통합SVG 전체 내용을 읽고 실제 diff/호출자/소비자와 대조. 게시 전 최종 validator/브라우저/다운로드 검증 결과는 통합 담당의 최종 validation이 소유하며 본 내용 검토가 그 실행을 대체하지 않음.",
   "reviewedReports": [
     {
       "path": "report/00_Commit_변경요약.md",
-      "sha256": "185b027783dd46c53178c79f024ad353ef0b5ce1226cf5248203b196001c22a1"
+      "sha256": "b36ff68281cf86e624149c30ffa1f5cb2ad6858c459bc61ce26fa996ed181a12"
     },
     {
       "path": "report/01_데이터구조와흐름.md",
-      "sha256": "03275d0a4a3cf8a59d57e76be2f16c8a34d6031d919da1314903afa17f55545f"
+      "sha256": "b747891950a61ba523df178b7e5aff21d3a760e93c86438458dfe0984b4494db"
     },
     {
       "path": "report/02_가공_Review_영향.md",
-      "sha256": "2cfe4f7721ff5ca284e4958862ee616d9593708b8e40e2b1efc379a865c0c5f9"
+      "sha256": "fbfc9b17ce695aeceb4716f13a50c8a3327c85489baef6782ea74d34c8699d77"
     },
     {
       "path": "report/03_통합흐름도.md",
-      "sha256": "f62f527f061a328482c832bca2dfc5922af28056c2c02dc48123541bee520fad"
+      "sha256": "063fb8ae9efce3d603623d66b29bdfbdb0190c46262ed9fb5d3a7827b05dfd1f"
     },
     {
       "path": "report/04_위험도별발견사항.md",
-      "sha256": "d7606e41662dbdf43e2c956d123eac2c5f46f275a310a10362e712e9a79dbb80"
+      "sha256": "a8e405eca79eae76ed50cc191dade3fd9a7f660b5507f66034e181bb1d64f73e"
     },
     {
       "path": "report/05_근거와검증.md",
-      "sha256": "6495dfb7c28bebc8b5e113a59e6149387b050af188666528c1e84eade0940191"
+      "sha256": "cd0c972c3dd6d0f25094b3ccd768b4ec0a7163f215f1132735b5c1aa926282bd"
     },
     {
       "path": "report/README.md",
-      "sha256": "6a2f3bff2a0688e13930d78b6dfec3a8f30cecde0edbaf3bc129d73715005da4"
+      "sha256": "c02ca5d24c3ff44e6919d50513e751ac09c67ed6c4d23c7766d652c81a8ed989"
     },
     {
       "path": "report/diagrams/integrated.svg",
-      "sha256": "a00fafa1ce939b09747d9f5194748058931e7b2d9334797f48e78dfec91b7abd"
+      "sha256": "976f2944c76ab8181f7223c3c2e2314de0ba124739d702c0b77aa9e919794b2a"
     }
   ],
-  "findings": [
+  "reviewedScope": [
+    "변경24개 경로 및 Git diff 분모",
+    "Automation1 설정 등록→정확 축명검증→연결/명령/Setting 경고의 실제 호출 체인",
+    "Socket client 저장소→interface snapshot→module header→XAML 표시 소비",
+    "Sample 결과 읽기·직접검사 출처·native 계산·편집/복사·재검사/FindMark·진행창과 최종 보정 writer 호출",
+    "변경하지 않은 다점 Lagrange 계산과 기존 ReviewResult Revision 저장 소비",
+    "보고서7MD 전체와 SVG 원문·XML"
+  ],
+  "resolvedCorrections": [
     {
-      "id": "REPORT-1208-01",
-      "location": "00 CLogManager 표",
-      "originalIssue": "ProgramOpen UseConfigRoot 변경을 flush/Dispose 동시성 변경으로 표현한 부분",
-      "verifiedResolution": "ProgramOpen 로그의 외부 Config 루트 연결로 정정",
-      "status": "resolved_by_parent_writer_rechecked",
-      "evidence": [
-        {
-          "sourcePath": "Drilling.Common/Log/CLogManager.cs",
-          "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
-          "lines": [
-            1510,
-            1527
-          ],
-          "sha256": "0f2ab3013295ff273541fbf5b8dc3ef8c5904db88c041d952b21e3f17ac7239d"
-        }
-      ]
+      "id": "REP-01",
+      "issue": "파일표의 selected-shot dialog/MapControl 역할을 실제 diff로 구분",
+      "resolved": true,
+      "proof": "실제 재독: Cell/Head 정렬·그룹·미선택 Head 빈 행 생략 및 ALL 제목 Cell 진입/본문 SHOT 선택·드래그/context 제거로 수정됨"
     },
     {
-      "id": "REPORT-1208-02",
-      "location": "00 CStationProcess 표",
-      "originalIssue": "현재 diff가 아닌 기존 소진알람 위주로 변경범위를 설명",
-      "verifiedResolution": "Offline 완료보류와 Data/Log 루트 변경으로 정정",
-      "status": "resolved_by_parent_writer_rechecked",
-      "evidence": [
-        {
-          "sourcePath": "Drilling.Common/Station/CStationProcess.cs",
-          "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
-          "lines": [
-            4635,
-            4664
-          ],
-          "sha256": "9d6bf6b68757cdd90dd7620de3075b78e47096f647ce80ebc2fc8963c47f0ca1"
-        },
-        {
-          "sourcePath": "Drilling.Common/Station/CStationProcess.cs",
-          "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
-          "lines": [
-            2608,
-            2622
-          ],
-          "sha256": "9d6bf6b68757cdd90dd7620de3075b78e47096f647ce80ebc2fc8963c47f0ca1"
-        },
-        {
-          "sourcePath": "Drilling.Common/Station/CStationProcess.cs",
-          "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
-          "lines": [
-            3727,
-            3743
-          ],
-          "sha256": "9d6bf6b68757cdd90dd7620de3075b78e47096f647ce80ebc2fc8963c47f0ca1"
-        }
-      ]
+      "id": "REP-02",
+      "issue": "Fine을 일괄 선형보간이라고 표현하지 않음",
+      "resolved": true
     },
     {
-      "id": "REPORT-1208-03",
-      "location": "01 Fine 계획",
-      "originalIssue": "실제에 없는 ST_REVIEW_RULE_SELECTION_OPTION 타입명",
-      "verifiedResolution": "ST_REVIEW_RULE_CONFIGURATION.IsZeroLineFollowUp으로 정정",
-      "status": "resolved_by_parent_writer_rechecked",
-      "evidence": [
-        {
-          "sourcePath": "Drilling.Common/Review/CReviewRulePlanBuilder.cs",
-          "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
-          "lines": [
-            546,
-            555
-          ],
-          "sha256": "d4c481c952d7c4c873497d61445fcb6d577aed14fa9a83277a5e0b4d1e3e62e0"
-        }
-      ]
+      "id": "REP-03",
+      "issue": "ResultSource→IsDirectlyInspected 분류 원문 링크 추가",
+      "resolved": true
     },
     {
-      "id": "REPORT-1208-04",
-      "location": "01 루트 fallback",
-      "originalIssue": "실행 위치와 현재 작업폴더의 혼동 가능성",
-      "verifiedResolution": "solution 상위 탐색 후 현재 작업폴더 Config로 정정",
-      "status": "resolved_by_parent_writer_rechecked",
-      "evidence": [
-        {
-          "sourcePath": "Drilling.UI/CAppStartup.cs",
-          "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
-          "lines": [
-            122,
-            153
-          ],
-          "sha256": "02172ecb456cba4324855551e35a47299667f971fed2890ed2c84382a1e90fd3"
-        }
-      ]
-    },
-    {
-      "id": "REPORT-1208-05",
-      "location": "01 Data 역할",
-      "originalIssue": "일반 LogDirectory와 Data 영역의 혼동",
-      "verifiedResolution": "Data는 Review/Product/Script/MOF 성공 이력, 일반 LogDirectory 별도로 정정",
-      "status": "resolved_by_parent_writer_rechecked",
-      "evidence": [
-        {
-          "sourcePath": "Drilling.Common/Log/CLogManager.cs",
-          "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
-          "lines": [
-            54,
-            65
-          ],
-          "sha256": "0f2ab3013295ff273541fbf5b8dc3ef8c5904db88c041d952b21e3f17ac7239d"
-        },
-        {
-          "sourcePath": "Drilling.Common/Managers/CManager.cs",
-          "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
-          "lines": [
-            120,
-            136
-          ],
-          "sha256": "991753e6d40114ec8bcde0c53e457f0a6c14fbea0e4744cbf2634bc1f14d8c76"
-        }
-      ]
-    },
-    {
-      "id": "REPORT-1208-06",
-      "location": "02 보호윈도우",
-      "originalIssue": "오염 재시도로 좁혀 표현한 부분",
-      "verifiedResolution": "보호윈도우 교체 재시도와 기존 소진알람 구현의 구분으로 정정",
-      "status": "resolved_by_parent_writer_rechecked",
-      "evidence": [
-        {
-          "sourcePath": "Drilling.Common/Station/CStationProcess.cs",
-          "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
-          "lines": [
-            4714,
-            4764
-          ],
-          "sha256": "9d6bf6b68757cdd90dd7620de3075b78e47096f647ce80ebc2fc8963c47f0ca1"
-        }
-      ]
-    },
-    {
-      "id": "REPORT-1208-07",
-      "location": "00 CInterLockManager 표",
-      "originalIssue": "상태 오류 반환이 이 파일의 신규 변경인 듯한 표현",
-      "verifiedResolution": "Offline 표기와 기존 AlarmOn 기반 허용 판정 소비로 정정",
-      "status": "resolved_by_parent_writer_rechecked",
-      "evidence": [
-        {
-          "sourcePath": "Drilling.Common/InterLock/CInterLockManager.cs",
-          "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
-          "lines": [
-            50,
-            70
-          ],
-          "sha256": "512ee059f9fa60a591dba527e3bd9abda75c60a027440832a74d5c522d578eba"
-        },
-        {
-          "sourcePath": "Drilling.Common/Motion/CMotionManager.cs",
-          "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
-          "lines": [
-            182,
-            201
-          ],
-          "sha256": "ac8c60ee4133a69466ddba22813489d76b9456cabcb5bb2e99015d94ad9e770c"
-        }
-      ]
-    },
-    {
-      "id": "REPORT-1208-08",
-      "location": "00 CStationManager 표",
-      "originalIssue": "상태 변경을 포함하는 넓은 설명",
-      "verifiedResolution": "dataDirectory 전달로 변경을 좁혀 정정",
-      "status": "resolved_by_parent_writer_rechecked",
-      "evidence": [
-        {
-          "sourcePath": "Drilling.Common/Station/CStationManager.cs",
-          "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
-          "lines": [
-            32,
-            67
-          ],
-          "sha256": "28f6fe6332cb39901bd4138e5ffe596fb997392305555fdc3898678925c6c160"
-        }
-      ]
+      "id": "REP-04",
+      "issue": "NG 전체 선검증 정책을 디스크 원자성으로 확대하지 않음",
+      "resolved": true
     }
   ],
-  "confirmedBoundaries": [
+  "sourceCitationCount": 31,
+  "sourceRangesValid": true,
+  "relativeLinks": [
     {
-      "topic": "외부 Config/Data",
-      "result": "추적 자료 삭제와 reader/writer 계약을 구분하고, Setting 선행읽기·폴더만 생성·필수CSV 미복구·외부루트 전체 검증 필요의 설명이 소스와 일치."
+      "report": "03_통합흐름도.md",
+      "link": "diagrams/integrated.svg",
+      "valid": true
     },
     {
-      "topic": "Fine/Sampling",
-      "result": "clean행·실제 실행점 필터·부족계획 ValidationMessage·ZeroLine 별도,MatrixColumn/globalY·Workspace Xfallback·범위밖clamp/내부Lagrange·90도중복Y 제한을 실제 소스로 대조. 전체 물리 회전 지원이나 보간 뒤 F 상수 덮어쓰기로 과장하지 않음."
+      "report": "05_근거와검증.md",
+      "link": "../A3%20LD%20Code%20Ref/manifest.json",
+      "valid": true
     },
     {
-      "topic": "진단과 실제 허용",
-      "result": "Motion Offline의 AlarmOn/Servo/Home/velocity와 기존 Interlock 소비가 일치. 알람 중복 취득계층 제거를 전체 장치poll 제거 또는 안전정지 인증으로 표현하지 않음. PowerMeter의5읽기명령 재시도/수신검증은 실장치합격과 구분."
+      "report": "05_근거와검증.md",
+      "link": "../A3%20LD%20Code%20Ref/validation/README.md",
+      "valid": true
     },
     {
-      "topic": "저장과 도식",
-      "result": "최종 CSV는 후보 계산 다음 별도 저장이며 Monitor/Recipe 표시캐시와 실제 적용원본이 다름. SVG 최종Review파일→설계/scanner 연결·Manual 소비 설명은 저장·가공원본을 구분하는 본문과 일치."
+      "report": "README.md",
+      "link": "00_Commit_변경요약.md",
+      "valid": true
     },
     {
-      "topic": "실행 검증 한계",
-      "result": "본 담당은 장비/벤더DLL/AeroScript/WPF/정식빌드를 실행하지 않았음. 다른 담당의20건 순수 수치 회귀와 자동문서 도구 회귀의 범위를 소스 계약에 맞게 해석했으며 해당 실행 사실/최종 전체pipeline 성공은 담당별 증거로 확정한다. 과거Core300 등은 이번 합산하지 않음."
+      "report": "README.md",
+      "link": "01_데이터구조와흐름.md",
+      "valid": true
+    },
+    {
+      "report": "README.md",
+      "link": "02_가공_Review_영향.md",
+      "valid": true
+    },
+    {
+      "report": "README.md",
+      "link": "03_통합흐름도.md",
+      "valid": true
+    },
+    {
+      "report": "README.md",
+      "link": "04_위험도별발견사항.md",
+      "valid": true
+    },
+    {
+      "report": "README.md",
+      "link": "05_근거와검증.md",
+      "valid": true
+    },
+    {
+      "report": "README.md",
+      "link": "../A3%20LD%20Code%20Ref/README.md",
+      "valid": true
+    },
+    {
+      "report": "README.md",
+      "link": "diagrams/integrated.svg",
+      "valid": true
     }
   ],
-  "validation": {
-    "allSourceLinks": 40,
-    "sourceLinksWithPhysicalRanges": 9,
-    "uniqueRangeSourceFiles": 9,
-    "sourceCommitPathsAndRangesPassed": true,
-    "utf8ReplacementCheckPassed": true,
-    "codeFencesPassed": true,
-    "svgXmlPassed": true,
-    "diagramTopologyManuallyRead": true,
-    "browserRenderedByThisReviewer": false,
-    "sourceWrites": false,
-    "reportOrBuilderWrites": false,
-    "manualStillFrozen": true,
-    "runtimeOrEquipmentExecution": false,
-    "remainingRequiredCorrections": 0,
-    "finalCoverageMetadataChecked": true
+  "svgXmlValid": true,
+  "errors": [],
+  "buildEvidence": {
+    "path": "validation/product-build.json",
+    "sha256": "49a694d2fa2f32f5901e45b12a68bfdf0ca0e3e9da86ae8e0f195b87389aea38",
+    "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+    "configuration": "Debug",
+    "exitCode": 0,
+    "errors": 0,
+    "warnings": 0,
+    "execution": "Root 별도 검증 Clone의 실제 빌드 JSON을 이번에 읽은 것이며 독립 재빌드는 하지 않음"
   },
-  "finalCoverageComparison": {
-    "reportFilesUnchanged": 8,
-    "reportBytesChanged": false,
-    "manifestSourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
-    "manifestSourceBranch": "master",
-    "manifestSourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
-    "manifestCoverage": {
-      "trackedFiles": 860,
-      "filePages": 860,
+  "limits": [
+    "현재 coverage는 생성 후 최종 metadata와 다시 대조해야 함",
+    "이 검토는 제품/벤더 DLL/설비/브라우저를 실행하지 않음",
+    "상대 CodeRef 링크는 아직 생성 중이므로 기존 게시물에 대응 경로가 존재함을 대조; 최종 staging 내부 링크 검증은 생성기 별도 범위",
+    "Shared 최신화는 root fetch 진행중이므로 최종 기준점 보고서는 아직 마감하지 않음"
+  ],
+  "coverageComparisonBaseline": {
+    "report": "report/05_근거와검증.md",
+    "provisionalCoverageLine": "현재 coverage: `{\"trackedFiles\": 862, \"csharpFiles\": 275, \"types\": 1220, \"members\": 20365, \"callSites\": 73146}`.",
+    "sha256ExcludingOnlyCoverageLine": "a8355ac2f587d3c0cc6d4f0cd29c73977ad069a25533b329bf4423f0f6d5703e",
+    "policy": "최종화 때 이 줄만 제외한 SHA 및 나머지7파일 SHA를 비교; 그 외 변경은 다시 읽어 검토"
+  },
+  "mermaidParse": {
+    "version": "11.4.1",
+    "passed": true,
+    "blocks": 2,
+    "files": [
+      "02_가공_Review_영향.md",
+      "03_통합흐름도.md"
+    ],
+    "finalReportBytes": true,
+    "scope": "Parse only; no equipment/application/SVG rendering"
+  },
+  "manualCrosscheck": {
+    "checkedAt": "2026-12-11T09:21:06.785172+09:00",
+    "passed": true,
+    "remainingRequiredCorrections": 0,
+    "scope": "핵심6MD 현행절 + 변경5SVG/2spec를 실제 source9864의 생산자/소비자로 대조. 기존 나머지 상세장을 모두 새 의미 검토했다는 뜻 아님",
+    "files": [
+      {
+        "path": "manual/architecture/01-startup-and-composition.md",
+        "sha256": "756497cdc7b53db3dee1de3dfb97b2203d9c673c733e3bea8398191bfe54bd78",
+        "contentReviewed": "맨 위12.11.1 현행절; 아래 이력은 source link의 물리 범위만 검사"
+      },
+      {
+        "path": "manual/architecture/05-device-interfaces-and-drivers.md",
+        "sha256": "f4400a72024d818354188b79030f1fcd9af7c48d2a9d06580fb3f393b582406a",
+        "contentReviewed": "맨 위12.11.1 현행절; 아래 이력은 source link의 물리 범위만 검사"
+      },
+      {
+        "path": "manual/architecture/06-threading-snapshots-and-logs.md",
+        "sha256": "3ae211c792e34b127492303878b5830c1b8bf17a0dc85f931c2f46aa10e08176",
+        "contentReviewed": "맨 위12.11.1 현행절; 아래 이력은 source link의 물리 범위만 검사"
+      },
+      {
+        "path": "manual/architecture/11-manual-inspection-ui-and-offset-flow.md",
+        "sha256": "9b6046ab26728b6cd1ad7d38564a945da26a1944824185cd14cd93a7ef134e43",
+        "contentReviewed": "맨 위12.11.1 현행절; 아래 이력은 source link의 물리 범위만 검사"
+      },
+      {
+        "path": "manual/review/05_결과_Revision_Product_연결.md",
+        "sha256": "fdb9e14a5ca0be2b936940acd78002069efdce55ea742a83e36927bf099d5888",
+        "contentReviewed": "맨 위12.11.1 현행절; 아래 이력은 source link의 물리 범위만 검사"
+      },
+      {
+        "path": "manual/review/08_ManualInspection_최종보정_연결.md",
+        "sha256": "cb454dc176e0b21b2de640c04b0ed90632ed2a94f5e3f833f44b3eb2ad1b4042",
+        "contentReviewed": "맨 위12.11.1 현행절; 아래 이력은 source link의 물리 범위만 검사"
+      },
+      {
+        "path": "manual/architecture/diagrams/05-device.svg",
+        "sha256": "4550672e19df691567927d6ba9d1ca2d70a0fd596a4107c383651e034c7edade",
+        "contentReviewed": "SVG XML/text/관계 흐름; 실제 browser render는 별도 담당"
+      },
+      {
+        "path": "manual/architecture/diagrams/06-thread.svg",
+        "sha256": "dd616dbdf7789aad3f497e88fbd43c19f9c26f03cfa452f64e759b68ed789b3d",
+        "contentReviewed": "SVG XML/text/관계 흐름; 실제 browser render는 별도 담당"
+      },
+      {
+        "path": "manual/architecture/diagrams/11-manual-inspection.svg",
+        "sha256": "f6a1853df2ec4d9d5147fffd12bcd04c3fb9b89ad3bde6be83ee0330fa444e87",
+        "contentReviewed": "SVG XML/text/관계 흐름; 실제 browser render는 별도 담당"
+      },
+      {
+        "path": "manual/review/diagrams/review-08.svg",
+        "sha256": "0d3b506a3573df9d89d26eb9ead6a7761639dbf7f523a724514795e3999decbd",
+        "contentReviewed": "SVG XML/text/관계 흐름; 실제 browser render는 별도 담당"
+      },
+      {
+        "path": "manual/review/diagrams/review-10.svg",
+        "sha256": "f9eb88ab0304a0d0e7b4471e2a96f62f0e3045866a83a764d8c6f45586147339",
+        "contentReviewed": "SVG XML/text/관계 흐름; 실제 browser render는 별도 담당"
+      },
+      {
+        "path": "manual/architecture/diagram-spec.json",
+        "sha256": "8106789bdf55c70d3672536453bf75010a3ffd6aba02d309b5f91bb062c6f984",
+        "contentReviewed": "변경5그림의 nodes/edges/현재·과거 시험 notes"
+      },
+      {
+        "path": "manual/review/diagram-spec.json",
+        "sha256": "66fa52457b806c3c88afbd79ee7b64ccb5f26844872377269ab42b411e2bc676",
+        "contentReviewed": "변경5그림의 nodes/edges/현재·과거 시험 notes"
+      },
+      {
+        "path": "manual/architecture/diagrams/07-change.svg",
+        "sha256": "23761523058cf480b7cc4468a851b90acae71321c1352c9c288f49ff3f4cf787",
+        "contentReviewed": "gen1 의미보존 또는 저자 한 문장 변경 재검"
+      },
+      {
+        "path": "manual/architecture/09_Log_PM_큐와_이력추적.md",
+        "sha256": "1a41a48e7b2f55182f439f6e827f41a7614f94173b23db0bb897c3867536faa8",
+        "contentReviewed": "gen1 의미보존 또는 저자 한 문장 변경 재검"
+      }
+    ],
+    "allSourceLinksPhysicalRangesChecked": 539,
+    "sourceRangeErrors": [],
+    "resolvedFigureCorrections": [
+      {
+        "id": "MANUAL-FIG-01",
+        "issue": "과거20/20이 현재9864 실행처럼 보이는 notes",
+        "resolved": true,
+        "currentNotes": [
+          "12/08 c8 과거 순수수치20/20은 이번 미실행·합산0입니다. 실제 현장 동작 합격과 구분합니다.",
+          "직접검사 출처 분류는 편집·복사·재검·Find Mark의 가드입니다. Offset 계산 본체의 OK·finite 모집단과 구분합니다."
+        ]
+      },
+      {
+        "id": "MANUAL-FIG-02",
+        "issue": "FindMark NG는live 게시전 거부",
+        "resolved": true,
+        "proof": "FindOK→live와FindNG→즉시거부, 일반재검→live 별도edge를 재독"
+      }
+    ],
+    "sourceSemanticChecks": [
+      "Native만허용/단위DESIGNµm↔mm",
+      "ResultSource작업분류와계산OK+finite모집단구분",
+      "X/Y유지와XY판정승계/우클릭OKvsproviderOKNG",
+      "live/saved/write후보분리/frame/provider/Loaded가드",
+      "FindMark현재위치·NGlive전거부/재검nonOK묶음Revision거부",
+      "Revision저장vs재열기실패/구frame해제",
+      "ProgressUIawait·닫기제한·실제%/전체timeout신규없음",
+      "축Start후Ordinal검증/Online매명령재검아님/Option변경재검시점",
+      "listenerpeer집합vs통신상태/Ready분리",
+      "DispatcherHandled흡수제거·기본미처리종료가능",
+      "B/finalF/외부행보존·DoReady재준비와기존Script구분"
+    ],
+    "runtimeExecution": "not_run",
+    "finalizedAt": "2026-12-11T09:32:18.489028+09:00",
+    "geometryAndAuthorshipFinalized": true
+  },
+  "followupSemanticReviews": [
+    {
+      "reviewedAt": "2026-12-11T09:21:38.929626+09:00",
+      "reports": [
+        "report/02_가공_Review_영향.md",
+        "report/03_통합흐름도.md"
+      ],
+      "change": "기존 Script를 저장 순간 재작성한다는 뜻을 배제하고 공유최종보정→다음DoReady→새Script준비를 분리",
+      "sourceEvidence": [
+        "Drilling.Common/Station/CStationProcess.cs:1559-1564",
+        "Drilling.Common/Station/CStationProcess.cs:1579-1605"
+      ],
+      "passed": true,
+      "runtimeExecution": "not_run"
+    }
+  ],
+  "finalizedAt": "2026-12-11T09:32:50.627685+09:00",
+  "coverageFinalization": {
+    "manifestPath": "staging/A3Ref/manifest.json",
+    "manifestSha256AtCheck": "c98932e7d1482de4bd952cd2962b1d1c67d7cf1139fe643d79da48c2cd66874a",
+    "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+    "coverage": {
+      "trackedFiles": 862,
+      "filePages": 862,
       "byKind": {
         "build_or_reference": 49,
-        "code": 739,
+        "code": 741,
         "binary_reference": 72
       },
-      "csharpFiles": 274,
-      "typeCount": 1219,
-      "memberCount": 20330,
-      "callSites": 72979,
-      "sourceLines": 386776,
-      "annotatedFiles": 788,
-      "ragRecords": 31273
+      "csharpFiles": 275,
+      "typeCount": 1220,
+      "memberCount": 20365,
+      "callSites": 73146,
+      "sourceLines": 387139,
+      "annotatedFiles": 790,
+      "ragRecords": 31325
     },
-    "xamlCoverage": {
-      "files": 63,
-      "namedElements": 652,
-      "events": 432,
-      "bindings": 3031
+    "independentlyDerived": {
+      "trackedFiles": 862,
+      "filePages": 862,
+      "byKind": {
+        "build_or_reference": 49,
+        "code": 741,
+        "binary_reference": 72
+      },
+      "csharpFiles": 275,
+      "typeCount": 1220,
+      "memberCount": 20365,
+      "callSites": 73146,
+      "sourceLines": 387139,
+      "annotatedFiles": 790,
+      "ragRecords": 31325
     },
-    "manifestSyntaxSummaryMatchesModelAndExtractionExactly": true,
-    "modelSourceSha256": "88fb97312a4767a8c69e324b112c6ed82e59648459c57beb81d166a6bb1d4b58",
-    "modelSourceBytes": 140262895,
-    "modelShaMatchesVerificationReport": true,
-    "modelVerificationSourceCommitMatches": true,
-    "independentModelAuditPassed": true,
-    "independentModelAuditAssertions": 383013,
-    "report05ModelCountsAndDiagnosticsMatch": true,
-    "sourceLineScope": "coverage.sourceLines386776는 전체 문서 대상 원문 행 집계, syntaxSummary.sourceLines153826은 C# 원문 행 집계. 서로 다른 범위이므로 혼동하지 않음.",
-    "browserAndFinalValidatorCompletionClaimedByThisReview": false,
-    "publicationDownloadCompletionClaimedByThisReview": false,
-    "pendingPipelineOwnership": "브라우저/최종 전량 validator/게시·다운로드 완료는 root와generator의 해당 최종보고서가 소유. 본 검토는 coverage metadata와보고서 불변·내용 대조만 마감."
+    "trackedSourcePathsEqualInventory": true,
+    "ragShardsCounted": 8,
+    "csharpPhysicalLineCount": 154200,
+    "csharpPhysicalLineMeaning": "C# 파일만154200줄; coverage.sourceLines387139는 전체 분류대상 텍스트줄의합계로서 서로다른분모",
+    "sourceModelSha256": "2b81d5aca00236269f4c654dbfcc194fff162492c85d5760d0a7266bb90cdd46",
+    "numericEvidenceReports": {
+      "extractor-regression-validation.json": {
+        "path": "validation/doc-generator/extractor-regression-validation.json",
+        "sha256": "6a45bf2ce7da677be689eabe0e333eccabe5b966eda247776688374dcb77e99b",
+        "passed": true,
+        "sourceCommit": null,
+        "counts": {
+          "passedAssertions": 29
+        }
+      },
+      "python-regression-validation.json": {
+        "path": "validation/doc-generator/python-regression-validation.json",
+        "sha256": "011da804d21970ddc3fa05c7ee5d5a5d1d5995bb10e80cab7e9927892e78b820",
+        "passed": true,
+        "sourceCommit": null,
+        "counts": {
+          "testsRun": 17
+        }
+      },
+      "model-source-audit.json": {
+        "path": "validation/doc-generator/model-source-audit.json",
+        "sha256": "99ac50fbf9a35fa0a433d79bf82a06c397736a1647049d08a952e1bec44089c5",
+        "passed": true,
+        "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+        "counts": {
+          "assertions": 383856,
+          "csharpFiles": 275
+        }
+      },
+      "source-model-extraction.json": {
+        "path": "validation/doc-generator/source-model-extraction.json",
+        "sha256": "0cbe1fe6fa1a9111f25563c04250cf6773746c3242b66b745bf945cb09a46985",
+        "passed": true,
+        "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+        "counts": {
+          "summary": {
+            "trackedFiles": 862,
+            "csharpFiles": 275,
+            "sourceLines": 154200,
+            "types": 1220,
+            "members": 20365,
+            "calls": 73146,
+            "operations": 156602,
+            "callResolution": {
+              "resolved": 52183,
+              "unresolved": 6423,
+              "candidate": 14540
+            },
+            "compilationDiagnostics": {
+              "Error": 11940,
+              "Hidden": 705,
+              "Warning": 30,
+              "Info": 5
+            },
+            "diagnosticCodes": [
+              {
+                "code": "CS0246",
+                "count": 3726
+              },
+              {
+                "code": "CS0103",
+                "count": 2835
+              },
+              {
+                "code": "CS0121",
+                "count": 2040
+              },
+              {
+                "code": "CS1061",
+                "count": 1417
+              },
+              {
+                "code": "CS8019",
+                "count": 624
+              },
+              {
+                "code": "CS0229",
+                "count": 537
+              },
+              {
+                "code": "CS1503",
+                "count": 353
+              },
+              {
+                "code": "CS0234",
+                "count": 235
+              },
+              {
+                "code": "CS0119",
+                "count": 205
+              },
+              {
+                "code": "CS0708",
+                "count": 153
+              },
+              {
+                "code": "CS0117",
+                "count": 129
+              },
+              {
+                "code": "CS8933",
+                "count": 77
+              },
+              {
+                "code": "CS0111",
+                "count": 68
+              },
+              {
+                "code": "CS0723",
+                "count": 35
+              },
+              {
+                "code": "CS0101",
+                "count": 27
+              },
+              {
+                "code": "CS0534",
+                "count": 24
+              },
+              {
+                "code": "CS0712",
+                "count": 22
+              },
+              {
+                "code": "CS8863",
+                "count": 19
+              },
+              {
+                "code": "CS8422",
+                "count": 18
+              },
+              {
+                "code": "CS0165",
+                "count": 15
+              },
+              {
+                "code": "CS0721",
+                "count": 14
+              },
+              {
+                "code": "CS8618",
+                "count": 12
+              },
+              {
+                "code": "CS0029",
+                "count": 11
+              },
+              {
+                "code": "CS0102",
+                "count": 10
+              },
+              {
+                "code": "CS1069",
+                "count": 9
+              },
+              {
+                "code": "CS0169",
+                "count": 8
+              },
+              {
+                "code": "CS0722",
+                "count": 7
+              },
+              {
+                "code": "CS8602",
+                "count": 6
+              },
+              {
+                "code": "CS9236",
+                "count": 5
+              },
+              {
+                "code": "CS8130",
+                "count": 5
+              }
+            ]
+          }
+        }
+      }
+    },
+    "report05OnlyCoverageLineChanged": false,
+    "report05ExcludingCoverageSHA256": "d1faeeeba77f9914cacf721f7232a6121dbe21406f7f0e1eb310c8cb57af9f06",
+    "otherChangesReviewed": [
+      "00: 검사 이동·촬영방식 PtoP/Flying 제약과 FINE 기본값을 Native 보정 계산과 구분",
+      "02: 동일 실행방식 제약 한행/원본917–929링크, 다음DoReady로 새Script 준비를 명시",
+      "03: 앞서재검완료한 공유→다음DoReady→SCAN 단계 유지"
+    ],
+    "changedReportFilesSincePreviousReview": [
+      "report/00_Commit_변경요약.md",
+      "report/02_가공_Review_영향.md",
+      "report/05_근거와검증.md"
+    ],
+    "sharedBaselineFixedCommit": "40b4fe64dfec5f0a6f0ace3997627932b1e913f0",
+    "report05OnlyCoverageAndAuthorshipClarificationChanged": true,
+    "priorGeneratedManifestSHA256BeforeVisualFix": "9d4ad4b259b9de028e226dcc6d37422b46640c650d194151417bfc711d520812",
+    "generatedManifestSHA256AtCheck": "c98932e7d1482de4bd952cd2962b1d1c67d7cf1139fe643d79da48c2cd66874a",
+    "generationPass": 2,
+    "manifestSHAStatus": "raw generated manifest before release validation/documentVersion augmentation; not the final published manifest SHA"
+  },
+  "limitationsCurrent": [
+    "passed는 독립 보고서 내용·소스 인용·분모·manual 의미/수정수용 검토이며 최종 Shared게시/다운로드/전체브라우저/실기 합격을 대신하지 않음",
+    "제품 Debug0경고/0오류는 Root 별도 검증 Clone의 실제 JSON을 읽은 것이며 이 agent는 제품/장비/벤더SDK를 실행하지 않음",
+    "manifest SHA는 gen2 생성 직후 근거로 기록했으며 통합 finalizer의 validation/documentVersion 준비 필드 추가 후 최종 게시 SHA와 달라질 수 있음",
+    "SVG 위치는 통합담당 actual Chromium DOM bbox·현물 SVG SHA를 독립 산술 대조했고 새 browser 실행은 하지 않음"
+  ],
+  "manualGeometryAdjustmentBaseline": {
+    "scope": "Root가 보존한 gen1 archive에서 수정 전6SVG/2spec 의미·edge 경로·node 박스 보존 대조용; label x/y는 해시에서 제외",
+    "archive": "private/pre-visual-fix/staging/A3Ref/manual",
+    "SVG": [
+      {
+        "path": "manual/architecture/diagrams/05-device.svg",
+        "priorGenerationSha256": "1b709860be2112ea03ec1178d1a5fff71e9c46d543292b3c06034ba91fe0f9bc",
+        "semantic": {
+          "text": [
+            "축 연결 검증과 TCP peer 상태 분리",
+            "9864b096 · 문서12.11.1 · 정적 소스/실기 미검증",
+            "연결",
+            "거부",
+            "통과",
+            "상태",
+            "peer",
+            "Setting 사용 Head·축",
+            "최신 Option 캐시",
+            "SDK Connect / Start",
+            "실제 Runtime.Axes",
+            "이름 불일치·구성 오류",
+            "close / Offline / 경고",
+            "검증 통과 Online",
+            "매 명령 전부 재검 아님",
+            "SocketServer client 집합",
+            "listener와 peer 별도",
+            "모듈 전체 헤더 집계",
+            "CONNECT는 Ready 아님",
+            "표시·계산·파일·실제 동작의 경계는 본문 참조 · 운영 레코드 미복제"
+          ],
+          "paths": [
+            "M0 0L10 5L0 10Z",
+            "M330 150L430 150",
+            "M730 150L830 150",
+            "M580 200L580 240L180 240L180 315",
+            "M180 415L180 440L980 440L980 415",
+            "M730 365L830 365"
+          ],
+          "rectangles": [
+            {
+              "width": "1160",
+              "height": "485",
+              "fill": "#f7fafc"
+            },
+            {
+              "x": "30",
+              "y": "100",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "430",
+              "y": "100",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "830",
+              "y": "100",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "30",
+              "y": "315",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "430",
+              "y": "315",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "830",
+              "y": "315",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            }
+          ]
+        },
+        "semanticSha256": "6f44707db7174b71b9ec2bc7c5c1f59a9aece804b880ac949fe17591bcef7928"
+      },
+      {
+        "path": "manual/architecture/diagrams/06-thread.svg",
+        "priorGenerationSha256": "90dfe3a9b97de9f37219c6deb24efb28a6a71fdc7c27315092e5c795076bd8cc",
+        "semantic": {
+          "text": [
+            "worker·계산 사본·UI await의 경계",
+            "9864b096 · 문서12.11.1 · 정적 소스/실기 미검증",
+            "연결 결과",
+            "표시",
+            "별도 적용",
+            "미처리 시",
+            "Automation 연결 worker",
+            "통신·상태 잠금 유지",
+            "검증 뒤 Offline / Online",
+            "SDK 즉시 취소 보장 아님",
+            "UI 모듈·peer 표시",
+            "응답 품질과 구분",
+            "preview Task.Run / 취소",
+            "frame 일치 후 게시",
+            "적용 modal / UI await",
+            "닫기 제한·timeout 없음",
+            "Dispatcher 예외 기록",
+            "Handled 흡수 제거",
+            "표시·계산·파일·실제 동작의 경계는 본문 참조 · 운영 레코드 미복제"
+          ],
+          "paths": [
+            "M0 0L10 5L0 10Z",
+            "M330 150L430 150",
+            "M730 150L830 150",
+            "M330 365L430 365",
+            "M730 365L830 365"
+          ],
+          "rectangles": [
+            {
+              "width": "1160",
+              "height": "485",
+              "fill": "#f7fafc"
+            },
+            {
+              "x": "30",
+              "y": "100",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "430",
+              "y": "100",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "830",
+              "y": "100",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "30",
+              "y": "315",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "430",
+              "y": "315",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "830",
+              "y": "315",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            }
+          ]
+        },
+        "semanticSha256": "6ccf41547130444ce8a4e9c8f3eb53fb562ec22e3c757bf8a0b3bbbdaaf36a0c"
+      },
+      {
+        "path": "manual/architecture/diagrams/07-change.svg",
+        "priorGenerationSha256": "20d18c42f52f29f20185262ad6f90713922ce260a804145149c82514f9e9aaf1",
+        "semantic": {
+          "text": [
+            "12.11.1 변경 영향과 검증 범위",
+            "9864b096 · 문서12.11.1 · 정적 소스/실기 미검증",
+            "diff",
+            "문서화",
+            "검증 범위",
+            "합산 금지",
+            "별도 확인",
+            "c8fadf0b → 9864b096",
+            "원본 master Ver12.9.0",
+            "Native·직접검사·연결 검증",
+            "UI 진입 정책과 수학 분리",
+            "상세 호출·저장 경계",
+            "단위·취소·오류·소비자",
+            "과거 시험은 원본별 이력",
+            "Core300·수치20 재합산 안함",
+            "전체 Debug 빌드는 별도",
+            "정적 검토·실기 미실행",
+            "현장 검증이 남은 경계",
+            "현재 위치·재검·축명·복구",
+            "표시·계산·파일·실제 동작의 경계는 본문 참조 · 운영 레코드 미복제"
+          ],
+          "paths": [
+            "M0 0L10 5L0 10Z",
+            "M330 150L430 150",
+            "M730 150L830 150",
+            "M580 200L580 240L580 240L580 315",
+            "M330 365L430 365",
+            "M730 365L830 365"
+          ],
+          "rectangles": [
+            {
+              "width": "1160",
+              "height": "485",
+              "fill": "#f7fafc"
+            },
+            {
+              "x": "30",
+              "y": "100",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "430",
+              "y": "100",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "830",
+              "y": "100",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "30",
+              "y": "315",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "430",
+              "y": "315",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "830",
+              "y": "315",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            }
+          ]
+        },
+        "semanticSha256": "b72aa2b437d301dc9feecd8d8b0f7c3f8aafac134b371e05faf6797bfbae1e0b"
+      },
+      {
+        "path": "manual/architecture/diagrams/11-manual-inspection.svg",
+        "priorGenerationSha256": "f45ff18c4f8b55da3ab1eaa01778f6bb9efeb0d84ba52ca67fb9dc632b50000d",
+        "semantic": {
+          "text": [
+            "Native 자동 계산·live와 최종 적용 분리",
+            "9864b096 · 문서12.11.1 · 정적 소스/실기 미검증",
+            "계산",
+            "분류된 행 작업",
+            "판정",
+            "재열기",
+            "미리보기",
+            "적용",
+            "결과 CSV / Native",
+            "직접검사 출처 분류",
+            "자동 Δ 계산",
+            "OK·유한값·µm/mm",
+            "재검 live / 임시 보간",
+            "표시용·저장 후보 아님",
+            "한 non-OK면 묶음 거부",
+            "모두 OK면 새 Revision",
+            "B reader / F 갱신·누적",
+            "대상 밖 기존 행 보존",
+            "확인·진행창·조건 저장",
+            "commit과 재열기 구분",
+            "표시·계산·파일·실제 동작의 경계는 본문 참조 · 운영 레코드 미복제"
+          ],
+          "paths": [
+            "M0 0L10 5L0 10Z",
+            "M330 150L430 150",
+            "M180 200L180 215L980 215L980 200",
+            "M980 200L980 240L180 240L180 315",
+            "M180 315L180 265L580 265L580 200",
+            "M580 200L580 290L580 290L580 315",
+            "M730 365L830 365"
+          ],
+          "rectangles": [
+            {
+              "width": "1160",
+              "height": "485",
+              "fill": "#f7fafc"
+            },
+            {
+              "x": "30",
+              "y": "100",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "430",
+              "y": "100",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "830",
+              "y": "100",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "30",
+              "y": "315",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "430",
+              "y": "315",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "830",
+              "y": "315",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            }
+          ]
+        },
+        "semanticSha256": "39e8b302cb34d3f324dc974e25bfd6235563f8c232a86f31fc076e1b7416ede2"
+      },
+      {
+        "path": "manual/review/diagrams/review-08.svg",
+        "priorGenerationSha256": "98277eded7a3fde9333e1d6e864a28c5f0a27bf92d19e4026d35d357ace64f00",
+        "semantic": {
+          "text": [
+            "결과 Revision·미리보기·최종 파일의 구분",
+            "9864b096 · 문서12.11.1 · 정적 소스/실기 미검증",
+            "계산",
+            "재검",
+            "모두 OK",
+            "재열기",
+            "F 예고",
+            "확인",
+            "CSV Native·출처",
+            "직접검사 행 작업",
+            "자동 계산 Δ",
+            "DESIGN µm / mm",
+            "재검 live / 임시 표시",
+            "실제 저장 후보 아님",
+            "Revision 전체 OK만 저장",
+            "저장 뒤 재열기 실패 별도",
+            "최신 B / 갱신·누적 F",
+            "미계산 기존 Shot 유지",
+            "적용 확인·UI 진행창",
+            "조건부 writer·DoReady",
+            "표시·계산·파일·실제 동작의 경계는 본문 참조 · 운영 레코드 미복제"
+          ],
+          "paths": [
+            "M0 0L10 5L0 10Z",
+            "M330 150L430 150",
+            "M180 200L180 215L980 215L980 200",
+            "M980 200L980 240L180 240L180 315",
+            "M180 315L180 265L580 265L580 200",
+            "M580 200L580 290L580 290L580 315",
+            "M730 365L830 365"
+          ],
+          "rectangles": [
+            {
+              "width": "1160",
+              "height": "485",
+              "fill": "#f7fafc"
+            },
+            {
+              "x": "30",
+              "y": "100",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "430",
+              "y": "100",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "830",
+              "y": "100",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "30",
+              "y": "315",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "430",
+              "y": "315",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "830",
+              "y": "315",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            }
+          ]
+        },
+        "semanticSha256": "22ed27a03054d6e1ce6af2dd41349b4e3a4cfa528c9ff0926d8821955c425f5b"
+      },
+      {
+        "path": "manual/review/diagrams/review-10.svg",
+        "priorGenerationSha256": "6576ce69037055c534b0c76a97341948436561adf5ebfa816fb307e4fa8e992c",
+        "semantic": {
+          "text": [
+            "결과 편집·출처 분류·Native 보정",
+            "9864b096 · 문서12.11.1 · 정적 소스/실기 미검증",
+            "작업",
+            "현재 위치 검사",
+            "일반 재검",
+            "Find OK 표시",
+            "Find NG 즉시 거부",
+            "재검 non-OK",
+            "전부 OK",
+            "ResultSource 분류",
+            "legacy·MEASURED 등",
+            "단축 X/Y 판정 유지",
+            "XY는 기준 판정 승계",
+            "Find Mark 현재 위치",
+            "선택 Shot 이동 아님",
+            "live / Native 임시 보간",
+            "파일 저장과 분리",
+            "non-OK 묶음 저장 거부",
+            "원본 결과·Offset 유지",
+            "OK Revision 재열기",
+            "완료 frame만 보정 적용",
+            "표시·계산·파일·실제 동작의 경계는 본문 참조 · 운영 레코드 미복제"
+          ],
+          "paths": [
+            "M0 0L10 5L0 10Z",
+            "M330 150L430 150",
+            "M180 200L180 215L980 215L980 200",
+            "M180 200L180 240L180 240L180 315",
+            "M980 200L980 265L180 265L180 315",
+            "M980 200L980 290L580 290L580 315",
+            "M330 365L430 365",
+            "M180 415L180 440L980 440L980 415"
+          ],
+          "rectangles": [
+            {
+              "width": "1160",
+              "height": "485",
+              "fill": "#f7fafc"
+            },
+            {
+              "x": "30",
+              "y": "100",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "430",
+              "y": "100",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "830",
+              "y": "100",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "30",
+              "y": "315",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "430",
+              "y": "315",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            },
+            {
+              "x": "830",
+              "y": "315",
+              "width": "300",
+              "height": "100",
+              "rx": "10",
+              "fill": "white",
+              "stroke": "#9db6cc"
+            }
+          ]
+        },
+        "semanticSha256": "1d7452c3ddda70e0bc44ffeb5f2ec1b6fa16eee19bca23a546fbfb4a553f4e38"
+      }
+    ],
+    "specs": [
+      {
+        "path": "manual/architecture/diagram-spec.json",
+        "priorGenerationSha256": "1915a3accff58335609eeb8b4d17e2b7563df65292d247d30f6772a7b4b82e4a",
+        "semantic": [
+          {
+            "id": "05-device",
+            "title": "축 연결 검증과 TCP peer 상태 분리",
+            "nodes": [
+              {
+                "id": "n0",
+                "label": "Setting 사용 Head·축 · 최신 Option 캐시",
+                "lines": [
+                  "Setting 사용 Head·축",
+                  "최신 Option 캐시"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n1",
+                "label": "SDK Connect / Start · 실제 Runtime.Axes",
+                "lines": [
+                  "SDK Connect / Start",
+                  "실제 Runtime.Axes"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n2",
+                "label": "이름 불일치·구성 오류 · close / Offline / 경고",
+                "lines": [
+                  "이름 불일치·구성 오류",
+                  "close / Offline / 경고"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n3",
+                "label": "검증 통과 Online · 매 명령 전부 재검 아님",
+                "lines": [
+                  "검증 통과 Online",
+                  "매 명령 전부 재검 아님"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n4",
+                "label": "SocketServer client 집합 · listener와 peer 별도",
+                "lines": [
+                  "SocketServer client 집합",
+                  "listener와 peer 별도"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n5",
+                "label": "모듈 전체 헤더 집계 · CONNECT는 Ready 아님",
+                "lines": [
+                  "모듈 전체 헤더 집계",
+                  "CONNECT는 Ready 아님"
+                ],
+                "kind": "step"
+              }
+            ],
+            "edges": [
+              {
+                "source": "n0",
+                "target": "n1",
+                "from": null,
+                "to": null,
+                "label": "연결"
+              },
+              {
+                "source": "n1",
+                "target": "n2",
+                "from": null,
+                "to": null,
+                "label": "거부"
+              },
+              {
+                "source": "n1",
+                "target": "n3",
+                "from": null,
+                "to": null,
+                "label": "통과"
+              },
+              {
+                "source": "n3",
+                "target": "n5",
+                "from": null,
+                "to": null,
+                "label": "상태"
+              },
+              {
+                "source": "n4",
+                "target": "n5",
+                "from": null,
+                "to": null,
+                "label": "peer"
+              }
+            ],
+            "notes": null,
+            "description": null
+          },
+          {
+            "id": "06-thread",
+            "title": "worker·계산 사본·UI await의 경계",
+            "nodes": [
+              {
+                "id": "n0",
+                "label": "Automation 연결 worker · 통신·상태 잠금 유지",
+                "lines": [
+                  "Automation 연결 worker",
+                  "통신·상태 잠금 유지"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n1",
+                "label": "검증 뒤 Offline / Online · SDK 즉시 취소 보장 아님",
+                "lines": [
+                  "검증 뒤 Offline / Online",
+                  "SDK 즉시 취소 보장 아님"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n2",
+                "label": "UI 모듈·peer 표시 · 응답 품질과 구분",
+                "lines": [
+                  "UI 모듈·peer 표시",
+                  "응답 품질과 구분"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n3",
+                "label": "preview Task.Run / 취소 · frame 일치 후 게시",
+                "lines": [
+                  "preview Task.Run / 취소",
+                  "frame 일치 후 게시"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n4",
+                "label": "적용 modal / UI await · 닫기 제한·timeout 없음",
+                "lines": [
+                  "적용 modal / UI await",
+                  "닫기 제한·timeout 없음"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n5",
+                "label": "Dispatcher 예외 기록 · Handled 흡수 제거",
+                "lines": [
+                  "Dispatcher 예외 기록",
+                  "Handled 흡수 제거"
+                ],
+                "kind": "step"
+              }
+            ],
+            "edges": [
+              {
+                "source": "n0",
+                "target": "n1",
+                "from": null,
+                "to": null,
+                "label": "연결 결과"
+              },
+              {
+                "source": "n1",
+                "target": "n2",
+                "from": null,
+                "to": null,
+                "label": "표시"
+              },
+              {
+                "source": "n3",
+                "target": "n4",
+                "from": null,
+                "to": null,
+                "label": "별도 적용"
+              },
+              {
+                "source": "n4",
+                "target": "n5",
+                "from": null,
+                "to": null,
+                "label": "미처리 시"
+              }
+            ],
+            "notes": null,
+            "description": null
+          },
+          {
+            "id": "07-change",
+            "title": "12.11.1 변경 영향과 검증 범위",
+            "nodes": [
+              {
+                "id": "n0",
+                "label": "c8fadf0b → 9864b096 · 원본 master Ver12.9.0",
+                "lines": [
+                  "c8fadf0b → 9864b096",
+                  "원본 master Ver12.9.0"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n1",
+                "label": "Native·직접검사·연결 검증 · UI 진입 정책과 수학 분리",
+                "lines": [
+                  "Native·직접검사·연결 검증",
+                  "UI 진입 정책과 수학 분리"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n2",
+                "label": "상세 호출·저장 경계 · 단위·취소·오류·소비자",
+                "lines": [
+                  "상세 호출·저장 경계",
+                  "단위·취소·오류·소비자"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n3",
+                "label": "과거 시험은 원본별 이력 · Core300·수치20 재합산 안함",
+                "lines": [
+                  "과거 시험은 원본별 이력",
+                  "Core300·수치20 재합산 안함"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n4",
+                "label": "전체 Debug 빌드는 별도 · 정적 검토·실기 미실행",
+                "lines": [
+                  "전체 Debug 빌드는 별도",
+                  "정적 검토·실기 미실행"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n5",
+                "label": "현장 검증이 남은 경계 · 현재 위치·재검·축명·복구",
+                "lines": [
+                  "현장 검증이 남은 경계",
+                  "현재 위치·재검·축명·복구"
+                ],
+                "kind": "step"
+              }
+            ],
+            "edges": [
+              {
+                "source": "n0",
+                "target": "n1",
+                "from": null,
+                "to": null,
+                "label": "diff"
+              },
+              {
+                "source": "n1",
+                "target": "n2",
+                "from": null,
+                "to": null,
+                "label": "문서화"
+              },
+              {
+                "source": "n1",
+                "target": "n4",
+                "from": null,
+                "to": null,
+                "label": "검증 범위"
+              },
+              {
+                "source": "n3",
+                "target": "n4",
+                "from": null,
+                "to": null,
+                "label": "합산 금지"
+              },
+              {
+                "source": "n4",
+                "target": "n5",
+                "from": null,
+                "to": null,
+                "label": "별도 확인"
+              }
+            ],
+            "notes": null,
+            "description": null
+          },
+          {
+            "id": "11-manual-inspection",
+            "title": "Native 자동 계산·live와 최종 적용 분리",
+            "nodes": [
+              {
+                "id": "n0",
+                "label": "결과 CSV / Native · 직접검사 출처 분류",
+                "lines": [
+                  "결과 CSV / Native",
+                  "직접검사 출처 분류"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n1",
+                "label": "자동 Δ 계산 · OK·유한값·µm/mm",
+                "lines": [
+                  "자동 Δ 계산",
+                  "OK·유한값·µm/mm"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n2",
+                "label": "재검 live / 임시 보간 · 표시용·저장 후보 아님",
+                "lines": [
+                  "재검 live / 임시 보간",
+                  "표시용·저장 후보 아님"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n3",
+                "label": "한 non-OK면 묶음 거부 · 모두 OK면 새 Revision",
+                "lines": [
+                  "한 non-OK면 묶음 거부",
+                  "모두 OK면 새 Revision"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n4",
+                "label": "B reader / F 갱신·누적 · 대상 밖 기존 행 보존",
+                "lines": [
+                  "B reader / F 갱신·누적",
+                  "대상 밖 기존 행 보존"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n5",
+                "label": "확인·진행창·조건 저장 · commit과 재열기 구분",
+                "lines": [
+                  "확인·진행창·조건 저장",
+                  "commit과 재열기 구분"
+                ],
+                "kind": "step"
+              }
+            ],
+            "edges": [
+              {
+                "source": "n0",
+                "target": "n1",
+                "from": null,
+                "to": null,
+                "label": "계산"
+              },
+              {
+                "source": "n0",
+                "target": "n2",
+                "from": null,
+                "to": null,
+                "label": "분류된 행 작업"
+              },
+              {
+                "source": "n2",
+                "target": "n3",
+                "from": null,
+                "to": null,
+                "label": "판정"
+              },
+              {
+                "source": "n3",
+                "target": "n1",
+                "from": null,
+                "to": null,
+                "label": "재열기"
+              },
+              {
+                "source": "n1",
+                "target": "n4",
+                "from": null,
+                "to": null,
+                "label": "미리보기"
+              },
+              {
+                "source": "n4",
+                "target": "n5",
+                "from": null,
+                "to": null,
+                "label": "적용"
+              }
+            ],
+            "notes": null,
+            "description": null
+          }
+        ],
+        "semanticSha256": "234046a042d91d6dafadb799f170c59c826ee31e1e78ab7978236e8d53b16e68"
+      },
+      {
+        "path": "manual/review/diagram-spec.json",
+        "priorGenerationSha256": "9d93e8bd042fc66fed2e41057634c09ebd58c5a8b40b390c8ba1ddb245db748b",
+        "semantic": [
+          {
+            "id": "review-08",
+            "title": "결과 Revision·미리보기·최종 파일의 구분",
+            "nodes": [
+              {
+                "id": "n0",
+                "label": "CSV Native·출처\n직접검사 행 작업",
+                "lines": [
+                  "CSV Native·출처",
+                  "직접검사 행 작업"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n1",
+                "label": "자동 계산 Δ\nDESIGN µm / mm",
+                "lines": [
+                  "자동 계산 Δ",
+                  "DESIGN µm / mm"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n2",
+                "label": "재검 live / 임시 표시\n실제 저장 후보 아님",
+                "lines": [
+                  "재검 live / 임시 표시",
+                  "실제 저장 후보 아님"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n3",
+                "label": "Revision 전체 OK만 저장\n저장 뒤 재열기 실패 별도",
+                "lines": [
+                  "Revision 전체 OK만 저장",
+                  "저장 뒤 재열기 실패 별도"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n4",
+                "label": "최신 B / 갱신·누적 F\n미계산 기존 Shot 유지",
+                "lines": [
+                  "최신 B / 갱신·누적 F",
+                  "미계산 기존 Shot 유지"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n5",
+                "label": "적용 확인·UI 진행창\n조건부 writer·DoReady",
+                "lines": [
+                  "적용 확인·UI 진행창",
+                  "조건부 writer·DoReady"
+                ],
+                "kind": "step"
+              }
+            ],
+            "edges": [
+              {
+                "source": null,
+                "target": null,
+                "from": "n0",
+                "to": "n1",
+                "label": "계산"
+              },
+              {
+                "source": null,
+                "target": null,
+                "from": "n0",
+                "to": "n2",
+                "label": "재검"
+              },
+              {
+                "source": null,
+                "target": null,
+                "from": "n2",
+                "to": "n3",
+                "label": "모두 OK"
+              },
+              {
+                "source": null,
+                "target": null,
+                "from": "n3",
+                "to": "n1",
+                "label": "재열기"
+              },
+              {
+                "source": null,
+                "target": null,
+                "from": "n1",
+                "to": "n4",
+                "label": "F 예고"
+              },
+              {
+                "source": null,
+                "target": null,
+                "from": "n4",
+                "to": "n5",
+                "label": "확인"
+              }
+            ],
+            "notes": [
+              "실제 상위 INSPECTION은 CManualInspectionSampleView입니다. Controller 코어와 구분합니다.",
+              "Sample Init는 모델 전체0+INITIALIZED 저장. 갱신/누적 미리보기 선택 후 적용합니다."
+            ],
+            "description": null
+          },
+          {
+            "id": "review-10",
+            "title": "결과 편집·출처 분류·Native 보정",
+            "nodes": [
+              {
+                "id": "n0",
+                "label": "ResultSource 분류\nlegacy·MEASURED 등",
+                "lines": [
+                  "ResultSource 분류",
+                  "legacy·MEASURED 등"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n1",
+                "label": "단축 X/Y 판정 유지\nXY는 기준 판정 승계",
+                "lines": [
+                  "단축 X/Y 판정 유지",
+                  "XY는 기준 판정 승계"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n2",
+                "label": "Find Mark 현재 위치\n선택 Shot 이동 아님",
+                "lines": [
+                  "Find Mark 현재 위치",
+                  "선택 Shot 이동 아님"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n3",
+                "label": "live / Native 임시 보간\n파일 저장과 분리",
+                "lines": [
+                  "live / Native 임시 보간",
+                  "파일 저장과 분리"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n4",
+                "label": "non-OK 묶음 저장 거부\n원본 결과·Offset 유지",
+                "lines": [
+                  "non-OK 묶음 저장 거부",
+                  "원본 결과·Offset 유지"
+                ],
+                "kind": "step"
+              },
+              {
+                "id": "n5",
+                "label": "OK Revision 재열기\n완료 frame만 보정 적용",
+                "lines": [
+                  "OK Revision 재열기",
+                  "완료 frame만 보정 적용"
+                ],
+                "kind": "step"
+              }
+            ],
+            "edges": [
+              {
+                "source": null,
+                "target": null,
+                "from": "n0",
+                "to": "n1",
+                "label": "작업"
+              },
+              {
+                "source": null,
+                "target": null,
+                "from": "n0",
+                "to": "n2",
+                "label": "현재 위치 검사"
+              },
+              {
+                "source": null,
+                "target": null,
+                "from": "n0",
+                "to": "n3",
+                "label": "일반 재검"
+              },
+              {
+                "source": null,
+                "target": null,
+                "from": "n2",
+                "to": "n3",
+                "label": "Find OK 표시"
+              },
+              {
+                "source": null,
+                "target": null,
+                "from": "n2",
+                "to": "n4",
+                "label": "Find NG 즉시 거부"
+              },
+              {
+                "source": null,
+                "target": null,
+                "from": "n3",
+                "to": "n4",
+                "label": "재검 non-OK"
+              },
+              {
+                "source": null,
+                "target": null,
+                "from": "n3",
+                "to": "n5",
+                "label": "전부 OK"
+              }
+            ],
+            "notes": [
+              "12/08 c8 과거 순수수치20/20은 이번 미실행·합산0입니다. 실제 현장 동작 합격과 구분합니다.",
+              "직접검사 출처 분류는 편집·복사·재검·Find Mark의 가드입니다. Offset 계산 본체의 OK·finite 모집단과 구분합니다."
+            ],
+            "description": "ResultSource로 작업 가능 행을 분류하고 X/Y 단축 복사와 XY 판정 승계를 구분합니다. 현재 위치 Find Mark와 live 임시 계산 뒤 non-OK 묶음 거부 또는 OK Revision 저장·재열기를 거치며, 별도 완료 frame의 최종 Offset 적용과 나눕니다."
+          }
+        ],
+        "semanticSha256": "8d3eeb343254eadc52e7a57a16d8a31f6c49c93139aa40cabf6651722312b56a"
+      }
+    ]
+  },
+  "authorshipClarification": {
+    "reviewedAt": "2026-12-11T09:29:04.669480+09:00",
+    "path": "report/05_근거와검증.md",
+    "before": "사람이 원문을 따라 작성한 manual 상세장",
+    "after": "에이전트가 원문을 직접 추적한 manual 상세장",
+    "onlyThisSentenceBeyondCoverageChanged": true,
+    "noHumanReviewClaim": true,
+    "newReportSHA256": "cd0c972c3dd6d0f25094b3ccd768b4ec0a7163f215f1132735b5c1aa926282bd",
+    "newExcludingCoverageSHA256": "d1faeeeba77f9914cacf721f7232a6121dbe21406f7f0e1eb310c8cb57af9f06"
+  },
+  "manualGeometryAdjustmentFinal": {
+    "passed": true,
+    "baselineArchive": "private/pre-visual-fix/staging/A3Ref/manual",
+    "SVG": [
+      {
+        "path": "manual/architecture/diagrams/05-device.svg",
+        "sha256": "4550672e19df691567927d6ba9d1ca2d70a0fd596a4107c383651e034c7edade",
+        "textUnchanged": true,
+        "edgePathsUnchanged": true,
+        "nodeGeometryUnchanged": true,
+        "allowedQAMetadata": "data-node-id"
+      },
+      {
+        "path": "manual/architecture/diagrams/06-thread.svg",
+        "sha256": "dd616dbdf7789aad3f497e88fbd43c19f9c26f03cfa452f64e759b68ed789b3d",
+        "textUnchanged": true,
+        "edgePathsUnchanged": true,
+        "nodeGeometryUnchanged": true,
+        "allowedQAMetadata": "data-node-id"
+      },
+      {
+        "path": "manual/architecture/diagrams/07-change.svg",
+        "sha256": "23761523058cf480b7cc4468a851b90acae71321c1352c9c288f49ff3f4cf787",
+        "textUnchanged": true,
+        "edgePathsUnchanged": true,
+        "nodeGeometryUnchanged": true,
+        "allowedQAMetadata": "data-node-id"
+      },
+      {
+        "path": "manual/architecture/diagrams/11-manual-inspection.svg",
+        "sha256": "f6a1853df2ec4d9d5147fffd12bcd04c3fb9b89ad3bde6be83ee0330fa444e87",
+        "textUnchanged": true,
+        "edgePathsUnchanged": true,
+        "nodeGeometryUnchanged": true,
+        "allowedQAMetadata": "data-node-id"
+      },
+      {
+        "path": "manual/review/diagrams/review-08.svg",
+        "sha256": "0d3b506a3573df9d89d26eb9ead6a7761639dbf7f523a724514795e3999decbd",
+        "textUnchanged": true,
+        "edgePathsUnchanged": true,
+        "nodeGeometryUnchanged": true,
+        "allowedQAMetadata": "data-node-id"
+      },
+      {
+        "path": "manual/review/diagrams/review-10.svg",
+        "sha256": "f9eb88ab0304a0d0e7b4471e2a96f62f0e3045866a83a764d8c6f45586147339",
+        "textUnchanged": true,
+        "edgePathsUnchanged": true,
+        "nodeGeometryUnchanged": true,
+        "allowedQAMetadata": "data-node-id"
+      }
+    ],
+    "specs": [
+      {
+        "path": "manual/architecture/diagram-spec.json",
+        "sha256": "8106789bdf55c70d3672536453bf75010a3ffd6aba02d309b5f91bb062c6f984",
+        "changedFields": [
+          "/diagrams/4/edges/0/layout",
+          "/diagrams/4/edges/1/layout",
+          "/diagrams/4/edges/2/layout",
+          "/diagrams/4/edges/3/layout",
+          "/diagrams/4/edges/4/layout",
+          "/diagrams/4/layoutEvidence",
+          "/diagrams/5/edges/0/layout",
+          "/diagrams/5/edges/1/layout",
+          "/diagrams/5/edges/2/layout",
+          "/diagrams/5/edges/3/layout",
+          "/diagrams/5/layoutEvidence",
+          "/diagrams/6/edges/0/layout",
+          "/diagrams/6/edges/1/layout",
+          "/diagrams/6/edges/2/layout",
+          "/diagrams/6/edges/3/layout",
+          "/diagrams/6/edges/4/layout",
+          "/diagrams/6/layoutEvidence",
+          "/diagrams/10/edges/0/layout",
+          "/diagrams/10/edges/1/layout",
+          "/diagrams/10/edges/2/layout",
+          "/diagrams/10/edges/3/layout",
+          "/diagrams/10/edges/4/layout",
+          "/diagrams/10/edges/5/layout",
+          "/diagrams/10/layoutEvidence"
+        ],
+        "semanticUnchanged": true,
+        "allowedAdditionalMetadata": "edge layout(path,labelX,labelY,textAnchor) and layoutEvidence; labels/directed edge set unchanged"
+      },
+      {
+        "path": "manual/review/diagram-spec.json",
+        "sha256": "66fa52457b806c3c88afbd79ee7b64ccb5f26844872377269ab42b411e2bc676",
+        "changedFields": [
+          "/diagrams/7/edges/0/layout",
+          "/diagrams/7/edges/1/layout",
+          "/diagrams/7/edges/2/layout",
+          "/diagrams/7/edges/3/layout",
+          "/diagrams/7/edges/4/layout",
+          "/diagrams/7/edges/5/layout",
+          "/diagrams/7/layoutEvidence",
+          "/diagrams/9/edges/0/layout",
+          "/diagrams/9/edges/1/layout",
+          "/diagrams/9/edges/2/layout",
+          "/diagrams/9/edges/3/layout",
+          "/diagrams/9/edges/4/layout",
+          "/diagrams/9/edges/5/layout",
+          "/diagrams/9/edges/6/layout",
+          "/diagrams/9/layoutEvidence"
+        ],
+        "semanticUnchanged": true,
+        "allowedAdditionalMetadata": "edge layout(path,labelX,labelY,textAnchor) and layoutEvidence; labels/directed edge set unchanged"
+      }
+    ],
+    "authorshipChanges": [
+      {
+        "path": "manual/architecture/09_Log_PM_큐와_이력추적.md",
+        "sha256": "1a41a48e7b2f55182f439f6e827f41a7614f94173b23db0bb897c3867536faa8",
+        "before": "이 장은 사람이 새 파일",
+        "after": "이 장은 에이전트가 새 파일",
+        "onlyAuthorshipWordingChanged": true
+      },
+      {
+        "path": "manual/review/08_ManualInspection_최종보정_연결.md",
+        "sha256": "cb454dc176e0b21b2de640c04b0ed90632ed2a94f5e3f833f44b3eb2ad1b4042",
+        "before": "경계를 사람이 따라간 설명입니다.",
+        "after": "경계를 에이전트가 직접 소스 추적으로 작성한 설명입니다.",
+        "onlyAuthorshipWordingChanged": true
+      }
+    ],
+    "onlyExpectedTenFilesChangedFromGen1": true,
+    "manualFiles": 43,
+    "ownerReportedManualDigest": "6003fae08dbe823078ab5915253d913ea039b5103f1e8781420804c21dedfa66",
+    "recordedDOMGeometryRecalculation": {
+      "path": "private/visual-fix/visual-fix-validation.json",
+      "sha256": "2697f241ee832fc9b1daf749ed639c360eb343169c07e85617bc822137f2b4d5",
+      "currentInputSVGHashesMatched": true,
+      "labels": 33,
+      "nodes": 36,
+      "labelHalo": 2.5,
+      "labelNodeIntersections": [],
+      "labelPairIntersections": [],
+      "scope": "통합담당 Chromium DOM bbox JSON을 독립 산술로 재검; 이 agent의 신규 browser/설비 실행은 없음"
+    }
+  },
+  "generation2ManualConsumption": {
+    "passed": true,
+    "fileCount": 43,
+    "files": [
+      {
+        "path": "manual/architecture/01-startup-and-composition.md",
+        "sha256": "756497cdc7b53db3dee1de3dfb97b2203d9c673c733e3bea8398191bfe54bd78"
+      },
+      {
+        "path": "manual/architecture/02-recipe-settings-and-csv.md",
+        "sha256": "3cf97e0dae8e8bb271485d2d47606faebe5059a1af2a42712780760aa6522145"
+      },
+      {
+        "path": "manual/architecture/03-coordinate-script-and-mof.md",
+        "sha256": "9476466c188b6ee67ad514e97824f80c97a0203b6f7e8aa944997b1f35f2213a"
+      },
+      {
+        "path": "manual/architecture/04-product-and-station-lifecycle.md",
+        "sha256": "b8fa608bc9cc09e4db363ccfe733765c3fa3d3688a17300338edba1d55b6eeba"
+      },
+      {
+        "path": "manual/architecture/05-device-interfaces-and-drivers.md",
+        "sha256": "f4400a72024d818354188b79030f1fcd9af7c48d2a9d06580fb3f393b582406a"
+      },
+      {
+        "path": "manual/architecture/06-threading-snapshots-and-logs.md",
+        "sha256": "3ae211c792e34b127492303878b5830c1b8bf17a0dc85f931c2f46aa10e08176"
+      },
+      {
+        "path": "manual/architecture/07-change-impact-and-offline-reference.md",
+        "sha256": "cc261d68b248213af846d681eac848b0e3dd038ea45719dbacbfe80e16ff4c78"
+      },
+      {
+        "path": "manual/architecture/08-alarm-cause-analysis.md",
+        "sha256": "589360b554a5d6f74a1ba262af747a44243cfe15371a4f42fb4702af8df11cbb"
+      },
+      {
+        "path": "manual/architecture/09_Log_PM_큐와_이력추적.md",
+        "sha256": "1a41a48e7b2f55182f439f6e827f41a7614f94173b23db0bb897c3867536faa8"
+      },
+      {
+        "path": "manual/architecture/10-stage-glass-data-and-product-fields.md",
+        "sha256": "69ca83858dab6b4ea99116d3bb5d18a518182dd8975759daeb0e61141fae96f2"
+      },
+      {
+        "path": "manual/architecture/11-manual-inspection-ui-and-offset-flow.md",
+        "sha256": "9b6046ab26728b6cd1ad7d38564a945da26a1944824185cd14cd93a7ef134e43"
+      },
+      {
+        "path": "manual/architecture/diagram-spec.json",
+        "sha256": "8106789bdf55c70d3672536453bf75010a3ffd6aba02d309b5f91bb062c6f984"
+      },
+      {
+        "path": "manual/architecture/diagrams/01-startup.svg",
+        "sha256": "7f8523316a1eacd6a3bc1b6c088e83901d95a40605c69d66b66a2c8d61939cab"
+      },
+      {
+        "path": "manual/architecture/diagrams/02-recipe.svg",
+        "sha256": "04a6139e845014205ad12335ffcb1e4865cc30b382e02dd5b5f5d1177d4cb5a9"
+      },
+      {
+        "path": "manual/architecture/diagrams/03-coordinate.svg",
+        "sha256": "05a4f2c79adf5b7bae544e89a97b84027b8d345ca33adbb420e09eabefc3581e"
+      },
+      {
+        "path": "manual/architecture/diagrams/04-product.svg",
+        "sha256": "04714b3dc06a79a28165b00e5273a172d1bbc3f888fb8357109882cdbe0acb54"
+      },
+      {
+        "path": "manual/architecture/diagrams/05-device.svg",
+        "sha256": "4550672e19df691567927d6ba9d1ca2d70a0fd596a4107c383651e034c7edade"
+      },
+      {
+        "path": "manual/architecture/diagrams/06-thread.svg",
+        "sha256": "dd616dbdf7789aad3f497e88fbd43c19f9c26f03cfa452f64e759b68ed789b3d"
+      },
+      {
+        "path": "manual/architecture/diagrams/07-change.svg",
+        "sha256": "23761523058cf480b7cc4468a851b90acae71321c1352c9c288f49ff3f4cf787"
+      },
+      {
+        "path": "manual/architecture/diagrams/08-alarm.svg",
+        "sha256": "7769d1b166e9d7b07c1c52517e4e3af19d039bbcb29deb4817f45b08be8ed51c"
+      },
+      {
+        "path": "manual/architecture/diagrams/09-log.svg",
+        "sha256": "e26087ab950632f24c1dbc07e8b4f0d06f10a87f482cf389c72dc4dca43ee8f8"
+      },
+      {
+        "path": "manual/architecture/diagrams/10-stage-glass.svg",
+        "sha256": "bba1e26a688691e7eae7186a1dae61cd1ae651d6387c4c2a5666d523d18fabf7"
+      },
+      {
+        "path": "manual/architecture/diagrams/11-manual-inspection.svg",
+        "sha256": "f6a1853df2ec4d9d5147fffd12bcd04c3fb9b89ad3bde6be83ee0330fa444e87"
+      },
+      {
+        "path": "manual/architecture/README.md",
+        "sha256": "1145d8cea4493296fbdd2eb35920c4a1e03195fe37e57eba2201bdb0a92777a5"
+      },
+      {
+        "path": "manual/review/01_Review_계획과_좌표계.md",
+        "sha256": "c229b64d17564d7cbadf74fa8b5f498a72821e9da3cdf8627d9051a7b4f6d51c"
+      },
+      {
+        "path": "manual/review/02_Masking_Sampling_IOF.md",
+        "sha256": "c765c715a5c001f4a8efa823f4158f33616ffef7941a75caae9868890ba31b97"
+      },
+      {
+        "path": "manual/review/03_Vision_패킷과_단위.md",
+        "sha256": "8861616c40b591fdd8ac463de7ba22ca19e2287be486726c63052870180d8fe6"
+      },
+      {
+        "path": "manual/review/04_ReviewOffset_적용과_롤백.md",
+        "sha256": "eb915fd302ab77ff28eb5f3235ed622fd626dcc9cd133fc24a1acfeaa8fc13be"
+      },
+      {
+        "path": "manual/review/05_결과_Revision_Product_연결.md",
+        "sha256": "fdb9e14a5ca0be2b936940acd78002069efdce55ea742a83e36927bf099d5888"
+      },
+      {
+        "path": "manual/review/06_DefaultOffset_ZeroOrder_FirstBeam.md",
+        "sha256": "024d5e2ce976fb734864fbbe3a44b37fa0275fd86b0efd07a081fe9267971d9e"
+      },
+      {
+        "path": "manual/review/07_Align_Distortion_윈도우_복구.md",
+        "sha256": "507774ab650d5dbc6898fb000a66448af11d1f480dd2520f464cf49fa93a02a5"
+      },
+      {
+        "path": "manual/review/08_ManualInspection_최종보정_연결.md",
+        "sha256": "cb454dc176e0b21b2de640c04b0ed90632ed2a94f5e3f833f44b3eb2ad1b4042"
+      },
+      {
+        "path": "manual/review/diagram-spec.json",
+        "sha256": "66fa52457b806c3c88afbd79ee7b64ccb5f26844872377269ab42b411e2bc676"
+      },
+      {
+        "path": "manual/review/diagrams/review-01.svg",
+        "sha256": "b4e9be8168ee703a39769d3ca6f34a61bce273da985c7d1a1d37f977c38798b9"
+      },
+      {
+        "path": "manual/review/diagrams/review-02.svg",
+        "sha256": "cb6ef97d8986a5ba93a1c035b0259d70230a071a7b86e1d8c8a92de88cf94964"
+      },
+      {
+        "path": "manual/review/diagrams/review-03.svg",
+        "sha256": "f2101ee6d540495356727defa80c6856c9f50983f6c89a12e5d4467d6d48dce5"
+      },
+      {
+        "path": "manual/review/diagrams/review-04.svg",
+        "sha256": "f9f8bdbcec3e4473e58e9cf708dd73fd0945c87d74d93e5bed056a3906bccb7e"
+      },
+      {
+        "path": "manual/review/diagrams/review-05.svg",
+        "sha256": "31eeb1bca414e5e200b3fc85477933229d927b3df1ad9acb1b6858d98a4743d7"
+      },
+      {
+        "path": "manual/review/diagrams/review-06.svg",
+        "sha256": "32ada14fb0c2efa6a09404592fc02ffe399a91b976cff95d74dbf66a2c0bf728"
+      },
+      {
+        "path": "manual/review/diagrams/review-07.svg",
+        "sha256": "39459fd7fed597a8e3cc6dd07bf7b9a45cb83ec25fc22f78e18adf14a9d31cb0"
+      },
+      {
+        "path": "manual/review/diagrams/review-08.svg",
+        "sha256": "0d3b506a3573df9d89d26eb9ead6a7761639dbf7f523a724514795e3999decbd"
+      },
+      {
+        "path": "manual/review/diagrams/review-09.svg",
+        "sha256": "2bf3e5ae02b1d68ec80bc66d38a2007f1ed3690c77b22724dda14567740fe68f"
+      },
+      {
+        "path": "manual/review/diagrams/review-10.svg",
+        "sha256": "f9eb88ab0304a0d0e7b4471e2a96f62f0e3045866a83a764d8c6f45586147339"
+      }
+    ],
+    "scope": "new generation2 staging/manual content is byte-identical to frozen author manual; this is not final whole-site validation"
   }
 }

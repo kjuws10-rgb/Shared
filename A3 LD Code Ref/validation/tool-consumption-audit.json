@@ -1,21 +1,21 @@
 {
   "schemaVersion": "a3-generator-input-consumption-audit/1",
-  "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+  "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
   "generatorVersion": "12.02.0",
-  "plannedDocumentVersion": "12.08.0",
+  "plannedDocumentVersion": "12.11.1",
   "passed": true,
   "counts": {
-    "primaryFiles": 403,
+    "primaryFiles": 405,
     "optionalFiles": 457,
     "pyHtmlFiles": 13,
     "schemaFiles": 0,
-    "assertions": 1065,
-    "trackedFiles": 860,
+    "assertions": 1067,
+    "trackedFiles": 862,
     "manualFiles": 43,
     "manualMarkdown": 20,
     "manualSvg": 21,
-    "manualExactBytes": 19,
-    "manualNormalizationOnly": 24,
+    "manualExactBytes": 43,
+    "manualNormalizationOnly": 0,
     "toolSourceFiles": 9
   },
   "checks": [
@@ -1493,6 +1493,14 @@
     },
     {
       "name": "independent file-level retrieval scope Drilling.UI/Popup/CMofDisableDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/COffsetApplyProgressDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs",
       "passed": true
     },
     {

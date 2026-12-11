@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | 311f67d17de6905765a932d78a5ad8289023c4f4afd718155223bb99240335ac |
 | 파일 분류 | code |
 | 원본 크기/행 | 26,190 bytes / 361 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/SyncCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -37,7 +37,7 @@
 
 ### MethodDeclaration `RunSynchronizationChecks` · L8–330
 
-[tests/ManualInspection/ControllerHarness/SyncCases.cs:8–330](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L8-L330)
+[tests/ManualInspection/ControllerHarness/SyncCases.cs:8–330](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/SyncCases.cs#L8-L330)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1037,7 +1037,7 @@ flowchart TD
 
 ### MethodDeclaration `SetIncoming` · L332–343
 
-[tests/ManualInspection/ControllerHarness/SyncCases.cs:332–343](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L332-L343)
+[tests/ManualInspection/ControllerHarness/SyncCases.cs:332–343](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/SyncCases.cs#L332-L343)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1101,7 +1101,7 @@ flowchart TD
 
 ### MethodDeclaration `EngineFixture` · L345–351
 
-[tests/ManualInspection/ControllerHarness/SyncCases.cs:345–351](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L345-L351)
+[tests/ManualInspection/ControllerHarness/SyncCases.cs:345–351](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/SyncCases.cs#L345-L351)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1145,7 +1145,7 @@ flowchart TD
 
 ### MethodDeclaration `Import` · L353–354
 
-[tests/ManualInspection/ControllerHarness/SyncCases.cs:353–354](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L353-L354)
+[tests/ManualInspection/ControllerHarness/SyncCases.cs:353–354](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/SyncCases.cs#L353-L354)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1179,7 +1179,7 @@ flowchart TD
 
 ### MethodDeclaration `Until` · L356–360
 
-[tests/ManualInspection/ControllerHarness/SyncCases.cs:356–360](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/ControllerHarness/SyncCases.cs#L356-L360)
+[tests/ManualInspection/ControllerHarness/SyncCases.cs:356–360](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/ControllerHarness/SyncCases.cs#L356-L360)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

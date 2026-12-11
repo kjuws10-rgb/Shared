@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | 9a339a0c2820bad73fdd4188af73578d39be9d12fbe89d8ec726b057bef7a1d9 |
 | 파일 분류 | code |
 | 원본 크기/행 | 10,568 bytes / 118 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/HardeningCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/HardeningCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -37,7 +37,7 @@
 
 ### MethodDeclaration `Hardening` · L9–117
 
-[tests/ManualInspection/UiHarness/HardeningCases.cs:9–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/HardeningCases.cs#L9-L117)
+[tests/ManualInspection/UiHarness/HardeningCases.cs:9–117](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/HardeningCases.cs#L9-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -439,7 +439,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ClickScatter` · L26–27
 
-[tests/ManualInspection/UiHarness/HardeningCases.cs:26–27](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/HardeningCases.cs#L26-L27)
+[tests/ManualInspection/UiHarness/HardeningCases.cs:26–27](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/HardeningCases.cs#L26-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -475,7 +475,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Visible` · L28–28
 
-[tests/ManualInspection/UiHarness/HardeningCases.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/HardeningCases.cs#L28-L28)
+[tests/ManualInspection/UiHarness/HardeningCases.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/HardeningCases.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -502,7 +502,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Execute` · L29–30
 
-[tests/ManualInspection/UiHarness/HardeningCases.cs:29–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/HardeningCases.cs#L29-L30)
+[tests/ManualInspection/UiHarness/HardeningCases.cs:29–30](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/HardeningCases.cs#L29-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -540,7 +540,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Refresh` · L31–31
 
-[tests/ManualInspection/UiHarness/HardeningCases.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/tests/ManualInspection/UiHarness/HardeningCases.cs#L31-L31)
+[tests/ManualInspection/UiHarness/HardeningCases.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/tests/ManualInspection/UiHarness/HardeningCases.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

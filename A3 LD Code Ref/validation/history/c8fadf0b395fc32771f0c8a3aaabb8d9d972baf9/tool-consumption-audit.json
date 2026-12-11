@@ -1,0 +1,4287 @@
+{
+  "schemaVersion": "a3-generator-input-consumption-audit/1",
+  "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
+  "generatorVersion": "12.02.0",
+  "plannedDocumentVersion": "12.08.0",
+  "passed": true,
+  "counts": {
+    "primaryFiles": 403,
+    "optionalFiles": 457,
+    "pyHtmlFiles": 13,
+    "schemaFiles": 0,
+    "assertions": 1065,
+    "trackedFiles": 860,
+    "manualFiles": 43,
+    "manualMarkdown": 20,
+    "manualSvg": 21,
+    "manualExactBytes": 19,
+    "manualNormalizationOnly": 24,
+    "toolSourceFiles": 9
+  },
+  "checks": [
+    {
+      "name": "current manifest source HEAD",
+      "passed": true
+    },
+    {
+      "name": "unchanged generator/extractor version",
+      "passed": true
+    },
+    {
+      "name": "consumed manual current source HEAD",
+      "passed": true
+    },
+    {
+      "name": "manual consumed complete current path set",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/01-startup-and-composition.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/01-startup-and-composition.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/02-recipe-settings-and-csv.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/02-recipe-settings-and-csv.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/03-coordinate-script-and-mof.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/03-coordinate-script-and-mof.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/04-product-and-station-lifecycle.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/04-product-and-station-lifecycle.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/05-device-interfaces-and-drivers.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/05-device-interfaces-and-drivers.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/06-threading-snapshots-and-logs.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/06-threading-snapshots-and-logs.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/07-change-impact-and-offline-reference.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/07-change-impact-and-offline-reference.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/08-alarm-cause-analysis.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/08-alarm-cause-analysis.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/09_Log_PM_큐와_이력추적.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/09_Log_PM_큐와_이력추적.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/10-stage-glass-data-and-product-fields.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/10-stage-glass-data-and-product-fields.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/diagram-spec.json",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/diagram-spec.json",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/diagrams/01-startup.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/diagrams/01-startup.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy architecture/diagrams/01-startup.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/diagrams/02-recipe.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/diagrams/02-recipe.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy architecture/diagrams/02-recipe.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/diagrams/03-coordinate.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/diagrams/03-coordinate.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy architecture/diagrams/03-coordinate.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/diagrams/04-product.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/diagrams/04-product.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy architecture/diagrams/04-product.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/diagrams/05-device.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/diagrams/05-device.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy architecture/diagrams/05-device.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/diagrams/06-thread.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/diagrams/06-thread.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy architecture/diagrams/06-thread.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/diagrams/07-change.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/diagrams/07-change.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy architecture/diagrams/07-change.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/diagrams/08-alarm.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/diagrams/08-alarm.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy architecture/diagrams/08-alarm.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/diagrams/09-log.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/diagrams/09-log.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy architecture/diagrams/09-log.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/diagrams/10-stage-glass.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/diagrams/10-stage-glass.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy architecture/diagrams/10-stage-glass.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/diagrams/11-manual-inspection.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/diagrams/11-manual-inspection.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy architecture/diagrams/11-manual-inspection.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA architecture/README.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization architecture/README.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/01_Review_계획과_좌표계.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/01_Review_계획과_좌표계.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/02_Masking_Sampling_IOF.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/02_Masking_Sampling_IOF.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/03_Vision_패킷과_단위.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/03_Vision_패킷과_단위.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/04_ReviewOffset_적용과_롤백.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/04_ReviewOffset_적용과_롤백.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/05_결과_Revision_Product_연결.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/05_결과_Revision_Product_연결.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/06_DefaultOffset_ZeroOrder_FirstBeam.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/06_DefaultOffset_ZeroOrder_FirstBeam.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/07_Align_Distortion_윈도우_복구.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/07_Align_Distortion_윈도우_복구.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/08_ManualInspection_최종보정_연결.md",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/08_ManualInspection_최종보정_연결.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/diagram-spec.json",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/diagram-spec.json",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/diagrams/review-01.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/diagrams/review-01.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy review/diagrams/review-01.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/diagrams/review-02.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/diagrams/review-02.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy review/diagrams/review-02.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/diagrams/review-03.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/diagrams/review-03.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy review/diagrams/review-03.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/diagrams/review-04.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/diagrams/review-04.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy review/diagrams/review-04.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/diagrams/review-05.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/diagrams/review-05.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy review/diagrams/review-05.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/diagrams/review-06.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/diagrams/review-06.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy review/diagrams/review-06.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/diagrams/review-07.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/diagrams/review-07.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy review/diagrams/review-07.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/diagrams/review-08.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/diagrams/review-08.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy review/diagrams/review-08.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/diagrams/review-09.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/diagrams/review-09.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy review/diagrams/review-09.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA review/diagrams/review-10.svg",
+      "passed": true
+    },
+    {
+      "name": "manual source text after documented normalization review/diagrams/review-10.svg",
+      "passed": true
+    },
+    {
+      "name": "manual HTML SVG copy review/diagrams/review-10.svg",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown architecture/01-startup-and-composition.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists architecture/01-startup-and-composition.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown architecture/01-startup-and-composition.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown architecture/02-recipe-settings-and-csv.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists architecture/02-recipe-settings-and-csv.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown architecture/02-recipe-settings-and-csv.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown architecture/03-coordinate-script-and-mof.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists architecture/03-coordinate-script-and-mof.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown architecture/03-coordinate-script-and-mof.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown architecture/04-product-and-station-lifecycle.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists architecture/04-product-and-station-lifecycle.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown architecture/04-product-and-station-lifecycle.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown architecture/05-device-interfaces-and-drivers.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists architecture/05-device-interfaces-and-drivers.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown architecture/05-device-interfaces-and-drivers.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown architecture/06-threading-snapshots-and-logs.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists architecture/06-threading-snapshots-and-logs.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown architecture/06-threading-snapshots-and-logs.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown architecture/07-change-impact-and-offline-reference.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists architecture/07-change-impact-and-offline-reference.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown architecture/07-change-impact-and-offline-reference.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown architecture/08-alarm-cause-analysis.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists architecture/08-alarm-cause-analysis.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown architecture/08-alarm-cause-analysis.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown architecture/09_Log_PM_큐와_이력추적.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists architecture/09_Log_PM_큐와_이력추적.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown architecture/09_Log_PM_큐와_이력추적.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown architecture/10-stage-glass-data-and-product-fields.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists architecture/10-stage-glass-data-and-product-fields.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown architecture/10-stage-glass-data-and-product-fields.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown architecture/README.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists architecture/README.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown architecture/README.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown review/01_Review_계획과_좌표계.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists review/01_Review_계획과_좌표계.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown review/01_Review_계획과_좌표계.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown review/02_Masking_Sampling_IOF.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists review/02_Masking_Sampling_IOF.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown review/02_Masking_Sampling_IOF.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown review/03_Vision_패킷과_단위.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists review/03_Vision_패킷과_단위.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown review/03_Vision_패킷과_단위.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown review/04_ReviewOffset_적용과_롤백.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists review/04_ReviewOffset_적용과_롤백.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown review/04_ReviewOffset_적용과_롤백.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown review/05_결과_Revision_Product_연결.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists review/05_결과_Revision_Product_연결.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown review/05_결과_Revision_Product_연결.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown review/06_DefaultOffset_ZeroOrder_FirstBeam.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists review/06_DefaultOffset_ZeroOrder_FirstBeam.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown review/06_DefaultOffset_ZeroOrder_FirstBeam.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown review/07_Align_Distortion_윈도우_복구.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists review/07_Align_Distortion_윈도우_복구.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown review/07_Align_Distortion_윈도우_복구.md",
+      "passed": true
+    },
+    {
+      "name": "full current manual body in primary Markdown review/08_ManualInspection_최종보정_연결.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML exists review/08_ManualInspection_최종보정_연결.md",
+      "passed": true
+    },
+    {
+      "name": "manual chapter label in primary Markdown review/08_ManualInspection_최종보정_연결.md",
+      "passed": true
+    },
+    {
+      "name": "tested tool input unchanged build_reference.py",
+      "passed": true
+    },
+    {
+      "name": "staged exact tool bytes build_reference.py",
+      "passed": true
+    },
+    {
+      "name": "tested tool input unchanged README.md",
+      "passed": true
+    },
+    {
+      "name": "staged exact tool bytes README.md",
+      "passed": true
+    },
+    {
+      "name": "tested tool input unchanged SymbolExtractor/NuGet.config",
+      "passed": true
+    },
+    {
+      "name": "staged exact tool bytes SymbolExtractor/NuGet.config",
+      "passed": true
+    },
+    {
+      "name": "tested tool input unchanged SymbolExtractor/Program.cs",
+      "passed": true
+    },
+    {
+      "name": "staged exact tool bytes SymbolExtractor/Program.cs",
+      "passed": true
+    },
+    {
+      "name": "tested tool input unchanged SymbolExtractor/README.md",
+      "passed": true
+    },
+    {
+      "name": "staged exact tool bytes SymbolExtractor/README.md",
+      "passed": true
+    },
+    {
+      "name": "tested tool input unchanged SymbolExtractor/SymbolExtractor.csproj",
+      "passed": true
+    },
+    {
+      "name": "staged exact tool bytes SymbolExtractor/SymbolExtractor.csproj",
+      "passed": true
+    },
+    {
+      "name": "tested tool input unchanged test_reference.py",
+      "passed": true
+    },
+    {
+      "name": "staged exact tool bytes test_reference.py",
+      "passed": true
+    },
+    {
+      "name": "tested tool input unchanged UPDATE_POLICY.md",
+      "passed": true
+    },
+    {
+      "name": "staged exact tool bytes UPDATE_POLICY.md",
+      "passed": true
+    },
+    {
+      "name": "tested tool input unchanged validate_reference.py",
+      "passed": true
+    },
+    {
+      "name": "staged exact tool bytes validate_reference.py",
+      "passed": true
+    },
+    {
+      "name": "expected tracked inventory count",
+      "passed": true
+    },
+    {
+      "name": "unique complete inventory paths",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope .gitattributes",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope .gitignore",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope DEBUG_COMMENT_RULES.txt",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Alarm/CAlarmManager.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Automation/CAutomationManager.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Automation/CAutomationStatusSnapshotService.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Automation/CScannerAxisConfiguration.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Correction/CAlignInterpolation.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Correction/CDefaultOffsetCalibration.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Drilling.Common.csproj",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/InterLock/CInterLockManager.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/Automation1/CAutomation1Comm.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/Automation1/Sdk/Aerotech.Automation1.Communication.dll",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/Automation1/Sdk/Aerotech.Automation1.DotNet.dll",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/Automation1/Sdk/Aerotech.Automation1.DotNet.xml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/Automation1/Sdk/Automation1Compiler.dll",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/Automation1/Sdk/Automation1Compiler64.dll",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/CComm.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/CInterfaceManager.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/CPowerMeasureRun.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/CPowerMeasureService.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/Melsec/CMelsec.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/PicoMotor/CPicoMotor.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/PicoMotor/Sdk/CmdLib.dll",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/PicoMotor/Sdk/CmdLib8742.dll",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/PicoMotor/Sdk/DeviceIOLib.dll",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/PicoMotor/Sdk/NpEthernet.dll",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/PicoMotor/Sdk/NpSerial.dll",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/PicoMotor/Sdk/UsbDllWrap.dll",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/Serial/CBeamExpander.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/Serial/CConex_AGP.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/Serial/CPowerMeter.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/Serial/CSerialComm.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/Serial/CTalonLaser.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/Socket/CSocketComm.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/Socket/CSocketServerComm.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Interface/Vision/CVisionComm.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Log/CLogManager.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Managers/CAlignKeyMarginSettings.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Managers/CManager.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Managers/CRecipeManager.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Managers/CSettingManager.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Motion/A3200/CA3200Motion.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Motion/ACS/ACS.SPiiPlusNET7.dll",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Motion/ACS/CACSComm.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Motion/ACS/CACSMotion.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Motion/AJIN/CAjinMotion.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Motion/CMotionManager.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Motion/PMAC/CPmacMotion.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Motion/UMAC/CUmacMotion.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Motion/XPS/CXpsComm.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Motion/XPS/CXpsMotion.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Motion/XPS/Newport.XPS.CommandInterface.dll",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Product/CProductManager.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Recipe/CCellPatternCalculator.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Review/CManualInspectionCoordinateBridge.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Review/CManualInspectionResultProjection.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Review/CReviewManager.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Review/CReviewMeasurementOffset.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Review/CReviewResultCategory.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Review/CReviewResultLevelSettings.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Review/CReviewRulePlanBuilder.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Review/CZeroDefenceRecipePlan.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Station/CStageReviewSequences.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Station/CStationManager.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Station/CStationProcess.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.Common/Threading/CtrlThread.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.File/Correction/CAlignOffsetLogFile.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.File/Drilling.File.csproj",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.File/JHMI/CAlarmListFile.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.File/JHMI/CBETFile.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.File/JHMI/CConfigStructureFile.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.File/JHMI/CInterfaceFile.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.File/JHMI/CJhmiRecipeFile.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.File/JHMI/CManualScanFile.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.File/JHMI/CMelsecMapFile.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.File/JHMI/CMotorFile.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.File/JHMI/CSettingFile.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.File/Parser/CCsvParser.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.File/PowerTable/CPowerTableFile.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.File/Product/CProductFile.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.File/ReviewResult/CReviewResultFile.Catalog.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.File/Script/CAutomation1ScriptFile.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/App.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/AssemblyInfo.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/CApp.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/CAppStartup.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/CPreviewCoordinateBehavior.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/CRootView.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/CRootView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/CSignalBlink.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/CThemeManager.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/CUiLogService.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Drilling.UI.csproj",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/CBindingBase.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/CButtonCommand.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CAlarmCauseAnalysis.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CCellPreviewDrawing.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CCoordinateOffsetPreviewDrawing.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CHeadAssignmentPreviewBuilder.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CManualInspectionBackend.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CManualInspectionController.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuAlarm.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuBase.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuCorrection.ManualInspection.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuCorrection.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuMain.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuManual.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuMonitor.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuPm.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuRecipe.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuReview.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMenuSetting.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMonitorLogViewerPanel.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Menu/Menus/CScannerStatusSnapshotReader.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CAlarmCauseAnalysisDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CAlarmCauseAnalysisDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CAlarmPopupDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CAlarmPopupDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CAlignBaseEditDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CAlignBaseEditDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CAlignOffsetViewerDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CAlignOffsetViewerDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CAutoReviewMonitorDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CAutoReviewMonitorDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CCellPlacementWizardDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CColorPickerDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CColorPickerDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CControllerResetSequenceDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CControllerResetSequenceDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CFineLineDetailsDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CFineLineDetailsDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CInterfaceConnectProgressDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CInterfaceStatusDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CInterfaceStatusDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CInterlockDetailsDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CInterlockDetailsDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CManualHomeSpeedDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CManualHomeSpeedDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CMofDisableDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CMofDisableDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CPasswordInputDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CPasswordInputDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CProtectWindowRequestDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CRecipeConfirmDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CRecipeNameDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CRecipeNameDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CReviewBeamPositionsDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CReviewBeamPositionsDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CSelectedReviewShotsDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CShiftOffsetDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CValueInputDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CValueInputDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CZeroLineResultsDialog.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Popup/CZeroLineResultsDialog.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Themes/ThemeDark.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Themes/ThemeLight.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CAlarmView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CAlarmView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CAlignDistortionView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CAlignDistortionView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CAutomationControllerStatusView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CCorrectionView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CCorrectionView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CDefaultOffsetView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CDefaultOffsetView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CExitView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CExitView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CFineCorrectionView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CFineCorrectionView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CFineGlassPreviewView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CFineGlassPreviewView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CMainProtectWindowView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CMainProtectWindowView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CMainRunOptionView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CMainRunOptionView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CMainSequenceStatusView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CMainSequenceStatusView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CMainView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CMainView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualInspectionMapControl.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualInspectionResultBrowser.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualInspectionSampleView.ResultOperations.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualInspectionSampleView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualInspectionScatterControl.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualInspectionUiContract.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualInspectionView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualInspectionView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualMofStageView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualMofStageView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualMofView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualMofView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualPowerMeasureView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualPowerMeasureView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualPowerStageView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualPowerStageView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CManualView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CMonitorLogViewerView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CMonitorLogViewerView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CMonitorView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CMonitorView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CPicoMotorMonitorView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CPicoMotorMonitorView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CPmView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CPmView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CRecipeView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CRecipeView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CRecipeZeroDefenceView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CRecipeZeroDefenceView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CReviewCameraOverlay.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CReviewCameraOverlay.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CReviewDataView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CReviewDataView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CReviewShotMapControl.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CReviewView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CReviewView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CSettingView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CSettingView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CSimpleCorrectionView.xaml",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.UI/Views/CSimpleCorrectionView.xaml.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope Drilling.sln",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope NuGet.config",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/BULK_FINAL_CONSISTENCY_11.24.6.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/BULK_HISTORY_11.23.0.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/CELL_CLICK_OFFSET_SYNC_11.23.1.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/CELL_CSV_WORKFLOW_11.24.7.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/EXISTING_FINAL_CSV_11.24.4.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/FINAL_REVIEW_OFFSET_11.24.3.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/FIRST_LOAD_PANELS_11.24.1.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/INCREMENTAL_OVERWRITE_FIX_11.24.10.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/MASTER_INTEGRATION_11.24.2.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/MEASUREMENT_WORKFLOW_11.21.2.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/OFFSET_WORKFLOW_11.21.1.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/PERFORMANCE_11.25.0.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/README.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/REFRESH_LOCATE_CELLS_11.25.1.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/REPLACEMENT_WORKFLOW_11.24.8.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/REPRESENTATIVE_APPLY_11.24.5.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/RETRY_VISIBILITY_11.24.0.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/Reference/A3_Review_Workspace.html",
+      "passed": true
+    },
+    {
+      "name": "Python/HTML full code text docs/ManualInspection/Reference/A3_Review_Workspace.html",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/STANDARD_SELECTION_REFERENCE_11.23.2.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/history/validation-301ff17.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/history/validation-367a727.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/history/validation-3a2526d.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/history/validation-50f02b0.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/history/validation-61578db.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/history/validation-7de760c.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/history/validation-89e92a0.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/history/validation-b9659de.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/history/validation-c0a1695.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/history/validation-d9c2779.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/history/validation-fb869de.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/bulk-11.23.0-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/bulk-11.23.0-empty-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/bulk-11.23.0-history-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/bulk-11.23.0-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/cell-overview-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/cell-overview-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/cell-scatter-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/compact.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.23.1-overview-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.23.1-selected-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.23.2-48cells-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.23.2-overview-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.23.2-reference-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.0-48cells-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.0-blink-off-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.0-blink-on-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.1-level-settings-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.1-notebook-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.1-scatter-correction-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.2-notebook-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.2-wide-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.3-final-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.3-final-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.4-existing-csv-notebook-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.4-existing-csv-wide-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.5-manual-final-only-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.5-manual-keypad-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.5-representative-confirm-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.6-bulk-final-notebook-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.6-bulk-final-wide-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.7-file-menu-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.7-file-menu-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.8-replacement-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/manual-11.24.8-replacement-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/map-first-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/map-first-inspector.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/map-first-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/map-first-work-info.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/measurement-11.21.2-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/measurement-11.21.2-expanded-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/measurement-11.21.2-init-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/measurement-11.21.2-init-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/measurement-11.21.2-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/offset-11.21.1-init-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/offset-11.21.1-init-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/offset-11.21.1-scatter-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/offset-11.21.1-scatter-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/scatter-auto-small.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/visual-compact-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/visual-context-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/visual-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/images/visual-light-scatter.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.1/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.1/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.1/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.1/independent-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.1/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.1/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.1/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.1/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.1/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.1/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.1/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.1/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.1/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.1/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.1/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.1/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/peer-reference-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/qa-round-1.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/qa-round-3.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.23.2/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/map-rounds.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/qa-round-1.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/qa-round-3.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/retry-rounds.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.0/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/qa-round-1.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/qa-round-3.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/side-panel-rounds.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/state-copy-rounds.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.1/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.10/backend-controller-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.10/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.10/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.10/core-peer-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.10/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.10/incremental-loop.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.10/legacy-serialization.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.10/root-integration-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.10/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.10/ui-bulk-final-consistency-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.10/ui-cell-csv-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.10/ui-cross-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.10/ui-preservation-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.10/ui-replacement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.10/ui-summary.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/backend-read-before-master-smoke.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/bridge-writer.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/external-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/qa-round-1.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/qa-round-3.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/ui-integration-summary.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.2/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/bridge-writer.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/external-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/parity-baseline-diagnostic.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/parity-fixed-diagnostic.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/qa-round-1.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/qa-round-3.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/ui-final-offsets-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/ui-summary.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.3/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/bridge-writer.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/existing-csv-summary.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/external-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/qa-round-1.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/qa-round-3.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/ui-existing-final-csv-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/ui-final-offsets-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/ui-summary.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.4/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/bridge-writer.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/external-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/qa-round-1.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/qa-round-3.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/ui-existing-final-csv-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/ui-final-offsets-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/ui-representative-apply-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/ui-summary.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.5/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/bridge-writer.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/bulk-csv-trace.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/external-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/qa-monitor-analysis.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/round1-integration-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/round3-independent-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/ui-bulk-final-consistency-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/ui-existing-final-csv-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/ui-final-offsets-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/ui-representative-apply-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/ui-summary.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.6/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/bridge-writer.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/cell-csv-trace.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/core-controller-round2.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/core-controller-round3.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/csv-transfer-design.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/root-integration-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-backend-independent-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-bulk-final-consistency-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-cell-csv-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-existing-final-csv-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-final-offsets-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-representative-apply-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-summary.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.7/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/bridge-writer.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/core-controller-round2.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/core-controller-round3.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/legacy-serialization.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/qa-round-1.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/qa-round-3.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/root-integration-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-bulk-final-consistency-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-cell-csv-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-cross-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-existing-final-csv-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-final-offsets-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-replacement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-representative-apply-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-summary.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/.gitattributes",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/baseline-compile-documents.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/benchmark-baseline-byte-policy.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/controller-checkpoint-due-after.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/controller-checkpoint-due-before.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/controller-performance-after.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/controller-performance-before.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/controller-performance-comparison.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/core-controller-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/final-benchmark-inputs.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/incremental-loop.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/legacy-serialization.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/progress-wait-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/progress-wait-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/qa-performance-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/root-integration-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-bulk-final-consistency-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-cell-csv-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-cross-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-existing-final-csv-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-final-offsets-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-performance-progress-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-presentation-baseline.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-presentation-candidate.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-presentation-comparison.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-replacement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-representative-apply-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-summary.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/.gitattributes",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/core-multicell-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/dual-readout-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/dual-readout-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/incremental-loop.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/legacy-serialization.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/locate-dark.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/locate-light.png",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/qa-refresh-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/root-integration-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-bulk-final-consistency-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-cell-csv-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-cross-review.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-existing-final-csv-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-final-offsets-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-locate-cell-bulk-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-performance-progress-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-replacement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-representative-apply-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-summary.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BULK_HISTORY_QA.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/BackendReadHarness.csproj",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/CellCsvWorkflowCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/CurrentPositionMatchCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/MonitorFinalConsistencyCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/NativeFirstLoadCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/OffsetCsvTransferCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/Program.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/ReplacementWorkflowCsvCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BackendReadHarness/RepresentativeCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BridgeWriterHarness/BridgeWriterHarness.csproj",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BridgeWriterHarness/Contracts.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BridgeWriterHarness/Program.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BridgeWriterHarness/fixture-provenance.json",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/BulkHistoryCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/CELL_CLICK_OFFSET_SYNC_QA.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/CELL_OVERVIEW_QA.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/COVERAGE_COMPACT_QA.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/CellCsvWorkflowCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/BulkHistoryCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/CellCsvWorkflowCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/CellOverviewCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/Contracts.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/ControllerHarness.csproj",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/CoverageCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/HardeningCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/InitRecoveryCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/MeasurementWorkflowCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/OffsetInitCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/PresentationCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/Program.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/README.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/ReplacementWorkflowCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/RepresentativeApplyCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/RepresentativeCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ControllerHarness/SyncCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ExternalResultsHarness/ExternalResultsHarness.csproj",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ExternalResultsHarness/Program.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ExternalResultsHarness/README.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/FINAL_REVIEW_OFFSET_QA.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/FIRST_LOAD_PANELS_QA.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/FirstLoadStateCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/HARDENING_QA.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/HTML_PARITY_CHECKLIST.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/IncrementalLoopHarness/IncrementalLoopHarness.csproj",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/IncrementalLoopHarness/Program.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/InitRecoveryCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/LegacySerializationHarness/generate_and_check.py",
+      "passed": true
+    },
+    {
+      "name": "Python/HTML full code text tests/ManualInspection/LegacySerializationHarness/generate_and_check.py",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/MAP_FIRST_QA.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/MASTER_INTEGRATION_QA.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/MEASUREMENT_WORKFLOW_QA.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ManualInspection.Tests.csproj",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/MeasurementWorkflowCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/MultiCellBulkCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/NuGet.Config",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/OFFSET_INIT_QA.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/OffsetAccumulationCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/OffsetInitCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/PerformanceHarness/PerformanceHarness.csproj",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/PerformanceHarness/Program.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/PerformanceHarness/README.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/PerformanceSafetyCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/Program.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/QA_REVIEW.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/README.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/RETRY_VISIBILITY_QA.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ReferenceValueCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/ReplacementWorkflowCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/RepresentativeApplyCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/RetryVisibilityCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/STANDARD_SELECTION_REFERENCE_QA.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/SYNC_QA.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/StateSequenceCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/BulkHistoryCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/CellOverviewCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/CoverageCompactCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/FinalOffsetCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/HardeningCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/LocateCellBulkCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/ManualInspection.UiHarness.csproj",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/MapFirstCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/NuGet.Config",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/OffsetInitCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/PerformanceProgressCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/Program.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/README.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/RepresentativeCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/SidePanelsCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/UiHarness/VisualUsabilityCases.cs",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/VISUAL_USABILITY_QA.md",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/verify_bulk_final_consistency.py",
+      "passed": true
+    },
+    {
+      "name": "Python/HTML full code text tests/ManualInspection/verify_bulk_final_consistency.py",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/verify_cell_csv_workflow.py",
+      "passed": true
+    },
+    {
+      "name": "Python/HTML full code text tests/ManualInspection/verify_cell_csv_workflow.py",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/verify_existing_final_csv.py",
+      "passed": true
+    },
+    {
+      "name": "Python/HTML full code text tests/ManualInspection/verify_existing_final_csv.py",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/verify_final_review_offset.py",
+      "passed": true
+    },
+    {
+      "name": "Python/HTML full code text tests/ManualInspection/verify_final_review_offset.py",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/verify_incremental_overwrite_scope.py",
+      "passed": true
+    },
+    {
+      "name": "Python/HTML full code text tests/ManualInspection/verify_incremental_overwrite_scope.py",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/verify_master_integration.py",
+      "passed": true
+    },
+    {
+      "name": "Python/HTML full code text tests/ManualInspection/verify_master_integration.py",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/verify_performance_scope.py",
+      "passed": true
+    },
+    {
+      "name": "Python/HTML full code text tests/ManualInspection/verify_performance_scope.py",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/verify_refresh_locate_scope.py",
+      "passed": true
+    },
+    {
+      "name": "Python/HTML full code text tests/ManualInspection/verify_refresh_locate_scope.py",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/verify_replacement_workflow.py",
+      "passed": true
+    },
+    {
+      "name": "Python/HTML full code text tests/ManualInspection/verify_replacement_workflow.py",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/verify_representative_apply.py",
+      "passed": true
+    },
+    {
+      "name": "Python/HTML full code text tests/ManualInspection/verify_representative_apply.py",
+      "passed": true
+    },
+    {
+      "name": "independent file-level retrieval scope tests/ManualInspection/verify_scope.py",
+      "passed": true
+    },
+    {
+      "name": "Python/HTML full code text tests/ManualInspection/verify_scope.py",
+      "passed": true
+    },
+    {
+      "name": "all operating schema files accounted",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "scope": "Small final input freeze/manual body/schema/routing/tool byte-copy checks; whole original annotation/RAG coverage is the separately executed full validator. No source, manual input or staging output edits.",
+  "equipmentBuild": "not run",
+  "equipmentExecution": "not run"
+}

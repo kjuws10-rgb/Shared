@@ -1,0 +1,6 @@
+{
+  "scope": "Documentation browser test harness only; generated output unchanged",
+  "firstAttempt": "Interrupted when legacy harness tried to select data_schema option absent from current zero-CSV/Data inventory",
+  "correction": "Derive filter kinds from current inventory and assert exact match with offered UI options before testing each kind",
+  "equipmentOrProductFailure": false
+}

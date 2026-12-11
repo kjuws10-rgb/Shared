@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | cff22f9b7ad427dacbcc1dbcab57d0c66020abbf43c91740975b2d0a423e28e8 |
 | 파일 분류 | code |
 | 원본 크기/행 | 40,375 bytes / 1,028 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -162,7 +162,7 @@
 
 ### FieldDeclaration `StepPerMillimeter` · L8–8
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L8-L8)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L8-L8)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -183,7 +183,7 @@
 
 ### MethodDeclaration `BuildAxisCommand` · L9–18
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:9–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L9-L18)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:9–18](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L9-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -236,7 +236,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildAxisCommand` · L20–24
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:20–24](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L20-L24)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:20–24](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L20-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -274,7 +274,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildGlobalCommand` · L26–29
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:26–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L26-L29)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:26–29](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L26-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -303,7 +303,7 @@ flowchart TD
 
 ### MethodDeclaration `MillimeterToStep` · L31–34
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31–34](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L31-L34)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31–34](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L31-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -322,13 +322,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:485–485](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L485-L485) | CPicoMotor.MillimeterToStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:597–597](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L597-L597) | CPicoMotor.MillimeterToStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:828–828](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L828-L828) | CPicoMotor.MillimeterToStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:831–831](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L831-L831) | CPicoMotor.MillimeterToStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:850–850](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L850-L850) | CPicoMotor.MillimeterToStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:853–853](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L853-L853) | CPicoMotor.MillimeterToStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:856–856](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L856-L856) | CPicoMotor.MillimeterToStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:485–485](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L485-L485) | CPicoMotor.MillimeterToStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:597–597](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L597-L597) | CPicoMotor.MillimeterToStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:828–828](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L828-L828) | CPicoMotor.MillimeterToStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:831–831](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L831-L831) | CPicoMotor.MillimeterToStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:850–850](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L850-L850) | CPicoMotor.MillimeterToStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:853–853](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L853-L853) | CPicoMotor.MillimeterToStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:856–856](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L856-L856) | CPicoMotor.MillimeterToStep | False |
 
 호출하는 대상과 해석 범위:
 
@@ -349,7 +349,7 @@ flowchart TD
 
 ### MethodDeclaration `StepToMillimeter` · L36–39
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36–39](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L36-L39)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:36–39](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L36-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -368,15 +368,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L453-L453) | CPicoMotor.StepToMillimeter | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:454–454](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L454-L454) | CPicoMotor.StepToMillimeter | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L455-L455) | CPicoMotor.StepToMillimeter | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L456-L456) | CPicoMotor.StepToMillimeter | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:458–458](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L458-L458) | CPicoMotor.StepToMillimeter | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L459-L459) | CPicoMotor.StepToMillimeter | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:894–894](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L894-L894) | CPicoMotor.StepToMillimeter | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:926–926](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L926-L926) | CPicoMotor.StepToMillimeter | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6604–6604](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6604-L6604) | CPicoMotor.StepToMillimeter | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L453-L453) | CPicoMotor.StepToMillimeter | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:454–454](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L454-L454) | CPicoMotor.StepToMillimeter | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L455-L455) | CPicoMotor.StepToMillimeter | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L456-L456) | CPicoMotor.StepToMillimeter | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:458–458](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L458-L458) | CPicoMotor.StepToMillimeter | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L459-L459) | CPicoMotor.StepToMillimeter | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:894–894](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L894-L894) | CPicoMotor.StepToMillimeter | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:926–926](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L926-L926) | CPicoMotor.StepToMillimeter | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:6604–6604](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L6604-L6604) | CPicoMotor.StepToMillimeter | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -388,7 +388,7 @@ flowchart TD
 
 ### MethodDeclaration `TryParseLong` · L41–44
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:41–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L41-L44)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:41–44](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L41-L44)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -425,7 +425,7 @@ flowchart TD
 
 ### MethodDeclaration `TryParseInt` · L46–49
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:46–49](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L46-L49)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:46–49](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L46-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -462,7 +462,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeResponse` · L51–54
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:51–54](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L51-L54)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:51–54](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L51-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -481,10 +481,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L43-L43) | NormalizeResponse | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L48-L48) | NormalizeResponse | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:266–266](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L266-L266) | CPicoMotor.NormalizeResponse | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L278-L278) | CPicoMotor.NormalizeResponse | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L43-L43) | NormalizeResponse | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L48-L48) | NormalizeResponse | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:266–266](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L266-L266) | CPicoMotor.NormalizeResponse | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L278-L278) | CPicoMotor.NormalizeResponse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -507,7 +507,7 @@ flowchart TD
 
 ### MethodDeclaration `ToError` · L56–59
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:56–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L56-L59)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:56–59](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L56-L59)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -526,7 +526,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:463–463](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L463-L463) | CPicoMotor.ToError | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:463–463](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L463-L463) | CPicoMotor.ToError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -546,7 +546,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Connect` · L64–64
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L64-L64)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L64-L64)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -561,7 +561,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Disconnect` · L65–65
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L65-L65)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L65-L65)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -576,7 +576,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `SelectMotor` · L66–66
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L66-L66)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L66-L66)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -591,7 +591,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `SetVelocity` · L67–67
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L67-L67)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L67-L67)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -606,7 +606,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `SetAcceleration` · L68–68
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L68-L68)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L68-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -621,7 +621,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `StopMotion` · L69–69
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L69-L69)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L69-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -636,7 +636,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Home` · L70–70
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L70-L70)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L70-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -651,7 +651,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `JogNegative` · L71–71
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L71-L71)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L71-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -666,7 +666,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `JogPositive` · L72–72
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L72-L72)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L72-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -681,7 +681,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `MoveRelativeNegative` · L73–73
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L73-L73)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L73-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -696,7 +696,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `MoveRelativePositive` · L74–74
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L74-L74)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L74-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -711,7 +711,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `MoveAbsolute` · L75–75
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L75-L75)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -726,7 +726,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `AllMotorStart` · L76–76
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L76-L76)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -741,7 +741,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `AllMotorStop` · L77–77
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L77-L77)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -756,7 +756,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Refresh` · L78–78
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L78-L78)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -771,7 +771,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Ok` · L83–83
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L83-L83)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L83-L83)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -786,7 +786,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Error` · L84–84
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L84-L84)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L84-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -801,7 +801,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `OverTemp` · L85–85
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L85-L85)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L85-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -816,7 +816,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `CommandNotExist` · L86–86
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L86-L86)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L86-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -831,7 +831,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `ParameterOutOfRange` · L87–87
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L87-L87)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -846,7 +846,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `AxisNoOutOfRange` · L88–88
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L88-L88)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L88-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -861,7 +861,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `EepromWriteFail` · L89–89
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L89-L89)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L89-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -876,7 +876,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `EepromReadFail` · L90–90
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L90-L90)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L90-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -891,7 +891,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `AxisNoMissing` · L91–91
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L91-L91)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -906,7 +906,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `CommandParameterMissing` · L92–92
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L92-L92)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -921,7 +921,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Rs485ExtFault` · L93–93
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L93-L93)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -936,7 +936,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Rs485CrcFault` · L94–94
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L94-L94)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -951,7 +951,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `ControllerNoOutOfRange` · L95–95
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L95-L95)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L95-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -966,7 +966,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `ScanInProgress` · L96–96
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L96-L96)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L96-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -981,7 +981,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Timeout` · L97–97
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L97-L97)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L97-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -996,7 +996,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `InvalidResponse` · L98–98
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L98-L98)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L98-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1011,7 +1011,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Offline` · L99–99
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L99-L99)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L99-L99)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1026,7 +1026,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `NotSupported` · L100–100
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L100-L100)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L100-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1041,7 +1041,7 @@ flowchart TD
 
 ### PropertyDeclaration `Empty` · L124–124
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L124-L124)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L124-L124)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1068,7 +1068,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Empty` · L124–124
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L124-L124)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L124-L124)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1083,7 +1083,7 @@ flowchart TD
 
 ### FieldDeclaration `_syncRoot` · L129–129
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L129-L129)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L129-L129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1111,7 +1111,7 @@ flowchart TD
 
 ### FieldDeclaration `_cmdLib` · L130–130
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L130-L130)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L130-L130)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1126,7 +1126,7 @@ flowchart TD
 
 ### FieldDeclaration `_deviceKey` · L131–131
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L131-L131)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L131-L131)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1147,7 +1147,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsConnected` · L132–138
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:132–138](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L132-L138)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:132–138](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L132-L138)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1162,7 +1162,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsConnected` · L134–137
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:134–137](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L134-L137)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:134–137](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L134-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1190,7 +1190,7 @@ flowchart TD
 
 ### PropertyDeclaration `DeviceKey` · L140–146
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:140–146](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L140-L146)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:140–146](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L140-L146)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1205,7 +1205,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DeviceKey` · L142–145
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:142–145](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L142-L145)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:142–145](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L142-L145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1226,7 +1226,7 @@ flowchart TD
 
 ### MethodDeclaration `Connect` · L148–175
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:148–175](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L148-L175)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:148–175](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L148-L175)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1245,7 +1245,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:808–808](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L808-L808) | session.Connect | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:808–808](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L808-L808) | session.Connect | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1300,7 +1300,7 @@ flowchart TD
 
 ### MethodDeclaration `Disconnect` · L177–196
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:177–196](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L177-L196)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:177–196](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L177-L196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1313,8 +1313,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L369-L369) | Disconnect | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:817–817](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L817-L817) | session.Disconnect | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:369–369](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L369-L369) | Disconnect | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:817–817](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L817-L817) | session.Disconnect | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1356,7 +1356,7 @@ flowchart TD
 
 ### MethodDeclaration `GetIdentification` · L198–207
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:198–207](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L198-L207)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:198–207](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L198-L207)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1369,7 +1369,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:447–447](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L447-L447) | session.GetIdentification | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:447–447](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L447-L447) | session.GetIdentification | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1391,7 +1391,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesCmdlib8742` · L201–204
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:201–204](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L201-L204)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:201–204](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L201-L204)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1425,7 +1425,7 @@ flowchart TD
 
 ### MethodDeclaration `GetPositionStep` · L209–219
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:209–219](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L209-L219)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:209–219](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L209-L219)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1444,10 +1444,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L453-L453) | session.GetPositionStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:454–454](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L454-L454) | session.GetPositionStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L455-L455) | session.GetPositionStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L456-L456) | session.GetPositionStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L453-L453) | session.GetPositionStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:454–454](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L454-L454) | session.GetPositionStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L455-L455) | session.GetPositionStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L456-L456) | session.GetPositionStep | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1468,7 +1468,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesCmdlib8742` · L212–215
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:212–215](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L212-L215)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:212–215](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L212-L215)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1504,7 +1504,7 @@ flowchart TD
 
 ### MethodDeclaration `GetVelocityStep` · L221–231
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:221–231](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L221-L231)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:221–231](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L221-L231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1523,7 +1523,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:458–458](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L458-L458) | session.GetVelocityStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:458–458](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L458-L458) | session.GetVelocityStep | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1544,7 +1544,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesCmdlib8742` · L224–227
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:224–227](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L224-L227)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:224–227](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L224-L227)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1580,7 +1580,7 @@ flowchart TD
 
 ### MethodDeclaration `GetAccelerationStep` · L233–243
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:233–243](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L233-L243)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:233–243](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L233-L243)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1599,7 +1599,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L459-L459) | session.GetAccelerationStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L459-L459) | session.GetAccelerationStep | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1620,7 +1620,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesCmdlib8742` · L236–239
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:236–239](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L236-L239)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:236–239](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L236-L239)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1656,7 +1656,7 @@ flowchart TD
 
 ### MethodDeclaration `GetMotionDone` · L245–255
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:245–255](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L245-L255)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:245–255](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L245-L255)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1675,7 +1675,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L460-L460) | session.GetMotionDone | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L460-L460) | session.GetMotionDone | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1696,7 +1696,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesCmdlib8742` · L248–251
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:248–251](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L248-L251)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:248–251](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L248-L251)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1732,7 +1732,7 @@ flowchart TD
 
 ### MethodDeclaration `GetErrorCode` · L257–267
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:257–267](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L257-L267)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:257–267](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L257-L267)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1745,7 +1745,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L448-L448) | session.GetErrorCode | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L448-L448) | session.GetErrorCode | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1771,7 +1771,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesCmdlib8742` · L260–263
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:260–263](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L260-L263)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:260–263](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L260-L263)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1805,7 +1805,7 @@ flowchart TD
 
 ### MethodDeclaration `GetHomePositionStep` · L269–279
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:269–279](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L269-L279)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:269–279](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L269-L279)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1824,8 +1824,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:323–323](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L323-L323) | GetHomePositionStep | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L457-L457) | session.GetHomePositionStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:323–323](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L323-L323) | GetHomePositionStep | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L457-L457) | session.GetHomePositionStep | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1851,7 +1851,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesCmdlib8742` · L272–275
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:272–275](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L272-L275)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:272–275](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L272-L275)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1887,7 +1887,7 @@ flowchart TD
 
 ### MethodDeclaration `SetVelocity` · L281–289
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:281–289](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L281-L289)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:281–289](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L281-L289)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1907,7 +1907,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:828–828](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L828-L828) | live.SetVelocity | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:828–828](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L828-L828) | live.SetVelocity | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1925,7 +1925,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesCmdlib8742` · L283–286
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:283–286](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L283-L286)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:283–286](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L283-L286)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1961,7 +1961,7 @@ flowchart TD
 
 ### MethodDeclaration `SetAcceleration` · L291–299
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:291–299](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L291-L299)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:291–299](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L291-L299)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1981,7 +1981,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:831–831](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L831-L831) | live.SetAcceleration | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:831–831](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L831-L831) | live.SetAcceleration | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1999,7 +1999,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesCmdlib8742` · L293–296
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:293–296](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L293-L296)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:293–296](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L293-L296)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2035,7 +2035,7 @@ flowchart TD
 
 ### MethodDeclaration `StopMotion` · L301–309
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:301–309](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L301-L309)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:301–309](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L301-L309)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2054,7 +2054,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:834–834](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L834-L834) | live.StopMotion | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:834–834](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L834-L834) | live.StopMotion | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2072,7 +2072,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesCmdlib8742` · L303–306
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:303–306](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L303-L306)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:303–306](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L303-L306)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2108,7 +2108,7 @@ flowchart TD
 
 ### MethodDeclaration `AbortMotion` · L311–319
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:311–319](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L311-L319)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:311–319](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L311-L319)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2121,7 +2121,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:837–837](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L837-L837) | live.AbortMotion | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:837–837](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L837-L837) | live.AbortMotion | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2139,7 +2139,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesCmdlib8742` · L313–316
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:313–316](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L313-L316)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:313–316](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L313-L316)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2173,7 +2173,7 @@ flowchart TD
 
 ### MethodDeclaration `MoveHome` · L321–325
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:321–325](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L321-L325)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:321–325](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L321-L325)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2192,7 +2192,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:841–841](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L841-L841) | live.MoveHome | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:841–841](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L841-L841) | live.MoveHome | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2214,7 +2214,7 @@ flowchart TD
 
 ### MethodDeclaration `JogNegative` · L327–335
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:327–335](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L327-L335)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:327–335](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L327-L335)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2233,7 +2233,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:844–844](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L844-L844) | live.JogNegative | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:844–844](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L844-L844) | live.JogNegative | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2251,7 +2251,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesCmdlib8742` · L329–332
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:329–332](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L329-L332)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:329–332](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L329-L332)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2287,7 +2287,7 @@ flowchart TD
 
 ### MethodDeclaration `JogPositive` · L337–345
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:337–345](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L337-L345)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:337–345](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L337-L345)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2306,7 +2306,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:847–847](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L847-L847) | live.JogPositive | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:847–847](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L847-L847) | live.JogPositive | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2324,7 +2324,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesCmdlib8742` · L339–342
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:339–342](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L339-L342)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:339–342](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L339-L342)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2360,7 +2360,7 @@ flowchart TD
 
 ### MethodDeclaration `RelativeMove` · L347–355
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:347–355](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L347-L355)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:347–355](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L347-L355)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2380,9 +2380,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:603–603](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L603-L603) | session.RelativeMove | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:850–850](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L850-L850) | live.RelativeMove | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:853–853](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L853-L853) | live.RelativeMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:603–603](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L603-L603) | session.RelativeMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:850–850](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L850-L850) | live.RelativeMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:853–853](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L853-L853) | live.RelativeMove | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2400,7 +2400,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesCmdlib8742` · L349–352
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:349–352](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L349-L352)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:349–352](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L349-L352)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2438,7 +2438,7 @@ flowchart TD
 
 ### MethodDeclaration `AbsoluteMove` · L357–365
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:357–365](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L357-L365)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:357–365](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L357-L365)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2458,8 +2458,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:324–324](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L324-L324) | AbsoluteMove | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:856–856](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L856-L856) | live.AbsoluteMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:324–324](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L324-L324) | AbsoluteMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:856–856](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L856-L856) | live.AbsoluteMove | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2477,7 +2477,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesCmdlib8742` · L359–362
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:359–362](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L359-L362)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:359–362](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L359-L362)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2515,7 +2515,7 @@ flowchart TD
 
 ### MethodDeclaration `Dispose` · L367–370
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:367–370](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L367-L370)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:367–370](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L367-L370)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2528,8 +2528,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:776–776](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L776-L776) | session.Dispose | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:790–790](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L790-L790) | session.Dispose | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:776–776](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L776-L776) | session.Dispose | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:790–790](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L790-L790) | session.Dispose | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2547,7 +2547,7 @@ flowchart TD
 
 ### MethodDeclaration `Execute` · L372–383
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:372–383](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L372-L383)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:372–383](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L372-L383)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2566,8 +2566,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L206-L206) | Execute | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L387-L387) | Execute | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L206-L206) | Execute | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L387-L387) | Execute | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2602,7 +2602,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteOrThrow` · L385–391
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:385–391](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L385-L391)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:385–391](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L385-L391)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2622,20 +2622,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L217-L217) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L229-L229) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L241-L241) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:253–253](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L253-L253) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:265–265](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L265-L265) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L277-L277) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L288-L288) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L298-L298) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:308–308](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L308-L308) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L318-L318) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L334-L334) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L344-L344) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:354–354](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L354-L354) | ExecuteOrThrow | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L364-L364) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L217-L217) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L229-L229) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L241-L241) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:253–253](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L253-L253) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:265–265](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L265-L265) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L277-L277) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:288–288](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L288-L288) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L298-L298) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:308–308](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L308-L308) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L318-L318) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L334-L334) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L344-L344) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:354–354](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L354-L354) | ExecuteOrThrow | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L364-L364) | ExecuteOrThrow | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2666,7 +2666,7 @@ flowchart TD
 
 ### MethodDeclaration `ClampMotorNo` · L393–396
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:393–396](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L393-L396)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:393–396](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L393-L396)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2685,18 +2685,18 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L214-L214) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L226-L226) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L238-L238) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L250-L250) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L274-L274) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L285-L285) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L295-L295) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L305-L305) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L331-L331) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:341–341](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L341-L341) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L351-L351) | ClampMotorNo | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L361-L361) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L214-L214) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L226-L226) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L238-L238) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L250-L250) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L274-L274) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L285-L285) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L295-L295) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L305-L305) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L331-L331) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:341–341](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L341-L341) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L351-L351) | ClampMotorNo | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L361-L361) | ClampMotorNo | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2715,7 +2715,7 @@ flowchart TD
 
 ### MethodDeclaration `ToInt32Step` · L398–406
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:398–406](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L398-L406)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:398–406](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L398-L406)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2734,8 +2734,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L351-L351) | ToInt32Step | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L361-L361) | ToInt32Step | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L351-L351) | ToInt32Step | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L361-L361) | ToInt32Step | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2757,7 +2757,7 @@ flowchart TD
 
 ### FieldDeclaration `_syncRoot` · L411–411
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:411–411](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L411-L411)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:411–411](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L411-L411)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2785,7 +2785,7 @@ flowchart TD
 
 ### FieldDeclaration `_sessions` · L412–412
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:412–412](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L412-L412)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:412–412](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L412-L412)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2806,7 +2806,7 @@ flowchart TD
 
 ### FieldDeclaration `_statuses` · L413–413
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:413–413](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L413-L413)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:413–413](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L413-L413)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2827,7 +2827,7 @@ flowchart TD
 
 ### FieldDeclaration `_allMoveTokens` · L414–414
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:414–414](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L414-L414)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:414–414](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L414-L414)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2848,7 +2848,7 @@ flowchart TD
 
 ### FieldDeclaration `_motionTokens` · L415–415
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:415–415](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L415-L415)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:415–415](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L415-L415)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2869,7 +2869,7 @@ flowchart TD
 
 ### FieldDeclaration `SimulationIntervalMs` · L416–416
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416–416](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L416-L416)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:416–416](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L416-L416)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2890,7 +2890,7 @@ flowchart TD
 
 ### MethodDeclaration `GetStatus` · L417–423
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417–423](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L417-L423)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417–423](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L417-L423)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2909,24 +2909,24 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1589–1589](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L1589-L1589) | _picoMotorService.GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L430-L430) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:443–443](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L443-L443) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:537–537](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L537-L537) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:565–565](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L565-L565) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:612–612](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L612-L612) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:619–619](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L619-L619) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L624-L624) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:667–667](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L667-L667) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:692–692](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L692-L692) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:707–707](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L707-L707) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:810–810](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L810-L810) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:818–818](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L818-L818) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:860–860](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L860-L860) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:874–874](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L874-L874) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:922–922](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L922-L922) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:940–940](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L940-L940) | GetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:957–957](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L957-L957) | GetStatus | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1599–1599](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CInterfaceManager.cs#L1599-L1599) | _picoMotorService.GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:430–430](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L430-L430) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:443–443](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L443-L443) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:537–537](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L537-L537) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:565–565](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L565-L565) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:612–612](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L612-L612) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:619–619](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L619-L619) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L624-L624) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:667–667](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L667-L667) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:692–692](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L692-L692) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:707–707](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L707-L707) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:810–810](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L810-L810) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:818–818](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L818-L818) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:860–860](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L860-L860) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:874–874](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L874-L874) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:922–922](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L922-L922) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:940–940](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L940-L940) | GetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:957–957](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L957-L957) | GetStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2956,7 +2956,7 @@ flowchart TD
 
 ### MethodDeclaration `Refresh` · L425–471
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:425–471](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L425-L471)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:425–471](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L425-L471)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2977,9 +2977,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1585–1585](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L1585-L1585) | _picoMotorService.Refresh | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:523–523](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L523-L523) | Refresh | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:609–609](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L609-L609) | Refresh | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1595–1595](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CInterfaceManager.cs#L1595-L1595) | _picoMotorService.Refresh | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:523–523](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L523-L523) | Refresh | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:609–609](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L609-L609) | Refresh | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3016,7 +3016,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectStatus` · L437–468
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:437–468](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L437-L468)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:437–468](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L437-L468)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3133,7 +3133,7 @@ flowchart TD
 
 ### MethodDeclaration `Execute` · L473–540
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:473–540](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L473-L540)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:473–540](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L473-L540)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3157,7 +3157,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1637–1637](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L1637-L1637) | _picoMotorService.Execute | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1647–1647](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CInterfaceManager.cs#L1647-L1647) | _picoMotorService.Execute | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3165,7 +3165,7 @@ flowchart TD
 | --- | --- | --- | --- |
 | 475 | Math.Clamp | resolved | int System.Math.Clamp(int, int, int) |
 | 485 | CPicoMotor.MillimeterToStep | resolved | long Drilling.Common.Interface.CPicoMotor.MillimeterToStep(double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:31 |
-| 488 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 488 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
 | 494 | CancelAllMove | resolved | void Drilling.Common.Interface.CPicoMotorService.CancelAllMove(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:640 |
 | 495 | CancelMotion | resolved | void Drilling.Common.Interface.CPicoMotorService.CancelMotion(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:649 |
 | 499 | CancelMotion | resolved | void Drilling.Common.Interface.CPicoMotorService.CancelMotion(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:649 |
@@ -3173,17 +3173,17 @@ flowchart TD
 | 504 | ValidateSimulationMove | resolved | bool Drilling.Common.Interface.CPicoMotorService.ValidateSimulationMove(int, out Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:665 |
 | 511 | ExecuteSimulationPositionMove | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CPicoMotorService.ExecuteSimulationPositionMove(int, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double, System.Threading.CancellationToken) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:911 |
 | 515 | ExecuteSimulation | resolved | void Drilling.Common.Interface.CPicoMotorService.ExecuteSimulation(int, Drilling.Common.Interface.EN_PICO_MOTOR_COMMAND, int, double) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:872 |
-| 518 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 518 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
 | 523 | Refresh | resolved | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS> Drilling.Common.Interface.CPicoMotorService.Refresh(int, bool, System.Threading.CancellationToken) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:425 |
-| 525 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 525 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
 | 525 | status.LastError.ToString().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
 | 525 | status.LastError.ToString | resolved · 동적 구현 선택 가능 | string System.Enum.ToString() |
 | 528 | Task.Run | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Run(System.Action, System.Threading.CancellationToken) |
-| 529 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
-| 533 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 529 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
+| 533 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
 | 537 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988 |
 | 537 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
-| 538 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 538 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -3285,7 +3285,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ExecuteLiveCallback` · L476–479
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:476–479](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L476-L479)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:476–479](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L476-L479)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3312,7 +3312,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteAllMove` · L542–638
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:542–638](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L542-L638)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:542–638](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L542-L638)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3336,7 +3336,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:1680–1680](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L1680-L1680) | _picoMotorService.ExecuteAllMove | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:1690–1690](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CInterfaceManager.cs#L1690-L1690) | _picoMotorService.ExecuteAllMove | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3346,10 +3346,10 @@ flowchart TD
 | 554 | motorNos.Where(ShouldIncludeItem).Distinct().OrderBy | resolved | System.Linq.IOrderedEnumerable<int> System.Collections.Generic.IEnumerable<int>.OrderBy<int, int>(System.Func<int, int>) |
 | 554 | motorNos.Where(ShouldIncludeItem).Distinct | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Distinct<int>() |
 | 554 | motorNos.Where | resolved | System.Collections.Generic.IEnumerable<int> System.Collections.Generic.IEnumerable<int>.Where<int>(System.Func<int, bool>) |
-| 557 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
-| 562 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 557 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
+| 562 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
 | 565 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
-| 568 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 568 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
 | 571 | ValidateSimulationMove | resolved | bool Drilling.Common.Interface.CPicoMotorService.ValidateSimulationMove(int, out Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:665 |
 | 576 | CancelAllMove | resolved | void Drilling.Common.Interface.CPicoMotorService.CancelAllMove(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:640 |
 | 577 | CancellationTokenSource.CreateLinkedTokenSource | resolved | System.Threading.CancellationTokenSource System.Threading.CancellationTokenSource.CreateLinkedTokenSource(System.Threading.CancellationToken) |
@@ -3364,13 +3364,13 @@ flowchart TD
 | 609 | Refresh | resolved | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_PICO_MOTOR_STATUS> Drilling.Common.Interface.CPicoMotorService.Refresh(int, bool, System.Threading.CancellationToken) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:425 |
 | 612 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988 |
 | 612 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
-| 615 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 615 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
 | 619 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988 |
 | 619 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
-| 620 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 620 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
 | 624 | SetStatus | resolved | void Drilling.Common.Interface.CPicoMotorService.SetStatus(int, Drilling.Common.Interface.ST_PICO_MOTOR_STATUS) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988 |
 | 624 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
-| 625 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 625 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
 | 631 | _allMoveTokens.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.TryGetValue(int, out System.Threading.CancellationTokenSource) |
 | 631 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
 | 633 | _allMoveTokens.Remove | resolved | bool System.Collections.Generic.Dictionary<int, System.Threading.CancellationTokenSource>.Remove(int) |
@@ -3515,7 +3515,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L544–547
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:544–547](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L544-L547)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:544–547](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L544-L547)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3542,7 +3542,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L549–552
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:549–552](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L549-L552)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:549–552](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L549-L552)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3569,7 +3569,7 @@ flowchart TD
 
 ### LocalFunctionStatement `GeneratedMoveCallback` · L598–605
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:598–605](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L598-L605)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:598–605](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L598-L605)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3608,7 +3608,7 @@ flowchart TD
 
 ### MethodDeclaration `CancelAllMove` · L640–647
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:640–647](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L640-L647)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:640–647](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L640-L647)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3627,9 +3627,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L494-L494) | CancelAllMove | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:576–576](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L576-L576) | CancelAllMove | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:838–838](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L838-L838) | CancelAllMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L494-L494) | CancelAllMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:576–576](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L576-L576) | CancelAllMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:838–838](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L838-L838) | CancelAllMove | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3662,7 +3662,7 @@ flowchart TD
 
 ### MethodDeclaration `CancelMotion` · L649–658
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:649–658](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L649-L658)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:649–658](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L649-L658)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3681,9 +3681,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L495-L495) | CancelMotion | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L499-L499) | CancelMotion | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:913–913](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L913-L913) | CancelMotion | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L495-L495) | CancelMotion | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L499-L499) | CancelMotion | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:913–913](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L913-L913) | CancelMotion | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3716,7 +3716,7 @@ flowchart TD
 
 ### MethodDeclaration `IsMoveCommand` · L660–663
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:660–663](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L660-L663)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:660–663](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L660-L663)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3735,7 +3735,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:504–504](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L504-L504) | IsMoveCommand | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:504–504](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L504-L504) | IsMoveCommand | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -3747,7 +3747,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateSimulationMove` · L665–688
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:665–688](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L665-L688)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:665–688](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L665-L688)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3767,18 +3767,18 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:504–504](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L504-L504) | ValidateSimulationMove | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:571–571](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L571-L571) | ValidateSimulationMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:504–504](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L504-L504) | ValidateSimulationMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:571–571](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L571-L571) | ValidateSimulationMove | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 667 | GetStatus | resolved | Drilling.Common.Interface.ST_PICO_MOTOR_STATUS Drilling.Common.Interface.CPicoMotorService.GetStatus(int) · Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:417 |
-| 670 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
-| 676 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
-| 682 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
-| 686 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 670 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
+| 676 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
+| 682 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
+| 686 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -3820,7 +3820,7 @@ flowchart TD
 
 ### MethodDeclaration `SimulateAllMotorMoveByDelta` · L690–734
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:690–734](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L690-L734)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:690–734](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L690-L734)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3842,7 +3842,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:592–592](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L592-L592) | SimulateAllMotorMoveByDelta | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:592–592](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L592-L592) | SimulateAllMotorMoveByDelta | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3931,7 +3931,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectMotorNo` · L693–696
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:693–696](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L693-L696)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:693–696](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L693-L696)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3958,7 +3958,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L698–701
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:698–701](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L698-L701)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:698–701](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L698-L701)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3992,7 +3992,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitAllMotorsDone` · L736–760
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:736–760](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L736-L760)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:736–760](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L736-L760)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4013,7 +4013,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L608-L608) | WaitAllMotorsDone | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:608–608](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L608-L608) | WaitAllMotorsDone | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4063,7 +4063,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Matches` · L739–742
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:739–742](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L739-L742)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:739–742](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L739-L742)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4091,7 +4091,7 @@ flowchart TD
 
 ### MethodDeclaration `GetSimulationStepDistance` · L762–765
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:762–765](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L762-L765)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:762–765](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L762-L765)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4110,10 +4110,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:710–710](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L710-L710) | GetSimulationStepDistance | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:898–898](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L898-L898) | GetSimulationStepDistance | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:899–899](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L899-L899) | GetSimulationStepDistance | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:949–949](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L949-L949) | GetSimulationStepDistance | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:710–710](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L710-L710) | GetSimulationStepDistance | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:898–898](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L898-L898) | GetSimulationStepDistance | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:899–899](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L899-L899) | GetSimulationStepDistance | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:949–949](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L949-L949) | GetSimulationStepDistance | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4132,7 +4132,7 @@ flowchart TD
 
 ### MethodDeclaration `Disconnect` · L767–779
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:767–779](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L767-L779)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:767–779](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L767-L779)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4151,7 +4151,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2150–2150](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L2150-L2150) | _picoMotorService.Disconnect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2160–2160](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CInterfaceManager.cs#L2160-L2160) | _picoMotorService.Disconnect | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4200,7 +4200,7 @@ flowchart TD
 
 ### MethodDeclaration `DisconnectAll` · L781–796
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:781–796](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L781-L796)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:781–796](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L781-L796)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4213,9 +4213,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L195-L195) | _picoMotorService.DisconnectAll | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L260-L260) | _picoMotorService.DisconnectAll | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:800–800](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L800-L800) | DisconnectAll | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CInterfaceManager.cs#L205-L205) | _picoMotorService.DisconnectAll | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:270–270](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CInterfaceManager.cs#L270-L270) | _picoMotorService.DisconnectAll | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:800–800](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L800-L800) | DisconnectAll | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4264,7 +4264,7 @@ flowchart TD
 
 ### MethodDeclaration `Dispose` · L798–801
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:798–801](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L798-L801)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:798–801](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L798-L801)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4291,7 +4291,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteLive` · L803–870
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:803–870](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L803-L870)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:803–870](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L803-L870)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4313,7 +4313,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:478–478](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L478-L478) | ExecuteLive | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:478–478](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L478-L478) | ExecuteLive | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4456,7 +4456,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteSimulation` · L872–909
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:872–909](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L872-L909)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:872–909](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L872-L909)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4478,7 +4478,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:515–515](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L515-L515) | ExecuteSimulation | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:515–515](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L515-L515) | ExecuteSimulation | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4547,7 +4547,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteSimulationPositionMove` · L911–970
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:911–970](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L911-L970)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:911–970](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L911-L970)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4570,7 +4570,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:511–511](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L511-L511) | ExecuteSimulationPositionMove | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:511–511](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L511-L511) | ExecuteSimulationPositionMove | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4705,7 +4705,7 @@ flowchart TD
 
 ### MethodDeclaration `GetSession` · L972–986
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:972–986](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L972-L986)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:972–986](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L972-L986)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4725,9 +4725,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:596–596](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L596-L596) | GetSession | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:807–807](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L807-L807) | GetSession | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:822–822](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L822-L822) | GetSession | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:596–596](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L596-L596) | GetSession | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:807–807](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L807-L807) | GetSession | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:822–822](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L822-L822) | GetSession | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4769,7 +4769,7 @@ flowchart TD
 
 ### MethodDeclaration `SetStatus` · L988–992
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988–992](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L988-L992)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:988–992](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L988-L992)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4789,20 +4789,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:466–466](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L466-L466) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:537–537](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L537-L537) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:584–584](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L584-L584) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:612–612](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L612-L612) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:619–619](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L619-L619) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L624-L624) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:726–726](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L726-L726) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:810–810](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L810-L810) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:818–818](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L818-L818) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:861–869](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L861-L869) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:908–908](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L908-L908) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:945–945](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L945-L945) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:951–951](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L951-L951) | SetStatus | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:957–957](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L957-L957) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:466–466](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L466-L466) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:537–537](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L537-L537) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:584–584](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L584-L584) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:612–612](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L612-L612) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:619–619](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L619-L619) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L624-L624) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:726–726](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L726-L726) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:810–810](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L810-L810) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:818–818](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L818-L818) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:861–869](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L861-L869) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:908–908](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L908-L908) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:945–945](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L945-L945) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:951–951](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L951-L951) | SetStatus | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:957–957](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L957-L957) | SetStatus | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -4824,7 +4824,7 @@ flowchart TD
 
 ### MethodDeclaration `GetPosition` · L994–1003
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:994–1003](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L994-L1003)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:994–1003](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L994-L1003)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4844,11 +4844,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:700–700](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L700-L700) | GetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:713–713](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L713-L713) | GetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:875–875](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L875-L875) | GetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:923–923](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L923-L923) | GetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:941–941](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L941-L941) | GetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:700–700](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L700-L700) | GetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:713–713](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L713-L713) | GetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:875–875](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L875-L875) | GetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:923–923](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L923-L923) | GetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:941–941](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L941-L941) | GetPosition | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -4870,7 +4870,7 @@ flowchart TD
 
 ### MethodDeclaration `SetPosition` · L1005–1026
 
-[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:1005–1026](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L1005-L1026)
+[Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:1005–1026](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L1005-L1026)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4891,16 +4891,16 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:717–717](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L717-L717) | SetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:723–723](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L723-L723) | SetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:894–894](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L894-L894) | SetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:895–895](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L895-L895) | SetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:896–896](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L896-L896) | SetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:897–897](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L897-L897) | SetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:898–898](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L898-L898) | SetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:899–899](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L899-L899) | SetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:945–945](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L945-L945) | SetPosition | False |
-| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:951–951](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L951-L951) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:717–717](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L717-L717) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:723–723](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L723-L723) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:894–894](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L894-L894) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:895–895](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L895-L895) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:896–896](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L896-L896) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:897–897](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L897-L897) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:898–898](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L898-L898) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:899–899](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L899-L899) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:945–945](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L945-L945) | SetPosition | False |
+| [Drilling.Common/Interface/PicoMotor/CPicoMotor.cs:951–951](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/PicoMotor/CPicoMotor.cs#L951-L951) | SetPosition | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 

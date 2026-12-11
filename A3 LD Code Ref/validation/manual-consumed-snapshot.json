@@ -1,222 +1,225 @@
 {
-  "sourceCommit": "c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9",
-  "rootManualAuditSha256": "b58406de970e23dbfbf08db075ffa257b3f20267ef0f8b1fb35eda6064b58d57",
+  "sourceCommit": "9864b096b93ac57652014d5b64393d6f3bd50097",
+  "freezeEvidenceFile": "manual-integrated-validation.json",
+  "freezeEvidenceSha256": "1dc2d9cacba158efae1a8ef48d017b4adfbabc93b203fe43b77a0a0dcc694646",
+  "readyFlagSha256": "5ab543e9045fefa2f3a0e0fa010812ff16c260ec9f3db901bd1f2391f3e619e8",
+  "freezeAuthorization": "Parent final READY after observed SVG label overlap correction: 43 files; root integrated validation passed 1496 citations; first output/evidence preserved in private/pre-visual-fix.",
   "allParentFrozenHashesMatch": true,
   "files": [
     {
       "path": "architecture/01-startup-and-composition.md",
-      "sha256": "6d4fb958567072d47571e5ac1b9cf28307ca49002099396a33c2765bcdda1e15",
-      "bytes": 31900
+      "sha256": "756497cdc7b53db3dee1de3dfb97b2203d9c673c733e3bea8398191bfe54bd78",
+      "bytes": 33059
     },
     {
       "path": "architecture/02-recipe-settings-and-csv.md",
-      "sha256": "6d1671c628620a61cbf59ba5b262852242ab931f61fc07fa022210db8d91b67e",
-      "bytes": 45274
+      "sha256": "3cf97e0dae8e8bb271485d2d47606faebe5059a1af2a42712780760aa6522145",
+      "bytes": 46474
     },
     {
       "path": "architecture/03-coordinate-script-and-mof.md",
-      "sha256": "cd7f8506e355aa04ea481e419064dd2f7996460465503313cd021ab350525e4a",
-      "bytes": 49207
+      "sha256": "9476466c188b6ee67ad514e97824f80c97a0203b6f7e8aa944997b1f35f2213a",
+      "bytes": 49760
     },
     {
       "path": "architecture/04-product-and-station-lifecycle.md",
-      "sha256": "360b173fd7cafc1b8db713deaba956370c82c664668569146c333ab94a02f4b6",
-      "bytes": 45788
+      "sha256": "b8fa608bc9cc09e4db363ccfe733765c3fa3d3688a17300338edba1d55b6eeba",
+      "bytes": 45974
     },
     {
       "path": "architecture/05-device-interfaces-and-drivers.md",
-      "sha256": "677f4d73a6c518d78c7437ef597f3f613cdc910cc2ed9df3934e0b32346bbf11",
-      "bytes": 32765
+      "sha256": "f4400a72024d818354188b79030f1fcd9af7c48d2a9d06580fb3f393b582406a",
+      "bytes": 35659
     },
     {
       "path": "architecture/06-threading-snapshots-and-logs.md",
-      "sha256": "914e847e085330bb7ad8b0325eece103c47732699c50945cc621877a2f4f544e",
-      "bytes": 47906
+      "sha256": "3ae211c792e34b127492303878b5830c1b8bf17a0dc85f931c2f46aa10e08176",
+      "bytes": 49694
     },
     {
       "path": "architecture/07-change-impact-and-offline-reference.md",
-      "sha256": "490f53265c90e83dc7e3c8f0229594dbb72cfbdf75625b89fc3ed8069ba9412a",
-      "bytes": 32494
+      "sha256": "cc261d68b248213af846d681eac848b0e3dd038ea45719dbacbfe80e16ff4c78",
+      "bytes": 34931
     },
     {
       "path": "architecture/08-alarm-cause-analysis.md",
-      "sha256": "af994c38b06f908b9f6bbcdde4be8f04ac4a054748443863726d0230d0b85e35",
-      "bytes": 23485
+      "sha256": "589360b554a5d6f74a1ba262af747a44243cfe15371a4f42fb4702af8df11cbb",
+      "bytes": 23961
     },
     {
       "path": "architecture/09_Log_PM_큐와_이력추적.md",
-      "sha256": "ea719a6deb6792fd7a610bf999f042fc82da0a8faf13877344fb941e40c40c7e",
-      "bytes": 67411
+      "sha256": "1a41a48e7b2f55182f439f6e827f41a7614f94173b23db0bb897c3867536faa8",
+      "bytes": 67087
     },
     {
       "path": "architecture/10-stage-glass-data-and-product-fields.md",
-      "sha256": "aa2291e67e45237542599b48568fa38ee19e5f73a453215afdb391e72aafb02b",
-      "bytes": 19765
+      "sha256": "69ca83858dab6b4ea99116d3bb5d18a518182dd8975759daeb0e61141fae96f2",
+      "bytes": 19584
     },
     {
       "path": "architecture/11-manual-inspection-ui-and-offset-flow.md",
-      "sha256": "ac62180352a459ddafc7d3afc04f8171ce5f678d9a848ef8912e0d7f337f5446",
-      "bytes": 36895
+      "sha256": "9b6046ab26728b6cd1ad7d38564a945da26a1944824185cd14cd93a7ef134e43",
+      "bytes": 44593
     },
     {
       "path": "architecture/diagram-spec.json",
-      "sha256": "7c94f149b2fe4b69aefdcc633eef065811aa5789405fc693f917efa64d68be0a",
-      "bytes": 31370
+      "sha256": "8106789bdf55c70d3672536453bf75010a3ffd6aba02d309b5f91bb062c6f984",
+      "bytes": 37496
     },
     {
       "path": "architecture/diagrams/01-startup.svg",
-      "sha256": "ff074806196c50c3982649960cf4d33f247884b1d64fac32c5754661232eaed6",
-      "bytes": 3982
+      "sha256": "7f8523316a1eacd6a3bc1b6c088e83901d95a40605c69d66b66a2c8d61939cab",
+      "bytes": 3983
     },
     {
       "path": "architecture/diagrams/02-recipe.svg",
-      "sha256": "0ab8475ad60d886a31d9756e165336a2dead022ed612a1e3705d294d1f2bcf35",
-      "bytes": 4020
+      "sha256": "04a6139e845014205ad12335ffcb1e4865cc30b382e02dd5b5f5d1177d4cb5a9",
+      "bytes": 4021
     },
     {
       "path": "architecture/diagrams/03-coordinate.svg",
-      "sha256": "cea740a26028d1525179880e55487668302b3ec20481ed35187da66d4898ab3c",
-      "bytes": 3973
+      "sha256": "05a4f2c79adf5b7bae544e89a97b84027b8d345ca33adbb420e09eabefc3581e",
+      "bytes": 3974
     },
     {
       "path": "architecture/diagrams/04-product.svg",
-      "sha256": "2ee9b36423959ef97eb955bcbadd5380dc8a8d83519b4c99148b7ebba9447b81",
-      "bytes": 5270
+      "sha256": "04714b3dc06a79a28165b00e5273a172d1bbc3f888fb8357109882cdbe0acb54",
+      "bytes": 5271
     },
     {
       "path": "architecture/diagrams/05-device.svg",
-      "sha256": "796199ef03d9cd6b01e45b909efaeb48ed639aeaad8e88654d46e0b0d0a431f6",
-      "bytes": 4030
+      "sha256": "4550672e19df691567927d6ba9d1ca2d70a0fd596a4107c383651e034c7edade",
+      "bytes": 3881
     },
     {
       "path": "architecture/diagrams/06-thread.svg",
-      "sha256": "d819fb0633eb9749e2adb93e94f4ec58edae4cb665755360dce01fb1bb844789",
-      "bytes": 4001
+      "sha256": "dd616dbdf7789aad3f497e88fbd43c19f9c26f03cfa452f64e759b68ed789b3d",
+      "bytes": 3618
     },
     {
       "path": "architecture/diagrams/07-change.svg",
-      "sha256": "1483df2bf504d43a2a96eb46a6492f65ac18c0c6373a5b86ea51344199ea43bb",
-      "bytes": 3980
+      "sha256": "23761523058cf480b7cc4468a851b90acae71321c1352c9c288f49ff3f4cf787",
+      "bytes": 3951
     },
     {
       "path": "architecture/diagrams/08-alarm.svg",
-      "sha256": "cbd9742c1d25446d94e9af24d4c93fc578d9de75955b0c68e4ad57fa0059726b",
-      "bytes": 4043
+      "sha256": "7769d1b166e9d7b07c1c52517e4e3af19d039bbcb29deb4817f45b08be8ed51c",
+      "bytes": 4044
     },
     {
       "path": "architecture/diagrams/09-log.svg",
-      "sha256": "e55b87377f3651fdd219f8d673731d78169471e11fbad26c92421a97311352a1",
-      "bytes": 5937
+      "sha256": "e26087ab950632f24c1dbc07e8b4f0d06f10a87f482cf389c72dc4dca43ee8f8",
+      "bytes": 5938
     },
     {
       "path": "architecture/diagrams/10-stage-glass.svg",
-      "sha256": "6f85217088bd3314feb36a007d50759d875938b6225a63ba99b1e566fd2a32aa",
-      "bytes": 5743
+      "sha256": "bba1e26a688691e7eae7186a1dae61cd1ae651d6387c4c2a5666d523d18fabf7",
+      "bytes": 5744
     },
     {
       "path": "architecture/diagrams/11-manual-inspection.svg",
-      "sha256": "ddf2f004511cad6c228d5ec662b7729d6347d4fb2b3f7925d64cd09ef2fc39c6",
-      "bytes": 4012
+      "sha256": "f6a1853df2ec4d9d5147fffd12bcd04c3fb9b89ad3bde6be83ee0330fa444e87",
+      "bytes": 4235
     },
     {
       "path": "architecture/README.md",
-      "sha256": "6fa359c58b58ed15309fdea71a6833fdbd765807f23277bcdc9947b9be06c6cd",
-      "bytes": 9393
+      "sha256": "1145d8cea4493296fbdd2eb35920c4a1e03195fe37e57eba2201bdb0a92777a5",
+      "bytes": 10748
     },
     {
       "path": "review/01_Review_계획과_좌표계.md",
-      "sha256": "5ae921607801cbca0d988bf157a448a265ef9c6e41429f2883678a302e83baa5",
-      "bytes": 40692
+      "sha256": "c229b64d17564d7cbadf74fa8b5f498a72821e9da3cdf8627d9051a7b4f6d51c",
+      "bytes": 41673
     },
     {
       "path": "review/02_Masking_Sampling_IOF.md",
-      "sha256": "9d0d1c86d5169ef0a8cad5f75c6a02f859f9b731ed32e8e433b7ffc79ef87c1c",
-      "bytes": 25517
+      "sha256": "c765c715a5c001f4a8efa823f4158f33616ffef7941a75caae9868890ba31b97",
+      "bytes": 26382
     },
     {
       "path": "review/03_Vision_패킷과_단위.md",
-      "sha256": "f9f3b0016b77952ebb03244690ecf4cfd97996bca7c15ede671a2dee809fc98f",
-      "bytes": 29024
+      "sha256": "8861616c40b591fdd8ac463de7ba22ca19e2287be486726c63052870180d8fe6",
+      "bytes": 29998
     },
     {
       "path": "review/04_ReviewOffset_적용과_롤백.md",
-      "sha256": "409c5baee7f3cb5fdfdb680365d98a7aab4475e7efeb89be337b8424a139dc4a",
-      "bytes": 61191
+      "sha256": "eb915fd302ab77ff28eb5f3235ed622fd626dcc9cd133fc24a1acfeaa8fc13be",
+      "bytes": 62893
     },
     {
       "path": "review/05_결과_Revision_Product_연결.md",
-      "sha256": "7f38a126707e49d25f54cab3a46780e97df1bdf24c828b62bb29e781dd959936",
-      "bytes": 60608
+      "sha256": "fdb9e14a5ca0be2b936940acd78002069efdce55ea742a83e36927bf099d5888",
+      "bytes": 62702
     },
     {
       "path": "review/06_DefaultOffset_ZeroOrder_FirstBeam.md",
-      "sha256": "ca9a41063d81744b7fb05931d542c70d4b0bf6f39ef74e9f660f2a074e47a764",
-      "bytes": 30524
+      "sha256": "024d5e2ce976fb734864fbbe3a44b37fa0275fd86b0efd07a081fe9267971d9e",
+      "bytes": 30598
     },
     {
       "path": "review/07_Align_Distortion_윈도우_복구.md",
-      "sha256": "04e64cde824c1670c80c2ed4c43871d7c758af3fae5b95b57d6be82460211823",
-      "bytes": 29155
+      "sha256": "507774ab650d5dbc6898fb000a66448af11d1f480dd2520f464cf49fa93a02a5",
+      "bytes": 29229
     },
     {
       "path": "review/08_ManualInspection_최종보정_연결.md",
-      "sha256": "fea55f2af8bc27e0928bdd8d0cb9b6cfaad07a47d7cff6423202250c84bdbe54",
-      "bytes": 41349
+      "sha256": "cb454dc176e0b21b2de640c04b0ed90632ed2a94f5e3f833f44b3eb2ad1b4042",
+      "bytes": 49561
     },
     {
       "path": "review/diagram-spec.json",
-      "sha256": "cc57a681637103a6fd1ed553c9d5ee9cf248a4d00835f2ec64ee1d9dd3318fc0",
-      "bytes": 32049
+      "sha256": "66fa52457b806c3c88afbd79ee7b64ccb5f26844872377269ab42b411e2bc676",
+      "bytes": 36180
     },
     {
       "path": "review/diagrams/review-01.svg",
-      "sha256": "2440ec43dcb120e78070ce8541a12916ff1e7d6e4275da47a0c97fed850edc9c",
+      "sha256": "b4e9be8168ee703a39769d3ca6f34a61bce273da985c7d1a1d37f977c38798b9",
       "bytes": 5377
     },
     {
       "path": "review/diagrams/review-02.svg",
-      "sha256": "0f463cef419dd45346bba04f2c0347179ed24afd6ff2d3c9732bc512b9b62835",
+      "sha256": "cb6ef97d8986a5ba93a1c035b0259d70230a071a7b86e1d8c8a92de88cf94964",
       "bytes": 5736
     },
     {
       "path": "review/diagrams/review-03.svg",
-      "sha256": "a62d648e5f2f366276ccddb58fd19b5ac74ebf9774f04ee83c86895084dc811c",
+      "sha256": "f2101ee6d540495356727defa80c6856c9f50983f6c89a12e5d4467d6d48dce5",
       "bytes": 5410
     },
     {
       "path": "review/diagrams/review-04.svg",
-      "sha256": "30eca5599342e7266b61f8f8df5b03b9bc622b7c9e5ca12cd6a9b8d9a00380f1",
+      "sha256": "f9f8bdbcec3e4473e58e9cf708dd73fd0945c87d74d93e5bed056a3906bccb7e",
       "bytes": 5418
     },
     {
       "path": "review/diagrams/review-05.svg",
-      "sha256": "e2c720750978d09322d94576e506006787c95c0e329f18b1ef8db8cc57dd2850",
+      "sha256": "31eeb1bca414e5e200b3fc85477933229d927b3df1ad9acb1b6858d98a4743d7",
       "bytes": 5390
     },
     {
       "path": "review/diagrams/review-06.svg",
-      "sha256": "9d68fb2a7f0891c0d45a0b7062b5fdbd738a55fe69e81a4bb610b2390a60245d",
+      "sha256": "32ada14fb0c2efa6a09404592fc02ffe399a91b976cff95d74dbf66a2c0bf728",
       "bytes": 5510
     },
     {
       "path": "review/diagrams/review-07.svg",
-      "sha256": "18297d9a9207521ab315349d5976956d48f4540943828d803642fb18901cd8fc",
+      "sha256": "39459fd7fed597a8e3cc6dd07bf7b9a45cb83ec25fc22f78e18adf14a9d31cb0",
       "bytes": 5496
     },
     {
       "path": "review/diagrams/review-08.svg",
-      "sha256": "5661b20510fa5c144409106891de57c4836b02eb0a28fe898197e06643eef64e",
-      "bytes": 5433
+      "sha256": "0d3b506a3573df9d89d26eb9ead6a7761639dbf7f523a724514795e3999decbd",
+      "bytes": 4222
     },
     {
       "path": "review/diagrams/review-09.svg",
-      "sha256": "8e492020b0818c640c810c3a8b6e610fe97270aefd383a3d24e946a9c8cbce06",
+      "sha256": "2bf3e5ae02b1d68ec80bc66d38a2007f1ed3690c77b22724dda14567740fe68f",
       "bytes": 5444
     },
     {
       "path": "review/diagrams/review-10.svg",
-      "sha256": "ab14ef070084847b57b806d3e5e0fdee9d4f515a5657eb34328adf1e707e9b71",
-      "bytes": 5613
+      "sha256": "f9eb88ab0304a0d0e7b4471e2a96f62f0e3045866a83a764d8c6f45586147339",
+      "bytes": 4509
     }
   ]
 }

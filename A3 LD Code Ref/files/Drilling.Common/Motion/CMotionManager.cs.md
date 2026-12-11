@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9 |
+| 원본 Commit | 9864b096b93ac57652014d5b64393d6f3bd50097 |
 | 원본 SHA256 | ac8c60ee4133a69466ddba22813489d76b9456cabcb5bb2e99015d94ad9e770c |
 | 파일 분류 | code |
 | 원본 크기/행 | 80,646 bytes / 1,824 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -332,7 +332,7 @@
 
 ### FieldDeclaration `DefaultControllerName` · L15–15
 
-[Drilling.Common/Motion/CMotionManager.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L15-L15)
+[Drilling.Common/Motion/CMotionManager.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -353,7 +353,7 @@
 
 ### FieldDeclaration `MotionControllerTypes` · L16–16
 
-[Drilling.Common/Motion/CMotionManager.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L16-L16)
+[Drilling.Common/Motion/CMotionManager.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -381,7 +381,7 @@
 
 ### FieldDeclaration `_interfaceManager` · L17–17
 
-[Drilling.Common/Motion/CMotionManager.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L17-L17)
+[Drilling.Common/Motion/CMotionManager.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -396,7 +396,7 @@
 
 ### FieldDeclaration `_motors` · L18–18
 
-[Drilling.Common/Motion/CMotionManager.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L18-L18)
+[Drilling.Common/Motion/CMotionManager.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -411,7 +411,7 @@
 
 ### FieldDeclaration `_axisData` · L19–19
 
-[Drilling.Common/Motion/CMotionManager.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L19-L19)
+[Drilling.Common/Motion/CMotionManager.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -426,7 +426,7 @@
 
 ### FieldDeclaration `_axes` · L20–20
 
-[Drilling.Common/Motion/CMotionManager.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L20-L20)
+[Drilling.Common/Motion/CMotionManager.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -441,7 +441,7 @@
 
 ### FieldDeclaration `_io` · L21–21
 
-[Drilling.Common/Motion/CMotionManager.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L21-L21)
+[Drilling.Common/Motion/CMotionManager.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -456,7 +456,7 @@
 
 ### FieldDeclaration `_controllers` · L22–22
 
-[Drilling.Common/Motion/CMotionManager.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L22-L22)
+[Drilling.Common/Motion/CMotionManager.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -484,7 +484,7 @@
 
 ### FieldDeclaration `_simulationMode` · L23–23
 
-[Drilling.Common/Motion/CMotionManager.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L23-L23)
+[Drilling.Common/Motion/CMotionManager.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -499,7 +499,7 @@
 
 ### ConstructorDeclaration `.ctor` · L24–26
 
-[Drilling.Common/Motion/CMotionManager.cs:24–26](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L24-L26)
+[Drilling.Common/Motion/CMotionManager.cs:24–26](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L24-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -520,7 +520,7 @@
 
 ### ConstructorDeclaration `.ctor` · L28–71
 
-[Drilling.Common/Motion/CMotionManager.cs:28–71](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L28-L71)
+[Drilling.Common/Motion/CMotionManager.cs:28–71](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L28-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -542,7 +542,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CManager.cs#L112-L112) | new CMotionManager | False |
+| [Drilling.Common/Managers/CManager.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CManager.cs#L114-L114) | new CMotionManager | False |
 
 호출하는 대상과 해석 범위:
 
@@ -606,7 +606,7 @@ flowchart TD
 
 ### LocalFunctionStatement `IsUse` · L33–36
 
-[Drilling.Common/Motion/CMotionManager.cs:33–36](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L33-L36)
+[Drilling.Common/Motion/CMotionManager.cs:33–36](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L33-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -633,7 +633,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectDictionaryKey` · L38–41
 
-[Drilling.Common/Motion/CMotionManager.cs:38–41](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L38-L41)
+[Drilling.Common/Motion/CMotionManager.cs:38–41](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L38-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -667,7 +667,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectAxisControllerRequest` · L46–49
 
-[Drilling.Common/Motion/CMotionManager.cs:46–49](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L46-L49)
+[Drilling.Common/Motion/CMotionManager.cs:46–49](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L46-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -694,7 +694,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectIoControllerRequest` · L51–54
 
-[Drilling.Common/Motion/CMotionManager.cs:51–54](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L51-L54)
+[Drilling.Common/Motion/CMotionManager.cs:51–54](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L51-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -721,7 +721,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectGroupKey` · L56–59
 
-[Drilling.Common/Motion/CMotionManager.cs:56–59](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L56-L59)
+[Drilling.Common/Motion/CMotionManager.cs:56–59](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L56-L59)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -755,7 +755,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsSimulation` · L73–84
 
-[Drilling.Common/Motion/CMotionManager.cs:73–84](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L73-L84)
+[Drilling.Common/Motion/CMotionManager.cs:73–84](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L73-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -770,7 +770,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsSimulation` · L75–83
 
-[Drilling.Common/Motion/CMotionManager.cs:75–83](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L75-L83)
+[Drilling.Common/Motion/CMotionManager.cs:75–83](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L75-L83)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -798,7 +798,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L77–80
 
-[Drilling.Common/Motion/CMotionManager.cs:77–80](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L77-L80)
+[Drilling.Common/Motion/CMotionManager.cs:77–80](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L77-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -832,7 +832,7 @@ flowchart TD
 
 ### MethodDeclaration `SetSimulationMode` · L86–94
 
-[Drilling.Common/Motion/CMotionManager.cs:86–94](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L86-L94)
+[Drilling.Common/Motion/CMotionManager.cs:86–94](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L86-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -851,7 +851,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CManager.cs#L200-L200) | _motionManager.SetSimulationMode | False |
+| [Drilling.Common/Managers/CManager.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CManager.cs#L202-L202) | _motionManager.SetSimulationMode | False |
 
 호출하는 대상과 해석 범위:
 
@@ -883,7 +883,7 @@ flowchart TD
 
 ### MethodDeclaration `Initialize` · L96–124
 
-[Drilling.Common/Motion/CMotionManager.cs:96–124](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L96-L124)
+[Drilling.Common/Motion/CMotionManager.cs:96–124](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L96-L124)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -902,7 +902,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CManager.cs#L218-L218) | _motionManager.Initialize | False |
+| [Drilling.Common/Managers/CManager.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CManager.cs#L220-L220) | _motionManager.Initialize | False |
 
 호출하는 대상과 해석 범위:
 
@@ -959,7 +959,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectGroupKey` · L99–102
 
-[Drilling.Common/Motion/CMotionManager.cs:99–102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L99-L102)
+[Drilling.Common/Motion/CMotionManager.cs:99–102](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L99-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -993,7 +993,7 @@ flowchart TD
 
 ### MethodDeclaration `Destroy` · L126–133
 
-[Drilling.Common/Motion/CMotionManager.cs:126–133](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L126-L133)
+[Drilling.Common/Motion/CMotionManager.cs:126–133](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L126-L133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1012,7 +1012,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:239–239](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CManager.cs#L239-L239) | _motionManager.Destroy | False |
+| [Drilling.Common/Managers/CManager.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CManager.cs#L241-L241) | _motionManager.Destroy | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1043,7 +1043,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshStatus` · L135–144
 
-[Drilling.Common/Motion/CMotionManager.cs:135–144](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L135-L144)
+[Drilling.Common/Motion/CMotionManager.cs:135–144](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L135-L144)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1062,7 +1062,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L149-L149) | RefreshStatus | False |
+| [Drilling.Common/Motion/CMotionManager.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L149-L149) | RefreshStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1093,7 +1093,7 @@ flowchart TD
 
 ### MethodDeclaration `GetAxisStatus` · L146–151
 
-[Drilling.Common/Motion/CMotionManager.cs:146–151](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L146-L151)
+[Drilling.Common/Motion/CMotionManager.cs:146–151](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L146-L151)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1112,10 +1112,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L226-L226) | GetAxisStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:1405–1405](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1405-L1405) | _motionManager.GetAxisStatus | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:1240–1240](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1240-L1240) | _motionManager.GetAxisStatus | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L188-L188) | motionManager.GetAxisStatus | False |
+| [Drilling.Common/Motion/CMotionManager.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L226-L226) | GetAxisStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:1405–1405](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1405-L1405) | _motionManager.GetAxisStatus | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:1240–1240](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1240-L1240) | _motionManager.GetAxisStatus | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L188-L188) | motionManager.GetAxisStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1138,7 +1138,7 @@ flowchart TD
 
 ### MethodDeclaration `GetAxisStatusAsync` · L153–172
 
-[Drilling.Common/Motion/CMotionManager.cs:153–172](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L153-L172)
+[Drilling.Common/Motion/CMotionManager.cs:153–172](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L153-L172)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1211,7 +1211,7 @@ flowchart TD
 
 ### MethodDeclaration `GetCachedAxisStatus` · L174–205
 
-[Drilling.Common/Motion/CMotionManager.cs:174–205](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L174-L205)
+[Drilling.Common/Motion/CMotionManager.cs:174–205](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L174-L205)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1224,9 +1224,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L150-L150) | GetCachedAxisStatus | False |
-| [Drilling.Common/Motion/CMotionManager.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L171-L171) | GetCachedAxisStatus | False |
-| [Drilling.Common/Station/CStationProcess.cs:1405–1405](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStationProcess.cs#L1405-L1405) | _motionManager.GetCachedAxisStatus | False |
+| [Drilling.Common/Motion/CMotionManager.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L150-L150) | GetCachedAxisStatus | False |
+| [Drilling.Common/Motion/CMotionManager.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L171-L171) | GetCachedAxisStatus | False |
+| [Drilling.Common/Station/CStationProcess.cs:1405–1405](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStationProcess.cs#L1405-L1405) | _motionManager.GetCachedAxisStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1253,7 +1253,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectDisplayOrder` · L177–180
 
-[Drilling.Common/Motion/CMotionManager.cs:177–180](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L177-L180)
+[Drilling.Common/Motion/CMotionManager.cs:177–180](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L177-L180)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1280,7 +1280,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildMotor` · L182–201
 
-[Drilling.Common/Motion/CMotionManager.cs:182–201](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L182-L201)
+[Drilling.Common/Motion/CMotionManager.cs:182–201](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L182-L201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1329,7 +1329,7 @@ flowchart TD
 
 ### MethodDeclaration `GetIoStatus` · L207–222
 
-[Drilling.Common/Motion/CMotionManager.cs:207–222](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L207-L222)
+[Drilling.Common/Motion/CMotionManager.cs:207–222](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L207-L222)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1371,7 +1371,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectDisplayOrder` · L210–213
 
-[Drilling.Common/Motion/CMotionManager.cs:210–213](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L210-L213)
+[Drilling.Common/Motion/CMotionManager.cs:210–213](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L210-L213)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1398,7 +1398,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildIo` · L215–218
 
-[Drilling.Common/Motion/CMotionManager.cs:215–218](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L215-L218)
+[Drilling.Common/Motion/CMotionManager.cs:215–218](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L215-L218)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1432,7 +1432,7 @@ flowchart TD
 
 ### MethodDeclaration `GetStationStatus` · L224–280
 
-[Drilling.Common/Motion/CMotionManager.cs:224–280](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L224-L280)
+[Drilling.Common/Motion/CMotionManager.cs:224–280](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L224-L280)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1480,7 +1480,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectAxisId` · L227–230
 
-[Drilling.Common/Motion/CMotionManager.cs:227–230](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L227-L230)
+[Drilling.Common/Motion/CMotionManager.cs:227–230](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L227-L230)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1507,7 +1507,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L233–236
 
-[Drilling.Common/Motion/CMotionManager.cs:233–236](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L233-L236)
+[Drilling.Common/Motion/CMotionManager.cs:233–236](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L233-L236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1541,7 +1541,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectKey` · L238–241
 
-[Drilling.Common/Motion/CMotionManager.cs:238–241](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L238-L241)
+[Drilling.Common/Motion/CMotionManager.cs:238–241](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L238-L241)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1568,7 +1568,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectMotor` · L243–246
 
-[Drilling.Common/Motion/CMotionManager.cs:243–246](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L243-L246)
+[Drilling.Common/Motion/CMotionManager.cs:243–246](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L243-L246)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1605,7 +1605,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesMotor` · L248–251
 
-[Drilling.Common/Motion/CMotionManager.cs:248–251](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L248-L251)
+[Drilling.Common/Motion/CMotionManager.cs:248–251](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L248-L251)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1632,7 +1632,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectAxisId2` · L253–256
 
-[Drilling.Common/Motion/CMotionManager.cs:253–256](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L253-L256)
+[Drilling.Common/Motion/CMotionManager.cs:253–256](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L253-L256)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1659,7 +1659,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectSystem` · L258–261
 
-[Drilling.Common/Motion/CMotionManager.cs:258–261](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L258-L261)
+[Drilling.Common/Motion/CMotionManager.cs:258–261](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L258-L261)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1686,7 +1686,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L263–266
 
-[Drilling.Common/Motion/CMotionManager.cs:263–266](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L263-L266)
+[Drilling.Common/Motion/CMotionManager.cs:263–266](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L263-L266)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1720,7 +1720,7 @@ flowchart TD
 
 ### LocalFunctionStatement `IsAlarmOn` · L268–271
 
-[Drilling.Common/Motion/CMotionManager.cs:268–271](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L268-L271)
+[Drilling.Common/Motion/CMotionManager.cs:268–271](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L268-L271)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1747,7 +1747,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildMOTION_STATION_STATUS` · L273–277
 
-[Drilling.Common/Motion/CMotionManager.cs:273–277](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L273-L277)
+[Drilling.Common/Motion/CMotionManager.cs:273–277](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L273-L277)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1799,7 +1799,7 @@ flowchart TD
 
 ### MethodDeclaration `GetControllerStatus` · L282–320
 
-[Drilling.Common/Motion/CMotionManager.cs:282–320](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L282-L320)
+[Drilling.Common/Motion/CMotionManager.cs:282–320](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L282-L320)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1847,7 +1847,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L285–288
 
-[Drilling.Common/Motion/CMotionManager.cs:285–288](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L285-L288)
+[Drilling.Common/Motion/CMotionManager.cs:285–288](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L285-L288)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1881,7 +1881,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L290–293
 
-[Drilling.Common/Motion/CMotionManager.cs:290–293](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L290-L293)
+[Drilling.Common/Motion/CMotionManager.cs:290–293](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L290-L293)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1915,7 +1915,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectAxis` · L295–298
 
-[Drilling.Common/Motion/CMotionManager.cs:295–298](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L295-L298)
+[Drilling.Common/Motion/CMotionManager.cs:295–298](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L295-L298)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1942,7 +1942,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildMOTION_CONTROLLER_STATUS` · L300–306
 
-[Drilling.Common/Motion/CMotionManager.cs:300–306](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L300-L306)
+[Drilling.Common/Motion/CMotionManager.cs:300–306](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L300-L306)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1996,7 +1996,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectDevType` · L308–311
 
-[Drilling.Common/Motion/CMotionManager.cs:308–311](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L308-L311)
+[Drilling.Common/Motion/CMotionManager.cs:308–311](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L308-L311)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2023,7 +2023,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectDevNo` · L313–316
 
-[Drilling.Common/Motion/CMotionManager.cs:313–316](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L313-L316)
+[Drilling.Common/Motion/CMotionManager.cs:313–316](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L313-L316)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2050,7 +2050,7 @@ flowchart TD
 
 ### MethodDeclaration `MoveAxis` · L322–325
 
-[Drilling.Common/Motion/CMotionManager.cs:322–325](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L322-L325)
+[Drilling.Common/Motion/CMotionManager.cs:322–325](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L322-L325)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2086,7 +2086,7 @@ flowchart TD
 
 ### MethodDeclaration `ServoOn` · L327–330
 
-[Drilling.Common/Motion/CMotionManager.cs:327–330](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L327-L330)
+[Drilling.Common/Motion/CMotionManager.cs:327–330](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L327-L330)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2121,7 +2121,7 @@ flowchart TD
 
 ### MethodDeclaration `ServoOff` · L332–335
 
-[Drilling.Common/Motion/CMotionManager.cs:332–335](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L332-L335)
+[Drilling.Common/Motion/CMotionManager.cs:332–335](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L332-L335)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2156,7 +2156,7 @@ flowchart TD
 
 ### MethodDeclaration `Home` · L337–340
 
-[Drilling.Common/Motion/CMotionManager.cs:337–340](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L337-L340)
+[Drilling.Common/Motion/CMotionManager.cs:337–340](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L337-L340)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2191,7 +2191,7 @@ flowchart TD
 
 ### MethodDeclaration `Move` · L342–345
 
-[Drilling.Common/Motion/CMotionManager.cs:342–345](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L342-L345)
+[Drilling.Common/Motion/CMotionManager.cs:342–345](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L342-L345)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2212,7 +2212,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:324–324](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L324-L324) | Move | False |
+| [Drilling.Common/Motion/CMotionManager.cs:324–324](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L324-L324) | Move | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2231,7 +2231,7 @@ flowchart TD
 
 ### MethodDeclaration `MoveRel` · L347–350
 
-[Drilling.Common/Motion/CMotionManager.cs:347–350](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L347-L350)
+[Drilling.Common/Motion/CMotionManager.cs:347–350](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L347-L350)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2267,7 +2267,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L352–355
 
-[Drilling.Common/Motion/CMotionManager.cs:352–355](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L352-L355)
+[Drilling.Common/Motion/CMotionManager.cs:352–355](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L352-L355)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2287,7 +2287,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:401–401](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L401-L401) | Stop | False |
+| [Drilling.Common/Motion/CMotionManager.cs:401–401](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L401-L401) | Stop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2306,7 +2306,7 @@ flowchart TD
 
 ### MethodDeclaration `ResetAlarm` · L357–360
 
-[Drilling.Common/Motion/CMotionManager.cs:357–360](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L357-L360)
+[Drilling.Common/Motion/CMotionManager.cs:357–360](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L357-L360)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2341,7 +2341,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteAxisCommand` · L362–397
 
-[Drilling.Common/Motion/CMotionManager.cs:362–397](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L362-L397)
+[Drilling.Common/Motion/CMotionManager.cs:362–397](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L362-L397)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2364,17 +2364,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:329–329](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L329-L329) | ExecuteAxisCommand | False |
-| [Drilling.Common/Motion/CMotionManager.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L334-L334) | ExecuteAxisCommand | False |
-| [Drilling.Common/Motion/CMotionManager.cs:339–339](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L339-L339) | ExecuteAxisCommand | False |
-| [Drilling.Common/Motion/CMotionManager.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L344-L344) | ExecuteAxisCommand | False |
-| [Drilling.Common/Motion/CMotionManager.cs:349–349](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L349-L349) | ExecuteAxisCommand | False |
-| [Drilling.Common/Motion/CMotionManager.cs:354–354](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L354-L354) | ExecuteAxisCommand | False |
-| [Drilling.Common/Motion/CMotionManager.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L359-L359) | ExecuteAxisCommand | False |
-| [Drilling.Common/Motion/CMotionManager.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L431-L431) | ExecuteAxisCommand | False |
-| [Drilling.Common/Motion/CMotionManager.cs:489–489](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L489-L489) | ExecuteAxisCommand | False |
-| [Drilling.Common/Motion/CMotionManager.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L496-L496) | ExecuteAxisCommand | False |
-| [Drilling.Common/Motion/CMotionManager.cs:551–551](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L551-L551) | ExecuteAxisCommand | False |
+| [Drilling.Common/Motion/CMotionManager.cs:329–329](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L329-L329) | ExecuteAxisCommand | False |
+| [Drilling.Common/Motion/CMotionManager.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L334-L334) | ExecuteAxisCommand | False |
+| [Drilling.Common/Motion/CMotionManager.cs:339–339](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L339-L339) | ExecuteAxisCommand | False |
+| [Drilling.Common/Motion/CMotionManager.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L344-L344) | ExecuteAxisCommand | False |
+| [Drilling.Common/Motion/CMotionManager.cs:349–349](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L349-L349) | ExecuteAxisCommand | False |
+| [Drilling.Common/Motion/CMotionManager.cs:354–354](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L354-L354) | ExecuteAxisCommand | False |
+| [Drilling.Common/Motion/CMotionManager.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L359-L359) | ExecuteAxisCommand | False |
+| [Drilling.Common/Motion/CMotionManager.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L431-L431) | ExecuteAxisCommand | False |
+| [Drilling.Common/Motion/CMotionManager.cs:489–489](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L489-L489) | ExecuteAxisCommand | False |
+| [Drilling.Common/Motion/CMotionManager.cs:496–496](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L496-L496) | ExecuteAxisCommand | False |
+| [Drilling.Common/Motion/CMotionManager.cs:551–551](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L551-L551) | ExecuteAxisCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2455,7 +2455,7 @@ flowchart TD
 
 ### MethodDeclaration `StopMotion` · L399–402
 
-[Drilling.Common/Motion/CMotionManager.cs:399–402](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L399-L402)
+[Drilling.Common/Motion/CMotionManager.cs:399–402](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L399-L402)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2490,7 +2490,7 @@ flowchart TD
 
 ### MethodDeclaration `SetOutput` · L404–425
 
-[Drilling.Common/Motion/CMotionManager.cs:404–425](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L404-L425)
+[Drilling.Common/Motion/CMotionManager.cs:404–425](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L404-L425)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2511,7 +2511,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:525–525](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L525-L525) | SetOutput | False |
+| [Drilling.Common/Motion/CMotionManager.cs:525–525](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L525-L525) | SetOutput | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2567,7 +2567,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteMotionCommand` · L427–438
 
-[Drilling.Common/Motion/CMotionManager.cs:427–438](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L427-L438)
+[Drilling.Common/Motion/CMotionManager.cs:427–438](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L427-L438)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2590,19 +2590,19 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5110–5110](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5110-L5110) | _motionManager.ExecuteMotionCommand | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5197–5197](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5197-L5197) | _motionManager.ExecuteMotionCommand | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5244–5244](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5244-L5244) | _motionManager.ExecuteMotionCommand | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5274–5274](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5274-L5274) | _motionManager.ExecuteMotionCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5110–5110](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5110-L5110) | _motionManager.ExecuteMotionCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5197–5197](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5197-L5197) | _motionManager.ExecuteMotionCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5244–5244](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5244-L5244) | _motionManager.ExecuteMotionCommand | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5274–5274](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5274-L5274) | _motionManager.ExecuteMotionCommand | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 431 | ExecuteAxisCommand | resolved | System.Threading.Tasks.Task Drilling.Common.Motion.CMotionManager.ExecuteAxisCommand(string, Drilling.Common.Motion.EN_MOTION_COMMAND, double, System.Threading.CancellationToken, double?) · Drilling.Common/Motion/CMotionManager.cs:362 |
-| 432 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 432 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
 | 432 | FormatMotionCommand | resolved | string Drilling.Common.Motion.CMotionManager.FormatMotionCommand(Drilling.Common.Motion.EN_MOTION_COMMAND) · Drilling.Common/Motion/CMotionManager.cs:1104 |
-| 436 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 436 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
 | 436 | FormatMotionCommand | resolved | string Drilling.Common.Motion.CMotionManager.FormatMotionCommand(Drilling.Common.Motion.EN_MOTION_COMMAND) · Drilling.Common/Motion/CMotionManager.cs:1104 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -2635,7 +2635,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteAbsoluteMoves` · L440–517
 
-[Drilling.Common/Motion/CMotionManager.cs:440–517](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L440-L517)
+[Drilling.Common/Motion/CMotionManager.cs:440–517](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L440-L517)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2655,14 +2655,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5150–5150](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5150-L5150) | _motionManager.ExecuteAbsoluteMoves | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5150–5150](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5150-L5150) | _motionManager.ExecuteAbsoluteMoves | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 442 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 445 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 445 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
 | 448 | new List<ST_MOTION_ABS_MOVE_REQUEST> | resolved | System.Collections.Generic.List<Drilling.Common.Motion.ST_MOTION_ABS_MOVE_REQUEST>.List(int) |
 | 449 | new HashSet<string> | resolved | System.Collections.Generic.HashSet<string>.HashSet(System.Collections.Generic.IEqualityComparer<string>?) |
 | 450 | new List<string> | resolved | System.Collections.Generic.List<string>.List(int) |
@@ -2685,14 +2685,14 @@ flowchart TD
 | 489 | ExecuteAxisCommand | resolved | System.Threading.Tasks.Task Drilling.Common.Motion.CMotionManager.ExecuteAxisCommand(string, Drilling.Common.Motion.EN_MOTION_COMMAND, double, System.Threading.CancellationToken, double?) · Drilling.Common/Motion/CMotionManager.cs:362 |
 | 495 | startedAxisIds.Add | resolved | void System.Collections.Generic.List<string>.Add(string) |
 | 496 | ExecuteAxisCommand | resolved | System.Threading.Tasks.Task Drilling.Common.Motion.CMotionManager.ExecuteAxisCommand(string, Drilling.Common.Motion.EN_MOTION_COMMAND, double, System.Threading.CancellationToken, double?) · Drilling.Common/Motion/CMotionManager.cs:362 |
-| 499 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 499 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
 | 499 | string.Join | resolved | string string.Join(string?, System.Collections.Generic.IEnumerable<string?>) |
 | 499 | normalizedRequests.Select | resolved | System.Collections.Generic.IEnumerable<string> System.Collections.Generic.IEnumerable<Drilling.Common.Motion.ST_MOTION_ABS_MOVE_REQUEST>.Select<Drilling.Common.Motion.ST_MOTION_ABS_MOVE_REQUEST, string>(System.Func<Drilling.Common.Motion.ST_MOTION_ABS_MOVE_REQUEST, string>) |
 | 503 | StopStartedAxes | resolved | System.Threading.Tasks.Task<System.AggregateException?> Drilling.Common.Motion.CMotionManager.StopStartedAxes(System.Collections.Generic.IReadOnlyList<string>) · Drilling.Common/Motion/CMotionManager.cs:544 |
 | 506 | new AggregateException | resolved | System.AggregateException.AggregateException(string?, params System.Exception[]) |
 | 513 | StopStartedAxes | resolved | System.Threading.Tasks.Task<System.AggregateException?> Drilling.Common.Motion.CMotionManager.StopStartedAxes(System.Collections.Generic.IReadOnlyList<string>) · Drilling.Common/Motion/CMotionManager.cs:544 |
 | 514 | FormatAggregateException | resolved | string Drilling.Common.Motion.CMotionManager.FormatAggregateException(System.AggregateException) · Drilling.Common/Motion/CMotionManager.cs:1120 |
-| 515 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 515 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2806,7 +2806,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectAxisId` · L451–454
 
-[Drilling.Common/Motion/CMotionManager.cs:451–454](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L451-L454)
+[Drilling.Common/Motion/CMotionManager.cs:451–454](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L451-L454)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2833,7 +2833,7 @@ flowchart TD
 
 ### MethodDeclaration `SetOutputCommand` · L519–532
 
-[Drilling.Common/Motion/CMotionManager.cs:519–532](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L519-L532)
+[Drilling.Common/Motion/CMotionManager.cs:519–532](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L519-L532)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2858,9 +2858,9 @@ flowchart TD
 | --- | --- | --- | --- |
 | 524 | GetIoChannelOrThrow | resolved | Drilling.Common.Motion.CMotionManager.ST_IO_STATE Drilling.Common.Motion.CMotionManager.GetIoChannelOrThrow(string) · Drilling.Common/Motion/CMotionManager.cs:972 |
 | 525 | SetOutput | resolved | System.Threading.Tasks.Task Drilling.Common.Motion.CMotionManager.SetOutput(string, bool, System.Threading.CancellationToken) · Drilling.Common/Motion/CMotionManager.cs:404 |
-| 526 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 526 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
 | 526 | FormatIoReference | resolved | string Drilling.Common.Motion.CMotionManager.FormatIoReference(Drilling.Common.Motion.CMotionManager.ST_IO_STATE) · Drilling.Common/Motion/CMotionManager.cs:1022 |
-| 530 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3034 |
+| 530 | new ST_DEVICE_COMMAND_RESULT | resolved | Drilling.Common.Interface.ST_DEVICE_COMMAND_RESULT.ST_DEVICE_COMMAND_RESULT(bool, string) · Drilling.Common/Interface/CInterfaceManager.cs:3044 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2897,7 +2897,7 @@ flowchart TD
 
 ### MethodDeclaration `GetMotionController` · L534–537
 
-[Drilling.Common/Motion/CMotionManager.cs:534–537](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L534-L537)
+[Drilling.Common/Motion/CMotionManager.cs:534–537](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L534-L537)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2917,7 +2917,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:413–413](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L413-L413) | GetMotionController | False |
+| [Drilling.Common/Motion/CMotionManager.cs:413–413](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L413-L413) | GetMotionController | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2939,7 +2939,7 @@ flowchart TD
 
 ### MethodDeclaration `IsAxisSimulation` · L539–542
 
-[Drilling.Common/Motion/CMotionManager.cs:539–542](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L539-L542)
+[Drilling.Common/Motion/CMotionManager.cs:539–542](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L539-L542)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2958,10 +2958,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:184–184](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L184-L184) | IsAxisSimulation | False |
-| [Drilling.Common/Motion/CMotionManager.cs:376–376](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L376-L376) | IsAxisSimulation | False |
-| [Drilling.Common/Motion/CMotionManager.cs:477–477](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L477-L477) | IsAxisSimulation | False |
-| [Drilling.Common/Motion/CMotionManager.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L624-L624) | IsAxisSimulation | False |
+| [Drilling.Common/Motion/CMotionManager.cs:184–184](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L184-L184) | IsAxisSimulation | False |
+| [Drilling.Common/Motion/CMotionManager.cs:376–376](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L376-L376) | IsAxisSimulation | False |
+| [Drilling.Common/Motion/CMotionManager.cs:477–477](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L477-L477) | IsAxisSimulation | False |
+| [Drilling.Common/Motion/CMotionManager.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L624-L624) | IsAxisSimulation | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2984,7 +2984,7 @@ flowchart TD
 
 ### MethodDeclaration `StopStartedAxes` · L544–565
 
-[Drilling.Common/Motion/CMotionManager.cs:544–565](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L544-L565)
+[Drilling.Common/Motion/CMotionManager.cs:544–565](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L544-L565)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3003,8 +3003,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:503–503](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L503-L503) | StopStartedAxes | False |
-| [Drilling.Common/Motion/CMotionManager.cs:513–513](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L513-L513) | StopStartedAxes | False |
+| [Drilling.Common/Motion/CMotionManager.cs:503–503](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L503-L503) | StopStartedAxes | False |
+| [Drilling.Common/Motion/CMotionManager.cs:513–513](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L513-L513) | StopStartedAxes | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3059,7 +3059,7 @@ flowchart TD
 
 ### MethodDeclaration `RefreshAxisStatus` · L567–585
 
-[Drilling.Common/Motion/CMotionManager.cs:567–585](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L567-L585)
+[Drilling.Common/Motion/CMotionManager.cs:567–585](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L567-L585)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3078,7 +3078,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L143-L143) | RefreshAxisStatus | False |
+| [Drilling.Common/Motion/CMotionManager.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L143-L143) | RefreshAxisStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3126,7 +3126,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyPolledAxisStatus` · L587–595
 
-[Drilling.Common/Motion/CMotionManager.cs:587–595](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L587-L595)
+[Drilling.Common/Motion/CMotionManager.cs:587–595](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L587-L595)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3147,8 +3147,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L162-L162) | ApplyPolledAxisStatus | False |
-| [Drilling.Common/Motion/CMotionManager.cs:578–578](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L578-L578) | ApplyPolledAxisStatus | False |
+| [Drilling.Common/Motion/CMotionManager.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L162-L162) | ApplyPolledAxisStatus | False |
+| [Drilling.Common/Motion/CMotionManager.cs:578–578](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L578-L578) | ApplyPolledAxisStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3194,7 +3194,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyAxisStatus` · L597–617
 
-[Drilling.Common/Motion/CMotionManager.cs:597–617](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L597-L617)
+[Drilling.Common/Motion/CMotionManager.cs:597–617](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L597-L617)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3213,7 +3213,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:590–590](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L590-L590) | ApplyAxisStatus | False |
+| [Drilling.Common/Motion/CMotionManager.cs:590–590](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L590-L590) | ApplyAxisStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3260,7 +3260,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateSimulatedAxisPositions` · L619–631
 
-[Drilling.Common/Motion/CMotionManager.cs:619–631](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L619-L631)
+[Drilling.Common/Motion/CMotionManager.cs:619–631](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L619-L631)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3273,7 +3273,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L176-L176) | UpdateSimulatedAxisPositions | False |
+| [Drilling.Common/Motion/CMotionManager.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L176-L176) | UpdateSimulatedAxisPositions | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3315,7 +3315,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateSimulatedAxisPosition` · L633–675
 
-[Drilling.Common/Motion/CMotionManager.cs:633–675](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L633-L675)
+[Drilling.Common/Motion/CMotionManager.cs:633–675](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L633-L675)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3336,9 +3336,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:379–379](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L379-L379) | UpdateSimulatedAxisPosition | False |
-| [Drilling.Common/Motion/CMotionManager.cs:479–479](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L479-L479) | UpdateSimulatedAxisPosition | False |
-| [Drilling.Common/Motion/CMotionManager.cs:629–629](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L629-L629) | UpdateSimulatedAxisPosition | False |
+| [Drilling.Common/Motion/CMotionManager.cs:379–379](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L379-L379) | UpdateSimulatedAxisPosition | False |
+| [Drilling.Common/Motion/CMotionManager.cs:479–479](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L479-L479) | UpdateSimulatedAxisPosition | False |
+| [Drilling.Common/Motion/CMotionManager.cs:629–629](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L629-L629) | UpdateSimulatedAxisPosition | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3408,7 +3408,7 @@ flowchart TD
 
 ### MethodDeclaration `MarkAxisAlarm` · L677–684
 
-[Drilling.Common/Motion/CMotionManager.cs:677–684](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L677-L684)
+[Drilling.Common/Motion/CMotionManager.cs:677–684](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L677-L684)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3427,9 +3427,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L166-L166) | MarkAxisAlarm | False |
-| [Drilling.Common/Motion/CMotionManager.cs:582–582](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L582-L582) | MarkAxisAlarm | False |
-| [Drilling.Common/Motion/CMotionManager.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L594-L594) | MarkAxisAlarm | False |
+| [Drilling.Common/Motion/CMotionManager.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L166-L166) | MarkAxisAlarm | False |
+| [Drilling.Common/Motion/CMotionManager.cs:582–582](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L582-L582) | MarkAxisAlarm | False |
+| [Drilling.Common/Motion/CMotionManager.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L594-L594) | MarkAxisAlarm | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3462,7 +3462,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateMotionController` · L686–695
 
-[Drilling.Common/Motion/CMotionManager.cs:686–695](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L686-L695)
+[Drilling.Common/Motion/CMotionManager.cs:686–695](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L686-L695)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3482,7 +3482,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L65-L65) | CreateMotionController | False |
+| [Drilling.Common/Motion/CMotionManager.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L65-L65) | CreateMotionController | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3521,7 +3521,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateAxisCommand` · L697–721
 
-[Drilling.Common/Motion/CMotionManager.cs:697–721](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L697-L721)
+[Drilling.Common/Motion/CMotionManager.cs:697–721](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L697-L721)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3544,8 +3544,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L382-L382) | ValidateAxisCommand | False |
-| [Drilling.Common/Motion/CMotionManager.cs:482–482](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L482-L482) | ValidateAxisCommand | False |
+| [Drilling.Common/Motion/CMotionManager.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L382-L382) | ValidateAxisCommand | False |
+| [Drilling.Common/Motion/CMotionManager.cs:482–482](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L482-L482) | ValidateAxisCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3595,7 +3595,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateAxisCommandParameters` · L723–744
 
-[Drilling.Common/Motion/CMotionManager.cs:723–744](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L723-L744)
+[Drilling.Common/Motion/CMotionManager.cs:723–744](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L723-L744)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3617,7 +3617,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:699–699](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L699-L699) | ValidateAxisCommandParameters | False |
+| [Drilling.Common/Motion/CMotionManager.cs:699–699](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L699-L699) | ValidateAxisCommandParameters | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3668,7 +3668,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidatePreCheckIo` · L746–761
 
-[Drilling.Common/Motion/CMotionManager.cs:746–761](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L746-L761)
+[Drilling.Common/Motion/CMotionManager.cs:746–761](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L746-L761)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3687,7 +3687,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:705–705](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L705-L705) | ValidatePreCheckIo | False |
+| [Drilling.Common/Motion/CMotionManager.cs:705–705](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L705-L705) | ValidatePreCheckIo | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3735,7 +3735,7 @@ flowchart TD
 
 ### MethodDeclaration `SplitPreCheckIo` · L763–772
 
-[Drilling.Common/Motion/CMotionManager.cs:763–772](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L763-L772)
+[Drilling.Common/Motion/CMotionManager.cs:763–772](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L763-L772)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3754,7 +3754,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:753–753](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L753-L753) | SplitPreCheckIo | False |
+| [Drilling.Common/Motion/CMotionManager.cs:753–753](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L753-L753) | SplitPreCheckIo | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3797,7 +3797,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyAxisCommand` · L774–850
 
-[Drilling.Common/Motion/CMotionManager.cs:774–850](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L774-L850)
+[Drilling.Common/Motion/CMotionManager.cs:774–850](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L774-L850)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3820,7 +3820,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:396–396](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L396-L396) | ApplyAxisCommand | False |
+| [Drilling.Common/Motion/CMotionManager.cs:396–396](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L396-L396) | ApplyAxisCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3938,7 +3938,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdateAxisPosition` · L852–860
 
-[Drilling.Common/Motion/CMotionManager.cs:852–860](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L852-L860)
+[Drilling.Common/Motion/CMotionManager.cs:852–860](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L852-L860)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3958,8 +3958,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:805–805](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L805-L805) | UpdateAxisPosition | False |
-| [Drilling.Common/Motion/CMotionManager.cs:808–808](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L808-L808) | UpdateAxisPosition | False |
+| [Drilling.Common/Motion/CMotionManager.cs:805–805](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L805-L805) | UpdateAxisPosition | False |
+| [Drilling.Common/Motion/CMotionManager.cs:808–808](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L808-L808) | UpdateAxisPosition | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3983,7 +3983,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeMotors` · L862–871
 
-[Drilling.Common/Motion/CMotionManager.cs:862–871](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L862-L871)
+[Drilling.Common/Motion/CMotionManager.cs:862–871](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L862-L871)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4002,7 +4002,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L32-L32) | NormalizeMotors | False |
+| [Drilling.Common/Motion/CMotionManager.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L32-L32) | NormalizeMotors | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4028,7 +4028,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L864–867
 
-[Drilling.Common/Motion/CMotionManager.cs:864–867](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L864-L867)
+[Drilling.Common/Motion/CMotionManager.cs:864–867](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L864-L867)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4062,7 +4062,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateAxes` · L873–892
 
-[Drilling.Common/Motion/CMotionManager.cs:873–892](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L873-L892)
+[Drilling.Common/Motion/CMotionManager.cs:873–892](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L873-L892)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4081,7 +4081,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L44-L44) | CreateAxes | False |
+| [Drilling.Common/Motion/CMotionManager.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L44-L44) | CreateAxes | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4104,7 +4104,7 @@ flowchart TD
 
 ### LocalFunctionStatement `IsUse` · L875–878
 
-[Drilling.Common/Motion/CMotionManager.cs:875–878](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L875-L878)
+[Drilling.Common/Motion/CMotionManager.cs:875–878](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L875-L878)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4131,7 +4131,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildAxis` · L880–884
 
-[Drilling.Common/Motion/CMotionManager.cs:880–884](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L880-L884)
+[Drilling.Common/Motion/CMotionManager.cs:880–884](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L880-L884)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4174,7 +4174,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectAxisId` · L886–889
 
-[Drilling.Common/Motion/CMotionManager.cs:886–889](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L886-L889)
+[Drilling.Common/Motion/CMotionManager.cs:886–889](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L886-L889)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4201,7 +4201,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateDefaultMotorData` · L894–897
 
-[Drilling.Common/Motion/CMotionManager.cs:894–897](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L894-L897)
+[Drilling.Common/Motion/CMotionManager.cs:894–897](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L894-L897)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4214,7 +4214,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:870–870](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L870-L870) | CreateDefaultMotorData | False |
+| [Drilling.Common/Motion/CMotionManager.cs:870–870](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L870-L870) | CreateDefaultMotorData | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -4226,7 +4226,7 @@ flowchart TD
 
 ### MethodDeclaration `Motor` · L899–943
 
-[Drilling.Common/Motion/CMotionManager.cs:899–943](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L899-L943)
+[Drilling.Common/Motion/CMotionManager.cs:899–943](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L899-L943)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4265,7 +4265,7 @@ flowchart TD
 
 ### MethodDeclaration `GetInitialPosition` · L945–960
 
-[Drilling.Common/Motion/CMotionManager.cs:945–960](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L945-L960)
+[Drilling.Common/Motion/CMotionManager.cs:945–960](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L945-L960)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4284,7 +4284,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:882–882](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L882-L882) | GetInitialPosition | False |
+| [Drilling.Common/Motion/CMotionManager.cs:882–882](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L882-L882) | GetInitialPosition | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4313,7 +4313,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeAxisId` · L962–965
 
-[Drilling.Common/Motion/CMotionManager.cs:962–965](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L962-L965)
+[Drilling.Common/Motion/CMotionManager.cs:962–965](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L962-L965)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4332,18 +4332,18 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L40-L40) | NormalizeAxisId | False |
-| [Drilling.Common/Motion/CMotionManager.cs:245–245](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L245-L245) | NormalizeAxisId | False |
-| [Drilling.Common/Motion/CMotionManager.cs:292–292](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L292-L292) | NormalizeAxisId | False |
-| [Drilling.Common/Motion/CMotionManager.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L365-L365) | NormalizeAxisId | False |
-| [Drilling.Common/Motion/CMotionManager.cs:461–461](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L461-L461) | NormalizeAxisId | False |
-| [Drilling.Common/Motion/CMotionManager.cs:555–555](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L555-L555) | NormalizeAxisId | False |
-| [Drilling.Common/Motion/CMotionManager.cs:591–591](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L591-L591) | NormalizeAxisId | False |
-| [Drilling.Common/Motion/CMotionManager.cs:599–599](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L599-L599) | NormalizeAxisId | False |
-| [Drilling.Common/Motion/CMotionManager.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L624-L624) | NormalizeAxisId | False |
-| [Drilling.Common/Motion/CMotionManager.cs:679–679](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L679-L679) | NormalizeAxisId | False |
-| [Drilling.Common/Motion/CMotionManager.cs:883–883](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L883-L883) | NormalizeAxisId | False |
-| [Drilling.Common/Motion/CMotionManager.cs:947–947](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L947-L947) | NormalizeAxisId | False |
+| [Drilling.Common/Motion/CMotionManager.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L40-L40) | NormalizeAxisId | False |
+| [Drilling.Common/Motion/CMotionManager.cs:245–245](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L245-L245) | NormalizeAxisId | False |
+| [Drilling.Common/Motion/CMotionManager.cs:292–292](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L292-L292) | NormalizeAxisId | False |
+| [Drilling.Common/Motion/CMotionManager.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L365-L365) | NormalizeAxisId | False |
+| [Drilling.Common/Motion/CMotionManager.cs:461–461](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L461-L461) | NormalizeAxisId | False |
+| [Drilling.Common/Motion/CMotionManager.cs:555–555](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L555-L555) | NormalizeAxisId | False |
+| [Drilling.Common/Motion/CMotionManager.cs:591–591](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L591-L591) | NormalizeAxisId | False |
+| [Drilling.Common/Motion/CMotionManager.cs:599–599](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L599-L599) | NormalizeAxisId | False |
+| [Drilling.Common/Motion/CMotionManager.cs:624–624](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L624-L624) | NormalizeAxisId | False |
+| [Drilling.Common/Motion/CMotionManager.cs:679–679](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L679-L679) | NormalizeAxisId | False |
+| [Drilling.Common/Motion/CMotionManager.cs:883–883](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L883-L883) | NormalizeAxisId | False |
+| [Drilling.Common/Motion/CMotionManager.cs:947–947](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L947-L947) | NormalizeAxisId | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4364,7 +4364,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeAddress` · L967–970
 
-[Drilling.Common/Motion/CMotionManager.cs:967–970](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L967-L970)
+[Drilling.Common/Motion/CMotionManager.cs:967–970](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L967-L970)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4383,8 +4383,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:980–980](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L980-L980) | NormalizeAddress | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1055–1055](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1055-L1055) | NormalizeAddress | False |
+| [Drilling.Common/Motion/CMotionManager.cs:980–980](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L980-L980) | NormalizeAddress | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1055–1055](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1055-L1055) | NormalizeAddress | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4405,7 +4405,7 @@ flowchart TD
 
 ### MethodDeclaration `GetIoChannelOrThrow` · L972–1020
 
-[Drilling.Common/Motion/CMotionManager.cs:972–1020](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L972-L1020)
+[Drilling.Common/Motion/CMotionManager.cs:972–1020](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L972-L1020)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4424,9 +4424,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:407–407](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L407-L407) | GetIoChannelOrThrow | False |
-| [Drilling.Common/Motion/CMotionManager.cs:524–524](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L524-L524) | GetIoChannelOrThrow | False |
-| [Drilling.Common/Motion/CMotionManager.cs:755–755](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L755-L755) | GetIoChannelOrThrow | False |
+| [Drilling.Common/Motion/CMotionManager.cs:407–407](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L407-L407) | GetIoChannelOrThrow | False |
+| [Drilling.Common/Motion/CMotionManager.cs:524–524](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L524-L524) | GetIoChannelOrThrow | False |
+| [Drilling.Common/Motion/CMotionManager.cs:755–755](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L755-L755) | GetIoChannelOrThrow | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4512,7 +4512,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L986–989
 
-[Drilling.Common/Motion/CMotionManager.cs:986–989](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L986-L989)
+[Drilling.Common/Motion/CMotionManager.cs:986–989](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L986-L989)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4546,7 +4546,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeIo` · L998–1001
 
-[Drilling.Common/Motion/CMotionManager.cs:998–1001](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L998-L1001)
+[Drilling.Common/Motion/CMotionManager.cs:998–1001](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L998-L1001)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4582,7 +4582,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectDisplayOrder` · L1014–1017
 
-[Drilling.Common/Motion/CMotionManager.cs:1014–1017](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1014-L1017)
+[Drilling.Common/Motion/CMotionManager.cs:1014–1017](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1014-L1017)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4609,7 +4609,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatIoReference` · L1022–1025
 
-[Drilling.Common/Motion/CMotionManager.cs:1022–1025](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1022-L1025)
+[Drilling.Common/Motion/CMotionManager.cs:1022–1025](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1022-L1025)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4628,9 +4628,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:410–410](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L410-L410) | FormatIoReference | False |
-| [Drilling.Common/Motion/CMotionManager.cs:526–526](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L526-L526) | FormatIoReference | False |
-| [Drilling.Common/Motion/CMotionManager.cs:758–758](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L758-L758) | FormatIoReference | False |
+| [Drilling.Common/Motion/CMotionManager.cs:410–410](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L410-L410) | FormatIoReference | False |
+| [Drilling.Common/Motion/CMotionManager.cs:526–526](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L526-L526) | FormatIoReference | False |
+| [Drilling.Common/Motion/CMotionManager.cs:758–758](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L758-L758) | FormatIoReference | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -4642,7 +4642,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeIoName` · L1027–1042
 
-[Drilling.Common/Motion/CMotionManager.cs:1027–1042](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1027-L1042)
+[Drilling.Common/Motion/CMotionManager.cs:1027–1042](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1027-L1042)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4661,10 +4661,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:981–981](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L981-L981) | NormalizeIoName | False |
-| [Drilling.Common/Motion/CMotionManager.cs:997–997](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L997-L997) | NormalizeIoName | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1000–1000](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1000-L1000) | NormalizeIoName | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1054–1054](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1054-L1054) | NormalizeIoName | False |
+| [Drilling.Common/Motion/CMotionManager.cs:981–981](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L981-L981) | NormalizeIoName | False |
+| [Drilling.Common/Motion/CMotionManager.cs:997–997](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L997-L997) | NormalizeIoName | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1000–1000](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1000-L1000) | NormalizeIoName | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1054–1054](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1054-L1054) | NormalizeIoName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4712,7 +4712,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L1029–1032
 
-[Drilling.Common/Motion/CMotionManager.cs:1029–1032](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1029-L1032)
+[Drilling.Common/Motion/CMotionManager.cs:1029–1032](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1029-L1032)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4747,7 +4747,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateIo` · L1044–1072
 
-[Drilling.Common/Motion/CMotionManager.cs:1044–1072](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1044-L1072)
+[Drilling.Common/Motion/CMotionManager.cs:1044–1072](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1044-L1072)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4766,7 +4766,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L45-L45) | CreateIo | False |
+| [Drilling.Common/Motion/CMotionManager.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L45-L45) | CreateIo | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4789,7 +4789,7 @@ flowchart TD
 
 ### LocalFunctionStatement `IsUse` · L1046–1049
 
-[Drilling.Common/Motion/CMotionManager.cs:1046–1049](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1046-L1049)
+[Drilling.Common/Motion/CMotionManager.cs:1046–1049](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1046-L1049)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4816,7 +4816,7 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildIo` · L1051–1064
 
-[Drilling.Common/Motion/CMotionManager.cs:1051–1064](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1051-L1064)
+[Drilling.Common/Motion/CMotionManager.cs:1051–1064](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1051-L1064)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4861,7 +4861,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectId` · L1066–1069
 
-[Drilling.Common/Motion/CMotionManager.cs:1066–1069](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1066-L1069)
+[Drilling.Common/Motion/CMotionManager.cs:1066–1069](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1066-L1069)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4888,7 +4888,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeStationName` · L1074–1077
 
-[Drilling.Common/Motion/CMotionManager.cs:1074–1077](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1074-L1077)
+[Drilling.Common/Motion/CMotionManager.cs:1074–1077](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1074-L1077)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4907,8 +4907,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:235–235](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L235-L235) | NormalizeStationName | False |
-| [Drilling.Common/Motion/CMotionManager.cs:719–719](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L719-L719) | NormalizeStationName | False |
+| [Drilling.Common/Motion/CMotionManager.cs:235–235](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L235-L235) | NormalizeStationName | False |
+| [Drilling.Common/Motion/CMotionManager.cs:719–719](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L719-L719) | NormalizeStationName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4932,7 +4932,7 @@ flowchart TD
 
 ### MethodDeclaration `GetControllerKey` · L1079–1082
 
-[Drilling.Common/Motion/CMotionManager.cs:1079–1082](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1079-L1082)
+[Drilling.Common/Motion/CMotionManager.cs:1079–1082](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1079-L1082)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4952,15 +4952,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L58-L58) | GetControllerKey | False |
-| [Drilling.Common/Motion/CMotionManager.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L101-L101) | GetControllerKey | False |
-| [Drilling.Common/Motion/CMotionManager.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L158-L158) | GetControllerKey | False |
-| [Drilling.Common/Motion/CMotionManager.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L185-L185) | GetControllerKey | False |
-| [Drilling.Common/Motion/CMotionManager.cs:287–287](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L287-L287) | GetControllerKey | False |
-| [Drilling.Common/Motion/CMotionManager.cs:385–385](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L385-L385) | GetControllerKey | False |
-| [Drilling.Common/Motion/CMotionManager.cs:536–536](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L536-L536) | GetControllerKey | False |
-| [Drilling.Common/Motion/CMotionManager.cs:541–541](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L541-L541) | GetControllerKey | False |
-| [Drilling.Common/Motion/CMotionManager.cs:571–571](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L571-L571) | GetControllerKey | False |
+| [Drilling.Common/Motion/CMotionManager.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L58-L58) | GetControllerKey | False |
+| [Drilling.Common/Motion/CMotionManager.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L101-L101) | GetControllerKey | False |
+| [Drilling.Common/Motion/CMotionManager.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L158-L158) | GetControllerKey | False |
+| [Drilling.Common/Motion/CMotionManager.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L185-L185) | GetControllerKey | False |
+| [Drilling.Common/Motion/CMotionManager.cs:287–287](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L287-L287) | GetControllerKey | False |
+| [Drilling.Common/Motion/CMotionManager.cs:385–385](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L385-L385) | GetControllerKey | False |
+| [Drilling.Common/Motion/CMotionManager.cs:536–536](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L536-L536) | GetControllerKey | False |
+| [Drilling.Common/Motion/CMotionManager.cs:541–541](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L541-L541) | GetControllerKey | False |
+| [Drilling.Common/Motion/CMotionManager.cs:571–571](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L571-L571) | GetControllerKey | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4979,7 +4979,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadMotionControllerTypes` · L1084–1092
 
-[Drilling.Common/Motion/CMotionManager.cs:1084–1092](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1084-L1092)
+[Drilling.Common/Motion/CMotionManager.cs:1084–1092](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1084-L1092)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4992,7 +4992,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L16-L16) | LoadMotionControllerTypes | False |
+| [Drilling.Common/Motion/CMotionManager.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L16-L16) | LoadMotionControllerTypes | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5031,7 +5031,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L1086–1089
 
-[Drilling.Common/Motion/CMotionManager.cs:1086–1089](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1086-L1089)
+[Drilling.Common/Motion/CMotionManager.cs:1086–1089](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1086-L1089)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5065,7 +5065,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateMotionControllerNotRegisteredException` · L1094–1097
 
-[Drilling.Common/Motion/CMotionManager.cs:1094–1097](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1094-L1097)
+[Drilling.Common/Motion/CMotionManager.cs:1094–1097](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1094-L1097)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5085,9 +5085,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L114-L114) | CreateMotionControllerNotRegisteredException | False |
-| [Drilling.Common/Motion/CMotionManager.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L387-L387) | CreateMotionControllerNotRegisteredException | False |
-| [Drilling.Common/Motion/CMotionManager.cs:416–416](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L416-L416) | CreateMotionControllerNotRegisteredException | False |
+| [Drilling.Common/Motion/CMotionManager.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L114-L114) | CreateMotionControllerNotRegisteredException | False |
+| [Drilling.Common/Motion/CMotionManager.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L387-L387) | CreateMotionControllerNotRegisteredException | False |
+| [Drilling.Common/Motion/CMotionManager.cs:416–416](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L416-L416) | CreateMotionControllerNotRegisteredException | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5106,7 +5106,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeControllerName` · L1099–1102
 
-[Drilling.Common/Motion/CMotionManager.cs:1099–1102](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1099-L1102)
+[Drilling.Common/Motion/CMotionManager.cs:1099–1102](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1099-L1102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5125,11 +5125,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L305-L305) | NormalizeControllerName | False |
-| [Drilling.Common/Motion/CMotionManager.cs:688–688](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L688-L688) | NormalizeControllerName | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1059–1059](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1059-L1059) | NormalizeControllerName | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1081–1081](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1081-L1081) | NormalizeControllerName | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1091–1091](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1091-L1091) | NormalizeControllerName | False |
+| [Drilling.Common/Motion/CMotionManager.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L305-L305) | NormalizeControllerName | False |
+| [Drilling.Common/Motion/CMotionManager.cs:688–688](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L688-L688) | NormalizeControllerName | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1059–1059](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1059-L1059) | NormalizeControllerName | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1081–1081](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1081-L1081) | NormalizeControllerName | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1091–1091](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1091-L1091) | NormalizeControllerName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5155,7 +5155,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatMotionCommand` · L1104–1118
 
-[Drilling.Common/Motion/CMotionManager.cs:1104–1118](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1104-L1118)
+[Drilling.Common/Motion/CMotionManager.cs:1104–1118](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1104-L1118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5174,8 +5174,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L432-L432) | FormatMotionCommand | False |
-| [Drilling.Common/Motion/CMotionManager.cs:436–436](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L436-L436) | FormatMotionCommand | False |
+| [Drilling.Common/Motion/CMotionManager.cs:432–432](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L432-L432) | FormatMotionCommand | False |
+| [Drilling.Common/Motion/CMotionManager.cs:436–436](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L436-L436) | FormatMotionCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5206,7 +5206,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatAggregateException` · L1120–1129
 
-[Drilling.Common/Motion/CMotionManager.cs:1120–1129](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1120-L1129)
+[Drilling.Common/Motion/CMotionManager.cs:1120–1129](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1120-L1129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5225,7 +5225,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:514–514](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L514-L514) | FormatAggregateException | False |
+| [Drilling.Common/Motion/CMotionManager.cs:514–514](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L514-L514) | FormatAggregateException | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5262,7 +5262,7 @@ flowchart TD
 
 ### MethodDeclaration `IsOnText` · L1131–1134
 
-[Drilling.Common/Motion/CMotionManager.cs:1131–1134](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1131-L1134)
+[Drilling.Common/Motion/CMotionManager.cs:1131–1134](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1131-L1134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5281,7 +5281,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:769–769](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L769-L769) | IsOnText | False |
+| [Drilling.Common/Motion/CMotionManager.cs:769–769](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L769-L769) | IsOnText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5302,7 +5302,7 @@ flowchart TD
 
 ### PropertyDeclaration `AxisId` · L1151–1151
 
-[Drilling.Common/Motion/CMotionManager.cs:1151–1151](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1151-L1151)
+[Drilling.Common/Motion/CMotionManager.cs:1151–1151](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1151-L1151)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5317,7 +5317,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AxisId` · L1151–1151
 
-[Drilling.Common/Motion/CMotionManager.cs:1151–1151](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1151-L1151)
+[Drilling.Common/Motion/CMotionManager.cs:1151–1151](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1151-L1151)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5332,7 +5332,7 @@ flowchart TD
 
 ### PropertyDeclaration `Name` · L1152–1152
 
-[Drilling.Common/Motion/CMotionManager.cs:1152–1152](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1152-L1152)
+[Drilling.Common/Motion/CMotionManager.cs:1152–1152](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1152-L1152)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5347,7 +5347,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Name` · L1152–1152
 
-[Drilling.Common/Motion/CMotionManager.cs:1152–1152](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1152-L1152)
+[Drilling.Common/Motion/CMotionManager.cs:1152–1152](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1152-L1152)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5362,7 +5362,7 @@ flowchart TD
 
 ### PropertyDeclaration `CurrentPosition` · L1153–1153
 
-[Drilling.Common/Motion/CMotionManager.cs:1153–1153](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1153-L1153)
+[Drilling.Common/Motion/CMotionManager.cs:1153–1153](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1153-L1153)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5377,7 +5377,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CurrentPosition` · L1153–1153
 
-[Drilling.Common/Motion/CMotionManager.cs:1153–1153](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1153-L1153)
+[Drilling.Common/Motion/CMotionManager.cs:1153–1153](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1153-L1153)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5392,7 +5392,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_CurrentPosition` · L1153–1153
 
-[Drilling.Common/Motion/CMotionManager.cs:1153–1153](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1153-L1153)
+[Drilling.Common/Motion/CMotionManager.cs:1153–1153](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1153-L1153)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5413,7 +5413,7 @@ flowchart TD
 
 ### PropertyDeclaration `TargetPosition` · L1154–1154
 
-[Drilling.Common/Motion/CMotionManager.cs:1154–1154](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1154-L1154)
+[Drilling.Common/Motion/CMotionManager.cs:1154–1154](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1154-L1154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5428,7 +5428,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_TargetPosition` · L1154–1154
 
-[Drilling.Common/Motion/CMotionManager.cs:1154–1154](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1154-L1154)
+[Drilling.Common/Motion/CMotionManager.cs:1154–1154](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1154-L1154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5443,7 +5443,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_TargetPosition` · L1154–1154
 
-[Drilling.Common/Motion/CMotionManager.cs:1154–1154](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1154-L1154)
+[Drilling.Common/Motion/CMotionManager.cs:1154–1154](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1154-L1154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5464,7 +5464,7 @@ flowchart TD
 
 ### PropertyDeclaration `CommandPosition` · L1155–1155
 
-[Drilling.Common/Motion/CMotionManager.cs:1155–1155](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1155-L1155)
+[Drilling.Common/Motion/CMotionManager.cs:1155–1155](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1155-L1155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5479,7 +5479,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CommandPosition` · L1155–1155
 
-[Drilling.Common/Motion/CMotionManager.cs:1155–1155](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1155-L1155)
+[Drilling.Common/Motion/CMotionManager.cs:1155–1155](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1155-L1155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5494,7 +5494,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_CommandPosition` · L1155–1155
 
-[Drilling.Common/Motion/CMotionManager.cs:1155–1155](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1155-L1155)
+[Drilling.Common/Motion/CMotionManager.cs:1155–1155](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1155-L1155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5515,7 +5515,7 @@ flowchart TD
 
 ### PropertyDeclaration `FeedbackVelocity` · L1156–1156
 
-[Drilling.Common/Motion/CMotionManager.cs:1156–1156](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1156-L1156)
+[Drilling.Common/Motion/CMotionManager.cs:1156–1156](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1156-L1156)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5530,7 +5530,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_FeedbackVelocity` · L1156–1156
 
-[Drilling.Common/Motion/CMotionManager.cs:1156–1156](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1156-L1156)
+[Drilling.Common/Motion/CMotionManager.cs:1156–1156](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1156-L1156)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5545,7 +5545,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_FeedbackVelocity` · L1156–1156
 
-[Drilling.Common/Motion/CMotionManager.cs:1156–1156](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1156-L1156)
+[Drilling.Common/Motion/CMotionManager.cs:1156–1156](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1156-L1156)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5566,7 +5566,7 @@ flowchart TD
 
 ### PropertyDeclaration `FeedbackAcceleration` · L1157–1157
 
-[Drilling.Common/Motion/CMotionManager.cs:1157–1157](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1157-L1157)
+[Drilling.Common/Motion/CMotionManager.cs:1157–1157](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1157-L1157)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5581,7 +5581,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_FeedbackAcceleration` · L1157–1157
 
-[Drilling.Common/Motion/CMotionManager.cs:1157–1157](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1157-L1157)
+[Drilling.Common/Motion/CMotionManager.cs:1157–1157](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1157-L1157)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5596,7 +5596,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_FeedbackAcceleration` · L1157–1157
 
-[Drilling.Common/Motion/CMotionManager.cs:1157–1157](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1157-L1157)
+[Drilling.Common/Motion/CMotionManager.cs:1157–1157](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1157-L1157)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5617,7 +5617,7 @@ flowchart TD
 
 ### PropertyDeclaration `SimulationLastTimestamp` · L1158–1158
 
-[Drilling.Common/Motion/CMotionManager.cs:1158–1158](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1158-L1158)
+[Drilling.Common/Motion/CMotionManager.cs:1158–1158](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1158-L1158)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5644,7 +5644,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SimulationLastTimestamp` · L1158–1158
 
-[Drilling.Common/Motion/CMotionManager.cs:1158–1158](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1158-L1158)
+[Drilling.Common/Motion/CMotionManager.cs:1158–1158](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1158-L1158)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5659,7 +5659,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_SimulationLastTimestamp` · L1158–1158
 
-[Drilling.Common/Motion/CMotionManager.cs:1158–1158](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1158-L1158)
+[Drilling.Common/Motion/CMotionManager.cs:1158–1158](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1158-L1158)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5680,7 +5680,7 @@ flowchart TD
 
 ### PropertyDeclaration `ServoOn` · L1159–1159
 
-[Drilling.Common/Motion/CMotionManager.cs:1159–1159](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1159-L1159)
+[Drilling.Common/Motion/CMotionManager.cs:1159–1159](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1159-L1159)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5695,7 +5695,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ServoOn` · L1159–1159
 
-[Drilling.Common/Motion/CMotionManager.cs:1159–1159](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1159-L1159)
+[Drilling.Common/Motion/CMotionManager.cs:1159–1159](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1159-L1159)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5710,7 +5710,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_ServoOn` · L1159–1159
 
-[Drilling.Common/Motion/CMotionManager.cs:1159–1159](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1159-L1159)
+[Drilling.Common/Motion/CMotionManager.cs:1159–1159](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1159-L1159)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5731,7 +5731,7 @@ flowchart TD
 
 ### PropertyDeclaration `HomeCompleted` · L1160–1160
 
-[Drilling.Common/Motion/CMotionManager.cs:1160–1160](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1160-L1160)
+[Drilling.Common/Motion/CMotionManager.cs:1160–1160](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1160-L1160)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5746,7 +5746,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_HomeCompleted` · L1160–1160
 
-[Drilling.Common/Motion/CMotionManager.cs:1160–1160](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1160-L1160)
+[Drilling.Common/Motion/CMotionManager.cs:1160–1160](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1160-L1160)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5761,7 +5761,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_HomeCompleted` · L1160–1160
 
-[Drilling.Common/Motion/CMotionManager.cs:1160–1160](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1160-L1160)
+[Drilling.Common/Motion/CMotionManager.cs:1160–1160](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1160-L1160)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5782,7 +5782,7 @@ flowchart TD
 
 ### PropertyDeclaration `LimitPlusOn` · L1161–1161
 
-[Drilling.Common/Motion/CMotionManager.cs:1161–1161](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1161-L1161)
+[Drilling.Common/Motion/CMotionManager.cs:1161–1161](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1161-L1161)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5797,7 +5797,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_LimitPlusOn` · L1161–1161
 
-[Drilling.Common/Motion/CMotionManager.cs:1161–1161](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1161-L1161)
+[Drilling.Common/Motion/CMotionManager.cs:1161–1161](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1161-L1161)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5812,7 +5812,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_LimitPlusOn` · L1161–1161
 
-[Drilling.Common/Motion/CMotionManager.cs:1161–1161](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1161-L1161)
+[Drilling.Common/Motion/CMotionManager.cs:1161–1161](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1161-L1161)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5833,7 +5833,7 @@ flowchart TD
 
 ### PropertyDeclaration `LimitMinusOn` · L1162–1162
 
-[Drilling.Common/Motion/CMotionManager.cs:1162–1162](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1162-L1162)
+[Drilling.Common/Motion/CMotionManager.cs:1162–1162](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1162-L1162)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5848,7 +5848,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_LimitMinusOn` · L1162–1162
 
-[Drilling.Common/Motion/CMotionManager.cs:1162–1162](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1162-L1162)
+[Drilling.Common/Motion/CMotionManager.cs:1162–1162](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1162-L1162)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5863,7 +5863,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_LimitMinusOn` · L1162–1162
 
-[Drilling.Common/Motion/CMotionManager.cs:1162–1162](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1162-L1162)
+[Drilling.Common/Motion/CMotionManager.cs:1162–1162](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1162-L1162)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5884,7 +5884,7 @@ flowchart TD
 
 ### PropertyDeclaration `AlarmOn` · L1163–1163
 
-[Drilling.Common/Motion/CMotionManager.cs:1163–1163](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1163-L1163)
+[Drilling.Common/Motion/CMotionManager.cs:1163–1163](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1163-L1163)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5899,7 +5899,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AlarmOn` · L1163–1163
 
-[Drilling.Common/Motion/CMotionManager.cs:1163–1163](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1163-L1163)
+[Drilling.Common/Motion/CMotionManager.cs:1163–1163](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1163-L1163)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5914,7 +5914,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_AlarmOn` · L1163–1163
 
-[Drilling.Common/Motion/CMotionManager.cs:1163–1163](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1163-L1163)
+[Drilling.Common/Motion/CMotionManager.cs:1163–1163](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1163-L1163)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5935,7 +5935,7 @@ flowchart TD
 
 ### PropertyDeclaration `StatusOffline` · L1164–1164
 
-[Drilling.Common/Motion/CMotionManager.cs:1164–1164](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1164-L1164)
+[Drilling.Common/Motion/CMotionManager.cs:1164–1164](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1164-L1164)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5950,7 +5950,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_StatusOffline` · L1164–1164
 
-[Drilling.Common/Motion/CMotionManager.cs:1164–1164](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1164-L1164)
+[Drilling.Common/Motion/CMotionManager.cs:1164–1164](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1164-L1164)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5965,7 +5965,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_StatusOffline` · L1164–1164
 
-[Drilling.Common/Motion/CMotionManager.cs:1164–1164](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1164-L1164)
+[Drilling.Common/Motion/CMotionManager.cs:1164–1164](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1164-L1164)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5986,7 +5986,7 @@ flowchart TD
 
 ### PropertyDeclaration `DisplayOrder` · L1165–1165
 
-[Drilling.Common/Motion/CMotionManager.cs:1165–1165](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1165-L1165)
+[Drilling.Common/Motion/CMotionManager.cs:1165–1165](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1165-L1165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6001,7 +6001,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DisplayOrder` · L1165–1165
 
-[Drilling.Common/Motion/CMotionManager.cs:1165–1165](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1165-L1165)
+[Drilling.Common/Motion/CMotionManager.cs:1165–1165](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1165-L1165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6016,7 +6016,7 @@ flowchart TD
 
 ### PropertyDeclaration `Id` · L1170–1170
 
-[Drilling.Common/Motion/CMotionManager.cs:1170–1170](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1170-L1170)
+[Drilling.Common/Motion/CMotionManager.cs:1170–1170](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1170-L1170)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6031,7 +6031,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Id` · L1170–1170
 
-[Drilling.Common/Motion/CMotionManager.cs:1170–1170](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1170-L1170)
+[Drilling.Common/Motion/CMotionManager.cs:1170–1170](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1170-L1170)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6046,7 +6046,7 @@ flowchart TD
 
 ### PropertyDeclaration `Address` · L1171–1171
 
-[Drilling.Common/Motion/CMotionManager.cs:1171–1171](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1171-L1171)
+[Drilling.Common/Motion/CMotionManager.cs:1171–1171](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1171-L1171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6061,7 +6061,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Address` · L1171–1171
 
-[Drilling.Common/Motion/CMotionManager.cs:1171–1171](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1171-L1171)
+[Drilling.Common/Motion/CMotionManager.cs:1171–1171](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1171-L1171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6076,7 +6076,7 @@ flowchart TD
 
 ### PropertyDeclaration `Name` · L1172–1172
 
-[Drilling.Common/Motion/CMotionManager.cs:1172–1172](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1172-L1172)
+[Drilling.Common/Motion/CMotionManager.cs:1172–1172](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1172-L1172)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6091,7 +6091,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Name` · L1172–1172
 
-[Drilling.Common/Motion/CMotionManager.cs:1172–1172](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1172-L1172)
+[Drilling.Common/Motion/CMotionManager.cs:1172–1172](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1172-L1172)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6106,7 +6106,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsOn` · L1173–1173
 
-[Drilling.Common/Motion/CMotionManager.cs:1173–1173](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1173-L1173)
+[Drilling.Common/Motion/CMotionManager.cs:1173–1173](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1173-L1173)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6121,7 +6121,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsOn` · L1173–1173
 
-[Drilling.Common/Motion/CMotionManager.cs:1173–1173](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1173-L1173)
+[Drilling.Common/Motion/CMotionManager.cs:1173–1173](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1173-L1173)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6136,7 +6136,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_IsOn` · L1173–1173
 
-[Drilling.Common/Motion/CMotionManager.cs:1173–1173](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1173-L1173)
+[Drilling.Common/Motion/CMotionManager.cs:1173–1173](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1173-L1173)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6157,7 +6157,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsOutput` · L1174–1174
 
-[Drilling.Common/Motion/CMotionManager.cs:1174–1174](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1174-L1174)
+[Drilling.Common/Motion/CMotionManager.cs:1174–1174](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1174-L1174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6172,7 +6172,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsOutput` · L1174–1174
 
-[Drilling.Common/Motion/CMotionManager.cs:1174–1174](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1174-L1174)
+[Drilling.Common/Motion/CMotionManager.cs:1174–1174](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1174-L1174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6187,7 +6187,7 @@ flowchart TD
 
 ### PropertyDeclaration `DevType` · L1175–1175
 
-[Drilling.Common/Motion/CMotionManager.cs:1175–1175](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1175-L1175)
+[Drilling.Common/Motion/CMotionManager.cs:1175–1175](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1175-L1175)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6202,7 +6202,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DevType` · L1175–1175
 
-[Drilling.Common/Motion/CMotionManager.cs:1175–1175](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1175-L1175)
+[Drilling.Common/Motion/CMotionManager.cs:1175–1175](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1175-L1175)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6217,7 +6217,7 @@ flowchart TD
 
 ### PropertyDeclaration `DevNo` · L1176–1176
 
-[Drilling.Common/Motion/CMotionManager.cs:1176–1176](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1176-L1176)
+[Drilling.Common/Motion/CMotionManager.cs:1176–1176](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1176-L1176)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6232,7 +6232,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DevNo` · L1176–1176
 
-[Drilling.Common/Motion/CMotionManager.cs:1176–1176](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1176-L1176)
+[Drilling.Common/Motion/CMotionManager.cs:1176–1176](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1176-L1176)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6247,7 +6247,7 @@ flowchart TD
 
 ### PropertyDeclaration `DisplayOrder` · L1177–1177
 
-[Drilling.Common/Motion/CMotionManager.cs:1177–1177](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1177-L1177)
+[Drilling.Common/Motion/CMotionManager.cs:1177–1177](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1177-L1177)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6262,7 +6262,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DisplayOrder` · L1177–1177
 
-[Drilling.Common/Motion/CMotionManager.cs:1177–1177](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1177-L1177)
+[Drilling.Common/Motion/CMotionManager.cs:1177–1177](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1177-L1177)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6277,7 +6277,7 @@ flowchart TD
 
 ### PropertyDeclaration `Description` · L1178–1178
 
-[Drilling.Common/Motion/CMotionManager.cs:1178–1178](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1178-L1178)
+[Drilling.Common/Motion/CMotionManager.cs:1178–1178](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1178-L1178)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6292,7 +6292,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Description` · L1178–1178
 
-[Drilling.Common/Motion/CMotionManager.cs:1178–1178](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1178-L1178)
+[Drilling.Common/Motion/CMotionManager.cs:1178–1178](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1178-L1178)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6307,7 +6307,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `StageY` · L1184–1184
 
-[Drilling.Common/Motion/CMotionManager.cs:1184–1184](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1184-L1184)
+[Drilling.Common/Motion/CMotionManager.cs:1184–1184](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1184-L1184)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6322,7 +6322,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `ReviewX` · L1185–1185
 
-[Drilling.Common/Motion/CMotionManager.cs:1185–1185](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1185-L1185)
+[Drilling.Common/Motion/CMotionManager.cs:1185–1185](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1185-L1185)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6337,7 +6337,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsMoving` · L1190–1190
 
-[Drilling.Common/Motion/CMotionManager.cs:1190–1190](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1190-L1190)
+[Drilling.Common/Motion/CMotionManager.cs:1190–1190](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1190-L1190)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6352,7 +6352,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsMoving` · L1190–1190
 
-[Drilling.Common/Motion/CMotionManager.cs:1190–1190](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1190-L1190)
+[Drilling.Common/Motion/CMotionManager.cs:1190–1190](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1190-L1190)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6367,7 +6367,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_IsMoving` · L1190–1190
 
-[Drilling.Common/Motion/CMotionManager.cs:1190–1190](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1190-L1190)
+[Drilling.Common/Motion/CMotionManager.cs:1190–1190](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1190-L1190)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6388,7 +6388,7 @@ flowchart TD
 
 ### FieldDeclaration `MoveSpeed` · L1196–1196
 
-[Drilling.Common/Motion/CMotionManager.cs:1196–1196](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1196-L1196)
+[Drilling.Common/Motion/CMotionManager.cs:1196–1196](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1196-L1196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6409,7 +6409,7 @@ flowchart TD
 
 ### FieldDeclaration `_sync` · L1197–1197
 
-[Drilling.Common/Motion/CMotionManager.cs:1197–1197](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1197-L1197)
+[Drilling.Common/Motion/CMotionManager.cs:1197–1197](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1197-L1197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6437,7 +6437,7 @@ flowchart TD
 
 ### FieldDeclaration `_clock` · L1198–1198
 
-[Drilling.Common/Motion/CMotionManager.cs:1198–1198](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1198-L1198)
+[Drilling.Common/Motion/CMotionManager.cs:1198–1198](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1198-L1198)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6465,7 +6465,7 @@ flowchart TD
 
 ### FieldDeclaration `_axes` · L1199–1203
 
-[Drilling.Common/Motion/CMotionManager.cs:1199–1203](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1199-L1203)
+[Drilling.Common/Motion/CMotionManager.cs:1199–1203](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1199-L1203)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6499,7 +6499,7 @@ flowchart TD
 
 ### FieldDeclaration `_updatedAt` · L1204–1204
 
-[Drilling.Common/Motion/CMotionManager.cs:1204–1204](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1204-L1204)
+[Drilling.Common/Motion/CMotionManager.cs:1204–1204](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1204-L1204)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6514,7 +6514,7 @@ flowchart TD
 
 ### FieldDeclaration `_lease` · L1205–1205
 
-[Drilling.Common/Motion/CMotionManager.cs:1205–1205](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1205-L1205)
+[Drilling.Common/Motion/CMotionManager.cs:1205–1205](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1205-L1205)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6529,7 +6529,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsReserved` · L1206–1213
 
-[Drilling.Common/Motion/CMotionManager.cs:1206–1213](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1206-L1213)
+[Drilling.Common/Motion/CMotionManager.cs:1206–1213](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1206-L1213)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6544,7 +6544,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsReserved` · L1208–1212
 
-[Drilling.Common/Motion/CMotionManager.cs:1208–1212](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1208-L1212)
+[Drilling.Common/Motion/CMotionManager.cs:1208–1212](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1208-L1212)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6575,7 +6575,7 @@ flowchart TD
 
 ### MethodDeclaration `AcquireExclusiveMotion` · L1215–1224
 
-[Drilling.Common/Motion/CMotionManager.cs:1215–1224](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1215-L1224)
+[Drilling.Common/Motion/CMotionManager.cs:1215–1224](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1215-L1224)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6594,7 +6594,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStageReviewSequences.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStageReviewSequences.cs#L258-L258) | _motion.AcquireExclusiveMotion | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStageReviewSequences.cs#L258-L258) | _motion.AcquireExclusiveMotion | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6636,7 +6636,7 @@ flowchart TD
 
 ### MethodDeclaration `GetSnapshot` · L1226–1233
 
-[Drilling.Common/Motion/CMotionManager.cs:1226–1233](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1226-L1233)
+[Drilling.Common/Motion/CMotionManager.cs:1226–1233](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1226-L1233)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6649,10 +6649,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2225–2225](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Interface/CInterfaceManager.cs#L2225-L2225) | GetStageMotionSimulation(deviceNo).GetSnapshot | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L193-L193) | _simulation.GetSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7412–7412](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuManual.cs#L7412-L7412) | _simulation().GetSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7446–7446](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuManual.cs#L7446-L7446) | _simulation().GetSnapshot | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2235–2235](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Interface/CInterfaceManager.cs#L2235-L2235) | GetStageMotionSimulation(deviceNo).GetSnapshot | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L193-L193) | _simulation.GetSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7412–7412](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuManual.cs#L7412-L7412) | _simulation().GetSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7446–7446](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuManual.cs#L7446-L7446) | _simulation().GetSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6688,7 +6688,7 @@ flowchart TD
 
 ### MethodDeclaration `Move` · L1235–1235
 
-[Drilling.Common/Motion/CMotionManager.cs:1235–1235](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1235-L1235)
+[Drilling.Common/Motion/CMotionManager.cs:1235–1235](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1235-L1235)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6710,8 +6710,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L226-L226) | _simulation.Move | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7455–7455](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuManual.cs#L7455-L7455) | _simulation!().Move | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L226-L226) | _simulation.Move | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7455–7455](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuManual.cs#L7455-L7455) | _simulation!().Move | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6729,7 +6729,7 @@ flowchart TD
 
 ### MethodDeclaration `MoveCore` · L1236–1258
 
-[Drilling.Common/Motion/CMotionManager.cs:1236–1258](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1236-L1258)
+[Drilling.Common/Motion/CMotionManager.cs:1236–1258](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1236-L1258)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6753,8 +6753,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:1235–1235](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1235-L1235) | MoveCore | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1372–1372](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1372-L1372) | _owner.MoveCore | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1235–1235](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1235-L1235) | MoveCore | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1372–1372](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1372-L1372) | _owner.MoveCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6837,7 +6837,7 @@ flowchart TD
 
 ### MethodDeclaration `StartJog` · L1260–1278
 
-[Drilling.Common/Motion/CMotionManager.cs:1260–1278](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1260-L1278)
+[Drilling.Common/Motion/CMotionManager.cs:1260–1278](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1260-L1278)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6857,7 +6857,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L246-L246) | _simulation.StartJog | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L246-L246) | _simulation.StartJog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6904,7 +6904,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L1280–1292
 
-[Drilling.Common/Motion/CMotionManager.cs:1280–1292](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1280-L1292)
+[Drilling.Common/Motion/CMotionManager.cs:1280–1292](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1280-L1292)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6917,7 +6917,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:254–254](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L254-L254) | _simulation.Stop | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:254–254](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L254-L254) | _simulation.Stop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6951,7 +6951,7 @@ flowchart TD
 
 ### MethodDeclaration `StopJog` · L1294–1302
 
-[Drilling.Common/Motion/CMotionManager.cs:1294–1302](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1294-L1302)
+[Drilling.Common/Motion/CMotionManager.cs:1294–1302](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1294-L1302)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6964,7 +6964,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L151-L151) | _simulation.StopJog | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L151-L151) | _simulation.StopJog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6998,7 +6998,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L1304–1313
 
-[Drilling.Common/Motion/CMotionManager.cs:1304–1313](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1304-L1313)
+[Drilling.Common/Motion/CMotionManager.cs:1304–1313](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1304-L1313)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7017,9 +7017,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStageReviewSequences.cs:497–497](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStageReviewSequences.cs#L497-L497) | .Stop | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStageReviewSequences.cs#L499-L499) | .Stop | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7480–7480](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.UI/Menu/Menus/CMenuManual.cs#L7480-L7480) | _simulation!().Stop | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:497–497](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStageReviewSequences.cs#L497-L497) | .Stop | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStageReviewSequences.cs#L499-L499) | .Stop | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7480–7480](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.UI/Menu/Menus/CMenuManual.cs#L7480-L7480) | _simulation!().Stop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7050,7 +7050,7 @@ flowchart TD
 
 ### MethodDeclaration `Advance` · L1315–1356
 
-[Drilling.Common/Motion/CMotionManager.cs:1315–1356](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1315-L1356)
+[Drilling.Common/Motion/CMotionManager.cs:1315–1356](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1315-L1356)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7063,14 +7063,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:1219–1219](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1219-L1219) | Advance | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1230–1230](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1230-L1230) | Advance | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1246–1246](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1246-L1246) | Advance | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1268–1268](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1268-L1268) | Advance | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1284–1284](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1284-L1284) | Advance | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1298–1298](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1298-L1298) | Advance | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1308–1308](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1308-L1308) | Advance | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1382–1382](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1382-L1382) | _owner.Advance | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1219–1219](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1219-L1219) | Advance | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1230–1230](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1230-L1230) | Advance | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1246–1246](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1246-L1246) | Advance | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1268–1268](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1268-L1268) | Advance | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1284–1284](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1284-L1284) | Advance | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1298–1298](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1298-L1298) | Advance | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1308–1308](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1308-L1308) | Advance | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1382–1382](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1382-L1382) | _owner.Advance | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7157,7 +7157,7 @@ flowchart TD
 
 ### FieldDeclaration `Position` · L1360–1360
 
-[Drilling.Common/Motion/CMotionManager.cs:1360–1360](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1360-L1360)
+[Drilling.Common/Motion/CMotionManager.cs:1360–1360](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1360-L1360)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7172,7 +7172,7 @@ flowchart TD
 
 ### FieldDeclaration `Speed` · L1361–1361
 
-[Drilling.Common/Motion/CMotionManager.cs:1361–1361](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1361-L1361)
+[Drilling.Common/Motion/CMotionManager.cs:1361–1361](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1361-L1361)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7187,7 +7187,7 @@ flowchart TD
 
 ### FieldDeclaration `Target` · L1362–1362
 
-[Drilling.Common/Motion/CMotionManager.cs:1362–1362](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1362-L1362)
+[Drilling.Common/Motion/CMotionManager.cs:1362–1362](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1362-L1362)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7202,7 +7202,7 @@ flowchart TD
 
 ### FieldDeclaration `Profile` · L1363–1363
 
-[Drilling.Common/Motion/CMotionManager.cs:1363–1363](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1363-L1363)
+[Drilling.Common/Motion/CMotionManager.cs:1363–1363](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1363-L1363)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7217,7 +7217,7 @@ flowchart TD
 
 ### FieldDeclaration `ProfileStart` · L1364–1364
 
-[Drilling.Common/Motion/CMotionManager.cs:1364–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1364-L1364)
+[Drilling.Common/Motion/CMotionManager.cs:1364–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1364-L1364)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7232,7 +7232,7 @@ flowchart TD
 
 ### FieldDeclaration `ProfileOrigin` · L1365–1365
 
-[Drilling.Common/Motion/CMotionManager.cs:1365–1365](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1365-L1365)
+[Drilling.Common/Motion/CMotionManager.cs:1365–1365](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1365-L1365)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7247,7 +7247,7 @@ flowchart TD
 
 ### FieldDeclaration `_owner` · L1370–1370
 
-[Drilling.Common/Motion/CMotionManager.cs:1370–1370](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1370-L1370)
+[Drilling.Common/Motion/CMotionManager.cs:1370–1370](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1370-L1370)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7262,7 +7262,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L1371–1371
 
-[Drilling.Common/Motion/CMotionManager.cs:1371–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1371-L1371)
+[Drilling.Common/Motion/CMotionManager.cs:1371–1371](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1371-L1371)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7281,7 +7281,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:1222–1222](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1222-L1222) | new MotionLease | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1222–1222](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1222-L1222) | new MotionLease | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -7293,7 +7293,7 @@ flowchart TD
 
 ### MethodDeclaration `Move` · L1372–1372
 
-[Drilling.Common/Motion/CMotionManager.cs:1372–1372](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1372-L1372)
+[Drilling.Common/Motion/CMotionManager.cs:1372–1372](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1372-L1372)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7315,9 +7315,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStageReviewSequences.cs:592–592](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStageReviewSequences.cs#L592-L592) | _lease!.Move | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStageReviewSequences.cs#L594-L594) | _lease!.Move | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:860–860](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStageReviewSequences.cs#L860-L860) | _lease!.Move | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:592–592](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStageReviewSequences.cs#L592-L592) | _lease!.Move | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStageReviewSequences.cs#L594-L594) | _lease!.Move | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:860–860](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStageReviewSequences.cs#L860-L860) | _lease!.Move | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7335,7 +7335,7 @@ flowchart TD
 
 ### MethodDeclaration `SetReportedPosition` · L1374–1389
 
-[Drilling.Common/Motion/CMotionManager.cs:1374–1389](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1374-L1389)
+[Drilling.Common/Motion/CMotionManager.cs:1374–1389](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1374-L1389)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7361,7 +7361,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStageReviewSequences.cs:842–842](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStageReviewSequences.cs#L842-L842) | _lease!.SetReportedPosition | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:842–842](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStageReviewSequences.cs#L842-L842) | _lease!.SetReportedPosition | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7413,7 +7413,7 @@ flowchart TD
 
 ### MethodDeclaration `Dispose` · L1391–1396
 
-[Drilling.Common/Motion/CMotionManager.cs:1391–1396](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1391-L1396)
+[Drilling.Common/Motion/CMotionManager.cs:1391–1396](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1391-L1396)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7426,7 +7426,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStageReviewSequences.cs:507–507](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Station/CStageReviewSequences.cs#L507-L507) | .Dispose | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:507–507](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Station/CStageReviewSequences.cs#L507-L507) | .Dispose | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7458,7 +7458,7 @@ flowchart TD
 
 ### PropertyDeclaration `ControllerNames` · L1403–1403
 
-[Drilling.Common/Motion/CMotionManager.cs:1403–1403](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1403-L1403)
+[Drilling.Common/Motion/CMotionManager.cs:1403–1403](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1403-L1403)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7493,7 +7493,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ControllerNames` · L1403–1403
 
-[Drilling.Common/Motion/CMotionManager.cs:1403–1403](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1403-L1403)
+[Drilling.Common/Motion/CMotionManager.cs:1403–1403](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1403-L1403)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7508,7 +7508,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeControllerName` · L1405–1408
 
-[Drilling.Common/Motion/CMotionManager.cs:1405–1408](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1405-L1408)
+[Drilling.Common/Motion/CMotionManager.cs:1405–1408](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1405-L1408)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7546,7 +7546,7 @@ flowchart TD
 
 ### FieldDeclaration `_interfaceManager` · L1413–1413
 
-[Drilling.Common/Motion/CMotionManager.cs:1413–1413](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1413-L1413)
+[Drilling.Common/Motion/CMotionManager.cs:1413–1413](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1413-L1413)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7567,7 +7567,7 @@ flowchart TD
 
 ### PropertyDeclaration `Controller` · L1414–1414
 
-[Drilling.Common/Motion/CMotionManager.cs:1414–1414](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1414-L1414)
+[Drilling.Common/Motion/CMotionManager.cs:1414–1414](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1414-L1414)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7596,7 +7596,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Controller` · L1414–1414
 
-[Drilling.Common/Motion/CMotionManager.cs:1414–1414](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1414-L1414)
+[Drilling.Common/Motion/CMotionManager.cs:1414–1414](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1414-L1414)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7611,7 +7611,7 @@ flowchart TD
 
 ### PropertyDeclaration `DeviceNo` · L1415–1415
 
-[Drilling.Common/Motion/CMotionManager.cs:1415–1415](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1415-L1415)
+[Drilling.Common/Motion/CMotionManager.cs:1415–1415](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1415-L1415)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7626,7 +7626,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DeviceNo` · L1415–1415
 
-[Drilling.Common/Motion/CMotionManager.cs:1415–1415](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1415-L1415)
+[Drilling.Common/Motion/CMotionManager.cs:1415–1415](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1415-L1415)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7641,7 +7641,7 @@ flowchart TD
 
 ### PropertyDeclaration `PrimaryModule` · L1417–1423
 
-[Drilling.Common/Motion/CMotionManager.cs:1417–1423](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1417-L1423)
+[Drilling.Common/Motion/CMotionManager.cs:1417–1423](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1417-L1423)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7656,7 +7656,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_PrimaryModule` · L1419–1422
 
-[Drilling.Common/Motion/CMotionManager.cs:1419–1422](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1419-L1422)
+[Drilling.Common/Motion/CMotionManager.cs:1419–1422](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1419-L1422)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7677,7 +7677,7 @@ flowchart TD
 
 ### PropertyDeclaration `CommandPrefix` · L1425–1425
 
-[Drilling.Common/Motion/CMotionManager.cs:1425–1425](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1425-L1425)
+[Drilling.Common/Motion/CMotionManager.cs:1425–1425](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1425-L1425)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7692,7 +7692,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CommandPrefix` · L1425–1425
 
-[Drilling.Common/Motion/CMotionManager.cs:1425–1425](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1425-L1425)
+[Drilling.Common/Motion/CMotionManager.cs:1425–1425](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1425-L1425)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7707,7 +7707,7 @@ flowchart TD
 
 ### MethodDeclaration `IsSimulation` · L1427–1431
 
-[Drilling.Common/Motion/CMotionManager.cs:1427–1431](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1427-L1431)
+[Drilling.Common/Motion/CMotionManager.cs:1427–1431](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1427-L1431)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7720,21 +7720,21 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L79-L79) | controller.IsSimulation | False |
-| [Drilling.Common/Motion/CMotionManager.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L117-L117) | controller.IsSimulation | False |
-| [Drilling.Common/Motion/CMotionManager.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L158-L158) | controller.IsSimulation | False |
-| [Drilling.Common/Motion/CMotionManager.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L305-L305) | .IsSimulation | False |
-| [Drilling.Common/Motion/CMotionManager.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L390-L390) | controller.IsSimulation | False |
-| [Drilling.Common/Motion/CMotionManager.cs:419–419](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L419-L419) | controller.IsSimulation | False |
-| [Drilling.Common/Motion/CMotionManager.cs:541–541](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L541-L541) | controller.IsSimulation | False |
-| [Drilling.Common/Motion/CMotionManager.cs:571–571](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L571-L571) | controller.IsSimulation | False |
+| [Drilling.Common/Motion/CMotionManager.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L79-L79) | controller.IsSimulation | False |
+| [Drilling.Common/Motion/CMotionManager.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L117-L117) | controller.IsSimulation | False |
+| [Drilling.Common/Motion/CMotionManager.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L158-L158) | controller.IsSimulation | False |
+| [Drilling.Common/Motion/CMotionManager.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L305-L305) | .IsSimulation | False |
+| [Drilling.Common/Motion/CMotionManager.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L390-L390) | controller.IsSimulation | False |
+| [Drilling.Common/Motion/CMotionManager.cs:419–419](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L419-L419) | controller.IsSimulation | False |
+| [Drilling.Common/Motion/CMotionManager.cs:541–541](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L541-L541) | controller.IsSimulation | False |
+| [Drilling.Common/Motion/CMotionManager.cs:571–571](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L571-L571) | controller.IsSimulation | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 1429 | GetInterfaceData | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA? Drilling.Common.Motion.CMotionController.GetInterfaceData() · Drilling.Common/Motion/CMotionManager.cs:1645 |
-| 1430 | .IsSimul | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsSimul(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:398 |
+| 1430 | .IsSimul | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsSimul(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:408 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -7750,7 +7750,7 @@ flowchart TD
 
 ### MethodDeclaration `IsStatusConnected` · L1433–1433
 
-[Drilling.Common/Motion/CMotionManager.cs:1433–1433](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1433-L1433)
+[Drilling.Common/Motion/CMotionManager.cs:1433–1433](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1433-L1433)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7763,15 +7763,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L185-L185) | controller.IsStatusConnected | False |
-| [Drilling.Common/Motion/CMotionManager.cs:591–591](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L591-L591) | controller.IsStatusConnected | False |
+| [Drilling.Common/Motion/CMotionManager.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L185-L185) | controller.IsStatusConnected | False |
+| [Drilling.Common/Motion/CMotionManager.cs:591–591](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L591-L591) | controller.IsStatusConnected | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 1433 | GetInterfaceData | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA? Drilling.Common.Motion.CMotionController.GetInterfaceData() · Drilling.Common/Motion/CMotionManager.cs:1645 |
-| 1433 | .IsConnect | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsConnect(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:393 |
+| 1433 | .IsConnect | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsConnect(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:403 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -7784,7 +7784,7 @@ flowchart TD
 
 ### MethodDeclaration `Initialize` · L1435–1448
 
-[Drilling.Common/Motion/CMotionManager.cs:1435–1448](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1435-L1448)
+[Drilling.Common/Motion/CMotionManager.cs:1435–1448](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1435-L1448)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7804,7 +7804,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L122-L122) | controller.Initialize | True |
+| [Drilling.Common/Motion/CMotionManager.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L122-L122) | controller.Initialize | True |
 
 호출하는 대상과 해석 범위:
 
@@ -7812,8 +7812,8 @@ flowchart TD
 | --- | --- | --- | --- |
 | 1437 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
 | 1438 | GetInterfaceData | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA? Drilling.Common.Motion.CMotionController.GetInterfaceData() · Drilling.Common/Motion/CMotionManager.cs:1645 |
-| 1444 | _interfaceManager.IsConnect | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsConnect(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:393 |
-| 1446 | _interfaceManager.Connect | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CInterfaceManager.Connect(Drilling.Common.Interface.EN_EQP_MODULE, int, bool, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:317 |
+| 1444 | _interfaceManager.IsConnect | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsConnect(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:403 |
+| 1446 | _interfaceManager.Connect | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CInterfaceManager.Connect(Drilling.Common.Interface.EN_EQP_MODULE, int, bool, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:327 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -7845,7 +7845,7 @@ flowchart TD
 
 ### MethodDeclaration `Destroy` · L1450–1463
 
-[Drilling.Common/Motion/CMotionManager.cs:1450–1463](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1450-L1463)
+[Drilling.Common/Motion/CMotionManager.cs:1450–1463](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1450-L1463)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7864,7 +7864,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L131-L131) | controller.Destroy | True |
+| [Drilling.Common/Motion/CMotionManager.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L131-L131) | controller.Destroy | True |
 
 호출하는 대상과 해석 범위:
 
@@ -7872,8 +7872,8 @@ flowchart TD
 | --- | --- | --- | --- |
 | 1452 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
 | 1453 | GetInterfaceData | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA? Drilling.Common.Motion.CMotionController.GetInterfaceData() · Drilling.Common/Motion/CMotionManager.cs:1645 |
-| 1459 | _interfaceManager.IsConnect | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsConnect(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:393 |
-| 1461 | _interfaceManager.Disconnect | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CInterfaceManager.Disconnect(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:331 |
+| 1459 | _interfaceManager.IsConnect | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsConnect(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:403 |
+| 1461 | _interfaceManager.Disconnect | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CInterfaceManager.Disconnect(Drilling.Common.Interface.EN_EQP_MODULE, int, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:341 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -7905,7 +7905,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteAxisCommand` · L1465–1468
 
-[Drilling.Common/Motion/CMotionManager.cs:1465–1468](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1465-L1468)
+[Drilling.Common/Motion/CMotionManager.cs:1465–1468](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1465-L1468)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7928,7 +7928,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:392–392](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L392-L392) | controller.ExecuteAxisCommand | True |
+| [Drilling.Common/Motion/CMotionManager.cs:392–392](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L392-L392) | controller.ExecuteAxisCommand | True |
 
 호출하는 대상과 해석 범위:
 
@@ -7949,7 +7949,7 @@ flowchart TD
 
 ### MethodDeclaration `SetOutput` · L1470–1473
 
-[Drilling.Common/Motion/CMotionManager.cs:1470–1473](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1470-L1473)
+[Drilling.Common/Motion/CMotionManager.cs:1470–1473](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1470-L1473)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7970,7 +7970,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:421–421](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L421-L421) | controller.SetOutput | True |
+| [Drilling.Common/Motion/CMotionManager.cs:421–421](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L421-L421) | controller.SetOutput | True |
 
 호출하는 대상과 해석 범위:
 
@@ -7990,7 +7990,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadAxisStatus` · L1475–1476
 
-[Drilling.Common/Motion/CMotionManager.cs:1475–1476](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1475-L1476)
+[Drilling.Common/Motion/CMotionManager.cs:1475–1476](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1475-L1476)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8010,7 +8010,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:578–578](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L578-L578) | controller.ReadAxisStatus | True |
+| [Drilling.Common/Motion/CMotionManager.cs:578–578](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L578-L578) | controller.ReadAxisStatus | True |
 
 호출하는 대상과 해석 범위:
 
@@ -8032,7 +8032,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadAxisStatusAsync` · L1478–1490
 
-[Drilling.Common/Motion/CMotionManager.cs:1478–1490](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1478-L1490)
+[Drilling.Common/Motion/CMotionManager.cs:1478–1490](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1478-L1490)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8052,8 +8052,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L162-L162) | controller.ReadAxisStatusAsync | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1476–1476](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1476-L1476) | ReadAxisStatusAsync | False |
+| [Drilling.Common/Motion/CMotionManager.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L162-L162) | controller.ReadAxisStatusAsync | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1476–1476](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1476-L1476) | ReadAxisStatusAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8061,12 +8061,12 @@ flowchart TD
 | --- | --- | --- | --- |
 | 1480 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
 | 1481 | GetInterfaceData | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA? Drilling.Common.Motion.CMotionController.GetInterfaceData() · Drilling.Common/Motion/CMotionManager.cs:1645 |
-| 1482 | .IsConnect | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsConnect(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:393 |
+| 1482 | .IsConnect | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsConnect(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:403 |
 | 1484 | BuildAxisCommand | resolved · 동적 구현 선택 가능 | string Drilling.Common.Motion.CMotionController.BuildAxisCommand(Drilling.Common.Motion.ST_MOTOR_DATA, Drilling.Common.Motion.EN_MOTION_COMMAND, double, double?) · Drilling.Common/Motion/CMotionManager.cs:1499 |
 | 1485 | _interfaceManager.ExecuteFunction(data.Device, data.Number, command, cancellationToken).ConfigureAwait | resolved | System.Runtime.CompilerServices.ConfiguredTaskAwaitable<string> System.Threading.Tasks.Task<string>.ConfigureAwait(bool) |
-| 1485 | _interfaceManager.ExecuteFunction | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CInterfaceManager.ExecuteFunction(Drilling.Common.Interface.EN_EQP_MODULE, int, string, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:375 |
+| 1485 | _interfaceManager.ExecuteFunction | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CInterfaceManager.ExecuteFunction(Drilling.Common.Interface.EN_EQP_MODULE, int, string, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:385 |
 | 1486 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
-| 1487 | _interfaceManager.IsConnect | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsConnect(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:393 |
+| 1487 | _interfaceManager.IsConnect | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsConnect(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:403 |
 | 1489 | TryParseAxisStatus | resolved · 동적 구현 선택 가능 | Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CMotionController.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string) · Drilling.Common/Motion/CMotionManager.cs:1627 |
 | 1489 | ValidateResponse | resolved | string Drilling.Common.Motion.CMotionController.ValidateResponse(string, string) · Drilling.Common/Motion/CMotionManager.cs:1596 |
 
@@ -8112,7 +8112,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadIo` · L1492–1497
 
-[Drilling.Common/Motion/CMotionManager.cs:1492–1497](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1492-L1497)
+[Drilling.Common/Motion/CMotionManager.cs:1492–1497](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1492-L1497)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8164,7 +8164,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildAxisCommand` · L1499–1518
 
-[Drilling.Common/Motion/CMotionManager.cs:1499–1518](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1499-L1518)
+[Drilling.Common/Motion/CMotionManager.cs:1499–1518](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1499-L1518)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8186,8 +8186,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:1467–1467](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1467-L1467) | BuildAxisCommand | True |
-| [Drilling.Common/Motion/CMotionManager.cs:1484–1484](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1484-L1484) | BuildAxisCommand | True |
+| [Drilling.Common/Motion/CMotionManager.cs:1467–1467](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1467-L1467) | BuildAxisCommand | True |
+| [Drilling.Common/Motion/CMotionManager.cs:1484–1484](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1484-L1484) | BuildAxisCommand | True |
 
 호출하는 대상과 해석 범위:
 
@@ -8246,7 +8246,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatProtocolDouble` · L1520–1528
 
-[Drilling.Common/Motion/CMotionManager.cs:1520–1528](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1520-L1528)
+[Drilling.Common/Motion/CMotionManager.cs:1520–1528](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1520-L1528)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8266,22 +8266,22 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:1506–1506](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1506-L1506) | FormatProtocolDouble | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1507–1507](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1507-L1507) | FormatProtocolDouble | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1508–1508](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1508-L1508) | FormatProtocolDouble | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1508–1508](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1508-L1508) | FormatProtocolDouble | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1509–1509](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1509-L1509) | FormatProtocolDouble | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1509–1509](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1509-L1509) | FormatProtocolDouble | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1510–1510](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1510-L1510) | FormatProtocolDouble | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1510–1510](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1510-L1510) | FormatProtocolDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsMotion.cs#L29-L29) | FormatProtocolDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsMotion.cs#L30-L30) | FormatProtocolDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsMotion.cs#L31-L31) | FormatProtocolDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsMotion.cs#L31-L31) | FormatProtocolDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsMotion.cs#L32-L32) | FormatProtocolDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsMotion.cs#L32-L32) | FormatProtocolDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsMotion.cs#L33-L33) | FormatProtocolDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsMotion.cs#L33-L33) | FormatProtocolDouble | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1506–1506](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1506-L1506) | FormatProtocolDouble | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1507–1507](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1507-L1507) | FormatProtocolDouble | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1508–1508](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1508-L1508) | FormatProtocolDouble | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1508–1508](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1508-L1508) | FormatProtocolDouble | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1509–1509](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1509-L1509) | FormatProtocolDouble | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1509–1509](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1509-L1509) | FormatProtocolDouble | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1510–1510](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1510-L1510) | FormatProtocolDouble | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1510–1510](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1510-L1510) | FormatProtocolDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L29-L29) | FormatProtocolDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L30-L30) | FormatProtocolDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L31-L31) | FormatProtocolDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L31-L31) | FormatProtocolDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L32-L32) | FormatProtocolDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L32-L32) | FormatProtocolDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L33-L33) | FormatProtocolDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L33-L33) | FormatProtocolDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8315,7 +8315,7 @@ flowchart TD
 
 ### MethodDeclaration `RequireSecondaryParameter` · L1530–1538
 
-[Drilling.Common/Motion/CMotionManager.cs:1530–1538](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1530-L1538)
+[Drilling.Common/Motion/CMotionManager.cs:1530–1538](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1530-L1538)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8335,12 +8335,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:1508–1508](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1508-L1508) | RequireSecondaryParameter | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1509–1509](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1509-L1509) | RequireSecondaryParameter | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1510–1510](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1510-L1510) | RequireSecondaryParameter | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsMotion.cs#L31-L31) | RequireSecondaryParameter | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsMotion.cs#L32-L32) | RequireSecondaryParameter | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/XPS/CXpsMotion.cs#L33-L33) | RequireSecondaryParameter | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1508–1508](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1508-L1508) | RequireSecondaryParameter | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1509–1509](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1509-L1509) | RequireSecondaryParameter | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1510–1510](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1510-L1510) | RequireSecondaryParameter | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L31-L31) | RequireSecondaryParameter | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L32-L32) | RequireSecondaryParameter | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/XPS/CXpsMotion.cs#L33-L33) | RequireSecondaryParameter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8370,7 +8370,7 @@ flowchart TD
 
 ### MethodDeclaration `Send` · L1540–1594
 
-[Drilling.Common/Motion/CMotionManager.cs:1540–1594](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1540-L1594)
+[Drilling.Common/Motion/CMotionManager.cs:1540–1594](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1540-L1594)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8390,9 +8390,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:1467–1467](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1467-L1467) | Send | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1472–1472](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1472-L1472) | Send | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1494–1494](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1494-L1494) | Send | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1467–1467](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1467-L1467) | Send | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1472–1472](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1472-L1472) | Send | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1494–1494](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1494-L1494) | Send | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8402,16 +8402,16 @@ flowchart TD
 | 1545 | cancellationToken.ThrowIfCancellationRequested | resolved | void System.Threading.CancellationToken.ThrowIfCancellationRequested() |
 | 1548 | GetInterfaceData | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA? Drilling.Common.Motion.CMotionController.GetInterfaceData() · Drilling.Common/Motion/CMotionManager.cs:1645 |
 | 1551 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 1554 | _interfaceManager.IsConnect | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsConnect(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:393 |
+| 1554 | _interfaceManager.IsConnect | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsConnect(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:403 |
 | 1556 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 1559 | _interfaceManager.IsConnect | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsConnect(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:393 |
-| 1561 | _interfaceManager.Connect | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CInterfaceManager.Connect(Drilling.Common.Interface.EN_EQP_MODULE, int, bool, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:317 |
-| 1564 | _interfaceManager.IsConnect | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsConnect(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:393 |
+| 1559 | _interfaceManager.IsConnect | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsConnect(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:403 |
+| 1561 | _interfaceManager.Connect | resolved | System.Threading.Tasks.Task Drilling.Common.Interface.CInterfaceManager.Connect(Drilling.Common.Interface.EN_EQP_MODULE, int, bool, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:327 |
+| 1564 | _interfaceManager.IsConnect | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsConnect(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:403 |
 | 1566 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 1574 | GetPriorityStopTimeoutMs | resolved | int Drilling.Common.Motion.CMotionController.GetPriorityStopTimeoutMs(Drilling.Common.Interface.ST_INTERFACE_DATA) · Drilling.Common/Motion/CMotionManager.cs:1611 |
 | 1575 | new CancellationTokenSource | resolved | System.Threading.CancellationTokenSource.CancellationTokenSource(System.TimeSpan) |
 | 1575 | TimeSpan.FromMilliseconds | resolved | System.TimeSpan System.TimeSpan.FromMilliseconds(long) |
-| 1582 | _interfaceManager.ExecuteFunction | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CInterfaceManager.ExecuteFunction(Drilling.Common.Interface.EN_EQP_MODULE, int, string, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:375 |
+| 1582 | _interfaceManager.ExecuteFunction | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CInterfaceManager.ExecuteFunction(Drilling.Common.Interface.EN_EQP_MODULE, int, string, System.Threading.CancellationToken) · Drilling.Common/Interface/CInterfaceManager.cs:385 |
 | 1586 | new TimeoutException | resolved | System.TimeoutException.TimeoutException(string?, System.Exception?) |
 | 1590 | .Dispose | resolved | void System.Threading.CancellationTokenSource.Dispose() |
 | 1593 | ValidateResponse | resolved | string Drilling.Common.Motion.CMotionController.ValidateResponse(string, string) · Drilling.Common/Motion/CMotionManager.cs:1596 |
@@ -8498,7 +8498,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateResponse` · L1596–1609
 
-[Drilling.Common/Motion/CMotionManager.cs:1596–1609](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1596-L1609)
+[Drilling.Common/Motion/CMotionManager.cs:1596–1609](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1596-L1609)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8518,8 +8518,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:1489–1489](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1489-L1489) | ValidateResponse | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1593–1593](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1593-L1593) | ValidateResponse | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1489–1489](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1489-L1489) | ValidateResponse | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1593–1593](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1593-L1593) | ValidateResponse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8559,7 +8559,7 @@ flowchart TD
 
 ### MethodDeclaration `GetPriorityStopTimeoutMs` · L1611–1620
 
-[Drilling.Common/Motion/CMotionManager.cs:1611–1620](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1611-L1620)
+[Drilling.Common/Motion/CMotionManager.cs:1611–1620](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1611-L1620)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8578,7 +8578,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:1574–1574](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1574-L1574) | GetPriorityStopTimeoutMs | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1574–1574](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1574-L1574) | GetPriorityStopTimeoutMs | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8600,7 +8600,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L1613–1616
 
-[Drilling.Common/Motion/CMotionManager.cs:1613–1616](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1613-L1616)
+[Drilling.Common/Motion/CMotionManager.cs:1613–1616](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1613-L1616)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8627,7 +8627,7 @@ flowchart TD
 
 ### MethodDeclaration `IsPriorityXpsStopCommand` · L1622–1625
 
-[Drilling.Common/Motion/CMotionManager.cs:1622–1625](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1622-L1625)
+[Drilling.Common/Motion/CMotionManager.cs:1622–1625](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1622-L1625)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8646,7 +8646,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:1542–1542](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1542-L1542) | IsPriorityXpsStopCommand | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1542–1542](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1542-L1542) | IsPriorityXpsStopCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8669,7 +8669,7 @@ flowchart TD
 
 ### MethodDeclaration `TryParseAxisStatus` · L1627–1643
 
-[Drilling.Common/Motion/CMotionManager.cs:1627–1643](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1627-L1643)
+[Drilling.Common/Motion/CMotionManager.cs:1627–1643](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1627-L1643)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8689,7 +8689,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:1489–1489](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1489-L1489) | TryParseAxisStatus | True |
+| [Drilling.Common/Motion/CMotionManager.cs:1489–1489](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1489-L1489) | TryParseAxisStatus | True |
 
 호출하는 대상과 해석 범위:
 
@@ -8753,7 +8753,7 @@ flowchart TD
 
 ### MethodDeclaration `GetInterfaceData` · L1645–1679
 
-[Drilling.Common/Motion/CMotionManager.cs:1645–1679](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1645-L1679)
+[Drilling.Common/Motion/CMotionManager.cs:1645–1679](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1645-L1679)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8766,12 +8766,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:1429–1429](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1429-L1429) | GetInterfaceData | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1433–1433](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1433-L1433) | GetInterfaceData | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1438–1438](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1438-L1438) | GetInterfaceData | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1453–1453](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1453-L1453) | GetInterfaceData | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1481–1481](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1481-L1481) | GetInterfaceData | False |
-| [Drilling.Common/Motion/CMotionManager.cs:1548–1548](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1548-L1548) | GetInterfaceData | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1429–1429](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1429-L1429) | GetInterfaceData | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1433–1433](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1433-L1433) | GetInterfaceData | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1438–1438](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1438-L1438) | GetInterfaceData | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1453–1453](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1453-L1453) | GetInterfaceData | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1481–1481](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1481-L1481) | GetInterfaceData | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1548–1548](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1548-L1548) | GetInterfaceData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8780,11 +8780,11 @@ flowchart TD
 | 1662 | _interfaceManager.GetInterfaceList(PrimaryModule).Where(ShouldIncludeItem).OrderBy(SelectNickName, StringComparer.OrdinalIgnoreCase).FirstOrDefault | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA? System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.FirstOrDefault<Drilling.Common.Interface.ST_INTERFACE_DATA>() |
 | 1662 | _interfaceManager.GetInterfaceList(PrimaryModule).Where(ShouldIncludeItem).OrderBy | resolved | System.Linq.IOrderedEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.OrderBy<Drilling.Common.Interface.ST_INTERFACE_DATA, string>(System.Func<Drilling.Common.Interface.ST_INTERFACE_DATA, string>, System.Collections.Generic.IComparer<string>?) |
 | 1662 | _interfaceManager.GetInterfaceList(PrimaryModule).Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.Where<Drilling.Common.Interface.ST_INTERFACE_DATA>(System.Func<Drilling.Common.Interface.ST_INTERFACE_DATA, bool>) |
-| 1662 | _interfaceManager.GetInterfaceList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Interface.CInterfaceManager.GetInterfaceList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:497 |
+| 1662 | _interfaceManager.GetInterfaceList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Interface.CInterfaceManager.GetInterfaceList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:507 |
 | 1678 | _interfaceManager.GetInterfaceList(EN_EQP_MODULE.Motion).Where(MatchesNumber).OrderBy(SelectNickName2, StringComparer.OrdinalIgnoreCase).FirstOrDefault | resolved | Drilling.Common.Interface.ST_INTERFACE_DATA? System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.FirstOrDefault<Drilling.Common.Interface.ST_INTERFACE_DATA>() |
 | 1678 | _interfaceManager.GetInterfaceList(EN_EQP_MODULE.Motion).Where(MatchesNumber).OrderBy | resolved | System.Linq.IOrderedEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.OrderBy<Drilling.Common.Interface.ST_INTERFACE_DATA, string>(System.Func<Drilling.Common.Interface.ST_INTERFACE_DATA, string>, System.Collections.Generic.IComparer<string>?) |
 | 1678 | _interfaceManager.GetInterfaceList(EN_EQP_MODULE.Motion).Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA> System.Collections.Generic.IEnumerable<Drilling.Common.Interface.ST_INTERFACE_DATA>.Where<Drilling.Common.Interface.ST_INTERFACE_DATA>(System.Func<Drilling.Common.Interface.ST_INTERFACE_DATA, bool>) |
-| 1678 | _interfaceManager.GetInterfaceList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Interface.CInterfaceManager.GetInterfaceList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:497 |
+| 1678 | _interfaceManager.GetInterfaceList | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA> Drilling.Common.Interface.CInterfaceManager.GetInterfaceList(Drilling.Common.Interface.EN_EQP_MODULE?) · Drilling.Common/Interface/CInterfaceManager.cs:507 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -8821,7 +8821,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L1652–1655
 
-[Drilling.Common/Motion/CMotionManager.cs:1652–1655](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1652-L1655)
+[Drilling.Common/Motion/CMotionManager.cs:1652–1655](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1652-L1655)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8848,7 +8848,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNickName` · L1657–1660
 
-[Drilling.Common/Motion/CMotionManager.cs:1657–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1657-L1660)
+[Drilling.Common/Motion/CMotionManager.cs:1657–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1657-L1660)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8875,7 +8875,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesNumber` · L1668–1671
 
-[Drilling.Common/Motion/CMotionManager.cs:1668–1671](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1668-L1671)
+[Drilling.Common/Motion/CMotionManager.cs:1668–1671](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1668-L1671)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8902,7 +8902,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectNickName2` · L1673–1676
 
-[Drilling.Common/Motion/CMotionManager.cs:1673–1676](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1673-L1676)
+[Drilling.Common/Motion/CMotionManager.cs:1673–1676](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1673-L1676)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8929,7 +8929,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `ServoOn` · L1684–1684
 
-[Drilling.Common/Motion/CMotionManager.cs:1684–1684](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1684-L1684)
+[Drilling.Common/Motion/CMotionManager.cs:1684–1684](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1684-L1684)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8944,7 +8944,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `ServoOff` · L1685–1685
 
-[Drilling.Common/Motion/CMotionManager.cs:1685–1685](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1685-L1685)
+[Drilling.Common/Motion/CMotionManager.cs:1685–1685](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1685-L1685)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8959,7 +8959,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Home` · L1686–1686
 
-[Drilling.Common/Motion/CMotionManager.cs:1686–1686](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1686-L1686)
+[Drilling.Common/Motion/CMotionManager.cs:1686–1686](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1686-L1686)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8974,7 +8974,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `MoveAbs` · L1687–1687
 
-[Drilling.Common/Motion/CMotionManager.cs:1687–1687](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1687-L1687)
+[Drilling.Common/Motion/CMotionManager.cs:1687–1687](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1687-L1687)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8989,7 +8989,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `MoveRel` · L1688–1688
 
-[Drilling.Common/Motion/CMotionManager.cs:1688–1688](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1688-L1688)
+[Drilling.Common/Motion/CMotionManager.cs:1688–1688](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1688-L1688)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9004,7 +9004,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Stop` · L1689–1689
 
-[Drilling.Common/Motion/CMotionManager.cs:1689–1689](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1689-L1689)
+[Drilling.Common/Motion/CMotionManager.cs:1689–1689](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1689-L1689)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9019,7 +9019,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `ResetAlarm` · L1690–1690
 
-[Drilling.Common/Motion/CMotionManager.cs:1690–1690](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1690-L1690)
+[Drilling.Common/Motion/CMotionManager.cs:1690–1690](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1690-L1690)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9034,7 +9034,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `SetProfile` · L1691–1691
 
-[Drilling.Common/Motion/CMotionManager.cs:1691–1691](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1691-L1691)
+[Drilling.Common/Motion/CMotionManager.cs:1691–1691](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1691-L1691)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9049,7 +9049,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `JogPositive` · L1692–1692
 
-[Drilling.Common/Motion/CMotionManager.cs:1692–1692](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1692-L1692)
+[Drilling.Common/Motion/CMotionManager.cs:1692–1692](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1692-L1692)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9064,7 +9064,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `JogNegative` · L1693–1693
 
-[Drilling.Common/Motion/CMotionManager.cs:1693–1693](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1693-L1693)
+[Drilling.Common/Motion/CMotionManager.cs:1693–1693](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1693-L1693)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9079,7 +9079,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `JogStop` · L1694–1694
 
-[Drilling.Common/Motion/CMotionManager.cs:1694–1694](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1694-L1694)
+[Drilling.Common/Motion/CMotionManager.cs:1694–1694](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1694-L1694)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9094,7 +9094,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Refresh` · L1695–1695
 
-[Drilling.Common/Motion/CMotionManager.cs:1695–1695](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1695-L1695)
+[Drilling.Common/Motion/CMotionManager.cs:1695–1695](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1695-L1695)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9109,7 +9109,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsOffline` · L1716–1716
 
-[Drilling.Common/Motion/CMotionManager.cs:1716–1716](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1716-L1716)
+[Drilling.Common/Motion/CMotionManager.cs:1716–1716](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1716-L1716)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9124,7 +9124,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsOffline` · L1716–1716
 
-[Drilling.Common/Motion/CMotionManager.cs:1716–1716](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1716-L1716)
+[Drilling.Common/Motion/CMotionManager.cs:1716–1716](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1716-L1716)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9139,7 +9139,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_IsOffline` · L1716–1716
 
-[Drilling.Common/Motion/CMotionManager.cs:1716–1716](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1716-L1716)
+[Drilling.Common/Motion/CMotionManager.cs:1716–1716](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1716-L1716)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9160,7 +9160,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadAll` · L1764–1764
 
-[Drilling.Common/Motion/CMotionManager.cs:1764–1764](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1764-L1764)
+[Drilling.Common/Motion/CMotionManager.cs:1764–1764](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1764-L1764)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9179,13 +9179,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:509–509](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Managers/CManager.cs#L509-L509) | _motorFile.LoadAll | False |
+| [Drilling.Common/Managers/CManager.cs:511–511](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Managers/CManager.cs#L511-L511) | _motorFile.LoadAll | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### ConstructorDeclaration `.ctor` · L1770–1785
 
-[Drilling.Common/Motion/CMotionManager.cs:1770–1785](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1770-L1785)
+[Drilling.Common/Motion/CMotionManager.cs:1770–1785](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1770-L1785)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9207,10 +9207,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:1251–1251](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1251-L1251) | new CTrapezoidalMotion | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L187-L187) | new CTrapezoidalMotion | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L188-L188) | new CTrapezoidalMotion | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L217-L217) | new CTrapezoidalMotion | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1251–1251](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1251-L1251) | new CTrapezoidalMotion | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L187-L187) | new CTrapezoidalMotion | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L188-L188) | new CTrapezoidalMotion | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L217-L217) | new CTrapezoidalMotion | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9266,7 +9266,7 @@ flowchart TD
 
 ### PropertyDeclaration `Distance` · L1787–1787
 
-[Drilling.Common/Motion/CMotionManager.cs:1787–1787](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1787-L1787)
+[Drilling.Common/Motion/CMotionManager.cs:1787–1787](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1787-L1787)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9281,7 +9281,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Distance` · L1787–1787
 
-[Drilling.Common/Motion/CMotionManager.cs:1787–1787](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1787-L1787)
+[Drilling.Common/Motion/CMotionManager.cs:1787–1787](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1787-L1787)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9296,7 +9296,7 @@ flowchart TD
 
 ### PropertyDeclaration `PeakSpeed` · L1788–1788
 
-[Drilling.Common/Motion/CMotionManager.cs:1788–1788](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1788-L1788)
+[Drilling.Common/Motion/CMotionManager.cs:1788–1788](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1788-L1788)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9311,7 +9311,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_PeakSpeed` · L1788–1788
 
-[Drilling.Common/Motion/CMotionManager.cs:1788–1788](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1788-L1788)
+[Drilling.Common/Motion/CMotionManager.cs:1788–1788](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1788-L1788)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9326,7 +9326,7 @@ flowchart TD
 
 ### PropertyDeclaration `Acceleration` · L1789–1789
 
-[Drilling.Common/Motion/CMotionManager.cs:1789–1789](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1789-L1789)
+[Drilling.Common/Motion/CMotionManager.cs:1789–1789](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1789-L1789)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9341,7 +9341,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Acceleration` · L1789–1789
 
-[Drilling.Common/Motion/CMotionManager.cs:1789–1789](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1789-L1789)
+[Drilling.Common/Motion/CMotionManager.cs:1789–1789](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1789-L1789)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9356,7 +9356,7 @@ flowchart TD
 
 ### PropertyDeclaration `Deceleration` · L1790–1790
 
-[Drilling.Common/Motion/CMotionManager.cs:1790–1790](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1790-L1790)
+[Drilling.Common/Motion/CMotionManager.cs:1790–1790](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1790-L1790)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9371,7 +9371,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Deceleration` · L1790–1790
 
-[Drilling.Common/Motion/CMotionManager.cs:1790–1790](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1790-L1790)
+[Drilling.Common/Motion/CMotionManager.cs:1790–1790](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1790-L1790)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9386,7 +9386,7 @@ flowchart TD
 
 ### PropertyDeclaration `AccelerationDistance` · L1791–1791
 
-[Drilling.Common/Motion/CMotionManager.cs:1791–1791](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1791-L1791)
+[Drilling.Common/Motion/CMotionManager.cs:1791–1791](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1791-L1791)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9401,7 +9401,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AccelerationDistance` · L1791–1791
 
-[Drilling.Common/Motion/CMotionManager.cs:1791–1791](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1791-L1791)
+[Drilling.Common/Motion/CMotionManager.cs:1791–1791](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1791-L1791)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9416,7 +9416,7 @@ flowchart TD
 
 ### PropertyDeclaration `DecelerationDistance` · L1792–1792
 
-[Drilling.Common/Motion/CMotionManager.cs:1792–1792](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1792-L1792)
+[Drilling.Common/Motion/CMotionManager.cs:1792–1792](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1792-L1792)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9431,7 +9431,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DecelerationDistance` · L1792–1792
 
-[Drilling.Common/Motion/CMotionManager.cs:1792–1792](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1792-L1792)
+[Drilling.Common/Motion/CMotionManager.cs:1792–1792](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1792-L1792)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9446,7 +9446,7 @@ flowchart TD
 
 ### PropertyDeclaration `CruiseDistance` · L1793–1793
 
-[Drilling.Common/Motion/CMotionManager.cs:1793–1793](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1793-L1793)
+[Drilling.Common/Motion/CMotionManager.cs:1793–1793](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1793-L1793)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9461,7 +9461,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CruiseDistance` · L1793–1793
 
-[Drilling.Common/Motion/CMotionManager.cs:1793–1793](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1793-L1793)
+[Drilling.Common/Motion/CMotionManager.cs:1793–1793](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1793-L1793)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9476,7 +9476,7 @@ flowchart TD
 
 ### PropertyDeclaration `AccelerationTime` · L1794–1794
 
-[Drilling.Common/Motion/CMotionManager.cs:1794–1794](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1794-L1794)
+[Drilling.Common/Motion/CMotionManager.cs:1794–1794](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1794-L1794)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9491,7 +9491,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AccelerationTime` · L1794–1794
 
-[Drilling.Common/Motion/CMotionManager.cs:1794–1794](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1794-L1794)
+[Drilling.Common/Motion/CMotionManager.cs:1794–1794](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1794-L1794)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9506,7 +9506,7 @@ flowchart TD
 
 ### PropertyDeclaration `CruiseTime` · L1795–1795
 
-[Drilling.Common/Motion/CMotionManager.cs:1795–1795](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1795-L1795)
+[Drilling.Common/Motion/CMotionManager.cs:1795–1795](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1795-L1795)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9521,7 +9521,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CruiseTime` · L1795–1795
 
-[Drilling.Common/Motion/CMotionManager.cs:1795–1795](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1795-L1795)
+[Drilling.Common/Motion/CMotionManager.cs:1795–1795](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1795-L1795)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9536,7 +9536,7 @@ flowchart TD
 
 ### PropertyDeclaration `Duration` · L1796–1796
 
-[Drilling.Common/Motion/CMotionManager.cs:1796–1796](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1796-L1796)
+[Drilling.Common/Motion/CMotionManager.cs:1796–1796](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1796-L1796)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9551,7 +9551,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Duration` · L1796–1796
 
-[Drilling.Common/Motion/CMotionManager.cs:1796–1796](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1796-L1796)
+[Drilling.Common/Motion/CMotionManager.cs:1796–1796](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1796-L1796)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9566,7 +9566,7 @@ flowchart TD
 
 ### MethodDeclaration `TimeAt` · L1798–1808
 
-[Drilling.Common/Motion/CMotionManager.cs:1798–1808](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1798-L1808)
+[Drilling.Common/Motion/CMotionManager.cs:1798–1808](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1798-L1808)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9585,8 +9585,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L200-L200) | stage.TimeAt | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L201-L201) | stage.TimeAt | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L200-L200) | stage.TimeAt | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L201-L201) | stage.TimeAt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9635,7 +9635,7 @@ flowchart TD
 
 ### MethodDeclaration `At` · L1810–1822
 
-[Drilling.Common/Motion/CMotionManager.cs:1810–1822](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1810-L1822)
+[Drilling.Common/Motion/CMotionManager.cs:1810–1822](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1810-L1822)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9654,7 +9654,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/CMotionManager.cs:1325–1325](https://github.com/kjuws10-rgb/A3Drilling/blob/c8fadf0b395fc32771f0c8a3aaabb8d9d972baf9/Drilling.Common/Motion/CMotionManager.cs#L1325-L1325) | profile.At | False |
+| [Drilling.Common/Motion/CMotionManager.cs:1325–1325](https://github.com/kjuws10-rgb/A3Drilling/blob/9864b096b93ac57652014d5b64393d6f3bd50097/Drilling.Common/Motion/CMotionManager.cs#L1325-L1325) | profile.At | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 

@@ -1,0 +1,105 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Popup/COffsetApplyProgressDialog.xaml.cs
+Commit: 9864b096b93ac57652014d5b64393d6f3bd50097
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.ComponentModel;
+L000001 | using System.ComponentModel; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Runtime.ExceptionServices;
+L000002 | using System.Runtime.ExceptionServices; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
+L000003 | using System.Windows; ⟦EOL⟧
+L000004 |  ⟦EOL⟧
+// 해설 L5: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Popup;
+L000005 | namespace Drilling.UI.Popup; ⟦EOL⟧
+L000006 |  ⟦EOL⟧
+// 해설 L7: 타입의 구조/상속 선언입니다: public partial class COffsetApplyProgressDialog : Window
+L000007 | public partial class COffsetApplyProgressDialog : Window ⟦EOL⟧
+// 해설 L8: 구문 블록 경계입니다.
+L000008 | { ⟦EOL⟧
+// 해설 L9: 선언·서명/매개변수·접근 조건입니다 · System.Func<System.Threading.Tasks.Task<string?>> Drilling.UI.Popup.COffsetApplyProgressDialog._apply
+L000009 |     private readonly Func<Task<string?>> _apply; ⟦EOL⟧
+// 해설 L10: 변수의 초기값을 지정합니다: _running = true
+L000010 |     private bool _running = true; ⟦EOL⟧
+// 해설 L11: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.UI.Popup.COffsetApplyProgressDialog._savedFileName
+L000011 |     private string? _savedFileName; ⟦EOL⟧
+// 해설 L12: 선언·서명/매개변수·접근 조건입니다 · System.Runtime.ExceptionServices.ExceptionDispatchInfo? Drilling.UI.Popup.COffsetApplyProgressDialog._error
+L000012 |     private ExceptionDispatchInfo? _error; ⟦EOL⟧
+L000013 |  ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.COffsetApplyProgressDialog.COffsetApplyProgressDialog(System.Func<System.Threading.Tasks.Task<string?>>)
+L000014 |     private COffsetApplyProgressDialog(Func<Task<string?>> apply) ⟦EOL⟧
+// 해설 L15: 구문 블록 경계입니다 · 소속 .ctor.
+L000015 |     { ⟦EOL⟧
+// 해설 L16: 함수·델리게이트 또는 객체 생성자를 호출합니다: InitializeComponent()
+L000016 |         InitializeComponent(); ⟦EOL⟧
+// 해설 L17: 값을 대상에 대입합니다: _apply = apply
+L000017 |         _apply = apply; ⟦EOL⟧
+// 해설 L18: 복합 대입 또는 이벤트 구독/해지 표현입니다: ContentRendered += ApplyAfterRender
+L000018 |         ContentRendered += ApplyAfterRender; ⟦EOL⟧
+// 해설 L19: 구문 블록 경계입니다 · 소속 .ctor.
+L000019 |     } ⟦EOL⟧
+L000020 |  ⟦EOL⟧
+// 해설 L21: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.UI.Popup.COffsetApplyProgressDialog.Apply(Window?, System.Func<System.Threading.Tasks.Task<string?>>)
+L000021 |     internal static string? Apply(Window? owner, Func<Task<string?>> apply) ⟦EOL⟧
+// 해설 L22: 구문 블록 경계입니다 · 소속 Apply.
+L000022 |     { ⟦EOL⟧
+// 해설 L23: 값을 대상에 대입합니다: Owner = owner / 함수·델리게이트 또는 객체 생성자를 호출합니다: new COffsetApplyProgressDialog(apply) { Owner = owner } / 지역 변수를 선언합니다: var dialog = new COffsetApplyProgressDialog(apply) { Owner = owner }; / 변수의 초기값을 지정합니다: dialog = new COffsetApplyProgressDialog(apply) { Owner = owner }
+L000023 |         var dialog = new COffsetApplyProgressDialog(apply) { Owner = owner }; ⟦EOL⟧
+// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: dialog.ShowDialog()
+L000024 |         dialog.ShowDialog(); ⟦EOL⟧
+// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Throw()
+L000025 |         dialog._error?.Throw(); ⟦EOL⟧
+// 해설 L26: 호출자에게 값 또는 제어를 반환합니다: return dialog._savedFileName;
+L000026 |         return dialog._savedFileName; ⟦EOL⟧
+// 해설 L27: 구문 블록 경계입니다 · 소속 Apply.
+L000027 |     } ⟦EOL⟧
+L000028 |  ⟦EOL⟧
+// 해설 L29: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.COffsetApplyProgressDialog.ApplyAfterRender(object?, System.EventArgs)
+L000029 |     private async void ApplyAfterRender(object? sender, EventArgs e) ⟦EOL⟧
+// 해설 L30: 구문 블록 경계입니다 · 소속 ApplyAfterRender.
+L000030 |     { ⟦EOL⟧
+// 해설 L31: 복합 대입 또는 이벤트 구독/해지 표현입니다: ContentRendered -= ApplyAfterRender
+L000031 |         ContentRendered -= ApplyAfterRender; ⟦EOL⟧
+// 해설 L32: 예외 처리 범위입니다: try
+L000032 |         try ⟦EOL⟧
+// 해설 L33: 구문 블록 경계입니다 · 소속 ApplyAfterRender.
+L000033 |         { ⟦EOL⟧
+// 해설 L34: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000034 |             // Keep the UI context: applying can ask for duplicate-application confirmation. ⟦EOL⟧
+// 해설 L35: 값을 대상에 대입합니다: _savedFileName = await _apply() / 비동기 완료를 기다립니다: await _apply() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _apply()
+L000035 |             _savedFileName = await _apply(); ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다 · 소속 ApplyAfterRender.
+L000036 |         } ⟦EOL⟧
+// 해설 L37: 지정 예외를 처리합니다: catch (Exception error)
+L000037 |         catch (Exception error) ⟦EOL⟧
+// 해설 L38: 구문 블록 경계입니다 · 소속 ApplyAfterRender.
+L000038 |         { ⟦EOL⟧
+// 해설 L39: 값을 대상에 대입합니다: _error = ExceptionDispatchInfo.Capture(error) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExceptionDispatchInfo.Capture(error)
+L000039 |             _error = ExceptionDispatchInfo.Capture(error); ⟦EOL⟧
+// 해설 L40: 구문 블록 경계입니다 · 소속 ApplyAfterRender.
+L000040 |         } ⟦EOL⟧
+// 해설 L41: 종료 정리 구간입니다: finally
+L000041 |         finally ⟦EOL⟧
+// 해설 L42: 구문 블록 경계입니다 · 소속 ApplyAfterRender.
+L000042 |         { ⟦EOL⟧
+// 해설 L43: 값을 대상에 대입합니다: _running = false
+L000043 |             _running = false; ⟦EOL⟧
+// 해설 L44: 함수·델리게이트 또는 객체 생성자를 호출합니다: Close()
+L000044 |             Close(); ⟦EOL⟧
+// 해설 L45: 구문 블록 경계입니다 · 소속 ApplyAfterRender.
+L000045 |         } ⟦EOL⟧
+// 해설 L46: 구문 블록 경계입니다 · 소속 ApplyAfterRender.
+L000046 |     } ⟦EOL⟧
+L000047 |  ⟦EOL⟧
+// 해설 L48: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.COffsetApplyProgressDialog.OnClosing(System.ComponentModel.CancelEventArgs)
+L000048 |     protected override void OnClosing(CancelEventArgs e) ⟦EOL⟧
+// 해설 L49: 구문 블록 경계입니다 · 소속 OnClosing.
+L000049 |     { ⟦EOL⟧
+// 해설 L50: 함수·델리게이트 또는 객체 생성자를 호출합니다: base.OnClosing(e)
+L000050 |         base.OnClosing(e); ⟦EOL⟧
+// 해설 L51: 값을 대상에 대입합니다: e.Cancel = true / 조건에 따라 분기합니다: if (_running)
+L000051 |         if (_running) e.Cancel = true; ⟦EOL⟧
+// 해설 L52: 구문 블록 경계입니다 · 소속 OnClosing.
+L000052 |     } ⟦EOL⟧
+// 해설 L53: 구문 블록 경계입니다.
+L000053 | } ⟦EOL⟧
